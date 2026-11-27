@@ -1,3 +1,4 @@
+const isGujaratiNeeded = currentPath.includes('gujarat-police');
 ---
 // src/components/GoogleFonts.astro
 // Self-hosted Inter: preloaded for instant LCP text render (no render-block, font-display:optional in CSS).
@@ -8,7 +9,15 @@ interface Props {
 
 const { lang = 'en' } = Astro.props;
 const currentPath = Astro.url.pathname;
-const isDevanagariNeeded = lang === 'hi' || lang === 'mr' || currentPath.startsWith('/hi') || currentPath.startsWith('/mr');
+const isDevanagariNeeded =
+  lang === 'hi' ||
+  lang === 'mr' ||
+  currentPath.startsWith('/hi') ||
+  currentPath.startsWith('/mr') ||
+  currentPath.includes('upsssc') ||
+  currentPath.includes('uppsc') ||
+  currentPath.includes('bpsc');
+const isGujaratiNeeded = currentPath.includes('gujarat-police');
 ---
 
 <!-- Self-hosted Inter Variable: preloaded, render-non-blocking (font-display:optional in global.css) -->
@@ -41,6 +50,25 @@ const isDevanagariNeeded = lang === 'hi' || lang === 'mr' || currentPath.startsW
     <noscript>
       <link
         href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
+  </>
+)}
+
+{isGujaratiNeeded && (
+  <>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;600;700&display=swap"
+      rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;600;700&display=swap"
         rel="stylesheet"
       />
     </noscript>

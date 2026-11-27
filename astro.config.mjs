@@ -207,6 +207,15 @@ export default defineConfig({
         const modified = post && new Date((post.lastUpdated || post.publishDate).replace(/Sept\b/i, 'Sep'));
 
         if ([
+          '/gujarat-police-photo-signature-resize/',
+          '/maharashtra-police-photo-resize/',
+          '/ssc-gd-photo-resize/',
+          '/sbi-po-photo-resize/',
+          '/sbi-clerk-thumb-impression-resize/',
+          '/sbi-clerk-handwritten-declaration-resize/'
+        ].includes(pathname)) {
+          item.lastmod = '2026-11-27';
+        } else if ([
           '/',
           '/photo-resizer/',
           '/compress-image-to-kb/',

@@ -463,8 +463,8 @@ export function getComplianceAudit(preset: ExamPreset | null, mode: ToolTargetMo
           },
           {
             icon: '📏',
-            title: '4. 140 × 60 px (Strictly 30.0 KB – 50.0 KB JPG)',
-            description: 'UPSSSC PET portal enforces a 30 KB minimum floor and 50 KB maximum ceiling. Files under 30 KB or over 50 KB are rejected.',
+            title: `4. ${preset ? `${preset.widthPx} × ${preset.heightPx} px` : '350 × 175 px'} (Strictly ${preset ? `${preset.minKb.toFixed(1)} KB – ${preset.maxKb.toFixed(1)} KB` : '30.0 KB – 50.0 KB'} JPG)`,
+            description: `UPSSSC portal enforces a ${preset?.minKb ?? 30} KB minimum floor and ${preset?.maxKb ?? 50} KB maximum ceiling. Files under ${preset?.minKb ?? 30} KB or over ${preset?.maxKb ?? 50} KB are rejected.`,
             severity: 'info',
           },
         ],

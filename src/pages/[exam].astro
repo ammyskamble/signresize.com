@@ -122,8 +122,9 @@ const relevantBlogPosts = (isBpsc || isCoastGuard || isNtpc || isStationMaster) 
   }
   return { post, score };
 }).filter(item => !examData.sources || item.score >= 2).sort((a, b) => b.score - a.score)
-  .slice(0, 2)
+  .slice(0, 3)
   .map(s => s.post);
+const bottomBlogPosts = (!isCoastGuard && !isTnpsc) ? relevantBlogPosts.slice(1) : relevantBlogPosts;
 ---
 
 <!doctype html>
@@ -184,7 +185,7 @@ const relevantBlogPosts = (isBpsc || isCoastGuard || isNtpc || isStationMaster) 
       "@type": ["WebApplication", "SoftwareApplication"],
       "name": examData.h1,
       "datePublished": examData.datePublished || "2026-01-15T09:00:00+05:30",
-      "dateModified": examData.dateModified || "2026-11-16T18:00:00+05:30",
+      "dateModified": examData.dateModified || (examData.verifiedOn ? `${examData.verifiedOn}T17:00:00+05:30` : "2026-11-16T18:00:00+05:30"),
       "url": canonicalUrl,
       "applicationCategory": "UtilityApplication",
       "operatingSystem": "All (Android, iOS, Windows, macOS, Linux)",
@@ -880,11 +881,44 @@ const relevantBlogPosts = (isBpsc || isCoastGuard || isNtpc || isStationMaster) 
           <div class="pt-2 border-t border-border/50 flex flex-wrap items-center justify-between gap-2 text-xs text-muted-foreground">
             <span class="flex items-center gap-1.5">
               <span>🛡️</span>
-              <span><strong>GPRB Advt Nos. 202627/1, 2 &amp; 3:</strong> 3,000 Posts (2,841 Lokrakshak + 159 Technical Cadre). Window: 26 Nov (2:00 PM) – 16 Dec 2026.</span>
+              <span><strong>GPRB Advt Nos. 202627/1–4 (13,152 Posts):</strong> 12,752 Lokrakshak (incl. SRPF 3,107 &amp; Jail Sepoy 280) + 241 PSI + 159 Technical. Window: 26 Nov – 16 Dec 2026.</span>
             </span>
-            <span class="text-[11px] font-semibold text-primary">
-              Ceiling: 14,500 Bytes for 100% OJAS Acceptance
+            <span class="text-[11px] font-semibold text-emerald-700 dark:text-emerald-300">
+              Checked 27 Nov 2026 · Source: police.gujarat.gov.in / OJAS
             </span>
+          </div>
+
+          <!-- Why 30–100 KB fails + Visual Spec Graphics -->
+          <div class="rounded-xl border border-amber-500/30 bg-amber-500/5 p-3 text-xs space-y-1">
+            <div class="font-bold text-amber-800 dark:text-amber-300">⚠️ Why 30–100 KB files fail on OJAS</div>
+            <p class="text-muted-foreground leading-relaxed">
+              Generic resizers output 200×250 px at 30–100 KB, which OJAS rejects immediately. OJAS enforces a strict <strong>under-15 KB</strong> JPG check for both photo (3.6×5.0 cm) and signature (7.5×2.5 cm) across Constable (LRD), PSI, and Jail Sepoy.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3 pt-1">
+            <figure class="rounded-xl border border-border bg-card p-2 space-y-1.5">
+              <img src="/images/gujarat-police-photo-spec.svg" alt="Gujarat Police OJAS Photo Specification: 3.6 x 5.0 cm (425 x 591 px at 300 DPI), strictly under 15 KB JPG" class="w-full h-auto rounded-lg" loading="lazy" />
+              <figcaption class="text-[11px] text-muted-foreground text-center">Photo: 3.6×5.0 cm · 425×591 px · &lt;15 KB JPG</figcaption>
+            </figure>
+            <figure class="rounded-xl border border-border bg-card p-2 space-y-1.5">
+              <img src="/images/gujarat-police-signature-spec.svg" alt="Gujarat Police OJAS Signature Specification: 7.5 x 2.5 cm (886 x 295 px at 300 DPI), strictly under 15 KB JPG" class="w-full h-auto rounded-lg" loading="lazy" />
+              <figcaption class="text-[11px] text-muted-foreground text-center">Signature: 7.5×2.5 cm · 886×295 px · &lt;15 KB JPG</figcaption>
+            </figure>
+            <figure class="rounded-xl border border-border bg-card p-2 space-y-1.5">
+              <img src="/images/gujarat-police-ojas-upload-flow.svg" alt="OJAS Strict Under 15 KB Check vs Generic 30 to 100 KB Rejection Workflow" class="w-full h-auto rounded-lg" loading="lazy" />
+              <figcaption class="text-[11px] text-muted-foreground text-center">Why &lt;15 KB (≤14.5 KB) passes OJAS validation</figcaption>
+            </figure>
+          </div>
+
+          <!-- Compact Gujarati Spec Summary -->
+          <div class="rounded-xl border border-border bg-muted/30 p-3 text-xs space-y-1.5" lang="gu">
+            <div class="font-bold text-foreground">ગુજરાત પોલીસ ભરતી (GPRB 2026) — OJAS ફોટો અને સહીના નિયમો (૧૩,૧૫૨ જગ્યાઓ)</div>
+            <p class="text-muted-foreground leading-relaxed">
+              લોકરક્ષક (LRD), PSI (જાહેરાત 202627/4) અને જેલ સિપાઈ માટે અરજી ૨૬ નવેમ્બર થી ૧૬ ડિસેમ્બર ૨૦૨૬ સુધી OJAS પર ચાલુ છે.
+              <strong>ફોટો:</strong> 3.6 × 5.0 સેમી (JPG, ૧૫ KB થી ઓછો, સફેદ બેકગ્રાઉન્ડ).
+              <strong>સહી:</strong> 7.5 × 2.5 સેમી (JPG, ૧૫ KB થી ઓછો, કાળી અથવા ઘેરી વાદળી શાહી).
+            </p>
           </div>
         </aside>
       )}
@@ -2136,7 +2170,7 @@ const relevantBlogPosts = (isBpsc || isCoastGuard || isNtpc || isStationMaster) 
             </div>
 
             <!-- Relevant Official Master Guides & Preparation Strategy -->
-            {relevantBlogPosts.length > 0 && (
+            {bottomBlogPosts.length > 0 && (
               <div class="space-y-3 pt-4 border-t border-border">
                 <div class="flex items-center justify-between">
                   <h3 class="text-sm font-bold text-foreground flex items-center gap-2">
@@ -2147,7 +2181,7 @@ const relevantBlogPosts = (isBpsc || isCoastGuard || isNtpc || isStationMaster) 
                   </a>
                 </div>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                  {relevantBlogPosts.map(bp => (
+                  {bottomBlogPosts.map(bp => (
                     <a
                       href={`/blog/${bp.slug}/`}
                       class="p-3.5 rounded-xl border border-primary/20 bg-primary/5 hover:bg-primary/10 hover:border-primary/40 transition group flex flex-col justify-between space-y-2"

@@ -37,6 +37,7 @@ export function ExportChecksDialog({
   rule,
   busy,
   mode = 'signature',
+  lang = 'en',
   onClose,
   onDownload,
   onRestore,
@@ -57,6 +58,7 @@ export function ExportChecksDialog({
   rule: ExportRule;
   busy: boolean;
   mode?: ToolTargetMode;
+  lang?: 'en' | 'hi' | 'mr';
   onClose: () => void;
   onDownload: () => void;
   onRestore: () => void;
@@ -156,6 +158,14 @@ export function ExportChecksDialog({
   const isTnpscSignPending = Boolean(isTnpscSignature && !tnpscSignConfirmed);
   const blocked = busy || !result || !result.withinTargetBounds || issues.length > 0 || presetIssues.length > 0 || isSlatePending || isUpssscPending || isTnpscPhotoPending || isTnpscSignPending;
 
+  const labels = {
+    title: lang === 'hi' ? '🛡️ निर्यात अनुपालन जांच' : lang === 'mr' ? '🛡️ निर्यात नियम तपासणी' : '🛡️ Export Compliance Checks',
+    subtitle: lang === 'hi' ? 'चयनित परीक्षा प्रारूप के अनुसार डाउनलोड से पहले सत्यापन' : lang === 'mr' ? 'निवडलेल्या परीक्षा फॉरमॅटनुसार डाउनलोडपूर्वी तपासणी' : 'Pre-download verification against the selected preset',
+    back: lang === 'hi' ? 'छवि संपादन पर वापस जाएं' : lang === 'mr' ? 'इमेज संपादनाकडे परत जा' : 'Back to Edit Image',
+    restore: lang === 'hi' ? 'प्रारूप नियम पुनर्स्थापित करें' : lang === 'mr' ? 'फॉरमॅट नियम पूर्ववत करा' : 'Restore Preset Settings',
+    download: lang === 'hi' ? 'सत्यापित फ़ाइल डाउनलोड करें' : lang === 'mr' ? 'पडताळलेली फाइल डाउनलोड करा' : 'Download Verified File',
+  };
+
   return (
     <dialog
       ref={ref}
@@ -168,10 +178,10 @@ export function ExportChecksDialog({
       <div className="flex items-center justify-between gap-3 border-b border-border pb-3">
         <div>
           <h2 id="export-checks-title" className="text-base sm:text-lg font-bold text-foreground flex items-center gap-2">
-            <span>🛡️ Export Compliance Checks</span>
+            <span>{labels.title}</span>
             {preset && <span className="text-xs px-2 py-0.5 rounded-full bg-primary/10 text-primary font-mono">{preset.shortCode}</span>}
           </h2>
-          <p className="text-[11px] text-muted-foreground mt-0.5">Pre-download verification against the selected preset</p>
+          <p className="text-[11px] text-muted-foreground mt-0.5">{labels.subtitle}</p>
         </div>
         <button
           type="button"
@@ -317,7 +327,7 @@ export function ExportChecksDialog({
           onClick={onClose}
           className="w-full sm:w-auto border border-border hover:bg-muted text-foreground rounded-xl px-4 py-2.5 text-xs font-semibold cursor-pointer transition text-center flex items-center justify-center min-h-[44px]"
         >
-          Back to Edit Image
+          {labels.back}
         </button>
         {!!issues.length && preset && (
           <button
@@ -325,7 +335,7 @@ export function ExportChecksDialog({
             onClick={onRestore}
             className="w-full sm:w-auto border border-primary/40 bg-primary/10 text-primary hover:bg-primary/20 rounded-xl px-4 py-2.5 text-xs font-bold cursor-pointer transition text-center flex items-center justify-center min-h-[44px]"
           >
-            Restore Preset Settings
+            {labels.restore}
           </button>
         )}
         <button
@@ -335,7 +345,7 @@ export function ExportChecksDialog({
           className="w-full sm:w-auto bg-primary text-primary-foreground font-bold rounded-xl px-5 py-2.5 text-xs shadow-md shadow-primary/25 hover:opacity-95 transition disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer text-center flex items-center justify-center gap-2 min-h-[44px]"
         >
           <Download className="w-4 h-4 shrink-0" />
-          <span>Download Verified File {result ? `(${(result.sizeBytes / 1024).toFixed(1)} KB)` : ''}</span>
+          <span>{labels.download} {result ? `(${(result.sizeBytes / 1024).toFixed(1)} KB)` : ''}</span>
         </button>
       </div>
     </dialog>

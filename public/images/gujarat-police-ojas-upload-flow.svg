@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="Why 30-100 KB files fail on OJAS vs SignResize under 15 KB JPG workflow">
+  <rect width="640" height="300" rx="18" fill="#f8fafc"/>
+  <rect x="16" y="16" width="608" height="268" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="36" y="48" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#0f172a">OJAS Strict &lt; 15 KB Check: Why Generic 30–100 KB Presets Fail</text>
+  <rect x="36" y="70" width="272" height="190" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+  <text x="54" y="98" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#991b1b">✕ Generic Resizers (30–100 KB)</text>
+  <text x="54" y="128" font-family="system-ui, sans-serif" font-size="12.5" fill="#7f1d1d">• Output: 200×250 px, 30–100 KB</text>
+  <text x="54" y="152" font-family="system-ui, sans-serif" font-size="12.5" fill="#7f1d1d">• Exceeds OJAS 15 KB ceiling</text>
+  <text x="54" y="176" font-family="system-ui, sans-serif" font-size="12.5" fill="#7f1d1d">• Triggers portal upload error</text>
+  <rect x="54" y="202" width="236" height="38" rx="8" fill="#fee2e2" stroke="#ef4444"/>
+  <text x="172" y="226" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#991b1b">REJECTED (&gt; 15 KB)</text>
+  <rect x="332" y="70" width="272" height="190" rx="12" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="2"/>
+  <text x="350" y="98" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#065f46">✓ SignResize OJAS Preset</text>
+  <text x="350" y="128" font-family="system-ui, sans-serif" font-size="12.5" fill="#064e3b">• Photo: 3.6×5 cm (425×591 px)</text>
+  <text x="350" y="152" font-family="system-ui, sans-serif" font-size="12.5" fill="#064e3b">• Sign: 7.5×2.5 cm (886×295 px)</text>
+  <text x="350" y="176" font-family="system-ui, sans-serif" font-size="12.5" fill="#064e3b">• Byte target: ≤ 14,500 bytes (JPG)</text>
+  <rect x="350" y="202" width="236" height="38" rx="8" fill="#d1fae5" stroke="#10b981"/>
+  <text x="468" y="226" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#065f46">ACCEPTED (≤ 14.5 KB)</text>
+</svg>

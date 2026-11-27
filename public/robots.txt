@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://signresize.in/sitemap-index.xml

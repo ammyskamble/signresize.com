@@ -700,24 +700,24 @@ EXAM_GUIDANCE['jee-main-photo-resize'] = {
 };
 
 EXAM_GUIDANCE['gujarat-police-photo-signature-resize'] = {
-  reviewedOn: '2026-11-24',
+  reviewedOn: '2026-11-27',
   title: 'Gujarat Police Recruitment 2026 (GPRB OJAS) Photo & Signature Specifications',
-  cycle: 'GPRB Advt Nos. 202627/1, 2 and 3 · 3,000 Posts · OJAS Portal',
-  summary: 'Gujarat Police Recruitment 2026 (GPRB, Advertisement Nos. 202627/1, 2 and 3) — 3,000 posts (2,841 Lokrakshak Constable + 159 Technical Cadre). Applications run on OJAS (ojas.gujarat.gov.in) from 26 November 2026 (2:00 PM) to 16 December 2026 (11:59 PM). OJAS accepts only two image files, and both have the same strict limit: Photograph — JPG, under 15 KB, 5.0 × 3.6 cm, white background. Signature — JPG, under 15 KB, 7.5 × 2.5 cm, dark blue or black ink on white paper. Make both files below, check the green ticks, then upload them on OJAS.',
+  cycle: 'GPRB Advt Nos. 202627/1–4 · 13,152 Posts (Lokrakshak, PSI & Technical) · OJAS Portal',
+  summary: 'Gujarat Police Recruitment 2026 (GPRB, Advertisement Nos. 202627/1–4) — revised 13,152 posts: 12,752 Lokrakshak Constable (incl. SRPF 3,107 & Jail Sepoy 280), 241 PSI (Advt 202627/4), and 159 Technical Cadre. Applications run on OJAS (ojas.gujarat.gov.in) from 26 November 2026 to 16 December 2026. OJAS accepts only two image files, and both share the same strict ceiling: Photograph — JPG, under 15 KB, 3.6 × 5.0 cm, white background. Signature — JPG, under 15 KB, 7.5 × 2.5 cm, dark blue or black ink on white paper.',
   rows: [
-    { label: 'Photograph upload', value: '5.0 × 3.6 cm (425 × 591 px at 300 DPI)', evidence: 'Recent colour photo on white background, face clearly visible, both ears uncovered.' },
-    { label: 'Photo file size', value: 'JPG format · strictly under 15 KB (target ≤ 14.5 KB / 14,500 bytes)', evidence: 'OJAS portal rejects any file exceeding 15 KB. Tool steps down quality only until file fits.' },
+    { label: 'Photograph upload', value: '3.6 × 5.0 cm (425 × 591 px at 300 DPI)', evidence: 'Recent colour photo on white background, face clearly visible, both ears uncovered (police.gujarat.gov.in / OJAS).' },
+    { label: 'Photo file size', value: 'JPG format · strictly under 15 KB (target ≤ 14.5 KB / 14,500 bytes)', evidence: 'OJAS portal rejects any file ≥ 15 KB (including generic 30–100 KB presets).' },
     { label: 'Signature upload', value: '7.5 × 2.5 cm (886 × 295 px at 300 DPI)', evidence: 'Dark blue or black ink on plain white paper. Red and green ink signatures are prohibited.' },
-    { label: 'Signature file size', value: 'JPG format · strictly under 15 KB (target ≤ 14.5 KB)', evidence: 'Portal rejects files exceeding 15 KB. Both uploads share the exact same 15 KB ceiling.' },
+    { label: 'Signature file size', value: 'JPG format · strictly under 15 KB (target ≤ 14.5 KB)', evidence: 'Portal rejects files exceeding 15 KB. Same rule applies for Constable (LRD), PSI, and Jail Sepoy.' },
     { label: 'Supported formats', value: 'JPG / JPEG only (no PNG/WebP/HEIC)', evidence: 'OJAS only accepts JPG format. Our tool automatically converts iPhone HEIC and PNG to compliant JPG.' },
-    { label: 'Application window', value: '26 November 2026 (2:00 PM) – 16 December 2026 (11:59 PM)', evidence: 'Official online application dates on ojas.gujarat.gov.in for GPRB Advertisements 202627/1–3.' },
+    { label: 'Application window', value: '26 November 2026 – 16 December 2026 (11:59 PM)', evidence: 'Official online application dates on ojas.gujarat.gov.in for GPRB Advertisements 202627/1–4 (13,152 posts).' },
   ],
-  caution: 'OJAS accepts only JPG files strictly under 15 KB. Our compressor targets ≤14,500 bytes to guarantee 100% acceptance whether OJAS measures 15,000 or 15,360 bytes. Category, date of birth, and qualification cannot be changed later.',
+  caution: 'Why 30–100 KB files fail on OJAS: OJAS enforces a strict under-15 KB check on both photo and signature. Files made with generic 200×250 px (30–100 KB) tools are rejected immediately. Our compressor targets ≤14,500 bytes at 300 DPI for 100% acceptance.',
   links: [
     { href: '/gpsc-signature-resize/', label: 'GPSC Gujarat Administrative signature resizer' },
     { href: '/photo-resizer/', label: 'Standard passport photo resizer' },
   ],
-  changes: 'Authoritative launch for GPRB 2026 Advt 202627/1–3 with dual-preset 15 KB (≤14.5 KB safety ceiling) calibration.',
+  changes: 'Checked 27 Nov 2026: updated to revised 13,152-post drive (12,752 Lokrakshak incl. SRPF & Jail Sepoy + 241 PSI Advt 202627/4 + 159 Technical) and added <15 KB OJAS rejection warning.',
 };
 
 EXAM_GUIDANCE['rssb-je-photo-signature-resize'] = {

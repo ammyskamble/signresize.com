@@ -11,6 +11,7 @@ interface Props {
 const { country = 'IN' } = Astro.props;
 
 const presetSlugMap = new Map(EXAM_PAGES_DATA.map((p) => [p.presetId, p.slug]));
+const presetVerifiedMap = new Map(EXAM_PAGES_DATA.map((p) => [p.presetId, p.verifiedOn]));
 
 const bdCustomUrls: Record<string, string> = {
   'teletalk-bd': '/teletalk-photo-signature-resize/',
@@ -41,7 +42,7 @@ const countryPresetsMap = {
   ALL: EXAM_PRESETS,
 };
 
-const duplicateAliasIds = new Set(['teletalk-photo-bd', 'bpsc-photo-bd', 'dpe-primary-teacher-photo-bd', 'ntrca-teacher-photo-bd']);
+const duplicateAliasIds = new Set(['teletalk-photo-bd', 'bpsc-photo-bd', 'dpe-primary-teacher-photo-bd', 'ntrca-teacher-photo-bd', 'mahapolice']);
 const ntpcPreset = EXAM_PRESETS.find((preset) => preset.id === 'rrb-ntpc');
 const displayPresets = (countryPresetsMap[country] || countryPresetsMap['IN'])
   .filter((preset) => preset.id !== 'rrb-ntpc' && !duplicateAliasIds.has(preset.id))
@@ -149,7 +150,12 @@ const subtitleText = countrySubtitles[country] || countrySubtitles['IN'];
                     ) : (
                       <span class="font-bold text-foreground">{preset.name}</span>
                     )}
-                    <div class="text-[10px] text-muted-foreground">{preset.authority}</div>
+                    <div class="text-[10px] text-muted-foreground flex items-center gap-1.5 flex-wrap">
+                      <span>{preset.authority}</span>
+                      <span class="px-1.5 py-0.2 rounded bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 font-semibold">
+                        ✓ Verified {presetVerifiedMap.get(preset.id) || 'Nov 2026'}
+                      </span>
+                    </div>
                   </td>
                   <td class="py-3 px-3.5 font-mono text-foreground font-bold">{preset.widthPx} × {preset.heightPx} px{preset.id === 'rrb-ntpc' && <span class="block text-xs font-normal">Tool canvas</span>}</td>
                   <td class="py-3 px-3.5 font-mono text-muted-foreground">
@@ -299,8 +305,11 @@ const subtitleText = countrySubtitles[country] || countrySubtitles['IN'];
                     )}
                   </div>
                 )}
-                <div class="text-[11px] text-muted-foreground flex items-center gap-1.5 pt-0.5">
+                <div class="text-[11px] text-muted-foreground flex items-center gap-1.5 flex-wrap pt-0.5">
                   <span>{preset.authority}</span>
+                  <span class="text-[10px] px-1.5 py-0.2 rounded bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 font-semibold">
+                    ✓ {presetVerifiedMap.get(preset.id) || 'Nov 2026'}
+                  </span>
                 </div>
               </td>
               <td class="py-3 px-4 font-mono font-medium text-foreground">

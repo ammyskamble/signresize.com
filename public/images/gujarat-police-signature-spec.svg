@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-label="Gujarat Police OJAS Signature Specification: 7.5 x 2.5 cm, 886 x 295 px at 300 DPI, strictly under 15 KB JPG">
+  <rect width="640" height="320" rx="18" fill="#f8fafc"/>
+  <rect x="16" y="16" width="608" height="288" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="16" y="16" width="608" height="46" rx="14" fill="#0f172a"/>
+  <text x="36" y="45" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#ffffff">GPRB / OJAS Signature Specification (7.5 × 2.5 cm, &lt; 15 KB JPG)</text>
+  <rect x="44" y="84" width="552" height="106" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <path d="M120 148c24-38 42-42 54-12 8 20 20 18 32-4 10-18 22-14 30 6 12 24 34 8 68-8 32-14 68-4 114-2" fill="none" stroke="#1e293b" stroke-width="4" stroke-linecap="round"/>
+  <text x="320" y="176" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#1e40af">7.5 × 2.5 cm (3:1 Ratio · 886 × 295 px @ 300 DPI)</text>
+  <rect x="44" y="206" width="268" height="76" rx="10" fill="#ecfdf5" stroke="#a7f3d0"/>
+  <text x="60" y="232" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#065f46">✓ Accepted on OJAS</text>
+  <text x="60" y="253" font-family="system-ui, sans-serif" font-size="12" fill="#047857">• Dark blue or black ink</text>
+  <text x="60" y="271" font-family="system-ui, sans-serif" font-size="12" fill="#047857">• Plain white paper · ≤ 14.5 KB JPG</text>
+  <rect x="328" y="206" width="268" height="76" rx="10" fill="#fef2f2" stroke="#fecaca"/>
+  <text x="344" y="232" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#991b1b">✕ Rejected on OJAS</text>
+  <text x="344" y="253" font-family="system-ui, sans-serif" font-size="12" fill="#b91c1c">• Red or green ink · Lined paper</text>
+  <text x="344" y="271" font-family="system-ui, sans-serif" font-size="12" fill="#b91c1c">• Files ≥ 15 KB (e.g. 30–100 KB)</text>
+</svg>

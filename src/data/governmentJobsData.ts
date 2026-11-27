@@ -591,7 +591,7 @@ export const PAN_INDIA_GOV_JOBS: GovernmentJob[] = [
     badge: 'UP Revenue Dept',
     officialUrl: 'https://upsssc.gov.in',
     applicationFee: '₹25 (Shortlisting Fee) / Mains Fee as applicable',
-    notificationSummary: 'Revenue revenue inspector and village revenue clerk (Lekhpal) postings in rural and urban tehsils of UP.',
+    notificationSummary: 'Revenue Inspector and village revenue clerk (Lekhpal) postings in rural and urban tehsils of UP.',
     keyPosts: ['Rajasva Lekhpal', 'Junior Assistant', 'Village Development Officer (VDO)'],
     selectionSteps: ['Preliminary Eligibility Test (PET)', 'Main Subject Examination', 'Document Verification'],
     photoSpecs: {
@@ -601,7 +601,7 @@ export const PAN_INDIA_GOV_JOBS: GovernmentJob[] = [
       note: 'Passport photo with plain white or light grey background.'
     },
     signatureSpecs: {
-      dimensions: '3.5 cm × 1.5 cm (140 × 60 px)',
+      dimensions: '3.5 cm × 1.75 cm (350 × 175 px)',
       fileSize: '30 KB – 50 KB',
       format: 'JPG',
       note: 'English running signature with full name written in Hindi directly below it.'

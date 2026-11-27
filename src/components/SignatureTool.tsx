@@ -2727,8 +2727,12 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
       return;
     }
     const ext = targetFormat === 'image/jpeg' ? 'jpg' : targetFormat === 'image/png' ? 'png' : 'webp';
-    const cleanExamTag = selectedPreset ? `${selectedPreset.shortCode.toLowerCase()}_` : '';
-    let filename = `${cleanExamTag}${modeConfig.filePrefix}${processedResult.width}x${processedResult.height}_${Math.round(processedResult.sizeKb)}kb.${ext}`;
+    let filename =
+      targetType === 'photo'
+        ? `photo.${ext}`
+        : targetType === 'signature'
+        ? `signature.${ext}`
+        : `${modeConfig.filePrefix}${processedResult.width}x${processedResult.height}_${Math.round(processedResult.sizeKb)}kb.${ext}`;
 
     // Join Indian Coast Guard (CGEPT) portal strict file naming enforcement
     if (selectedPreset?.id === 'indian-coast-guard-photo') {
@@ -4185,7 +4189,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                 className="flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-semibold text-muted-foreground hover:text-foreground transition cursor-pointer"
               >
                 <PenTool className="w-3.5 h-3.5 text-primary shrink-0" />
-                <span>Single Studio</span>
+                <span>{lang === 'hi' ? 'सिंगल स्टूडियो' : lang === 'mr' ? 'सिंगल स्टुडिओ' : 'Single Studio'}</span>
               </button>
               <button
                 type="button"
@@ -4194,7 +4198,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                 className="flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-bold bg-primary text-primary-foreground shadow-xs cursor-pointer"
               >
                 <Layers className="w-3.5 h-3.5 shrink-0" />
-                <span>Batch Editor</span>
+                <span>{lang === 'hi' ? 'बैच एडिटर' : lang === 'mr' ? 'बॅच एडिटर' : 'Batch Editor'}</span>
                 <span className="px-1.5 py-0.2 rounded-full text-[10px] font-mono font-bold bg-primary-foreground/20 text-primary-foreground">
                   {batchItems.length > 0 ? `${batchItems.length}/10` : 'Up to 10'}
                 </span>
@@ -5030,16 +5034,16 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                         }`}
                       >
                         <PenTool className="w-3.5 h-3.5 text-primary shrink-0" />
-                        <span>Single Studio</span>
+                        <span>{lang === 'hi' ? 'सिंगल स्टूडियो' : lang === 'mr' ? 'सिंगल स्टुडिओ' : 'Single Studio'}</span>
                       </button>
                       <button
                         type="button"
                         onClick={() => setToolMode('batch')}
                         aria-pressed={false}
-                        className="flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-semibold whitespace-nowrap transition cursor-pointer text-muted-foreground hover:text-foreground"
+                        className={`flex items-center gap-1.5 px-2.5 py-1 rounded-md text-xs font-semibold whitespace-nowrap transition cursor-pointer text-muted-foreground hover:text-foreground`}
                       >
                         <Layers className="w-3.5 h-3.5 shrink-0" />
-                        <span>Batch Editor</span>
+                        <span>{lang === 'hi' ? 'बैच एडिटर' : lang === 'mr' ? 'बॅच एडिटर' : 'Batch Editor'}</span>
                         <span className="px-1.5 py-0.2 rounded-full text-[10px] font-mono font-bold bg-muted text-muted-foreground">
                           {batchItems.length > 0 ? `${batchItems.length}/10` : 'Up to 10'}
                         </span>
@@ -6410,7 +6414,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                 <div className="flex items-center justify-between border-b border-border/60 pb-2">
                   <span className="font-bold text-foreground flex items-center gap-1.5">
                     <Scaling className="w-4 h-4 text-primary" />
-                    <span>Custom Dimensions &amp; Bounds</span>
+                    <span>{lang === 'hi' ? 'कस्टम आकार और सीमाएँ' : lang === 'mr' ? 'कस्टम आकार आणि मर्यादा' : 'Custom Dimensions & Bounds'}</span>
                   </span>
                   <div className="flex rounded-lg border border-border p-0.5 bg-muted/40">
                     {(['px', 'cm', 'mm', 'in'] as UnitType[]).map((u) => (
@@ -6925,6 +6929,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
         rule={exportRule}
         busy={isProcessing}
         mode={targetType}
+        lang={lang}
         slateConfirmed={slateConfirmed}
         onConfirmSlate={setSlateConfirmed}
         upssscConfirmed={upssscConfirmed}

@@ -186,8 +186,8 @@ export default function ChatBot({ initialOpen = false }: { initialOpen?: boolean
 
     // Default Fallback
     return {
-      text: `Thanks for asking! For "${userQuery}", SignResize offers instant 100% in-browser presets matching all official 2026 recruitment notification gazettes.\n\nYou can select your exact exam from the tool header or browse our 65+ dedicated portal presets.`,
-      action: { label: '🧮 Open All 65+ Presets', url: '/government-jobs/' }
+      text: `Thanks for asking! For "${userQuery}", SignResize offers instant 100% in-browser presets matching all official 2026 recruitment notification gazettes.\n\nYou can select your exact exam from the tool header or browse our 230+ dedicated portal presets.`,
+      action: { label: '🧮 Open All 230+ Presets', url: '/government-jobs/' }
     };
   };
 

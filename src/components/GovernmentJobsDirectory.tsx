@@ -1,5 +1,10 @@
-import React, { useState, useMemo } from 'react';
+import React, { useState, useMemo, useEffect } from 'react';
 import { PAN_INDIA_GOV_JOBS, ALL_INDIAN_STATES_PORTALS, type GovernmentJob, type StateRecruitmentPortal } from '../data/governmentJobsData';
+
+function isJobExpired(lastDate: string, todayIst: string): boolean {
+  if (!todayIst || !/^\d{4}-\d{2}-\d{2}$/.test(lastDate)) return false;
+  return lastDate < todayIst;
+}
 
 export default function GovernmentJobsDirectory() {
   const [activeTab, setActiveTab] = useState<'jobs' | 'portals' | 'qualifications'>('jobs');
@@ -8,6 +13,11 @@ export default function GovernmentJobsDirectory() {
   const [selectedRegion, setSelectedRegion] = useState<string>('ALL');
   const [selectedQualification, setSelectedQualification] = useState<string>('ALL');
   const [selectedJob, setSelectedJob] = useState<GovernmentJob | null>(null);
+  const [todayIst, setTodayIst] = useState('');
+
+  useEffect(() => {
+    setTodayIst(new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata' }).format(new Date()));
+  }, []);
 
   // Filtered jobs
   const filteredJobs = useMemo(() => {
@@ -43,6 +53,19 @@ export default function GovernmentJobsDirectory() {
       return true;
     });
   }, [searchQuery, selectedCategory, selectedRegion, selectedQualification]);
+
+  const { activeJobs, archivedJobs } = useMemo(() => {
+    const active: GovernmentJob[] = [];
+    const archived: GovernmentJob[] = [];
+    for (const job of filteredJobs) {
+      if (isJobExpired(job.lastDate, todayIst)) {
+        archived.push(job);
+      } else {
+        active.push(job);
+      }
+    }
+    return { activeJobs: active, archivedJobs: archived };
+  }, [filteredJobs, todayIst]);
 
   // Portals filtered by region or state query
   const [portalSearch, setPortalSearch] = useState('');
@@ -285,7 +308,10 @@ export default function GovernmentJobsDirectory() {
           {/* Results Summary Count */}
           <div className="flex items-center justify-between text-xs text-muted-foreground px-1">
             <div>
-              Showing <span className="font-bold text-foreground">{filteredJobs.length}</span> active job notifications
+              Showing <span className="font-bold text-foreground">{activeJobs.length}</span> active job notifications
+              {archivedJobs.length > 0 && (
+                <span className="ml-1.5 text-muted-foreground">({archivedJobs.length} closed/archived below)</span>
+              )}
             </div>
             <div className="flex items-center gap-1">
               <span className="w-2 h-2 rounded-full bg-emerald-500"></span>
@@ -294,7 +320,7 @@ export default function GovernmentJobsDirectory() {
           </div>
 
           {/* Grid of Job Cards */}
-          {filteredJobs.length === 0 ? (
+          {activeJobs.length === 0 && archivedJobs.length === 0 ? (
             <div className="text-center py-16 bg-card border border-border/80 rounded-2xl p-8 space-y-3">
               <div className="text-3xl">🔍</div>
               <div className="font-bold text-foreground text-base">No notifications matched your filters</div>
@@ -315,8 +341,10 @@ export default function GovernmentJobsDirectory() {
               </button>
             </div>
           ) : (
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
-              {filteredJobs.map((job) => (
+            <div className="space-y-6">
+              {activeJobs.length > 0 ? (
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+                  {activeJobs.map((job) => (
                 <div
                   key={job.id}
                   className="bg-card border border-border/80 rounded-2xl p-4 sm:p-5 shadow-xs hover:shadow-md hover:border-primary/40 transition-all flex flex-col justify-between group"
@@ -420,6 +448,63 @@ export default function GovernmentJobsDirectory() {
                   </div>
                 </div>
               ))}
+                </div>
+              ) : (
+                <div className="text-center py-8 bg-card border border-border/80 rounded-2xl p-6 text-xs text-muted-foreground">
+                  All matching notifications have passed their application deadline. See the archived drives below.
+                </div>
+              )}
+
+              {archivedJobs.length > 0 && (
+                <details className="rounded-2xl border border-border/80 bg-muted/20 p-4 sm:p-5">
+                  <summary className="cursor-pointer font-bold text-xs sm:text-sm text-foreground flex items-center justify-between select-none">
+                    <span>📁 Archived / Closed Notifications ({archivedJobs.length})</span>
+                    <span className="text-[11px] font-normal text-muted-foreground">Click to expand past deadlines</span>
+                  </summary>
+                  <div className="mt-4 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 opacity-85">
+                    {archivedJobs.map((job) => (
+                      <div
+                        key={job.id}
+                        className="bg-card border border-border/80 rounded-2xl p-4 sm:p-5 shadow-xs flex flex-col justify-between"
+                      >
+                        <div className="space-y-2.5">
+                          <div className="flex items-center justify-between gap-2 flex-wrap">
+                            <span className="px-2 py-0.5 rounded-md text-[10px] font-bold bg-muted text-muted-foreground border border-border">
+                              {job.category} · {job.state}
+                            </span>
+                            <span className="px-2 py-0.5 rounded-full text-[9px] font-bold bg-rose-500/10 text-rose-600 dark:text-rose-400 border border-rose-500/30">
+                              Closed ({job.lastDate})
+                            </span>
+                          </div>
+                          <div>
+                            <h3 className="font-bold text-sm text-foreground line-clamp-2">{job.title}</h3>
+                            <div className="text-[11px] text-muted-foreground mt-0.5">{job.organization}</div>
+                          </div>
+                          <div className="pt-2 border-t border-border/60 flex items-center justify-between text-[10px] text-muted-foreground">
+                            <span>Sign: <strong className="text-foreground font-mono">{job.signatureSpecs.fileSize}</strong></span>
+                            <span>Photo: <strong className="text-foreground font-mono">{job.photoSpecs.fileSize}</strong></span>
+                          </div>
+                        </div>
+                        <div className="pt-3 mt-3 border-t border-border/80 flex items-center gap-1.5">
+                          <button
+                            type="button"
+                            onClick={() => setSelectedJob(job)}
+                            className="px-2.5 py-1.5 rounded-xl text-xs font-semibold bg-muted hover:bg-muted/80 text-foreground border border-border transition cursor-pointer"
+                          >
+                            Details
+                          </button>
+                          <a
+                            href={`/${job.toolPresetSlug}/`}
+                            className="flex-1 px-2.5 py-1.5 rounded-xl text-xs font-semibold bg-primary/10 hover:bg-primary/20 text-primary border border-primary/20 transition text-center"
+                          >
+                            Open Tool →
+                          </a>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </details>
+              )}
             </div>
           )}
         </div>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Gujarat Police OJAS Photo Specification: 3.6 x 5.0 cm, 425 x 591 px at 300 DPI, strictly under 15 KB JPG">
+  <rect width="640" height="360" rx="18" fill="#f8fafc"/>
+  <rect x="16" y="16" width="608" height="328" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="16" y="16" width="608" height="48" rx="14" fill="#0f172a"/>
+  <text x="36" y="46" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#ffffff">GPRB / OJAS Photograph Specification (LRD, PSI &amp; Jail Sepoy)</text>
+  <rect x="46" y="92" width="160" height="222" rx="10" fill="#f1f5f9" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <circle cx="126" cy="166" r="34" fill="#cbd5e1"/>
+  <path d="M74 268c6-34 26-50 52-50s46 16 52 50" fill="#cbd5e1"/>
+  <text x="126" y="298" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#1e40af">3.6 × 5.0 cm</text>
+  <text x="236" y="114" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Mandatory OJAS Upload Rules</text>
+  <rect x="236" y="130" width="356" height="34" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="250" y="152" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#1e3a8a">1. Dimensions: 3.6 × 5.0 cm (425 × 591 px @ 300 DPI)</text>
+  <rect x="236" y="174" width="356" height="34" rx="8" fill="#ecfdf5" stroke="#a7f3d0"/>
+  <text x="250" y="196" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#065f46">2. File Size: Strictly under 15 KB (Target ≤ 14.5 KB)</text>
+  <rect x="236" y="218" width="356" height="34" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="250" y="240" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#334155">3. Format &amp; BG: JPG only · Plain white background</text>
+  <rect x="236" y="262" width="356" height="34" rx="8" fill="#fef2f2" stroke="#fecaca"/>
+  <text x="250" y="284" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#991b1b">4. Avoid: Caps, dark glasses, or files ≥ 15.0 KB</text>
+</svg>

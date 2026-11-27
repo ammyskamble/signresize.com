@@ -746,6 +746,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
   {
     slug: 'maharashtra-police-signature-resize',
     presetId: 'maharashtra-police',
+    relatedTools: ['maharashtra-police-photo-resize', 'mpsc-signature-resize', 'photo-resizer', 'resize-signature-to-10kb-20kb'],
     pageTitle: 'Maharashtra Police Bharti Signature & Photo Resize 5 to 20 KB - SignResize',
     metaDescription: 'Resize signature (256x64 px) and photo (160x212 px) for Maharashtra Police Bharti 2025/2026. File size 5 to 20 KB JPG for policerecruitment.mahait.org.',
     keywords: 'maharashtra police bharti 2026, maharashtra police bharti 2025, maharashtra police Bharti, maharashtra police bharti online form, maharashtra police bharti hall ticket, maharashtra police bharti ground marks, maharashtra police bharti 1600 meter running time, maharashtra police bharti syllabus, maharashtra police bharti age limit, maharashtra police bharti question paper, maharashtra police bharti 2025 online form date, maharashtra police bharti hall ticket 2026, maharashtra police bharti 2026 date, maharashtra police bharti 2025 pdf download',
@@ -3068,7 +3069,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
         a: 'Yes. SBI Clerk Preliminary Exam has a negative marking of 0.25 marks for each wrong answer. There are NO sectional cutoffs; selection is based on overall aggregate merit.'
       }
     ],
-    relatedTools: ['sbi-clerk-photo-resize', 'ibps-thumb-impression-resize', 'ibps-handwritten-declaration-resize', 'sbi-signature-resize']
+    relatedTools: ['sbi-clerk-photo-resize', 'sbi-clerk-thumb-impression-resize', 'sbi-clerk-handwritten-declaration-resize', 'sbi-signature-resize']
   },
   // 4b. SBI Clerk Photo
   {
@@ -3121,7 +3122,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
         a: 'Common reasons include file size outside 20–50 KB bounds, saving in PNG/WEBP format instead of JPG, dark or patterned backgrounds, and uneven shadows across the face.'
       }
     ],
-    relatedTools: ['sbi-clerk-signature-resize', 'ibps-thumb-impression-resize', 'ibps-handwritten-declaration-resize', 'photo-resizer']
+    relatedTools: ['sbi-clerk-signature-resize', 'sbi-clerk-thumb-impression-resize', 'sbi-clerk-handwritten-declaration-resize', 'photo-resizer']
   },
   // 5. Rajasthan Police Signature
   {
@@ -3846,13 +3847,13 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
   {
     slug: 'gujarat-police-photo-signature-resize',
     presetId: 'gujarat-police-photo',
-    pageTitle: 'Gujarat Police Photo & Signature Resize — OJAS 15 KB JPG | SignResize',
-    metaDescription: 'Resize your photo and signature for the Gujarat Police (GPRB) OJAS form — photo and signature each under 15 KB JPG, exact OJAS size. Free, private, in your browser.',
-    keywords: 'gujarat police photo resize, gujarat police signature resize, ojas photo signature size 15 kb, gprb photo signature resize, ojas 15 kb jpg resizer, gujarat police recruitment 2026 ojas upload',
-    h1: 'Gujarat Police Photo & Signature Resizer (OJAS)',
-    subheading: 'Official Gujarat Police Recruitment Board (GPRB) & OJAS upload standards: Photo (5.0×3.6 cm, 425×591 px) & Signature (7.5×2.5 cm, 886×295 px) each strictly under 15 KB (≤14.5 KB target).',
+    pageTitle: 'Gujarat Police Constable Photo & Signature Resize — OJAS 15 KB JPG (2026)',
+    metaDescription: 'Resize your photo and signature for Gujarat Police Constable (LRD), PSI & Jail Sepoy 2026 OJAS form (13,152 posts). Photo 3.6×5 cm & Signature 7.5×2.5 cm under 15 KB JPG.',
+    keywords: 'gujarat police photo resize, gujarat police constable photo signature resize, gujarat police psi photo signature size, ojas photo signature size 15 kb, gprb 202627/4 psi, gujarat police recruitment 2026 ojas upload',
+    h1: 'Gujarat Police Photo & Signature Resizer (LRD & PSI 2026)',
+    subheading: 'Official Gujarat Police Recruitment Board (GPRB) & OJAS upload standards for 13,152 posts (Lokrakshak, PSI & Jail Sepoy): Photo (3.6×5.0 cm, 425×591 px) & Signature (7.5×2.5 cm, 886×295 px) each strictly under 15 KB (≤14.5 KB target).',
     authority: 'Gujarat Police Recruitment Board (GPRB / OJAS)',
-    targetExams: 'Gujarat Police Lokrakshak Constable (Unarmed, Armed, SRPF), Technical Cadre (Driver Mechanic, Motor Transport Supervisor)',
+    targetExams: 'Gujarat Police Lokrakshak Constable (12,752 posts incl. Unarmed, Armed, SRPF 3,107, Jail Sepoy 280), PSI (241 posts, Advt 202627/4), Technical Cadre (159 posts)',
     widthPx: 425,
     heightPx: 591,
     widthCm: 3.6,
@@ -3864,42 +3865,59 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     pixelNote: 'Canvas @ 300 DPI',
     ink: 'Dark Blue or Black Ink on Plain White Paper',
     aspectRatioLabel: 'Photo 3.6×5.0 cm (425×591 px) / Sign 7.5×2.5 cm (886×295 px)',
-    strictNotice: 'OJAS accepts only JPG files strictly under 15 KB. Red or green ink signatures and photos over 15 KB fail portal submission. Our compressor targets ≤14,500 bytes for 100% acceptance.',
-    verifiedOn: '2026-11-24',
+    strictNotice: 'OJAS accepts only JPG files strictly under 15 KB. Many generic resizers output 200×250 px at 30–100 KB, which OJAS rejects immediately. Our compressor targets ≤14,500 bytes at 300 DPI for 100% acceptance.',
+    verifiedOn: '2026-11-27',
     sources: [
-      { label: 'GPRB Advertisements 202627/1–3 & OJAS Upload Instructions', url: 'https://ojas.gujarat.gov.in' }
+      { label: 'GPRB Advertisements 202627/1–4 & police.gujarat.gov.in', url: 'https://police.gujarat.gov.in' },
+      { label: 'OJAS Gujarat Upload Instructions (ojas.gujarat.gov.in)', url: 'https://ojas.gujarat.gov.in' }
     ],
     relatedTools: ['gpsc-signature-resize', 'photo-resizer', 'document-resizer'],
     tips: [
-      'Photograph must be 5.0 × 3.6 cm, JPG format, strictly under 15 KB (target ≤ 14.5 KB / 14,500 bytes) with a pure white background.',
-      'Signature must be 7.5 × 2.5 cm, JPG format, strictly under 15 KB signed in dark blue or black ink on unruled white paper.',
-      'Do not use red or green ink, and do not sign on lined/ruled notebook paper.',
+      'Photograph must be 3.6 × 5.0 cm (425 × 591 px @ 300 DPI), JPG format, strictly under 15 KB (target ≤ 14.5 KB) with a pure white background.',
+      'Signature must be 7.5 × 2.5 cm (886 × 295 px @ 300 DPI), JPG format, strictly under 15 KB signed in dark blue or black ink on unruled white paper.',
+      'Do not use 30–100 KB presets — OJAS enforces a hard 15 KB ceiling and rejects files ≥ 15 KB.',
       'OJAS accepts JPG/JPEG only. PNG, WebP, and HEIC files are automatically converted.'
     ],
     faqs: [
       {
-        q: 'What is the photo size for Gujarat Police OJAS?',
-        a: 'JPG, under 15 KB, 5.0 × 3.6 cm, recent colour photo on a white background.'
+        q: 'What is the photo size for Gujarat Police OJAS (Constable & PSI)?',
+        a: 'JPG format, strictly under 15 KB, 3.6 × 5.0 cm (425 × 591 px at 300 DPI), recent colour photo on a white background. The same OJAS spec applies to Lokrakshak Constable (LRD), PSI, Jail Sepoy, and SRPF.'
       },
       {
         q: 'What is the signature size for Gujarat Police OJAS?',
-        a: 'JPG, under 15 KB, 7.5 × 2.5 cm, signed in dark blue or black ink on plain white paper.'
+        a: 'JPG format, strictly under 15 KB, 7.5 × 2.5 cm (886 × 295 px at 300 DPI), signed in dark blue or black ink on plain white paper.'
       },
       {
-        q: 'My photo is 200 KB / 2 MB. Will OJAS accept it?',
-        a: 'No — OJAS rejects anything over 15 KB. Resize it above; the tool lands the file just under the limit and shows the exact byte size before you download.'
+        q: 'Why do 30–100 KB photo/signature files fail on OJAS?',
+        a: 'OJAS enforces a strict under-15 KB ceiling on both uploads. Generic resizers that output 200×250 px at 30–100 KB exceed this limit and trigger upload errors. SignResize targets ≤14.5 KB (14,500 bytes) so every file passes.'
+      },
+      {
+        q: 'How do I fix an OJAS photo or signature upload error?',
+        a: 'Check three things: (1) file size is strictly under 15 KB (ideally 10–14.5 KB), (2) file format is .jpg/.jpeg (not PNG/HEIC), and (3) aspect ratio matches 3.6×5.0 cm for photo or 7.5×2.5 cm for signature.'
+      },
+      {
+        q: 'What is the photo and signature size for Gujarat Police PSI (Advt 202627/4)?',
+        a: 'PSI (Police Sub-Inspector, 241 posts under Advt 202627/4) uses the exact same OJAS upload module and specification: 3.6 × 5.0 cm photo (< 15 KB JPG) and 7.5 × 2.5 cm signature (< 15 KB JPG).'
+      },
+      {
+        q: 'Does Jail Sepoy (280 posts) and SRPF use the same OJAS upload size?',
+        a: 'Yes. All cadres in the revised 13,152-post GPRB 2026 drive—Lokrakshak (12,752 incl. SRPF 3,107 and Jail Sepoy 280), PSI (241), and Technical (159)—share the same < 15 KB OJAS photo and signature rules.'
+      },
+      {
+        q: 'Which posts are in the revised GPRB 2026 recruitment?',
+        a: 'The revised GPRB 2026 drive covers 13,152 posts across Advt Nos. 202627/1–4: 12,752 Lokrakshak Constables (including 3,107 SRPF and 280 Jail Sepoy), 241 PSI (Advt 202627/4), and 159 Technical Cadre posts. Applications run 26 November – 16 December 2026 on OJAS.'
       },
       {
         q: 'Can I apply for Gujarat Police from my phone?',
         a: 'Yes — the OJAS form and this resizer both work in a phone browser. Make the two files here first, then open the OJAS form.'
       },
       {
-        q: 'Which posts are in this recruitment?',
-        a: '3,000 Class-3 posts under GPRB Advertisement Nos. 202627/1, 2 and 3 — 2,841 Lokrakshak Constables (Unarmed, Armed, SRPF) and 159 Technical Cadre posts (Driver Mechanic, Motor Transport Supervisor). Applications: 26 November – 16 December 2026 on OJAS.'
-      },
-      {
         q: 'Is the signature allowed in any ink colour?',
         a: 'Use dark blue or black ink. Red and green ink signatures are not accepted in the OJAS instructions.'
+      },
+      {
+        q: 'What should I do if OJAS still rejects my resized file?',
+        a: 'Re-download with our 1–14.5 KB preset (which caps at ≤14,500 bytes), ensure the filename has no special characters or spaces, and upload from Chrome on mobile or desktop.'
       }
     ]
   },
@@ -5162,6 +5180,199 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     ],
     faqs: [
       { q: 'What is the photo size for Nepal driving license online application?', a: 'Live provincial eDLVRS portals cap image uploads at 1 MB in JPG or PNG format (2 MB for general PDF/image documents) and link applicant identity via National ID (NID), while live biometric photos and signatures are captured in person at the Transport Office.' }
+    ]
+  },
+  {
+    slug: 'maharashtra-police-photo-resize',
+    presetId: 'maharashtra-police-photo',
+    pageTitle: 'Maharashtra Police Bharti Photo Resize 5 to 20 KB (160x212 px) - SignResize',
+    metaDescription: 'Resize passport photo for Maharashtra Police Bharti 2026 online. Exact 160x212 px, strictly 5 KB to 20 KB JPG for policerecruitment.mahait.org Constable, Driver & SRPF forms.',
+    keywords: 'maharashtra police photo resize, maharashtra police bharti photo size, mahapolice photo 160x212, maharashtra police photo 5 to 20 kb, mahait police photo resizer',
+    h1: 'Maharashtra Police Bharti Photo Resize & Compressor (5 KB – 20 KB)',
+    subheading: 'Official 160×212 px passport photograph format with strict 5 KB to 20 KB compression for policerecruitment.mahait.org Police Constable, Driver & SRPF applications.',
+    authority: 'Maharashtra State Police Recruitment Board',
+    targetExams: 'Maharashtra Police Constable (Sipahi), Police Constable Driver, SRPF Armed Police Constable, Bandsman, Jail Constable',
+    widthPx: 160,
+    heightPx: 212,
+    widthCm: 3.5,
+    heightCm: 4.5,
+    minKb: 5,
+    maxKb: 20,
+    recommendedKb: 15,
+    dpi: 200,
+    ink: 'Plain White / Light Background',
+    aspectRatioLabel: '160×212 px (5–20 KB)',
+    verifiedOn: '2026-11-27',
+    sources: [{ label: 'Maharashtra Police Recruitment Portal (MahaIT)', url: 'https://policerecruitment2025.mahait.org/' }],
+    strictNotice: 'MahaIT portal strictly rejects photos outside 5 KB to 20 KB or with dark/patterned backgrounds, sunglasses, or caps. Use a recent color passport photo with 75–80% face visibility.',
+    relatedTools: ['maharashtra-police-signature-resize', 'mpsc-signature-resize', 'photo-resizer', 'admit-card-photo-print-sheet'],
+    tips: [
+      'Take a recent color passport photograph against a plain white or light-colored background.',
+      'Crop to 160×212 px keeping both ears visible and eyes looking straight at the camera.',
+      'Ensure the final JPG file is strictly between 5.0 KB and 20.0 KB before uploading to MahaIT.',
+      'Do not wear caps, hats, or dark/tinted spectacles.'
+    ],
+    faqs: [
+      {
+        q: 'What is the Maharashtra Police Bharti photo size in pixels and KB?',
+        a: 'The MahaIT portal requires a passport-size color photograph of 160 × 212 pixels in JPG/JPEG format with a file size strictly between 5 KB and 20 KB.'
+      },
+      {
+        q: 'What is the signature size for Maharashtra Police Bharti?',
+        a: 'The signature must be 256 × 64 pixels in JPG format, strictly between 5 KB and 20 KB, signed with black ink on plain white paper. Use our Maharashtra Police Signature Resizer for the matching signature file.'
+      }
+    ]
+  },
+  {
+    slug: 'ssc-gd-photo-resize',
+    presetId: 'ssc-gd-photo',
+    pageTitle: 'SSC GD Photo Resize 20 to 50 KB (240x320 px) & Live Capture Guide - SignResize',
+    metaDescription: 'Prepare SSC GD Constable 2027 photo (20–50 KB, 3.5x4.5 cm / 240x320 px) & live webcam OTR capture guide. Also resize your SSC GD signature (10–20 KB) privately.',
+    keywords: 'ssc gd photo resize, ssc gd photo size 20 to 50 kb, ssc gd constable photo resizer, ssc gd live photo capture, ssc gd photo 3.5x4.5 cm, ssc gd signature resize',
+    h1: 'SSC GD Constable Photo Resize & Live Capture Guide (20 KB – 50 KB)',
+    subheading: 'Standard 3.5×4.5 cm (240×320 px, 20–50 KB JPG) photo preparation plus ssc.gov.in OTR live webcam capture rules for SSC GD Constable 2027.',
+    authority: 'Staff Selection Commission (SSC)',
+    targetExams: 'SSC GD Constable (BSF, CISF, CRPF, SSB, ITBP, AR, SSF, NCB)',
+    widthPx: 240,
+    heightPx: 320,
+    widthCm: 3.5,
+    heightCm: 4.5,
+    minKb: 20,
+    maxKb: 50,
+    recommendedKb: 35,
+    dpi: 200,
+    ink: 'Plain White / Light Background',
+    aspectRatioLabel: '7:9 (~3.5×4.5 cm)',
+    verifiedOn: '2026-11-27',
+    sources: [{ label: 'Staff Selection Commission Official Portal (ssc.gov.in)', url: 'https://ssc.gov.in/' }],
+    strictNotice: 'Recent SSC GD cycles on ssc.gov.in capture your photograph live via webcam or the MySSC app (no spectacles, no caps, plain light wall). For uploaded photo slots or OTR/admit card prep, keep 20–50 KB JPG (3.5×4.5 cm) and ensure your signature is 10–20 KB.',
+    relatedTools: ['ssc-gd-signature-resize', 'live-webcam-photo-checker', 'ssc-photo-resize', 'ssc-signature-resize'],
+    tips: [
+      'Remove spectacles and caps completely — SSC AI scrutiny rejects any lens glare or headwear.',
+      'Stand against a plain white or light wall in even front lighting for live capture or photo upload.',
+      'Pair your photo with a 10–20 KB cursive signature using our SSC GD Signature Resizer.'
+    ],
+    faqs: [
+      {
+        q: 'Does SSC GD 2027 require live photo capture or file upload?',
+        a: 'On the new ssc.gov.in portal, SSC GD uses live webcam / MySSC app photo capture during the online form. Use our Live Webcam Photo Checker to verify lighting and framing before submitting, and prepare your 10–20 KB signature upload separately.'
+      },
+      {
+        q: 'What are the SSC GD photo dimensions and KB limits when uploading?',
+        a: 'Standard SSC passport photo specifications are 3.5 cm × 4.5 cm (240 × 320 px) in JPG format between 20 KB and 50 KB with a plain white or light background.'
+      }
+    ]
+  },
+  {
+    slug: 'sbi-po-photo-resize',
+    presetId: 'sbi-po-photo',
+    pageTitle: 'SBI PO Photo Resize: 20–50 KB (200×230 px) | SignResize',
+    metaDescription: 'Resize and crop passport photo for SBI PO 2026–27 online. Preferred 200×230 px (3.5×4.5 cm), strictly 20 to 50 KB JPG with light background. Free & private.',
+    keywords: 'sbi po photo resize, sbi po photo size 20 to 50 kb, sbi po photo 200x230, sbi probationary officer photo resizer, sbi po signature resize',
+    h1: 'SBI PO Photo Resize & Crop Tool (20 KB – 50 KB)',
+    subheading: 'Preferred 200×230 px (3.5×4.5 cm) passport photo format with strict 20–50 KB compression for State Bank of India Probationary Officer (PO) applications.',
+    authority: 'State Bank of India (SBI)',
+    targetExams: 'SBI Probationary Officer (PO) 2026–27, SBI SO, SBI Clerk',
+    widthPx: 200,
+    heightPx: 230,
+    widthCm: 3.5,
+    heightCm: 4.5,
+    minKb: 20,
+    maxKb: 50,
+    recommendedKb: 35,
+    dpi: 200,
+    ink: 'Plain White / Light Background',
+    aspectRatioLabel: '3.5:4.5 (~200×230 px)',
+    verifiedOn: '2026-11-27',
+    sources: [{ label: 'SBI Careers Portal', url: 'https://sbi.co.in/web/careers/' }],
+    strictNotice: 'SBI PO requires a recent color passport photo (200×230 px preferred, 20–50 KB JPG) against a light or pure white background. Caps, hats, and dark spectacles are strictly prohibited.',
+    relatedTools: ['sbi-po-signature-resize', 'sbi-clerk-thumb-impression-resize', 'sbi-clerk-handwritten-declaration-resize', 'sbi-clerk-photo-resize'],
+    tips: [
+      'Ensure your face covers 75–80% of the frame with both ears visible.',
+      'Use a plain white or light-colored background without shadows.',
+      'Target 30–45 KB JPG so the file passes SBI\'s 20–50 KB check cleanly.'
+    ],
+    faqs: [
+      {
+        q: 'What is the SBI PO photo size in KB and pixels?',
+        a: 'SBI PO requires a color passport photograph of 200 × 230 pixels (3.5 × 4.5 cm) in JPG/JPEG format with file size strictly between 20 KB and 50 KB.'
+      },
+      {
+        q: 'What other files are needed for SBI PO online form?',
+        a: 'Along with the 20–50 KB photo, SBI PO requires a black-ink signature (10–20 KB, 140×60 px), Left Thumb Impression (20–50 KB, 240×240 px), and Handwritten Declaration (50–100 KB, 800×400 px).'
+      }
+    ]
+  },
+  {
+    slug: 'sbi-clerk-thumb-impression-resize',
+    presetId: 'sbi-clerk-thumb-impression',
+    pageTitle: 'SBI Clerk Left Thumb Impression Resize 20 to 50 KB (240x240 px) - SignResize',
+    metaDescription: 'Resize and compress Left Thumb Impression (LTI) for SBI Clerk (Junior Associate) & SBI PO online. Exact 240x240 px (3x3 cm), strictly 20 to 50 KB JPG.',
+    keywords: 'sbi clerk thumb impression resize, sbi thumb impression size 20 to 50 kb, sbi lti resize 240x240, sbi po thumb impression resize, sbi junior associate lti',
+    h1: 'SBI Clerk Left Thumb Impression Resize (20 KB – 50 KB)',
+    subheading: 'Official 240×240 px (3.0×3.0 cm) square format with strict 20 KB to 50 KB bounds for SBI Clerk (Junior Associate) and SBI PO portals.',
+    authority: 'State Bank of India (SBI)',
+    targetExams: 'SBI Clerk (Junior Associate), SBI PO, SBI SO, IBPS Clerk & PO',
+    widthPx: 240,
+    heightPx: 240,
+    widthCm: 3.0,
+    heightCm: 3.0,
+    minKb: 20,
+    maxKb: 50,
+    recommendedKb: 35,
+    dpi: 200,
+    ink: 'Black or Blue Stamp Pad Ink',
+    aspectRatioLabel: '1:1 (240×240 px)',
+    verifiedOn: '2026-11-27',
+    sources: [{ label: 'SBI Junior Associate Upload Guidelines', url: 'https://sbi.co.in/web/careers/junior-associate' }],
+    strictNotice: 'SBI strictly rejects Left Thumb Impressions below 20 KB or above 50 KB. Stamp your left thumb cleanly on white unruled paper with black or blue ink so ridges are clearly visible.',
+    relatedTools: ['sbi-clerk-photo-resize', 'sbi-clerk-signature-resize', 'sbi-clerk-handwritten-declaration-resize', 'ibps-thumb-impression-resize'],
+    tips: [
+      'Wash and dry your left thumb before pressing onto a blue or black stamp pad.',
+      'Press lightly on plain white unruled paper to avoid smudged ridges.',
+      'Crop to 240×240 px (1:1 square) and keep file size between 20 KB and 50 KB JPG.'
+    ],
+    faqs: [
+      {
+        q: 'What is the Left Thumb Impression size for SBI Clerk and SBI PO?',
+        a: 'SBI requires a Left Thumb Impression of 240 × 240 pixels (3 × 3 cm) in JPG/JPEG format with file size strictly between 20 KB and 50 KB.'
+      }
+    ]
+  },
+  {
+    slug: 'sbi-clerk-handwritten-declaration-resize',
+    presetId: 'sbi-clerk-handwritten-declaration',
+    pageTitle: 'SBI Clerk Handwritten Declaration Resize 50 to 100 KB (800x400 px) - SignResize',
+    metaDescription: 'Resize Handwritten Declaration for SBI Clerk (Junior Associate) & SBI PO online. Exact 800x400 px (10x5 cm), strictly 50 to 100 KB JPG in black ink.',
+    keywords: 'sbi clerk handwritten declaration resize, sbi declaration size 50 to 100 kb, sbi declaration 800x400, sbi po handwritten declaration resize, sbi junior associate declaration',
+    h1: 'SBI Clerk Handwritten Declaration Resize (50 KB – 100 KB)',
+    subheading: 'Official 800×400 px (10.0×5.0 cm, 2:1 ratio) format and strict 50 KB to 100 KB bounds in candidate\'s own running English handwriting for SBI portals.',
+    authority: 'State Bank of India (SBI)',
+    targetExams: 'SBI Clerk (Junior Associate), SBI PO, SBI SO, IBPS Clerk & PO',
+    widthPx: 800,
+    heightPx: 400,
+    widthCm: 10.0,
+    heightCm: 5.0,
+    minKb: 50,
+    maxKb: 100,
+    recommendedKb: 75,
+    dpi: 200,
+    ink: 'Black Ink Only (English Running Hand)',
+    aspectRatioLabel: '2:1 (800×400 px)',
+    verifiedOn: '2026-11-27',
+    sources: [{ label: 'SBI Junior Associate Upload Guidelines', url: 'https://sbi.co.in/web/careers/junior-associate' }],
+    strictNotice: 'SBI rejects Handwritten Declarations written in CAPITAL / BLOCK letters, typed text, or written by another person. Must be written in your own natural running English handwriting in black ink.',
+    relatedTools: ['sbi-clerk-photo-resize', 'sbi-clerk-signature-resize', 'sbi-clerk-thumb-impression-resize', 'ibps-handwritten-declaration-resize'],
+    tips: [
+      'Write the official SBI declaration text in English running handwriting with black ink on plain white paper.',
+      'Never use ALL CAPS / BLOCK letters.',
+      'Crop to 800×400 px (2:1 ratio) and export between 50 KB and 100 KB JPG.'
+    ],
+    faqs: [
+      {
+        q: 'What is the file size and dimension for SBI Clerk Handwritten Declaration?',
+        a: 'The SBI Clerk Handwritten Declaration must be 800 × 400 pixels (10 × 5 cm) in JPG/JPEG format with a file size strictly between 50 KB and 100 KB.'
+      }
     ]
   }
 ];
