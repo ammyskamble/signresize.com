@@ -1,0 +1,87 @@
+---
+// src/pages/sa/index.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import { SignatureTool } from '../../components/SignatureTool';
+import FaqSection from '../../components/FaqSection.astro';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "Saudi Arabia Photo Resizer (Saudi eVisa 200×200 px, 5–100 KB) - SignResize";
+const pageDescription = "Free in-browser Saudi Arabia photo hub. Format photos for the official Saudi eVisa portal (visa.visitsaudi.com): 200×200 px square, 5–100 KB JPG, 70–80% face coverage.";
+const canonicalUrl = "https://signresize.in/sa/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+
+const saFaqs = [
+  {
+    q: "What is the official Saudi eVisa photo size on visa.visitsaudi.com?",
+    a: "The official Saudi tourist eVisa portal (visa.visitsaudi.com) requires a 200 × 200 pixel square photograph, file size between 5 KB and 100 KB in JPG/JPEG (or PNG), with 70–80% face coverage against a plain solid white background."
+  },
+  {
+    q: "Why does SignResize specify visa.visitsaudi.com separately from other Saudi portals?",
+    a: "Saudi Arabia operates more than one official visa portal with different photo specifications. This preset is calibrated exclusively for visa.visitsaudi.com (200 × 200 px, 5–100 KB) and never mixes numbers from other portals."
+  },
+  {
+    q: "Are my passport or visa photos uploaded to any server?",
+    a: "No. All cropping, resizing, and KB compression run 100% locally in your browser using HTML5 Canvas. Nothing leaves your device."
+  }
+];
+---
+
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:image" content={ogImageUrl} />
+    <GoogleFonts />
+  </head>
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased">
+    <Header />
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <section class="space-y-3">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20">
+          <span>🇸🇦 Saudi Arabia Official Portal Hub · Verified 28 Nov 2026</span>
+        </div>
+        <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground">
+          Saudi Arabia Photo Resizer Hub <span class="text-primary">(eVisa · 200×200 px)</span>
+        </h1>
+        <p class="text-sm text-muted-foreground max-w-3xl">
+          Calibrated for the official Saudi tourist eVisa portal (<code class="font-mono text-foreground">visa.visitsaudi.com</code>): 200×200 px square, 5–100 KB JPG, 70–80% face coverage, plain white background.
+        </p>
+      </section>
+
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <a href="/sa/saudi-evisa-photo-resizer/" class="p-5 rounded-2xl border border-border bg-card hover:border-primary/50 transition space-y-2 shadow-xs">
+          <div class="text-xs font-bold text-primary uppercase tracking-wider">visa.visitsaudi.com</div>
+          <h2 class="text-lg font-bold text-foreground">Saudi eVisa Photo Resizer (200×200 px, 5–100 KB)</h2>
+          <p class="text-xs text-muted-foreground">Official 1:1 square tourist eVisa photo preset with 70–80% face guide and 5–100 KB JPG targeting.</p>
+          <span class="inline-block text-xs font-semibold text-primary">Open Saudi eVisa Tool &rarr;</span>
+        </a>
+      </section>
+
+      <section id="tool-workspace" class="scroll-mt-20">
+        <SignatureTool client:idle initialPresetId="saudi-evisa-photo" initialTargetType="photo" />
+      </section>
+
+      <section class="space-y-6">
+        <FaqSection faqs={saFaqs} title="Saudi Arabia Photo Resizer FAQs" />
+      </section>
+    </main>
+    <Footer />
+  </body>
+</html>

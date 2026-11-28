@@ -569,7 +569,7 @@ EXAM_GUIDANCE['rrb-ntpc-signature-resize'] = {
 };
 
 EXAM_GUIDANCE['rrb-station-master-signature-resize'] = {
-  reviewedOn: '2026-10-28',
+  reviewedOn: '2026-11-28',
   title: 'RRB Station Master signature size: CEN 08/2026 requirements',
   cycle: 'Station Master · CEN 08/2026 (Para 16.6)',
   summary: 'Station Master CEN 08/2026 is a separate recruitment notice from RRB NTPC. It shares the 30–49 KB JPG/JPEG and 140 × 60 px minimum signature limits, but specifies a 50 × 20 mm signing box and live photo capture in the portal.',

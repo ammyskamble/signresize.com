@@ -207,12 +207,31 @@ export default defineConfig({
         const modified = post && new Date((post.lastUpdated || post.publishDate).replace(/Sept\b/i, 'Sep'));
 
         if ([
+          '/rrb-station-master-signature-resize/',
+          '/sa/',
+          '/sa/saudi-evisa-photo-resizer/',
+          '/kr/',
+          '/kr/korea-passport-photo-resizer/',
+          '/sg/',
+          '/sg/ica-photo-resizer/',
+          '/vn/',
+          '/vn/vietnam-evisa-photo-resizer/',
+          '/gh/',
+          '/gh/ghana-passport-photo-resizer/',
+          '/nz/',
+          '/nz/nz-passport-photo-resizer/'
+        ].includes(pathname)) {
+          item.lastmod = '2026-11-28';
+        } else if ([
           '/gujarat-police-photo-signature-resize/',
           '/maharashtra-police-photo-resize/',
           '/ssc-gd-photo-resize/',
           '/sbi-po-photo-resize/',
           '/sbi-clerk-thumb-impression-resize/',
-          '/sbi-clerk-handwritten-declaration-resize/'
+          '/sbi-clerk-handwritten-declaration-resize/',
+          '/afcat-photo-resize/',
+          '/afcat-photo-signature-resize/',
+          '/afcat-signature-resize/'
         ].includes(pathname)) {
           item.lastmod = '2026-11-27';
         } else if ([
@@ -223,7 +242,6 @@ export default defineConfig({
           '/electronic-signature/',
           '/signature-generator/',
           '/resize-signature-to-10kb-20kb/',
-          '/rrb-station-master-signature-resize/',
           '/rrb-ntpc-undergraduate-document-guide/',
           '/ibps-photo-signature-resize/',
           '/ibps-signature-resize/',

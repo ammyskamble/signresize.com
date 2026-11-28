@@ -1,0 +1,100 @@
+---
+// src/pages/kr/korea-passport-photo-resizer.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import { SignatureTool } from '../../components/SignatureTool';
+import FaqSection from '../../components/FaqSection.astro';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "Korea Passport Photo Resizer (413×531 px, ≤500 KB) | MOFA Korea";
+const pageDescription = "Resize South Korea MOFA passport photos to 3.5×4.5 cm (413×531 px @ 300 DPI), ≤500 KB JPG, head height 3.2–3.6 cm. Do not use software background replacement.";
+const canonicalUrl = "https://signresize.in/kr/korea-passport-photo-resizer/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+
+const koreaFaqs = [
+  {
+    q: "What are the exact South Korea MOFA passport photo dimensions?",
+    a: "MOFA requires 3.5 × 4.5 cm (413 × 531 pixels at 300 DPI), ≤500 KB in JPG/JPEG format, with chin-to-crown head height strictly between 3.2 cm and 3.6 cm."
+  },
+  {
+    q: "Why does MOFA reject software-replaced backgrounds?",
+    a: "MOFA passport photo validation explicitly prohibits digitally altered or AI-removed backgrounds. Shoot your photo against an authentic plain white wall with even lighting—do not use any background-remover tool."
+  },
+  {
+    q: "Are eyeglasses or retouching allowed on Korean passport photos?",
+    a: "Heavy frames and glare are rejected, and digital retouching/filtering is prohibited. Keep your expression neutral with mouth closed and eyebrows/ears clearly visible."
+  }
+];
+---
+
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:image" content={ogImageUrl} />
+    <GoogleFonts />
+  </head>
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased">
+    <Header />
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <section class="space-y-3">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-blue-500/10 text-blue-700 dark:text-blue-300 border border-blue-500/20">
+          <span>🇰🇷 MOFA Korea Passport Standard · Checked 28 Nov 2026</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-foreground">
+          Korea Passport Photo Resizer <span class="text-primary">(413×531 px, ≤500 KB)</span>
+        </h1>
+        <p class="text-sm text-muted-foreground max-w-3xl">
+          Format your digital photo to South Korea MOFA passport standards: 3.5×4.5 cm (413×531 px @ 300 DPI), ≤500 KB JPG, head height 3.2–3.6 cm.
+        </p>
+        <div class="rounded-xl border border-amber-500/40 bg-amber-500/10 p-3.5 text-xs text-amber-900 dark:text-amber-200 max-w-3xl">
+          <strong>⚠️ Mandatory MOFA Warning:</strong> MOFA rejects photos with software-replaced or AI-removed backgrounds. Take your photo against a real plain white background—crop and size only.
+        </div>
+      </section>
+
+      <section id="tool-workspace" class="scroll-mt-20">
+        <SignatureTool client:idle initialPresetId="korea-passport-photo" initialTargetType="photo" />
+      </section>
+
+      <section class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="md:col-span-2 space-y-4 bg-card border border-border p-6 rounded-2xl">
+          <h2 class="text-xl font-bold text-foreground">MOFA Korea Passport Photo Specs</h2>
+          <ul class="space-y-2 text-xs sm:text-sm text-muted-foreground">
+            <li><strong class="text-foreground">Dimensions:</strong> 3.5 × 4.5 cm (413 × 531 px at 300 DPI)</li>
+            <li><strong class="text-foreground">Head Height:</strong> 3.2 cm to 3.6 cm (chin to crown)</li>
+            <li><strong class="text-foreground">File Size:</strong> ≤500 KB in JPG/JPEG format</li>
+            <li><strong class="text-foreground">Background:</strong> Authentic plain white wall (no software background replacement)</li>
+          </ul>
+        </div>
+        <div class="space-y-3 bg-primary/5 border border-primary/20 p-6 rounded-2xl text-xs">
+          <h3 class="text-base font-bold text-foreground">South Korea Hub</h3>
+          <p class="text-muted-foreground">Return to the South Korea country portal hub.</p>
+          <a href="/kr/" class="block p-2.5 rounded-xl bg-primary text-primary-foreground text-center font-bold hover:opacity-90 transition">
+            Back to Korea Hub &rarr;
+          </a>
+        </div>
+      </section>
+
+      <section class="space-y-6">
+        <FaqSection faqs={koreaFaqs} title="Korea Passport Photo Resizer FAQs" />
+      </section>
+    </main>
+    <Footer />
+  </body>
+</html>

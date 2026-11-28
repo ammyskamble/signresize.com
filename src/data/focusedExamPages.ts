@@ -132,13 +132,13 @@ export const FOCUSED_EXAM_PAGES: ExamPageInfo[] = [ossscPhoto, sbi, {
   slug: 'rrb-station-master-signature-resize',
   presetId: 'rrb-station-master',
   datePublished: '2026-11-12T09:00:00+05:30',
-  dateModified: '2026-11-16T18:00:00+05:30',
+  dateModified: '2026-11-28T14:30:00+05:30',
   pageTitle: 'RRB Station Master Signature Size 2026 (30–49 KB) Resizer',
   metaDescription: 'Official RRB Station Master signature size (CEN 08/2026): strictly 30–49 KB JPG/JPEG, minimum 140×60 px (≥100 DPI), black ink on white paper in a 50×20 mm box. Free in-browser tool.',
   keywords: 'rrb station master signature size, rrb station master signature resize, rrb station master signature size in kb, cen 08/2026 signature size, rrb signature 30 to 49 kb, station master signature 50x20 mm, rrb station master document upload size',
   h1: 'RRB Station Master Signature Size (30–49 KB) Resizer',
   subheading: 'Official RRB Station Master (CEN 08/2026 para 16.6) signature size: strictly 30–49 KB JPG/JPEG, minimum 140 × 60 px (≥100 DPI), black ink on white paper in a 50 × 20 mm box.',
-  datesStrip: 'CEN 08/2026 · Applications close 25 Nov 2026 · Correction window till 7 Dec 2026 · Verified 16 Nov 2026',
+  datesStrip: 'CEN 08/2026 · Correction Window: 28 Nov – 7 Dec 2026 (applications closed 25 Nov) · Verified 28 Nov 2026',
   authority: 'Railway Recruitment Boards (RRB)',
   targetExams: 'RRB Station Master · CEN 08/2026',
   widthPx: 350,
@@ -154,7 +154,7 @@ export const FOCUSED_EXAM_PAGES: ExamPageInfo[] = [ossscPhoto, sbi, {
   hidePhysicalSize: true,
   pixelNote: '350 × 140 px is an editable 5:2 preparation canvas matching the 50 × 20 mm box proportions and comfortably exceeding the 140 × 60 px official minimum.',
   guidanceLabel: 'CEN 08/2026 official source verified',
-  verifiedOn: '2026-11-16',
+  verifiedOn: '2026-11-28',
   sources: [
     { label: 'CEN 08/2026 Station Master: signature instructions, para 16.5 & 16.6(a)–(b)', url: 'https://rrb.indianrailways.gov.in/-/image/1793016771817CEN_08_2026_StationMaster.pdf/examsDocuments' },
     { label: 'RRB application portal (rrbapply.gov.in): live photo capture & active CEN verification', url: 'https://www.rrbapply.gov.in/' },
@@ -179,6 +179,7 @@ export const FOCUSED_EXAM_PAGES: ExamPageInfo[] = [ossscPhoto, sbi, {
     { q: 'What are the community / caste certificate upload specifications for RRB?', a: 'Candidates from SC/ST categories seeking a free sleeper railway travel pass must upload their scanned community certificate as a clear PDF document strictly under 500 KB (recommended 100–400 KB). Other categories do not upload certificates during initial application.' },
     { q: 'What is the difference between editable canvas (350×140 px) and minimum pixels (140×60 px)?', a: '140 × 60 pixels is the official minimum threshold below which the portal rejects the upload. The SignResize preset uses a 350 × 140 pixel canvas (5:2 ratio) to give you an editable high-resolution working area that matches the 50 × 20 mm box perfectly while surpassing the minimum pixel mandate.' },
     { q: 'How do I upload and verify the signature in the rrbapply.gov.in application portal?', a: 'Resize your signature using this 30–49 KB preset, log in to rrbapply.gov.in, go to the Document Upload section, upload your JPG/JPEG, inspect the preview to ensure no edges or loops are clipped, and proceed to the live webcam photograph capture step.' },
+    { q: 'When is the RRB Station Master CEN 08/2026 signature correction window?', a: 'The CEN 08/2026 modification/correction window runs from 28 November to 7 December 2026 on rrbapply.gov.in. If your signature needs re-uploading during the correction window, use this 30–49 KB preset and verify the preview before final submission.' },
   ],
 }];
 

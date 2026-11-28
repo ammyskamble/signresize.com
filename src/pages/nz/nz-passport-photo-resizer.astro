@@ -1,0 +1,85 @@
+---
+// src/pages/nz/nz-passport-photo-resizer.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import { SignatureTool } from '../../components/SignatureTool';
+import FaqSection from '../../components/FaqSection.astro';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "NZ Passport Photo Resizer — 3:4 JPEG, 250 KB–5 MB | SignResize";
+const pageDescription = "Create a compliant New Zealand passport photo (3:4 portrait, 1200×1600 px JPEG, 250 KB–5 MB) for passports.govt.nz. No selfies or AI edits. 100% private.";
+const canonicalUrl = "https://signresize.in/nz/nz-passport-photo-resizer/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+
+const nzPassportFaqs = [
+  {
+    q: "What is the 250 KB minimum for New Zealand passport photos?",
+    a: "Unlike portals that only set a maximum, DIA rejects JPEG files under 250 KB (and over 5 MB). Our preset targets 260 KB–2 MB so your file stays safely inside the band."
+  },
+  {
+    q: "Why does DIA say no selfies?",
+    a: "Selfies distort facial proportions and often fail automated checks. Have someone else take the photo from about 1.5 metres away using the rear camera."
+  },
+  {
+    q: "Does the background have to be pure white?",
+    a: "No—DIA specifies a plain light-coloured background with strong contrast (not mandated pure white), and prohibits any background replacement or retouching."
+  },
+  {
+    q: "How is SignResize different from DIA's own photo checker?",
+    a: "DIA's online checker only tests whether a file passes—it does not crop or resize your image into the 3:4 / 250 KB–5 MB range. SignResize creates the compliant file first."
+  }
+];
+---
+
+<!doctype html>
+<html lang="en-NZ" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:image" content={ogImageUrl} />
+    <GoogleFonts />
+  </head>
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased">
+    <Header />
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <section class="space-y-3">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/20">
+          <span>🇳🇿 New Zealand DIA (passports.govt.nz) · Checked 28 Nov 2026</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-foreground">
+          NZ Passport Photo Resizer <span class="text-primary">(3:4 JPEG · 250 KB–5 MB)</span>
+        </h1>
+        <p class="text-sm text-muted-foreground max-w-3xl">
+          DIA's free checker tests your photo, but doesn't make the file. SignResize crops to 3:4 (1200×1600 px) and keeps the JPEG strictly between 260 KB and 2 MB (inside DIA's 250 KB–5 MB requirement).
+        </p>
+        <div class="rounded-xl border border-amber-500/40 bg-amber-500/10 p-3.5 text-xs text-amber-900 dark:text-amber-200 max-w-3xl">
+          <strong>⚠️ Mandatory DIA Rules:</strong> No selfies (have someone else take it from ~1.5 m) · plain light-coloured background (no background replacement/AI edits) · digital original only (no scans of printed photos).
+        </div>
+      </section>
+
+      <section id="tool-workspace" class="scroll-mt-20">
+        <SignatureTool client:idle initialPresetId="nz-passport-photo" initialTargetType="photo" />
+      </section>
+
+      <section class="space-y-6">
+        <FaqSection faqs={nzPassportFaqs} title="NZ Passport Photo Resizer FAQs" />
+      </section>
+    </main>
+    <Footer />
+  </body>
+</html>

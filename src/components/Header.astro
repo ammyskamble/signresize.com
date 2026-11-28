@@ -17,7 +17,7 @@ const isSign = isHome || isCreator || isGenerator || isESign || currentPath.incl
 const isBlog = currentPath.startsWith('/blog');
 const isJobs = currentPath.startsWith('/government-jobs') || currentPath.startsWith('/jobs');
 const isUS = currentPath.startsWith('/us');
-const isInternational = currentPath.startsWith('/us') || currentPath.startsWith('/uk') || currentPath.startsWith('/ca') || currentPath.startsWith('/au') || currentPath.startsWith('/id') || currentPath.startsWith('/bd') || currentPath.startsWith('/np') || currentPath.startsWith('/ph') || currentPath.startsWith('/pk');
+const isInternational = currentPath.startsWith('/us') || currentPath.startsWith('/uk') || currentPath.startsWith('/ca') || currentPath.startsWith('/au') || currentPath.startsWith('/id') || currentPath.startsWith('/bd') || currentPath.startsWith('/np') || currentPath.startsWith('/ph') || currentPath.startsWith('/pk') || currentPath.startsWith('/sa') || currentPath.startsWith('/kr') || currentPath.startsWith('/sg') || currentPath.startsWith('/vn') || currentPath.startsWith('/gh') || currentPath.startsWith('/nz');
 ---
 
 <style is:global>
@@ -349,7 +349,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
                 <li>
                   <button type="button" class="preset-btn text-left text-slate-800 dark:text-slate-200 hover:text-primary hover:bg-slate-100 dark:hover:bg-slate-800 px-2 py-1.5 rounded-lg w-full transition flex items-center justify-between gap-1.5 group/item cursor-pointer text-[11px]" data-exam="afcat" data-slug="afcat-signature-resize">
                     <span class="font-medium leading-snug">AFCAT (Air Force)</span>
-                    <span class="text-[9px] font-mono px-1 py-0.5 rounded bg-muted/60 text-muted-foreground group-hover/item:text-primary group-hover/item:bg-primary/10 shrink-0">10–50K</span>
+                    <span class="text-[9px] font-mono px-1 py-0.5 rounded bg-muted/60 text-muted-foreground group-hover/item:text-primary group-hover/item:bg-primary/10 shrink-0">80–150K</span>
                   </button>
                 </li>
                 <li>
@@ -536,11 +536,11 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
             
             <div class="flex items-center justify-between text-[10px] font-bold uppercase tracking-wider text-primary px-1 pb-1 border-b border-slate-100 dark:border-slate-800">
               <span class="flex items-center gap-1">🌐 Country Portals</span>
-              <span class="font-mono text-[9px] text-muted-foreground font-semibold">9 Countries • 44 Tools</span>
+              <span class="font-mono text-[9px] text-muted-foreground font-semibold">15 Countries • 51 Tools</span>
             </div>
 
             <!-- 1-Click Country Flag Jump Strip -->
-            <div class="grid grid-cols-9 gap-1 p-1 rounded-lg bg-slate-50 dark:bg-slate-800/60 border border-slate-200/60 dark:border-slate-700/60 text-center">
+            <div class="grid grid-cols-8 gap-1 p-1 rounded-lg bg-slate-50 dark:bg-slate-800/60 border border-slate-200/60 dark:border-slate-700/60 text-center">
               <a href="/us/" title="United States" class="py-0.5 rounded hover:bg-white dark:hover:bg-slate-700 hover:scale-110 transition text-sm">🇺🇸</a>
               <a href="/uk/" title="United Kingdom" class="py-0.5 rounded hover:bg-white dark:hover:bg-slate-700 hover:scale-110 transition text-sm">🇬🇧</a>
               <a href="/ca/" title="Canada" class="py-0.5 rounded hover:bg-white dark:hover:bg-slate-700 hover:scale-110 transition text-sm">🇨🇦</a>
@@ -550,6 +550,12 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
               <a href="/bd/" title="Bangladesh" class="py-0.5 rounded hover:bg-white dark:hover:bg-slate-700 hover:scale-110 transition text-sm">🇧🇩</a>
               <a href="/np/" title="Nepal" class="py-0.5 rounded hover:bg-white dark:hover:bg-slate-700 hover:scale-110 transition text-sm">🇳🇵</a>
               <a href="/ph/" title="Philippines" class="py-0.5 rounded hover:bg-white dark:hover:bg-slate-700 hover:scale-110 transition text-sm">🇵🇭</a>
+              <a href="/sa/" title="Saudi Arabia" class="py-0.5 rounded hover:bg-white dark:hover:bg-slate-700 hover:scale-110 transition text-sm">🇸🇦</a>
+              <a href="/kr/" title="South Korea" class="py-0.5 rounded hover:bg-white dark:hover:bg-slate-700 hover:scale-110 transition text-sm">🇰🇷</a>
+              <a href="/sg/" title="Singapore" class="py-0.5 rounded hover:bg-white dark:hover:bg-slate-700 hover:scale-110 transition text-sm">🇸🇬</a>
+              <a href="/vn/" title="Vietnam" class="py-0.5 rounded hover:bg-white dark:hover:bg-slate-700 hover:scale-110 transition text-sm">🇻🇳</a>
+              <a href="/gh/" title="Ghana" class="py-0.5 rounded hover:bg-white dark:hover:bg-slate-700 hover:scale-110 transition text-sm">🇬🇭</a>
+              <a href="/nz/" title="New Zealand" class="py-0.5 rounded hover:bg-white dark:hover:bg-slate-700 hover:scale-110 transition text-sm">🇳🇿</a>
             </div>
 
             <!-- Compact Accordion List (Single Active via name="intl-country") -->
@@ -900,6 +906,132 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
                   </a>
                   <a href="/ph/" class="flex items-center justify-between pt-1 text-[10px] font-bold text-blue-600 dark:text-blue-400 hover:underline">
                     <span>Explore Philippines Hub</span>
+                    <span>→</span>
+                  </a>
+                </div>
+              </details>
+
+              <!-- 10. 🇸🇦 Saudi Arabia -->
+              <details name="intl-country" class="group/sa rounded-lg border border-emerald-500/25 bg-emerald-500/5 dark:bg-emerald-950/20 transition">
+                <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-emerald-500/10 rounded-lg">
+                  <span class="flex items-center gap-1.5"><span>🇸🇦</span><span>Saudi Arabia</span></span>
+                  <div class="flex items-center gap-1">
+                    <span class="text-[9px] font-mono text-emerald-600 dark:text-emerald-400 font-bold">1 tool</span>
+                    <svg class="w-3 h-3 text-emerald-500 transition-transform duration-150 group-open/sa:rotate-180" viewBox="0 0 20 20" fill="currentColor">
+                      <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+                    </svg>
+                  </div>
+                </summary>
+                <div class="px-2 pb-1.5 pt-1 space-y-0.5 border-t border-emerald-500/15">
+                  <a href="/sa/saudi-evisa-photo-resizer/" class="flex items-center justify-between p-1 rounded text-[11px] hover:bg-white dark:hover:bg-slate-800 hover:text-primary transition font-medium">
+                    <span class="truncate">🇸🇦 Saudi eVisa Photo</span>
+                    <span class="text-[9px] font-mono text-muted-foreground shrink-0">200×200 • 5–100K</span>
+                  </a>
+                  <a href="/sa/" class="flex items-center justify-between pt-1 text-[10px] font-bold text-emerald-600 dark:text-emerald-400 hover:underline">
+                    <span>Explore Saudi Hub</span>
+                    <span>→</span>
+                  </a>
+                </div>
+              </details>
+
+              <!-- 11. 🇰🇷 South Korea -->
+              <details name="intl-country" class="group/kr rounded-lg border border-blue-500/25 bg-blue-500/5 dark:bg-blue-950/20 transition">
+                <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-blue-500/10 rounded-lg">
+                  <span class="flex items-center gap-1.5"><span>🇰🇷</span><span>South Korea</span></span>
+                  <div class="flex items-center gap-1">
+                    <span class="text-[9px] font-mono text-blue-600 dark:text-blue-400 font-bold">1 tool</span>
+                    <svg class="w-3 h-3 text-blue-500 transition-transform duration-150 group-open/kr:rotate-180" viewBox="0 0 20 20" fill="currentColor">
+                      <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+                    </svg>
+                  </div>
+                </summary>
+                <div class="px-2 pb-1.5 pt-1 space-y-0.5 border-t border-blue-500/15">
+                  <a href="/kr/korea-passport-photo-resizer/" class="flex items-center justify-between p-1 rounded text-[11px] hover:bg-white dark:hover:bg-slate-800 hover:text-primary transition font-medium">
+                    <span class="truncate">🇰🇷 Korea Passport Photo</span>
+                    <span class="text-[9px] font-mono text-muted-foreground shrink-0">413×531 • ≤500K</span>
+                  </a>
+                  <a href="/kr/" class="flex items-center justify-between pt-1 text-[10px] font-bold text-blue-600 dark:text-blue-400 hover:underline">
+                    <span>Explore Korea Hub</span>
+                    <span>→</span>
+                  </a>
+                </div>
+              </details>
+
+              <!-- 12. 🇸🇬 Singapore -->
+              <details name="intl-country" class="group/sg rounded-lg border border-rose-500/25 bg-rose-500/5 dark:bg-rose-950/20 transition">
+                <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-rose-500/10 rounded-lg">
+                  <span class="flex items-center gap-1.5"><span>🇸🇬</span><span>Singapore</span></span>
+                  <div class="flex items-center gap-1">
+                    <span class="text-[9px] font-mono text-rose-600 dark:text-rose-400 font-bold">2 tools</span>
+                  </div>
+                </summary>
+                <div class="px-2 pb-1.5 pt-1 space-y-0.5 border-t border-rose-500/15">
+                  <a href="/sg/ica-photo-resizer/" class="flex items-center justify-between p-1 rounded text-[11px] hover:bg-white dark:hover:bg-slate-800 hover:text-primary transition font-medium">
+                    <span class="truncate">🇸🇬 Singapore ICA / Visa</span>
+                    <span class="text-[9px] font-mono text-muted-foreground shrink-0">400×514 • ≤8M / ≤60K</span>
+                  </a>
+                  <a href="/sg/" class="flex items-center justify-between pt-1 text-[10px] font-bold text-rose-600 dark:text-rose-400 hover:underline">
+                    <span>Explore Singapore Hub</span>
+                    <span>→</span>
+                  </a>
+                </div>
+              </details>
+
+              <!-- 13. 🇻🇳 Vietnam -->
+              <details name="intl-country" class="group/vn rounded-lg border border-amber-500/25 bg-amber-500/5 dark:bg-amber-950/20 transition">
+                <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-amber-500/10 rounded-lg">
+                  <span class="flex items-center gap-1.5"><span>🇻🇳</span><span>Vietnam</span></span>
+                  <div class="flex items-center gap-1">
+                    <span class="text-[9px] font-mono text-amber-600 dark:text-amber-400 font-bold">1 tool</span>
+                  </div>
+                </summary>
+                <div class="px-2 pb-1.5 pt-1 space-y-0.5 border-t border-amber-500/15">
+                  <a href="/vn/vietnam-evisa-photo-resizer/" class="flex items-center justify-between p-1 rounded text-[11px] hover:bg-white dark:hover:bg-slate-800 hover:text-primary transition font-medium">
+                    <span class="truncate">🇻🇳 Vietnam eVisa (4×6 cm)</span>
+                    <span class="text-[9px] font-mono text-muted-foreground shrink-0">&lt;2 MB</span>
+                  </a>
+                  <a href="/vn/" class="flex items-center justify-between pt-1 text-[10px] font-bold text-amber-600 dark:text-amber-400 hover:underline">
+                    <span>Explore Vietnam Hub</span>
+                    <span>→</span>
+                  </a>
+                </div>
+              </details>
+
+              <!-- 14. 🇬🇭 Ghana -->
+              <details name="intl-country" class="group/gh rounded-lg border border-emerald-500/25 bg-emerald-500/5 dark:bg-emerald-950/20 transition">
+                <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-emerald-500/10 rounded-lg">
+                  <span class="flex items-center gap-1.5"><span>🇬🇭</span><span>Ghana</span></span>
+                  <div class="flex items-center gap-1">
+                    <span class="text-[9px] font-mono text-emerald-600 dark:text-emerald-400 font-bold">1 tool</span>
+                  </div>
+                </summary>
+                <div class="px-2 pb-1.5 pt-1 space-y-0.5 border-t border-emerald-500/15">
+                  <a href="/gh/ghana-passport-photo-resizer/" class="flex items-center justify-between p-1 rounded text-[11px] hover:bg-white dark:hover:bg-slate-800 hover:text-primary transition font-medium">
+                    <span class="truncate">🇬🇭 Ghana Passport</span>
+                    <span class="text-[9px] font-mono text-muted-foreground shrink-0">140×170 • ≤250K</span>
+                  </a>
+                  <a href="/gh/" class="flex items-center justify-between pt-1 text-[10px] font-bold text-emerald-600 dark:text-emerald-400 hover:underline">
+                    <span>Explore Ghana Hub</span>
+                    <span>→</span>
+                  </a>
+                </div>
+              </details>
+
+              <!-- 15. 🇳🇿 New Zealand -->
+              <details name="intl-country" class="group/nz rounded-lg border border-indigo-500/25 bg-indigo-500/5 dark:bg-indigo-950/20 transition">
+                <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-indigo-500/10 rounded-lg">
+                  <span class="flex items-center gap-1.5"><span>🇳🇿</span><span>New Zealand</span></span>
+                  <div class="flex items-center gap-1">
+                    <span class="text-[9px] font-mono text-indigo-600 dark:text-indigo-400 font-bold">1 tool</span>
+                  </div>
+                </summary>
+                <div class="px-2 pb-1.5 pt-1 space-y-0.5 border-t border-indigo-500/15">
+                  <a href="/nz/nz-passport-photo-resizer/" class="flex items-center justify-between p-1 rounded text-[11px] hover:bg-white dark:hover:bg-slate-800 hover:text-primary transition font-medium">
+                    <span class="truncate">🇳🇿 NZ Passport (3:4)</span>
+                    <span class="text-[9px] font-mono text-muted-foreground shrink-0">250K–5M</span>
+                  </a>
+                  <a href="/nz/" class="flex items-center justify-between pt-1 text-[10px] font-bold text-indigo-600 dark:text-indigo-400 hover:underline">
+                    <span>Explore NZ Hub</span>
                     <span>→</span>
                   </a>
                 </div>
@@ -1793,7 +1925,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
         </a>
         <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="afcat" data-slug="afcat-signature-resize">
           <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">AFCAT (IAF)</span>
-          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">10–50 KB</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">80–150 KB</span>
         </button>
         <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="agniveer" data-slug="agniveer-signature-resize">
           <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">Agniveer</span>

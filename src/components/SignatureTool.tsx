@@ -2735,7 +2735,13 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
         : `${modeConfig.filePrefix}${processedResult.width}x${processedResult.height}_${Math.round(processedResult.sizeKb)}kb.${ext}`;
 
     // Join Indian Coast Guard (CGEPT) portal strict file naming enforcement
-    if (selectedPreset?.id === 'indian-coast-guard-photo') {
+    if (selectedPreset?.id === 'afcat-photo') {
+      filename = `Passport Photograph.${ext}`;
+    } else if (selectedPreset?.id === 'afcat-iaf') {
+      filename = `Signature.${ext}`;
+    } else if (selectedPreset?.id === 'afcat-thumb') {
+      filename = `Thumb Impression.${ext}`;
+    } else if (selectedPreset?.id === 'indian-coast-guard-photo') {
       filename = `Passport_Photograph.${ext}`;
     } else if (selectedPreset?.id === 'indian-coast-guard') {
       filename = `Signature.${ext}`;

@@ -1,0 +1,97 @@
+---
+// src/pages/sa/saudi-evisa-photo-resizer.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import { SignatureTool } from '../../components/SignatureTool';
+import FaqSection from '../../components/FaqSection.astro';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "Saudi eVisa Photo Resizer (200×200 px, 5–100 KB) | visa.visitsaudi.com";
+const pageDescription = "Resize your photo for the official Saudi tourist eVisa portal (visa.visitsaudi.com). Exact 200×200 px square, 5–100 KB JPG, 70–80% face coverage. 100% private.";
+const canonicalUrl = "https://signresize.in/sa/saudi-evisa-photo-resizer/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+
+const saudiFaqs = [
+  {
+    q: "What is the exact photo size for visa.visitsaudi.com (Saudi eVisa)?",
+    a: "The official Saudi tourist eVisa portal (visa.visitsaudi.com) requires 200 × 200 pixels (1:1 square), 5 KB to 100 KB in JPG/JPEG (or PNG), with 70–80% face coverage against a plain solid white background."
+  },
+  {
+    q: "Do other Saudi visa portals use the same 200×200 px rule?",
+    a: "No. Saudi Arabia operates separate visa portals with different photo rules. This tool is built specifically for visa.visitsaudi.com and never blends specs from other portals."
+  },
+  {
+    q: "Can I wear glasses or headwear in my Saudi eVisa photo?",
+    a: "Avoid glasses to prevent glare. Religious headwear is allowed only if your full face from chin to forehead and both edges are clearly visible without shadows."
+  }
+];
+---
+
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:image" content={ogImageUrl} />
+    <GoogleFonts />
+  </head>
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased">
+    <Header />
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <section class="space-y-3">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20">
+          <span>🇸🇦 Official Portal: visa.visitsaudi.com · Checked 28 Nov 2026</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-foreground">
+          Saudi eVisa Photo Resizer <span class="text-primary">(200×200 px, 5–100 KB)</span>
+        </h1>
+        <p class="text-sm text-muted-foreground max-w-3xl">
+          Built specifically for the official Saudi tourist eVisa portal (<code class="font-mono text-foreground">visa.visitsaudi.com</code>): exact 200×200 px square, 5–100 KB JPG, 70–80% face coverage, plain white background. Note: if you are applying on the separate MOFA KSA VISA platform, that portal uses 35×45 mm (PNG/JPEG up to 5 MB) instead.
+        </p>
+      </section>
+
+      <section id="tool-workspace" class="scroll-mt-20">
+        <SignatureTool client:idle initialPresetId="saudi-evisa-photo" initialTargetType="photo" />
+      </section>
+
+      <section class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="md:col-span-2 space-y-4 bg-card border border-border p-6 rounded-2xl">
+          <h2 class="text-xl font-bold text-foreground">visa.visitsaudi.com Official Photo Specs</h2>
+          <ul class="space-y-2 text-xs sm:text-sm text-muted-foreground">
+            <li><strong class="text-foreground">Dimensions:</strong> 200 × 200 pixels (1:1 square)</li>
+            <li><strong class="text-foreground">File Size:</strong> 5 KB to 100 KB (JPG/JPEG safest)</li>
+            <li><strong class="text-foreground">Face Coverage:</strong> 70%–80% of the frame, neutral expression</li>
+            <li><strong class="text-foreground">Background:</strong> Plain solid white with no shadows or patterns</li>
+          </ul>
+        </div>
+        <div class="space-y-3 bg-primary/5 border border-primary/20 p-6 rounded-2xl text-xs">
+          <h3 class="text-base font-bold text-foreground">Saudi Arabia Hub</h3>
+          <p class="text-muted-foreground">Return to the Saudi Arabia country portal hub.</p>
+          <a href="/sa/" class="block p-2.5 rounded-xl bg-primary text-primary-foreground text-center font-bold hover:opacity-90 transition">
+            Back to Saudi Hub &rarr;
+          </a>
+        </div>
+      </section>
+
+      <section class="space-y-6">
+        <FaqSection faqs={saudiFaqs} title="Saudi eVisa Photo Resizer FAQs" />
+      </section>
+    </main>
+    <Footer />
+  </body>
+</html>

@@ -1,0 +1,78 @@
+---
+// src/pages/gh/ghana-passport-photo-resizer.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import { SignatureTool } from '../../components/SignatureTool';
+import FaqSection from '../../components/FaqSection.astro';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "Ghana Passport Photo Resizer — 140×170 px, ≤250 KB JPG | SignResize";
+const pageDescription = "Resize Ghana Passport Office photos to exact 140×170 px JPEG, ≤250 KB for passport.mfa.gov.gh. Forehead and both ears visible, white background. 100% private.";
+const canonicalUrl = "https://signresize.in/gh/ghana-passport-photo-resizer/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+
+const ghanaFaqs = [
+  {
+    q: "What are the exact Ghana Passport Office photo dimensions and KB limit?",
+    a: "passport.mfa.gov.gh specifies 140 × 170 pixels in JPEG format, ≤250 KB on the in-Ghana portal (some missions abroad allow up to 1 MB; this preset uses the strict 250 KB limit)."
+  },
+  {
+    q: "Are ears and forehead required to be visible?",
+    a: "Yes. Full face, forehead, and both ears must be clearly visible against a white background. No glasses (medical exception only), no large earrings, and no decorative headgear."
+  },
+  {
+    q: "Why shouldn't I wear white to the biometric appointment?",
+    a: "A second live photo is captured at the Passport Application Centre against a white background—wearing white causes contrast issues."
+  }
+];
+---
+
+<!doctype html>
+<html lang="en-GH" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:image" content={ogImageUrl} />
+    <GoogleFonts />
+  </head>
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased">
+    <Header />
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <section class="space-y-3">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20">
+          <span>🇬🇭 Ghana Passport Office (passport.mfa.gov.gh) · Checked 28 Nov 2026</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-foreground">
+          Ghana Passport Photo Resizer <span class="text-primary">(140×170 px, ≤250 KB JPG)</span>
+        </h1>
+        <p class="text-sm text-muted-foreground max-w-3xl">
+          Resize to exact 140×170 px JPEG under 250 KB for the Ghana Passport Office online application. Remember: do not wear white to your Passport Application Centre appointment.
+        </p>
+      </section>
+
+      <section id="tool-workspace" class="scroll-mt-20">
+        <SignatureTool client:idle initialPresetId="gh-passport-photo" initialTargetType="photo" />
+      </section>
+
+      <section class="space-y-6">
+        <FaqSection faqs={ghanaFaqs} title="Ghana Passport Photo Resizer FAQs" />
+      </section>
+    </main>
+    <Footer />
+  </body>
+</html>

@@ -1599,37 +1599,51 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
   {
     slug: 'afcat-signature-resize',
     presetId: 'afcat-iaf',
-    pageTitle: 'AFCAT Signature Resize 10 to 50 KB (140x60 px) - SignResize',
-    metaDescription: 'Resize signature for AFCAT (Air Force Common Admission Test - IAF). Format to 140x60 px (4x2 cm), 10 KB to 50 KB JPG. 100% private.',
-    keywords: 'afcat signature resize, afcat signature size 10 to 50 kb, air force afcat signature format, indian air force cdac signature resizer',
-    h1: 'AFCAT Signature Resize & Compressor (10 KB – 50 KB)',
-    subheading: 'Official 140×60 px (4.0×2.0 cm) format with 10 KB to 50 KB bounds strictly compliant with Indian Air Force C-DAC portal.',
-    authority: 'Indian Air Force (IAF C-DAC)',
-    targetExams: 'AFCAT Flying Branch, AFCAT Ground Duty (Technical & Non-Technical), Meteorology Branch',
-    widthPx: 140,
-    heightPx: 60,
-    widthCm: 4.0,
-    heightCm: 2.0,
-    minKb: 10,
-    maxKb: 50,
-    recommendedKb: 25,
+    relatedTools: ['afcat-photo-resize', 'nda-signature-resize', 'cds-signature-resize', 'photo-resizer'],
+    pageTitle: 'AFCAT Signature Resize 80 to 150 KB — AFCAT 01/2027 | SignResize',
+    metaDescription: 'Resize signature for AFCAT 01/2027 online. Strictly 80 KB to 150 KB JPG in black ink on white paper per Para 7.3 (save as Signature.jpg). 100% private.',
+    keywords: 'afcat signature resize, afcat signature size 80 to 150 kb, afcat 01/2027 signature format, iaf afcat edcil signature resizer, afcat signature.jpg',
+    h1: 'AFCAT Signature Resize & Compressor (80 KB – 150 KB)',
+    subheading: 'AFCAT 01/2027 (Para 7.3): Black ink pen on white paper, scan the signature area only, JPG/JPEG strictly 80–150 KB (target ~115 KB). AFCAT specifies no pixel size — save as Signature.jpg.',
+    authority: 'Indian Air Force (afcat.edcil.co.in)',
+    targetExams: 'AFCAT 01/2027 Flying Branch, Ground Duty (Technical & Non-Technical), Meteorology Branch',
+    widthPx: 800,
+    heightPx: 320,
+    minKb: 80,
+    maxKb: 150,
+    recommendedKb: 115,
     dpi: 200,
-    ink: 'Black Ink Ballpoint Pen Only',
-    aspectRatioLabel: '7:3 (~140×60 px)',
-    strictNotice: 'Signature must be signed with a black ballpoint pen on unruled white paper. Signatures in blue ink or with grey shadows will be rejected by IAF.',
+    pixelNote: 'Tool canvas (IAF specifies no pixel/cm dimensions — file size and format only)',
+    ink: 'Black Ink Pen on White Paper',
+    aspectRatioLabel: 'Not specified by IAF — file size (80–150 KB) and JPG format only',
+    verifiedOn: '2026-11-27',
+    sources: [{ label: 'AFCAT 01/2027 Official Notification (Para 7.3 & Para 7.9 — afcat.edcil.co.in)', url: 'https://afcat.edcil.co.in/' }],
+    strictNotice: 'A signature under 80 KB is rejected by the AFCAT portal. Do not over-compress. Sign only by the applicant in black ink on white paper, scan the signature area only, and save as Signature.jpg. Need the photo and thumb impression too? Use our AFCAT 3-in-1 page (/afcat-photo-signature-resize/).',
     tips: [
-      'Sign with a black ballpoint pen in natural cursive handwriting.',
-      'Keep the file size between 10 KB and 50 KB (around 20–30 KB is optimal).',
-      'Ensure the background is pure white using the Clean Paper filter.'
+      'Sign on white paper with a black ink pen and scan the signature area only (not the entire page).',
+      'Keep the JPG file size strictly between 80 KB and 150 KB (target ~115 KB) — files under 80 KB are refused.',
+      'Save the final file as Signature.jpg before uploading on afcat.edcil.co.in.'
     ],
     faqs: [
       {
-        q: 'What is the official AFCAT signature size limit?',
-        a: 'The IAF AFCAT application portal requires signature images between 10 KB and 50 KB in JPG/JPEG format.'
+        q: 'What is the official AFCAT 01/2027 signature size limit?',
+        a: 'Per Para 7.3 & Para 7.9 of the AFCAT 01/2027 notification, the signature must be 80 KB to 150 KB in JPG/JPEG format (no pixel or cm dimensions are specified by IAF).'
+      },
+      {
+        q: 'What happens if my signature is below 80 KB?',
+        a: 'It is rejected by the AFCAT portal. Unlike exams that only set a maximum cap, AFCAT enforces an 80 KB minimum floor. This tool brings small files up into the 80–150 KB band.'
+      },
+      {
+        q: 'What should the AFCAT signature file be named?',
+        a: 'Save the signature file as Signature.jpg (or .jpeg), as printed in Para 7.3 of the AFCAT 01/2027 notification.'
       },
       {
         q: 'Can I use blue pen for AFCAT signature?',
-        a: 'No. AFCAT notifications strictly mandate signing with a black ballpoint pen on plain white paper.'
+        a: 'No. AFCAT notifications strictly mandate signing with a black ink pen on plain white paper.'
+      },
+      {
+        q: 'Need the AFCAT photo and thumb impression too?',
+        a: 'Use our combined AFCAT 3-in-1 page at /afcat-photo-signature-resize/ to prepare Passport Photograph.jpg (100–200 KB), Signature.jpg (80–150 KB), and Thumb Impression.jpg (50–100 KB).'
       }
     ]
   },
@@ -5372,6 +5386,45 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
       {
         q: 'What is the file size and dimension for SBI Clerk Handwritten Declaration?',
         a: 'The SBI Clerk Handwritten Declaration must be 800 × 400 pixels (10 × 5 cm) in JPG/JPEG format with a file size strictly between 50 KB and 100 KB.'
+      }
+    ]
+  },
+  {
+    slug: 'afcat-photo-resize',
+    presetId: 'afcat-photo',
+    pageTitle: 'AFCAT 01/2027 Photo Resize 100 to 200 KB — SignResize',
+    metaDescription: 'Resize passport photo for IAF AFCAT 01/2027 online. Strictly 100 KB to 200 KB JPG on plain light background per Para 7.3 (save as Passport Photograph.jpg).',
+    keywords: 'afcat photo resize, afcat 01/2027 photo size 100 to 200 kb, afcat photo resizer, afcat.edcil.co.in photo format, afcat signature resize',
+    h1: 'AFCAT 01/2027 Photo Resize & Compressor (100 KB – 200 KB)',
+    subheading: 'Official Indian Air Force (afcat.edcil.co.in) passport photo specification: strictly 100 KB to 200 KB JPG (target ~150 KB) on a light background. No pixel/cm size specified — save as Passport Photograph.jpg.',
+    authority: 'Indian Air Force (afcat.edcil.co.in)',
+    targetExams: 'AFCAT 01/2027 Flying Branch, Ground Duty (Technical & Non-Technical), NCC Special Entry',
+    widthPx: 500,
+    heightPx: 650,
+    minKb: 100,
+    maxKb: 200,
+    recommendedKb: 150,
+    dpi: 200,
+    pixelNote: 'Tool canvas (IAF specifies no pixel/cm dimensions — file size and format only)',
+    ink: 'Plain Light Background',
+    aspectRatioLabel: 'Not specified by IAF — file size (100–200 KB) and JPG format only',
+    verifiedOn: '2026-11-27',
+    sources: [{ label: 'AFCAT 01/2027 Notification (Para 7.3 & Para 7.9 — afcat.edcil.co.in)', url: 'https://afcat.edcil.co.in/' }],
+    strictNotice: 'AFCAT (afcat.edcil.co.in) enforces a strict 100 KB minimum floor and 200 KB maximum ceiling (files under 100 KB are refused). Para 7.9 §10.4 also captures a live candidate image via your device camera inside the portal. Need all three uploads? Use /afcat-photo-signature-resize/.',
+    relatedTools: ['afcat-signature-resize', 'nda-photo-resize', 'cds-photo-resize', 'live-webcam-photo-checker'],
+    tips: [
+      'Ensure your photo file size is strictly between 100 KB and 200 KB JPG — files under 100 KB are rejected.',
+      'Use a recent passport-size colour photo looking straight at the camera against a light background.',
+      'Save the final file as Passport Photograph.jpg.'
+    ],
+    faqs: [
+      {
+        q: 'What is the official AFCAT 01/2027 photo size in KB?',
+        a: 'Per Para 7.3 of the AFCAT 01/2027 notification, the passport photograph must be 100 KB to 200 KB in JPG/JPEG format (no pixel or cm size is specified).'
+      },
+      {
+        q: 'Why did afcat.edcil.co.in reject my 40 KB photo?',
+        a: 'Unlike SSC or IBPS (which cap photos at 50 KB), AFCAT enforces a 100 KB minimum floor. SignResize targets ~150 KB (100–200 KB) so your file passes immediately.'
       }
     ]
   }

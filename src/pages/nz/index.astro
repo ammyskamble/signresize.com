@@ -1,0 +1,83 @@
+---
+// src/pages/nz/index.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import { SignatureTool } from '../../components/SignatureTool';
+import FaqSection from '../../components/FaqSection.astro';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "New Zealand Passport Photo Resizer Hub (3:4 JPEG, 250 KB–5 MB) - SignResize";
+const pageDescription = "Free in-browser New Zealand passport photo hub (passports.govt.nz). Crop and size 3:4 JPEG photos (1200×1600 px) inside DIA's strict 250 KB–5 MB range.";
+const canonicalUrl = "https://signresize.in/nz/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+
+const nzFaqs = [
+  {
+    q: "Why does New Zealand DIA reject photos under 250 KB?",
+    a: "The Department of Internal Affairs (passports.govt.nz) enforces BOTH a 250 KB minimum floor and a 5 MB maximum ceiling in JPEG format. Our tool targets 260 KB–2 MB so your file never drops below 250 KB."
+  },
+  {
+    q: "Are selfies accepted for NZ passports?",
+    a: "No. DIA explicitly rejects selfies—have someone else take your photo from ~1.5 m away against a plain light-coloured background (not necessarily pure white), with no filters or background edits."
+  }
+];
+---
+
+<!doctype html>
+<html lang="en-NZ" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:image" content={ogImageUrl} />
+    <GoogleFonts />
+  </head>
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased">
+    <Header />
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <section class="space-y-3">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/20">
+          <span>🇳🇿 New Zealand DIA Hub (passports.govt.nz) · Verified 28 Nov 2026</span>
+        </div>
+        <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground">
+          New Zealand Photo Resizer Hub <span class="text-primary">(3:4 JPEG · 250 KB–5 MB)</span>
+        </h1>
+        <p class="text-sm text-muted-foreground max-w-3xl">
+          Create a compliant 3:4 JPEG passport photo (1200×1600 px, 260 KB–2 MB) for New Zealand Department of Internal Affairs applications.
+        </p>
+      </section>
+
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <a href="/nz/nz-passport-photo-resizer/" class="p-5 rounded-2xl border border-border bg-card hover:border-primary/50 transition space-y-2 shadow-xs">
+          <div class="text-xs font-bold text-primary uppercase tracking-wider">passports.govt.nz</div>
+          <h2 class="text-lg font-bold text-foreground">NZ Passport Photo Resizer (3:4 JPEG, 250 KB–5 MB)</h2>
+          <p class="text-xs text-muted-foreground">Makes the compliant 1200×1600 px JPEG file inside DIA's strict 250 KB–5 MB bounds.</p>
+          <span class="inline-block text-xs font-semibold text-primary">Open NZ Passport Tool &rarr;</span>
+        </a>
+      </section>
+
+      <section id="tool-workspace" class="scroll-mt-20">
+        <SignatureTool client:idle initialPresetId="nz-passport-photo" initialTargetType="photo" />
+      </section>
+
+      <section class="space-y-6">
+        <FaqSection faqs={nzFaqs} title="New Zealand Passport Photo Resizer FAQs" />
+      </section>
+    </main>
+    <Footer />
+  </body>
+</html>
