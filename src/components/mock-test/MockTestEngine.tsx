@@ -7,7 +7,7 @@ import type {
   QuestionState,
   MockLang,
 } from '../../types/mockTest';
-import { tr, loc, locOptions, fmtMark, penaltyLabel, getLanguages, LANG_LABELS } from './mockI18n';
+import { tr, loc, locOptions, fmtMark, penaltyLabel, getLanguages, LANG_LABELS, hubHref } from './mockI18n';
 import {
   loadAttempt,
   saveAttempt,
@@ -323,6 +323,22 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
   if (phase === 'intro') {
     return (
       <div className="mx-auto max-w-4xl px-4 py-8">
+        <nav className="mb-4 flex flex-wrap items-center justify-between gap-2 text-xs font-semibold">
+          <a
+            href={hubHref(manifest)}
+            className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+          >
+            ← {tr(defaultLanguage, 'All', 'सभी', 'सर्व')} {loc(manifest.examTitle, defaultLanguage)} {tr(defaultLanguage, 'mock tests', 'मॉक टेस्ट', 'सराव चाचण्या')}
+          </a>
+          <div className="flex items-center gap-2">
+            <a href="/mock-test/" className="rounded-lg px-3 py-1.5 text-slate-500 hover:bg-slate-100 hover:text-slate-800 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-white">
+              {tr(defaultLanguage, 'All Exams', 'सभी परीक्षाएँ', 'सर्व परीक्षा')}
+            </a>
+            <a href="/" className="rounded-lg px-3 py-1.5 text-slate-500 hover:bg-slate-100 hover:text-slate-800 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-white">
+              🏠 {tr(defaultLanguage, 'SignResize Home', 'होम', 'मुख्यपृष्ठ')}
+            </a>
+          </div>
+        </nav>
         <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8 dark:border-slate-800 dark:bg-slate-900">
           <div className="flex flex-col justify-between gap-4 border-b pb-6 sm:flex-row sm:items-center dark:border-slate-800">
             <div>
@@ -551,6 +567,24 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
       {/* 1. TCS iON Top Header Bar */}
       <header className="flex h-14 shrink-0 items-center justify-between border-b border-slate-300 bg-slate-800 px-4 text-white shadow-md">
         <div className="flex items-center gap-3">
+          <a
+            href={hubHref(manifest)}
+            onClick={(e) => {
+              const ok = window.confirm(
+                tr(
+                  activeLang,
+                  'Leave the test? Your answers and remaining time are saved on this device, so you can resume later.',
+                  'टेस्ट छोड़ें? आपके उत्तर और शेष समय इस डिवाइस पर सेव हैं, आप बाद में जारी रख सकते हैं।',
+                  'परीक्षा सोडायची? तुमची उत्तरे व उरलेला वेळ या डिव्हाइसवर जतन आहेत, नंतर पुढे सुरू करता येईल.'
+                )
+              );
+              if (!ok) e.preventDefault();
+            }}
+            className="rounded border border-slate-600 px-2 py-0.5 text-xs font-semibold text-slate-200 hover:bg-slate-700"
+            title={tr(activeLang, 'Exit to mock tests', 'मॉक टेस्ट पर वापस जाएँ', 'सराव चाचण्यांकडे परत')}
+          >
+            ← {tr(activeLang, 'Exit', 'बाहर', 'बाहेर')}
+          </a>
           <span className="rounded bg-sky-500 px-2 py-0.5 text-xs font-black tracking-wider uppercase">
             {isNeutral ? manifest.brandShort || 'MOCK' : 'TCS iON'}
           </span>

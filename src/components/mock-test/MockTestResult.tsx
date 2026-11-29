@@ -5,7 +5,7 @@ import type {
   CandidateResponse,
   MockLang,
 } from '../../types/mockTest';
-import { tr, loc, locOptions, fmtMark, getCategories } from './mockI18n';
+import { tr, loc, locOptions, fmtMark, getCategories, hubHref } from './mockI18n';
 
 interface MockTestResultProps {
   manifest: TestManifest;
@@ -69,6 +69,22 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
 
   return (
     <div className="mx-auto max-w-5xl px-4 py-8">
+      <nav className="mb-4 flex flex-wrap items-center justify-between gap-2 text-xs font-semibold">
+        <a
+          href={hubHref(manifest)}
+          className="inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:bg-slate-800"
+        >
+          ← {tr(lang, 'All', 'सभी', 'सर्व')} {examName} {tr(lang, 'mock tests', 'मॉक टेस्ट', 'सराव चाचण्या')}
+        </a>
+        <div className="flex items-center gap-2">
+          <a href="/mock-test/" className="rounded-lg px-3 py-1.5 text-slate-500 hover:bg-slate-100 hover:text-slate-800 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-white">
+            {tr(lang, 'All Exams', 'सभी परीक्षाएँ', 'सर्व परीक्षा')}
+          </a>
+          <a href="/" className="rounded-lg px-3 py-1.5 text-slate-500 hover:bg-slate-100 hover:text-slate-800 dark:text-slate-400 dark:hover:bg-slate-800 dark:hover:text-white">
+            🏠 {tr(lang, 'SignResize Home', 'होम', 'मुख्यपृष्ठ')}
+          </a>
+        </div>
+      </nav>
       {/* Celebration / Completion Banner */}
       <div className="rounded-2xl bg-gradient-to-r from-sky-800 to-indigo-900 p-6 text-white shadow-xl sm:p-8">
         <div className="flex flex-col items-start justify-between gap-4 md:flex-row md:items-center">

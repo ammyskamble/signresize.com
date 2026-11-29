@@ -19,6 +19,11 @@ export function tr(lang: MockLang, en: string, hi: string, mr?: string): string 
   return en;
 }
 
+/** URL of the exam's mock-test hub, e.g. /mock-test/ssc-cgl/ */
+export function hubHref(manifest: Pick<TestManifest, 'exam'>): string {
+  return `/mock-test/${manifest.exam}/`;
+}
+
 export const LANG_LABELS: Record<MockLang, string> = {
   en: 'English',
   hi: 'हिन्दी (Hindi)',
