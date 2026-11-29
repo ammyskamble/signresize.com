@@ -26,6 +26,18 @@ const CORE_TOOLS = [
   ].map(([slug, title, desc]) => ({ type: 'tool', id: `tool-${slug}`, slug, title, shortCode: title, desc, url: `/${slug}/`, category: 'Exam Day Toolkit', badge: 'NEW', keywords: `${title} ${desc}` })),
   {
     type: 'tool',
+    id: 'mock-mpsc-combined',
+    slug: 'mock-test/mpsc-combined',
+    title: 'MPSC Combined Prelims Mock Test (Group B & C) — Marathi',
+    shortCode: 'MPSC Mock',
+    desc: 'Free 100-question MPSC Group B & C prelims mock in Marathi and English, 60 minutes, −0.25 negative marking',
+    url: '/mock-test/mpsc-combined/',
+    category: 'Mock Tests',
+    badge: 'NEW',
+    keywords: 'mpsc mock test marathi mpsc combined prelims group b group c psi sti aso sarav chachani सराव चाचणी एमपीएससी',
+  },
+  {
+    type: 'tool',
     id: 'tool-signature-resizer',
     slug: '',
     title: 'Signature Resizer (10–20 KB, 140x60 px)',

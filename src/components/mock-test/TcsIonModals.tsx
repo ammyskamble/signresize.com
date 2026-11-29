@@ -1,11 +1,12 @@
 import React from 'react';
-import type { Question, TestManifest, CandidateResponse } from '../../types/mockTest';
+import type { Question, TestManifest, CandidateResponse, MockLang } from '../../types/mockTest';
+import { tr, loc, locOptions, fmtMark, penaltyLabel } from './mockI18n';
 
 interface InstructionsModalProps {
   isOpen: boolean;
   onClose: () => void;
   manifest: TestManifest;
-  lang: 'en' | 'hi';
+  lang: MockLang;
 }
 
 export const InstructionsModal: React.FC<InstructionsModalProps> = ({
@@ -21,7 +22,7 @@ export const InstructionsModal: React.FC<InstructionsModalProps> = ({
       <div className="relative max-h-[90vh] w-full max-w-3xl overflow-y-auto rounded-lg bg-white p-6 shadow-2xl dark:bg-slate-900 dark:text-slate-100">
         <div className="flex items-center justify-between border-b pb-3 dark:border-slate-800">
           <h2 className="text-xl font-bold text-slate-800 dark:text-white">
-            {lang === 'hi' ? 'परीक्षा निर्देश एवं सामान्य नियम' : 'General Exam Instructions'}
+            {tr(lang, 'General Exam Instructions', 'परीक्षा निर्देश एवं सामान्य नियम', 'परीक्षेच्या सर्वसाधारण सूचना')}
           </h2>
           <button
             onClick={onClose}
@@ -34,62 +35,54 @@ export const InstructionsModal: React.FC<InstructionsModalProps> = ({
         <div className="mt-4 space-y-4 text-sm leading-relaxed text-slate-600 dark:text-slate-300">
           <div>
             <h3 className="font-semibold text-slate-800 dark:text-white">
-              {lang === 'hi' ? '1. परीक्षा संरचना एवं अंकन:' : '1. Exam Structure & Marking Scheme:'}
+              {tr(lang, '1. Exam Structure & Marking Scheme:', '1. परीक्षा संरचना एवं अंकन:', '1. परीक्षेची रचना व गुणदान पद्धत:')}
             </h3>
             <ul className="mt-1 list-inside list-disc space-y-1 pl-2">
               <li>
-                {lang === 'hi'
-                  ? `कुल समय: ${manifest.durationMin} मिनट। कुल प्रश्न: ${manifest.questions.length}।`
-                  : `Total Duration: ${manifest.durationMin} minutes. Total Questions: ${manifest.questions.length}.`}
+                {tr(lang, `Total Duration: ${manifest.durationMin} minutes. Total Questions: ${manifest.questions.length}.`, `कुल समय: ${manifest.durationMin} मिनट। कुल प्रश्न: ${manifest.questions.length}।`, `एकूण वेळ: ${manifest.durationMin} मिनिटे. एकूण प्रश्न: ${manifest.questions.length}.`)}
               </li>
               <li>
-                {lang === 'hi'
-                  ? `प्रत्येक सही उत्तर के लिए +${manifest.marksPerCorrect} अंक प्रदान किया जाएगा।`
-                  : `+${manifest.marksPerCorrect} mark(s) awarded for each correct response.`}
+                {tr(lang, `+${manifest.marksPerCorrect} mark(s) awarded for each correct response.`, `प्रत्येक सही उत्तर के लिए +${manifest.marksPerCorrect} अंक प्रदान किया जाएगा।`, `प्रत्येक बरोबर उत्तरासाठी +${manifest.marksPerCorrect} गुण.`)}
               </li>
               <li>
                 <strong className="text-red-600 dark:text-red-400">
-                  {lang === 'hi'
-                    ? `प्रत्येक गलत उत्तर के लिए -${manifest.negativeMark < 0.3 ? '0.25' : manifest.negativeMark < 0.4 ? '1/3 (0.33)' : '0.50'} अंक काटा जाएगा।`
-                    : `Negative Marking: -${manifest.negativeMark < 0.3 ? '0.25' : manifest.negativeMark < 0.4 ? '1/3 (0.33)' : '0.50'} mark(s) will be deducted for each incorrect response.`}
+                  {tr(lang, `Negative Marking: ${penaltyLabel(manifest, lang)} will be deducted for each incorrect response.`, `प्रत्येक गलत उत्तर के लिए ${penaltyLabel(manifest, lang)} काटा जाएगा।`, `प्रत्येक चुकीच्या उत्तरासाठी ${penaltyLabel(manifest, lang)} वजा होतील.`)}
                 </strong>
               </li>
               <li>
-                {lang === 'hi'
-                  ? 'अनुत्तरित प्रश्नों के लिए कोई अंक नहीं काटा जाएगा।'
-                  : 'No marks are deducted for unattempted questions.'}
+                {tr(lang, 'No marks are deducted for unattempted questions.', 'अनुत्तरित प्रश्नों के लिए कोई अंक नहीं काटा जाएगा।', 'न सोडवलेल्या प्रश्नांसाठी गुण वजा होत नाहीत.')}
               </li>
             </ul>
           </div>
 
           <div>
             <h3 className="font-semibold text-slate-800 dark:text-white">
-              {lang === 'hi' ? '2. प्रश्न पैलेट प्रतीकों का अर्थ:' : '2. Question Palette Legend:'}
+              {tr(lang, '2. Question Palette Legend:', '2. प्रश्न पैलेट प्रतीकों का अर्थ:', '2. प्रश्न सूचीतील चिन्हांचा अर्थ:')}
             </h3>
             <div className="mt-2 grid grid-cols-1 gap-2 sm:grid-cols-2">
               <div className="flex items-center gap-2">
                 <span className="flex h-7 w-7 items-center justify-center rounded bg-emerald-600 text-xs font-bold text-white">
                   ✓
                 </span>
-                <span>{lang === 'hi' ? 'Answered (उत्तर दिया)' : 'Answered'}</span>
+                <span>{tr(lang, 'Answered', 'Answered (उत्तर दिया)', 'उत्तर दिले')}</span>
               </div>
               <div className="flex items-center gap-2">
                 <span className="flex h-7 w-7 items-center justify-center rounded bg-rose-600 text-xs font-bold text-white">
                   ✗
                 </span>
-                <span>{lang === 'hi' ? 'Not Answered (उत्तर नहीं दिया)' : 'Not Answered'}</span>
+                <span>{tr(lang, 'Not Answered', 'Not Answered (उत्तर नहीं दिया)', 'उत्तर दिले नाही')}</span>
               </div>
               <div className="flex items-center gap-2">
                 <span className="flex h-7 w-7 items-center justify-center rounded border border-slate-300 bg-slate-200 text-xs font-bold text-slate-700 dark:bg-slate-700 dark:text-slate-200">
                   -
                 </span>
-                <span>{lang === 'hi' ? 'Not Visited (देखा नहीं)' : 'Not Visited'}</span>
+                <span>{tr(lang, 'Not Visited', 'Not Visited (देखा नहीं)', 'पाहिले नाही')}</span>
               </div>
               <div className="flex items-center gap-2">
                 <span className="flex h-7 w-7 items-center justify-center rounded bg-purple-700 text-xs font-bold text-white">
                   ?
                 </span>
-                <span>{lang === 'hi' ? 'Marked for Review (पुनरावलोकन हेतु)' : 'Marked for Review'}</span>
+                <span>{tr(lang, 'Marked for Review', 'Marked for Review (पुनरावलोकन हेतु)', 'पुनरावलोकनासाठी चिन्हांकित')}</span>
               </div>
               <div className="flex items-center gap-2 sm:col-span-2">
                 <span className="relative flex h-7 w-7 items-center justify-center rounded bg-purple-700 text-xs font-bold text-white">
@@ -97,9 +90,7 @@ export const InstructionsModal: React.FC<InstructionsModalProps> = ({
                   <span className="absolute -bottom-0.5 -right-0.5 h-2.5 w-2.5 rounded-full bg-emerald-400 ring-1 ring-white" />
                 </span>
                 <span>
-                  {lang === 'hi'
-                    ? 'Answered & Marked for Review (मूल्यांकन में गिना जाएगा)'
-                    : 'Answered & Marked for Review (Evaluated in scoring)'}
+                  {tr(lang, 'Answered & Marked for Review (Evaluated in scoring)', 'Answered & Marked for Review (मूल्यांकन में गिना जाएगा)', 'उत्तर दिले व चिन्हांकित (गुणांकनात धरले जाईल)')}
                 </span>
               </div>
             </div>
@@ -107,23 +98,17 @@ export const InstructionsModal: React.FC<InstructionsModalProps> = ({
 
           <div>
             <h3 className="font-semibold text-slate-800 dark:text-white">
-              {lang === 'hi' ? '3. नेविगेशन एवं सबमिशन:' : '3. Navigation & Submission:'}
+              {tr(lang, '3. Navigation & Submission:', '3. नेविगेशन एवं सबमिशन:', '3. प्रश्नांमध्ये फिरणे व सबमिशन:')}
             </h3>
             <ul className="mt-1 list-inside list-disc space-y-1 pl-2">
               <li>
-                {lang === 'hi'
-                  ? 'आप किसी भी समय शीर्ष टैब द्वारा अनुभागों (Sections) के बीच स्वतंत्र रूप से जा सकते हैं।'
-                  : 'You can freely switch between Sections at any time.'}
+                {tr(lang, 'You can freely switch between Sections at any time.', 'आप किसी भी समय शीर्ष टैब द्वारा अनुभागों (Sections) के बीच स्वतंत्र रूप से जा सकते हैं।', 'तुम्ही कधीही विभाग बदलू शकता.')}
               </li>
               <li>
-                {lang === 'hi'
-                  ? 'उत्तर सुरक्षित करने के लिए हमेशा "Save & Next" बटन दबाएं।'
-                  : 'Always click "Save & Next" to save your answer.'}
+                {tr(lang, 'Always click "Save & Next" to save your answer.', 'उत्तर सुरक्षित करने के लिए हमेशा "Save & Next" बटन दबाएं।', 'उत्तर जतन करण्यासाठी नेहमी "जतन करा व पुढे" दाबा.')}
               </li>
               <li>
-                {lang === 'hi'
-                  ? 'समय समाप्त होने पर टेस्ट अपने-आप सबमिट हो जाएगा।'
-                  : 'The test will auto-submit when the countdown reaches 00:00.'}
+                {tr(lang, 'The test will auto-submit when the countdown reaches 00:00.', 'समय समाप्त होने पर टेस्ट अपने-आप सबमिट हो जाएगा।', 'वेळ 00:00 झाल्यावर परीक्षा आपोआप सबमिट होईल.')}
               </li>
             </ul>
           </div>
@@ -134,7 +119,7 @@ export const InstructionsModal: React.FC<InstructionsModalProps> = ({
             onClick={onClose}
             className="rounded bg-sky-600 px-5 py-2 font-medium text-white hover:bg-sky-700"
           >
-            {lang === 'hi' ? 'निर्देश बंद करें' : 'Close Instructions'}
+            {tr(lang, 'Close Instructions', 'निर्देश बंद करें', 'सूचना बंद करा')}
           </button>
         </div>
       </div>
@@ -146,7 +131,9 @@ interface QuestionPaperModalProps {
   isOpen: boolean;
   onClose: () => void;
   questions: Question[];
-  lang: 'en' | 'hi';
+  lang: MockLang;
+  marksPerCorrect: number;
+  negativeMark: number;
 }
 
 export const QuestionPaperModal: React.FC<QuestionPaperModalProps> = ({
@@ -154,6 +141,8 @@ export const QuestionPaperModal: React.FC<QuestionPaperModalProps> = ({
   onClose,
   questions,
   lang,
+  marksPerCorrect,
+  negativeMark,
 }) => {
   if (!isOpen) return null;
 
@@ -163,10 +152,10 @@ export const QuestionPaperModal: React.FC<QuestionPaperModalProps> = ({
         <div className="sticky top-0 z-10 flex items-center justify-between border-b bg-white pb-3 dark:border-slate-800 dark:bg-slate-900">
           <div>
             <h2 className="text-xl font-bold text-slate-800 dark:text-white">
-              {lang === 'hi' ? 'संपूर्ण प्रश्न पत्र (Question Paper View)' : 'Complete Question Paper View'}
+              {tr(lang, 'Complete Question Paper View', 'संपूर्ण प्रश्न पत्र (Question Paper View)', 'संपूर्ण प्रश्नपत्रिका')}
             </h2>
             <p className="text-xs text-slate-500">
-              {lang === 'hi' ? 'सभी प्रश्न एक साथ देखें' : 'View all questions simultaneously'}
+              {tr(lang, 'View all questions simultaneously', 'सभी प्रश्न एक साथ देखें', 'सर्व प्रश्न एकत्र पाहा')}
             </p>
           </div>
           <button
@@ -185,15 +174,15 @@ export const QuestionPaperModal: React.FC<QuestionPaperModalProps> = ({
             >
               <div className="flex items-center justify-between text-xs text-slate-500">
                 <span className="font-semibold text-slate-700 dark:text-slate-300">
-                  Q.{idx + 1} ({q.section.toUpperCase()} · {q.topicName[lang]})
+                  Q.{idx + 1} ({q.section.toUpperCase()} · {loc(q.topicName, lang)})
                 </span>
-                <span>Marks: +1.00, -0.33</span>
+                <span>{tr(lang, 'Marks', 'अंक', 'गुण')}: +{fmtMark(marksPerCorrect)}, -{fmtMark(negativeMark)}</span>
               </div>
               <p className="mt-2 text-sm font-medium text-slate-800 dark:text-slate-100">
-                {q.text[lang] || q.text.en}
+                {loc(q.text, lang)}
               </p>
               <div className="mt-3 grid grid-cols-1 gap-2 text-xs sm:grid-cols-2">
-                {(q.options[lang] || q.options.en).map((opt, oIdx) => (
+                {locOptions(q.options, lang).map((opt, oIdx) => (
                   <div
                     key={oIdx}
                     className="flex items-center gap-2 rounded border border-slate-100 bg-slate-50 p-2 dark:border-slate-800 dark:bg-slate-800/60"
@@ -214,7 +203,7 @@ export const QuestionPaperModal: React.FC<QuestionPaperModalProps> = ({
             onClick={onClose}
             className="rounded bg-slate-700 px-5 py-2 font-medium text-white hover:bg-slate-800"
           >
-            {lang === 'hi' ? 'परीक्षा स्क्रीन पर लौटें' : 'Return to Test'}
+            {tr(lang, 'Return to Test', 'परीक्षा स्क्रीन पर लौटें', 'परीक्षेकडे परत जा')}
           </button>
         </div>
       </div>
@@ -228,7 +217,7 @@ interface SubmitConfirmModalProps {
   onConfirm: () => void;
   manifest: TestManifest;
   responses: Record<string, CandidateResponse>;
-  lang: 'en' | 'hi';
+  lang: MockLang;
 }
 
 export const SubmitConfirmModal: React.FC<SubmitConfirmModalProps> = ({
@@ -260,41 +249,39 @@ export const SubmitConfirmModal: React.FC<SubmitConfirmModalProps> = ({
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4">
       <div className="relative w-full max-w-lg rounded-xl bg-white p-6 shadow-2xl dark:bg-slate-900 dark:text-slate-100">
         <h2 className="text-xl font-bold text-slate-800 dark:text-white">
-          {lang === 'hi' ? 'टेस्ट सबमिट करने की पुष्टि करें' : 'Confirm Test Submission'}
+          {tr(lang, 'Confirm Test Submission', 'टेस्ट सबमिट करने की पुष्टि करें', 'परीक्षा सबमिट करण्याची खात्री करा')}
         </h2>
         <p className="mt-1 text-sm text-slate-600 dark:text-slate-300">
-          {lang === 'hi'
-            ? 'क्या आप वाकई टेस्ट सबमिट करना चाहते हैं? सबमिशन के बाद आप उत्तर नहीं बदल सकेंगे।'
-            : 'Are you sure you want to submit your test? You cannot make further changes after submission.'}
+          {tr(lang, 'Are you sure you want to submit your test? You cannot make further changes after submission.', 'क्या आप वाकई टेस्ट सबमिट करना चाहते हैं? सबमिशन के बाद आप उत्तर नहीं बदल सकेंगे।', 'तुम्हाला खरोखर परीक्षा सबमिट करायची आहे का? सबमिट केल्यानंतर उत्तरे बदलता येणार नाहीत.')}
         </p>
 
         <div className="mt-4 overflow-hidden rounded-lg border border-slate-200 dark:border-slate-800">
           <table className="w-full text-left text-xs">
             <thead className="bg-slate-100 dark:bg-slate-800">
               <tr>
-                <th className="p-2 font-semibold">{lang === 'hi' ? 'स्थिति' : 'Status'}</th>
-                <th className="p-2 text-right font-semibold">{lang === 'hi' ? 'प्रश्न संख्या' : 'Count'}</th>
+                <th className="p-2 font-semibold">{tr(lang, 'Status', 'स्थिति', 'स्थिती')}</th>
+                <th className="p-2 text-right font-semibold">{tr(lang, 'Count', 'प्रश्न संख्या', 'संख्या')}</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
               <tr>
-                <td className="p-2 text-emerald-600 font-medium">✓ {lang === 'hi' ? 'उत्तर दिया (Answered)' : 'Answered'}</td>
+                <td className="p-2 text-emerald-600 font-medium">✓ {tr(lang, 'Answered', 'उत्तर दिया (Answered)', 'उत्तर दिले')}</td>
                 <td className="p-2 text-right font-bold">{answered}</td>
               </tr>
               <tr>
-                <td className="p-2 text-rose-600 font-medium">✗ {lang === 'hi' ? 'उत्तर नहीं दिया (Not Answered)' : 'Not Answered'}</td>
+                <td className="p-2 text-rose-600 font-medium">✗ {tr(lang, 'Not Answered', 'उत्तर नहीं दिया (Not Answered)', 'उत्तर दिले नाही')}</td>
                 <td className="p-2 text-right font-bold">{notAnswered}</td>
               </tr>
               <tr>
-                <td className="p-2 text-purple-600 font-medium">? {lang === 'hi' ? 'पुनरावलोकन हेतु (Marked for Review)' : 'Marked for Review'}</td>
+                <td className="p-2 text-purple-600 font-medium">? {tr(lang, 'Marked for Review', 'पुनरावलोकन हेतु (Marked for Review)', 'पुनरावलोकनासाठी चिन्हांकित')}</td>
                 <td className="p-2 text-right font-bold">{marked}</td>
               </tr>
               <tr>
-                <td className="p-2 text-purple-700 font-medium">?✓ {lang === 'hi' ? 'उत्तर दिया एवं चिह्नित (Answered & Marked)' : 'Answered & Marked'}</td>
+                <td className="p-2 text-purple-700 font-medium">?✓ {tr(lang, 'Answered & Marked', 'उत्तर दिया एवं चिह्नित (Answered & Marked)', 'उत्तर दिले व चिन्हांकित')}</td>
                 <td className="p-2 text-right font-bold">{markedAndAnswered}</td>
               </tr>
               <tr>
-                <td className="p-2 text-slate-500 font-medium">- {lang === 'hi' ? 'देखा नहीं (Not Visited)' : 'Not Visited'}</td>
+                <td className="p-2 text-slate-500 font-medium">- {tr(lang, 'Not Visited', 'देखा नहीं (Not Visited)', 'पाहिले नाही')}</td>
                 <td className="p-2 text-right font-bold">{notVisited}</td>
               </tr>
             </tbody>
@@ -306,13 +293,13 @@ export const SubmitConfirmModal: React.FC<SubmitConfirmModalProps> = ({
             onClick={onClose}
             className="rounded border border-slate-300 px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-50 dark:border-slate-700 dark:text-slate-300 dark:hover:bg-slate-800"
           >
-            {lang === 'hi' ? 'रद्द करें (वापस जाएं)' : 'Cancel & Resume'}
+            {tr(lang, 'Cancel & Resume', 'रद्द करें (वापस जाएं)', 'रद्द करा व पुढे सोडवा')}
           </button>
           <button
             onClick={onConfirm}
             className="rounded bg-emerald-600 px-5 py-2 text-sm font-bold text-white shadow hover:bg-emerald-700"
           >
-            {lang === 'hi' ? 'हाँ, सबमिट करें' : 'Yes, Submit Test'}
+            {tr(lang, 'Yes, Submit Test', 'हाँ, सबमिट करें', 'होय, सबमिट करा')}
           </button>
         </div>
       </div>

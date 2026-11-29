@@ -1,0 +1,120 @@
+---
+// src/pages/mock-test/mpsc-combined/[testId].astro
+import '../../../styles/global.css';
+import '../../../styles/minimal-borders.css';
+import GoogleAnalytics from '../../../components/GoogleAnalytics.astro';
+import ThemeScript from '../../../components/ThemeScript.astro';
+import { getTestsByExam } from '../../../data/mock-tests';
+import { MockTestEngine } from '../../../components/mock-test/MockTestEngine';
+
+export function getStaticPaths() {
+  const tests = getTestsByExam('mpsc-combined');
+  return tests.map((test) => ({
+    params: { testId: test.slug },
+    props: { manifest: test },
+  }));
+}
+
+const { manifest } = Astro.props;
+
+if (!manifest) {
+  return Astro.redirect('/mock-test/mpsc-combined/');
+}
+
+const pageTitle = `${manifest.title.mr} | ${manifest.title.en} — Free, No Login | SignResize`;
+const pageDescription = `${manifest.title.en}: ${manifest.questions.length} questions, ${manifest.durationMin} minutes, −${manifest.negativeMark} per wrong answer, in Marathi and English. Free MPSC Group B & C practice test with category-wise cut-off comparison, topic-wise weakness report and solutions.`;
+const canonicalUrl = `https://signresize.in/mock-test/mpsc-combined/${manifest.slug}/`;
+---
+
+<!doctype html>
+<html lang="mr-IN" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:locale" content="mr_IN" />
+    <meta property="og:image" content="https://signresize.in/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content="https://signresize.in/og-image.png" />
+
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://signresize.in/' },
+        { '@type': 'ListItem', position: 2, name: 'Mock Tests', item: 'https://signresize.in/mock-test/' },
+        { '@type': 'ListItem', position: 3, name: 'MPSC Combined Prelims', item: 'https://signresize.in/mock-test/mpsc-combined/' },
+        { '@type': 'ListItem', position: 4, name: manifest.title.en, item: canonicalUrl },
+      ],
+    })} />
+  </head>
+  <body class="min-h-screen bg-slate-100 text-slate-800 antialiased dark:bg-slate-950 dark:text-slate-100">
+    <div id="mock-test-root">
+      <MockTestEngine client:only="react" manifest={manifest} />
+    </div>
+
+    {/* Pre-rendered crawlable content below the interactive engine */}
+    <aside class="mx-auto mt-12 max-w-4xl px-4 py-8 text-xs text-slate-600 dark:text-slate-400">
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+        <h2 class="text-sm font-bold text-slate-900 dark:text-white">
+          {manifest.title.mr} · {manifest.title.en}
+        </h2>
+        <p class="mt-1 leading-relaxed">
+          ही सराव चाचणी एमपीएससी गट ब व गट क संयुक्त पूर्व परीक्षेच्या स्वरूपानुसार तयार केली आहे: {manifest.questions.length} प्रश्न,
+          {manifest.durationMin} मिनिटे, प्रत्येक बरोबर उत्तरास {manifest.marksPerCorrect} गुण आणि चुकीच्या उत्तरास {manifest.negativeMark} गुण वजा.
+          This practice test follows the MPSC Group B &amp; C Combined Prelims pattern. The real exam is an OMR paper; this online version
+          keeps its pattern, marking and bilingual Marathi–English questions.
+        </p>
+
+        {manifest.syllabusTopics && manifest.syllabusTopics.length > 0 && (
+          <div class="mt-4">
+            <h3 class="font-bold text-slate-800 dark:text-slate-200">अभ्यासक्रम · Syllabus covered:</h3>
+            <ul class="mt-1 list-inside list-disc space-y-1">
+              {manifest.syllabusTopics.map((topic) => (
+                <li>{topic.mr} ({topic.en})</li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        {manifest.sampleQuestionsPreview && manifest.sampleQuestionsPreview.length > 0 && (
+          <div class="mt-4">
+            <h3 class="font-bold text-slate-800 dark:text-slate-200">नमुना प्रश्न · Sample questions:</h3>
+            <ul class="mt-1 list-inside list-decimal space-y-1">
+              {manifest.sampleQuestionsPreview.map((s) => (
+                <li>{s.q.mr} — <strong>{s.a.mr}</strong></li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        <div class="mt-6 border-t border-slate-100 pt-4 dark:border-slate-800">
+          <a href="/mock-test/mpsc-combined/" class="font-semibold text-orange-600 hover:underline dark:text-orange-400">
+            ← सर्व एमपीएससी सराव चाचण्या · All MPSC mock tests
+          </a>
+        </div>
+      </div>
+    </aside>
+  </body>
+</html>

@@ -16,9 +16,19 @@ export type QuestionState =
   | 'MARKED_FOR_REVIEW'
   | 'ANSWERED_AND_MARKED_FOR_REVIEW';
 
+export type MockLang = 'en' | 'hi' | 'mr';
+
 export interface LocalizedString {
   en: string;
-  hi: string;
+  hi?: string;
+  mr?: string;
+}
+
+/** A selectable reservation category with its previous-year benchmark cut-off. */
+export interface CutoffCategory {
+  id: string;
+  label: LocalizedString;
+  cutoff: number;
 }
 
 export interface Question {
@@ -32,10 +42,13 @@ export interface Question {
   image?: string | null;
   options: {
     en: string[];
-    hi: string[];
+    hi?: string[];
+    mr?: string[];
   };
   answer: number; // 0-indexed: 0=A, 1=B, 2=C, 3=D
   solution: LocalizedString;
+  /** For current-affairs questions: month the fact was checked (YYYY-MM). */
+  asOf?: string;
 }
 
 export interface TestSection {
@@ -57,6 +70,18 @@ export interface TestManifest {
   negativeMark: number; // e.g. 0.3333333333333333 for 1/3 mark
   sections: TestSection[];
   questions: Question[];
+  /** Languages offered for this test, first one is the default. Defaults to ['en', 'hi']. */
+  languages?: MockLang[];
+  /** 'tcs-ion' (default) shows TCS iON CBT branding; 'neutral' is used for OMR-pattern exams such as MPSC. */
+  interfaceStyle?: 'tcs-ion' | 'neutral';
+  /** Short badge shown in the exam header when interfaceStyle is 'neutral', e.g. 'MPSC'. */
+  brandShort?: string;
+  /** Pass-only paper (e.g. CSAT): minimum percentage of max marks needed to qualify. */
+  qualifyingPct?: number;
+  /** Per-exam reservation categories with benchmark cut-offs. Overrides categoryCutoffs. */
+  categories?: CutoffCategory[];
+  /** Where the benchmark cut-offs come from, shown on the result screen. */
+  cutoffNote?: LocalizedString;
   categoryCutoffs?: {
     UR: number;
     OBC: number;
@@ -124,7 +149,7 @@ export interface TestResultSummary {
   speedQPerMin: number;
   sections: SectionSummary[];
   topicWeakness: TopicWeaknessItem[];
-  userCategory?: 'UR' | 'OBC' | 'SC' | 'ST' | 'EWS';
+  userCategory?: string;
   cutoffComparison?: {
     category: string;
     targetCutoff: number;
@@ -140,8 +165,8 @@ export interface AttemptState {
   currentSectionId: SectionId;
   currentQuestionIndex: number; // within current section or global
   responses: Record<string, CandidateResponse>;
-  defaultLanguage: 'en' | 'hi';
-  currentLanguage: 'en' | 'hi';
+  defaultLanguage: MockLang;
+  currentLanguage: MockLang;
   isSubmitted: boolean;
   submittedAt?: number;
   result?: TestResultSummary;
@@ -177,6 +202,10 @@ export interface ExamInfo {
     SC: number;
     ST: number;
   };
+  /** Per-exam categories; when present the hub page lists these instead of categoryCutoffs. */
+  categories?: CutoffCategory[];
+  /** Languages the papers are offered in. Defaults to ['en', 'hi']. */
+  languages?: MockLang[];
   documentToolUrl: string;
   documentToolLabel: string;
 }

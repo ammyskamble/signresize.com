@@ -8,7 +8,9 @@ import type {
   TopicWeaknessItem,
   AttemptHistoryItem,
   SectionId,
+  LocalizedString,
 } from '../types/mockTest';
+import { getCategories } from '../components/mock-test/mockI18n';
 
 const ATTEMPT_PREFIX = 'signresize_mock_attempt_';
 const HISTORY_KEY = 'signresize_mock_history';
@@ -74,9 +76,9 @@ export function saveToHistory(item: AttemptHistoryItem): void {
 }
 
 /**
- * Evaluates candidate responses according to verified CEN 06/2025 rules:
- * - 1 mark per correct answer
- * - Exactly 1/3 mark (0.3333...) deducted per wrong answer
+ * Evaluates candidate responses using the manifest's own marking scheme:
+ * - manifest.marksPerCorrect per correct answer
+ * - manifest.negativeMark deducted per wrong answer
  * - 'ANSWERED_AND_MARKED_FOR_REVIEW' is evaluated as answered (official TCS iON rule)
  * - 'MARKED_FOR_REVIEW' without chosen option is not evaluated
  */
@@ -84,7 +86,7 @@ export function calculateTestResult(
   manifest: TestManifest,
   responses: Record<string, CandidateResponse>,
   totalTimeSpentSec: number,
-  userCategory: 'UR' | 'OBC' | 'SC' | 'ST' | 'EWS' = 'UR'
+  userCategory?: string
 ): TestResultSummary {
   let correctCount = 0;
   let incorrectCount = 0;
@@ -113,7 +115,7 @@ export function calculateTestResult(
     string,
     {
       topic: string;
-      topicName: { en: string; hi: string };
+      topicName: LocalizedString;
       sectionId: SectionId;
       total: number;
       attempted: number;
@@ -123,7 +125,7 @@ export function calculateTestResult(
     }
   > = {};
 
-  const negativePenalty = manifest.negativeMark; // 0.3333333333333333
+  const negativePenalty = manifest.negativeMark;
 
   manifest.questions.forEach((q) => {
     const resp = responses[q.id];
@@ -239,17 +241,10 @@ export function calculateTestResult(
     return a.accuracyPct - b.accuracyPct;
   });
 
-  // Category cutoff comparison
-  // Historical NTPC CBT-1 normalised cutoffs: UR: 74, OBC: 68, EWS: 62, SC: 58, ST: 52
-  const defaultCutoffs = {
-    UR: 72,
-    OBC: 67,
-    EWS: 63,
-    SC: 57,
-    ST: 51,
-  };
-  const activeCutoffs = manifest.categoryCutoffs || defaultCutoffs;
-  const targetCutoff = activeCutoffs[userCategory] || 70;
+  // Category cutoff comparison (first category is the default, e.g. UR / Open)
+  const categories = getCategories(manifest);
+  const category = categories.find((c) => c.id === userCategory) || categories[0];
+  const targetCutoff = category?.cutoff ?? 0;
   const diff = Number((netScore - targetCutoff).toFixed(2));
 
   return {
@@ -273,9 +268,9 @@ export function calculateTestResult(
     speedQPerMin,
     sections: Object.values(sectionMap),
     topicWeakness,
-    userCategory,
+    userCategory: category?.id,
     cutoffComparison: {
-      category: userCategory,
+      category: category?.id ?? '',
       targetCutoff,
       diff,
       qualified: diff >= 0,

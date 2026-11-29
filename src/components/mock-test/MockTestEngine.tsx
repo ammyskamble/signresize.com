@@ -5,7 +5,9 @@ import type {
   CandidateResponse,
   SectionId,
   QuestionState,
+  MockLang,
 } from '../../types/mockTest';
+import { tr, loc, locOptions, fmtMark, penaltyLabel, getLanguages, LANG_LABELS } from './mockI18n';
 import {
   loadAttempt,
   saveAttempt,
@@ -26,6 +28,8 @@ interface MockTestEngineProps {
 }
 
 export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
+  const languages = getLanguages(manifest);
+  const isNeutral = manifest.interfaceStyle === 'neutral';
   // Test Lifecycle: 'intro' | 'running' | 'result'
   const [phase, setPhase] = useState<'intro' | 'running' | 'result'>('intro');
   const [hasSavedAttempt, setHasSavedAttempt] = useState<boolean>(false);
@@ -38,8 +42,8 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState<number>(0);
   const [responses, setResponses] = useState<Record<string, CandidateResponse>>({});
   const [remainingSec, setRemainingSec] = useState<number>(manifest.durationMin * 60);
-  const [defaultLanguage, setDefaultLanguage] = useState<'en' | 'hi'>('en');
-  const [activeLang, setActiveLang] = useState<'en' | 'hi'>('en');
+  const [defaultLanguage, setDefaultLanguage] = useState<MockLang>(languages[0]);
+  const [activeLang, setActiveLang] = useState<MockLang>(languages[0]);
 
   // Modals & Panels
   const [showInstructions, setShowInstructions] = useState<boolean>(false);
@@ -323,32 +327,35 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
           <div className="flex flex-col justify-between gap-4 border-b pb-6 sm:flex-row sm:items-center dark:border-slate-800">
             <div>
               <span className="inline-block rounded-full bg-sky-100 px-3 py-1 text-xs font-bold text-sky-800 dark:bg-sky-950 dark:text-sky-300">
-                TCS iON CBT Exam Interface
+                {isNeutral
+                  ? tr(defaultLanguage, 'Free Online Practice Test', 'मुफ्त ऑनलाइन अभ्यास परीक्षा', 'मोफत ऑनलाइन सराव परीक्षा')
+                  : 'TCS iON CBT Exam Interface'}
               </span>
               <h1 className="mt-2 text-2xl font-black text-slate-900 sm:text-3xl dark:text-white">
-                {manifest.title[defaultLanguage] || manifest.title.en}
+                {loc(manifest.title, defaultLanguage)}
               </h1>
               <p className="mt-1 text-sm text-slate-500">
-                {manifest.subtitle[defaultLanguage] || manifest.subtitle.en}
+                {loc(manifest.subtitle, defaultLanguage)}
               </p>
             </div>
 
             {/* Language Preference */}
             <div className="flex items-center gap-2">
               <label className="text-xs font-semibold text-slate-600 dark:text-slate-300">
-                Default Language:
+                {tr(defaultLanguage, 'Default Language:', 'डिफ़ॉल्ट भाषा:', 'प्रश्नांची भाषा:')}
               </label>
               <select
                 value={defaultLanguage}
                 onChange={(e) => {
-                  const val = e.target.value as 'en' | 'hi';
+                  const val = e.target.value as MockLang;
                   setDefaultLanguage(val);
                   setActiveLang(val);
                 }}
                 className="rounded-lg border border-slate-300 bg-slate-50 px-3 py-1.5 text-xs font-bold text-slate-800 dark:border-slate-700 dark:bg-slate-800 dark:text-white"
               >
-                <option value="en">English</option>
-                <option value="hi">हिन्दी (Hindi)</option>
+                {languages.map((l) => (
+                  <option key={l} value={l}>{LANG_LABELS[l]}</option>
+                ))}
               </select>
             </div>
           </div>
@@ -360,10 +367,10 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
                 <span className="text-2xl">💾</span>
                 <div>
                   <h3 className="text-sm font-bold text-amber-900 dark:text-amber-200">
-                    Incomplete Attempt Found
+                    {tr(defaultLanguage, 'Incomplete Attempt Found', 'अधूरा प्रयास मिला', 'अपूर्ण प्रयत्न सापडला')}
                   </h3>
                   <p className="text-xs text-amber-800 dark:text-amber-300">
-                    You have an auto-saved attempt on this device. You can resume without losing your answers or start afresh.
+                    {tr(defaultLanguage, 'You have an auto-saved attempt on this device. You can resume without losing your answers or start afresh.', 'इस डिवाइस पर आपका प्रयास सेव है। आप उत्तर खोए बिना फिर से शुरू कर सकते हैं या नया टेस्ट शुरू कर सकते हैं।', 'या डिव्हाइसवर तुमचा प्रयत्न जतन आहे. उत्तरे न गमावता पुढे सुरू करा किंवा नव्याने सुरुवात करा.')}
                   </p>
                 </div>
               </div>
@@ -372,13 +379,13 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
                   onClick={resumeTest}
                   className="rounded-lg bg-amber-600 px-4 py-2 text-xs font-bold text-white shadow hover:bg-amber-700"
                 >
-                  Resume Test →
+                  {tr(defaultLanguage, 'Resume Test →', 'टेस्ट जारी रखें →', 'पुढे सुरू करा →')}
                 </button>
                 <button
                   onClick={startFreshTest}
                   className="rounded-lg border border-slate-300 bg-white px-3 py-2 text-xs font-semibold text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300"
                 >
-                  Start Fresh
+                  {tr(defaultLanguage, 'Start Fresh', 'नया शुरू करें', 'नव्याने सुरू करा')}
                 </button>
               </div>
             </div>
@@ -387,27 +394,27 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
           {/* Official Spec Box (Verified CEN 06/2025) */}
           <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
             <div className="rounded-xl border border-slate-100 bg-slate-50 p-3.5 dark:border-slate-800 dark:bg-slate-800/40">
-              <span className="text-[11px] font-semibold text-slate-400">Total Questions</span>
+              <span className="text-[11px] font-semibold text-slate-400">{tr(defaultLanguage, 'Total Questions', 'कुल प्रश्न', 'एकूण प्रश्न')}</span>
               <p className="mt-0.5 text-xl font-black text-slate-800 dark:text-white">
-                {manifest.questions.length} Qs
+                {manifest.questions.length}
               </p>
             </div>
             <div className="rounded-xl border border-slate-100 bg-slate-50 p-3.5 dark:border-slate-800 dark:bg-slate-800/40">
-              <span className="text-[11px] font-semibold text-slate-400">Total Duration</span>
+              <span className="text-[11px] font-semibold text-slate-400">{tr(defaultLanguage, 'Total Duration', 'कुल समय', 'एकूण वेळ')}</span>
               <p className="mt-0.5 text-xl font-black text-slate-800 dark:text-white">
-                {manifest.durationMin} Minutes
+                {manifest.durationMin} {tr(defaultLanguage, 'Minutes', 'मिनट', 'मिनिटे')}
               </p>
             </div>
             <div className="rounded-xl border border-slate-100 bg-slate-50 p-3.5 dark:border-slate-800 dark:bg-slate-800/40">
-              <span className="text-[11px] font-semibold text-slate-400">Marking Scheme</span>
+              <span className="text-[11px] font-semibold text-slate-400">{tr(defaultLanguage, 'Marks per Question', 'प्रति प्रश्न अंक', 'प्रत्येक प्रश्नास गुण')}</span>
               <p className="mt-0.5 text-xl font-black text-emerald-600">
-                +{manifest.marksPerCorrect}.0 Mark{manifest.marksPerCorrect > 1 ? 's' : ''}
+                +{fmtMark(manifest.marksPerCorrect)}
               </p>
             </div>
             <div className="rounded-xl border border-slate-100 bg-slate-50 p-3.5 dark:border-slate-800 dark:bg-slate-800/40">
-              <span className="text-[11px] font-semibold text-slate-400">Negative Penalty</span>
+              <span className="text-[11px] font-semibold text-slate-400">{tr(defaultLanguage, 'Negative Penalty', 'नकारात्मक अंकन', 'नकारात्मक गुण')}</span>
               <p className="mt-0.5 text-xl font-black text-rose-600">
-                -{manifest.negativeMark < 0.3 ? '0.25' : manifest.negativeMark < 0.4 ? '1/3 (0.33)' : '0.50'}
+                {penaltyLabel(manifest, defaultLanguage)}
               </p>
             </div>
           </div>
@@ -415,7 +422,7 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
           {/* Sectional Structure */}
           <div className="mt-6">
             <h2 className="text-sm font-bold uppercase tracking-wider text-slate-500">
-              Section Structure (Indicative Distribution):
+              {tr(defaultLanguage, 'Section Structure (Indicative Distribution):', 'खंड संरचना (अनुमानित वितरण):', 'विभागवार रचना (अंदाजे विभागणी):')}
             </h2>
             <div className="mt-2 space-y-2">
               {manifest.sections.map((sec) => (
@@ -424,10 +431,10 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
                   className="flex items-center justify-between rounded-lg border border-slate-100 bg-slate-50/80 px-4 py-2.5 text-xs dark:border-slate-800 dark:bg-slate-800/30"
                 >
                   <span className="font-bold text-slate-800 dark:text-slate-200">
-                    {sec.name[defaultLanguage] || sec.name.en}
+                    {loc(sec.name, defaultLanguage)}
                   </span>
                   <span className="font-semibold text-sky-600 dark:text-sky-400">
-                    {sec.questionCount} Questions ({manifest.marksPerCorrect} mark{manifest.marksPerCorrect > 1 ? 's' : ''} each)
+                    {tr(defaultLanguage, `${sec.questionCount} Questions (${fmtMark(manifest.marksPerCorrect)} mark${manifest.marksPerCorrect === 1 ? '' : 's'} each)`, `${sec.questionCount} प्रश्न (प्रत्येक ${fmtMark(manifest.marksPerCorrect)} अंक)`, `${sec.questionCount} प्रश्न (प्रत्येकी ${fmtMark(manifest.marksPerCorrect)} गुण)`)}
                   </span>
                 </div>
               ))}
@@ -436,17 +443,52 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
 
           {/* Verified Official Rules Notice */}
           <div className="mt-6 rounded-xl border border-sky-100 bg-sky-50/50 p-4 text-xs text-sky-900 dark:border-sky-900/30 dark:bg-sky-950/20 dark:text-sky-300">
-            <p className="font-bold">⚠️ Official Exam Guidelines ({manifest.examTitle[defaultLanguage] || manifest.examTitle.en}):</p>
+            <p className="font-bold">⚠️ {tr(defaultLanguage, 'Exam Guidelines', 'परीक्षा दिशानिर्देश', 'परीक्षेचे नियम')} ({loc(manifest.examTitle, defaultLanguage)}):</p>
             <ul className="mt-1 list-inside list-disc space-y-1">
               <li>
-                <strong>Marking & Penalty:</strong> +{manifest.marksPerCorrect} mark(s) per correct response; -{manifest.negativeMark < 0.3 ? '0.25' : manifest.negativeMark < 0.4 ? '1/3 (0.33)' : '0.50'} per incorrect response.
+                {tr(
+                  defaultLanguage,
+                  `Marking & Penalty: +${fmtMark(manifest.marksPerCorrect)} per correct response; ${penaltyLabel(manifest, defaultLanguage)} per incorrect response.`,
+                  `अंकन: सही उत्तर पर +${fmtMark(manifest.marksPerCorrect)}; गलत उत्तर पर ${penaltyLabel(manifest, defaultLanguage)}।`,
+                  `गुणदान: बरोबर उत्तरास +${fmtMark(manifest.marksPerCorrect)}; चुकीच्या उत्तरास ${penaltyLabel(manifest, defaultLanguage)}.`
+                )}
+              </li>
+              {manifest.qualifyingPct !== undefined && (
+                <li>
+                  {tr(
+                    defaultLanguage,
+                    `Qualifying paper: you need at least ${manifest.qualifyingPct}% of the total marks.`,
+                    `क्वालीफाइंग पेपर: कुल अंकों के कम से कम ${manifest.qualifyingPct}% आवश्यक।`,
+                    `पात्रता पेपर: एकूण गुणांच्या किमान ${manifest.qualifyingPct}% गुण आवश्यक.`
+                  )}
+                </li>
+              )}
+              <li>
+                {tr(
+                  defaultLanguage,
+                  `Free Section Navigation: You can switch between sections at any point during the ${manifest.durationMin} minutes.`,
+                  `खंड बदलना: ${manifest.durationMin} मिनट में कभी भी खंड बदल सकते हैं।`,
+                  `विभाग बदलणे: ${manifest.durationMin} मिनिटांत कधीही विभाग बदलता येतो.`
+                )}
               </li>
               <li>
-                <strong>Free Section Navigation:</strong> You can switch between sections at any point during the {manifest.durationMin} minutes.
+                {tr(
+                  defaultLanguage,
+                  'Answered & Marked for Review: Questions that are answered and marked for review WILL be evaluated in your final score.',
+                  'उत्तर दिया एवं चिह्नित: ऐसे प्रश्न अंतिम स्कोर में गिने जाएंगे।',
+                  'उत्तर दिले व चिन्हांकित: असे प्रश्न अंतिम गुणांत धरले जातील.'
+                )}
               </li>
-              <li>
-                <strong>Answered & Marked for Review:</strong> Questions that are answered and marked for review WILL be evaluated in your final score.
-              </li>
+              {isNeutral && (
+                <li>
+                  {tr(
+                    defaultLanguage,
+                    'The real exam is an OMR paper: this online test follows its pattern and marking, not its answer-sheet format.',
+                    'वास्तविक परीक्षा OMR आधारित है: यह ऑनलाइन टेस्ट उसी पैटर्न और अंकन का पालन करता है।',
+                    'मूळ परीक्षा OMR उत्तरपत्रिकेवर होते: ही ऑनलाइन परीक्षा तिचा पॅटर्न व गुणदान पाळते.'
+                  )}
+                </li>
+              )}
             </ul>
           </div>
 
@@ -460,7 +502,14 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
               className="mt-1 h-4 w-4 rounded border-slate-300 text-sky-600 focus:ring-sky-500"
             />
             <label htmlFor="agree-rules" className="text-xs text-slate-600 select-none dark:text-slate-300">
-              I have read and understood all the instructions, negative marking rules (-{manifest.negativeMark < 0.3 ? '0.25' : manifest.negativeMark < 0.4 ? '1/3' : '0.50'}), and question palette guidelines. I am ready to take the mock test in the real TCS iON exam interface.
+              {isNeutral
+                ? tr(
+                    defaultLanguage,
+                    `I have read and understood all the instructions, negative marking rules (${penaltyLabel(manifest, defaultLanguage)}), and question palette guidelines. I am ready to take the mock test.`,
+                    `मैंने सभी निर्देश, नकारात्मक अंकन (${penaltyLabel(manifest, defaultLanguage)}) और प्रश्न पैलेट नियम पढ़ लिए हैं। मैं मॉक टेस्ट के लिए तैयार हूँ।`,
+                    `मी सर्व सूचना, नकारात्मक गुणांचे नियम (${penaltyLabel(manifest, defaultLanguage)}) आणि प्रश्न सूचीचे नियम वाचले व समजून घेतले आहेत. मी सराव परीक्षेसाठी तयार आहे.`
+                  )
+                : `I have read and understood all the instructions, negative marking rules (${penaltyLabel(manifest, defaultLanguage)}), and question palette guidelines. I am ready to take the mock test in the real TCS iON exam interface.`}
             </label>
           </div>
 
@@ -475,7 +524,7 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
                   : 'cursor-not-allowed bg-slate-300 dark:bg-slate-700'
               }`}
             >
-              I Am Ready to Begin →
+              {tr(defaultLanguage, 'I Am Ready to Begin →', 'मैं शुरू करने के लिए तैयार हूँ →', 'परीक्षा सुरू करा →')}
             </button>
           </div>
         </div>
@@ -503,11 +552,11 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
       <header className="flex h-14 shrink-0 items-center justify-between border-b border-slate-300 bg-slate-800 px-4 text-white shadow-md">
         <div className="flex items-center gap-3">
           <span className="rounded bg-sky-500 px-2 py-0.5 text-xs font-black tracking-wider uppercase">
-            TCS iON
+            {isNeutral ? manifest.brandShort || 'MOCK' : 'TCS iON'}
           </span>
           <div className="hidden sm:block">
             <h1 className="text-xs font-bold sm:text-sm">
-              {manifest.title[activeLang] || manifest.title.en}
+              {loc(manifest.title, activeLang)}
             </h1>
           </div>
         </div>
@@ -528,14 +577,15 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
 
           {/* Language Switcher */}
           <div className="flex items-center gap-1">
-            <span className="hidden text-xs text-slate-300 md:inline">View In:</span>
+            <span className="hidden text-xs text-slate-300 md:inline">{tr(activeLang, 'View In:', 'भाषा:', 'भाषा:')}</span>
             <select
               value={activeLang}
-              onChange={(e) => setActiveLang(e.target.value as any)}
+              onChange={(e) => setActiveLang(e.target.value as MockLang)}
               className="rounded border border-slate-600 bg-slate-700 px-2 py-1 text-xs font-semibold text-white focus:outline-none"
             >
-              <option value="en">English</option>
-              <option value="hi">हिन्दी</option>
+              {languages.map((l) => (
+                <option key={l} value={l}>{LANG_LABELS[l]}</option>
+              ))}
             </select>
           </div>
 
@@ -544,7 +594,7 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
             onClick={() => setShowQuestionPaper(true)}
             className="hidden rounded bg-slate-700 px-2.5 py-1 text-xs font-medium text-slate-200 hover:bg-slate-600 md:block"
           >
-            Question Paper
+            {tr(activeLang, 'Question Paper', 'प्रश्न पत्र', 'प्रश्नपत्रिका')}
           </button>
 
           {/* Instructions Button */}
@@ -552,7 +602,7 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
             onClick={() => setShowInstructions(true)}
             className="hidden rounded bg-slate-700 px-2.5 py-1 text-xs font-medium text-slate-200 hover:bg-slate-600 md:block"
           >
-            Instructions
+            {tr(activeLang, 'Instructions', 'निर्देश', 'सूचना')}
           </button>
 
           {/* Mobile Palette Toggle */}
@@ -560,7 +610,7 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
             onClick={() => setIsPaletteOpenMobile(!isPaletteOpenMobile)}
             className="rounded bg-sky-600 px-2.5 py-1 text-xs font-bold text-white lg:hidden"
           >
-            {isPaletteOpenMobile ? 'Close Palette' : `Questions (${manifest.questions.length})`}
+            {isPaletteOpenMobile ? tr(activeLang, 'Close Palette', 'बंद करें', 'बंद करा') : `${tr(activeLang, 'Questions', 'प्रश्न', 'प्रश्न')} (${manifest.questions.length})`}
           </button>
         </div>
       </header>
@@ -572,7 +622,7 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
           {/* Section Tabs */}
           <div className="flex items-center gap-1 border-b border-slate-200 pb-2 dark:border-slate-800">
             <span className="mr-2 text-xs font-bold uppercase tracking-wider text-slate-400">
-              Sections:
+              {tr(activeLang, 'Sections:', 'खंड:', 'विभाग:')}
             </span>
             {manifest.sections.map((sec) => (
               <button
@@ -587,7 +637,7 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
                     : 'text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800'
                 }`}
               >
-                {sec.name[activeLang] || sec.name.en} ({sec.questionCount})
+                {loc(sec.name, activeLang)} ({sec.questionCount})
               </button>
             ))}
           </div>
@@ -596,17 +646,17 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
           <div className="mt-3 flex items-center justify-between border-b border-slate-100 pb-2 text-xs dark:border-slate-800">
             <div className="flex items-center gap-2">
               <span className="rounded bg-slate-100 px-2 py-0.5 font-bold text-slate-800 dark:bg-slate-800 dark:text-slate-200">
-                Question No. {currentQuestionIndex + 1}
+                {tr(activeLang, 'Question No.', 'प्रश्न क्र.', 'प्रश्न क्र.')} {currentQuestionIndex + 1}
               </span>
               <span className="text-slate-500">
-                · Topic: <strong>{currentQ?.topicName[activeLang] || currentQ?.topicName.en}</strong>
+                · {tr(activeLang, 'Topic', 'विषय', 'घटक')}: <strong>{loc(currentQ?.topicName, activeLang)}</strong>
               </span>
             </div>
 
             <div className="flex items-center gap-3">
-              <span className="font-semibold text-emerald-600">Marks: +{manifest.marksPerCorrect}.00</span>
+              <span className="font-semibold text-emerald-600">{tr(activeLang, 'Marks', 'अंक', 'गुण')}: +{fmtMark(manifest.marksPerCorrect)}</span>
               <span className="font-semibold text-rose-600">
-                Negative: -{manifest.negativeMark < 0.3 ? '0.25' : manifest.negativeMark < 0.4 ? '0.33' : '0.50'}
+                {tr(activeLang, 'Negative', 'नकारात्मक', 'नकारात्मक')}: -{fmtMark(manifest.negativeMark)}
               </span>
             </div>
           </div>
@@ -614,12 +664,12 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
           {/* Question Text */}
           <div className="mt-4 flex-1">
             <div className="text-sm font-semibold leading-relaxed text-slate-900 sm:text-base dark:text-slate-100">
-              {currentQ?.text[activeLang] || currentQ?.text.en}
+              {loc(currentQ?.text, activeLang)}
             </div>
 
             {/* Options List */}
             <div className="mt-6 space-y-3">
-              {(currentQ?.options[activeLang] || currentQ?.options.en).map(
+              {(currentQ ? locOptions(currentQ.options, activeLang) : []).map(
                 (opt, oIdx) => {
                   const isChecked = currentResponse?.chosenOption === oIdx;
 
@@ -659,13 +709,13 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
                 onClick={handleMarkForReviewAndNext}
                 className="rounded border border-purple-600 px-3 py-2 text-xs font-bold text-purple-700 hover:bg-purple-50 dark:text-purple-300 dark:hover:bg-purple-950/50"
               >
-                {activeLang === 'hi' ? 'चिह्नित करें एवं अगला' : 'Mark for Review & Next'}
+                {tr(activeLang, 'Mark for Review & Next', 'चिह्नित करें एवं अगला', 'पुनरावलोकनासाठी चिन्हांकित करा व पुढे')}
               </button>
               <button
                 onClick={handleClearResponse}
                 className="rounded border border-slate-300 bg-white px-3 py-2 text-xs font-medium text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300 dark:hover:bg-slate-700"
               >
-                {activeLang === 'hi' ? 'उत्तर मिटाएं (Clear)' : 'Clear Response'}
+                {tr(activeLang, 'Clear Response', 'उत्तर मिटाएं (Clear)', 'उत्तर पुसा')}
               </button>
             </div>
 
@@ -675,13 +725,13 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
                 onClick={handleSaveAndMarkForReview}
                 className="rounded border border-purple-700 bg-purple-50 px-3 py-2 text-xs font-bold text-purple-800 hover:bg-purple-100 dark:border-purple-600 dark:bg-purple-950/60 dark:text-purple-200"
               >
-                {activeLang === 'hi' ? 'सेव करें एवं चिह्नित करें' : 'Save & Mark for Review'}
+                {tr(activeLang, 'Save & Mark for Review', 'सेव करें एवं चिह्नित करें', 'जतन करा व चिन्हांकित करा')}
               </button>
               <button
                 onClick={handleSaveAndNext}
                 className="rounded bg-sky-600 px-5 py-2 text-xs font-bold text-white shadow hover:bg-sky-700 active:scale-95"
               >
-                {activeLang === 'hi' ? 'सेव करें एवं अगला (Save & Next)' : 'Save & Next →'}
+                {tr(activeLang, 'Save & Next →', 'सेव करें एवं अगला (Save & Next)', 'जतन करा व पुढे →')}
               </button>
             </div>
           </div>
@@ -709,12 +759,12 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
         {isPaletteOpenMobile && (
           <div className="absolute inset-0 z-30 flex flex-col bg-white lg:hidden dark:bg-slate-900">
             <div className="flex items-center justify-between border-b p-3 dark:border-slate-800">
-              <span className="font-bold text-slate-800 dark:text-white">Question Palette</span>
+              <span className="font-bold text-slate-800 dark:text-white">{tr(activeLang, 'Question Palette', 'प्रश्न सूची', 'प्रश्न सूची')}</span>
               <button
                 onClick={() => setIsPaletteOpenMobile(false)}
                 className="rounded p-1 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800"
               >
-                ✕ Close
+                ✕ {tr(activeLang, 'Close', 'बंद', 'बंद')}
               </button>
             </div>
             <div className="flex-1 overflow-hidden">
@@ -749,6 +799,8 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
         onClose={() => setShowQuestionPaper(false)}
         questions={manifest.questions}
         lang={activeLang}
+        marksPerCorrect={manifest.marksPerCorrect}
+        negativeMark={manifest.negativeMark}
       />
 
       <SubmitConfirmModal

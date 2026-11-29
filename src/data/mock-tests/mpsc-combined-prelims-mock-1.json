@@ -1,0 +1,3766 @@
+{
+  "id": "mpsc-combined-prelims-mock-1",
+  "slug": "prelims-mock-test-1",
+  "exam": "mpsc-combined",
+  "examTitle": {
+    "en": "MPSC Combined Prelims (Group B & C)",
+    "mr": "एमपीएससी संयुक्त पूर्व परीक्षा (गट ब व क)"
+  },
+  "title": {
+    "en": "MPSC Combined Prelims Mock Test 1",
+    "mr": "एमपीएससी संयुक्त पूर्व परीक्षा — सराव चाचणी १"
+  },
+  "subtitle": {
+    "en": "100 questions · 100 marks · 60 minutes · −0.25 for each wrong answer · Marathi & English",
+    "mr": "१०० प्रश्न · १०० गुण · ६० मिनिटे · प्रत्येक चुकीच्या उत्तरास −०.२५ · मराठी व इंग्रजी"
+  },
+  "type": "full",
+  "durationMin": 60,
+  "marksPerCorrect": 1,
+  "negativeMark": 0.25,
+  "languages": [
+    "mr",
+    "en"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "MPSC",
+  "sections": [
+    {
+      "id": "history",
+      "name": {
+        "en": "History",
+        "mr": "इतिहास"
+      },
+      "questionCount": 15
+    },
+    {
+      "id": "geography",
+      "name": {
+        "en": "Geography",
+        "mr": "भूगोल"
+      },
+      "questionCount": 15
+    },
+    {
+      "id": "polity",
+      "name": {
+        "en": "Polity",
+        "mr": "राज्यव्यवस्था"
+      },
+      "questionCount": 15
+    },
+    {
+      "id": "economy",
+      "name": {
+        "en": "Economy",
+        "mr": "अर्थव्यवस्था"
+      },
+      "questionCount": 15
+    },
+    {
+      "id": "science",
+      "name": {
+        "en": "General Science",
+        "mr": "सामान्य विज्ञान"
+      },
+      "questionCount": 15
+    },
+    {
+      "id": "current",
+      "name": {
+        "en": "Current Affairs",
+        "mr": "चालू घडामोडी"
+      },
+      "questionCount": 15
+    },
+    {
+      "id": "aptitude",
+      "name": {
+        "en": "Arithmetic & Reasoning",
+        "mr": "अंकगणित व बुद्धिमत्ता"
+      },
+      "questionCount": 10
+    }
+  ],
+  "categories": [
+    {
+      "id": "OPEN",
+      "label": {
+        "en": "Open (General)",
+        "mr": "खुला (सर्वसाधारण)"
+      },
+      "cutoff": 51.25
+    },
+    {
+      "id": "OPEN-F",
+      "label": {
+        "en": "Open (Female)",
+        "mr": "खुला (महिला)"
+      },
+      "cutoff": 48.25
+    },
+    {
+      "id": "OBC",
+      "label": {
+        "en": "OBC",
+        "mr": "इतर मागास वर्ग (OBC)"
+      },
+      "cutoff": 51.25
+    },
+    {
+      "id": "SEBC",
+      "label": {
+        "en": "SEBC",
+        "mr": "सामाजिक व शैक्षणिक मागास (SEBC)"
+      },
+      "cutoff": 51.25
+    },
+    {
+      "id": "VJ-A",
+      "label": {
+        "en": "VJ (A) / DT (A)",
+        "mr": "विमुक्त जाती (अ)"
+      },
+      "cutoff": 51.25
+    },
+    {
+      "id": "NT-B",
+      "label": {
+        "en": "NT (B)",
+        "mr": "भटक्या जमाती (ब)"
+      },
+      "cutoff": 50.5
+    },
+    {
+      "id": "NT-C",
+      "label": {
+        "en": "NT (C)",
+        "mr": "भटक्या जमाती (क)"
+      },
+      "cutoff": 51.25
+    },
+    {
+      "id": "NT-D",
+      "label": {
+        "en": "NT (D)",
+        "mr": "भटक्या जमाती (ड)"
+      },
+      "cutoff": 51.25
+    },
+    {
+      "id": "SBC",
+      "label": {
+        "en": "SBC",
+        "mr": "विशेष मागास प्रवर्ग (SBC)"
+      },
+      "cutoff": 50
+    },
+    {
+      "id": "SC",
+      "label": {
+        "en": "SC",
+        "mr": "अनुसूचित जाती (SC)"
+      },
+      "cutoff": 47.75
+    },
+    {
+      "id": "ST",
+      "label": {
+        "en": "ST",
+        "mr": "अनुसूचित जमाती (ST)"
+      },
+      "cutoff": 45.25
+    },
+    {
+      "id": "EWS",
+      "label": {
+        "en": "EWS",
+        "mr": "आर्थिकदृष्ट्या दुर्बल घटक (EWS)"
+      },
+      "cutoff": 45
+    }
+  ],
+  "cutoffNote": {
+    "en": "Indicative benchmark: latest MPSC Group B Combined Prelims general cut-offs as reported by coaching sites (out of 100). Always check the official cut-off PDF on mpsc.gov.in.",
+    "mr": "अंदाजे तुलना: नुकत्याच झालेल्या एमपीएससी गट-ब संयुक्त पूर्व परीक्षेचे (१०० पैकी) सर्वसाधारण कट-ऑफ, कोचिंग संकेतस्थळांनी दिल्याप्रमाणे. अधिकृत कट-ऑफ PDF नेहमी mpsc.gov.in वर तपासा."
+  },
+  "syllabusTopics": [
+    {
+      "en": "History",
+      "mr": "इतिहास"
+    },
+    {
+      "en": "Geography",
+      "mr": "भूगोल"
+    },
+    {
+      "en": "Polity",
+      "mr": "राज्यव्यवस्था"
+    },
+    {
+      "en": "Economy",
+      "mr": "अर्थव्यवस्था"
+    },
+    {
+      "en": "General Science",
+      "mr": "सामान्य विज्ञान"
+    },
+    {
+      "en": "Current Affairs",
+      "mr": "चालू घडामोडी"
+    },
+    {
+      "en": "Arithmetic & Reasoning",
+      "mr": "अंकगणित व बुद्धिमत्ता"
+    }
+  ],
+  "sampleQuestionsPreview": [
+    {
+      "q": {
+        "en": "Who founded the Satyashodhak Samaj in 1873?",
+        "mr": "१८७३ मध्ये सत्यशोधक समाजाची स्थापना कोणी केली?"
+      },
+      "a": {
+        "en": "Mahatma Jyotiba Phule",
+        "mr": "महात्मा ज्योतिबा फुले"
+      }
+    },
+    {
+      "q": {
+        "en": "Which Constitutional Amendment gave constitutional status to Panchayati Raj institutions?",
+        "mr": "पंचायत राज संस्थांना कोणत्या घटनादुरुस्तीने घटनात्मक दर्जा मिळाला?"
+      },
+      "a": {
+        "en": "73rd Amendment, 1992",
+        "mr": "७३ वी घटनादुरुस्ती, १९९२"
+      }
+    },
+    {
+      "q": {
+        "en": "The Reserve Bank of India was established on:",
+        "mr": "भारतीय रिझर्व्ह बँकेची स्थापना केव्हा झाली?"
+      },
+      "a": {
+        "en": "1 April 1935",
+        "mr": "१ एप्रिल १९३५"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "mpsc-c1-q001",
+      "section": "history",
+      "topic": "social-reformers",
+      "topicName": {
+        "en": "Social Reformers of Maharashtra",
+        "mr": "महाराष्ट्रातील समाजसुधारक"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Who founded the Satyashodhak Samaj in 1873?",
+        "mr": "१८७३ मध्ये सत्यशोधक समाजाची स्थापना कोणी केली?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Gopal Ganesh Agarkar",
+          "Mahatma Jyotiba Phule",
+          "Mahadev Govind Ranade",
+          "Vitthal Ramji Shinde"
+        ],
+        "mr": [
+          "गोपाळ गणेश आगरकर",
+          "महात्मा ज्योतिबा फुले",
+          "महादेव गोविंद रानडे",
+          "विठ्ठल रामजी शिंदे"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Mahatma Jyotiba Phule founded the Satyashodhak Samaj in Pune on 24 September 1873 to fight caste discrimination and priestly dominance. Ranade was linked with the Prarthana Samaj, Agarkar with the Sudharak, and V. R. Shinde with the Depressed Classes Mission (1906).",
+        "mr": "महात्मा ज्योतिबा फुले यांनी २४ सप्टेंबर १८७३ रोजी पुणे येथे जातिभेद व पुरोहितशाहीविरुद्ध लढण्यासाठी सत्यशोधक समाजाची स्थापना केली. रानडे प्रार्थना समाजाशी, आगरकर ‘सुधारक’शी आणि वि. रा. शिंदे डिप्रेस्ड क्लासेस मिशनशी (१९०६) संबंधित होते."
+      }
+    },
+    {
+      "id": "mpsc-c1-q002",
+      "section": "history",
+      "topic": "social-reformers",
+      "topicName": {
+        "en": "Social Reformers of Maharashtra",
+        "mr": "महाराष्ट्रातील समाजसुधारक"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Savitribai and Jyotiba Phule started their first school for girls in 1848 at which place in Pune?",
+        "mr": "सावित्रीबाई व ज्योतिबा फुले यांनी १८४८ मध्ये मुलींची पहिली शाळा पुण्यातील कोणत्या ठिकाणी सुरू केली?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Shaniwar Wada",
+          "Vishrambaug Wada",
+          "Lal Mahal",
+          "Bhide Wada"
+        ],
+        "mr": [
+          "शनिवार वाडा",
+          "विश्रामबाग वाडा",
+          "लाल महाल",
+          "भिडे वाडा"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The first girls’ school run by the Phules opened in 1848 at Tatyasaheb Bhide’s wada (Bhide Wada) in Budhwar Peth, Pune. Shaniwar Wada was the Peshwa seat, Vishrambaug Wada was built by Bajirao II, and Lal Mahal is linked with Shivaji Maharaj’s childhood.",
+        "mr": "फुले दांपत्याने १८४८ मध्ये पुण्यातील बुधवार पेठेतील तात्यासाहेब भिडे यांच्या वाड्यात (भिडे वाडा) मुलींची पहिली शाळा सुरू केली. शनिवार वाडा हे पेशव्यांचे निवासस्थान, विश्रामबाग वाडा दुसऱ्या बाजीरावाने बांधला, तर लाल महाल शिवाजी महाराजांच्या बालपणाशी संबंधित आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q003",
+      "section": "history",
+      "topic": "social-reformers",
+      "topicName": {
+        "en": "Social Reformers of Maharashtra",
+        "mr": "महाराष्ट्रातील समाजसुधारक"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which of the following books was written by Mahatma Jyotiba Phule?",
+        "mr": "खालीलपैकी कोणता ग्रंथ महात्मा ज्योतिबा फुले यांनी लिहिला?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Gita Rahasya",
+          "Hindu Code Bill",
+          "Gulamgiri",
+          "Stree Purush Tulana"
+        ],
+        "mr": [
+          "गीतारहस्य",
+          "हिंदू कोड बिल",
+          "गुलामगिरी",
+          "स्त्री पुरुष तुलना"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Phule wrote “Gulamgiri” (1873), dedicated to the anti-slavery movement in the USA. “Gita Rahasya” is by Lokmanya Tilak, the Hindu Code Bill was piloted by Dr. Ambedkar, and “Stree Purush Tulana” (1882) was written by Tarabai Shinde.",
+        "mr": "फुले यांनी ‘गुलामगिरी’ (१८७३) हा ग्रंथ लिहिला व तो अमेरिकेतील गुलामगिरीविरोधी चळवळीला अर्पण केला. ‘गीतारहस्य’ लोकमान्य टिळकांचे, हिंदू कोड बिल डॉ. आंबेडकरांनी मांडले, तर ‘स्त्री पुरुष तुलना’ (१८८२) ताराबाई शिंदे यांनी लिहिले."
+      }
+    },
+    {
+      "id": "mpsc-c1-q004",
+      "section": "history",
+      "topic": "social-reformers",
+      "topicName": {
+        "en": "Social Reformers of Maharashtra",
+        "mr": "महाराष्ट्रातील समाजसुधारक"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "In 1902, which ruler reserved 50% of posts in his state’s administration for backward classes?",
+        "mr": "१९०२ मध्ये आपल्या संस्थानातील प्रशासनात मागास वर्गांसाठी ५०% जागा कोणत्या राज्यकर्त्याने राखीव ठेवल्या?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Sayajirao Gaekwad III of Baroda",
+          "Pratapsinh Bhosale of Satara",
+          "Yashwantrao Holkar of Indore",
+          "Rajarshi Shahu Maharaj of Kolhapur"
+        ],
+        "mr": [
+          "बडोद्याचे सयाजीराव गायकवाड (तिसरे)",
+          "साताऱ्याचे प्रतापसिंह भोसले",
+          "इंदूरचे यशवंतराव होळकर",
+          "कोल्हापूरचे राजर्षी शाहू महाराज"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "By an order of 26 July 1902, Rajarshi Shahu Maharaj reserved 50% of posts in Kolhapur state for backward classes, an early milestone of reservation in India. Sayajirao Gaekwad is known for compulsory primary education in Baroda.",
+        "mr": "२६ जुलै १९०२ च्या आदेशाने राजर्षी शाहू महाराजांनी कोल्हापूर संस्थानात मागास वर्गांसाठी ५०% जागा राखीव ठेवल्या; भारतातील आरक्षणाचा हा महत्त्वाचा प्रारंभ मानला जातो. सयाजीराव गायकवाड बडोद्यातील सक्तीच्या प्राथमिक शिक्षणासाठी ओळखले जातात."
+      }
+    },
+    {
+      "id": "mpsc-c1-q005",
+      "section": "history",
+      "topic": "social-reformers",
+      "topicName": {
+        "en": "Social Reformers of Maharashtra",
+        "mr": "महाराष्ट्रातील समाजसुधारक"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Mahad Satyagraha of 1927, led by Dr. B. R. Ambedkar, was associated with:",
+        "mr": "डॉ. बाबासाहेब आंबेडकरांच्या नेतृत्वाखालील १९२७ चा महाड सत्याग्रह कशाशी संबंधित होता?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "The right to draw water from the Chavdar Tale (public tank)",
+          "Entry into the Kalaram temple",
+          "Burning of foreign cloth",
+          "Protest against the salt tax"
+        ],
+        "mr": [
+          "चवदार तळ्याचे (सार्वजनिक तलाव) पाणी घेण्याचा हक्क",
+          "काळाराम मंदिर प्रवेश",
+          "विदेशी कापडाची होळी",
+          "मिठावरील कराचा निषेध"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "On 20 March 1927 Dr. Ambedkar led untouchables to drink water from the Chavdar Tale at Mahad (Raigad), asserting equal civic rights. The Kalaram temple entry satyagraha was a separate movement at Nashik beginning in 1930.",
+        "mr": "२० मार्च १९२७ रोजी डॉ. आंबेडकरांनी महाड (रायगड) येथील चवदार तळ्याचे पाणी अस्पृश्यांसह प्राशन करून समान नागरी हक्कांचा आग्रह धरला. काळाराम मंदिर प्रवेश सत्याग्रह हा नाशिक येथे १९३० पासून झालेला वेगळा लढा आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q006",
+      "section": "history",
+      "topic": "social-reformers",
+      "topicName": {
+        "en": "Social Reformers of Maharashtra",
+        "mr": "महाराष्ट्रातील समाजसुधारक"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Kalaram Temple Entry Satyagraha (1930) took place in which city?",
+        "mr": "काळाराम मंदिर प्रवेश सत्याग्रह (१९३०) कोणत्या शहरात झाला?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Pandharpur",
+          "Pune",
+          "Nashik",
+          "Nagpur"
+        ],
+        "mr": [
+          "पंढरपूर",
+          "पुणे",
+          "नाशिक",
+          "नागपूर"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The Kalaram temple is in Panchavati, Nashik. Dr. Ambedkar launched the entry satyagraha there on 2 March 1930. Nagpur is linked with the 1956 Dhamma Diksha, not this satyagraha.",
+        "mr": "काळाराम मंदिर नाशिकमधील पंचवटी येथे आहे. डॉ. आंबेडकरांनी २ मार्च १९३० रोजी तेथे मंदिर प्रवेश सत्याग्रह सुरू केला. नागपूर हे १९५६ च्या धम्मदीक्षेशी संबंधित आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q007",
+      "section": "history",
+      "topic": "social-reformers",
+      "topicName": {
+        "en": "Social Reformers of Maharashtra",
+        "mr": "महाराष्ट्रातील समाजसुधारक"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Match the reformer with the institution or publication:\n1. Pandita Ramabai — a. Darpan\n2. Maharshi Dhondo Keshav Karve — b. Sharada Sadan\n3. Balshastri Jambhekar — c. Women’s university (now SNDT)\n4. Vitthal Ramji Shinde — d. Depressed Classes Mission",
+        "mr": "समाजसुधारक व संस्था/प्रकाशन यांच्या योग्य जोड्या लावा:\n१. पंडिता रमाबाई — अ. दर्पण\n२. महर्षी धोंडो केशव कर्वे — ब. शारदा सदन\n३. बाळशास्त्री जांभेकर — क. महिला विद्यापीठ (आताचे SNDT)\n४. विठ्ठल रामजी शिंदे — ड. डिप्रेस्ड क्लासेस मिशन"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "1-c, 2-b, 3-a, 4-d",
+          "1-b, 2-c, 3-d, 4-a",
+          "1-a, 2-c, 3-b, 4-d",
+          "1-b, 2-c, 3-a, 4-d"
+        ],
+        "mr": [
+          "१-क, २-ब, ३-अ, ४-ड",
+          "१-ब, २-क, ३-ड, ४-अ",
+          "१-अ, २-क, ३-ब, ४-ड",
+          "१-ब, २-क, ३-अ, ४-ड"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Pandita Ramabai started Sharada Sadan (1889) for widows; Maharshi Karve founded the Indian Women’s University (1916, later SNDT); Balshastri Jambhekar started “Darpan” (1832), the first Marathi newspaper; V. R. Shinde founded the Depressed Classes Mission (1906).",
+        "mr": "पंडिता रमाबाई यांनी विधवांसाठी शारदा सदन (१८८९) सुरू केले; महर्षी कर्वे यांनी भारतीय महिला विद्यापीठ (१९१६, पुढे SNDT) स्थापन केले; बाळशास्त्री जांभेकरांनी पहिले मराठी वृत्तपत्र ‘दर्पण’ (१८३२) सुरू केले; वि. रा. शिंदे यांनी डिप्रेस्ड क्लासेस मिशन (१९०६) स्थापन केले."
+      }
+    },
+    {
+      "id": "mpsc-c1-q008",
+      "section": "history",
+      "topic": "national-movement",
+      "topicName": {
+        "en": "National Movement & Samyukta Maharashtra",
+        "mr": "राष्ट्रीय चळवळ व संयुक्त महाराष्ट्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which two newspapers were associated with Lokmanya Tilak?",
+        "mr": "लोकमान्य टिळकांशी कोणती दोन वृत्तपत्रे संबंधित होती?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Kesari and Mahratta",
+          "Sudharak and Dnyanprakash",
+          "Mooknayak and Bahishkrit Bharat",
+          "Darpan and Prabhakar"
+        ],
+        "mr": [
+          "केसरी व मराठा",
+          "सुधारक व ज्ञानप्रकाश",
+          "मूकनायक व बहिष्कृत भारत",
+          "दर्पण व प्रभाकर"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Kesari (Marathi) and Mahratta (English) were started in 1881 by Tilak, Agarkar and Vishnushastri Chiplunkar; Tilak later ran both. Sudharak was Agarkar’s own paper, Mooknayak and Bahishkrit Bharat were Dr. Ambedkar’s, and Darpan was Jambhekar’s.",
+        "mr": "‘केसरी’ (मराठी) व ‘मराठा’ (इंग्रजी) ही वृत्तपत्रे १८८१ मध्ये टिळक, आगरकर व विष्णुशास्त्री चिपळूणकर यांनी सुरू केली; पुढे टिळकांनी ती चालवली. ‘सुधारक’ आगरकरांचे, ‘मूकनायक’ व ‘बहिष्कृत भारत’ डॉ. आंबेडकरांचे, तर ‘दर्पण’ जांभेकरांचे होते."
+      }
+    },
+    {
+      "id": "mpsc-c1-q009",
+      "section": "history",
+      "topic": "national-movement",
+      "topicName": {
+        "en": "National Movement & Samyukta Maharashtra",
+        "mr": "राष्ट्रीय चळवळ व संयुक्त महाराष्ट्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The first session of the Indian National Congress (1885) was held in which city?",
+        "mr": "भारतीय राष्ट्रीय काँग्रेसचे पहिले अधिवेशन (१८८५) कोणत्या शहरात भरले?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Pune",
+          "Bombay (Mumbai)",
+          "Calcutta (Kolkata)",
+          "Madras (Chennai)"
+        ],
+        "mr": [
+          "पुणे",
+          "मुंबई",
+          "कलकत्ता (कोलकाता)",
+          "मद्रास (चेन्नई)"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The first session met at Gokuldas Tejpal Sanskrit College, Bombay, from 28 to 31 December 1885 under W. C. Bonnerjee. It was originally planned for Pune but was shifted because of a cholera outbreak.",
+        "mr": "पहिले अधिवेशन २८ ते ३१ डिसेंबर १८८५ दरम्यान मुंबईच्या गोकुळदास तेजपाल संस्कृत महाविद्यालयात व्योमेशचंद्र बॅनर्जी यांच्या अध्यक्षतेखाली भरले. ते मूळ पुण्यात होणार होते, पण कॉलराच्या साथीमुळे मुंबईत हलवण्यात आले."
+      }
+    },
+    {
+      "id": "mpsc-c1-q010",
+      "section": "history",
+      "topic": "national-movement",
+      "topicName": {
+        "en": "National Movement & Samyukta Maharashtra",
+        "mr": "राष्ट्रीय चळवळ व संयुक्त महाराष्ट्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The “Quit India” resolution was passed on 8 August 1942 at which place?",
+        "mr": "८ ऑगस्ट १९४२ रोजी ‘चले जाव’ ठराव कोणत्या ठिकाणी संमत झाला?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Shivaji Park, Bombay",
+          "Sabarmati Ashram, Ahmedabad",
+          "Gowalia Tank Maidan, Bombay",
+          "Sevagram, Wardha"
+        ],
+        "mr": [
+          "शिवाजी पार्क, मुंबई",
+          "साबरमती आश्रम, अहमदाबाद",
+          "गवालिया टँक मैदान, मुंबई",
+          "सेवाग्राम, वर्धा"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The All India Congress Committee passed the Quit India resolution at Gowalia Tank Maidan (now August Kranti Maidan), Bombay, on 8 August 1942. The Congress Working Committee had earlier drafted it at Wardha in July 1942.",
+        "mr": "अखिल भारतीय काँग्रेस समितीने ८ ऑगस्ट १९४२ रोजी मुंबईच्या गवालिया टँक मैदानावर (आताचे ऑगस्ट क्रांती मैदान) ‘चले जाव’ ठराव संमत केला. त्याचा मसुदा जुलै १९४२ मध्ये वर्धा येथे काँग्रेस कार्यकारिणीने तयार केला होता."
+      }
+    },
+    {
+      "id": "mpsc-c1-q011",
+      "section": "history",
+      "topic": "maratha-history",
+      "topicName": {
+        "en": "Maratha History",
+        "mr": "मराठ्यांचा इतिहास"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Chhatrapati Shivaji Maharaj’s coronation took place in 1674 at which fort?",
+        "mr": "छत्रपती शिवाजी महाराजांचा राज्याभिषेक १६७४ मध्ये कोणत्या किल्ल्यावर झाला?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Rajgad",
+          "Shivneri",
+          "Raigad",
+          "Pratapgad"
+        ],
+        "mr": [
+          "राजगड",
+          "शिवनेरी",
+          "रायगड",
+          "प्रतापगड"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Shivaji Maharaj was crowned at Raigad on 6 June 1674 by Gaga Bhatt. Shivneri is his birthplace, Rajgad was his earlier capital, and Pratapgad is linked with the Afzal Khan episode (1659).",
+        "mr": "शिवाजी महाराजांचा राज्याभिषेक ६ जून १६७४ रोजी गागाभट्टांच्या हस्ते रायगडावर झाला. शिवनेरी हे जन्मस्थान, राजगड ही पूर्वीची राजधानी, तर प्रतापगड अफजलखान प्रसंगाशी (१६५९) संबंधित आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q012",
+      "section": "history",
+      "topic": "maratha-history",
+      "topicName": {
+        "en": "Maratha History",
+        "mr": "मराठ्यांचा इतिहास"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Treaty of Purandar (1665) was signed between Shivaji Maharaj and:",
+        "mr": "पुरंदरचा तह (१६६५) शिवाजी महाराज व कोणामध्ये झाला?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Mirza Raja Jai Singh",
+          "Shaista Khan",
+          "Afzal Khan",
+          "Bahadur Khan"
+        ],
+        "mr": [
+          "मिर्झा राजे जयसिंग",
+          "शाहिस्तेखान",
+          "अफजलखान",
+          "बहादूरखान"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Aurangzeb sent Mirza Raja Jai Singh, who besieged Purandar; under the 1665 treaty Shivaji ceded 23 forts to the Mughals. Shaista Khan was attacked at Lal Mahal in 1663, and Afzal Khan was killed at Pratapgad in 1659.",
+        "mr": "औरंगजेबाने पाठवलेल्या मिर्झा राजे जयसिंगाने पुरंदरला वेढा दिला; १६६५ च्या तहानुसार शिवाजी महाराजांनी २३ किल्ले मोगलांना दिले. शाहिस्तेखानावर १६६३ मध्ये लाल महालात हल्ला झाला, तर अफजलखानाचा वध १६५९ मध्ये प्रतापगडावर झाला."
+      }
+    },
+    {
+      "id": "mpsc-c1-q013",
+      "section": "history",
+      "topic": "maratha-history",
+      "topicName": {
+        "en": "Maratha History",
+        "mr": "मराठ्यांचा इतिहास"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Third Battle of Panipat (1761) was fought between the Marathas and:",
+        "mr": "पानिपतचे तिसरे युद्ध (१७६१) मराठे व कोणामध्ये झाले?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Nadir Shah",
+          "Hyder Ali",
+          "Ahmad Shah Abdali",
+          "The East India Company"
+        ],
+        "mr": [
+          "नादिरशहा",
+          "हैदर अली",
+          "अहमदशहा अब्दाली",
+          "ईस्ट इंडिया कंपनी"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "On 14 January 1761 the Maratha army under Sadashivrao Bhau was defeated at Panipat by the Afghan ruler Ahmad Shah Abdali. Nadir Shah had invaded Delhi earlier, in 1739.",
+        "mr": "१४ जानेवारी १७६१ रोजी सदाशिवराव भाऊंच्या नेतृत्वाखालील मराठा सैन्याचा अफगाण शासक अहमदशहा अब्दालीने पानिपत येथे पराभव केला. नादिरशहाने त्यापूर्वी १७३९ मध्ये दिल्लीवर स्वारी केली होती."
+      }
+    },
+    {
+      "id": "mpsc-c1-q014",
+      "section": "history",
+      "topic": "national-movement",
+      "topicName": {
+        "en": "National Movement & Samyukta Maharashtra",
+        "mr": "राष्ट्रीय चळवळ व संयुक्त महाराष्ट्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Who was the first Chief Minister of the State of Maharashtra formed on 1 May 1960?",
+        "mr": "१ मे १९६० रोजी स्थापन झालेल्या महाराष्ट्र राज्याचे पहिले मुख्यमंत्री कोण होते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Vasantrao Naik",
+          "Marotrao Kannamwar",
+          "Shankarrao Chavan",
+          "Yashwantrao Chavan"
+        ],
+        "mr": [
+          "वसंतराव नाईक",
+          "मारोतराव कन्नमवार",
+          "शंकरराव चव्हाण",
+          "यशवंतराव चव्हाण"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Yashwantrao Chavan, already Chief Minister of bilingual Bombay State, became the first CM of Maharashtra on 1 May 1960. Marotrao Kannamwar succeeded him in 1962, and Vasantrao Naik had the longest tenure (1963–1975).",
+        "mr": "द्विभाषिक मुंबई राज्याचे मुख्यमंत्री असलेले यशवंतराव चव्हाण १ मे १९६० रोजी महाराष्ट्राचे पहिले मुख्यमंत्री झाले. १९६२ मध्ये मारोतराव कन्नमवार त्यांच्यानंतर आले, तर वसंतराव नाईक यांचा कार्यकाळ सर्वाधिक (१९६३–१९७५) होता."
+      }
+    },
+    {
+      "id": "mpsc-c1-q015",
+      "section": "history",
+      "topic": "social-reformers",
+      "topicName": {
+        "en": "Social Reformers of Maharashtra",
+        "mr": "महाराष्ट्रातील समाजसुधारक"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Arrange the following events in chronological order:\n1. Founding of the Prarthana Samaj\n2. Founding of the Satyashodhak Samaj\n3. First session of the Indian National Congress\n4. Mahad Satyagraha",
+        "mr": "खालील घटना कालानुक्रमे लावा:\n१. प्रार्थना समाजाची स्थापना\n२. सत्यशोधक समाजाची स्थापना\n३. भारतीय राष्ट्रीय काँग्रेसचे पहिले अधिवेशन\n४. महाड सत्याग्रह"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "2, 1, 3, 4",
+          "1, 3, 2, 4",
+          "2, 3, 1, 4",
+          "1, 2, 3, 4"
+        ],
+        "mr": [
+          "२, १, ३, ४",
+          "१, ३, २, ४",
+          "२, ३, १, ४",
+          "१, २, ३, ४"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Prarthana Samaj was founded in Bombay in 1867, the Satyashodhak Samaj in 1873, the first INC session met in 1885, and the Mahad Satyagraha took place in 1927. So the order is 1, 2, 3, 4.",
+        "mr": "प्रार्थना समाज १८६७ मध्ये मुंबईत, सत्यशोधक समाज १८७३ मध्ये, काँग्रेसचे पहिले अधिवेशन १८८५ मध्ये आणि महाड सत्याग्रह १९२७ मध्ये झाला. म्हणून क्रम १, २, ३, ४ आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q016",
+      "section": "geography",
+      "topic": "maha-physical-geo",
+      "topicName": {
+        "en": "Physical & Administrative Geography of Maharashtra",
+        "mr": "महाराष्ट्राचा प्राकृतिक व प्रशासकीय भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which is the highest peak in Maharashtra?",
+        "mr": "महाराष्ट्रातील सर्वोच्च शिखर कोणते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Salher",
+          "Mahabaleshwar",
+          "Torna",
+          "Kalsubai"
+        ],
+        "mr": [
+          "साल्हेर",
+          "महाबळेश्वर",
+          "तोरणा",
+          "कळसूबाई"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Kalsubai (about 1,646 m) in the Sahyadri range, Ahilyanagar (Ahmednagar) district, is the highest point in Maharashtra. Salher in Nashik district is the second highest.",
+        "mr": "अहिल्यानगर (अहमदनगर) जिल्ह्यातील सह्याद्री रांगेतील कळसूबाई (सुमारे १,६४६ मी.) हे महाराष्ट्रातील सर्वोच्च शिखर आहे. नाशिक जिल्ह्यातील साल्हेर हे दुसऱ्या क्रमांकाचे शिखर आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q017",
+      "section": "geography",
+      "topic": "rivers-dams",
+      "topicName": {
+        "en": "Rivers & Dams",
+        "mr": "नद्या व धरणे"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Godavari river originates at:",
+        "mr": "गोदावरी नदीचा उगम कोठे होतो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Mahabaleshwar (Satara)",
+          "Trimbakeshwar (Nashik)",
+          "Bhimashankar (Pune)",
+          "Multai (Madhya Pradesh)"
+        ],
+        "mr": [
+          "महाबळेश्वर (सातारा)",
+          "त्र्यंबकेश्वर (नाशिक)",
+          "भीमाशंकर (पुणे)",
+          "मुलताई (मध्य प्रदेश)"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The Godavari rises at Brahmagiri near Trimbakeshwar in Nashik district. The Krishna rises at Mahabaleshwar, the Bhima at Bhimashankar, and the Tapi at Multai in Madhya Pradesh.",
+        "mr": "गोदावरी नाशिक जिल्ह्यातील त्र्यंबकेश्वरजवळील ब्रह्मगिरी येथे उगम पावते. कृष्णा महाबळेश्वर येथे, भीमा भीमाशंकर येथे, तर तापी मध्य प्रदेशातील मुलताई येथे उगम पावते."
+      }
+    },
+    {
+      "id": "mpsc-c1-q018",
+      "section": "geography",
+      "topic": "rivers-dams",
+      "topicName": {
+        "en": "Rivers & Dams",
+        "mr": "नद्या व धरणे"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which of the following rivers of Maharashtra flows westward into the Arabian Sea?",
+        "mr": "महाराष्ट्रातील खालीलपैकी कोणती नदी पश्चिमेकडे वाहत अरबी समुद्रास मिळते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Tapi",
+          "Godavari",
+          "Bhima",
+          "Wainganga"
+        ],
+        "mr": [
+          "तापी",
+          "गोदावरी",
+          "भीमा",
+          "वैनगंगा"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The Tapi flows west through a rift valley and enters the Arabian Sea near Surat. The Godavari and Bhima (a tributary of the Krishna) drain east to the Bay of Bengal, and the Wainganga joins the Godavari system.",
+        "mr": "तापी नदी खचदरीतून पश्चिमेकडे वाहत सुरतजवळ अरबी समुद्रास मिळते. गोदावरी व भीमा (कृष्णेची उपनदी) पूर्वेकडे बंगालच्या उपसागराकडे वाहतात, तर वैनगंगा गोदावरी खोऱ्याचा भाग आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q019",
+      "section": "geography",
+      "topic": "rivers-dams",
+      "topicName": {
+        "en": "Rivers & Dams",
+        "mr": "नद्या व धरणे"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Jayakwadi dam (Nath Sagar reservoir) is built on which river?",
+        "mr": "जायकवाडी धरण (नाथसागर जलाशय) कोणत्या नदीवर आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Krishna",
+          "Godavari",
+          "Koyna",
+          "Purna"
+        ],
+        "mr": [
+          "कृष्णा",
+          "गोदावरी",
+          "कोयना",
+          "पूर्णा"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Jayakwadi dam stands on the Godavari at Paithan in Chhatrapati Sambhajinagar district; its reservoir is called Nath Sagar. The Koyna dam is on the Koyna river in Satara district.",
+        "mr": "जायकवाडी धरण छत्रपती संभाजीनगर जिल्ह्यातील पैठण येथे गोदावरी नदीवर आहे; त्याच्या जलाशयाला नाथसागर म्हणतात. कोयना धरण सातारा जिल्ह्यात कोयना नदीवर आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q020",
+      "section": "geography",
+      "topic": "maha-physical-geo",
+      "topicName": {
+        "en": "Physical & Administrative Geography of Maharashtra",
+        "mr": "महाराष्ट्राचा प्राकृतिक व प्रशासकीय भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Lonar crater lake, formed by a meteorite impact, is in which district?",
+        "mr": "उल्कापातामुळे निर्माण झालेले लोणार सरोवर कोणत्या जिल्ह्यात आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Washim",
+          "Akola",
+          "Buldhana",
+          "Jalna"
+        ],
+        "mr": [
+          "वाशिम",
+          "अकोला",
+          "बुलढाणा",
+          "जालना"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Lonar lake in Buldhana district is a saline, alkaline lake in a meteorite crater in basalt rock. It was declared a Ramsar wetland site in 2020.",
+        "mr": "बुलढाणा जिल्ह्यातील लोणार सरोवर हे बेसॉल्ट खडकातील उल्कापाताने बनलेले खारे व अल्कधर्मी सरोवर आहे. २०२० मध्ये त्याला रामसर पाणथळ स्थळाचा दर्जा मिळाला."
+      }
+    },
+    {
+      "id": "mpsc-c1-q021",
+      "section": "geography",
+      "topic": "maha-physical-geo",
+      "topicName": {
+        "en": "Physical & Administrative Geography of Maharashtra",
+        "mr": "महाराष्ट्राचा प्राकृतिक व प्रशासकीय भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "How many administrative divisions does Maharashtra have?",
+        "mr": "महाराष्ट्रात किती प्रशासकीय विभाग आहेत?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "mr": [
+          "५",
+          "६",
+          "७",
+          "८"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Maharashtra has six revenue divisions: Konkan, Pune, Nashik, Chhatrapati Sambhajinagar, Amravati and Nagpur. Together they contain 36 districts.",
+        "mr": "महाराष्ट्रात सहा महसूल विभाग आहेत: कोकण, पुणे, नाशिक, छत्रपती संभाजीनगर, अमरावती व नागपूर. या विभागांत मिळून ३६ जिल्हे आहेत."
+      }
+    },
+    {
+      "id": "mpsc-c1-q022",
+      "section": "geography",
+      "topic": "maha-physical-geo",
+      "topicName": {
+        "en": "Physical & Administrative Geography of Maharashtra",
+        "mr": "महाराष्ट्राचा प्राकृतिक व प्रशासकीय भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which is the smallest district of Maharashtra by area?",
+        "mr": "क्षेत्रफळाने महाराष्ट्रातील सर्वात लहान जिल्हा कोणता?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Mumbai Suburban",
+          "Bhandara",
+          "Mumbai City",
+          "Hingoli"
+        ],
+        "mr": [
+          "मुंबई उपनगर",
+          "भंडारा",
+          "मुंबई शहर",
+          "हिंगोली"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Mumbai City district (about 157 sq km) is the smallest district by area; Mumbai Suburban is second. Ahilyanagar (Ahmednagar) is the largest district by area.",
+        "mr": "मुंबई शहर जिल्हा (सुमारे १५७ चौ. किमी) क्षेत्रफळाने सर्वात लहान आहे; मुंबई उपनगर दुसऱ्या क्रमांकावर आहे. क्षेत्रफळाने सर्वात मोठा जिल्हा अहिल्यानगर (अहमदनगर) आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q023",
+      "section": "geography",
+      "topic": "forests-wildlife",
+      "topicName": {
+        "en": "Forests, Wildlife & Hydro Projects",
+        "mr": "वने, वन्यजीव व जलविद्युत प्रकल्प"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Tadoba-Andhari Tiger Reserve is located in which district?",
+        "mr": "ताडोबा-अंधारी व्याघ्र प्रकल्प कोणत्या जिल्ह्यात आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Amravati",
+          "Gondia",
+          "Nandurbar",
+          "Chandrapur"
+        ],
+        "mr": [
+          "अमरावती",
+          "गोंदिया",
+          "नंदुरबार",
+          "चंद्रपूर"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Tadoba-Andhari, Maharashtra’s oldest national park area and a major tiger reserve, lies in Chandrapur district. Melghat Tiger Reserve is in Amravati district, and Navegaon-Nagzira is in Gondia-Bhandara.",
+        "mr": "ताडोबा-अंधारी हा महाराष्ट्रातील सर्वात जुन्या राष्ट्रीय उद्यानांपैकी एक व प्रमुख व्याघ्र प्रकल्प चंद्रपूर जिल्ह्यात आहे. मेळघाट व्याघ्र प्रकल्प अमरावती जिल्ह्यात, तर नवेगाव-नागझिरा गोंदिया-भंडारा भागात आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q024",
+      "section": "geography",
+      "topic": "india-geography",
+      "topicName": {
+        "en": "Geography of India",
+        "mr": "भारताचा भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The black soil (regur) of the Deccan plateau is especially suitable for which crop?",
+        "mr": "दख्खनच्या पठारावरील काळी (रेगूर) मृदा विशेषतः कोणत्या पिकासाठी उपयुक्त आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Tea",
+          "Rice",
+          "Coffee",
+          "Cotton"
+        ],
+        "mr": [
+          "चहा",
+          "भात",
+          "कॉफी",
+          "कापूस"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Black soil forms from weathered Deccan basalt, holds moisture well and is rich in lime and iron, which makes it ideal for cotton; it is also called “black cotton soil”. Tea and coffee need well-drained, acidic hill soils.",
+        "mr": "काळी मृदा दख्खनच्या बेसॉल्ट खडकाच्या विदारणातून बनते; ती ओलावा टिकवते व चुना आणि लोहाने समृद्ध असते, म्हणून कापसासाठी उत्तम असते. तिला ‘काळी कापसाची मृदा’ असेही म्हणतात. चहा व कॉफीला निचऱ्याची, आम्लयुक्त डोंगरी मृदा लागते."
+      }
+    },
+    {
+      "id": "mpsc-c1-q025",
+      "section": "geography",
+      "topic": "india-geography",
+      "topicName": {
+        "en": "Geography of India",
+        "mr": "भारताचा भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Tropic of Cancer does NOT pass through which of the following states?",
+        "mr": "कर्कवृत्त खालीलपैकी कोणत्या राज्यातून जात नाही?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Gujarat",
+          "Maharashtra",
+          "Madhya Pradesh",
+          "Chhattisgarh"
+        ],
+        "mr": [
+          "गुजरात",
+          "महाराष्ट्र",
+          "मध्य प्रदेश",
+          "छत्तीसगड"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The Tropic of Cancer (23.5° N) crosses eight states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram. Maharashtra lies entirely south of it (about 15.6° N to 22° N).",
+        "mr": "कर्कवृत्त (२३.५° उ.) आठ राज्यांतून जाते: गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगड, झारखंड, पश्चिम बंगाल, त्रिपुरा व मिझोराम. महाराष्ट्र पूर्णतः त्याच्या दक्षिणेस (सुमारे १५.६° उ. ते २२° उ.) आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q026",
+      "section": "geography",
+      "topic": "maha-physical-geo",
+      "topicName": {
+        "en": "Physical & Administrative Geography of Maharashtra",
+        "mr": "महाराष्ट्राचा प्राकृतिक व प्रशासकीय भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The approximate length of Maharashtra’s coastline is:",
+        "mr": "महाराष्ट्राच्या समुद्रकिनाऱ्याची अंदाजे लांबी किती आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "1,600 km",
+          "450 km",
+          "720 km",
+          "1,050 km"
+        ],
+        "mr": [
+          "१,६०० किमी",
+          "४५० किमी",
+          "७२० किमी",
+          "१,०५० किमी"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Maharashtra’s Konkan coast is about 720 km long, from Palghar in the north to Sindhudurg in the south. Gujarat has the longest coastline in India (about 1,600 km).",
+        "mr": "उत्तरेकडील पालघरपासून दक्षिणेकडील सिंधुदुर्गपर्यंत महाराष्ट्राचा कोकण किनारा सुमारे ७२० किमी लांब आहे. भारतात सर्वात लांब किनारा गुजरातचा (सुमारे १,६०० किमी) आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q027",
+      "section": "geography",
+      "topic": "maha-physical-geo",
+      "topicName": {
+        "en": "Physical & Administrative Geography of Maharashtra",
+        "mr": "महाराष्ट्राचा प्राकृतिक व प्रशासकीय भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Western Ghats in Maharashtra are locally known as:",
+        "mr": "महाराष्ट्रातील पश्चिम घाटाला स्थानिक भाषेत काय म्हणतात?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Satpuda",
+          "Ajanta range",
+          "Gawilgad hills",
+          "Sahyadri"
+        ],
+        "mr": [
+          "सातपुडा",
+          "अजिंठा डोंगररांग",
+          "गाविलगड टेकड्या",
+          "सह्याद्री"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The Western Ghats are called the Sahyadri in Maharashtra and form the main water divide of the state. The Satpuda range lies along the northern border, and the Gawilgad hills are part of the Satpuda in Amravati district.",
+        "mr": "महाराष्ट्रात पश्चिम घाटाला सह्याद्री म्हणतात व तो राज्याचा प्रमुख जलविभाजक आहे. सातपुडा रांग उत्तर सीमेवर आहे, तर गाविलगड टेकड्या अमरावती जिल्ह्यातील सातपुड्याचा भाग आहेत."
+      }
+    },
+    {
+      "id": "mpsc-c1-q028",
+      "section": "geography",
+      "topic": "maha-physical-geo",
+      "topicName": {
+        "en": "Physical & Administrative Geography of Maharashtra",
+        "mr": "महाराष्ट्राचा प्राकृतिक व प्रशासकीय भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Ajanta and Ellora caves, both UNESCO World Heritage Sites, are in which district?",
+        "mr": "युनेस्को जागतिक वारसा स्थळे असलेल्या अजिंठा व वेरूळ लेण्या कोणत्या जिल्ह्यात आहेत?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Jalgaon",
+          "Chhatrapati Sambhajinagar",
+          "Nashik",
+          "Pune"
+        ],
+        "mr": [
+          "जळगाव",
+          "छत्रपती संभाजीनगर",
+          "नाशिक",
+          "पुणे"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Both Ajanta (Buddhist paintings and caves) and Ellora (Buddhist, Hindu and Jain caves, including the Kailasa temple) are in Chhatrapati Sambhajinagar (formerly Aurangabad) district. Both were inscribed by UNESCO in 1983.",
+        "mr": "अजिंठा (बौद्ध लेणी व चित्रे) आणि वेरूळ (बौद्ध, हिंदू व जैन लेणी, कैलास मंदिरासह) दोन्ही छत्रपती संभाजीनगर (पूर्वीचे औरंगाबाद) जिल्ह्यात आहेत. दोन्हींचा युनेस्को यादीत १९८३ मध्ये समावेश झाला."
+      }
+    },
+    {
+      "id": "mpsc-c1-q029",
+      "section": "geography",
+      "topic": "india-geography",
+      "topicName": {
+        "en": "Geography of India",
+        "mr": "भारताचा भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Indian Standard Time (IST) is based on which longitude?",
+        "mr": "भारतीय प्रमाण वेळ (IST) कोणत्या रेखावृत्तावर आधारित आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "75°00′ E",
+          "88°30′ E",
+          "82°30′ E",
+          "68°07′ E"
+        ],
+        "mr": [
+          "७५°००′ पूर्व",
+          "८८°३०′ पूर्व",
+          "८२°३०′ पूर्व",
+          "६८°०७′ पूर्व"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "IST is based on the 82°30′ E meridian, which passes near Mirzapur (Uttar Pradesh). Since each 15° equals one hour, IST is 5 hours 30 minutes ahead of GMT.",
+        "mr": "भारतीय प्रमाण वेळ ८२°३०′ पूर्व रेखावृत्तावर आधारित आहे; हे रेखावृत्त मिर्झापूर (उत्तर प्रदेश) जवळून जाते. प्रत्येक १५° म्हणजे एक तास, म्हणून IST ही GMT पेक्षा ५ तास ३० मिनिटे पुढे आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q030",
+      "section": "geography",
+      "topic": "forests-wildlife",
+      "topicName": {
+        "en": "Forests, Wildlife & Hydro Projects",
+        "mr": "वने, वन्यजीव व जलविद्युत प्रकल्प"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Consider the following statements about the Koyna region:\n1. The Koyna dam is in Satara district.\n2. The Koyna hydroelectric project is one of the largest hydroelectric projects in India.\n3. The Koyna region is completely free of earthquakes.\nWhich of the statements given above are correct?",
+        "mr": "कोयना परिसराविषयी खालील विधाने विचारात घ्या:\n१. कोयना धरण सातारा जिल्ह्यात आहे.\n२. कोयना जलविद्युत प्रकल्प हा भारतातील सर्वात मोठ्या जलविद्युत प्रकल्पांपैकी एक आहे.\n३. कोयना परिसर भूकंपापासून पूर्णतः मुक्त आहे.\nवरीलपैकी कोणती विधाने बरोबर आहेत?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "1 and 3 only",
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ],
+        "mr": [
+          "फक्त १ व ३",
+          "फक्त १ व २",
+          "फक्त २ व ३",
+          "१, २ व ३"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Statements 1 and 2 are correct: the Koyna dam is in Satara district and the Koyna project is among India’s largest hydroelectric schemes. Statement 3 is wrong: the region is seismically active, and the Koynanagar earthquake of 11 December 1967 caused heavy loss of life and damage.",
+        "mr": "विधाने १ व २ बरोबर आहेत: कोयना धरण सातारा जिल्ह्यात आहे व कोयना प्रकल्प भारतातील सर्वात मोठ्या जलविद्युत प्रकल्पांपैकी आहे. विधान ३ चूक आहे: हा परिसर भूकंपप्रवण असून ११ डिसेंबर १९६७ च्या कोयनानगर भूकंपात मोठी जीवितहानी व नुकसान झाले होते."
+      }
+    },
+    {
+      "id": "mpsc-c1-q031",
+      "section": "polity",
+      "topic": "local-government",
+      "topicName": {
+        "en": "Panchayati Raj & Local Bodies",
+        "mr": "पंचायत राज व स्थानिक स्वराज्य संस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which Constitutional Amendment gave constitutional status to Panchayati Raj institutions?",
+        "mr": "पंचायत राज संस्थांना कोणत्या घटनादुरुस्तीने घटनात्मक दर्जा मिळाला?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "74th Amendment, 1992",
+          "42nd Amendment, 1976",
+          "73rd Amendment, 1992",
+          "86th Amendment, 2002"
+        ],
+        "mr": [
+          "७४ वी घटनादुरुस्ती, १९९२",
+          "४२ वी घटनादुरुस्ती, १९७६",
+          "७३ वी घटनादुरुस्ती, १९९२",
+          "८६ वी घटनादुरुस्ती, २००२"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The 73rd Amendment (1992, in force from 24 April 1993) added Part IX and the Eleventh Schedule for Panchayats. The 74th Amendment did the same for urban local bodies (Part IXA, Twelfth Schedule).",
+        "mr": "७३ व्या घटनादुरुस्तीने (१९९२, अंमल २४ एप्रिल १९९३ पासून) पंचायतींसाठी भाग IX व अकरावी अनुसूची जोडली. ७४ व्या घटनादुरुस्तीने नागरी स्थानिक संस्थांसाठी भाग IXA व बारावी अनुसूची जोडली."
+      }
+    },
+    {
+      "id": "mpsc-c1-q032",
+      "section": "polity",
+      "topic": "local-government",
+      "topicName": {
+        "en": "Panchayati Raj & Local Bodies",
+        "mr": "पंचायत राज व स्थानिक स्वराज्य संस्था"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "On whose committee’s recommendations were Zilla Parishads established in Maharashtra in 1962?",
+        "mr": "कोणाच्या समितीच्या शिफारशींनुसार महाराष्ट्रात १९६२ मध्ये जिल्हा परिषदा स्थापन झाल्या?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Vasantrao Naik",
+          "Balwantrai Mehta",
+          "Ashok Mehta",
+          "L. M. Singhvi"
+        ],
+        "mr": [
+          "वसंतराव नाईक",
+          "बलवंतराय मेहता",
+          "अशोक मेहता",
+          "एल. एम. सिंघवी"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The Vasantrao Naik Committee (1960) recommended a strong Zilla Parishad, and the Maharashtra Zilla Parishads and Panchayat Samitis Act, 1961 came into force on 1 May 1962. Balwantrai Mehta (1957) proposed the three-tier system at the national level.",
+        "mr": "वसंतराव नाईक समितीने (१९६०) सक्षम जिल्हा परिषदेची शिफारस केली आणि महाराष्ट्र जिल्हा परिषदा व पंचायत समित्या अधिनियम, १९६१ हा १ मे १९६२ पासून लागू झाला. बलवंतराय मेहता समितीने (१९५७) राष्ट्रीय पातळीवर त्रिस्तरीय पद्धत सुचवली."
+      }
+    },
+    {
+      "id": "mpsc-c1-q033",
+      "section": "polity",
+      "topic": "rights-duties-dpsp",
+      "topicName": {
+        "en": "Preamble, Rights, Duties & DPSP",
+        "mr": "सरनामा, हक्क, कर्तव्ये व मार्गदर्शक तत्त्वे"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which Article of the Constitution guarantees the protection of life and personal liberty?",
+        "mr": "राज्यघटनेतील कोणता अनुच्छेद जीवित व वैयक्तिक स्वातंत्र्याच्या संरक्षणाची हमी देतो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Article 14",
+          "Article 21",
+          "Article 19",
+          "Article 32"
+        ],
+        "mr": [
+          "अनुच्छेद १४",
+          "अनुच्छेद २१",
+          "अनुच्छेद १९",
+          "अनुच्छेद ३२"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Article 21 says no person shall be deprived of life or personal liberty except according to procedure established by law. Article 14 is equality before law, Article 19 covers six freedoms, and Article 32 is the right to constitutional remedies.",
+        "mr": "अनुच्छेद २१ नुसार कायद्याने प्रस्थापित प्रक्रियेशिवाय कोणालाही जीवित किंवा वैयक्तिक स्वातंत्र्यापासून वंचित करता येत नाही. अनुच्छेद १४ कायद्यापुढे समानता, अनुच्छेद १९ सहा स्वातंत्र्ये, तर अनुच्छेद ३२ घटनात्मक उपायांचा हक्क देतो."
+      }
+    },
+    {
+      "id": "mpsc-c1-q034",
+      "section": "polity",
+      "topic": "rights-duties-dpsp",
+      "topicName": {
+        "en": "Preamble, Rights, Duties & DPSP",
+        "mr": "सरनामा, हक्क, कर्तव्ये व मार्गदर्शक तत्त्वे"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Fundamental Duties were added to the Constitution by which amendment, and in which Article?",
+        "mr": "मूलभूत कर्तव्ये कोणत्या घटनादुरुस्तीने व कोणत्या अनुच्छेदात समाविष्ट करण्यात आली?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "42nd Amendment, Article 51A",
+          "44th Amendment, Article 51A",
+          "42nd Amendment, Article 32A",
+          "86th Amendment, Article 21A"
+        ],
+        "mr": [
+          "४२ वी घटनादुरुस्ती, अनुच्छेद ५१अ",
+          "४४ वी घटनादुरुस्ती, अनुच्छेद ५१अ",
+          "४२ वी घटनादुरुस्ती, अनुच्छेद ३२अ",
+          "८६ वी घटनादुरुस्ती, अनुच्छेद २१अ"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "On the Swaran Singh Committee’s advice, the 42nd Amendment (1976) added Part IVA with Article 51A listing ten duties. The 86th Amendment (2002) added the eleventh duty and also inserted Article 21A (right to education).",
+        "mr": "स्वर्णसिंह समितीच्या शिफारशीनुसार ४२ व्या घटनादुरुस्तीने (१९७६) भाग IVA व अनुच्छेद ५१अ जोडून दहा कर्तव्ये दिली. ८६ व्या घटनादुरुस्तीने (२००२) अकरावे कर्तव्य व अनुच्छेद २१अ (शिक्षणाचा हक्क) जोडला."
+      }
+    },
+    {
+      "id": "mpsc-c1-q035",
+      "section": "polity",
+      "topic": "legislature",
+      "topicName": {
+        "en": "Parliament & State Legislature",
+        "mr": "संसद व राज्य विधिमंडळ"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "How many members are elected to the Maharashtra Legislative Assembly (Vidhan Sabha)?",
+        "mr": "महाराष्ट्र विधानसभेत किती सदस्य निवडून येतात?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "250",
+          "243",
+          "288",
+          "403"
+        ],
+        "mr": [
+          "२५०",
+          "२४३",
+          "२८८",
+          "४०३"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The Maharashtra Vidhan Sabha has 288 elected seats. The Vidhan Parishad (Legislative Council) has 78 members. Uttar Pradesh has the largest Assembly with 403 seats.",
+        "mr": "महाराष्ट्र विधानसभेत २८८ निर्वाचित जागा आहेत. विधान परिषदेत ७८ सदस्य आहेत. सर्वात मोठी विधानसभा उत्तर प्रदेशची (४०३ जागा) आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q036",
+      "section": "polity",
+      "topic": "legislature",
+      "topicName": {
+        "en": "Parliament & State Legislature",
+        "mr": "संसद व राज्य विधिमंडळ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "How many Lok Sabha and Rajya Sabha seats does Maharashtra have, respectively?",
+        "mr": "महाराष्ट्राला लोकसभेच्या व राज्यसभेच्या अनुक्रमे किती जागा आहेत?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "80 and 31",
+          "48 and 19",
+          "48 and 12",
+          "42 and 19"
+        ],
+        "mr": [
+          "८० व ३१",
+          "४८ व १९",
+          "४८ व १२",
+          "४२ व १९"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Maharashtra elects 48 members to the Lok Sabha, the second highest after Uttar Pradesh (80), and has 19 seats in the Rajya Sabha. Uttar Pradesh has 31 Rajya Sabha seats.",
+        "mr": "महाराष्ट्रातून लोकसभेवर ४८ सदस्य निवडले जातात (उत्तर प्रदेशच्या ८० नंतर दुसऱ्या क्रमांकाच्या), तर राज्यसभेत महाराष्ट्राच्या १९ जागा आहेत. उत्तर प्रदेशच्या राज्यसभेत ३१ जागा आहेत."
+      }
+    },
+    {
+      "id": "mpsc-c1-q037",
+      "section": "polity",
+      "topic": "executive-emergency",
+      "topicName": {
+        "en": "Executive, Emergency & Lokayukta",
+        "mr": "कार्यकारी मंडळ, आणीबाणी व लोकायुक्त"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "President’s Rule in a State is imposed under which Article?",
+        "mr": "राज्यात राष्ट्रपती राजवट कोणत्या अनुच्छेदानुसार लागू केली जाते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Article 352",
+          "Article 356",
+          "Article 360",
+          "Article 370"
+        ],
+        "mr": [
+          "अनुच्छेद ३५२",
+          "अनुच्छेद ३५६",
+          "अनुच्छेद ३६०",
+          "अनुच्छेद ३७०"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Article 356 applies when the constitutional machinery in a State fails. Article 352 covers a national emergency and Article 360 a financial emergency.",
+        "mr": "राज्यातील घटनात्मक यंत्रणा कोलमडल्यास अनुच्छेद ३५६ लागू होतो. अनुच्छेद ३५२ राष्ट्रीय आणीबाणी, तर अनुच्छेद ३६० आर्थिक आणीबाणीशी संबंधित आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q038",
+      "section": "polity",
+      "topic": "executive-emergency",
+      "topicName": {
+        "en": "Executive, Emergency & Lokayukta",
+        "mr": "कार्यकारी मंडळ, आणीबाणी व लोकायुक्त"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Consider the following statements about the Governor of a State:\n1. The Governor is appointed by the President.\n2. A person must have completed 35 years of age to be appointed Governor.\n3. The Governor holds office during the pleasure of the President.\nWhich of the statements given above are correct?",
+        "mr": "राज्याच्या राज्यपालांविषयी खालील विधाने विचारात घ्या:\n१. राज्यपालांची नियुक्ती राष्ट्रपती करतात.\n२. राज्यपाल होण्यासाठी व्यक्तीचे वय ३५ वर्षे पूर्ण असावे.\n३. राज्यपाल राष्ट्रपतींच्या मर्जीपर्यंत पदावर राहतात.\nवरीलपैकी कोणती विधाने बरोबर आहेत?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "1, 2 and 3",
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only"
+        ],
+        "mr": [
+          "१, २ व ३",
+          "फक्त १ व २",
+          "फक्त २ व ३",
+          "फक्त १ व ३"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "All three are correct: Article 155 (appointment by the President), Article 157 (minimum age 35 years) and Article 156 (holds office during the pleasure of the President, with a normal term of five years).",
+        "mr": "तीनही विधाने बरोबर आहेत: अनुच्छेद १५५ (राष्ट्रपतींकडून नियुक्ती), अनुच्छेद १५७ (किमान वय ३५ वर्षे) आणि अनुच्छेद १५६ (राष्ट्रपतींच्या मर्जीपर्यंत पद, साधारण कार्यकाळ पाच वर्षे)."
+      }
+    },
+    {
+      "id": "mpsc-c1-q039",
+      "section": "polity",
+      "topic": "rights-duties-dpsp",
+      "topicName": {
+        "en": "Preamble, Rights, Duties & DPSP",
+        "mr": "सरनामा, हक्क, कर्तव्ये व मार्गदर्शक तत्त्वे"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The words “Socialist”, “Secular” and “Integrity” were added to the Preamble by which amendment?",
+        "mr": "‘समाजवादी’, ‘धर्मनिरपेक्ष’ व ‘एकात्मता’ हे शब्द सरनाम्यात कोणत्या घटनादुरुस्तीने जोडले गेले?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "44th Amendment, 1978",
+          "24th Amendment, 1971",
+          "52nd Amendment, 1985",
+          "42nd Amendment, 1976"
+        ],
+        "mr": [
+          "४४ वी घटनादुरुस्ती, १९७८",
+          "२४ वी घटनादुरुस्ती, १९७१",
+          "५२ वी घटनादुरुस्ती, १९८५",
+          "४२ वी घटनादुरुस्ती, १९७६"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The 42nd Amendment (1976), sometimes called the “mini-Constitution”, is the only amendment so far that changed the Preamble. The 52nd Amendment (1985) added the anti-defection law (Tenth Schedule).",
+        "mr": "‘लघु राज्यघटना’ म्हणून ओळखली जाणारी ४२ वी घटनादुरुस्ती (१९७६) ही आतापर्यंत सरनाम्यात बदल करणारी एकमेव दुरुस्ती आहे. ५२ व्या घटनादुरुस्तीने (१९८५) पक्षांतरबंदी कायदा (दहावी अनुसूची) आणला."
+      }
+    },
+    {
+      "id": "mpsc-c1-q040",
+      "section": "polity",
+      "topic": "rights-duties-dpsp",
+      "topicName": {
+        "en": "Preamble, Rights, Duties & DPSP",
+        "mr": "सरनामा, हक्क, कर्तव्ये व मार्गदर्शक तत्त्वे"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which Article in the Directive Principles directs the State to organise village panchayats?",
+        "mr": "मार्गदर्शक तत्त्वांमधील कोणता अनुच्छेद राज्याला ग्रामपंचायती संघटित करण्याचे निर्देश देतो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Article 39",
+          "Article 40",
+          "Article 44",
+          "Article 48"
+        ],
+        "mr": [
+          "अनुच्छेद ३९",
+          "अनुच्छेद ४०",
+          "अनुच्छेद ४४",
+          "अनुच्छेद ४८"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Article 40 asks the State to organise village panchayats as units of self-government. Article 44 is about a Uniform Civil Code, and Article 48 is about organising agriculture and animal husbandry.",
+        "mr": "अनुच्छेद ४० नुसार राज्याने ग्रामपंचायतींना स्वशासनाचे घटक म्हणून संघटित करावे. अनुच्छेद ४४ समान नागरी कायद्याविषयी, तर अनुच्छेद ४८ शेती व पशुपालनाविषयी आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q041",
+      "section": "polity",
+      "topic": "legislature",
+      "topicName": {
+        "en": "Parliament & State Legislature",
+        "mr": "संसद व राज्य विधिमंडळ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Who presides over a joint sitting of the two Houses of Parliament?",
+        "mr": "संसदेच्या दोन्ही सभागृहांच्या संयुक्त बैठकीचे अध्यक्षस्थान कोण भूषवतात?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Vice-President of India",
+          "Speaker of the Lok Sabha",
+          "President of India",
+          "Prime Minister"
+        ],
+        "mr": [
+          "भारताचे उपराष्ट्रपती",
+          "लोकसभेचे अध्यक्ष (सभापती)",
+          "भारताचे राष्ट्रपती",
+          "पंतप्रधान"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Under Article 108 the President summons a joint sitting, but it is presided over by the Speaker of the Lok Sabha (or, in their absence, the Deputy Speaker). The Vice-President chairs only the Rajya Sabha.",
+        "mr": "अनुच्छेद १०८ नुसार राष्ट्रपती संयुक्त बैठक बोलावतात, पण तिचे अध्यक्षस्थान लोकसभा अध्यक्ष (अनुपस्थितीत उपाध्यक्ष) भूषवतात. उपराष्ट्रपती फक्त राज्यसभेचे सभापती असतात."
+      }
+    },
+    {
+      "id": "mpsc-c1-q042",
+      "section": "polity",
+      "topic": "legislature",
+      "topicName": {
+        "en": "Parliament & State Legislature",
+        "mr": "संसद व राज्य विधिमंडळ"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which Article of the Constitution defines a “Money Bill”?",
+        "mr": "राज्यघटनेतील कोणता अनुच्छेद ‘धन विधेयक’ याची व्याख्या करतो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Article 110",
+          "Article 112",
+          "Article 117",
+          "Article 123"
+        ],
+        "mr": [
+          "अनुच्छेद ११०",
+          "अनुच्छेद ११२",
+          "अनुच्छेद ११७",
+          "अनुच्छेद १२३"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Article 110 defines a Money Bill, and the Lok Sabha Speaker’s decision on whether a bill is a Money Bill is final. Article 112 is the Annual Financial Statement (Budget) and Article 123 is the President’s ordinance power.",
+        "mr": "अनुच्छेद ११० धन विधेयकाची व्याख्या करतो आणि एखादे विधेयक धन विधेयक आहे की नाही याबाबत लोकसभा अध्यक्षांचा निर्णय अंतिम असतो. अनुच्छेद ११२ वार्षिक वित्तीय विवरण (अर्थसंकल्प), तर अनुच्छेद १२३ राष्ट्रपतींच्या अध्यादेश अधिकाराशी संबंधित आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q043",
+      "section": "polity",
+      "topic": "legislature",
+      "topicName": {
+        "en": "Parliament & State Legislature",
+        "mr": "संसद व राज्य विधिमंडळ"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "What is the minimum age to become a member of a State Legislative Assembly?",
+        "mr": "राज्य विधानसभेचा सदस्य होण्यासाठी किमान वय किती असावे लागते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "21 years",
+          "25 years",
+          "30 years",
+          "35 years"
+        ],
+        "mr": [
+          "२१ वर्षे",
+          "२५ वर्षे",
+          "३० वर्षे",
+          "३५ वर्षे"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Article 173 sets the minimum age at 25 years for the Legislative Assembly and 30 years for the Legislative Council. The same 25 and 30 limits apply to the Lok Sabha and Rajya Sabha respectively.",
+        "mr": "अनुच्छेद १७३ नुसार विधानसभेसाठी किमान वय २५ वर्षे व विधान परिषदेसाठी ३० वर्षे आहे. लोकसभा व राज्यसभेसाठीही अनुक्रमे हीच २५ व ३० वर्षांची मर्यादा आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q044",
+      "section": "polity",
+      "topic": "local-government",
+      "topicName": {
+        "en": "Panchayati Raj & Local Bodies",
+        "mr": "पंचायत राज व स्थानिक स्वराज्य संस्था"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Elections to Panchayats and Municipalities are conducted by the State Election Commission under which Articles?",
+        "mr": "पंचायती व नगरपालिकांच्या निवडणुका राज्य निवडणूक आयोग कोणत्या अनुच्छेदांनुसार घेतो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Articles 324 and 325",
+          "Articles 243B and 243C",
+          "Articles 243K and 243ZA",
+          "Articles 280 and 281"
+        ],
+        "mr": [
+          "अनुच्छेद ३२४ व ३२५",
+          "अनुच्छेद २४३B व २४३C",
+          "अनुच्छेद २४३K व २४३ZA",
+          "अनुच्छेद २८० व २८१"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Article 243K (Panchayats) and Article 243ZA (Municipalities) give the State Election Commission power over local body elections. Article 324 is about the Election Commission of India, which conducts Parliament and Assembly elections.",
+        "mr": "अनुच्छेद २४३K (पंचायती) व अनुच्छेद २४३ZA (नगरपालिका) राज्य निवडणूक आयोगाला स्थानिक स्वराज्य संस्थांच्या निवडणुकांचे अधिकार देतात. अनुच्छेद ३२४ भारतीय निवडणूक आयोगाविषयी आहे, जो संसद व विधानसभांच्या निवडणुका घेतो."
+      }
+    },
+    {
+      "id": "mpsc-c1-q045",
+      "section": "polity",
+      "topic": "executive-emergency",
+      "topicName": {
+        "en": "Executive, Emergency & Lokayukta",
+        "mr": "कार्यकारी मंडळ, आणीबाणी व लोकायुक्त"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which was the first State in India to set up the institution of Lokayukta (1971)?",
+        "mr": "लोकायुक्त संस्था स्थापन करणारे भारतातील पहिले राज्य (१९७१) कोणते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Odisha",
+          "Karnataka",
+          "Maharashtra",
+          "Rajasthan"
+        ],
+        "mr": [
+          "ओडिशा",
+          "कर्नाटक",
+          "महाराष्ट्र",
+          "राजस्थान"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Maharashtra set up the Lokayukta under the Maharashtra Lokayukta and Upa-Lokayuktas Act, 1971, the first State to do so. Odisha had passed a law in 1970 but it took effect later. The central Lokpal came only with the Lokpal and Lokayuktas Act, 2013.",
+        "mr": "महाराष्ट्र लोकायुक्त व उप-लोकायुक्त अधिनियम, १९७१ अन्वये लोकायुक्त संस्था स्थापन करणारे महाराष्ट्र हे पहिले राज्य ठरले. ओडिशाने १९७० मध्ये कायदा केला होता, पण तो नंतर अंमलात आला. केंद्रीय लोकपाल लोकपाल व लोकायुक्त अधिनियम, २०१३ नंतर आला."
+      }
+    },
+    {
+      "id": "mpsc-c1-q046",
+      "section": "economy",
+      "topic": "banking-money",
+      "topicName": {
+        "en": "Banking, Money & Inflation",
+        "mr": "बँकिंग, पैसा व महागाई"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Reserve Bank of India was established on:",
+        "mr": "भारतीय रिझर्व्ह बँकेची स्थापना केव्हा झाली?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "1 January 1949",
+          "1 April 1935",
+          "15 August 1947",
+          "19 July 1969"
+        ],
+        "mr": [
+          "१ जानेवारी १९४९",
+          "१ एप्रिल १९३५",
+          "१५ ऑगस्ट १९४७",
+          "१९ जुलै १९६९"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The RBI was set up on 1 April 1935 under the RBI Act, 1934, on the Hilton Young Commission’s recommendation. It was nationalised on 1 January 1949. On 19 July 1969, fourteen major commercial banks were nationalised.",
+        "mr": "हिल्टन यंग आयोगाच्या शिफारशीनुसार RBI कायदा, १९३४ अन्वये १ एप्रिल १९३५ रोजी रिझर्व्ह बँकेची स्थापना झाली. १ जानेवारी १९४९ रोजी तिचे राष्ट्रीयीकरण झाले. १९ जुलै १९६९ रोजी १४ प्रमुख व्यापारी बँकांचे राष्ट्रीयीकरण झाले."
+      }
+    },
+    {
+      "id": "mpsc-c1-q047",
+      "section": "economy",
+      "topic": "banking-money",
+      "topicName": {
+        "en": "Banking, Money & Inflation",
+        "mr": "बँकिंग, पैसा व महागाई"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The “repo rate” is the rate at which:",
+        "mr": "‘रेपो दर’ म्हणजे कोणत्या दराने कर्ज दिले जाते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "The RBI lends short-term funds to commercial banks",
+          "Commercial banks lend to their best customers",
+          "Commercial banks park surplus funds with the RBI",
+          "The government borrows from the public"
+        ],
+        "mr": [
+          "RBI व्यापारी बँकांना अल्पमुदतीचे कर्ज देते तो दर",
+          "व्यापारी बँका आपल्या सर्वोत्तम ग्राहकांना कर्ज देतात तो दर",
+          "व्यापारी बँका जादा निधी RBI कडे ठेवतात तो दर",
+          "सरकार जनतेकडून कर्ज घेते तो दर"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Repo rate is the rate at which the RBI lends to commercial banks against government securities for the short term; raising it makes credit costlier and helps control inflation. The rate banks earn on funds parked with the RBI is the reverse repo / standing deposit facility rate.",
+        "mr": "रेपो दर म्हणजे RBI सरकारी रोख्यांच्या तारणावर व्यापारी बँकांना अल्पमुदतीचे कर्ज देते तो दर; तो वाढवल्यास कर्ज महाग होते व महागाई नियंत्रणात येण्यास मदत होते. बँकांनी RBI कडे ठेवलेल्या निधीवरील दर म्हणजे रिव्हर्स रेपो / स्थायी ठेव सुविधा दर."
+      }
+    },
+    {
+      "id": "mpsc-c1-q048",
+      "section": "economy",
+      "topic": "public-finance-tax",
+      "topicName": {
+        "en": "Public Finance & Taxation",
+        "mr": "सार्वजनिक वित्त व करप्रणाली"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Goods and Services Tax (GST) was implemented in India from:",
+        "mr": "भारतात वस्तू व सेवा कर (GST) केव्हापासून लागू झाला?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "1 April 2016",
+          "1 July 2017",
+          "1 January 2018",
+          "8 November 2016"
+        ],
+        "mr": [
+          "१ एप्रिल २०१६",
+          "१ जुलै २०१७",
+          "१ जानेवारी २०१८",
+          "८ नोव्हेंबर २०१६"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "GST came into force on 1 July 2017 after the 101st Constitutional Amendment Act, 2016 (which inserted Article 246A). 8 November 2016 is the date of demonetisation.",
+        "mr": "१०१ व्या घटनादुरुस्ती अधिनियम, २०१६ (ज्याने अनुच्छेद २४६अ जोडला) नंतर १ जुलै २०१७ पासून GST लागू झाला. ८ नोव्हेंबर २०१६ ही नोटाबंदीची तारीख आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q049",
+      "section": "economy",
+      "topic": "public-finance-tax",
+      "topicName": {
+        "en": "Public Finance & Taxation",
+        "mr": "सार्वजनिक वित्त व करप्रणाली"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which of the following is a direct tax?",
+        "mr": "खालीलपैकी कोणता प्रत्यक्ष कर आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Goods and Services Tax",
+          "Customs duty",
+          "Excise duty",
+          "Income tax"
+        ],
+        "mr": [
+          "वस्तू व सेवा कर",
+          "सीमाशुल्क",
+          "उत्पादन शुल्क",
+          "आयकर"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "A direct tax is paid by the person on whom it is levied, and its burden cannot be shifted; income tax and corporation tax are examples. GST, customs and excise are indirect taxes passed on to consumers through prices.",
+        "mr": "प्रत्यक्ष कराचा भार ज्या व्यक्तीवर तो आकारला जातो तीच व्यक्ती सोसते, तो इतरांवर ढकलता येत नाही; आयकर व कंपनी कर ही उदाहरणे आहेत. GST, सीमाशुल्क व उत्पादन शुल्क हे अप्रत्यक्ष कर असून ते किंमतीद्वारे ग्राहकांवर पडतात."
+      }
+    },
+    {
+      "id": "mpsc-c1-q050",
+      "section": "economy",
+      "topic": "public-finance-tax",
+      "topicName": {
+        "en": "Public Finance & Taxation",
+        "mr": "सार्वजनिक वित्त व करप्रणाली"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Fiscal deficit is best defined as:",
+        "mr": "राजकोषीय तूट याची सर्वोत्तम व्याख्या कोणती?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Total expenditure minus total receipts excluding borrowings",
+          "Revenue expenditure minus revenue receipts",
+          "Fiscal deficit minus interest payments",
+          "Imports minus exports"
+        ],
+        "mr": [
+          "एकूण खर्च वजा कर्जे वगळून एकूण जमा",
+          "महसुली खर्च वजा महसुली जमा",
+          "राजकोषीय तूट वजा व्याज देयके",
+          "आयात वजा निर्यात"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Fiscal deficit = total expenditure − (revenue receipts + non-debt capital receipts); it shows how much the government must borrow. Revenue expenditure minus revenue receipts is the revenue deficit, and fiscal deficit minus interest payments is the primary deficit.",
+        "mr": "राजकोषीय तूट = एकूण खर्च − (महसुली जमा + कर्जेतर भांडवली जमा); सरकारला किती कर्ज घ्यावे लागेल हे ती दाखवते. महसुली खर्च वजा महसुली जमा म्हणजे महसुली तूट, तर राजकोषीय तूट वजा व्याज देयके म्हणजे प्राथमिक तूट."
+      }
+    },
+    {
+      "id": "mpsc-c1-q051",
+      "section": "economy",
+      "topic": "maha-economy",
+      "topicName": {
+        "en": "Economy of Maharashtra",
+        "mr": "महाराष्ट्राची अर्थव्यवस्था"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Employment Guarantee Scheme on which MGNREGA (2005) was modelled was first started by which State?",
+        "mr": "MGNREGA (२००५) ज्या रोजगार हमी योजनेच्या धर्तीवर बनवली गेली, ती योजना प्रथम कोणत्या राज्याने सुरू केली?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Kerala",
+          "Rajasthan",
+          "Gujarat",
+          "Maharashtra"
+        ],
+        "mr": [
+          "केरळ",
+          "राजस्थान",
+          "गुजरात",
+          "महाराष्ट्र"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Maharashtra started its Employment Guarantee Scheme during the 1972 drought (with V. S. Page as a key architect) and gave it statutory backing through the EGS Act, 1977. MGNREGA (2005) guarantees 100 days of wage employment a year to rural households across India.",
+        "mr": "महाराष्ट्राने १९७२ च्या दुष्काळात रोजगार हमी योजना सुरू केली (वि. स. पागे हे तिचे प्रमुख शिल्पकार) आणि १९७७ च्या रोजगार हमी अधिनियमाने तिला कायदेशीर आधार दिला. MGNREGA (२००५) देशभरातील ग्रामीण कुटुंबांना वर्षाला १०० दिवस मजुरी रोजगाराची हमी देते."
+      }
+    },
+    {
+      "id": "mpsc-c1-q052",
+      "section": "economy",
+      "topic": "banking-money",
+      "topicName": {
+        "en": "Banking, Money & Inflation",
+        "mr": "बँकिंग, पैसा व महागाई"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Under the flexible inflation targeting framework, the RBI’s inflation target is:",
+        "mr": "लवचिक महागाई लक्ष्य आराखड्यानुसार RBI चे महागाईचे लक्ष्य किती आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "2% WPI inflation with a band of ±1%",
+          "4% CPI inflation with a band of ±2%",
+          "6% CPI inflation with a band of ±2%",
+          "5% WPI inflation with a band of ±3%"
+        ],
+        "mr": [
+          "घाऊक किंमत निर्देशांकावर (WPI) २% महागाई, ±१% मर्यादेसह",
+          "ग्राहक किंमत निर्देशांकावर (CPI) ४% महागाई, ±२% मर्यादेसह",
+          "CPI वर ६% महागाई, ±२% मर्यादेसह",
+          "WPI वर ५% महागाई, ±३% मर्यादेसह"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Under the amended RBI Act (2016), the target is 4% CPI (combined) inflation with a tolerance band of 2% to 6%. The Monetary Policy Committee sets the repo rate to achieve it.",
+        "mr": "सुधारित RBI कायद्यानुसार (२०१६) लक्ष्य CPI (एकत्रित) ४% महागाई असून सहनशीलता मर्यादा २% ते ६% आहे. हे साध्य करण्यासाठी पतधोरण समिती रेपो दर ठरवते."
+      }
+    },
+    {
+      "id": "mpsc-c1-q053",
+      "section": "economy",
+      "topic": "planning-development",
+      "topicName": {
+        "en": "Planning, Agriculture & External Sector",
+        "mr": "नियोजन, शेती व बाह्य क्षेत्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "NITI Aayog replaced the Planning Commission on:",
+        "mr": "नीती आयोगाने नियोजन आयोगाची जागा केव्हा घेतली?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "1 January 2015",
+          "15 August 2014",
+          "1 April 2015",
+          "26 January 2016"
+        ],
+        "mr": [
+          "१ जानेवारी २०१५",
+          "१५ ऑगस्ट २०१४",
+          "१ एप्रिल २०१५",
+          "२६ जानेवारी २०१६"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "NITI Aayog (National Institution for Transforming India) was set up on 1 January 2015 by a Union Cabinet resolution, replacing the Planning Commission (1950). The Prime Minister is its chairperson.",
+        "mr": "केंद्रीय मंत्रिमंडळाच्या ठरावाद्वारे १ जानेवारी २०१५ रोजी नीती आयोग (नॅशनल इन्स्टिट्यूशन फॉर ट्रान्सफॉर्मिंग इंडिया) स्थापन झाला व त्याने नियोजन आयोगाची (१९५०) जागा घेतली. पंतप्रधान त्याचे अध्यक्ष असतात."
+      }
+    },
+    {
+      "id": "mpsc-c1-q054",
+      "section": "economy",
+      "topic": "public-finance-tax",
+      "topicName": {
+        "en": "Public Finance & Taxation",
+        "mr": "सार्वजनिक वित्त व करप्रणाली"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Finance Commission is constituted under which Article of the Constitution?",
+        "mr": "वित्त आयोगाची स्थापना राज्यघटनेच्या कोणत्या अनुच्छेदानुसार होते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Article 280",
+          "Article 112",
+          "Article 266",
+          "Article 324"
+        ],
+        "mr": [
+          "अनुच्छेद २८०",
+          "अनुच्छेद ११२",
+          "अनुच्छेद २६६",
+          "अनुच्छेद ३२४"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Article 280 requires the President to constitute a Finance Commission every five years to recommend how tax revenue is shared between the Centre and the States. Article 266 deals with the Consolidated Fund of India.",
+        "mr": "अनुच्छेद २८० नुसार राष्ट्रपती दर पाच वर्षांनी वित्त आयोग नेमतात; केंद्र व राज्यांमध्ये कर महसुलाची विभागणी कशी करावी याची शिफारस हा आयोग करतो. अनुच्छेद २६६ भारताच्या एकत्रित निधीशी संबंधित आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q055",
+      "section": "economy",
+      "topic": "planning-development",
+      "topicName": {
+        "en": "Planning, Agriculture & External Sector",
+        "mr": "नियोजन, शेती व बाह्य क्षेत्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The First Five Year Plan (1951–56) was based on which model and gave top priority to which sector?",
+        "mr": "पहिली पंचवार्षिक योजना (१९५१–५६) कोणत्या प्रतिमानावर आधारित होती व तिने कोणत्या क्षेत्राला सर्वोच्च प्राधान्य दिले?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Mahalanobis model; heavy industry",
+          "Harrod-Domar model; heavy industry",
+          "Gadgil formula; services",
+          "Harrod-Domar model; agriculture"
+        ],
+        "mr": [
+          "महालनोबिस प्रतिमान; अवजड उद्योग",
+          "हॅरॉड-डोमर प्रतिमान; अवजड उद्योग",
+          "गाडगीळ सूत्र; सेवा क्षेत्र",
+          "हॅरॉड-डोमर प्रतिमान; शेती"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The First Plan followed the Harrod-Domar model and focused on agriculture and irrigation after Partition-era food shortages. The Second Plan (1956–61) used the Mahalanobis model with an emphasis on heavy industry.",
+        "mr": "पहिली योजना हॅरॉड-डोमर प्रतिमानावर आधारित होती व फाळणीनंतरच्या अन्नटंचाईमुळे तिने शेती व सिंचनावर भर दिला. दुसरी योजना (१९५६–६१) महालनोबिस प्रतिमानावर आधारित असून तिने अवजड उद्योगांवर भर दिला."
+      }
+    },
+    {
+      "id": "mpsc-c1-q056",
+      "section": "economy",
+      "topic": "maha-economy",
+      "topicName": {
+        "en": "Economy of Maharashtra",
+        "mr": "महाराष्ट्राची अर्थव्यवस्था"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Asia’s oldest stock exchange, established in 1875, is located in:",
+        "mr": "१८७५ मध्ये स्थापन झालेले आशियातील सर्वात जुने शेअर बाजार कोठे आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Kolkata",
+          "Tokyo",
+          "Ahmedabad",
+          "Mumbai"
+        ],
+        "mr": [
+          "कोलकाता",
+          "टोकियो",
+          "अहमदाबाद",
+          "मुंबई"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The Bombay Stock Exchange (BSE), founded in 1875 as the Native Share and Stock Brokers’ Association, is the oldest stock exchange in Asia. Its benchmark index is the SENSEX.",
+        "mr": "१८७५ मध्ये ‘नेटिव्ह शेअर अँड स्टॉक ब्रोकर्स असोसिएशन’ म्हणून स्थापन झालेले मुंबई शेअर बाजार (BSE) हे आशियातील सर्वात जुने शेअर बाजार आहे. त्याचा प्रमुख निर्देशांक सेन्सेक्स आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q057",
+      "section": "economy",
+      "topic": "maha-economy",
+      "topicName": {
+        "en": "Economy of Maharashtra",
+        "mr": "महाराष्ट्राची अर्थव्यवस्था"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Asia’s first cooperative sugar factory (1950) was set up at Pravaranagar (Loni) in Maharashtra. Who led its founding?",
+        "mr": "आशियातील पहिला सहकारी साखर कारखाना (१९५०) महाराष्ट्रातील प्रवरानगर (लोणी) येथे उभारला गेला. त्याच्या स्थापनेचे नेतृत्व कोणी केले?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Vasantdada Patil",
+          "Yashwantrao Chavan",
+          "Vitthalrao Vikhe Patil",
+          "Shankarrao Mohite-Patil"
+        ],
+        "mr": [
+          "वसंतदादा पाटील",
+          "यशवंतराव चव्हाण",
+          "विठ्ठलराव विखे पाटील",
+          "शंकरराव मोहिते-पाटील"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The Pravara cooperative sugar factory at Loni (Ahilyanagar district) was founded under Vitthalrao Vikhe Patil, with economist Dhananjayrao Gadgil’s guidance, and began crushing in 1950. It became the model for Maharashtra’s cooperative sugar movement.",
+        "mr": "अहिल्यानगर जिल्ह्यातील लोणी येथील प्रवरा सहकारी साखर कारखाना विठ्ठलराव विखे पाटील यांच्या नेतृत्वाखाली, अर्थतज्ज्ञ धनंजयराव गाडगीळ यांच्या मार्गदर्शनाने स्थापन झाला व १९५० मध्ये गाळप सुरू झाले. तो महाराष्ट्रातील सहकारी साखर चळवळीचा आदर्श ठरला."
+      }
+    },
+    {
+      "id": "mpsc-c1-q058",
+      "section": "economy",
+      "topic": "banking-money",
+      "topicName": {
+        "en": "Banking, Money & Inflation",
+        "mr": "बँकिंग, पैसा व महागाई"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Pradhan Mantri Jan Dhan Yojana, aimed at universal access to bank accounts, was launched in:",
+        "mr": "सर्वांना बँक खाते उपलब्ध करून देण्यासाठीची प्रधानमंत्री जन धन योजना केव्हा सुरू झाली?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "2010",
+          "2016",
+          "2014",
+          "2019"
+        ],
+        "mr": [
+          "२०१०",
+          "२०१६",
+          "२०१४",
+          "२०१९"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "PMJDY was launched on 28 August 2014 to provide zero-balance bank accounts with a RuPay debit card and accident insurance cover to the unbanked.",
+        "mr": "बँक खाते नसलेल्यांना शून्य शिल्लक खाते, रुपे डेबिट कार्ड व अपघात विमा देण्यासाठी २८ ऑगस्ट २०१४ रोजी प्रधानमंत्री जन धन योजना सुरू झाली."
+      }
+    },
+    {
+      "id": "mpsc-c1-q059",
+      "section": "economy",
+      "topic": "planning-development",
+      "topicName": {
+        "en": "Planning, Agriculture & External Sector",
+        "mr": "नियोजन, शेती व बाह्य क्षेत्र"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which of the following is NOT a part of the current account of India’s Balance of Payments?",
+        "mr": "भारताच्या व्यवहारतोलाच्या चालू खात्याचा खालीलपैकी कोणता भाग नाही?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Foreign direct investment",
+          "Export of software services",
+          "Remittances from Indians working abroad",
+          "Import of crude oil"
+        ],
+        "mr": [
+          "थेट परकीय गुंतवणूक",
+          "सॉफ्टवेअर सेवांची निर्यात",
+          "परदेशात काम करणाऱ्या भारतीयांनी पाठवलेला पैसा",
+          "कच्च्या तेलाची आयात"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The current account records trade in goods (such as crude oil imports), trade in services (such as software exports), income and transfers (such as remittances). FDI creates a claim on assets, so it is recorded in the capital (financial) account.",
+        "mr": "चालू खात्यात वस्तूंचा व्यापार (उदा. कच्च्या तेलाची आयात), सेवांचा व्यापार (उदा. सॉफ्टवेअर निर्यात), उत्पन्न व हस्तांतरणे (उदा. परदेशातून पाठवलेला पैसा) नोंदवली जातात. थेट परकीय गुंतवणुकीमुळे मालमत्तेवर हक्क निर्माण होतो, म्हणून ती भांडवली (वित्तीय) खात्यात नोंदवली जाते."
+      }
+    },
+    {
+      "id": "mpsc-c1-q060",
+      "section": "economy",
+      "topic": "planning-development",
+      "topicName": {
+        "en": "Planning, Agriculture & External Sector",
+        "mr": "नियोजन, शेती व बाह्य क्षेत्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Who is known as the “Father of the Green Revolution” in India?",
+        "mr": "भारतातील ‘हरितक्रांतीचे जनक’ म्हणून कोणाला ओळखले जाते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Verghese Kurien",
+          "Norman Borlaug",
+          "C. Subramaniam",
+          "M. S. Swaminathan"
+        ],
+        "mr": [
+          "वर्गीस कुरियन",
+          "नॉर्मन बोरलॉग",
+          "सी. सुब्रमण्यम",
+          "एम. एस. स्वामीनाथन"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Agricultural scientist M. S. Swaminathan led the introduction of high-yielding wheat and rice varieties in the 1960s and is called the father of India’s Green Revolution. Norman Borlaug is the father of the Green Revolution worldwide, and Verghese Kurien led the White Revolution (milk).",
+        "mr": "कृषिशास्त्रज्ञ एम. एस. स्वामीनाथन यांनी १९६० च्या दशकात गहू व तांदळाच्या अधिक उत्पादन देणाऱ्या वाणांचा प्रसार केला; त्यांना भारतातील हरितक्रांतीचे जनक म्हणतात. नॉर्मन बोरलॉग जागतिक हरितक्रांतीचे जनक, तर वर्गीस कुरियन धवलक्रांतीचे (दूध) प्रणेते आहेत."
+      }
+    },
+    {
+      "id": "mpsc-c1-q061",
+      "section": "science",
+      "topic": "biology-health",
+      "topicName": {
+        "en": "Biology & Health",
+        "mr": "जीवशास्त्र व आरोग्य"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Scurvy is caused by the deficiency of which vitamin?",
+        "mr": "स्कर्व्ही हा रोग कोणत्या जीवनसत्त्वाच्या कमतरतेमुळे होतो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Vitamin A",
+          "Vitamin C",
+          "Vitamin D",
+          "Vitamin B1"
+        ],
+        "mr": [
+          "जीवनसत्त्व अ (A)",
+          "जीवनसत्त्व क (C)",
+          "जीवनसत्त्व ड (D)",
+          "जीवनसत्त्व ब१ (B1)"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Lack of vitamin C (ascorbic acid) causes scurvy, with bleeding gums and slow wound healing. Vitamin A deficiency causes night blindness, vitamin D deficiency causes rickets, and vitamin B1 deficiency causes beriberi.",
+        "mr": "जीवनसत्त्व क (ॲस्कॉर्बिक आम्ल) च्या कमतरतेमुळे स्कर्व्ही होतो; हिरड्यांतून रक्त येणे व जखमा उशिरा भरणे ही लक्षणे आहेत. जीवनसत्त्व अ च्या कमतरतेमुळे रातांधळेपणा, ड च्या कमतरतेमुळे मुडदूस, तर ब१ च्या कमतरतेमुळे बेरीबेरी होतो."
+      }
+    },
+    {
+      "id": "mpsc-c1-q062",
+      "section": "science",
+      "topic": "physics",
+      "topicName": {
+        "en": "Physics",
+        "mr": "भौतिकशास्त्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "What is the SI unit of force?",
+        "mr": "बलाचे SI एकक कोणते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Joule",
+          "Newton",
+          "Watt",
+          "Pascal"
+        ],
+        "mr": [
+          "ज्यूल",
+          "न्यूटन",
+          "वॅट",
+          "पास्कल"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Force is measured in newtons (1 N = 1 kg·m/s²). The joule is the unit of work or energy, the watt of power, and the pascal of pressure.",
+        "mr": "बल न्यूटनमध्ये मोजले जाते (१ N = १ kg·m/s²). ज्यूल हे कार्य किंवा ऊर्जेचे, वॅट शक्तीचे, तर पास्कल दाबाचे एकक आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q063",
+      "section": "science",
+      "topic": "chemistry",
+      "topicName": {
+        "en": "Chemistry",
+        "mr": "रसायनशास्त्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "What is the pH of pure water at 25 °C?",
+        "mr": "२५ °C तापमानाला शुद्ध पाण्याचा pH किती असतो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "7",
+          "0",
+          "5",
+          "14"
+        ],
+        "mr": [
+          "७",
+          "०",
+          "५",
+          "१४"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Pure water is neutral, with pH 7 at 25 °C. A pH below 7 is acidic and above 7 is basic (alkaline); the scale usually runs from 0 to 14.",
+        "mr": "२५ °C ला शुद्ध पाणी उदासीन असून त्याचा pH ७ असतो. pH ७ पेक्षा कमी म्हणजे आम्लधर्मी व ७ पेक्षा जास्त म्हणजे आम्लारीधर्मी; ही पट्टी साधारणपणे ० ते १४ असते."
+      }
+    },
+    {
+      "id": "mpsc-c1-q064",
+      "section": "science",
+      "topic": "biology-health",
+      "topicName": {
+        "en": "Biology & Health",
+        "mr": "जीवशास्त्र व आरोग्य"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "People with which blood group are called “universal donors”?",
+        "mr": "कोणत्या रक्तगटाच्या व्यक्तींना ‘सर्वदाता’ म्हणतात?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "O negative",
+          "AB positive",
+          "A positive",
+          "B negative"
+        ],
+        "mr": [
+          "O निगेटिव्ह",
+          "AB पॉझिटिव्ह",
+          "A पॉझिटिव्ह",
+          "B निगेटिव्ह"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "O negative red cells carry no A, B or Rh(D) antigens, so in emergencies they can be given to patients of any blood group. AB positive people are universal recipients.",
+        "mr": "O निगेटिव्ह रक्तपेशींवर A, B किंवा Rh(D) प्रतिजन नसतात, त्यामुळे आपत्कालीन स्थितीत ते कोणत्याही रक्तगटाच्या रुग्णाला देता येते. AB पॉझिटिव्ह व्यक्ती सर्वग्राही असतात."
+      }
+    },
+    {
+      "id": "mpsc-c1-q065",
+      "section": "science",
+      "topic": "biology-health",
+      "topicName": {
+        "en": "Biology & Health",
+        "mr": "जीवशास्त्र व आरोग्य"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Insulin is produced by which organ of the human body?",
+        "mr": "इन्सुलिन मानवी शरीरातील कोणत्या अवयवात तयार होते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Pancreas",
+          "Liver",
+          "Kidney",
+          "Thyroid gland"
+        ],
+        "mr": [
+          "स्वादुपिंड",
+          "यकृत",
+          "मूत्रपिंड",
+          "अवटू ग्रंथी (थायरॉइड)"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Insulin is secreted by the beta cells of the islets of Langerhans in the pancreas and lowers blood sugar. Its deficiency or ineffectiveness leads to diabetes mellitus.",
+        "mr": "इन्सुलिन स्वादुपिंडातील लँगरहॅन्सच्या द्वीपपुंजातील बीटा पेशी स्रवतात आणि ते रक्तातील साखर कमी करते. त्याची कमतरता किंवा परिणामशून्यता यामुळे मधुमेह होतो."
+      }
+    },
+    {
+      "id": "mpsc-c1-q066",
+      "section": "science",
+      "topic": "biology-health",
+      "topicName": {
+        "en": "Biology & Health",
+        "mr": "जीवशास्त्र व आरोग्य"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which is the largest gland in the human body?",
+        "mr": "मानवी शरीरातील सर्वात मोठी ग्रंथी कोणती?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Liver",
+          "Pancreas",
+          "Thyroid",
+          "Pituitary"
+        ],
+        "mr": [
+          "यकृत",
+          "स्वादुपिंड",
+          "अवटू ग्रंथी (थायरॉइड)",
+          "पीयूषिका ग्रंथी"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The liver is the largest gland (about 1.5 kg in adults); it secretes bile and stores glycogen. The pituitary is called the “master gland” because it controls other endocrine glands.",
+        "mr": "यकृत ही सर्वात मोठी ग्रंथी आहे (प्रौढांमध्ये सुमारे १.५ किलो); ते पित्तरस स्रवते व ग्लायकोजेन साठवते. पीयूषिका ग्रंथी इतर अंतःस्रावी ग्रंथींवर नियंत्रण ठेवते म्हणून तिला ‘मुख्य ग्रंथी’ म्हणतात."
+      }
+    },
+    {
+      "id": "mpsc-c1-q067",
+      "section": "science",
+      "topic": "biology-health",
+      "topicName": {
+        "en": "Biology & Health",
+        "mr": "जीवशास्त्र व आरोग्य"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which metal is present at the centre of the chlorophyll molecule?",
+        "mr": "हरितद्रव्याच्या (क्लोरोफिल) रेणूच्या केंद्रस्थानी कोणता धातू असतो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Iron",
+          "Copper",
+          "Magnesium",
+          "Zinc"
+        ],
+        "mr": [
+          "लोह",
+          "तांबे",
+          "मॅग्नेशियम",
+          "जस्त"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Chlorophyll has a magnesium ion at the centre of its porphyrin ring. Haemoglobin in blood has iron at the corresponding position.",
+        "mr": "हरितद्रव्याच्या पॉरफिरिन वलयाच्या केंद्रस्थानी मॅग्नेशियम आयन असतो. रक्तातील हिमोग्लोबिनमध्ये त्या जागी लोह असते."
+      }
+    },
+    {
+      "id": "mpsc-c1-q068",
+      "section": "science",
+      "topic": "environment",
+      "topicName": {
+        "en": "Environment",
+        "mr": "पर्यावरण"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The ozone layer, which absorbs harmful ultraviolet rays, is found mainly in which layer of the atmosphere?",
+        "mr": "हानिकारक अतिनील किरणे शोषून घेणारा ओझोनचा थर मुख्यतः वातावरणाच्या कोणत्या थरात असतो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Troposphere",
+          "Stratosphere",
+          "Mesosphere",
+          "Thermosphere"
+        ],
+        "mr": [
+          "तपांबर",
+          "स्थितांबर",
+          "मध्यांबर",
+          "उष्णतांबर"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Most atmospheric ozone lies in the stratosphere, roughly 15–35 km above the Earth. Weather phenomena occur in the lowest layer, the troposphere.",
+        "mr": "वातावरणातील बहुतेक ओझोन पृथ्वीपासून सुमारे १५–३५ किमी उंचीवर स्थितांबरात असतो. हवामानाच्या घडामोडी सर्वात खालच्या तपांबरात होतात."
+      }
+    },
+    {
+      "id": "mpsc-c1-q069",
+      "section": "science",
+      "topic": "chemistry",
+      "topicName": {
+        "en": "Chemistry",
+        "mr": "रसायनशास्त्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Brass is an alloy of:",
+        "mr": "पितळ हे कोणत्या धातूंचे संमिश्र आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Copper and zinc",
+          "Copper and tin",
+          "Iron and carbon",
+          "Aluminium and magnesium"
+        ],
+        "mr": [
+          "तांबे व जस्त",
+          "तांबे व कथील",
+          "लोह व कार्बन",
+          "ॲल्युमिनियम व मॅग्नेशियम"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Brass is made of copper and zinc. Copper with tin gives bronze, and iron with a small amount of carbon gives steel.",
+        "mr": "पितळ तांबे व जस्त यांपासून बनते. तांबे व कथील यांपासून कांसे, तर लोह व थोडा कार्बन यांपासून पोलाद बनते."
+      }
+    },
+    {
+      "id": "mpsc-c1-q070",
+      "section": "science",
+      "topic": "chemistry",
+      "topicName": {
+        "en": "Chemistry",
+        "mr": "रसायनशास्त्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which gas is commonly used in fire extinguishers?",
+        "mr": "आग विझवण्याच्या उपकरणात सामान्यतः कोणता वायू वापरला जातो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Oxygen",
+          "Hydrogen",
+          "Nitrous oxide",
+          "Carbon dioxide"
+        ],
+        "mr": [
+          "ऑक्सिजन",
+          "हायड्रोजन",
+          "नायट्रस ऑक्साइड",
+          "कार्बन डायऑक्साइड"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Carbon dioxide is heavier than air and does not support combustion, so it smothers the fire by cutting off oxygen. Oxygen supports burning and hydrogen is itself highly flammable.",
+        "mr": "कार्बन डायऑक्साइड हवेपेक्षा जड असून ज्वलनास मदत करत नाही, त्यामुळे तो ऑक्सिजनचा पुरवठा तोडून आग विझवतो. ऑक्सिजन ज्वलनास मदत करतो व हायड्रोजन स्वतः अत्यंत ज्वलनशील आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q071",
+      "section": "science",
+      "topic": "biology-health",
+      "topicName": {
+        "en": "Biology & Health",
+        "mr": "जीवशास्त्र व आरोग्य"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Malaria is caused by:",
+        "mr": "हिवताप (मलेरिया) कशामुळे होतो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Plasmodium, a protozoan",
+          "A virus",
+          "A bacterium",
+          "A fungus"
+        ],
+        "mr": [
+          "प्लाझमोडियम हा आदिजीव",
+          "विषाणू",
+          "जीवाणू",
+          "बुरशी"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Malaria is caused by the protozoan parasite Plasmodium and spread by the bite of an infected female Anopheles mosquito. Dengue, by contrast, is a viral disease spread by Aedes mosquitoes.",
+        "mr": "हिवताप प्लाझमोडियम या आदिजीव परजीवीमुळे होतो व संक्रमित ॲनॉफिलीस मादी डासाच्या चाव्याने पसरतो. याउलट डेंग्यू हा विषाणूजन्य रोग एडिस डासांमुळे पसरतो."
+      }
+    },
+    {
+      "id": "mpsc-c1-q072",
+      "section": "science",
+      "topic": "physics",
+      "topicName": {
+        "en": "Physics",
+        "mr": "भौतिकशास्त्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which lens is used to correct myopia (short-sightedness)?",
+        "mr": "निकटदृष्टिता (मायोपिया) दूर करण्यासाठी कोणते भिंग वापरतात?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Convex lens",
+          "Concave lens",
+          "Cylindrical lens",
+          "Bifocal lens"
+        ],
+        "mr": [
+          "बहिर्गोल भिंग",
+          "अंतर्गोल भिंग",
+          "दंडगोलाकार भिंग",
+          "द्विनाभीय भिंग"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "In myopia the image of distant objects forms in front of the retina; a diverging concave lens moves it back onto the retina. Hypermetropia (long-sightedness) is corrected with a convex lens, and astigmatism with a cylindrical lens.",
+        "mr": "निकटदृष्टितेत दूरच्या वस्तूंची प्रतिमा दृष्टिपटलाच्या पुढे तयार होते; अपसारी अंतर्गोल भिंग ती दृष्टिपटलावर आणते. दूरदृष्टिता बहिर्गोल भिंगाने, तर विषमदृष्टिता दंडगोलाकार भिंगाने दूर करतात."
+      }
+    },
+    {
+      "id": "mpsc-c1-q073",
+      "section": "science",
+      "topic": "physics",
+      "topicName": {
+        "en": "Physics",
+        "mr": "भौतिकशास्त्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Sound cannot travel through:",
+        "mr": "ध्वनी कशामधून प्रवास करू शकत नाही?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Water",
+          "Steel",
+          "Vacuum",
+          "Air"
+        ],
+        "mr": [
+          "पाणी",
+          "पोलाद",
+          "निर्वात",
+          "हवा"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Sound is a mechanical wave and needs a medium of particles to travel, so it cannot pass through a vacuum. It travels fastest in solids such as steel, slower in water and slowest in air.",
+        "mr": "ध्वनी ही यांत्रिक तरंग असून तिला प्रवासासाठी कणांच्या माध्यमाची गरज असते, म्हणून ती निर्वातातून जाऊ शकत नाही. ध्वनी पोलादासारख्या स्थायूंमध्ये सर्वात वेगाने, पाण्यात त्यापेक्षा कमी व हवेत सर्वात कमी वेगाने जातो."
+      }
+    },
+    {
+      "id": "mpsc-c1-q074",
+      "section": "science",
+      "topic": "physics",
+      "topicName": {
+        "en": "Physics",
+        "mr": "भौतिकशास्त्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "A potential difference of 12 V is applied across a resistor of 4 Ω. What current flows through it?",
+        "mr": "४ Ω रोधावर १२ V विभवांतर लावले असता त्यातून किती विद्युतधारा वाहील?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "48 A",
+          "0.33 A",
+          "3 A",
+          "16 A"
+        ],
+        "mr": [
+          "४८ A",
+          "०.३३ A",
+          "३ A",
+          "१६ A"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "By Ohm’s law, I = V ÷ R = 12 ÷ 4 = 3 A. (48 would be V × R, which is not a meaningful quantity here.)",
+        "mr": "ओहमच्या नियमानुसार I = V ÷ R = १२ ÷ ४ = ३ A. (४८ म्हणजे V × R, जे येथे अर्थपूर्ण राशी नाही.)"
+      }
+    },
+    {
+      "id": "mpsc-c1-q075",
+      "section": "science",
+      "topic": "biology-health",
+      "topicName": {
+        "en": "Biology & Health",
+        "mr": "जीवशास्त्र व आरोग्य"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Who developed the first vaccine against rabies?",
+        "mr": "रेबीजविरुद्धची पहिली लस कोणी विकसित केली?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Edward Jenner",
+          "Alexander Fleming",
+          "Robert Koch",
+          "Louis Pasteur"
+        ],
+        "mr": [
+          "एडवर्ड जेन्नर",
+          "अलेक्झांडर फ्लेमिंग",
+          "रॉबर्ट कॉख",
+          "लुई पाश्चर"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Louis Pasteur developed the rabies vaccine and first used it in 1885. Edward Jenner made the smallpox vaccine (1796), Alexander Fleming discovered penicillin (1928), and Robert Koch identified the tuberculosis bacterium (1882).",
+        "mr": "लुई पाश्चर यांनी रेबीजची लस विकसित केली व १८८५ मध्ये ती प्रथम वापरली. एडवर्ड जेन्नर यांनी देवीची लस (१७९६), अलेक्झांडर फ्लेमिंग यांनी पेनिसिलिन (१९२८) शोधले, तर रॉबर्ट कॉख यांनी क्षयरोगाचा जीवाणू (१८८२) ओळखला."
+      }
+    },
+    {
+      "id": "mpsc-c1-q076",
+      "section": "current",
+      "topic": "ca-national",
+      "topicName": {
+        "en": "Current Affairs: National, Polity & Space",
+        "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The point where Chandrayaan-3’s Vikram lander touched down near the Moon’s south pole on 23 August 2023 has been named:",
+        "mr": "चांद्रयान-३ चे विक्रम लँडर २३ ऑगस्ट २०२३ रोजी चंद्राच्या दक्षिण ध्रुवाजवळ ज्या ठिकाणी उतरले, त्या ठिकाणाला कोणते नाव देण्यात आले?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Tiranga Point",
+          "Jawahar Point",
+          "Vikram Point",
+          "Shiv Shakti Point"
+        ],
+        "mr": [
+          "तिरंगा पॉइंट",
+          "जवाहर पॉइंट",
+          "विक्रम पॉइंट",
+          "शिवशक्ती पॉइंट"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The Chandrayaan-3 landing site was named “Shiv Shakti Point”, and 23 August is now observed as National Space Day. “Tiranga Point” is the spot where Chandrayaan-2’s lander crashed, and “Jawahar Point” is where Chandrayaan-1’s Moon Impact Probe hit the surface.",
+        "mr": "चांद्रयान-३ च्या उतरण्याच्या ठिकाणाला ‘शिवशक्ती पॉइंट’ नाव दिले असून २३ ऑगस्ट हा राष्ट्रीय अंतराळ दिन म्हणून साजरा होतो. ‘तिरंगा पॉइंट’ हे चांद्रयान-२ चे लँडर कोसळले ते ठिकाण, तर ‘जवाहर पॉइंट’ हे चांद्रयान-१ चा मून इम्पॅक्ट प्रोब आदळला ते ठिकाण आहे."
+      },
+      "asOf": "2023-08"
+    },
+    {
+      "id": "mpsc-c1-q077",
+      "section": "current",
+      "topic": "ca-sports-world",
+      "topicName": {
+        "en": "Current Affairs: Sports & World",
+        "mr": "चालू घडामोडी: क्रीडा व जग"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Swapnil Kusale of Kolhapur won a bronze medal at the Paris 2024 Olympics in which event?",
+        "mr": "कोल्हापूरच्या स्वप्नील कुसाळे याने पॅरिस २०२४ ऑलिंपिकमध्ये कोणत्या प्रकारात कांस्यपदक जिंकले?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Men’s 10 m air pistol",
+          "Men’s 50 m rifle 3 positions",
+          "Men’s freestyle wrestling 57 kg",
+          "Men’s javelin throw"
+        ],
+        "mr": [
+          "पुरुष १० मी. एअर पिस्तूल",
+          "पुरुष ५० मी. रायफल ३ पोझिशन्स",
+          "पुरुष फ्रीस्टाइल कुस्ती ५७ किलो",
+          "पुरुष भालाफेक"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Swapnil Kusale won bronze in the men’s 50 m rifle 3 positions, India’s first Olympic medal in that event. Neeraj Chopra won silver in the javelin, and Aman Sehrawat won bronze in 57 kg freestyle wrestling at Paris 2024.",
+        "mr": "स्वप्नील कुसाळे याने पुरुष ५० मी. रायफल ३ पोझिशन्स प्रकारात कांस्यपदक जिंकले; या प्रकारातील हे भारताचे पहिले ऑलिंपिक पदक आहे. पॅरिस २०२४ मध्ये नीरज चोप्राने भालाफेकीत रौप्य, तर अमन सेहरावतने ५७ किलो फ्रीस्टाइल कुस्तीत कांस्य जिंकले."
+      },
+      "asOf": "2024-08"
+    },
+    {
+      "id": "mpsc-c1-q078",
+      "section": "current",
+      "topic": "ca-maharashtra",
+      "topicName": {
+        "en": "Current Affairs: Maharashtra",
+        "mr": "चालू घडामोडी: महाराष्ट्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Under the “Mukhyamantri Majhi Ladki Bahin Yojana” of Maharashtra, eligible women receive how much per month?",
+        "mr": "महाराष्ट्राच्या ‘मुख्यमंत्री माझी लाडकी बहीण योजने’अंतर्गत पात्र महिलांना दरमहा किती रक्कम मिळते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "₹1,000",
+          "₹2,500",
+          "₹1,500",
+          "₹3,000"
+        ],
+        "mr": [
+          "₹१,०००",
+          "₹२,५००",
+          "₹१,५००",
+          "₹३,०००"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Launched in 2024, the scheme provides ₹1,500 a month by direct benefit transfer to eligible women aged 21 to 65 years in Maharashtra, subject to income criteria.",
+        "mr": "२०२४ मध्ये सुरू झालेल्या या योजनेत उत्पन्नाच्या निकषांनुसार २१ ते ६५ वयोगटातील पात्र महिलांना थेट लाभ हस्तांतरणाद्वारे दरमहा ₹१,५०० दिले जातात."
+      },
+      "asOf": "2024-07"
+    },
+    {
+      "id": "mpsc-c1-q079",
+      "section": "current",
+      "topic": "ca-maharashtra",
+      "topicName": {
+        "en": "Current Affairs: Maharashtra",
+        "mr": "चालू घडामोडी: महाराष्ट्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "In October 2024 the Government of India granted “Classical Language” status to Marathi. Which of the following languages was also granted this status at the same time?",
+        "mr": "ऑक्टोबर २०२४ मध्ये भारत सरकारने मराठीला ‘अभिजात भाषा’ दर्जा दिला. त्याच वेळी खालीलपैकी कोणत्या भाषेलाही हा दर्जा मिळाला?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Kannada",
+          "Malayalam",
+          "Bengali",
+          "Odia"
+        ],
+        "mr": [
+          "कन्नड",
+          "मल्याळम",
+          "बंगाली",
+          "ओडिया"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "On 3 October 2024 the Union Cabinet approved classical status for Marathi, Pali, Prakrit, Assamese and Bengali, taking the total to 11. Kannada (2008), Malayalam (2013) and Odia (2014) had already received it.",
+        "mr": "३ ऑक्टोबर २०२४ रोजी केंद्रीय मंत्रिमंडळाने मराठी, पाली, प्राकृत, आसामी व बंगाली यांना अभिजात दर्जा मंजूर केला; त्यामुळे एकूण संख्या ११ झाली. कन्नड (२००८), मल्याळम (२०१३) व ओडिया (२०१४) यांना हा दर्जा आधीच मिळाला होता."
+      },
+      "asOf": "2024-10"
+    },
+    {
+      "id": "mpsc-c1-q080",
+      "section": "current",
+      "topic": "ca-maharashtra",
+      "topicName": {
+        "en": "Current Affairs: Maharashtra",
+        "mr": "चालू घडामोडी: महाराष्ट्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Vadhavan deep-water port, whose foundation stone was laid in August 2024, is in which district of Maharashtra?",
+        "mr": "ऑगस्ट २०२४ मध्ये पायाभरणी झालेले वाढवण खोल पाण्याचे बंदर महाराष्ट्रातील कोणत्या जिल्ह्यात आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Raigad",
+          "Ratnagiri",
+          "Thane",
+          "Palghar"
+        ],
+        "mr": [
+          "रायगड",
+          "रत्नागिरी",
+          "ठाणे",
+          "पालघर"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Vadhavan port is being built near Dahanu in Palghar district as one of the world’s largest container ports. The Jawaharlal Nehru Port (JNPA), a partner in the project, is in Raigad district.",
+        "mr": "वाढवण बंदर पालघर जिल्ह्यातील डहाणूजवळ जगातील मोठ्या कंटेनर बंदरांपैकी एक म्हणून उभारले जात आहे. या प्रकल्पातील भागीदार जवाहरलाल नेहरू बंदर (JNPA) रायगड जिल्ह्यात आहे."
+      },
+      "asOf": "2024-08"
+    },
+    {
+      "id": "mpsc-c1-q081",
+      "section": "current",
+      "topic": "ca-maharashtra",
+      "topicName": {
+        "en": "Current Affairs: Maharashtra",
+        "mr": "चालू घडामोडी: महाराष्ट्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Atal Bihari Vajpayee Sewri–Nhava Sheva Atal Setu (Mumbai Trans Harbour Link), opened in January 2024, connects Mumbai with:",
+        "mr": "जानेवारी २०२४ मध्ये खुला झालेला अटल बिहारी वाजपेयी शिवडी–न्हावा शेवा अटल सेतू (मुंबई ट्रान्स हार्बर लिंक) मुंबईला कोणाशी जोडतो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Thane",
+          "Vasai-Virar",
+          "Alibag",
+          "Navi Mumbai"
+        ],
+        "mr": [
+          "ठाणे",
+          "वसई-विरार",
+          "अलिबाग",
+          "नवी मुंबई"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Atal Setu runs about 21.8 km from Sewri in Mumbai to Nhava Sheva on the Navi Mumbai side, making it India’s longest sea bridge. It was inaugurated on 12 January 2024.",
+        "mr": "अटल सेतू मुंबईतील शिवडीपासून नवी मुंबईकडील न्हावा शेवापर्यंत सुमारे २१.८ किमी लांब असून तो भारतातील सर्वात लांब सागरी पूल आहे. त्याचे उद्घाटन १२ जानेवारी २०२४ रोजी झाले."
+      },
+      "asOf": "2024-01"
+    },
+    {
+      "id": "mpsc-c1-q082",
+      "section": "current",
+      "topic": "ca-maharashtra",
+      "topicName": {
+        "en": "Current Affairs: Maharashtra",
+        "mr": "चालू घडामोडी: महाराष्ट्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Who was sworn in as Chief Minister of Maharashtra on 5 December 2024?",
+        "mr": "५ डिसेंबर २०२४ रोजी महाराष्ट्राच्या मुख्यमंत्रिपदाची शपथ कोणी घेतली?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Devendra Fadnavis",
+          "Eknath Shinde",
+          "Ajit Pawar",
+          "Uddhav Thackeray"
+        ],
+        "mr": [
+          "देवेंद्र फडणवीस",
+          "एकनाथ शिंदे",
+          "अजित पवार",
+          "उद्धव ठाकरे"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "After the November 2024 Assembly election, Devendra Fadnavis took oath as Chief Minister at Azad Maidan, Mumbai, on 5 December 2024, with Eknath Shinde and Ajit Pawar as Deputy Chief Ministers.",
+        "mr": "नोव्हेंबर २०२४ च्या विधानसभा निवडणुकीनंतर देवेंद्र फडणवीस यांनी ५ डिसेंबर २०२४ रोजी मुंबईच्या आझाद मैदानावर मुख्यमंत्रिपदाची शपथ घेतली; एकनाथ शिंदे व अजित पवार उपमुख्यमंत्री झाले."
+      },
+      "asOf": "2024-12"
+    },
+    {
+      "id": "mpsc-c1-q083",
+      "section": "current",
+      "topic": "ca-national",
+      "topicName": {
+        "en": "Current Affairs: National, Polity & Space",
+        "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Nari Shakti Vandan Adhiniyam, 2023 (Women’s Reservation Act) is which Constitutional Amendment, and what does it provide?",
+        "mr": "नारी शक्ती वंदन अधिनियम, २०२३ (महिला आरक्षण कायदा) ही कितवी घटनादुरुस्ती आहे व त्यात काय तरतूद आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "106th Amendment; one-third of seats in the Lok Sabha and State Assemblies reserved for women",
+          "104th Amendment; one-third of seats in Panchayats reserved for women",
+          "106th Amendment; 50% of seats in the Rajya Sabha reserved for women",
+          "105th Amendment; one-third of Union Cabinet posts reserved for women"
+        ],
+        "mr": [
+          "१०६ वी घटनादुरुस्ती; लोकसभा व राज्य विधानसभांमध्ये एक-तृतीयांश जागा महिलांसाठी राखीव",
+          "१०४ वी घटनादुरुस्ती; पंचायतींमध्ये एक-तृतीयांश जागा महिलांसाठी राखीव",
+          "१०६ वी घटनादुरुस्ती; राज्यसभेत ५०% जागा महिलांसाठी राखीव",
+          "१०५ वी घटनादुरुस्ती; केंद्रीय मंत्रिमंडळात एक-तृतीयांश पदे महिलांसाठी राखीव"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The Constitution (106th Amendment) Act, 2023 reserves one-third of seats in the Lok Sabha, State Legislative Assemblies and the Delhi Assembly for women. It takes effect after the next census and delimitation. Reservation for women in Panchayats already exists under the 73rd Amendment.",
+        "mr": "राज्यघटना (१०६ वी दुरुस्ती) अधिनियम, २०२३ नुसार लोकसभा, राज्य विधानसभा व दिल्ली विधानसभेत एक-तृतीयांश जागा महिलांसाठी राखीव आहेत. पुढील जनगणना व मतदारसंघ पुनर्रचनेनंतर ती अंमलात येईल. पंचायतींमधील महिला आरक्षण ७३ व्या घटनादुरुस्तीअंतर्गत आधीपासून आहे."
+      },
+      "asOf": "2023-09"
+    },
+    {
+      "id": "mpsc-c1-q084",
+      "section": "current",
+      "topic": "ca-national",
+      "topicName": {
+        "en": "Current Affairs: National, Polity & Space",
+        "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Bharatiya Nyaya Sanhita, 2023, which came into force on 1 July 2024, replaced which law?",
+        "mr": "१ जुलै २०२४ पासून लागू झालेल्या भारतीय न्याय संहिता, २०२३ ने कोणत्या कायद्याची जागा घेतली?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Code of Criminal Procedure, 1973",
+          "Indian Evidence Act, 1872",
+          "Indian Contract Act, 1872",
+          "Indian Penal Code, 1860"
+        ],
+        "mr": [
+          "फौजदारी प्रक्रिया संहिता, १९७३",
+          "भारतीय पुरावा कायदा, १८७२",
+          "भारतीय करार कायदा, १८७२",
+          "भारतीय दंड संहिता, १८६०"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The Bharatiya Nyaya Sanhita replaced the IPC (1860). In the same reform, the Bharatiya Nagarik Suraksha Sanhita replaced the CrPC and the Bharatiya Sakshya Adhiniyam replaced the Indian Evidence Act, all from 1 July 2024.",
+        "mr": "भारतीय न्याय संहितेने भारतीय दंड संहितेची (१८६०) जागा घेतली. याच सुधारणेत भारतीय नागरिक सुरक्षा संहितेने फौजदारी प्रक्रिया संहितेची व भारतीय साक्ष्य अधिनियमाने भारतीय पुरावा कायद्याची जागा घेतली; हे सर्व १ जुलै २०२४ पासून लागू झाले."
+      },
+      "asOf": "2024-07"
+    },
+    {
+      "id": "mpsc-c1-q085",
+      "section": "current",
+      "topic": "ca-sports-world",
+      "topicName": {
+        "en": "Current Affairs: Sports & World",
+        "mr": "चालू घडामोडी: क्रीडा व जग"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which organisation was admitted as a permanent member of the G20 at the New Delhi Summit in September 2023?",
+        "mr": "सप्टेंबर २०२३ मधील नवी दिल्ली शिखर परिषदेत कोणत्या संघटनेला G20 चे स्थायी सदस्यत्व देण्यात आले?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "ASEAN",
+          "European Union",
+          "African Union",
+          "SAARC"
+        ],
+        "mr": [
+          "आसियान",
+          "युरोपियन युनियन",
+          "आफ्रिकन युनियन",
+          "सार्क"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Under India’s presidency (theme “Vasudhaiva Kutumbakam – One Earth, One Family, One Future”), the African Union joined the G20 as a permanent member. The European Union was already a member.",
+        "mr": "भारताच्या अध्यक्षतेखाली (संकल्पना ‘वसुधैव कुटुंबकम् – एक पृथ्वी, एक कुटुंब, एक भविष्य’) आफ्रिकन युनियन G20 चा स्थायी सदस्य झाला. युरोपियन युनियन आधीपासूनच सदस्य होता."
+      },
+      "asOf": "2023-09"
+    },
+    {
+      "id": "mpsc-c1-q086",
+      "section": "current",
+      "topic": "ca-sports-world",
+      "topicName": {
+        "en": "Current Affairs: Sports & World",
+        "mr": "चालू घडामोडी: क्रीडा व जग"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "In December 2024, who became the youngest-ever undisputed World Chess Champion by defeating Ding Liren?",
+        "mr": "डिसेंबर २०२४ मध्ये डिंग लिरेनचा पराभव करून सर्वात तरुण निर्विवाद जागतिक बुद्धिबळ विजेता कोण ठरला?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "D. Gukesh",
+          "R. Praggnanandhaa",
+          "Arjun Erigaisi",
+          "Viswanathan Anand"
+        ],
+        "mr": [
+          "डी. गुकेश",
+          "आर. प्रज्ञानंद",
+          "अर्जुन एरिगैसी",
+          "विश्वनाथन आनंद"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "D. Gukesh won the World Championship match in Singapore on 12 December 2024 at the age of 18, becoming the youngest undisputed world champion and only the second Indian after Viswanathan Anand.",
+        "mr": "डी. गुकेश याने १२ डिसेंबर २०२४ रोजी सिंगापूर येथे वयाच्या १८ व्या वर्षी जागतिक अजिंक्यपद सामना जिंकला; तो सर्वात तरुण निर्विवाद विश्वविजेता व विश्वनाथन आनंदनंतर दुसरा भारतीय ठरला."
+      },
+      "asOf": "2024-12"
+    },
+    {
+      "id": "mpsc-c1-q087",
+      "section": "current",
+      "topic": "ca-maharashtra",
+      "topicName": {
+        "en": "Current Affairs: Maharashtra",
+        "mr": "चालू घडामोडी: महाराष्ट्र"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "In July 2025, the “Maratha Military Landscapes of India” were inscribed on the UNESCO World Heritage List. Which of the following forts is part of this listing but is located outside Maharashtra?",
+        "mr": "जुलै २०२५ मध्ये ‘मराठा लष्करी भूप्रदेश’ (Maratha Military Landscapes of India) युनेस्को जागतिक वारसा यादीत समाविष्ट झाले. यातील खालीलपैकी कोणता किल्ला महाराष्ट्राबाहेर आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Salher",
+          "Khanderi",
+          "Gingee",
+          "Panhala"
+        ],
+        "mr": [
+          "साल्हेर",
+          "खांदेरी",
+          "जिंजी",
+          "पन्हाळा"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The listing has 12 components: Salher, Shivneri, Lohagad, Khanderi, Raigad, Rajgad, Pratapgad, Suvarnadurg, Panhala, Vijaydurg and Sindhudurg in Maharashtra, and Gingee in Tamil Nadu.",
+        "mr": "या यादीत १२ घटक आहेत: महाराष्ट्रातील साल्हेर, शिवनेरी, लोहगड, खांदेरी, रायगड, राजगड, प्रतापगड, सुवर्णदुर्ग, पन्हाळा, विजयदुर्ग व सिंधुदुर्ग, आणि तमिळनाडूतील जिंजी."
+      },
+      "asOf": "2025-07"
+    },
+    {
+      "id": "mpsc-c1-q088",
+      "section": "current",
+      "topic": "ca-national",
+      "topicName": {
+        "en": "Current Affairs: National, Polity & Space",
+        "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Group Captain Shubhanshu Shukla became the first Indian astronaut to visit the International Space Station in 2025 as part of which mission?",
+        "mr": "ग्रुप कॅप्टन शुभांशू शुक्ला २०२५ मध्ये कोणत्या मोहिमेद्वारे आंतरराष्ट्रीय अंतराळ स्थानकाला भेट देणारे पहिले भारतीय अंतराळवीर ठरले?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Axiom Mission 4 (Ax-4)",
+          "Gaganyaan G1",
+          "Artemis II",
+          "Soyuz T-11"
+        ],
+        "mr": [
+          "ॲक्सिओम मिशन ४ (Ax-4)",
+          "गगनयान G1",
+          "आर्टेमिस II",
+          "सोयुझ T-11"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Shubhanshu Shukla flew on the Axiom Mission 4 (launched 25 June 2025) and spent about 18 days aboard the ISS. He is the second Indian in space after Rakesh Sharma, who flew on Soyuz T-11 in 1984.",
+        "mr": "शुभांशू शुक्ला ॲक्सिओम मिशन ४ (प्रक्षेपण २५ जून २०२५) द्वारे अंतराळात गेले व सुमारे १८ दिवस ISS वर राहिले. १९८४ मध्ये सोयुझ T-11 ने गेलेल्या राकेश शर्मा यांच्यानंतर अंतराळात जाणारे ते दुसरे भारतीय आहेत."
+      },
+      "asOf": "2025-07"
+    },
+    {
+      "id": "mpsc-c1-q089",
+      "section": "current",
+      "topic": "ca-national",
+      "topicName": {
+        "en": "Current Affairs: National, Polity & Space",
+        "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Who was appointed Chairman of the Sixteenth Finance Commission?",
+        "mr": "सोळाव्या वित्त आयोगाचे अध्यक्ष म्हणून कोणाची नियुक्ती झाली?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "N. K. Singh",
+          "Arvind Panagariya",
+          "Y. V. Reddy",
+          "Raghuram Rajan"
+        ],
+        "mr": [
+          "एन. के. सिंह",
+          "अरविंद पनगढिया",
+          "वाय. व्ही. रेड्डी",
+          "रघुराम राजन"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Economist Arvind Panagariya, former Vice-Chairman of NITI Aayog, heads the 16th Finance Commission, constituted in December 2023 for the period 2026–31. N. K. Singh chaired the 15th and Y. V. Reddy the 14th Finance Commission.",
+        "mr": "नीती आयोगाचे माजी उपाध्यक्ष अर्थतज्ज्ञ अरविंद पनगढिया डिसेंबर २०२३ मध्ये २०२६–३१ कालावधीसाठी स्थापन झालेल्या १६ व्या वित्त आयोगाचे अध्यक्ष आहेत. एन. के. सिंह १५ व्या, तर वाय. व्ही. रेड्डी १४ व्या वित्त आयोगाचे अध्यक्ष होते."
+      },
+      "asOf": "2023-12"
+    },
+    {
+      "id": "mpsc-c1-q090",
+      "section": "current",
+      "topic": "ca-national",
+      "topicName": {
+        "en": "Current Affairs: National, Polity & Space",
+        "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Justice Bhushan R. Gavai, who took oath as the 52nd Chief Justice of India in May 2025, hails from which district of Maharashtra?",
+        "mr": "मे २०२५ मध्ये भारताचे ५२ वे सरन्यायाधीश म्हणून शपथ घेणारे न्यायमूर्ती भूषण रा. गवई महाराष्ट्रातील कोणत्या जिल्ह्याचे आहेत?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Nagpur",
+          "Amravati",
+          "Latur",
+          "Kolhapur"
+        ],
+        "mr": [
+          "नागपूर",
+          "अमरावती",
+          "लातूर",
+          "कोल्हापूर"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Justice B. R. Gavai, from Amravati, became the 52nd CJI on 14 May 2025. He was the first Buddhist and the second person from a Scheduled Caste background to hold the office.",
+        "mr": "अमरावतीचे न्यायमूर्ती भू. रा. गवई १४ मे २०२५ रोजी भारताचे ५२ वे सरन्यायाधीश झाले. हे पद भूषवणारे ते पहिले बौद्ध व अनुसूचित जातीतील दुसरे व्यक्ती होते."
+      },
+      "asOf": "2025-05"
+    },
+    {
+      "id": "mpsc-c1-q091",
+      "section": "aptitude",
+      "topic": "arithmetic",
+      "topicName": {
+        "en": "Arithmetic",
+        "mr": "अंकगणित"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "A sum of money doubles itself in 8 years at simple interest. What is the rate of interest per annum?",
+        "mr": "एक रक्कम सरळव्याजाने ८ वर्षांत दुप्पट होते. व्याजाचा वार्षिक दर किती?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "12.5%",
+          "8%",
+          "10%",
+          "15%"
+        ],
+        "mr": [
+          "१२.५%",
+          "८%",
+          "१०%",
+          "१५%"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "If the sum doubles, the interest equals the principal P. So P = P × R × 8 ÷ 100, which gives R = 100 ÷ 8 = 12.5% per year.",
+        "mr": "रक्कम दुप्पट झाली म्हणजे व्याज = मुद्दल P. म्हणून P = P × R × ८ ÷ १००, त्यावरून R = १०० ÷ ८ = १२.५% प्रतिवर्ष."
+      }
+    },
+    {
+      "id": "mpsc-c1-q092",
+      "section": "aptitude",
+      "topic": "arithmetic",
+      "topicName": {
+        "en": "Arithmetic",
+        "mr": "अंकगणित"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "A train 150 m long is running at 54 km/h. How long will it take to cross an electric pole?",
+        "mr": "१५० मी. लांबीची एक रेल्वे ५४ किमी/तास वेगाने धावत आहे. एक विजेचा खांब ओलांडण्यास तिला किती वेळ लागेल?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "12 seconds",
+          "15 seconds",
+          "10 seconds",
+          "9 seconds"
+        ],
+        "mr": [
+          "१२ सेकंद",
+          "१५ सेकंद",
+          "१० सेकंद",
+          "९ सेकंद"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "54 km/h = 54 × 5 ÷ 18 = 15 m/s. To cross a pole the train covers its own length, so time = 150 ÷ 15 = 10 seconds.",
+        "mr": "५४ किमी/तास = ५४ × ५ ÷ १८ = १५ मी./से. खांब ओलांडताना रेल्वे स्वतःची लांबी पार करते, म्हणून वेळ = १५० ÷ १५ = १० सेकंद."
+      }
+    },
+    {
+      "id": "mpsc-c1-q093",
+      "section": "aptitude",
+      "topic": "arithmetic",
+      "topicName": {
+        "en": "Arithmetic",
+        "mr": "अंकगणित"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "If A : B = 2 : 3 and B : C = 4 : 5, then A : C = ?",
+        "mr": "जर A : B = २ : ३ आणि B : C = ४ : ५, तर A : C = ?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "2 : 5",
+          "3 : 5",
+          "10 : 12",
+          "8 : 15"
+        ],
+        "mr": [
+          "२ : ५",
+          "३ : ५",
+          "१० : १२",
+          "८ : १५"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Make B equal in both ratios: A : B = 8 : 12 and B : C = 12 : 15. So A : B : C = 8 : 12 : 15, and A : C = 8 : 15.",
+        "mr": "दोन्ही गुणोत्तरांत B समान करा: A : B = ८ : १२ व B : C = १२ : १५. म्हणून A : B : C = ८ : १२ : १५ आणि A : C = ८ : १५."
+      }
+    },
+    {
+      "id": "mpsc-c1-q094",
+      "section": "aptitude",
+      "topic": "reasoning",
+      "topicName": {
+        "en": "Reasoning",
+        "mr": "बुद्धिमत्ता चाचणी"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Find the next number in the series: 2, 6, 12, 20, 30, ?",
+        "mr": "मालिकेतील पुढील संख्या शोधा: २, ६, १२, २०, ३०, ?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "40",
+          "36",
+          "44",
+          "42"
+        ],
+        "mr": [
+          "४०",
+          "३६",
+          "४४",
+          "४२"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The differences are 4, 6, 8, 10, so the next difference is 12 and 30 + 12 = 42. (Each term is n × (n + 1): 1×2, 2×3, 3×4, … 6×7 = 42.)",
+        "mr": "फरक ४, ६, ८, १० असे वाढतात, म्हणून पुढील फरक १२ व ३० + १२ = ४२. (प्रत्येक पद n × (n + १) आहे: १×२, २×३, ३×४, … ६×७ = ४२.)"
+      }
+    },
+    {
+      "id": "mpsc-c1-q095",
+      "section": "aptitude",
+      "topic": "reasoning",
+      "topicName": {
+        "en": "Reasoning",
+        "mr": "बुद्धिमत्ता चाचणी"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "If PUNE is written as QVOF in a certain code, how is NASIK written in that code?",
+        "mr": "एका सांकेतिक भाषेत PUNE हे QVOF असे लिहिले जाते, तर त्याच भाषेत NASIK कसे लिहिले जाईल?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "MZRHJ",
+          "OBTKL",
+          "OBTJL",
+          "PBTJL"
+        ],
+        "mr": [
+          "MZRHJ",
+          "OBTKL",
+          "OBTJL",
+          "PBTJL"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Each letter moves one place forward: P→Q, U→V, N→O, E→F. Applying the same rule: N→O, A→B, S→T, I→J, K→L, giving OBTJL.",
+        "mr": "प्रत्येक अक्षर एक स्थान पुढे जाते: P→Q, U→V, N→O, E→F. हाच नियम लावल्यास: N→O, A→B, S→T, I→J, K→L, म्हणजे OBTJL."
+      }
+    },
+    {
+      "id": "mpsc-c1-q096",
+      "section": "aptitude",
+      "topic": "reasoning",
+      "topicName": {
+        "en": "Reasoning",
+        "mr": "बुद्धिमत्ता चाचणी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "What is the angle between the hour hand and the minute hand of a clock at 3:30?",
+        "mr": "घड्याळात ३:३० वाजता तास काटा व मिनिट काटा यांतील कोन किती असतो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "90°",
+          "75°",
+          "60°",
+          "105°"
+        ],
+        "mr": [
+          "९०°",
+          "७५°",
+          "६०°",
+          "१०५°"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Use θ = |30H − 5.5M| = |30 × 3 − 5.5 × 30| = |90 − 165| = 75°. (The hour hand moves 0.5° per minute, so at 3:30 it is halfway between 3 and 4.)",
+        "mr": "सूत्र θ = |३०H − ५.५M| = |३० × ३ − ५.५ × ३०| = |९० − १६५| = ७५°. (तास काटा दर मिनिटाला ०.५° पुढे सरकतो, म्हणून ३:३० ला तो ३ व ४ च्या मधोमध असतो.)"
+      }
+    },
+    {
+      "id": "mpsc-c1-q097",
+      "section": "aptitude",
+      "topic": "arithmetic",
+      "topicName": {
+        "en": "Arithmetic",
+        "mr": "अंकगणित"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "An article bought for ₹400 is sold for ₹500. What is the profit percentage?",
+        "mr": "एक वस्तू ₹४०० ला खरेदी करून ₹५०० ला विकली. नफा शेकडा किती?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "25%",
+          "20%",
+          "30%",
+          "15%"
+        ],
+        "mr": [
+          "२५%",
+          "२०%",
+          "३०%",
+          "१५%"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Profit = 500 − 400 = ₹100. Profit % is calculated on the cost price: 100 ÷ 400 × 100 = 25%. (20% would be the profit as a share of the selling price, which is not the standard measure.)",
+        "mr": "नफा = ५०० − ४०० = ₹१००. नफा शेकडा खरेदी किमतीवर काढतात: १०० ÷ ४०० × १०० = २५%. (२०% म्हणजे विक्री किमतीवरील नफा, जी प्रमाणित पद्धत नाही.)"
+      }
+    },
+    {
+      "id": "mpsc-c1-q098",
+      "section": "aptitude",
+      "topic": "reasoning",
+      "topicName": {
+        "en": "Reasoning",
+        "mr": "बुद्धिमत्ता चाचणी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Ravi walks 5 km north, turns right and walks 3 km, then turns right again and walks 5 km. Where is he now with respect to his starting point?",
+        "mr": "रवी ५ किमी उत्तरेकडे चालतो, उजवीकडे वळून ३ किमी चालतो, नंतर पुन्हा उजवीकडे वळून ५ किमी चालतो. तो आता सुरुवातीच्या ठिकाणापासून कोठे आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "3 km west",
+          "5 km north",
+          "8 km east",
+          "3 km east"
+        ],
+        "mr": [
+          "३ किमी पश्चिमेस",
+          "५ किमी उत्तरेस",
+          "८ किमी पूर्वेस",
+          "३ किमी पूर्वेस"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Going north, a right turn faces east (3 km), and another right turn faces south (5 km). The 5 km north and 5 km south cancel out, leaving him 3 km east of the start.",
+        "mr": "उत्तरेकडे जाताना उजवीकडे वळल्यास पूर्व दिशा (३ किमी), पुन्हा उजवीकडे वळल्यास दक्षिण दिशा (५ किमी). ५ किमी उत्तर व ५ किमी दक्षिण एकमेकांना रद्द करतात, म्हणून तो सुरुवातीपासून ३ किमी पूर्वेस असतो."
+      }
+    },
+    {
+      "id": "mpsc-c1-q099",
+      "section": "aptitude",
+      "topic": "arithmetic",
+      "topicName": {
+        "en": "Arithmetic",
+        "mr": "अंकगणित"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "A father is three times as old as his son. After 10 years, he will be twice as old as his son. What is the son’s present age?",
+        "mr": "वडिलांचे वय मुलाच्या वयाच्या तिप्पट आहे. १० वर्षांनंतर ते मुलाच्या वयाच्या दुप्पट असेल. मुलाचे आजचे वय किती?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "15 years",
+          "12 years",
+          "20 years",
+          "10 years"
+        ],
+        "mr": [
+          "१५ वर्षे",
+          "१२ वर्षे",
+          "२० वर्षे",
+          "१० वर्षे"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Let the son’s age be x, so the father is 3x. After 10 years: 3x + 10 = 2(x + 10), so 3x + 10 = 2x + 20 and x = 10. Check: father 30, after 10 years 40 = 2 × 20.",
+        "mr": "मुलाचे वय x मानू, वडिलांचे 3x. १० वर्षांनंतर: 3x + १० = २(x + १०), म्हणजे 3x + १० = 2x + २० व x = १०. पडताळणी: वडील ३०, १० वर्षांनंतर ४० = २ × २०."
+      }
+    },
+    {
+      "id": "mpsc-c1-q100",
+      "section": "aptitude",
+      "topic": "arithmetic",
+      "topicName": {
+        "en": "Arithmetic",
+        "mr": "अंकगणित"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "A can finish a piece of work in 10 days and B can finish it in 15 days. In how many days will they finish it working together?",
+        "mr": "A एक काम १० दिवसांत व B तेच काम १५ दिवसांत पूर्ण करतो. दोघे मिळून ते काम किती दिवसांत पूर्ण करतील?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "5 days",
+          "8 days",
+          "6 days",
+          "12.5 days"
+        ],
+        "mr": [
+          "५ दिवस",
+          "८ दिवस",
+          "६ दिवस",
+          "१२.५ दिवस"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "A does 1/10 and B does 1/15 of the work per day. Together: 1/10 + 1/15 = 3/30 + 2/30 = 5/30 = 1/6, so they need 6 days.",
+        "mr": "A दररोज कामाचा १/१० व B १/१५ भाग करतो. मिळून: १/१० + १/१५ = ३/३० + २/३० = ५/३० = १/६, म्हणून ६ दिवस लागतील."
+      }
+    }
+  ]
+}

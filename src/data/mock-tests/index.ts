@@ -15,6 +15,9 @@ import sscGdMock1 from './ssc-gd-cbt-mock-1.json';
 // RRB Group D manifests
 import rrbGroupDMock1 from './rrb-group-d-cbt-mock-1.json';
 
+// MPSC Combined Prelims (Group B & C) manifests
+import mpscCombinedMock1 from './mpsc-combined-prelims-mock-1.json';
+
 export const allMockTests: Record<string, TestManifest> = {
   'cbt-1-mock-test-1': rrbNtpcMock1 as unknown as TestManifest,
   'cbt-1-maths-sectional-test': rrbNtpcMaths as unknown as TestManifest,
@@ -23,6 +26,7 @@ export const allMockTests: Record<string, TestManifest> = {
   'ssc-cgl-tier-1-mock-test-1': sscCglMock1 as unknown as TestManifest,
   'ssc-gd-cbt-mock-test-1': sscGdMock1 as unknown as TestManifest,
   'rrb-group-d-cbt-mock-test-1': rrbGroupDMock1 as unknown as TestManifest,
+  'mpsc-combined-prelims-mock-test-1': mpscCombinedMock1 as unknown as TestManifest,
 };
 
 export const testsByExam: Record<string, TestManifest[]> = {
@@ -40,6 +44,9 @@ export const testsByExam: Record<string, TestManifest[]> = {
   ],
   'rrb-group-d': [
     rrbGroupDMock1 as unknown as TestManifest,
+  ],
+  'mpsc-combined': [
+    mpscCombinedMock1 as unknown as TestManifest,
   ],
 };
 
@@ -273,6 +280,50 @@ export const examsMetadata: Record<string, ExamInfo> = {
     },
     documentToolUrl: '/rrb-ntpc-signature-resize/',
     documentToolLabel: 'Resize Railway Signature & Photo',
+  },
+  'mpsc-combined': {
+    id: 'mpsc-combined',
+    slug: 'mpsc-combined',
+    name: {
+      en: 'MPSC Combined Prelims (Group B & Group C)',
+      mr: 'एमपीएससी संयुक्त पूर्व परीक्षा (गट ब व गट क)',
+    },
+    authority: 'Maharashtra Public Service Commission (MPSC)',
+    officialNotice: 'MPSC Group B & Group C Combined Preliminary Examination',
+    badge: 'Maharashtra PSC',
+    description: {
+      en: 'One General Ability Test paper for PSI, STI, ASO, Clerk-Typist, Tax Assistant and other Group B & C posts: 100 questions, 100 marks, 60 minutes, −1/4 of marks for each wrong answer. Papers in Marathi and English.',
+      mr: 'PSI, STI, ASO, लिपिक-टंकलेखक, कर सहायक इत्यादी गट ब व क पदांसाठी एकच सामान्य क्षमता चाचणी: १०० प्रश्न, १०० गुण, ६० मिनिटे, प्रत्येक चुकीच्या उत्तरास १/४ गुण वजा. प्रश्नपत्रिका मराठी व इंग्रजीत.',
+    },
+    patternSummary: {
+      totalQuestions: 100,
+      totalMarks: 100,
+      durationMin: 60,
+      negativeMarkingText: '-0.25 (1/4 of marks)',
+      marksPerCorrect: 1,
+      negativeMark: 0.25,
+    },
+    patternTable: [
+      { sectionName: { en: 'History', mr: 'इतिहास' }, questions: 15, marks: 15, negativeMarkText: '-0.25', timeText: '60 Minutes (Composite)' },
+      { sectionName: { en: 'Geography', mr: 'भूगोल' }, questions: 15, marks: 15, negativeMarkText: '-0.25' },
+      { sectionName: { en: 'Polity', mr: 'राज्यव्यवस्था' }, questions: 15, marks: 15, negativeMarkText: '-0.25' },
+      { sectionName: { en: 'Economy', mr: 'अर्थव्यवस्था' }, questions: 15, marks: 15, negativeMarkText: '-0.25' },
+      { sectionName: { en: 'General Science', mr: 'सामान्य विज्ञान' }, questions: 15, marks: 15, negativeMarkText: '-0.25' },
+      { sectionName: { en: 'Current Affairs', mr: 'चालू घडामोडी' }, questions: 15, marks: 15, negativeMarkText: '-0.25' },
+      { sectionName: { en: 'Arithmetic & Reasoning', mr: 'अंकगणित व बुद्धिमत्ता' }, questions: 10, marks: 10, negativeMarkText: '-0.25' },
+    ],
+    // Legacy 5-category shape kept for type compatibility; the MPSC list below is what the pages show.
+    categoryCutoffs: {
+      UR: 51.25,
+      OBC: 51.25,
+      EWS: 45,
+      SC: 47.75,
+      ST: 45.25,
+    },
+    categories: (mpscCombinedMock1 as unknown as TestManifest).categories,
+    languages: ['mr', 'en'],
+    documentToolUrl: '/mpsc-signature-resize/',
+    documentToolLabel: 'Resize MPSC Photo & Signature',
   },
 };
 
