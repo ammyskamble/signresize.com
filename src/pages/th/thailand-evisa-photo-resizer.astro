@@ -1,0 +1,108 @@
+---
+// src/pages/th/thailand-evisa-photo-resizer.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import { SignatureTool } from '../../components/SignatureTool';
+import FaqSection from '../../components/FaqSection.astro';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "Thailand e-Visa Photo Resizer — 35×45 mm & 2×2 in, <3 MB JPG | SignResize";
+const pageDescription = "Resize photos for Thailand e-Visa (thaievisa.go.th): JPG under 3 MB, taken within 6 months, head 70–80%. Switch between 35×45 mm default and 2×2 in US consulate sizes.";
+const canonicalUrl = "https://signresize.in/th/thailand-evisa-photo-resizer/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+
+const thToolFaqs = [
+  {
+    q: "What are the hard rules on thaievisa.go.th?",
+    a: "The Thailand e-Visa portal requires a JPG photo under 3 MB, taken within the last 6 months, with head coverage around 70–80% on a plain light background."
+  },
+  {
+    q: "Should I pick 35×45 mm or 2×2 inches?",
+    a: "Most Thai embassies and consulates list 35×45 mm (413×531 px). If you are applying through a Thai consulate in the United States, select the 2×2 in (600×600 px) preset and confirm on your mission's checklist."
+  },
+  {
+    q: "Can I use a photo older than 6 months?",
+    a: "No. Thailand e-Visa requires a recent photograph taken within the last 6 months."
+  }
+];
+---
+
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:image" content={ogImageUrl} />
+    <GoogleFonts />
+  </head>
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased">
+    <Header />
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <section class="space-y-3">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-sky-500/10 text-sky-700 dark:text-sky-300 border border-sky-500/20">
+          <span>🇹🇭 Thailand e-Visa (thaievisa.go.th)</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-foreground">
+          Thailand e-Visa Photo Resizer <span class="text-primary">(35×45 mm &amp; 2×2 in)</span>
+        </h1>
+        <p class="text-sm text-muted-foreground max-w-3xl">
+          Portal hard rules: <strong>JPG under 3 MB</strong>, taken within <strong>6 months</strong>, head <strong>70–80%</strong>. Print dimensions vary by mission — switch presets below:
+        </p>
+        <div class="flex flex-wrap gap-2">
+          <button type="button" data-preset-btn="th-evisa-photo" aria-pressed="true" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-primary text-primary-foreground cursor-pointer">
+            Default Missions (35×45 mm · 413×531 px)
+          </button>
+          <button type="button" data-preset-btn="th-evisa-us-photo" aria-pressed="false" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-card border border-border text-foreground hover:border-primary/50 cursor-pointer">
+            US Consulates (2×2 in · 600×600 px)
+          </button>
+        </div>
+        <div class="rounded-xl border border-amber-500/40 bg-amber-500/10 p-3.5 text-xs text-amber-900 dark:text-amber-200 max-w-3xl">
+          <strong>ℹ️ Mission Variance Note:</strong> While the portal enforces JPG &lt;3 MB and 70–80% head framing everywhere, print/crop ratios vary by embassy (35×45 mm is the standard default; US Thai consulates commonly request 2×2 inches). Always verify your local embassy's checklist.
+        </div>
+      </section>
+
+      <section id="tool-workspace" class="scroll-mt-20">
+        <SignatureTool client:idle initialPresetId="th-evisa-photo" initialTargetType="photo" />
+      </section>
+
+      <section class="space-y-6">
+        <FaqSection faqs={thToolFaqs} title="Thailand e-Visa Photo Resizer FAQs" />
+      </section>
+    </main>
+    <Footer />
+    <script>
+    // Keep the highlighted preset button in sync with the preset sent to the tool.
+    const presetButtons = document.querySelectorAll<HTMLButtonElement>("[data-preset-btn]");
+    const ACTIVE = ["bg-primary", "text-primary-foreground"];
+    const INACTIVE = ["bg-card", "border", "border-border", "text-foreground", "hover:border-primary/50"];
+    presetButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        // Remember the choice in case the tool has not loaded yet; it applies this on load.
+        (window as Window & { __signresizePendingPreset?: string }).__signresizePendingPreset = button.dataset.presetBtn;
+        window.dispatchEvent(new CustomEvent("select-exam-preset", { detail: button.dataset.presetBtn }));
+        presetButtons.forEach((other) => {
+          const active = other === button;
+          other.classList.remove(...(active ? INACTIVE : ACTIVE));
+          other.classList.add(...(active ? ACTIVE : INACTIVE));
+          other.setAttribute("aria-pressed", String(active));
+        });
+      });
+    });
+  </script>
+</body>
+</html>

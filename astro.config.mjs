@@ -219,7 +219,15 @@ export default defineConfig({
           '/gh/',
           '/gh/ghana-passport-photo-resizer/',
           '/nz/',
-          '/nz/nz-passport-photo-resizer/'
+          '/nz/nz-passport-photo-resizer/',
+          '/qa/',
+          '/qa/qatar-hayya-photo-resizer/',
+          '/br/',
+          '/br/brazil-evisa-photo-resizer/',
+          '/th/',
+          '/th/thailand-evisa-photo-resizer/',
+          '/ke/',
+          '/ke/kenya-ecitizen-photo-resizer/'
         ].includes(pathname)) {
           item.lastmod = '2026-11-28';
         } else if ([

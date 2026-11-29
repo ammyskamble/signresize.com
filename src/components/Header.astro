@@ -17,7 +17,7 @@ const isSign = isHome || isCreator || isGenerator || isESign || currentPath.incl
 const isBlog = currentPath.startsWith('/blog');
 const isJobs = currentPath.startsWith('/government-jobs') || currentPath.startsWith('/jobs');
 const isUS = currentPath.startsWith('/us');
-const isInternational = currentPath.startsWith('/us') || currentPath.startsWith('/uk') || currentPath.startsWith('/ca') || currentPath.startsWith('/au') || currentPath.startsWith('/id') || currentPath.startsWith('/bd') || currentPath.startsWith('/np') || currentPath.startsWith('/ph') || currentPath.startsWith('/pk') || currentPath.startsWith('/sa') || currentPath.startsWith('/kr') || currentPath.startsWith('/sg') || currentPath.startsWith('/vn') || currentPath.startsWith('/gh') || currentPath.startsWith('/nz');
+const isInternational = currentPath.startsWith('/us') || currentPath.startsWith('/uk') || currentPath.startsWith('/ca') || currentPath.startsWith('/au') || currentPath.startsWith('/id') || currentPath.startsWith('/bd') || currentPath.startsWith('/np') || currentPath.startsWith('/ph') || currentPath.startsWith('/pk') || currentPath.startsWith('/sa') || currentPath.startsWith('/kr') || currentPath.startsWith('/sg') || currentPath.startsWith('/vn') || currentPath.startsWith('/gh') || currentPath.startsWith('/nz') || currentPath.startsWith('/qa') || currentPath.startsWith('/br') || currentPath.startsWith('/th') || currentPath.startsWith('/ke');
 ---
 
 <style is:global>
@@ -536,7 +536,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
             
             <div class="flex items-center justify-between text-[10px] font-bold uppercase tracking-wider text-primary px-1 pb-1 border-b border-slate-100 dark:border-slate-800">
               <span class="flex items-center gap-1">🌐 Country Portals</span>
-              <span class="font-mono text-[9px] text-muted-foreground font-semibold">15 Countries • 51 Tools</span>
+              <span class="font-mono text-[9px] text-muted-foreground font-semibold">19 Countries • 55 Tools</span>
             </div>
 
             <!-- 1-Click Country Flag Jump Strip -->
@@ -556,6 +556,10 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
               <a href="/vn/" title="Vietnam" class="py-0.5 rounded hover:bg-white dark:hover:bg-slate-700 hover:scale-110 transition text-sm">🇻🇳</a>
               <a href="/gh/" title="Ghana" class="py-0.5 rounded hover:bg-white dark:hover:bg-slate-700 hover:scale-110 transition text-sm">🇬🇭</a>
               <a href="/nz/" title="New Zealand" class="py-0.5 rounded hover:bg-white dark:hover:bg-slate-700 hover:scale-110 transition text-sm">🇳🇿</a>
+              <a href="/qa/" title="Qatar" class="py-0.5 rounded hover:bg-white dark:hover:bg-slate-700 hover:scale-110 transition text-sm">🇶🇦</a>
+              <a href="/br/" title="Brazil" class="py-0.5 rounded hover:bg-white dark:hover:bg-slate-700 hover:scale-110 transition text-sm">🇧🇷</a>
+              <a href="/th/" title="Thailand" class="py-0.5 rounded hover:bg-white dark:hover:bg-slate-700 hover:scale-110 transition text-sm">🇹🇭</a>
+              <a href="/ke/" title="Kenya" class="py-0.5 rounded hover:bg-white dark:hover:bg-slate-700 hover:scale-110 transition text-sm">🇰🇪</a>
             </div>
 
             <!-- Compact Accordion List (Single Active via name="intl-country") -->
@@ -1032,6 +1036,86 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
                   </a>
                   <a href="/nz/" class="flex items-center justify-between pt-1 text-[10px] font-bold text-indigo-600 dark:text-indigo-400 hover:underline">
                     <span>Explore NZ Hub</span>
+                    <span>→</span>
+                  </a>
+                </div>
+              </details>
+
+              <!-- 16. 🇶🇦 Qatar -->
+              <details name="intl-country" class="group/qa rounded-lg border border-purple-500/25 bg-purple-500/5 dark:bg-purple-950/20 transition">
+                <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-purple-500/10 rounded-lg">
+                  <span class="flex items-center gap-1.5"><span>🇶🇦</span><span>Qatar</span></span>
+                  <div class="flex items-center gap-1">
+                    <span class="text-[9px] font-mono text-purple-600 dark:text-purple-400 font-bold">1 tool</span>
+                  </div>
+                </summary>
+                <div class="px-2 pb-1.5 pt-1 space-y-0.5 border-t border-purple-500/15">
+                  <a href="/qa/qatar-hayya-photo-resizer/" class="flex items-center justify-between p-1 rounded text-[11px] hover:bg-white dark:hover:bg-slate-800 hover:text-primary transition font-medium">
+                    <span class="truncate">🇶🇦 Qatar Hayya Photo</span>
+                    <span class="text-[9px] font-mono text-muted-foreground shrink-0">30×40mm • ≤2M</span>
+                  </a>
+                  <a href="/qa/" class="flex items-center justify-between pt-1 text-[10px] font-bold text-purple-600 dark:text-purple-400 hover:underline">
+                    <span>Explore Qatar Hub</span>
+                    <span>→</span>
+                  </a>
+                </div>
+              </details>
+
+              <!-- 17. 🇧🇷 Brazil -->
+              <details name="intl-country" class="group/br rounded-lg border border-emerald-500/25 bg-emerald-500/5 dark:bg-emerald-950/20 transition">
+                <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-emerald-500/10 rounded-lg">
+                  <span class="flex items-center gap-1.5"><span>🇧🇷</span><span>Brazil</span></span>
+                  <div class="flex items-center gap-1">
+                    <span class="text-[9px] font-mono text-emerald-600 dark:text-emerald-400 font-bold">1 tool</span>
+                  </div>
+                </summary>
+                <div class="px-2 pb-1.5 pt-1 space-y-0.5 border-t border-emerald-500/15">
+                  <a href="/br/brazil-evisa-photo-resizer/" class="flex items-center justify-between p-1 rounded text-[11px] hover:bg-white dark:hover:bg-slate-800 hover:text-primary transition font-medium">
+                    <span class="truncate">🇧🇷 Brazil e-Visa (VFS)</span>
+                    <span class="text-[9px] font-mono text-muted-foreground shrink-0">413×531 • ≤2M</span>
+                  </a>
+                  <a href="/br/" class="flex items-center justify-between pt-1 text-[10px] font-bold text-emerald-600 dark:text-emerald-400 hover:underline">
+                    <span>Explore Brazil Hub</span>
+                    <span>→</span>
+                  </a>
+                </div>
+              </details>
+
+              <!-- 18. 🇹🇭 Thailand -->
+              <details name="intl-country" class="group/th rounded-lg border border-sky-500/25 bg-sky-500/5 dark:bg-sky-950/20 transition">
+                <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-sky-500/10 rounded-lg">
+                  <span class="flex items-center gap-1.5"><span>🇹🇭</span><span>Thailand</span></span>
+                  <div class="flex items-center gap-1">
+                    <span class="text-[9px] font-mono text-sky-600 dark:text-sky-400 font-bold">2 tools</span>
+                  </div>
+                </summary>
+                <div class="px-2 pb-1.5 pt-1 space-y-0.5 border-t border-sky-500/15">
+                  <a href="/th/thailand-evisa-photo-resizer/" class="flex items-center justify-between p-1 rounded text-[11px] hover:bg-white dark:hover:bg-slate-800 hover:text-primary transition font-medium">
+                    <span class="truncate">🇹🇭 Thailand e-Visa</span>
+                    <span class="text-[9px] font-mono text-muted-foreground shrink-0">35×45 / 2×2 • &lt;3M</span>
+                  </a>
+                  <a href="/th/" class="flex items-center justify-between pt-1 text-[10px] font-bold text-sky-600 dark:text-sky-400 hover:underline">
+                    <span>Explore Thailand Hub</span>
+                    <span>→</span>
+                  </a>
+                </div>
+              </details>
+
+              <!-- 19. 🇰🇪 Kenya -->
+              <details name="intl-country" class="group/ke rounded-lg border border-amber-500/25 bg-amber-500/5 dark:bg-amber-950/20 transition">
+                <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-amber-500/10 rounded-lg">
+                  <span class="flex items-center gap-1.5"><span>🇰🇪</span><span>Kenya</span></span>
+                  <div class="flex items-center gap-1">
+                    <span class="text-[9px] font-mono text-amber-600 dark:text-amber-400 font-bold">1 tool</span>
+                  </div>
+                </summary>
+                <div class="px-2 pb-1.5 pt-1 space-y-0.5 border-t border-amber-500/15">
+                  <a href="/ke/kenya-ecitizen-photo-resizer/" class="flex items-center justify-between p-1 rounded text-[11px] hover:bg-white dark:hover:bg-slate-800 hover:text-primary transition font-medium">
+                    <span class="truncate">🇰🇪 Kenya eCitizen Photo</span>
+                    <span class="text-[9px] font-mono text-muted-foreground shrink-0">207×207 px</span>
+                  </a>
+                  <a href="/ke/" class="flex items-center justify-between pt-1 text-[10px] font-bold text-amber-600 dark:text-amber-400 hover:underline">
+                    <span>Explore Kenya Hub</span>
                     <span>→</span>
                   </a>
                 </div>

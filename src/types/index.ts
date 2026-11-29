@@ -43,7 +43,7 @@ export interface ExamPreset {
     | 'PSU & Regulators'
     | 'International'
     | 'General';
-  country?: 'IN' | 'PK' | 'PH' | 'BD' | 'NP' | 'ID' | 'US' | 'UK' | 'CA' | 'AU' | 'SA' | 'KR' | 'SG' | 'VN' | 'GH' | 'NZ' | 'GLOBAL';
+  country?: 'IN' | 'PK' | 'PH' | 'BD' | 'NP' | 'ID' | 'US' | 'UK' | 'CA' | 'AU' | 'SA' | 'KR' | 'SG' | 'VN' | 'GH' | 'NZ' | 'QA' | 'BR' | 'TH' | 'KE' | 'GLOBAL';
   widthPx: number;
   heightPx: number;
   widthCm?: number;

@@ -1650,9 +1650,10 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
   }, [effectivePresetPropId, applyPreset, selectedPreset?.id]);
 
   useEffect(() => {
-    const handleCustomPresetSelect = (e: Event) => {
-      const event = e as CustomEvent<string>;
-      const presetId = event.detail;
+    const pendingWindow = window as Window & { __signresizePendingPreset?: string };
+    const selectPresetById = (presetId: string | undefined) => {
+      // Consume any queued choice so a later re-run of this effect cannot re-apply it.
+      pendingWindow.__signresizePendingPreset = undefined;
       if (presetId) {
         const matched = findPresetByKey(presetId);
         if (matched) {
@@ -1660,8 +1661,15 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
         }
       }
     };
+    const handleCustomPresetSelect = (e: Event) => {
+      selectPresetById((e as CustomEvent<string>).detail);
+    };
 
     window.addEventListener('select-exam-preset', handleCustomPresetSelect);
+    // Page preset buttons queue their choice here when clicked before this tool finished loading.
+    if (pendingWindow.__signresizePendingPreset) {
+      selectPresetById(pendingWindow.__signresizePendingPreset);
+    }
 
     const handleCoastGuardSection = (e: Event) => {
       const event = e as CustomEvent<'signature' | 'photo' | 'thumb' | 'document'>;

@@ -1,0 +1,85 @@
+---
+// src/pages/qa/qatar-hayya-photo-resizer.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import { SignatureTool } from '../../components/SignatureTool';
+import FaqSection from '../../components/FaqSection.astro';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "Qatar Hayya Photo Resizer — 30×40 mm, 720×960 px, ≤2 MB JPEG | SignResize";
+const pageDescription = "Resize your photo for the Qatar Hayya portal (hayya.qa): 30×40 mm (720×960 px), JPEG ≤2 MB, face 70–80%, white or light-grey background. 100% private.";
+const canonicalUrl = "https://signresize.in/qa/qatar-hayya-photo-resizer/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+
+const hayyaFaqs = [
+  {
+    q: "What dimensions does the Qatar Hayya portal require?",
+    a: "Hayya specifies a 30×40 mm (3:4) portrait photo with at least 720 px width (our preset outputs 720×960 px) in JPEG format under 2 MB."
+  },
+  {
+    q: "How does Hayya's automatic photo check work?",
+    a: "The Hayya portal runs an automated facial check and compares your uploaded selfie/portrait against your passport photo. Keep a neutral expression, clear lighting, and 70–80% face coverage."
+  },
+  {
+    q: "What background colour is allowed on Hayya?",
+    a: "A plain white or light-grey background without shadows, patterns, or other people."
+  },
+  {
+    q: "Are my photos uploaded to a server?",
+    a: "No. Everything runs locally in your browser so your passport-matching portrait never leaves your device."
+  }
+];
+---
+
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:image" content={ogImageUrl} />
+    <GoogleFonts />
+  </head>
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased">
+    <Header />
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <section class="space-y-3">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-purple-500/10 text-purple-700 dark:text-purple-300 border border-purple-500/20">
+          <span>🇶🇦 Qatar Hayya Portal (hayya.qa) · Verified 28 Nov 2026</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-foreground">
+          Qatar Hayya Photo Resizer <span class="text-primary">(30×40 mm · 720×960 px)</span>
+        </h1>
+        <p class="text-sm text-muted-foreground max-w-3xl">
+          Official Hayya spec: <strong>30×40 mm</strong> (minimum 720 px, tool canvas 720×960 px), <strong>JPEG ≤2 MB</strong>, face <strong>70–80%</strong>, plain white or light-grey background.
+        </p>
+        <div class="rounded-xl border border-amber-500/40 bg-amber-500/10 p-3.5 text-xs text-amber-900 dark:text-amber-200 max-w-3xl">
+          <strong>ℹ️ Auto-Match Check:</strong> The Hayya portal automatically verifies your photo quality and matches your face against your uploaded passport photo. Avoid heavy filters, glare, or cropped foreheads.
+        </div>
+      </section>
+
+      <section id="tool-workspace" class="scroll-mt-20">
+        <SignatureTool client:idle initialPresetId="qa-hayya-photo" initialTargetType="photo" />
+      </section>
+
+      <section class="space-y-6">
+        <FaqSection faqs={hayyaFaqs} title="Qatar Hayya Photo Resizer FAQs" />
+      </section>
+    </main>
+    <Footer />
+  </body>
+</html>

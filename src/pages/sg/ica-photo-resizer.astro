@@ -68,10 +68,10 @@ const icaFaqs = [
           Switch between <strong>ICA Passport / NRIC / PR / Citizenship</strong> (400×514 px, ≤8 MB portal max; 100 KB–2 MB tool target) and <strong>ICA Visa</strong> (400×514 px, ≤60 KB portal rule).
         </p>
         <div class="flex flex-wrap gap-2">
-          <button type="button" onclick="window.dispatchEvent(new CustomEvent('select-exam-preset', { detail: 'sg-ica-photo' }))" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-primary text-primary-foreground cursor-pointer">
+          <button type="button" data-preset-btn="sg-ica-photo" aria-pressed="true" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-primary text-primary-foreground cursor-pointer">
             Passport / IC / PR (400×514 · ≤8 MB)
           </button>
-          <button type="button" onclick="window.dispatchEvent(new CustomEvent('select-exam-preset', { detail: 'sg-ica-visa-photo' }))" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-card border border-border text-foreground hover:border-primary/50 cursor-pointer">
+          <button type="button" data-preset-btn="sg-ica-visa-photo" aria-pressed="false" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-card border border-border text-foreground hover:border-primary/50 cursor-pointer">
             ICA Visa (400×514 · ≤60 KB)
           </button>
         </div>
@@ -89,5 +89,24 @@ const icaFaqs = [
       </section>
     </main>
     <Footer />
-  </body>
+    <script>
+    // Keep the highlighted preset button in sync with the preset sent to the tool.
+    const presetButtons = document.querySelectorAll<HTMLButtonElement>("[data-preset-btn]");
+    const ACTIVE = ["bg-primary", "text-primary-foreground"];
+    const INACTIVE = ["bg-card", "border", "border-border", "text-foreground", "hover:border-primary/50"];
+    presetButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        // Remember the choice in case the tool has not loaded yet; it applies this on load.
+        (window as Window & { __signresizePendingPreset?: string }).__signresizePendingPreset = button.dataset.presetBtn;
+        window.dispatchEvent(new CustomEvent("select-exam-preset", { detail: button.dataset.presetBtn }));
+        presetButtons.forEach((other) => {
+          const active = other === button;
+          other.classList.remove(...(active ? INACTIVE : ACTIVE));
+          other.classList.add(...(active ? ACTIVE : INACTIVE));
+          other.setAttribute("aria-pressed", String(active));
+        });
+      });
+    });
+  </script>
+</body>
 </html>
