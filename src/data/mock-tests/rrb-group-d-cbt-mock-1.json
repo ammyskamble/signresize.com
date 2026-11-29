@@ -116,19 +116,19 @@
       },
       "options": {
         "en": [
-          "Newton",
           "Joule",
           "Pascal",
-          "Watt"
+          "Watt",
+          "Newton"
         ],
         "hi": [
-          "न्यूटन (Newton)",
           "जूल (Joule)",
           "पास्कल (Pascal)",
-          "वाट (Watt)"
+          "वाट (Watt)",
+          "न्यूटन (Newton)"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "The SI unit of force is Newton (N = kg·m/s²).",
         "hi": "बल का SI मात्रक न्यूटन है (F = m × a)।"
@@ -184,19 +184,19 @@
       },
       "options": {
         "en": [
-          "Steel (Solid)",
           "Water (Liquid)",
           "Air (Gas)",
-          "Vacuum"
+          "Vacuum",
+          "Steel (Solid)"
         ],
         "hi": [
-          "इस्पात/स्टील (ठोस)",
           "जल (द्रव)",
           "वायु (गैस)",
-          "निर्वात"
+          "निर्वात",
+          "इस्पात/स्टील (ठोस)"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Sound is a mechanical wave and travels fastest in solids (elastic media) like steel (~5960 m/s). It cannot travel in a vacuum.",
         "hi": "ध्वनि ठोस माध्यम (जैसे स्टील) में सबसे तेज चलती है और निर्वात में संचरित नहीं हो सकती।"
@@ -218,19 +218,19 @@
       },
       "options": {
         "en": [
-          "Convex mirror",
           "Concave mirror",
+          "Convex mirror",
           "Plane mirror",
           "Parabolic mirror"
         ],
         "hi": [
-          "उत्तल दर्पण (Convex)",
           "अवतल दर्पण (Concave)",
+          "उत्तल दर्पण (Convex)",
           "समतल दर्पण (Plane)",
           "परवलयाकार दर्पण"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Convex mirrors produce an erect, diminished image and provide a wide field of view.",
         "hi": "उत्तल दर्पण हमेशा सीधा और छोटा प्रतिबिंब बनाता है तथा दृष्टि क्षेत्र विस्तृत प्रदान करता है।"
@@ -252,19 +252,19 @@
       },
       "options": {
         "en": [
-          "V = I × R",
           "I = V × R",
           "R = V × I",
+          "V = I × R",
           "V = I / R"
         ],
         "hi": [
-          "V = I × R",
           "I = V × R",
           "R = V × I",
+          "V = I × R",
           "V = I / R"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Ohm's law states that V = I × R at constant temperature.",
         "hi": "ओम के नियम के अनुसार नियत ताप पर V = I × R होता है।"
@@ -286,19 +286,19 @@
       },
       "options": {
         "en": [
-          "7 (Neutral)",
           "0",
           "14",
-          "5.5"
+          "5.5",
+          "7 (Neutral)"
         ],
         "hi": [
-          "7 (उदासीन)",
           "0",
           "14",
-          "5.5"
+          "5.5",
+          "7 (उदासीन)"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Pure neutral water has equal concentrations of H+ and OH- ions, corresponding to pH 7.",
         "hi": "शुद्ध जल का pH मान 7 होता है जो उदासीन प्रकृति को दर्शाता है।"
@@ -320,19 +320,19 @@
       },
       "options": {
         "en": [
-          "Bromine",
           "Mercury",
           "Chlorine",
+          "Bromine",
           "Iodine"
         ],
         "hi": [
-          "ब्रोमीन (Bromine)",
           "पारा (Mercury)",
           "क्लोरीन (Chlorine)",
+          "ब्रोमीन (Bromine)",
           "आयोडीन (Iodine)"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Bromine (Br) is the only non-metal that exists as a reddish-brown liquid at room temperature. Mercury is a liquid metal.",
         "hi": "ब्रोमीन कमरे के तापमान पर तरल रहने वाली एकमात्र अधातु है। पारा एक द्रव धातु है।"
@@ -354,19 +354,19 @@
       },
       "options": {
         "en": [
-          "Oxidation and Corrosion",
           "Reduction only",
+          "Oxidation and Corrosion",
           "Thermal decomposition",
           "Sublimation"
         ],
         "hi": [
-          "ऑक्सीकरण एवं संक्षारण",
           "केवल अपचयन",
+          "ऑक्सीकरण एवं संक्षारण",
           "तापीय अपघटन",
           "ऊर्ध्वपातन"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Iron reacts with oxygen and moisture to form hydrated iron(III) oxide (Fe2O3·xH2O), an oxidation reaction.",
         "hi": "लोहा ऑक्सीजन और नमी के साथ क्रिया करके जंग बनाता है, जो एक ऑक्सीकरण और संक्षारण प्रक्रिया है।"
@@ -388,19 +388,19 @@
       },
       "options": {
         "en": [
-          "Henry Moseley",
           "Dmitri Mendeleev",
           "John Newlands",
+          "Henry Moseley",
           "J.J. Thomson"
         ],
         "hi": [
-          "हेनरी मोज़ले (Henry Moseley)",
           "दिमित्री मेंडेलीव",
           "जॉन न्यूलैंड्स",
+          "हेनरी मोज़ले (Henry Moseley)",
           "जे.जे. थॉमसन"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Henry Moseley arranged elements in order of increasing atomic numbers in 1913.",
         "hi": "1913 में हेनरी मोज़ले ने तत्वों को उनके परमाणु क्रमांक के बढ़ते क्रम में सजाया।"
@@ -422,19 +422,19 @@
       },
       "options": {
         "en": [
-          "NaHCO3",
           "Na2CO3·10H2O",
+          "NaHCO3",
           "NaOH",
           "CaOCl2"
         ],
         "hi": [
-          "NaHCO3",
           "Na2CO3·10H2O",
+          "NaHCO3",
           "NaOH",
           "CaOCl2"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Baking soda is Sodium Hydrogen Carbonate / Sodium Bicarbonate (NaHCO3).",
         "hi": "बेकिंग सोडा सोडियम बाइकार्बोनेट (NaHCO3) होता है।"
@@ -490,19 +490,19 @@
       },
       "options": {
         "en": [
-          "Xylem",
           "Phloem",
           "Collenchyma",
+          "Xylem",
           "Parenchyma"
         ],
         "hi": [
-          "जाइलम (Xylem)",
           "फ्लोएम (Phloem)",
           "स्थूलकोण ऊतक",
+          "जाइलम (Xylem)",
           "मृदूतक"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Xylem transports water and minerals unidirectionally upwards. Phloem transports food (photosynthates).",
         "hi": "जाइलम ऊतक जल का संवहन करता है तथा फ्लोएम भोजन का परिवहन करता है।"
@@ -524,19 +524,19 @@
       },
       "options": {
         "en": [
-          "4 chambers",
           "2 chambers",
           "3 chambers",
-          "5 chambers"
+          "5 chambers",
+          "4 chambers"
         ],
         "hi": [
-          "4 कक्ष (2 अलिंद, 2 निलय)",
           "2 कक्ष",
           "3 कक्ष",
-          "5 कक्ष"
+          "5 कक्ष",
+          "4 कक्ष (2 अलिंद, 2 निलय)"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "The human heart has 4 chambers: two atria and two ventricles.",
         "hi": "मानव हृदय में 4 कक्ष (दायां व बायां अलिंद और दायां व बायां निलय) होते हैं।"
@@ -558,19 +558,19 @@
       },
       "options": {
         "en": [
-          "Gregor Johann Mendel",
           "Charles Darwin",
           "Louis Pasteur",
+          "Gregor Johann Mendel",
           "Robert Hooke"
         ],
         "hi": [
-          "ग्रेगर जोहान मेंडल",
           "चार्ल्स डार्विन",
           "लुई पाश्चर",
+          "ग्रेगर जोहान मेंडल",
           "रॉबर्ट हुक"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Gregor Mendel established the fundamental laws of inheritance through his experiments on Pisum sativum.",
         "hi": "ग्रेगर मेंडल ने उद्यान मटर पर प्रयोग करके आनुवंशिकता के नियमों की खोज की थी।"
@@ -592,19 +592,19 @@
       },
       "options": {
         "en": [
-          "Plasmodium (Protozoan)",
           "Mycobacterium (Bacterium)",
           "Rhinovirus (Virus)",
-          "Aspergillus (Fungus)"
+          "Aspergillus (Fungus)",
+          "Plasmodium (Protozoan)"
         ],
         "hi": [
-          "प्लाज्मोडियम (प्रोटोजोआ)",
           "माइकोबैक्टीरियम (जीवाणु)",
           "राइनोवायरस (विषाणु)",
-          "कवक"
+          "कवक",
+          "प्लाज्मोडियम (प्रोटोजोआ)"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Malaria is caused by the unicellular protozoan parasite Plasmodium.",
         "hi": "मलेरिया प्लाज्मोडियम नामक प्रोटोजोआ परजीवी के कारण होता है।"
@@ -626,19 +626,19 @@
       },
       "options": {
         "en": [
-          "1/2 m v²",
           "m v",
+          "1/2 m v²",
           "m g h",
           "1/2 m² v"
         ],
         "hi": [
-          "1/2 m v²",
           "m v",
+          "1/2 m v²",
           "m g h",
           "1/2 m² v"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Kinetic Energy KE = 1/2 × m × v².",
         "hi": "गतिज ऊर्जा = 1/2 × द्रव्यमान × वेग का वर्ग (1/2 mv²)।"
@@ -694,19 +694,19 @@
       },
       "options": {
         "en": [
-          "Concave lens",
           "Convex lens",
           "Bifocal lens",
+          "Concave lens",
           "Cylindrical lens"
         ],
         "hi": [
-          "अवतल लेंस (Concave lens)",
           "उत्तल लेंस (Convex lens)",
           "द्विफोकसी लेंस",
+          "अवतल लेंस (Concave lens)",
           "बेलनाकार लेंस"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "A concave lens diverges incoming light rays to focus the image correctly onto the retina.",
         "hi": "निकट दृष्टि दोष में दूर की वस्तु स्पष्ट नहीं दिखती, इसके निवारण हेतु अवतल लेंस का चश्मा लगाया जाता है।"
@@ -728,19 +728,19 @@
       },
       "options": {
         "en": [
-          "Salivary Amylase (Ptyalin)",
           "Pepsin",
+          "Salivary Amylase (Ptyalin)",
           "Trypsin",
           "Lipase"
         ],
         "hi": [
-          "लार एमाइलेज / टायलिन (Ptyalin)",
           "पेप्सिन",
+          "लार एमाइलेज / टायलिन (Ptyalin)",
           "ट्रिप्सिन",
           "लाइपेस"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Salivary amylase (ptyalin) breaks down carbohydrates/starch into simpler sugars in the mouth.",
         "hi": "लार में टायलिन (एमाइलेज) एंजाइम होता है जो स्टार्च को माल्टोज में परिवर्तित करता है।"
@@ -762,19 +762,19 @@
       },
       "options": {
         "en": [
-          "Pascal",
           "Newton",
           "Tesla",
+          "Pascal",
           "Coulomb"
         ],
         "hi": [
-          "पास्कल (Pascal)",
           "न्यूटन",
           "टेस्ला",
+          "पास्कल (Pascal)",
           "कूलम्ब"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Pressure is Force per unit Area (N/m²), termed Pascal (Pa).",
         "hi": "दाब = बल / क्षेत्रफल। इसका SI मात्रक पास्कल (N/m²) है।"
@@ -796,19 +796,19 @@
       },
       "options": {
         "en": [
-          "Group 18",
           "Group 1",
           "Group 17",
-          "Group 2"
+          "Group 2",
+          "Group 18"
         ],
         "hi": [
-          "वर्ग 18 (Group 18)",
           "वर्ग 1",
           "वर्ग 17",
-          "वर्ग 2"
+          "वर्ग 2",
+          "वर्ग 18 (Group 18)"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Group 18 consists of Helium, Neon, Argon, Krypton, Xenon, and Radon with fully filled outer valence shells.",
         "hi": "वर्ग 18 में हीलियम, नियॉन, ऑर्गन आदि अक्रिय गैसें स्थित हैं जिनका अष्टक पूर्ण होता है।"
@@ -830,19 +830,19 @@
       },
       "options": {
         "en": [
-          "Pancreas (Islets of Langerhans)",
           "Liver",
           "Thyroid",
-          "Kidney"
+          "Kidney",
+          "Pancreas (Islets of Langerhans)"
         ],
         "hi": [
-          "अग्न्याशय / पैन्क्रियाज",
           "यकृत / लिवर",
           "थायरॉयड",
-          "वृक्क / किडनी"
+          "वृक्क / किडनी",
+          "अग्न्याशय / पैन्क्रियाज"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Insulin is produced by the beta cells of the Islets of Langerhans in the Pancreas.",
         "hi": "इंसुलिन अग्न्याशय के लैंगरहैंस द्वीपिकाओं की बीटा कोशिकाओं से स्रावित होता है।"
@@ -864,19 +864,19 @@
       },
       "options": {
         "en": [
-          "-40°",
           "0°",
+          "-40°",
           "100°",
           "-32°"
         ],
         "hi": [
-          "-40°",
           "0°",
+          "-40°",
           "100°",
           "-32°"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Using C/5 = (F - 32)/9: When C = F = x, 9x = 5x - 160 -> 4x = -160 -> x = -40°.",
         "hi": "C/5 = (F - 32)/9 सूत्र से C = F = -40° पर दोनों पैमाने एक समान पाठ्यांक देते हैं।"
@@ -898,19 +898,19 @@
       },
       "options": {
         "en": [
-          "Citric acid",
           "Acetic acid",
+          "Citric acid",
           "Lactic acid",
           "Tartaric acid"
         ],
         "hi": [
-          "साइट्रिक अम्ल (Citric acid)",
           "एसिटिक अम्ल",
+          "साइट्रिक अम्ल (Citric acid)",
           "लैक्टिक अम्ल",
           "टार्टरिक अम्ल"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Citrus fruits contain Citric acid. Vinegar has acetic acid, and milk/curd has lactic acid.",
         "hi": "नींबू और संतरे में साइट्रिक अम्ल पाया जाता है। सिरके में एसिटिक अम्ल होता है।"
@@ -1000,19 +1000,19 @@
       },
       "options": {
         "en": [
-          "4/5",
           "7/10",
           "1/2",
+          "4/5",
           "3/5"
         ],
         "hi": [
-          "4/5",
           "7/10",
           "1/2",
+          "4/5",
           "3/5"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "LCM(5, 2, 10) = 10. (6 + 5 - 3) / 10 = 8 / 10 = 4/5.",
         "hi": "ल.स. 10 लेने पर: (6 + 5 - 3) / 10 = 8/10 = 4/5।"
@@ -1034,19 +1034,19 @@
       },
       "options": {
         "en": [
-          "12",
           "6",
+          "12",
           "18",
           "4"
         ],
         "hi": [
-          "12",
           "6",
+          "12",
           "18",
           "4"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "36 = 12 × 3; 84 = 12 × 7. Greatest common divisor is 12.",
         "hi": "36 और 84 दोनों 12 से पूर्णतः विभाज्य हैं। अतः HCF = 12।"
@@ -1136,19 +1136,19 @@
       },
       "options": {
         "en": [
-          "12",
           "15",
           "10",
-          "18"
+          "18",
+          "12"
         ],
         "hi": [
-          "12",
           "15",
           "10",
-          "18"
+          "18",
+          "12"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "3/5 = x/20 -> 5x = 60 -> x = 12.",
         "hi": "3/5 = x/20 -> x = (3 × 20) / 5 = 12।"
@@ -1238,19 +1238,19 @@
       },
       "options": {
         "en": [
-          "₹600",
           "₹500",
           "₹700",
+          "₹600",
           "₹550"
         ],
         "hi": [
-          "₹600",
           "₹500",
           "₹700",
+          "₹600",
           "₹550"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "SI = (5000 × 6 × 2) / 100 = ₹600.",
         "hi": "साधारण ब्याज = (5000 × 6 × 2) / 100 = ₹600।"
@@ -1272,19 +1272,19 @@
       },
       "options": {
         "en": [
-          "₹820",
           "₹800",
+          "₹820",
           "₹850",
           "₹780"
         ],
         "hi": [
-          "₹820",
           "₹800",
+          "₹820",
           "₹850",
           "₹780"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Amount = 8000 × (1.05)^2 = 8000 × 1.1025 = ₹8,820. CI = 8820 - 8000 = ₹820.",
         "hi": "मिश्रधन = 8000 × (21/20)^2 = ₹8,820। चक्रवृद्धि ब्याज = 8,820 - 8,000 = ₹820।"
@@ -1306,19 +1306,19 @@
       },
       "options": {
         "en": [
-          "256 cm²",
           "128 cm²",
           "64 cm²",
-          "512 cm²"
+          "512 cm²",
+          "256 cm²"
         ],
         "hi": [
-          "256 सेमी²",
           "128 सेमी²",
           "64 सेमी²",
-          "512 सेमी²"
+          "512 सेमी²",
+          "256 सेमी²"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Side = 64 / 4 = 16 cm. Area = 16^2 = 256 cm².",
         "hi": "भुजा = 64 / 4 = 16 सेमी। क्षेत्रफल = 16 × 16 = 256 वर्ग सेमी।"
@@ -1340,19 +1340,19 @@
       },
       "options": {
         "en": [
-          "154 cm²",
           "44 cm²",
+          "154 cm²",
           "308 cm²",
           "88 cm²"
         ],
         "hi": [
-          "154 सेमी²",
           "44 सेमी²",
+          "154 सेमी²",
           "308 सेमी²",
           "88 सेमी²"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Area = π r² = (22/7) × 7 × 7 = 154 cm².",
         "hi": "क्षेत्रफल = π r² = (22/7) × 49 = 154 वर्ग सेमी।"
@@ -1408,19 +1408,19 @@
       },
       "options": {
         "en": [
-          "1",
           "1/2",
           "0",
-          "2"
+          "2",
+          "1"
         ],
         "hi": [
-          "1",
           "1/2",
           "0",
-          "2"
+          "2",
+          "1"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Fundamental identity: sin² θ + cos² θ = 1 for any angle θ.",
         "hi": "सर्वसमिका sin² θ + cos² θ = 1 सदैव सत्य होती है।"
@@ -1442,19 +1442,19 @@
       },
       "options": {
         "en": [
-          "20",
           "22",
           "18",
-          "24"
+          "24",
+          "20"
         ],
         "hi": [
-          "20",
           "22",
           "18",
-          "24"
+          "24",
+          "20"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Sum = 100. Count = 5. Mean = 100 / 5 = 20.",
         "hi": "योग = 100। कुल पद = 5। माध्य = 100 / 5 = 20।"
@@ -1476,19 +1476,19 @@
       },
       "options": {
         "en": [
-          "24/7 hours (3 hours 25.7 mins)",
           "7 hours",
+          "24/7 hours (3 hours 25.7 mins)",
           "14 hours",
           "4 hours"
         ],
         "hi": [
-          "24/7 घंटे (3 घंटे 25.7 मिनट)",
           "7 घंटे",
+          "24/7 घंटे (3 घंटे 25.7 मिनट)",
           "14 घंटे",
           "4 घंटे"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Combined rate = 1/6 + 1/8 = (4 + 3)/24 = 7/24 cistern/hour. Total time = 24/7 hours.",
         "hi": "1 घंटे का कार्य = 1/6 + 1/8 = 7/24। कुल समय = 24/7 घंटे।"
@@ -1510,19 +1510,19 @@
       },
       "options": {
         "en": [
-          "72 km/h",
           "54 km/h",
           "90 km/h",
+          "72 km/h",
           "60 km/h"
         ],
         "hi": [
-          "72 किमी/घंटा",
           "54 किमी/घंटा",
           "90 किमी/घंटा",
+          "72 किमी/घंटा",
           "60 किमी/घंटा"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Total distance = 150 + 250 = 400 m. Speed = 400 / 20 = 20 m/s = 20 × (18/5) = 72 km/h.",
         "hi": "कुल दूरी = 400 मीटर। चाल = 400 / 20 = 20 मीटर/सेकंड = 20 × 18/5 = 72 किमी/घंटा।"
@@ -1544,19 +1544,19 @@
       },
       "options": {
         "en": [
-          "32",
           "28",
+          "32",
           "34",
           "36"
         ],
         "hi": [
-          "32",
           "28",
+          "32",
           "34",
           "36"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "32 × 32 = 1024. Therefore √1024 = 32.",
         "hi": "32 × 32 = 1024। अतः वर्गमूल 32 है।"
@@ -1578,19 +1578,19 @@
       },
       "options": {
         "en": [
-          "9 years",
           "12 years",
+          "9 years",
           "15 years",
           "6 years"
         ],
         "hi": [
-          "9 वर्ष",
           "12 वर्ष",
+          "9 वर्ष",
           "15 वर्ष",
           "6 वर्ष"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Total sum of ages = 3 × 15 = 45 years. Total ratio parts = 3 + 5 + 7 = 15 parts. 1 part = 3 years. Youngest = 3 × 3 = 9 years.",
         "hi": "कुल आयु = 45 वर्ष। कुल अनुपात = 15। 1 भाग = 3 वर्ष। सबसे छोटे भाई की आयु = 3 × 3 = 9 वर्ष।"
@@ -1612,19 +1612,19 @@
       },
       "options": {
         "en": [
-          "28%",
           "30%",
           "25%",
-          "27%"
+          "27%",
+          "28%"
         ],
         "hi": [
-          "28%",
           "30%",
           "25%",
-          "27%"
+          "27%",
+          "28%"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Equivalent discount = d1 + d2 - (d1 × d2)/100 = 20 + 10 - 2 = 28%.",
         "hi": "समतुल्य छूट = d1 + d2 - (d1 × d2)/100 = 20 + 10 - 2 = 28%।"
@@ -1714,19 +1714,19 @@
       },
       "options": {
         "en": [
-          "1540 cm³",
           "1450 cm³",
           "770 cm³",
-          "3080 cm³"
+          "3080 cm³",
+          "1540 cm³"
         ],
         "hi": [
-          "1540 सेमी³",
           "1450 सेमी³",
           "770 सेमी³",
-          "3080 सेमी³"
+          "3080 सेमी³",
+          "1540 सेमी³"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Volume = π r² h = (22/7) × 7 × 7 × 10 = 154 × 10 = 1540 cm³.",
         "hi": "आयतन = π r² h = 22/7 × 49 × 10 = 1540 घन सेमी।"
@@ -1748,19 +1748,19 @@
       },
       "options": {
         "en": [
-          "4",
           "7",
           "5",
-          "8"
+          "8",
+          "4"
         ],
         "hi": [
-          "4",
           "7",
           "5",
-          "8"
+          "8",
+          "4"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Number 4 appears 3 times (highest frequency), so the mode is 4.",
         "hi": "संख्या 4 सबसे अधिक बार (3 बार) आई है, अतः बहुलक 4 है।"
@@ -1816,19 +1816,19 @@
       },
       "options": {
         "en": [
-          "Road",
           "Driver",
           "Passenger",
-          "Fuel"
+          "Fuel",
+          "Road"
         ],
         "hi": [
-          "सड़क",
           "चालक",
           "यात्री",
-          "ईंधन"
+          "ईंधन",
+          "सड़क"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Trains run on tracks; buses run on roads.",
         "hi": "ट्रेन पटरी पर चलती है और बस सड़क पर चलती है।"
@@ -1850,19 +1850,19 @@
       },
       "options": {
         "en": [
-          "48",
           "36",
           "42",
+          "48",
           "50"
         ],
         "hi": [
-          "48",
           "36",
           "42",
+          "48",
           "50"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Each term is multiplied by 2: 24 × 2 = 48.",
         "hi": "प्रत्येक पद 2 से गुणा हो रहा है: 24 × 2 = 48।"
@@ -1918,19 +1918,19 @@
       },
       "options": {
         "en": [
-          "Kidney",
           "Eye",
           "Ear",
-          "Nose"
+          "Nose",
+          "Kidney"
         ],
         "hi": [
-          "वृक्क / किडनी",
           "आंख",
           "कान",
-          "नाक"
+          "नाक",
+          "वृक्क / किडनी"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Eye, ear, and nose are external sense organs; kidney is an internal organ.",
         "hi": "आंख, कान, नाक बाह्य ज्ञानेंद्रियां हैं जबकि किडनी आंतरिक अंग है।"
@@ -1952,19 +1952,19 @@
       },
       "options": {
         "en": [
-          "West",
           "East",
           "South",
-          "North"
+          "North",
+          "West"
         ],
         "hi": [
-          "पश्चिम",
           "पूर्व",
           "दक्षिण",
-          "उत्तर"
+          "उत्तर",
+          "पश्चिम"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "North + 90° clockwise = East. East + 180° anti-clockwise = West.",
         "hi": "उत्तर से 90° दक्षिणावर्त = पूर्व। पूर्व से 180° घूमने पर = पश्चिम दिशा।"
@@ -1986,19 +1986,19 @@
       },
       "options": {
         "en": [
-          "Father",
           "Uncle",
+          "Father",
           "Brother",
           "Grandfather"
         ],
         "hi": [
-          "पिता",
           "चाचा",
+          "पिता",
           "भाई",
           "दादा"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Neha's brother's sister is Neha herself. Her father is Neha's father.",
         "hi": "नेहा के भाई की बहन स्वयं नेहा है, और उसके पिता नेहा के भी पिता हैं।"
@@ -2088,19 +2088,19 @@
       },
       "options": {
         "en": [
-          "36th",
           "35th",
+          "36th",
           "34th",
           "37th"
         ],
         "hi": [
-          "36वाँ",
           "35वाँ",
+          "36वाँ",
           "34वाँ",
           "37वाँ"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Position from bottom = 50 - 15 + 1 = 36th.",
         "hi": "नीचे से स्थान = 50 - 15 + 1 = 36वाँ।"
@@ -2122,19 +2122,19 @@
       },
       "options": {
         "en": [
-          "30",
           "28",
           "24",
+          "30",
           "32"
         ],
         "hi": [
-          "30",
           "28",
           "24",
+          "30",
           "32"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "18 ÷ 3 × 4 + 6 = 6 × 4 + 6 = 24 + 6 = 30.",
         "hi": "18 ÷ 3 × 4 + 6 = 6 × 4 + 6 = 30।"
@@ -2190,19 +2190,19 @@
       },
       "options": {
         "en": [
-          "E (Identical)",
           "3 (Reversed)",
+          "E (Identical)",
           "Upside down E",
           "None"
         ],
         "hi": [
-          "E (समान)",
           "3",
+          "E (समान)",
           "उल्टा E",
           "कोई नहीं"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Letter E has horizontal symmetry; its water reflection is identical to 'E'.",
         "hi": "अक्षर 'E' में क्षैतिज समरूपता होती है, अतः इसका जल प्रतिबिंब 'E' ही रहता है।"
@@ -2224,19 +2224,19 @@
       },
       "options": {
         "en": [
-          "8",
           "4",
           "6",
+          "8",
           "10"
         ],
         "hi": [
-          "8",
           "4",
           "6",
+          "8",
           "10"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "There are 4 small single triangles and 4 combination triangles formed by adjacent pairs = 8 triangles.",
         "hi": "4 छोटे और 4 बड़े मिलाकर कुल 8 त्रिभुज बनते हैं।"
@@ -2258,19 +2258,19 @@
       },
       "options": {
         "en": [
-          "O",
           "P",
           "N",
-          "M"
+          "M",
+          "O"
         ],
         "hi": [
-          "O",
           "P",
           "N",
-          "M"
+          "M",
+          "O"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Each letter steps forward by +3: C(3), F(6), I(9), L(12), O(15).",
         "hi": "प्रत्येक में +3 की वृद्धि: L(12) + 3 = O(15)।"
@@ -2292,19 +2292,19 @@
       },
       "options": {
         "en": [
-          "22 times",
           "24 times",
           "44 times",
+          "22 times",
           "20 times"
         ],
         "hi": [
-          "22 बार",
           "24 बार",
           "44 बार",
+          "22 बार",
           "20 बार"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "In 12 hours they coincide 11 times (between 11 and 1 they coincide once at 12). In 24 hours = 22 times.",
         "hi": "12 घंटे में 11 बार और 24 घंटे में 22 बार दोनों सुइयां आपस में मिलती हैं।"
@@ -2360,19 +2360,19 @@
       },
       "options": {
         "en": [
-          "Rainbow",
           "Raincoat",
+          "Rainbow",
           "Railway",
           "Raise"
         ],
         "hi": [
-          "Rainbow",
           "Raincoat",
+          "Rainbow",
           "Railway",
           "Raise"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Comparing letters: 'Rainb...' precedes 'Rainc...', 'Railw...' (wait: R-A-I-L comes before R-A-I-N! L is 12, N is 14. So Railway is first!). Let's check: R-a-i-l-w-a-y: 4th letter is L. R-a-i-n...: 4th letter is N. Since L comes before N, 'Railway' comes first!",
         "hi": "R-A-I-L (Railway) में चौथा अक्षर L है जो Rainbow/Raincoat के N से पहले आता है।"
@@ -2394,19 +2394,19 @@
       },
       "options": {
         "en": [
-          "5",
           "4",
           "3",
+          "5",
           "6"
         ],
         "hi": [
-          "5",
           "4",
           "3",
+          "5",
           "6"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Opposite faces in a standard dice add up to 7: 7 - 2 = 5.",
         "hi": "मानक पासे में विपरीत फलकों का योग 7 होता है: 7 - 2 = 5।"
@@ -2428,19 +2428,19 @@
       },
       "options": {
         "en": [
-          "144",
           "124",
           "132",
+          "144",
           "140"
         ],
         "hi": [
-          "144",
           "124",
           "132",
+          "144",
           "140"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "9^2 = 81, so 12^2 = 144.",
         "hi": "9 का वर्ग 81 है, अतः 12 का वर्ग 144 होगा।"
@@ -2462,19 +2462,19 @@
       },
       "options": {
         "en": [
-          "144 (Square, not a cube)",
           "27",
           "64",
+          "144 (Square, not a cube)",
           "125"
         ],
         "hi": [
-          "144 (यह वर्ग है, घन नहीं)",
           "27",
           "64",
+          "144 (यह वर्ग है, घन नहीं)",
           "125"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "27 = 3^3, 64 = 4^3, 125 = 5^3 are cubes of integers. 144 = 12^2 is a square, not a cube of an integer.",
         "hi": "अन्य सभी पूर्ण घन संख्याएं हैं (3^3, 4^3, 5^3) जबकि 144 एक पूर्ण वर्ग (12^2) है।"
@@ -2496,19 +2496,19 @@
       },
       "options": {
         "en": [
-          "20",
           "18",
           "25",
+          "20",
           "16"
         ],
         "hi": [
-          "20",
           "18",
           "25",
+          "20",
           "16"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Two interleaved series: 2, 4, 6, 8 (evens) and 5, 10, 15, 20 (multiples of 5). Next is 20.",
         "hi": "दो एकांतर श्रृंखलाएं हैं: पहली (2, 4, 6, 8) और दूसरी (5, 10, 15, 20)। अगला पद 20 होगा।"
@@ -2530,19 +2530,19 @@
       },
       "options": {
         "en": [
-          "Green",
           "Red",
           "Black",
-          "White"
+          "White",
+          "Green"
         ],
         "hi": [
-          "हरा (Green)",
           "लाल",
           "काला",
-          "सफेद"
+          "सफेद",
+          "हरा (Green)"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Blood is red, and red is called green.",
         "hi": "रक्त का रंग लाल होता है, और लाल को 'हरा' कहा गया है।"
@@ -2564,19 +2564,19 @@
       },
       "options": {
         "en": [
-          "1 odd day",
           "2 odd days",
+          "1 odd day",
           "0 odd days",
           "3 odd days"
         ],
         "hi": [
-          "1 विषम दिन",
           "2 विषम दिन",
+          "1 विषम दिन",
           "0 विषम दिन",
           "3 विषम दिन"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "365 ÷ 7 = 52 weeks + 1 remaining day = 1 odd day.",
         "hi": "365 को 7 से भाग देने पर 52 सप्ताह और 1 शेष दिन बचता है।"
@@ -2598,19 +2598,19 @@
       },
       "options": {
         "en": [
-          "S",
           "P",
           "R",
-          "Cannot be determined"
+          "Cannot be determined",
+          "S"
         ],
         "hi": [
-          "S",
           "P",
           "R",
-          "तय नहीं किया जा सकता"
+          "तय नहीं किया जा सकता",
+          "S"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "In a 4-person table with two opposite pairs, if P is opposite to R, then Q must be opposite to S.",
         "hi": "चार व्यक्तियों में यदि P और R आमने-सामने हैं तो Q और S आमने-सामने होंगे।"
@@ -2632,19 +2632,19 @@
       },
       "options": {
         "en": [
-          "DW",
           "EV",
           "DU",
+          "DW",
           "DX"
         ],
         "hi": [
-          "DW",
           "EV",
           "DU",
+          "DW",
           "DX"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Forward alphabetical order paired with reverse alphabetical order: A-Z, B-Y, C-X, D-W.",
         "hi": "विपरीत वर्णमाला युग्म: A-Z, B-Y, C-X, D-W।"
@@ -2666,19 +2666,19 @@
       },
       "options": {
         "en": [
-          "Triangle",
           "Square",
           "Circle",
-          "Pentagon"
+          "Pentagon",
+          "Triangle"
         ],
         "hi": [
-          "त्रिभुज (Triangle)",
           "वर्ग",
           "वृत्त",
-          "पंचभुज"
+          "पंचभुज",
+          "त्रिभुज (Triangle)"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "A triangle by definition has three straight sides and three vertices/angles.",
         "hi": "तीन भुजाओं और तीन कोणों वाली आकृति त्रिभुज कहलाती है।"
@@ -2802,19 +2802,19 @@
       },
       "options": {
         "en": [
-          "North",
           "South",
+          "North",
           "West",
           "East"
         ],
         "hi": [
-          "उत्तर (North)",
           "दक्षिण",
+          "उत्तर (North)",
           "पश्चिम",
           "पूर्व"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Facing East in the morning puts North on your left and South on your right.",
         "hi": "पूर्व दिशा की ओर मुख होने पर बायां हाथ उत्तर दिशा की ओर होता है।"
@@ -2836,19 +2836,19 @@
       },
       "options": {
         "en": [
-          "1853",
           "1857",
           "1885",
+          "1853",
           "1905"
         ],
         "hi": [
-          "1853",
           "1857",
           "1885",
+          "1853",
           "1905"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "The historic first passenger train ran on 16 April 1853 covering a distance of 34 km.",
         "hi": "16 अप्रैल 1853 को लॉर्ड डलहौजी के काल में पहली यात्री ट्रेन चलाई गई थी।"
@@ -2870,19 +2870,19 @@
       },
       "options": {
         "en": [
-          "New Delhi",
           "Gorakhpur",
           "Prayagraj",
+          "New Delhi",
           "Kolkata"
         ],
         "hi": [
-          "नई दिल्ली",
           "गोरखपुर",
           "प्रयागराज",
+          "नई दिल्ली",
           "कोलकाता"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Northern Railway headquarters is located in New Delhi.",
         "hi": "उत्तर रेलवे का जोनल मुख्यालय नई दिल्ली में स्थित है।"
@@ -2904,19 +2904,19 @@
       },
       "options": {
         "en": [
-          "Dr. B.R. Ambedkar",
           "Mahatma Gandhi",
           "Dr. Rajendra Prasad",
-          "Jawaharlal Nehru"
+          "Jawaharlal Nehru",
+          "Dr. B.R. Ambedkar"
         ],
         "hi": [
-          "डॉ. बी.आर. अम्बेडकर",
           "महात्मा गांधी",
           "डॉ. राजेन्द्र प्रसाद",
-          "जवाहरलाल नेहरू"
+          "जवाहरलाल नेहरू",
+          "डॉ. बी.आर. अम्बेडकर"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Dr. Bhimrao Ramji Ambedkar, Chairman of the Drafting Committee, is the chief architect of the Indian Constitution.",
         "hi": "प्रारूप समिति के अध्यक्ष डॉ. भीमराव अम्बेडकर को भारतीय संविधान का जनक कहा जाता है।"
@@ -2938,19 +2938,19 @@
       },
       "options": {
         "en": [
-          "Chandragupta Maurya",
           "Ashoka the Great",
           "Bindusara",
-          "Harsha"
+          "Harsha",
+          "Chandragupta Maurya"
         ],
         "hi": [
-          "चन्द्रगुप्त मौर्य",
           "सम्राट अशोक",
           "बिन्दुसार",
-          "हर्षवर्धन"
+          "हर्षवर्धन",
+          "चन्द्रगुप्त मौर्य"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Chandragupta Maurya founded the Maurya Empire with guidance from Chanakya in 322 BCE.",
         "hi": "चाणक्य की सहायता से चन्द्रगुप्त मौर्य ने मौर्य वंश की स्थापना की थी।"
@@ -2972,19 +2972,19 @@
       },
       "options": {
         "en": [
-          "Gujarat",
           "Andhra Pradesh",
           "Tamil Nadu",
+          "Gujarat",
           "Maharashtra"
         ],
         "hi": [
-          "गुजरात",
           "आंध्र प्रदेश",
           "तमिलनाडु",
+          "गुजरात",
           "महाराष्ट्र"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Gujarat has the longest coastline in India, extending over approximately 1,600 km.",
         "hi": "गुजरात की तटरेखा भारत में सबसे लंबी (लगभग 1,600 किमी) है।"
@@ -3040,19 +3040,19 @@
       },
       "options": {
         "en": [
-          "Sriharikota (Andhra Pradesh)",
           "Thiruvananthapuram (Kerala)",
+          "Sriharikota (Andhra Pradesh)",
           "Bengaluru (Karnataka)",
           "Chandipur (Odisha)"
         ],
         "hi": [
-          "श्रीहरिकोटा (आंध्र प्रदेश)",
           "तिरुवनंतपुरम (केरल)",
+          "श्रीहरिकोटा (आंध्र प्रदेश)",
           "बेंगलुरु (कर्नाटक)",
           "चांदीपुर (ओडिशा)"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Satish Dhawan Space Centre is India's primary rocket launch centre located in Sriharikota, Andhra Pradesh.",
         "hi": "सतीश धवन अंतरिक्ष केंद्र श्रीहरिकोटा (आंध्र प्रदेश) में स्थित भारत का प्रमुख प्रक्षेपण केंद्र है।"
@@ -3108,19 +3108,19 @@
       },
       "options": {
         "en": [
-          "India",
           "Pakistan",
+          "India",
           "Australia",
           "West Indies"
         ],
         "hi": [
-          "भारत",
           "पाकिस्तान",
+          "भारत",
           "ऑस्ट्रेलिया",
           "वेस्टइंडीज"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "India under MS Dhoni defeated Pakistan in the final to lift the first T20 World Cup in 2007.",
         "hi": "महेंद्र सिंह धोनी की कप्तानी में भारत ने पाकिस्तान को हराकर पहला टी20 विश्व कप जीता था।"
@@ -3142,19 +3142,19 @@
       },
       "options": {
         "en": [
-          "Nagaland",
           "Manipur",
           "Mizoram",
+          "Nagaland",
           "Arunachal Pradesh"
         ],
         "hi": [
-          "नागालैंड",
           "मणिपुर",
           "मिजोरम",
+          "नागालैंड",
           "अरुणाचल प्रदेश"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "The Hornbill Festival, known as the 'Festival of Festivals', is held in Kohima/Kisama, Nagaland.",
         "hi": "हॉर्नबिल उत्सव नागालैंड का सबसे प्रसिद्ध सांस्कृतिक त्योहार है।"
@@ -3176,19 +3176,19 @@
       },
       "options": {
         "en": [
-          "Barrackpore",
           "Meerut",
           "Kanpur",
-          "Jhansi"
+          "Jhansi",
+          "Barrackpore"
         ],
         "hi": [
-          "बैरकपुर",
           "मेरठ",
           "कानपुर",
-          "झांसी"
+          "झांसी",
+          "बैरकपुर"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Mangal Pandey revolted against the greased cartridges at Barrackpore on 29 March 1857.",
         "hi": "मंगल पांडे ने 29 मार्च 1857 को बैरकपुर छावनी में विद्रोह का बिगुल फूंका था।"
@@ -3210,19 +3210,19 @@
       },
       "options": {
         "en": [
-          "Black soil (Regur soil)",
           "Alluvial soil",
           "Red soil",
-          "Laterite soil"
+          "Laterite soil",
+          "Black soil (Regur soil)"
         ],
         "hi": [
-          "काली मिट्टी (रेगुर मिट्टी)",
           "जलोढ़ मिट्टी",
           "लाल मिट्टी",
-          "लैटेराइट मिट्टी"
+          "लैटेराइट मिट्टी",
+          "काली मिट्टी (रेगुर मिट्टी)"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Black cotton soil (Regur) has high clay content and water retention capacity ideal for cotton.",
         "hi": "काली मिट्टी को रेगुर मिट्टी भी कहते हैं जो कपास उत्पादन के लिए सर्वाधिक उपयुक्त होती है।"
@@ -3278,19 +3278,19 @@
       },
       "options": {
         "en": [
-          "New Delhi to Varanasi",
           "New Delhi to Katra",
           "Mumbai to Ahmedabad",
-          "Chennai to Bengaluru"
+          "Chennai to Bengaluru",
+          "New Delhi to Varanasi"
         ],
         "hi": [
-          "नई दिल्ली से वाराणसी",
           "नई दिल्ली से कटरा",
           "मुंबई से अहमदाबाद",
-          "चेन्नई से बेंगलुरु"
+          "चेन्नई से बेंगलुरु",
+          "नई दिल्ली से वाराणसी"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "The maiden Vande Bharat Express was flagged off between New Delhi and Varanasi on 15 February 2019.",
         "hi": "पहली वंदे भारत एक्सप्रेस 15 फरवरी 2019 को नई दिल्ली और वाराणसी के बीच शुरू हुई थी।"
@@ -3346,19 +3346,19 @@
       },
       "options": {
         "en": [
-          "Shams-ud-din Iltutmish",
           "Alauddin Khilji",
+          "Shams-ud-din Iltutmish",
           "Balban",
           "Firoz Shah Tughlaq"
         ],
         "hi": [
-          "शम्स-उद-दीन इल्तुतमिश",
           "अलाउद्दीन खिलजी",
+          "शम्स-उद-दीन इल्तुतमिश",
           "बलबन",
           "फिरोज शाह तुगलक"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Qutb-ud-din Aibak started it in 1199, and his successor Iltutmish added three storeys to complete it.",
         "hi": "कुतुब मीनार की नींव कुतुबुद्दीन ऐबक ने रखी और इसे इल्तुतमिश ने पूरा करवाया।"
@@ -3380,19 +3380,19 @@
       },
       "options": {
         "en": [
-          "5 June",
           "22 April",
           "21 June",
-          "16 September"
+          "16 September",
+          "5 June"
         ],
         "hi": [
-          "5 जून",
           "22 अप्रैल",
           "21 जून",
-          "16 सितंबर"
+          "16 सितंबर",
+          "5 जून"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "World Environment Day has been celebrated on 5 June since 1973 by the United Nations Environment Programme (UNEP).",
         "hi": "संयुक्त राष्ट्र द्वारा प्रतिवर्ष 5 जून को विश्व पर्यावरण दिवस मनाया जाता है।"
@@ -3414,19 +3414,19 @@
       },
       "options": {
         "en": [
-          "Mahanadi",
           "Godavari",
           "Krishna",
+          "Mahanadi",
           "Cauvery"
         ],
         "hi": [
-          "महानदी",
           "गोदावरी",
           "कृष्णा",
+          "महानदी",
           "कावेरी"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Hirakud Dam is built across the Mahanadi River near Sambalpur in Odisha.",
         "hi": "हीराकुंड बांध ओडिशा में महानदी पर बनाया गया है।"
@@ -3448,19 +3448,19 @@
       },
       "options": {
         "en": [
-          "Football",
           "Cricket",
           "Hockey",
+          "Football",
           "Badminton"
         ],
         "hi": [
-          "फुटबॉल",
           "क्रिकेट",
           "हॉकी",
+          "फुटबॉल",
           "बैडमिंटन"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Santosh Trophy is an annual inter-state football tournament in India organized by AIFF.",
         "hi": "संतोष ट्रॉफी भारत की राष्ट्रीय अंतर-राज्यीय फुटबॉल प्रतियोगिता है।"
@@ -3482,19 +3482,19 @@
       },
       "options": {
         "en": [
-          "26 November 1949",
           "26 January 1950",
           "15 August 1947",
+          "26 November 1949",
           "9 December 1946"
         ],
         "hi": [
-          "26 नवंबर 1949",
           "26 जनवरी 1950",
           "15 अगस्त 1947",
+          "26 नवंबर 1949",
           "9 दिसंबर 1946"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "The Constitution was adopted on 26 November 1949 (Constitution Day) and came into full effect on 26 January 1950 (Republic Day).",
         "hi": "26 नवंबर 1949 को संविधान अंगीकृत किया गया और 26 जनवरी 1950 को पूर्णतः लागू हुआ।"

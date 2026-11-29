@@ -116,19 +116,19 @@
       },
       "options": {
         "en": [
-          "Ignorance",
           "Knowledge",
           "Author",
-          "Library"
+          "Library",
+          "Ignorance"
         ],
         "hi": [
-          "अज्ञानता",
           "ज्ञान",
           "लेखक",
-          "पुस्तकालय"
+          "पुस्तकालय",
+          "अज्ञानता"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "As medicine cures sickness, a book cures or removes ignorance.",
         "hi": "जिस प्रकार दवा बीमारी को दूर करती है, उसी प्रकार पुस्तक अज्ञानता को दूर करती है।"
@@ -186,17 +186,17 @@
         "en": [
           "Copper",
           "Silver",
-          "Gold",
-          "Brass"
+          "Brass",
+          "Gold"
         ],
         "hi": [
           "तांबा",
           "चांदी",
-          "सोना",
-          "पीतल"
+          "पीतल",
+          "सोना"
         ]
       },
-      "answer": 3,
+      "answer": 2,
       "solution": {
         "en": "Brass is an alloy (Copper + Zinc), whereas Copper, Silver, and Gold are pure elements/metals.",
         "hi": "पीतल एक मिश्र धातु (तांबा + जस्ता) है, जबकि तांबा, चांदी और सोना शुद्ध धातुएं हैं।"
@@ -218,19 +218,19 @@
       },
       "options": {
         "en": [
-          "67",
           "65",
+          "67",
           "63",
           "69"
         ],
         "hi": [
-          "67",
           "65",
+          "67",
           "63",
           "69"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Differences are +4, +8, +12, +16. Next difference is +20: 47 + 20 = 67.",
         "hi": "अंतर +4, +8, +12, +16 हैं। अगला अंतर +20 होगा: 47 + 20 = 67।"
@@ -252,19 +252,19 @@
       },
       "options": {
         "en": [
-          "SZMW",
           "SZMV",
           "TZMW",
+          "SZMW",
           "RYMV"
         ],
         "hi": [
-          "SZMW",
           "SZMV",
           "TZMW",
+          "SZMW",
           "RYMV"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Each letter is replaced by its opposite alphabet pair: H↔S, A↔Z, N↔M, D↔W.",
         "hi": "प्रत्येक अक्षर को उसके विपरीत वर्णमाला जोड़े से बदला गया है: H↔S, A↔Z, N↔M, D↔W।"
@@ -286,19 +286,19 @@
       },
       "options": {
         "en": [
-          "Husband",
           "Brother-in-law",
           "Son",
+          "Husband",
           "Father-in-law"
         ],
         "hi": [
-          "पति",
           "देवर/जेठ",
           "पुत्र",
+          "पति",
           "ससुर"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Husband's father's wife = Mother-in-law. Her only son = Husband.",
         "hi": "महिला के पति के पिता की पत्नी = सास। सास का इकलौता पुत्र = पति।"
@@ -320,19 +320,19 @@
       },
       "options": {
         "en": [
-          "6 km East",
           "6 km West",
           "10 km East",
+          "6 km East",
           "16 km North"
         ],
         "hi": [
-          "6 किमी पूर्व",
           "6 किमी पश्चिम",
           "10 किमी पूर्व",
+          "6 किमी पूर्व",
           "16 किमी उत्तर"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Starting at (0,0), North 10 -> (0,10). East 6 -> (6,10). South 10 -> (6,0). Position is 6 km East of origin.",
         "hi": "प्रारंभिक बिंदु से 10 किमी उत्तर (0,10), 6 किमी पूर्व (6,10), 10 किमी दक्षिण (6,0)। अतः 6 किमी पूर्व में है।"
@@ -388,19 +388,19 @@
       },
       "options": {
         "en": [
-          "Lizards are entirely inside Reptiles; Birds is a separate disjoint circle.",
           "All three overlap with each other.",
+          "Lizards are entirely inside Reptiles; Birds is a separate disjoint circle.",
           "Reptiles and Birds are inside Lizards.",
           "All three are completely disjoint."
         ],
         "hi": [
-          "छिपकली पूरी तरह से सरीसृप के अंदर है; पक्षी एक अलग वृत्त है।",
           "तीनों एक दूसरे से जुड़े हैं।",
+          "छिपकली पूरी तरह से सरीसृप के अंदर है; पक्षी एक अलग वृत्त है।",
           "सरीसृप और पक्षी छिपकली के अंदर हैं।",
           "तीनों पूरी तरह अलग-अलग हैं।"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "All lizards are reptiles. Birds are avians and distinct from reptiles.",
         "hi": "सभी छिपकलियां सरीसृप वर्ग में आती हैं, जबकि पक्षी अलग वर्ग हैं।"
@@ -490,19 +490,19 @@
       },
       "options": {
         "en": [
-          "4",
           "5",
           "6",
-          "2"
+          "2",
+          "4"
         ],
         "hi": [
-          "4",
           "5",
           "6",
-          "2"
+          "2",
+          "4"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "In a standard dice, opposite faces always sum to 7. Opposite of 3 is 7 - 3 = 4.",
         "hi": "मानक पासे में विपरीत फलकों का योग सदैव 7 होता है। 3 का विपरीत 7 - 3 = 4 होगा।"
@@ -524,19 +524,19 @@
       },
       "options": {
         "en": [
-          "1, 2, 3, 4",
           "1, 3, 2, 4",
           "2, 1, 3, 4",
+          "1, 2, 3, 4",
           "4, 3, 2, 1"
         ],
         "hi": [
-          "1, 2, 3, 4",
           "1, 3, 2, 4",
           "2, 1, 3, 4",
+          "1, 2, 3, 4",
           "4, 3, 2, 1"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Alphabetical order: Expli... (1), Exploi... (2), Explor... (3), Explos... (4). Order is 1, 2, 3, 4.",
         "hi": "वर्णमाला क्रम: Explicit (1) -> Exploit (2) -> Explore (3) -> Explosion (4)।"
@@ -558,19 +558,19 @@
       },
       "options": {
         "en": [
-          "Q",
           "P",
           "R",
+          "Q",
           "S"
         ],
         "hi": [
-          "Q",
           "P",
           "R",
+          "Q",
           "S"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Pattern is +3: B(2)+3=E(5), E+3=H(8), H+3=K(11), K+3=N(14), N+3=Q(17).",
         "hi": "प्रत्येक पद में +3 की वृद्धि हो रही है: N(14) + 3 = Q(17)।"
@@ -592,19 +592,19 @@
       },
       "options": {
         "en": [
-          "100",
           "96",
+          "100",
           "120",
           "84"
         ],
         "hi": [
-          "100",
           "96",
+          "100",
           "120",
           "84"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Pattern: a^2 + b^2 = c. 3^2 + 4^2 = 9 + 16 = 25; 5^2 + 12^2 = 25 + 144 = 169; 6^2 + 8^2 = 36 + 64 = 100.",
         "hi": "पैटर्न: पहली दो संख्याओं के वर्गों का योग = तीसरी संख्या। 6^2 + 8^2 = 36 + 64 = 100।"
@@ -660,19 +660,19 @@
       },
       "options": {
         "en": [
-          "4",
           "2",
+          "4",
           "8",
           "6"
         ],
         "hi": [
-          "4",
           "2",
+          "4",
           "8",
           "6"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Folding into 4 layers means 1 punch creates 4 identical symmetrical figures.",
         "hi": "दो बार मोड़ने पर 4 परतें बनती हैं, अतः खोलने पर 4 समान त्रिकोण दिखेंगे।"
@@ -694,19 +694,19 @@
       },
       "options": {
         "en": [
-          "121",
           "132",
           "110",
-          "144"
+          "144",
+          "121"
         ],
         "hi": [
-          "121",
           "132",
           "110",
-          "144"
+          "144",
+          "121"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "8^2 = 64, so 11^2 = 121.",
         "hi": "8 का वर्ग = 64, अतः 11 का वर्ग = 121।"
@@ -762,19 +762,19 @@
       },
       "options": {
         "en": [
-          "UWZ",
           "ACE",
+          "UWZ",
           "GIK",
           "MOQ"
         ],
         "hi": [
-          "UWZ",
           "ACE",
+          "UWZ",
           "GIK",
           "MOQ"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "ACE (+2, +2), GIK (+2, +2), MOQ (+2, +2), but UWZ has W(23)+3=Z(26) instead of +2 (UWY).",
         "hi": "अन्य सभी में +2, +2 का अंतर है, जबकि UWZ में W से Z के बीच +3 का अंतर है।"
@@ -966,19 +966,19 @@
       },
       "options": {
         "en": [
-          "Article 17",
           "Article 14",
           "Article 19",
-          "Article 21"
+          "Article 21",
+          "Article 17"
         ],
         "hi": [
-          "अनुच्छेद 17",
           "अनुच्छेद 14",
           "अनुच्छेद 19",
-          "अनुच्छेद 21"
+          "अनुच्छेद 21",
+          "अनुच्छेद 17"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Article 17 declares the practice of untouchability forbidden and punishable in accordance with law.",
         "hi": "अनुच्छेद 17 अस्पृश्यता को समाप्त करता है और इसका किसी भी रूप में आचरण दंडनीय अपराध घोषित करता है।"
@@ -1000,19 +1000,19 @@
       },
       "options": {
         "en": [
-          "Mohenjo-daro",
           "Harappa",
           "Kalibangan",
+          "Mohenjo-daro",
           "Lothal"
         ],
         "hi": [
-          "मोहनजोदड़ो",
           "हड़प्पा",
           "कालीबंगा",
+          "मोहनजोदड़ो",
           "लोथल"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "The Great Bath is one of the most famous structures of the ancient Indus Valley Civilization discovered at Mohenjo-daro (Sindh, Pakistan).",
         "hi": "विशाल स्नानागार मोहनजोदड़ो में प्राप्त सिंधु घाटी सभ्यता की सबसे प्रसिद्ध इमारतों में से एक है।"
@@ -1034,19 +1034,19 @@
       },
       "options": {
         "en": [
-          "Damodar River",
           "Kosi River",
           "Hooghly River",
+          "Damodar River",
           "Brahmaputra River"
         ],
         "hi": [
-          "दामोदर नदी",
           "कोसी नदी",
           "हुगली नदी",
+          "दामोदर नदी",
           "ब्रह्मपुत्र नदी"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Damodar River was historically known as the 'Sorrow of Bengal' due to devastating floods before the construction of DVC dams.",
         "hi": "दामोदर नदी को अपने विनाशकारी बाढ़ के इतिहास के कारण 'बंगाल का शोक' कहा जाता था।"
@@ -1068,19 +1068,19 @@
       },
       "options": {
         "en": [
-          "Rate at which RBI lends short-term money to commercial banks against government securities",
           "Rate at which commercial banks park excess funds with RBI",
           "Rate at which commercial banks lend to their prime customers",
-          "The interest rate on public provident funds"
+          "The interest rate on public provident funds",
+          "Rate at which RBI lends short-term money to commercial banks against government securities"
         ],
         "hi": [
-          "वह दर जिस पर आरबीआई वाणिज्यिक बैंकों को सरकारी प्रतिभूतियों के बदले अल्पकालिक ऋण देता है",
           "वह दर जिस पर वाणिज्यिक बैंक आरबीआई के पास अधिशेष राशि जमा करते हैं",
           "वह दर जिस पर बैंक अपने ग्राहकों को ऋण देते हैं",
-          "सार्वजनिक भविष्य निधि पर ब्याज दर"
+          "सार्वजनिक भविष्य निधि पर ब्याज दर",
+          "वह दर जिस पर आरबीआई वाणिज्यिक बैंकों को सरकारी प्रतिभूतियों के बदले अल्पकालिक ऋण देता है"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Repo Rate is the policy rate at which the Reserve Bank of India lends money to commercial banks to regulate liquidity.",
         "hi": "रेपो दर वह दर है जिस पर भारतीय रिजर्व बैंक वाणिज्यिक बैंकों को अल्पकालिक ऋण प्रदान करता है।"
@@ -1102,19 +1102,19 @@
       },
       "options": {
         "en": [
-          "Volt",
           "Ampere",
+          "Volt",
           "Ohm",
           "Watt"
         ],
         "hi": [
-          "वोल्ट",
           "एम्पीयर",
+          "वोल्ट",
           "ओम",
           "वाट"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "The SI unit of electric potential difference is the Volt (V = Joule/Coulomb).",
         "hi": "विद्युत विभवांतर का SI मात्रक वोल्ट (V) है।"
@@ -1136,19 +1136,19 @@
       },
       "options": {
         "en": [
-          "Calcium Sulphate Hemihydrate (CaSO4·1/2H2O)",
           "Calcium Sulphate Dihydrate (CaSO4·2H2O)",
+          "Calcium Sulphate Hemihydrate (CaSO4·1/2H2O)",
           "Calcium Carbonate (CaCO3)",
           "Calcium Hydroxide (Ca(OH)2)"
         ],
         "hi": [
-          "कैल्शियम सल्फेट हेमीहाइड्रेट (CaSO4·1/2H2O)",
           "कैल्शियम सल्फेट डाइहाइड्रेट (CaSO4·2H2O)",
+          "कैल्शियम सल्फेट हेमीहाइड्रेट (CaSO4·1/2H2O)",
           "कैल्शियम कार्बोनेट (CaCO3)",
           "कैल्शियम हाइड्रोक्साइड (Ca(OH)2)"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Plaster of Paris is Calcium Sulphate Hemihydrate (CaSO4·1/2H2O), prepared by heating Gypsum at 373 K.",
         "hi": "प्लास्टर ऑफ पेरिस कैल्शियम सल्फेट हेमीहाइड्रेट है, जो जिप्सम को 373 K पर गर्म करने पर प्राप्त होता है।"
@@ -1204,19 +1204,19 @@
       },
       "options": {
         "en": [
-          "Kerala",
           "Tamil Nadu",
           "Odisha",
-          "Karnataka"
+          "Karnataka",
+          "Kerala"
         ],
         "hi": [
-          "केरल",
           "तमिलनाडु",
           "ओडिशा",
-          "कर्नाटक"
+          "कर्नाटक",
+          "केरल"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Mohiniyattam is one of the eight officially recognized classical dance forms of India, originating from Kerala.",
         "hi": "मोहिनीअट्टम केरल का एक प्रमुख पारंपरिक शास्त्रीय नृत्य है।"
@@ -1306,19 +1306,19 @@
       },
       "options": {
         "en": [
-          "Strait of Gibraltar",
           "Strait of Malacca",
+          "Strait of Gibraltar",
           "Bering Strait",
           "Palk Strait"
         ],
         "hi": [
-          "जिब्राल्टर जलसंधि",
           "मलक्का जलसंधि",
+          "जिब्राल्टर जलसंधि",
           "बेरिंग जलसंधि",
           "पाक जलसंधि"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "The Strait of Gibraltar connects the Atlantic Ocean to the Mediterranean Sea and separates Spain from Morocco.",
         "hi": "जिब्राल्टर जलसंधि अटलांटिक महासागर को भूमध्य सागर से जोड़ती है तथा स्पेन और मोरक्को को अलग करती है।"
@@ -1340,19 +1340,19 @@
       },
       "options": {
         "en": [
-          "Prime Minister of India",
           "Finance Minister",
           "President of India",
-          "Governor of RBI"
+          "Governor of RBI",
+          "Prime Minister of India"
         ],
         "hi": [
-          "भारत के प्रधानमंत्री",
           "वित्त मंत्री",
           "भारत के राष्ट्रपति",
-          "आरबीआई गवर्नर"
+          "आरबीआई गवर्नर",
+          "भारत के प्रधानमंत्री"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "The Prime Minister of India serves as the ex-officio Chairperson of NITI Aayog.",
         "hi": "भारत के प्रधानमंत्री नीति आयोग के पदेन अध्यक्ष होते हैं।"
@@ -1374,19 +1374,19 @@
       },
       "options": {
         "en": [
-          "Viswanathan Anand",
           "Sachin Tendulkar",
           "Geet Sethi",
+          "Viswanathan Anand",
           "Karnam Malleswari"
         ],
         "hi": [
-          "विश्वनाथन आनंद",
           "सचिन तेंदुलकर",
           "गीत सेठी",
+          "विश्वनाथन आनंद",
           "कर्णम मल्लेश्वरी"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Grandmaster Viswanathan Anand was the first recipient of the Rajiv Gandhi Khel Ratna (now Major Dhyan Chand Khel Ratna) in 1991-92.",
         "hi": "शतरंज ग्रैंडमास्टर विश्वनाथन आनंद 1991-92 में खेल रत्न पुरस्कार पाने वाले पहले खिलाड़ी थे।"
@@ -1442,19 +1442,19 @@
       },
       "options": {
         "en": [
-          "Article 324",
           "Article 280",
+          "Article 324",
           "Article 315",
           "Article 352"
         ],
         "hi": [
-          "अनुच्छेद 324",
           "अनुच्छेद 280",
+          "अनुच्छेद 324",
           "अनुच्छेद 315",
           "अनुच्छेद 352"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Article 324 vests the superintendence, direction, and control of elections in an Election Commission.",
         "hi": "अनुच्छेद 324 चुनाव आयोग को संसद, राज्य विधानमंडलों और राष्ट्रपति/उपराष्ट्रपति चुनावों के संचालन का अधिकार देता है।"
@@ -1476,19 +1476,19 @@
       },
       "options": {
         "en": [
-          "Scurvy",
           "Rickets",
+          "Scurvy",
           "Beriberi",
           "Night Blindness"
         ],
         "hi": [
-          "स्कर्वी",
           "रिकेट्स",
+          "स्कर्वी",
           "बेरीबेरी",
           "रतौंधी"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Vitamin C (Ascorbic acid) deficiency leads to Scurvy, characterized by bleeding gums and skin lesions.",
         "hi": "विटामिन C (एस्कॉर्बिक एसिड) की कमी से मसूड़ों से खून आना और स्कर्वी रोग होता है।"
@@ -1510,19 +1510,19 @@
       },
       "options": {
         "en": [
-          "Assam",
           "West Bengal",
           "Odisha",
+          "Assam",
           "Madhya Pradesh"
         ],
         "hi": [
-          "असम",
           "पश्चिम बंगाल",
           "ओडिशा",
+          "असम",
           "मध्य प्रदेश"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Kaziranga National Park is a UNESCO World Heritage site located in the Golaghat and Nagaon districts of Assam.",
         "hi": "काजीरंगा राष्ट्रीय उद्यान असम में स्थित यूनेस्को विश्व धरोहर स्थल है।"
@@ -1544,19 +1544,19 @@
       },
       "options": {
         "en": [
-          "Socialist, Secular, Integrity",
           "Sovereign, Democratic, Republic",
           "Liberty, Equality, Fraternity",
-          "Justice, Liberty, Secular"
+          "Justice, Liberty, Secular",
+          "Socialist, Secular, Integrity"
         ],
         "hi": [
-          "समाजवादी, पंथनिरपेक्ष, अखंडता",
           "संप्रभु, लोकतांत्रिक, गणराज्य",
           "स्वतंत्रता, समानता, बंधुत्व",
-          "न्याय, स्वतंत्रता, धर्मनिरपेक्ष"
+          "न्याय, स्वतंत्रता, धर्मनिरपेक्ष",
+          "समाजवादी, पंथनिरपेक्ष, अखंडता"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "The 42nd Amendment added the words 'Socialist', 'Secular', and 'Integrity' to the Preamble.",
         "hi": "42वें संशोधन अधिनियम 1976 द्वारा प्रस्तावना में 'समाजवादी', 'पंथनिरपेक्ष' और 'अखंडता' शब्द जोड़े गए।"
@@ -1578,19 +1578,19 @@
       },
       "options": {
         "en": [
-          "Shiv Shakti Point",
           "Tiranga Point",
           "Jawahar Point",
-          "Atal Point"
+          "Atal Point",
+          "Shiv Shakti Point"
         ],
         "hi": [
-          "शिव शक्ति पॉइंट",
           "तिरंगा पॉइंट",
           "जवाहर पॉइंट",
-          "अटल पॉइंट"
+          "अटल पॉइंट",
+          "शिव शक्ति पॉइंट"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "The landing site of Chandrayaan-3 on the lunar south pole was officially named 'Shiv Shakti Point'.",
         "hi": "चंद्रयान-3 के लैंडिंग स्थल को आधिकारिक रूप से 'शिव शक्ति पॉइंट' नाम दिया गया।"
@@ -1612,19 +1612,19 @@
       },
       "options": {
         "en": [
-          "Consumer Price Index (CPI) Combined",
           "Wholesale Price Index (WPI)",
+          "Consumer Price Index (CPI) Combined",
           "GDP Deflator",
           "Core Wholesale Index"
         ],
         "hi": [
-          "उपभोक्ता मूल्य सूचकांक (संयुक्त CPI)",
           "थोक मूल्य सूचकांक (WPI)",
+          "उपभोक्ता मूल्य सूचकांक (संयुक्त CPI)",
           "जीडीपी डिफ्लेटर",
           "कोर थोक सूचकांक"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "RBI operates an inflation target of 4% (+/- 2%) based on the Consumer Price Index (CPI) Combined.",
         "hi": "आरबीआई उपभोक्ता मूल्य सूचकांक (CPI) पर आधारित 4% (+/- 2%) की मुद्रास्फीति को लक्षित करता है।"
@@ -1646,19 +1646,19 @@
       },
       "options": {
         "en": [
-          "Bal Gangadhar Tilak",
           "Subhas Chandra Bose",
           "Lala Lajpat Rai",
-          "Bhagat Singh"
+          "Bhagat Singh",
+          "Bal Gangadhar Tilak"
         ],
         "hi": [
-          "बाल गंगाधर तिलक",
           "सुभाष चंद्र बोस",
           "लाला लाजपत राय",
-          "भगत सिंह"
+          "भगत सिंह",
+          "बाल गंगाधर तिलक"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Lokmanya Bal Gangadhar Tilak raised this iconic slogan during India's struggle for independence.",
         "hi": "यह प्रसिद्ध उद्घोष लोकमान्य बाल गंगाधर तिलक ने दिया था।"
@@ -1680,19 +1680,19 @@
       },
       "options": {
         "en": [
-          "Stratosphere",
           "Troposphere",
           "Mesosphere",
+          "Stratosphere",
           "Thermosphere"
         ],
         "hi": [
-          "समताप मंडल (Stratosphere)",
           "क्षोभ मंडल (Troposphere)",
           "मध्य मंडल (Mesosphere)",
+          "समताप मंडल (Stratosphere)",
           "ताप मंडल (Thermosphere)"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "The Ozone layer (O3), which absorbs harmful UV radiation from the Sun, is situated in the Stratosphere.",
         "hi": "सूर्य की हानिकारक पराबैंगनी किरणों को सोखने वाली ओजोन परत समताप मंडल में पाई जाती है।"
@@ -1714,19 +1714,19 @@
       },
       "options": {
         "en": [
-          "Karnataka",
           "Andhra Pradesh",
           "Tamil Nadu",
-          "Jharkhand"
+          "Jharkhand",
+          "Karnataka"
         ],
         "hi": [
-          "कर्नाटक",
           "आंध्र प्रदेश",
           "तमिलनाडु",
-          "झारखंड"
+          "झारखंड",
+          "कर्नाटक"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Kolar Gold Fields is located in the Kolar district of Karnataka.",
         "hi": "कोलार गोल्ड फील्ड्स कर्नाटक के कोलार जिले में स्थित ऐतिहासिक सोने की खदान है।"
@@ -1782,19 +1782,19 @@
       },
       "options": {
         "en": [
-          "Article 360",
           "Article 352",
           "Article 356",
+          "Article 360",
           "Article 370"
         ],
         "hi": [
-          "अनुच्छेद 360",
           "अनुच्छेद 352",
           "अनुच्छेद 356",
+          "अनुच्छेद 360",
           "अनुच्छेद 370"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Article 360 empowers the President to proclaim a Financial Emergency if the financial stability of India is threatened (never invoked till date).",
         "hi": "अनुच्छेद 360 वित्तीय आपातकाल से संबंधित है (भारत में अभी तक इसे कभी लागू नहीं किया गया है)।"
@@ -1816,19 +1816,19 @@
       },
       "options": {
         "en": [
-          "3",
           "1",
           "2",
-          "5"
+          "5",
+          "3"
         ],
         "hi": [
-          "3",
           "1",
           "2",
-          "5"
+          "5",
+          "3"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "7 ≡ 1 (mod 6). Therefore 7^19 ≡ 1^19 = 1. (1 + 2) = 3. Remainder is 3.",
         "hi": "7 को 6 से भाग देने पर शेषफल 1 आता है। 1^19 = 1. अतः 1 + 2 = 3 शेषफल होगा।"
@@ -1850,19 +1850,19 @@
       },
       "options": {
         "en": [
-          "20%",
           "25%",
           "16.66%",
+          "20%",
           "15%"
         ],
         "hi": [
-          "20%",
           "25%",
           "16.66%",
+          "20%",
           "15%"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Reduction % = [r / (100 + r)] × 100 = [25 / 125] × 100 = 1/5 × 100 = 20%.",
         "hi": "खपत में कमी = [r / (100 + r)] × 100 = [25 / 125] × 100 = 20%।"
@@ -1884,19 +1884,19 @@
       },
       "options": {
         "en": [
-          "12%",
           "15%",
+          "12%",
           "10%",
           "14%"
         ],
         "hi": [
-          "12%",
           "15%",
+          "12%",
           "10%",
           "14%"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Let CP = 100. MP = 140. Discount 20% of 140 = 28. SP = 140 - 28 = 112. Profit = 12%.",
         "hi": "माना क्रय मूल्य = 100, अंकित मूल्य = 140। 20% छूट = 28। विक्रय मूल्य = 112। अतः लाभ = 12%।"
@@ -1918,19 +1918,19 @@
       },
       "options": {
         "en": [
-          "6 : 8 : 9",
           "3 : 4 : 9",
+          "6 : 8 : 9",
           "6 : 8 : 12",
           "8 : 6 : 9"
         ],
         "hi": [
-          "6 : 8 : 9",
           "3 : 4 : 9",
+          "6 : 8 : 9",
           "6 : 8 : 12",
           "8 : 6 : 9"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Multiply A:B by 2 to equate B: 6 : 8. Since B:C = 8:9, A : B : C = 6 : 8 : 9.",
         "hi": "B को समान करने के लिए A:B को 2 से गुणा करें: 6 : 8। अतः A : B : C = 6 : 8 : 9।"
@@ -1952,19 +1952,19 @@
       },
       "options": {
         "en": [
-          "4/9",
           "5/9",
           "1/3",
-          "2/9"
+          "2/9",
+          "4/9"
         ],
         "hi": [
-          "4/9",
           "5/9",
           "1/3",
-          "2/9"
+          "2/9",
+          "4/9"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "LCM(12, 18) = 36 units. Rate of A = 3, B = 2. Combined rate = 5 units/day. Work done in 4 days = 20 units. Remaining = 36 - 20 = 16 units. Fraction left = 16/36 = 4/9.",
         "hi": "कुल कार्य = 36 इकाई। A की कार्यक्षमता = 3, B की = 2। दोनों मिलकर 4 दिन में = 20 इकाई करेंगे। शेष = 16/36 = 4/9 भाग।"
@@ -1986,19 +1986,19 @@
       },
       "options": {
         "en": [
-          "30 hours",
           "25 hours",
           "20 hours",
+          "30 hours",
           "35 hours"
         ],
         "hi": [
-          "30 घंटे",
           "25 घंटे",
           "20 घंटे",
+          "30 घंटे",
           "35 घंटे"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Net filling rate = 1/10 - 1/15 = (3 - 2)/30 = 1/30 tank per hour. Total time = 30 hours.",
         "hi": "प्रति घंटा कार्य = 1/10 - 1/15 = (3 - 2)/30 = 1/30। अतः टंकी 30 घंटे में भर जाएगी।"
@@ -2054,19 +2054,19 @@
       },
       "options": {
         "en": [
-          "₹2,100",
           "₹2,000",
           "₹2,200",
-          "₹2,050"
+          "₹2,050",
+          "₹2,100"
         ],
         "hi": [
-          "₹2,100",
           "₹2,000",
           "₹2,200",
-          "₹2,050"
+          "₹2,050",
+          "₹2,100"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Amount = 10000 × (1.1)^2 = 10000 × 1.21 = ₹12,100. CI = 12100 - 10000 = ₹2,100.",
         "hi": "मिश्रधन = 10000 × (1 + 10/100)^2 = ₹12,100। चक्रवृद्धि ब्याज = 12,100 - 10,000 = ₹2,100।"
@@ -2088,19 +2088,19 @@
       },
       "options": {
         "en": [
-          "12.5%",
           "10%",
+          "12.5%",
           "15%",
           "12%"
         ],
         "hi": [
-          "12.5%",
           "10%",
+          "12.5%",
           "15%",
           "12%"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "SI = P. Time = 8 years. Rate = (SI × 100)/(P × T) = (P × 100)/(P × 8) = 100/8 = 12.5%.",
         "hi": "ब्याज = मूलधन P। दर = (ब्याज × 100) / (मूलधन × समय) = 100 / 8 = 12.5%।"
@@ -2122,19 +2122,19 @@
       },
       "options": {
         "en": [
-          "14",
           "16",
+          "14",
           "18",
           "12"
         ],
         "hi": [
-          "14",
           "16",
+          "14",
           "18",
           "12"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Squaring both sides: (x + 1/x)^2 = x^2 + 1/x^2 + 2 = 16. x^2 + 1/x^2 = 16 - 2 = 14.",
         "hi": "दोनों पक्षों का वर्ग करने पर: (x + 1/x)^2 = x^2 + 1/x^2 + 2 = 16। अतः x^2 + 1/x^2 = 14।"
@@ -2156,19 +2156,19 @@
       },
       "options": {
         "en": [
-          "18",
           "27",
+          "18",
           "21",
           "24"
         ],
         "hi": [
-          "18",
           "27",
+          "18",
           "21",
           "24"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "x^3 + 1/x^3 = (x + 1/x)^3 - 3(x + 1/x) = 3^3 - 3(3) = 27 - 9 = 18.",
         "hi": "सूत्र: k^3 - 3k। यहाँ 3^3 - 3(3) = 27 - 9 = 18।"
@@ -2224,19 +2224,19 @@
       },
       "options": {
         "en": [
-          "12 cm",
           "13 cm",
           "10 cm",
+          "12 cm",
           "14 cm"
         ],
         "hi": [
-          "12 सेमी",
           "13 सेमी",
           "10 सेमी",
+          "12 सेमी",
           "14 सेमी"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Formula for direct common tangent of externally touching circles = 2√(r1 × r2) = 2√(9 × 4) = 2 × 6 = 12 cm.",
         "hi": "बाहरी रूप से स्पर्श करने वाले वृत्तों की सीधी स्पर्श रेखा = 2√(r1 × r2) = 2√(36) = 12 सेमी।"
@@ -2258,19 +2258,19 @@
       },
       "options": {
         "en": [
-          "3/4",
           "4/3",
+          "3/4",
           "4/5",
           "5/4"
         ],
         "hi": [
-          "3/4",
           "4/3",
+          "3/4",
           "4/5",
           "5/4"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Perpendicular = 3, Hypotenuse = 5. Base = √(5^2 - 3^2) = 4. tan θ = P/B = 3/4.",
         "hi": "लंब = 3, कर्ण = 5, आधार = 4। अतः tan θ = लंब / आधार = 3/4।"
@@ -2292,19 +2292,19 @@
       },
       "options": {
         "en": [
-          "30√3 m",
           "30 m",
+          "30√3 m",
           "15√3 m",
           "60 m"
         ],
         "hi": [
-          "30√3 मीटर",
           "30 मीटर",
+          "30√3 मीटर",
           "15√3 मीटर",
           "60 मीटर"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "tan 30° = 1/√3 = Height / Distance = 30 / d. Hence d = 30√3 m.",
         "hi": "tan 30° = 1/√3 = 30 / d। अतः दूरी d = 30√3 मीटर।"
@@ -2394,19 +2394,19 @@
       },
       "options": {
         "en": [
-          "31",
           "29",
+          "31",
           "33",
           "27"
         ],
         "hi": [
-          "31",
           "29",
+          "31",
           "33",
           "27"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "The average of consecutive numbers is the middle number (3rd number) = 27. The numbers are 23, 25, 27, 29, 31. Largest is 31.",
         "hi": "क्रमागत संख्याओं का औसत मध्य संख्या होती है। अतः संख्याएं 23, 25, 27, 29, 31 हैं। सबसे बड़ी संख्या 31 है।"
@@ -2462,19 +2462,19 @@
       },
       "options": {
         "en": [
-          "48",
           "36",
           "42",
-          "56"
+          "56",
+          "48"
         ],
         "hi": [
-          "48",
           "36",
           "42",
-          "56"
+          "56",
+          "48"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Product of two numbers = HCF × LCM. Other number = (12 × 336) / 84 = 336 / 7 = 48.",
         "hi": "पहली संख्या × दूसरी संख्या = म.स.प. × ल.स.प.। दूसरी संख्या = (12 × 336) / 84 = 48।"
@@ -2530,19 +2530,19 @@
       },
       "options": {
         "en": [
-          "11 km/h",
           "10 km/h",
           "12 km/h",
+          "11 km/h",
           "9 km/h"
         ],
         "hi": [
-          "11 किमी/घंटा",
           "10 किमी/घंटा",
           "12 किमी/घंटा",
+          "11 किमी/घंटा",
           "9 किमी/घंटा"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Speed in still water = (Downstream + Upstream) / 2 = (14 + 8) / 2 = 22 / 2 = 11 km/h.",
         "hi": "शांत जल में नाव की चाल = (धारा के अनुकूल चाल + धारा के प्रतिकूल चाल) / 2 = 22 / 2 = 11 किमी/घंटा।"
@@ -2564,19 +2564,19 @@
       },
       "options": {
         "en": [
-          "200",
           "150",
+          "200",
           "100",
           "250"
         ],
         "hi": [
-          "200",
           "150",
+          "200",
           "100",
           "250"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Total parts = 7 + 5 = 12. 1 part = 1200 / 12 = 100. Difference = (7 - 5) × 100 = 200.",
         "hi": "कुल भाग = 12। 1 भाग का मान = 100। अंतर = (7 - 5) × 100 = 200 लड़के अधिक हैं।"
@@ -2598,19 +2598,19 @@
       },
       "options": {
         "en": [
-          "0",
           "1",
           "1/2",
+          "0",
           "√3/2"
         ],
         "hi": [
-          "0",
           "1",
           "1/2",
+          "0",
           "√3/2"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Using identity cos(A + B) = cos A cos B - sin A sin B: cos(60° + 30°) = cos 90° = 0.",
         "hi": "सूत्र cos(A + B) = cos(60° + 30°) = cos 90° = 0।"
@@ -2700,19 +2700,19 @@
       },
       "options": {
         "en": [
-          "Frank",
           "Deceptive",
           "Shy",
-          "Arrogant"
+          "Arrogant",
+          "Frank"
         ],
         "hi": [
-          "Frank (स्पष्टवादी)",
           "Deceptive (धोखेबाज)",
           "Shy (शर्मीला)",
-          "Arrogant (घमंडी)"
+          "Arrogant (घमंडी)",
+          "Frank (स्पष्टवादी)"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "'Candid' means truthful, outspoken, or straightforward. Its closest synonym is 'Frank'.",
         "hi": "'Candid' का अर्थ स्पष्टवादी अथवा निष्कपट होता है, अतः 'Frank' सही उत्तर है।"
@@ -2734,19 +2734,19 @@
       },
       "options": {
         "en": [
-          "Contemporary",
           "Ancient",
+          "Contemporary",
           "Outdated",
           "Extinct"
         ],
         "hi": [
-          "Contemporary (समकालीन/आधुनिक)",
           "Ancient (प्राचीन)",
+          "Contemporary (समकालीन/आधुनिक)",
           "Outdated (पुराना)",
           "Extinct (विलुप्त)"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "'Obsolete' means no longer produced or used (out of date). Its antonym is 'Contemporary' or 'Modern'.",
         "hi": "'Obsolete' का अर्थ अप्रचलित या पुराना होता है। इसका विलोम 'Contemporary' (आधुनिक/समकालीन) है।"
@@ -2768,19 +2768,19 @@
       },
       "options": {
         "en": [
-          "To work or study late into the night",
           "To waste fuel unnecessarily",
+          "To work or study late into the night",
           "To set something on fire intentionally",
           "To sleep soundly throughout the night"
         ],
         "hi": [
-          "देर रात तक कड़ी मेहनत या पढ़ाई करना",
           "अनावश्यक तेल बर्बाद करना",
+          "देर रात तक कड़ी मेहनत या पढ़ाई करना",
           "जानबूझकर आग लगाना",
           "रात भर चैन से सोना"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "'To burn the midnight oil' means to work or read late into the night.",
         "hi": "इस मुहावरे का अर्थ देर रात तक कठिन परिश्रम अथवा अध्ययन करना होता है।"
@@ -2904,19 +2904,19 @@
       },
       "options": {
         "en": [
-          "He asked me where I lived.",
           "He asked me where did I live.",
+          "He asked me where I lived.",
           "He told me where I live.",
           "He asked me where I do live."
         ],
         "hi": [
-          "He asked me where I lived.",
           "He asked me where did I live.",
+          "He asked me where I lived.",
           "He told me where I live.",
           "He asked me where I do live."
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Wh-interrogative changes into an assertive clause: 'said to' -> 'asked', question word retained without conjunction 'that', present simple -> past simple ('lived').",
         "hi": "प्रश्नवाचक वाक्य को बदलते समय 'asked' का प्रयोग होता है और वर्तमान काल भूतकाल ('lived') में बदलता है।"
@@ -2938,19 +2938,19 @@
       },
       "options": {
         "en": [
-          "Accommodate",
           "Acommodate",
           "Accomodate",
-          "Acomodate"
+          "Acomodate",
+          "Accommodate"
         ],
         "hi": [
-          "Accommodate",
           "Acommodate",
           "Accomodate",
-          "Acomodate"
+          "Acomodate",
+          "Accommodate"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "The correct spelling has double 'c' and double 'm': A-C-C-O-M-M-O-D-A-T-E.",
         "hi": "सही वर्तनी 'Accommodate' है (दो c और दो m)।"
@@ -3040,19 +3040,19 @@
       },
       "options": {
         "en": [
-          "Atheist",
           "Theist",
           "Agnostic",
-          "Fanatic"
+          "Fanatic",
+          "Atheist"
         ],
         "hi": [
-          "Atheist (नास्तिक)",
           "Theist (आस्तिक)",
           "Agnostic (अज्ञेयवादी)",
-          "Fanatic (कट्टर)"
+          "Fanatic (कट्टर)",
+          "Atheist (नास्तिक)"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "An 'Atheist' disbelieves or lacks belief in the existence of God.",
         "hi": "ईश्वर के अस्तित्व को न मानने वाला व्यक्ति नास्तिक (Atheist) कहलाता है।"
@@ -3074,19 +3074,19 @@
       },
       "options": {
         "en": [
-          "Careful",
           "Careless",
+          "Careful",
           "Hasty",
           "Sloppy"
         ],
         "hi": [
-          "Careful (सटीक/सावधान)",
           "Careless (लापरवाह)",
+          "Careful (सटीक/सावधान)",
           "Hasty (जल्दबाज)",
           "Sloppy (अव्यवस्थित)"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "'Meticulous' means showing great attention to detail; very careful and precise.",
         "hi": "'Meticulous' का अर्थ सूक्ष्म विवरणों पर ध्यान देने वाला या सतर्क होता है।"
@@ -3142,19 +3142,19 @@
       },
       "options": {
         "en": [
-          "(B) than the phone",
           "(A) Scarcely had he entered",
           "(C) started ringing loudly",
+          "(B) than the phone",
           "(D) No error"
         ],
         "hi": [
-          "(B) than the phone",
           "(A) Scarcely had he entered",
           "(C) started ringing loudly",
+          "(B) than the phone",
           "(D) No error"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "'Scarcely' and 'Hardly' are always followed by the conjunction 'when' or 'before', never 'than' ('No sooner' takes 'than'). Replace 'than' with 'when'.",
         "hi": "'Scarcely' के बाद 'than' का नहीं बल्कि 'when' का प्रयोग किया जाता है।"
@@ -3176,19 +3176,19 @@
       },
       "options": {
         "en": [
-          "Privilege",
           "Priviledge",
           "Privelige",
-          "Privilage"
+          "Privilage",
+          "Privilege"
         ],
         "hi": [
-          "Privilege",
           "Priviledge",
           "Privelige",
-          "Privilage"
+          "Privilage",
+          "Privilege"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "The correct spelling is P-R-I-V-I-L-E-G-E.",
         "hi": "सही वर्तनी 'Privilege' (विशेषाधिकार) है।"
@@ -3210,19 +3210,19 @@
       },
       "options": {
         "en": [
-          "Panacea",
           "Antibiotic",
           "Analgesic",
-          "Narcotic"
+          "Narcotic",
+          "Panacea"
         ],
         "hi": [
-          "Panacea (रामबाण)",
           "Antibiotic (एंटीबायोटिक)",
           "Analgesic (दर्द निवारक)",
-          "Narcotic (मादक औषधि)"
+          "Narcotic (मादक औषधि)",
+          "Panacea (रामबाण)"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "A 'Panacea' is a solution or remedy for all difficulties or diseases.",
         "hi": "सभी रोगों की रामबाण औषधि को 'Panacea' कहा जाता है।"
@@ -3244,19 +3244,19 @@
       },
       "options": {
         "en": [
-          "since",
           "for",
+          "since",
           "from",
           "by"
         ],
         "hi": [
-          "since",
           "for",
+          "since",
           "from",
           "by"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "'Since' is used to denote a specific point of time in the past for Present Perfect Continuous tense.",
         "hi": "निश्चित समय बिंदु (Point of time) के लिए 'since' का प्रयोग किया जाता है।"
@@ -3312,19 +3312,19 @@
       },
       "options": {
         "en": [
-          "is going",
           "were going",
           "have gone",
+          "is going",
           "No improvement"
         ],
         "hi": [
-          "is going",
           "were going",
           "have gone",
+          "is going",
           "No improvement"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "The subject is 'One' (singular pronoun) followed by plural noun 'of my friends'. It takes a singular verb 'is going'.",
         "hi": "'One of' के बाद संज्ञा बहुवचन होती है किन्तु क्रिया एकवचन ('is going') आती है।"
@@ -3346,19 +3346,19 @@
       },
       "options": {
         "en": [
-          "but",
           "and",
+          "but",
           "or",
           "though"
         ],
         "hi": [
-          "but",
           "and",
+          "but",
           "or",
           "though"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Correlative conjunction pair is 'not merely ... but (also)'.",
         "hi": "'Not merely' के साथ सहसंबंधी संयोजक 'but' का प्रयोग होता है।"
@@ -3380,19 +3380,19 @@
       },
       "options": {
         "en": [
-          "to",
           "for",
           "with",
-          "into"
+          "into",
+          "to"
         ],
         "hi": [
-          "to",
           "for",
           "with",
-          "into"
+          "into",
+          "to"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "The verb 'contribute' takes the preposition 'to' (contribute to something).",
         "hi": "क्रिया 'contribute' के बाद 'to' पूर्वसर्ग का प्रयोग होता है।"
@@ -3414,19 +3414,19 @@
       },
       "options": {
         "en": [
-          "make",
           "makes",
           "making",
+          "make",
           "made"
         ],
         "hi": [
-          "make",
           "makes",
           "making",
+          "make",
           "made"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "The subject 'technological advances' is plural, requiring the plural present verb 'make'.",
         "hi": "कर्ता 'advances' बहुवचन है, अतः वर्तमान काल की बहुवचन क्रिया 'make' उपयुक्त है।"
@@ -3448,19 +3448,19 @@
       },
       "options": {
         "en": [
-          "consequences",
           "advantages",
+          "consequences",
           "benefits",
           "origins"
         ],
         "hi": [
-          "consequences (दुष्परिणाम)",
           "advantages (लाभ)",
+          "consequences (दुष्परिणाम)",
           "benefits (फायदे)",
           "origins (उत्पत्ति)"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "The adjective 'disastrous' collocates naturally with negative outcomes: 'consequences'.",
         "hi": "'Disastrous' (विनाशकारी) के साथ नकारात्मक परिणाम दर्शाने वाला शब्द 'consequences' आएगा।"
@@ -3482,19 +3482,19 @@
       },
       "options": {
         "en": [
-          "integrated",
           "separated",
           "removed",
-          "isolated"
+          "isolated",
+          "integrated"
         ],
         "hi": [
-          "integrated (समायोजित)",
           "separated (पृथक)",
           "removed (हटाए)",
-          "isolated (अलग-थलग)"
+          "isolated (अलग-थलग)",
+          "integrated (समायोजित)"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "To incorporate values into educational curriculum seamlessly means to 'integrate' them.",
         "hi": "पाठ्यक्रम में मूल्यों को शामिल करने के लिए 'integrated' शब्द सबसे उपयुक्त है।"

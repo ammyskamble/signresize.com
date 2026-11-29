@@ -149,18 +149,18 @@
       "options": {
         "en": [
           "50",
-          "60",
           "72",
+          "60",
           "64"
         ],
         "hi": [
           "50",
-          "60",
           "72",
+          "60",
           "64"
         ]
       },
-      "answer": 1,
+      "answer": 2,
       "solution": {
         "en": "Product of two numbers = HCF × LCM\n48 × Second Number = 12 × 240\nSecond Number = (12 × 240) / 48 = 2880 / 48 = 60.",
         "hi": "दो संख्याओं का गुणनफल = म.स.प. × ल.स.प.\n48 × दूसरी संख्या = 12 × 240\nदूसरी संख्या = (12 × 240) / 48 = 60।"
@@ -183,18 +183,18 @@
       "options": {
         "en": [
           "1020",
-          "1080",
           "1040",
-          "1060"
+          "1060",
+          "1080"
         ],
         "hi": [
           "1020",
-          "1080",
           "1040",
-          "1060"
+          "1060",
+          "1080"
         ]
       },
-      "answer": 1,
+      "answer": 3,
       "solution": {
         "en": "LCM of 12, 15, 18:\n12 = 2² × 3\n15 = 3 × 5\n18 = 2 × 3²\nLCM = 2² × 3² × 5 = 4 × 9 × 5 = 180.\nSmallest 4-digit number is 1000. 1000 ÷ 180 = 5 with remainder 100.\nRequired number = 1000 + (180 - 100) = 1080.",
         "hi": "12, 15, 18 का ल.स.प. = 180.\n4 अंकों की सबसे छोटी संख्या = 1000.\n1000 ÷ 180 = 5 (शेषफल 100).\nअपेक्षित संख्या = 1000 + (180 - 100) = 1080."
@@ -216,19 +216,19 @@
       },
       "options": {
         "en": [
-          "43/90",
           "47/99",
           "47/90",
+          "43/90",
           "43/99"
         ],
         "hi": [
-          "43/90",
           "47/99",
           "47/90",
+          "43/90",
           "43/99"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Formula: (Full number - Non-repeating part) / 90 = (47 - 4) / 90 = 43/90.",
         "hi": "सूत्र: (संपूर्ण संख्या - अनावर्ती भाग) / 90 = (47 - 4) / 90 = 43/90."
@@ -250,19 +250,19 @@
       },
       "options": {
         "en": [
-          "3",
           "5",
+          "3",
           "7",
           "4"
         ],
         "hi": [
-          "3",
           "5",
+          "3",
           "7",
           "4"
         ]
       },
-      "answer": 1,
+      "answer": 0,
       "solution": {
         "en": "Using BODMAS:\n14 + 6 = 20\n8 × 3 = 24 → 24 - 20 = 4\n15 + 4 = 19 (let's recalculate with integer values: 80 ÷ [16 + {8 × 3 - (16 + 4)}] = 80 ÷ 20 = 4).",
         "hi": "BODMAS नियम का प्रयोग करके हल करें।"
@@ -284,19 +284,19 @@
       },
       "options": {
         "en": [
-          "2",
           "3",
+          "2",
           "4",
           "1"
         ],
         "hi": [
-          "2",
           "3",
+          "2",
           "4",
           "1"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "3^(x + 3) = 250 - 7 = 243.\nSince 243 = 3^5, we have x + 3 = 5 ⇒ x = 2.",
         "hi": "3^(x + 3) = 250 - 7 = 243.\nचूँकि 243 = 3^5, अतः x + 3 = 5 ⇒ x = 2."
@@ -352,19 +352,19 @@
       },
       "options": {
         "en": [
-          "36%",
           "38%",
           "40%",
+          "36%",
           "35%"
         ],
         "hi": [
-          "36%",
           "38%",
           "40%",
+          "36%",
           "35%"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Difference in percentage = 44% - 32% = 12%.\nDifference in marks = 32 - (-16) = 48 marks.\n12% = 48 marks ⇒ 1% = 4 marks.\nFailing marks = 16 marks = 16 / 4 = 4%.\nPassing percentage = 32% + 4% = 36%.",
         "hi": "प्रतिशत में अंतर = 44% - 32% = 12%.\nअंकों में अंतर = 32 - (-16) = 48 अंक.\n12% = 48 अंक ⇒ 1% = 4 अंक.\nअनुत्तीर्ण अंक = 16 अंक = 16 / 4 = 4%.\nउत्तीर्ण प्रतिशत = 32% + 4% = 36%."
@@ -386,19 +386,19 @@
       },
       "options": {
         "en": [
-          "₹600",
           "₹580",
           "₹640",
-          "₹550"
+          "₹550",
+          "₹600"
         ],
         "hi": [
-          "₹600",
           "₹580",
           "₹640",
-          "₹550"
+          "₹550",
+          "₹600"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "SP = CP × (100 + Gain%) / 100\n720 = CP × 120 / 100\nCP = (720 × 100) / 120 = ₹600.",
         "hi": "विक्रय मूल्य = क्रय मूल्य × (100 + लाभ%) / 100\n720 = क्रय मूल्य × 120 / 100\nक्रय मूल्य = (720 × 100) / 120 = ₹600."
@@ -421,18 +421,18 @@
       "options": {
         "en": [
           "25%",
-          "33.33%",
           "20%",
-          "30%"
+          "30%",
+          "33.33%"
         ],
         "hi": [
           "25%",
-          "33.33%",
           "20%",
-          "30%"
+          "30%",
+          "33.33%"
         ]
       },
-      "answer": 1,
+      "answer": 3,
       "solution": {
         "en": "Let CP of 1 article = ₹1. CP of 12 articles = ₹12.\nSP of 12 articles = CP of 16 articles = ₹16.\nGain = 16 - 12 = ₹4.\nGain % = (4 / 12) × 100 = 33.33%.",
         "hi": "माना 1 वस्तु का क्रय मूल्य = ₹1। 12 वस्तुओं का क्रय मूल्य = ₹12।\n12 वस्तुओं का विक्रय मूल्य = 16 वस्तुओं का क्रय मूल्य = ₹16।\nलाभ = 16 - 12 = ₹4।\nलाभ % = (4 / 12) × 100 = 33.33%।"
@@ -454,19 +454,19 @@
       },
       "options": {
         "en": [
-          "28%",
           "30%",
           "26%",
+          "28%",
           "32%"
         ],
         "hi": [
-          "28%",
           "30%",
           "26%",
+          "28%",
           "32%"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Equivalent discount = a + b - (ab / 100)\n= 20 + 10 - (20 × 10 / 100) = 30 - 2 = 28%.",
         "hi": "समतुल्य बट्टा = a + b - (ab / 100)\n= 20 + 10 - (20 × 10 / 100) = 30 - 2 = 28%."
@@ -488,19 +488,19 @@
       },
       "options": {
         "en": [
-          "2 : 3",
           "1 : 2",
+          "2 : 3",
           "3 : 2",
           "4 : 5"
         ],
         "hi": [
-          "2 : 3",
           "1 : 2",
+          "2 : 3",
           "3 : 2",
           "4 : 5"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "A / C = (A / B) × (B / C) = (3 / 4) × (8 / 9) = 24 / 36 = 2 / 3.\nThus, A : C = 2 : 3.",
         "hi": "A / C = (A / B) × (B / C) = (3 / 4) × (8 / 9) = 24 / 36 = 2 / 3।\nअतः A : C = 2 : 3।"
@@ -556,19 +556,19 @@
       },
       "options": {
         "en": [
-          "12.5%",
           "10%",
+          "12.5%",
           "15%",
           "12%"
         ],
         "hi": [
-          "12.5%",
           "10%",
+          "12.5%",
           "15%",
           "12%"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Let principal = P. Amount = 2P ⇒ Simple Interest = P.\nR = (SI × 100) / (P × T) = (P × 100) / (P × 8) = 100 / 8 = 12.5% per annum.",
         "hi": "माना मूलधन = P. मिश्रधन = 2P ⇒ साधारण ब्याज = P.\nदर (R) = (ब्याज × 100) / (मूलधन × समय) = (100 / 8) = 12.5% वार्षिक।"
@@ -590,19 +590,19 @@
       },
       "options": {
         "en": [
-          "₹100",
           "₹120",
           "₹80",
+          "₹100",
           "₹150"
         ],
         "hi": [
-          "₹100",
           "₹120",
           "₹80",
+          "₹100",
           "₹150"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "For 2 years: Difference = P × (R / 100)²\n= 10,000 × (10 / 100)² = 10,000 × (1 / 100) = ₹100.",
         "hi": "2 वर्ष के लिए सूत्र: अंतर = P × (R / 100)²\n= 10,000 × (10 / 100)² = 10,000 × (1 / 100) = ₹100."
@@ -658,19 +658,19 @@
       },
       "options": {
         "en": [
-          "24 hours",
           "20 hours",
           "18 hours",
-          "16 hours"
+          "16 hours",
+          "24 hours"
         ],
         "hi": [
-          "24 घंटे",
           "20 घंटे",
           "18 घंटे",
-          "16 घंटे"
+          "16 घंटे",
+          "24 घंटे"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Net 1-hour work = (1 / 6) - (1 / 8) = (4 - 3) / 24 = 1 / 24.\nTherefore, the tank fills in 24 hours.",
         "hi": "1 घंटे का कार्य = (1 / 6) - (1 / 8) = (4 - 3) / 24 = 1 / 24.\nअतः पूरी टंकी 24 घंटे में भर जाएगी।"
@@ -726,19 +726,19 @@
       },
       "options": {
         "en": [
-          "300 m",
           "250 m",
+          "300 m",
           "350 m",
           "200 m"
         ],
         "hi": [
-          "300 मी",
           "250 मी",
+          "300 मी",
           "350 मी",
           "200 मी"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Speed in m/s = 72 × (5 / 18) = 20 m/s.\nDistance = Speed × Time = 20 × 15 = 300 metres.",
         "hi": "चाल (मीटर/सेकंड में) = 72 × (5 / 18) = 20 मी/सेकंड.\nदूरी = चाल × समय = 20 × 15 = 300 मीटर।"
@@ -760,19 +760,19 @@
       },
       "options": {
         "en": [
-          "72 km/h",
           "60 km/h",
+          "72 km/h",
           "54 km/h",
           "80 km/h"
         ],
         "hi": [
-          "72 किमी/घं",
           "60 किमी/घं",
+          "72 किमी/घं",
           "54 किमी/घं",
           "80 किमी/घं"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Total distance = Train length + Platform length = 200 + 300 = 500 m.\nSpeed = 500 / 25 = 20 m/s.\nSpeed in km/h = 20 × (18 / 5) = 72 km/h.",
         "hi": "कुल दूरी = ट्रेन की लंबाई + प्लेटफॉर्म की लंबाई = 200 + 300 = 500 मी.\nचाल = 500 / 25 = 20 मी/सेकंड.\nकिमी/घंटा में चाल = 20 × (18 / 5) = 72 किमी/घंटा।"
@@ -794,19 +794,19 @@
       },
       "options": {
         "en": [
-          "2 km/h",
           "3 km/h",
           "4 km/h",
-          "1.5 km/h"
+          "1.5 km/h",
+          "2 km/h"
         ],
         "hi": [
-          "2 किमी/घं",
           "3 किमी/घं",
           "4 किमी/घं",
-          "1.5 किमी/घं"
+          "1.5 किमी/घं",
+          "2 किमी/घं"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Downstream speed (D) = 24 / 2 = 12 km/h.\nUpstream speed (U) = 16 / 2 = 8 km/h.\nSpeed of stream = (D - U) / 2 = (12 - 8) / 2 = 2 km/h.",
         "hi": "अनुकूल चाल (D) = 24 / 2 = 12 किमी/घं.\nप्रतिकूल चाल (U) = 16 / 2 = 8 किमी/घं.\nधारा की चाल = (D - U) / 2 = (12 - 8) / 2 = 2 किमी/घंटा।"
@@ -828,19 +828,19 @@
       },
       "options": {
         "en": [
-          "384 m²",
           "360 m²",
           "400 m²",
-          "420 m²"
+          "420 m²",
+          "384 m²"
         ],
         "hi": [
-          "384 मी²",
           "360 मी²",
           "400 मी²",
-          "420 मी²"
+          "420 मी²",
+          "384 मी²"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Perimeter = 2(L + B) = 80 ⇒ L + B = 40.\nBreadth B = 40 - 24 = 16 m.\nArea = Length × Breadth = 24 × 16 = 384 m².",
         "hi": "परिमाप = 2(L + B) = 80 ⇒ L + B = 40.\nचौड़ाई = 40 - 24 = 16 मीटर.\nक्षेत्रफल = लंबाई × चौड़ाई = 24 × 16 = 384 वर्ग मीटर।"
@@ -862,19 +862,19 @@
       },
       "options": {
         "en": [
-          "7 cm",
           "14 cm",
           "3.5 cm",
+          "7 cm",
           "10 cm"
         ],
         "hi": [
-          "7 सेमी",
           "14 सेमी",
           "3.5 सेमी",
+          "7 सेमी",
           "10 सेमी"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Circumference = 2πr = 44.\n2 × (22 / 7) × r = 44 ⇒ (44 / 7) × r = 44 ⇒ r = 7 cm.",
         "hi": "परिधि = 2πr = 44.\n2 × (22 / 7) × r = 44 ⇒ r = 7 सेमी।"
@@ -896,19 +896,19 @@
       },
       "options": {
         "en": [
-          "36π cm³",
           "27π cm³",
           "18π cm³",
+          "36π cm³",
           "54π cm³"
         ],
         "hi": [
-          "36π सेमी³",
           "27π सेमी³",
           "18π सेमी³",
+          "36π सेमी³",
           "54π सेमी³"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Volume of sphere = (4/3)πr³ = (4/3) × π × 3³ = (4/3) × 27 × π = 36π cm³.",
         "hi": "गोले का आयतन = (4/3)πr³ = (4/3) × π × 27 = 36π सेमी³।"
@@ -930,19 +930,19 @@
       },
       "options": {
         "en": [
-          "23",
           "25",
           "27",
+          "23",
           "21"
         ],
         "hi": [
-          "23",
           "25",
           "27",
+          "23",
           "21"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Squaring both sides: (x + 1/x)² = 5²\nx² + 2 + 1/x² = 25 ⇒ x² + 1/x² = 25 - 2 = 23.",
         "hi": "दोनों पक्षों का वर्ग करने पर: (x + 1/x)² = 5²\nx² + 2 + 1/x² = 25 ⇒ x² + 1/x² = 25 - 2 = 23."
@@ -964,19 +964,19 @@
       },
       "options": {
         "en": [
-          "7",
           "6",
+          "7",
           "8",
           "5"
         ],
         "hi": [
-          "7",
           "6",
+          "7",
           "8",
           "5"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Add the two equations:\n(2x + 3y) + (3x + 2y) = 17 + 18\n5x + 5y = 35 ⇒ 5(x + y) = 35 ⇒ x + y = 7.",
         "hi": "दोनों समीकरणों को जोड़ने पर:\n5x + 5y = 35 ⇒ 5(x + y) = 35 ⇒ x + y = 7."
@@ -998,19 +998,19 @@
       },
       "options": {
         "en": [
-          "2",
           "1",
           "1.5",
+          "2",
           "0"
         ],
         "hi": [
-          "2",
           "1",
           "1.5",
+          "2",
           "0"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "We know identity sin² θ + cos² θ = 1.\nSo sin² 30° + cos² 30° = 1.\nAnd tan 45° = 1.\nTotal = 1 + 1 = 2.",
         "hi": "हम जानते हैं: sin² θ + cos² θ = 1.\nअतः sin² 30° + cos² 30° = 1.\nतथा tan 45° = 1.\nकुल मान = 1 + 1 = 2."
@@ -1032,19 +1032,19 @@
       },
       "options": {
         "en": [
-          "13 cm",
           "14 cm",
           "15 cm",
+          "13 cm",
           "17 cm"
         ],
         "hi": [
-          "13 सेमी",
           "14 सेमी",
           "15 सेमी",
+          "13 सेमी",
           "17 सेमी"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "By Pythagoras theorem: AC² = AB² + BC²\nAC² = 5² + 12² = 25 + 144 = 169\nAC = √169 = 13 cm.",
         "hi": "पाइथागोरस प्रमेय द्वारा: AC² = AB² + BC²\nAC² = 25 + 144 = 169\nAC = √169 = 13 सेमी।"
@@ -1066,19 +1066,19 @@
       },
       "options": {
         "en": [
-          "13",
           "11",
+          "13",
           "14",
           "12"
         ],
         "hi": [
-          "13",
           "11",
+          "13",
           "14",
           "12"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Arrange in ascending order: 7, 8, 10, 11, 13, 14, 15, 18, 21.\nNumber of items N = 9 (odd).\nMedian = ((N + 1) / 2)th term = 5th term = 13.",
         "hi": "आरोही क्रम में व्यवस्थित करने पर: 7, 8, 10, 11, 13, 14, 15, 18, 21.\nपदों की संख्या N = 9 (विषम).\nमाध्यिका = 5वाँ पद = 13."
@@ -1100,19 +1100,19 @@
       },
       "options": {
         "en": [
-          "30",
           "28",
           "32",
-          "27"
+          "27",
+          "30"
         ],
         "hi": [
-          "30",
           "28",
           "32",
-          "27"
+          "27",
+          "30"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Empirical formula: Mode = 3 × Median - 2 × Mean\nMode = (3 × 26) - (2 × 24) = 78 - 48 = 30.",
         "hi": "आनुभविक सूत्र: बहुलक = 3 × माध्यिका - 2 × माध्य\nबहुलक = (3 × 26) - (2 × 24) = 78 - 48 = 30."
@@ -1134,19 +1134,19 @@
       },
       "options": {
         "en": [
-          "VWDWLRQ",
           "VWDUKQ",
           "VWDWKLR",
-          "VWDVLRP"
+          "VWDVLRP",
+          "VWDWLRQ"
         ],
         "hi": [
-          "VWDWLRQ",
           "VWDUKQ",
           "VWDWKLR",
-          "VWDVLRP"
+          "VWDVLRP",
+          "VWDWLRQ"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Pattern is +3 for each letter:\nT(+3)=W, R(+3)=U, A(+3)=D, I(+3)=L, N(+3)=Q.\nApplying to STATION:\nS(+3)=V, T(+3)=W, A(+3)=D, T(+3)=W, I(+3)=L, O(+3)=R, N(+3)=Q ⇒ VWDWLRQ.",
         "hi": "प्रत्येक अक्षर में +3 की वृद्धि हो रही है:\nT(+3)=W, R(+3)=U, A(+3)=D, I(+3)=L, N(+3)=Q.\nSTATION पर लागू करने पर:\nS(+3)=V, T(+3)=W, A(+3)=D, T(+3)=W, I(+3)=L, O(+3)=R, N(+3)=Q ⇒ VWDWLRQ."
@@ -1168,19 +1168,19 @@
       },
       "options": {
         "en": [
-          "50",
           "48",
+          "50",
           "52",
           "46"
         ],
         "hi": [
-          "50",
           "48",
+          "50",
           "52",
           "46"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Sum of alphabetical positions:\nCAT = 3 + 1 + 20 = 24.\nDOG = 4 + 15 + 7 = 26.\nLION = 12 + 9 + 15 + 14 = 50.",
         "hi": "अक्षरों के वर्णमाला क्रमांकों का योग:\nCAT = 3 + 1 + 20 = 24.\nDOG = 4 + 15 + 7 = 26.\nLION = 12 + 9 + 15 + 14 = 50."
@@ -1202,19 +1202,19 @@
       },
       "options": {
         "en": [
-          "cloud",
           "water",
+          "cloud",
           "river",
           "rain"
         ],
         "hi": [
-          "बादल",
           "जल",
+          "बादल",
           "नदी",
           "वर्षा"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Birds fly in the 'sky'. In this code language, 'sky' is called 'cloud'. Hence, birds fly in 'cloud'.",
         "hi": "पक्षी 'आकाश' में उड़ते हैं। प्रश्न के अनुसार 'आकाश' को 'बादल' कहा गया है। अतः उत्तर 'बादल' होगा।"
@@ -1270,19 +1270,19 @@
       },
       "options": {
         "en": [
-          "Atmospheric Pressure",
           "Temperature",
+          "Atmospheric Pressure",
           "Current",
           "Earthquake"
         ],
         "hi": [
-          "वायुमंडलीय दबाव",
           "तापमान",
+          "वायुमंडलीय दबाव",
           "विद्युत धारा",
           "भूकंप"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Hygrometer is an instrument used to measure Humidity. Similarly, Barometer is used to measure Atmospheric Pressure.",
         "hi": "हाइग्रोमीटर से आर्द्रता मापी जाती है। उसी प्रकार बैरोमीटर से वायुमंडलीय दबाव (Atmospheric Pressure) मापा जाता है।"
@@ -1304,19 +1304,19 @@
       },
       "options": {
         "en": [
-          "121",
           "1331",
+          "121",
           "110",
           "144"
         ],
         "hi": [
-          "121",
           "1331",
+          "121",
           "110",
           "144"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Pattern is n : n².\n8² = 64.\n11² = 121.",
         "hi": "पैटर्न: n : n².\n8² = 64.\n11² = 121."
@@ -1338,19 +1338,19 @@
       },
       "options": {
         "en": [
-          "Cabbage",
           "Carrot",
           "Potato",
-          "Radish"
+          "Radish",
+          "Cabbage"
         ],
         "hi": [
-          "पत्तागोभी",
           "गाजर",
           "आलू",
-          "मूली"
+          "मूली",
+          "पत्तागोभी"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Carrot, radish, and potato grow underground (roots/tubers). Cabbage grows above the ground (leafy vegetable). Hence, Cabbage is the odd one out.",
         "hi": "गाजर, मूली और आलू जमीन के नीचे उगते हैं, जबकि पत्तागोभी जमीन के ऊपर उगती है। अतः पत्तागोभी विषम है।"
@@ -1372,19 +1372,19 @@
       },
       "options": {
         "en": [
-          "KMN",
           "BDF",
           "HJL",
+          "KMN",
           "PRT"
         ],
         "hi": [
-          "KMN",
           "BDF",
           "HJL",
+          "KMN",
           "PRT"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "In BDF, HJL, and PRT, the letters increase by +2 each (B→D→F, H→J→L, P→R→T).\nIn KMN, K(+2)=M, but M(+1)=N. Hence KMN is odd.",
         "hi": "BDF, HJL और PRT में प्रत्येक अक्षर के बीच +2 का अंतर है।\nKMN में K(+2)=M है, लेकिन M(+1)=N है। अतः KMN विषम है।"
@@ -1406,19 +1406,19 @@
       },
       "options": {
         "en": [
-          "127",
           "125",
+          "127",
           "129",
           "120"
         ],
         "hi": [
-          "127",
           "125",
+          "127",
           "129",
           "120"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Pattern is: (n × 2) + 1.\n3 × 2 + 1 = 7\n7 × 2 + 1 = 15\n15 × 2 + 1 = 31\n31 × 2 + 1 = 63\n63 × 2 + 1 = 127.",
         "hi": "पैटर्न: (संख्या × 2) + 1.\n3 × 2 + 1 = 7\n7 × 2 + 1 = 15\n15 × 2 + 1 = 31\n31 × 2 + 1 = 63\n63 × 2 + 1 = 127."
@@ -1440,19 +1440,19 @@
       },
       "options": {
         "en": [
-          "KP",
           "JP",
           "KQ",
-          "LO"
+          "LO",
+          "KP"
         ],
         "hi": [
-          "KP",
           "JP",
           "KQ",
-          "LO"
+          "LO",
+          "KP"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "First letter: C(+2)→E(+2)→G(+2)→I(+2)→K.\nSecond letter is the reverse alphabet pair: C↔X, E↔V, G↔T, I↔R, K↔P.\nHence, the next term is KP.",
         "hi": "पहला अक्षर: C(+2)→E(+2)→G(+2)→I(+2)→K.\nदूसरा अक्षर विपरीत अक्षर है: C↔X, E↔V, G↔T, I↔R, K↔P.\nअतः अगला पद KP है।"
@@ -1474,19 +1474,19 @@
       },
       "options": {
         "en": [
-          "49",
           "45",
           "54",
-          "48"
+          "48",
+          "49"
         ],
         "hi": [
-          "49",
           "45",
           "54",
-          "48"
+          "48",
+          "49"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "The sequence consists of squares of consecutive natural numbers starting from 2:\n2²=4, 3²=9, 4²=16, 5²=25, 6²=36, 7²=49.",
         "hi": "यह क्रमागत प्राकृतिक संख्याओं के वर्गों की श्रृंखला है:\n2²=4, 3²=9, 4²=16, 5²=25, 6²=36, 7²=49."
@@ -1543,18 +1543,18 @@
       "options": {
         "en": [
           "+ and -",
-          "÷ and ×",
           "+ and ×",
+          "÷ and ×",
           "- and ÷"
         ],
         "hi": [
           "+ और -",
-          "÷ और ×",
           "+ और ×",
+          "÷ और ×",
           "- और ÷"
         ]
       },
-      "answer": 1,
+      "answer": 2,
       "solution": {
         "en": "Interchanging the operators and testing using BODMAS gives the balanced equation.",
         "hi": "BODMAS नियम के अनुसार चिह्नों को परस्पर बदलकर संतुलित समीकरण प्राप्त होता है।"
@@ -1576,19 +1576,19 @@
       },
       "options": {
         "en": [
-          "52",
           "48",
           "50",
+          "52",
           "56"
         ],
         "hi": [
-          "52",
           "48",
           "50",
+          "52",
           "56"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Pattern is a² + b²:\n4² + 3² = 16 + 9 = 25\n5² + 2² = 25 + 4 = 29\n6² + 4² = 36 + 16 = 52.",
         "hi": "पैटर्न: a² + b²:\n4² + 3² = 16 + 9 = 25\n5² + 2² = 25 + 4 = 29\n6² + 4² = 36 + 16 = 52."
@@ -1678,19 +1678,19 @@
       },
       "options": {
         "en": [
-          "6 km East",
           "6 km West",
+          "6 km East",
           "10 km East",
           "16 km North"
         ],
         "hi": [
-          "6 किमी पूर्व",
           "6 किमी पश्चिम",
+          "6 किमी पूर्व",
           "10 किमी पूर्व",
           "16 किमी उत्तर"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "He moves 10 km North, then 6 km East, then 10 km South. The North and South cancel out, leaving him 6 km East of the starting point.",
         "hi": "वह 10 किमी उत्तर जाता है, फिर 6 किमी पूर्व, फिर 10 किमी दक्षिण। उत्तर और दक्षिण दूरी शून्य हो जाती है, अतः वह प्रारंभिक बिंदु से 6 किमी पूर्व में है।"
@@ -1780,19 +1780,19 @@
       },
       "options": {
         "en": [
-          "Two overlapping circles inside a large circle",
           "Three concentric circles",
+          "Two overlapping circles inside a large circle",
           "Three mutually exclusive circles",
           "Two separate circles inside one circle"
         ],
         "hi": [
-          "एक बड़े वृत्त के अंदर दो परस्पर प्रतिच्छेदी वृत्त",
           "तीन संकेंद्रीय वृत्त",
+          "एक बड़े वृत्त के अंदर दो परस्पर प्रतिच्छेदी वृत्त",
           "तीन अलग-अलग वृत्त",
           "एक बड़े वृत्त के अंदर दो अलग वृत्त"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Both pianists and guitarists are musicians (represented inside the big circle of Musicians). Some people play both instruments, so their circles intersect.",
         "hi": "पियानोवादक और गिटारवादक दोनों संगीतकार होते हैं (बड़े वृत्त के अंदर)। कुछ लोग दोनों बजा सकते हैं, अतः वे आपस में प्रतिच्छेद करते हैं।"
@@ -1848,19 +1848,19 @@
       },
       "options": {
         "en": [
-          "B",
           "E",
+          "B",
           "D",
           "A"
         ],
         "hi": [
-          "B",
           "E",
+          "B",
           "D",
           "A"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Positions 1 to 5 from left to right:\nC is in the middle → Position 3 is C.\nA is immediate left of C → Position 2 is A.\nRemaining left end Position 1 is D.\nE is to the right of C → Position 4 is E.\nB is immediate right of E → Position 5 is B.\nHence, B is at the extreme right end.",
         "hi": "बायें से दायें 1 से 5 स्थान:\nC बीच में है → स्थान 3 = C.\nA, C के ठीक बायें है → स्थान 2 = A.\nबायें छोर पर शेष स्थान 1 = D.\nE, C के दायें है → स्थान 4 = E.\nB, E के ठीक दायें है → स्थान 5 = B.\nअतः दायें छोर पर B बैठा है।"
@@ -1882,19 +1882,19 @@
       },
       "options": {
         "en": [
-          "40",
           "41",
           "39",
+          "40",
           "42"
         ],
         "hi": [
-          "40",
           "41",
           "39",
+          "40",
           "42"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Total students = Left position + Right position - 1\n= 14 + 27 - 1 = 41 - 1 = 40.",
         "hi": "कुल छात्र = बायें से स्थान + दायें से स्थान - 1\n= 14 + 27 - 1 = 41 - 1 = 40."
@@ -1916,19 +1916,19 @@
       },
       "options": {
         "en": [
-          "Q",
           "S",
           "P",
-          "Cannot be determined"
+          "Cannot be determined",
+          "Q"
         ],
         "hi": [
-          "Q",
           "S",
           "P",
-          "निर्धारित नहीं किया जा सकता"
+          "निर्धारित नहीं किया जा सकता",
+          "Q"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Let P be at 12 o'clock facing center (South). Right of P is 9 o'clock (West) or counter-clockwise. Since R is opposite at 6 o'clock facing North, R's left is to the West (same direction as Q or S depending on clock orientation). Testing clockwise: P at North, Q at East, R at South, S at West. R faces North, so R's right is East (Q) and R's left is West (S). Let's verify standard clockwise setup: P -> Q -> R -> S. Q is immediate left of R! Hence Q.",
         "hi": "P, Q, R, S वृत्ताकार मेज पर केंद्र की ओर मुख करके बैठे हैं। P के सामने R है और Q, P के दायें है। R के बायीं ओर Q होगा।"
@@ -1950,19 +1950,19 @@
       },
       "options": {
         "en": [
-          "T",
           "Q",
           "S",
-          "P"
+          "P",
+          "T"
         ],
         "hi": [
-          "T",
           "Q",
           "S",
-          "P"
+          "P",
+          "T"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "From the clues:\nP is tallest: P > ...\nT > Q > S > R.\nCombining gives: P > T > Q > S > R.\nThe second tallest is T.",
         "hi": "क्रम निर्धारण:\nP सबसे लंबा है: P > ...\nT > Q > S > R.\nपूर्ण क्रम: P > T > Q > S > R.\nअतः दूसरा सबसे लंबा T है।"
@@ -2120,19 +2120,19 @@
       },
       "options": {
         "en": [
-          "8",
           "6",
           "10",
+          "8",
           "4"
         ],
         "hi": [
-          "8",
           "6",
           "10",
+          "8",
           "4"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "A square divided by 2 diagonals produces 4 small single triangles and 4 larger triangles made by pairs of adjacent small triangles (4 × 2 = 8 triangles).",
         "hi": "दोनों विकर्णों से विभाजित वर्ग में 4 छोटे त्रिभुज तथा 2-2 छोटे त्रिभुजों से मिलकर बने 4 बड़े त्रिभुज होते हैं (कुल = 4 × 2 = 8 त्रिभुज)।"
@@ -2154,19 +2154,19 @@
       },
       "options": {
         "en": [
-          "Los Angeles, USA",
           "Brisbane, Australia",
           "Paris, France",
+          "Los Angeles, USA",
           "Tokyo, Japan"
         ],
         "hi": [
-          "लॉस एंजिल्स, संयुक्त राज्य अमेरिका",
           "ब्रिस्बेन, ऑस्ट्रेलिया",
           "पेरिस, फ्रांस",
+          "लॉस एंजिल्स, संयुक्त राज्य अमेरिका",
           "टोक्यो, जापान"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "The 2024 Olympic Games were held in Paris, France. The 2028 Summer Olympics will take place in Los Angeles, USA, and 2032 in Brisbane, Australia.",
         "hi": "2024 के ओलंपिक खेल पेरिस में आयोजित हुए। 2028 के ग्रीष्मकालीन ओलंपिक लॉस एंजिल्स (USA) में तथा 2032 के ब्रिस्बेन (ऑस्ट्रेलिया) में आयोजित होंगे।"
@@ -2188,19 +2188,19 @@
       },
       "options": {
         "en": [
-          "Shiv Shakti Point",
           "Tiranga Point",
           "Vikram Sthal",
+          "Shiv Shakti Point",
           "Kalam Point"
         ],
         "hi": [
-          "शिव शक्ति बिंदु (Shiv Shakti Point)",
           "तिरंगा बिंदु (Tiranga Point)",
           "विक्रम स्थल",
+          "शिव शक्ति बिंदु (Shiv Shakti Point)",
           "कलाम बिंदु"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "The landing site of Chandrayaan-3 on the lunar south pole was officially named 'Shiv Shakti Point', while the Chandrayaan-2 crash site is known as 'Tiranga Point'.",
         "hi": "चंद्रयान-3 के लैंडिंग स्थल को 'शिव शक्ति बिंदु' (Shiv Shakti Point) नाम दिया गया है, जबकि चंद्रयान-2 के पदचिह्न स्थल को 'तिरंगा पॉइंट' कहा जाता है।"
@@ -2222,19 +2222,19 @@
       },
       "options": {
         "en": [
-          "Brazil",
           "South Africa",
           "Indonesia",
-          "Germany"
+          "Germany",
+          "Brazil"
         ],
         "hi": [
-          "ब्राजील",
           "दक्षिण अफ्रीका",
           "इंडोनेशिया",
-          "जर्मनी"
+          "जर्मनी",
+          "ब्राजील"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Brazil assumed the G20 presidency in 2024, followed by South Africa in 2025.",
         "hi": "भारत के बाद 2024 में G20 की अध्यक्षता ब्राजील ने की तथा 2025 में दक्षिण अफ्रीका ने संभाली।"
@@ -2256,19 +2256,19 @@
       },
       "options": {
         "en": [
-          "Indian Cinema",
           "Literature",
           "Classical Music",
-          "Journalism"
+          "Journalism",
+          "Indian Cinema"
         ],
         "hi": [
-          "भारतीय सिनेमा",
           "साहित्य",
           "शास्त्रीय संगीत",
-          "पत्रकारिता"
+          "पत्रकारिता",
+          "भारतीय सिनेमा"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "The Dadasaheb Phalke Award is India's highest award in cinema, presented annually at the National Film Awards ceremony by the Directorate of Film Festivals.",
         "hi": "दादा साहेब फाल्के पुरस्कार भारतीय सिनेमा का सर्वोच्च सम्मान है, जो सिनेमा के विकास और संवर्धन में आजीवन योगदान के लिए दिया जाता है।"
@@ -2290,19 +2290,19 @@
       },
       "options": {
         "en": [
-          "₹6,000 in 3 installments",
           "₹5,000 in 2 installments",
+          "₹6,000 in 3 installments",
           "₹8,000 in 4 installments",
           "₹10,000 in 2 installments"
         ],
         "hi": [
-          "₹6,000 (3 समान किस्तों में)",
           "₹5,000 (2 किस्तों में)",
+          "₹6,000 (3 समान किस्तों में)",
           "₹8,000 (4 किस्तों में)",
           "₹10,000 (2 किस्तों में)"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Under PM-KISAN, eligible landholding farmer families receive an income support of ₹6,000 per year paid in three equal 4-monthly installments of ₹2,000 each.",
         "hi": "PM-KISAN योजना के तहत पात्र किसानों को ₹2,000 की तीन समान किस्तों में कुल ₹6,000 वार्षिक सहायता सीधे बैंक खातों में दी जाती है।"
@@ -2358,19 +2358,19 @@
       },
       "options": {
         "en": [
-          "Raman Effect by C.V. Raman",
           "Zero by Aryabhata",
+          "Raman Effect by C.V. Raman",
           "Photoelectric effect by S.N. Bose",
           "Radio Waves by J.C. Bose"
         ],
         "hi": [
-          "सी.वी. रमन द्वारा 'रमन प्रभाव'",
           "आर्यभट्ट द्वारा शून्य की खोज",
+          "सी.वी. रमन द्वारा 'रमन प्रभाव'",
           "एस.एन. बोस द्वारा बोसॉन",
           "जे.सी. बोस द्वारा रेडियो तरंगें"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "National Science Day is celebrated on February 28 to commemorate Sir C.V. Raman's discovery of the 'Raman Effect' on 28 Feb 1928, for which he won the Nobel Prize in Physics in 1930.",
         "hi": "28 फरवरी 1928 को सर सी.वी. रमन ने 'रमन प्रभाव' की ऐतिहासिक खोज की थी, जिसके लिए उन्हें 1930 में भौतिकी का नोबेल पुरस्कार मिला था।"
@@ -2426,19 +2426,19 @@
       },
       "options": {
         "en": [
-          "Convex mirror",
           "Concave mirror",
+          "Convex mirror",
           "Plane mirror",
           "Parabolic mirror"
         ],
         "hi": [
-          "उत्तल दर्पण (Convex mirror)",
           "अवतल दर्पण (Concave mirror)",
+          "उत्तल दर्पण (Convex mirror)",
           "समतल दर्पण (Plane mirror)",
           "परवलयाकार दर्पण"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Convex mirrors produce an erect and diminished image and offer a wider field of view, making them ideal as rear-view mirrors in vehicles.",
         "hi": "उत्तल दर्पण सीधा और छोटा प्रतिबिंब बनाते हैं तथा व्यापक दृष्टि-क्षेत्र (wider field of view) प्रदान करते हैं, इसलिए इनका उपयोग रियर-व्यू मिरर के रूप में किया जाता है।"
@@ -2460,19 +2460,19 @@
       },
       "options": {
         "en": [
-          "Volt",
           "Ampere",
+          "Volt",
           "Ohm",
           "Watt"
         ],
         "hi": [
-          "वोल्ट (Volt)",
           "एम्पीयर (Ampere)",
+          "वोल्ट (Volt)",
           "ओम (Ohm)",
           "वाट (Watt)"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "The SI unit of electric potential difference is Volt (V). Ampere is for current, Ohm is for electrical resistance, and Watt is for power.",
         "hi": "विद्युत विभवांतर का SI मात्रक वोल्ट (V) है। एम्पीयर विद्युत धारा का, ओम प्रतिरोध का और वाट शक्ति का मात्रक है।"
@@ -2494,19 +2494,19 @@
       },
       "options": {
         "en": [
-          "7 (Neutral)",
           "0 (Acidic)",
+          "7 (Neutral)",
           "14 (Basic)",
           "5.5 (Acidic)"
         ],
         "hi": [
-          "7 (उदासीन)",
           "0 (अम्लीय)",
+          "7 (उदासीन)",
           "14 (क्षारीय)",
           "5.5 (अम्लीय)"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "At 25°C, pure neutral water has a pH of 7. Values below 7 indicate acidity, and values above 7 indicate basicity.",
         "hi": "25°C पर शुद्ध जल का pH मान 7 (उदासीन) होता है। 7 से कम मान अम्लीय तथा 7 से अधिक मान क्षारीय होता है।"
@@ -2528,19 +2528,19 @@
       },
       "options": {
         "en": [
-          "Mercury (Hg)",
           "Bromine (Br)",
+          "Mercury (Hg)",
           "Sodium (Na)",
           "Lead (Pb)"
         ],
         "hi": [
-          "पारा / मरकरी (Hg)",
           "ब्रोमीन (Br)",
+          "पारा / मरकरी (Hg)",
           "सोडियम (Na)",
           "सीसा / लेड (Pb)"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Mercury (Hg) is the only metal that is liquid at room temperature. Bromine (Br) is a liquid non-metal.",
         "hi": "पारा (Mercury, Hg) एकमात्र धातु है जो कमरे के तापमान पर द्रव अवस्था में होती है। ब्रोमीन (Br) द्रव अधातु है।"
@@ -2664,19 +2664,19 @@
       },
       "options": {
         "en": [
-          "Sodium bicarbonate (NaHCO₃)",
           "Sodium carbonate (Na₂CO₃)",
           "Calcium carbonate (CaCO₃)",
+          "Sodium bicarbonate (NaHCO₃)",
           "Sodium hydroxide (NaOH)"
         ],
         "hi": [
-          "सोडियम बाइकार्बोनेट (NaHCO₃)",
           "सोडियम कार्बोनेट (Na₂CO₃)",
           "कैल्शियम कार्बोनेट (CaCO₃)",
+          "सोडियम बाइकार्बोनेट (NaHCO₃)",
           "सोडियम हाइड्रॉक्साइड (NaOH)"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Baking Soda is Sodium bicarbonate (NaHCO₃). Washing Soda is Sodium carbonate decahydrate (Na₂CO₃·10H₂O).",
         "hi": "बेकिंग सोडा का रासायनिक नाम सोडियम बाइकार्बोनेट (NaHCO₃) है। धावन सोडा सोडियम कार्बोनेट (Na₂CO₃) होता है।"
@@ -2698,19 +2698,19 @@
       },
       "options": {
         "en": [
-          "1942",
           "1930",
           "1920",
-          "1919"
+          "1919",
+          "1942"
         ],
         "hi": [
-          "1942",
           "1930",
           "1920",
-          "1919"
+          "1919",
+          "1942"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Mahatma Gandhi launched the Quit India Movement on 8 August 1942 at the Gowalia Tank Maidan in Bombay with the call 'Do or Die' (Karo ya Maro).",
         "hi": "8 अगस्त 1942 को बॉम्बे के गोवालिया टैंक मैदान से महात्मा गांधी ने 'करो या मरो' के नारे के साथ भारत छोड़ो आंदोलन शुरू किया था।"
@@ -2732,19 +2732,19 @@
       },
       "options": {
         "en": [
-          "Chandragupta Maurya",
           "Ashoka the Great",
           "Bindusara",
-          "Samudragupta"
+          "Samudragupta",
+          "Chandragupta Maurya"
         ],
         "hi": [
-          "चन्द्रगुप्त मौर्य",
           "सम्राट अशोक",
           "बिन्दुसार",
-          "समुद्रगुप्त"
+          "समुद्रगुप्त",
+          "चन्द्रगुप्त मौर्य"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Chandragupta Maurya founded the Maurya Empire in 322 BCE with the guidance of his mentor and advisor Chanakya (Kautilya).",
         "hi": "चाणक्य (कौटिल्य) की सहायता से चन्द्रगुप्त मौर्य ने 322 ईसा पूर्व में नंद वंश को समाप्त कर मौर्य साम्राज्य की स्थापना की थी।"
@@ -2800,19 +2800,19 @@
       },
       "options": {
         "en": [
-          "1757",
           "1764",
+          "1757",
           "1857",
           "1761"
         ],
         "hi": [
-          "1757",
           "1764",
+          "1757",
           "1857",
           "1761"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "The Battle of Plassey was fought on 23 June 1757 between the British East India Company led by Robert Clive and the Nawab of Bengal, Siraj-ud-Daulah.",
         "hi": "23 जून 1757 को रॉबर्ट क्लाइव के नेतृत्व में ईस्ट इंडिया कंपनी और बंगाल के नवाब सिराजुद्दौला के बीच प्लासी का युद्ध लड़ा गया था।"
@@ -2834,19 +2834,19 @@
       },
       "options": {
         "en": [
-          "Meerut",
           "Barrackpore",
           "Delhi",
-          "Kanpur"
+          "Kanpur",
+          "Meerut"
         ],
         "hi": [
-          "मेरठ",
           "बैरकपुर",
           "दिल्ली",
-          "कानपुर"
+          "कानपुर",
+          "मेरठ"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "While Mangal Pandey rebelled at Barrackpore in March 1857, the organized sepoy mutiny broke out in Meerut on 10 May 1857.",
         "hi": "विद्रोह की शुरुआत 10 मई 1857 को मेरठ छावनी के सिपाहियों द्वारा की गई थी जहाँ से वे दिल्ली की ओर कूच कर गए।"
@@ -2868,19 +2868,19 @@
       },
       "options": {
         "en": [
-          "Article 14",
           "Article 19",
           "Article 21",
-          "Article 32"
+          "Article 32",
+          "Article 14"
         ],
         "hi": [
-          "अनुच्छेद 14",
           "अनुच्छेद 19",
           "अनुच्छेद 21",
-          "अनुच्छेद 32"
+          "अनुच्छेद 32",
+          "अनुच्छेद 14"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Article 14 guarantees equality before the law and equal protection of the laws within the territory of India.",
         "hi": "अनुच्छेद 14 के अनुसार राज्य भारत के राज्यक्षेत्र में किसी व्यक्ति को विधि के समक्ष समानता या विधियों के समान संरक्षण से वंचित नहीं करेगा।"
@@ -2902,19 +2902,19 @@
       },
       "options": {
         "en": [
-          "President of India",
           "Prime Minister of India",
           "Chief Justice of India",
+          "President of India",
           "Speaker of Lok Sabha"
         ],
         "hi": [
-          "भारत के राष्ट्रपति",
           "भारत के प्रधानमंत्री",
           "भारत के मुख्य न्यायाधीश",
+          "भारत के राष्ट्रपति",
           "लोकसभा अध्यक्ष"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Under Article 324(2) of the Indian Constitution, the Chief Election Commissioner and other Election Commissioners are appointed by the President of India.",
         "hi": "अनुच्छेद 324 के अनुसार भारत के मुख्य चुनाव आयुक्त और अन्य चुनाव आयुक्तों की नियुक्ति भारत के राष्ट्रपति द्वारा की जाती है।"
@@ -2936,19 +2936,19 @@
       },
       "options": {
         "en": [
-          "44th Amendment Act, 1978",
           "42nd Amendment Act, 1976",
           "86th Amendment Act, 2002",
-          "73rd Amendment Act, 1992"
+          "73rd Amendment Act, 1992",
+          "44th Amendment Act, 1978"
         ],
         "hi": [
-          "44वाँ संशोधन अधिनियम, 1978",
           "42वाँ संशोधन अधिनियम, 1976",
           "86वाँ संशोधन अधिनियम, 2002",
-          "73वाँ संशोधन अधिनियम, 1992"
+          "73वाँ संशोधन अधिनियम, 1992",
+          "44वाँ संशोधन अधिनियम, 1978"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "The 44th Amendment Act of 1978 removed the Right to Property from Part III (Fundamental Rights) and made it a legal right under Article 300A in Part XII.",
         "hi": "44वें संविधान संशोधन (1978) द्वारा संपत्ति के अधिकार को मौलिक अधिकारों से हटाकर अनुच्छेद 300A के तहत कानूनी अधिकार बना दिया गया।"
@@ -3004,19 +3004,19 @@
       },
       "options": {
         "en": [
-          "Narmada",
           "Godavari",
+          "Narmada",
           "Krishna",
           "Cauvery"
         ],
         "hi": [
-          "नर्मदा",
           "गोदावरी",
+          "नर्मदा",
           "कृष्णा",
           "कावेरी"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "The Narmada and Tapti rivers flow westwards through a rift valley between the Vindhya and Satpura ranges and drain into the Arabian Sea.",
         "hi": "नर्मदा और ताप्ती नदियां विंध्य और सतपुड़ा पर्वत श्रृंखलाओं के बीच भ्रंश घाटी (Rift Valley) से होकर पश्चिम दिशा में बहती हैं और अरब सागर में गिरती हैं।"
@@ -3174,19 +3174,19 @@
       },
       "options": {
         "en": [
-          "Consumer Price Index (CPI)",
           "Wholesale Price Index (WPI)",
           "Index of Industrial Production (IIP)",
+          "Consumer Price Index (CPI)",
           "GDP Deflator"
         ],
         "hi": [
-          "उपभोक्ता मूल्य सूचकांक (CPI)",
           "थोक मूल्य सूचकांक (WPI)",
           "औद्योगिक उत्पादन सूचकांक (IIP)",
+          "उपभोक्ता मूल्य सूचकांक (CPI)",
           "सकल घरेलू उत्पाद अपस्फीतिकारक"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Since 2014, the Reserve Bank of India officially uses the Consumer Price Index - Combined (CPI) to measure headline inflation and formulate monetary policy.",
         "hi": "RBI मौद्रिक नीति और खुदरा महंगाई मापने के लिए उपभोक्ता मूल्य सूचकांक (CPI Combined) को मुख्य आधार मानता है।"
@@ -3208,19 +3208,19 @@
       },
       "options": {
         "en": [
-          "1 January 2015",
           "15 August 2014",
+          "1 January 2015",
           "26 January 2015",
           "1 April 2015"
         ],
         "hi": [
-          "1 जनवरी 2015",
           "15 अगस्त 2014",
+          "1 जनवरी 2015",
           "26 जनवरी 2015",
           "1 अप्रैल 2015"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "NITI (National Institution for Transforming India) Aayog was constituted on 1 January 2015 via a Union Cabinet resolution, replacing the 65-year-old Planning Commission.",
         "hi": "योजना आयोग के स्थान पर 1 जनवरी 2015 को नीति आयोग (National Institution for Transforming India) का गठन किया गया था।"
@@ -3242,19 +3242,19 @@
       },
       "options": {
         "en": [
-          "1024 MB",
           "1000 MB",
           "1048 MB",
+          "1024 MB",
           "512 MB"
         ],
         "hi": [
-          "1024 MB",
           "1000 MB",
           "1048 MB",
+          "1024 MB",
           "512 MB"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "In binary computer data measurement: 1 KB = 1024 Bytes, 1 MB = 1024 KB, and 1 GB = 1024 MB.",
         "hi": "कंप्यूटर बाइनरी प्रणाली में: 1 KB = 1024 Bytes, 1 MB = 1024 KB तथा 1 GB = 1024 MB होता है।"
@@ -3276,19 +3276,19 @@
       },
       "options": {
         "en": [
-          "Uniform Resource Locator",
           "Universal Resource Link",
           "Unified Reference Locator",
-          "Unique Resource Line"
+          "Unique Resource Line",
+          "Uniform Resource Locator"
         ],
         "hi": [
-          "यूनिफ़ॉर्म रिसोर्स लोकेटर (Uniform Resource Locator)",
           "यूनिवर्सल रिसोर्स लिंक",
           "यूनिफाइड रेफरेंस लोकेटर",
-          "यूनिक रिसोर्स लाइन"
+          "यूनिक रिसोर्स लाइन",
+          "यूनिफ़ॉर्म रिसोर्स लोकेटर (Uniform Resource Locator)"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "URL stands for Uniform Resource Locator, which is the global web address used to locate resources on the Internet.",
         "hi": "URL का पूर्ण रूप 'Uniform Resource Locator' है, जो इंटरनेट पर किसी वेबपेज या संसाधन का अनूठा पता होता है।"
@@ -3310,19 +3310,19 @@
       },
       "options": {
         "en": [
-          "ALU (Arithmetic Logic Unit)",
           "CU (Control Unit)",
           "RAM",
-          "Register"
+          "Register",
+          "ALU (Arithmetic Logic Unit)"
         ],
         "hi": [
-          "ALU (Arithmetic Logic Unit)",
           "CU (कंट्रोल यूनिट)",
           "RAM",
-          "रजिस्टर"
+          "रजिस्टर",
+          "ALU (Arithmetic Logic Unit)"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "The ALU (Arithmetic Logic Unit) executes all arithmetic (addition, subtraction, etc.) and logical comparisons inside the Central Processing Unit.",
         "hi": "ALU (Arithmetic Logic Unit) सेंट्रल प्रोसेसिंग यूनिट का वह घटक है जो सभी अंकगणितीय और तार्किक क्रियाएं करता है।"
@@ -3344,19 +3344,19 @@
       },
       "options": {
         "en": [
-          "Kerala",
           "Tamil Nadu",
           "Andhra Pradesh",
+          "Kerala",
           "Karnataka"
         ],
         "hi": [
-          "केरल",
           "तमिलनाडु",
           "आंध्र प्रदेश",
+          "केरल",
           "कर्नाटक"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Kathakali and Mohiniyattam are classical dances of Kerala. Bharatanatyam is from Tamil Nadu, and Kuchipudi is from Andhra Pradesh.",
         "hi": "कथकली और मोहिनीअट्टम केरल के प्रमुख शास्त्रीय नृत्य हैं। भरतनाट्यम तमिलनाडु का तथा कुचिपुड़ी आंध्र प्रदेश का शास्त्रीय नृत्य है।"
@@ -3378,19 +3378,19 @@
       },
       "options": {
         "en": [
-          "1853",
           "1857",
+          "1853",
           "1885",
           "1850"
         ],
         "hi": [
-          "1853",
           "1857",
+          "1853",
           "1885",
           "1850"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "The first passenger train in India ran on 16 April 1853 between Bori Bunder (Mumbai) and Thane, covering a distance of 34 km with 14 carriages and 3 locomotives (Sindh, Sultan, and Sahib).",
         "hi": "16 अप्रैल 1853 को भारत में पहली ट्रेन बोरी बंदर (मुंबई) से ठाणे के बीच 34 किमी की दूरी पर चलाई गई थी।"

@@ -98,19 +98,19 @@
       },
       "options": {
         "en": [
-          "VWDWLRQ",
           "VWDUKQ",
           "VWDWKLR",
-          "VWDVLRP"
+          "VWDVLRP",
+          "VWDWLRQ"
         ],
         "hi": [
-          "VWDWLRQ",
           "VWDUKQ",
           "VWDWKLR",
-          "VWDVLRP"
+          "VWDVLRP",
+          "VWDWLRQ"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Pattern is +3 for each letter:\nT(+3)=W, R(+3)=U, A(+3)=D, I(+3)=L, N(+3)=Q.\nApplying to STATION:\nS(+3)=V, T(+3)=W, A(+3)=D, T(+3)=W, I(+3)=L, O(+3)=R, N(+3)=Q ⇒ VWDWLRQ.",
         "hi": "प्रत्येक अक्षर में +3 की वृद्धि हो रही है:\nT(+3)=W, R(+3)=U, A(+3)=D, I(+3)=L, N(+3)=Q.\nSTATION पर लागू करने पर:\nS(+3)=V, T(+3)=W, A(+3)=D, T(+3)=W, I(+3)=L, O(+3)=R, N(+3)=Q ⇒ VWDWLRQ."
@@ -132,19 +132,19 @@
       },
       "options": {
         "en": [
-          "50",
           "48",
+          "50",
           "52",
           "46"
         ],
         "hi": [
-          "50",
           "48",
+          "50",
           "52",
           "46"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Sum of alphabetical positions:\nCAT = 3 + 1 + 20 = 24.\nDOG = 4 + 15 + 7 = 26.\nLION = 12 + 9 + 15 + 14 = 50.",
         "hi": "अक्षरों के वर्णमाला क्रमांकों का योग:\nCAT = 3 + 1 + 20 = 24.\nDOG = 4 + 15 + 7 = 26.\nLION = 12 + 9 + 15 + 14 = 50."
@@ -166,19 +166,19 @@
       },
       "options": {
         "en": [
-          "cloud",
           "water",
+          "cloud",
           "river",
           "rain"
         ],
         "hi": [
-          "बादल",
           "जल",
+          "बादल",
           "नदी",
           "वर्षा"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Birds fly in the 'sky'. In this code language, 'sky' is called 'cloud'. Hence, birds fly in 'cloud'.",
         "hi": "पक्षी 'आकाश' में उड़ते हैं। प्रश्न के अनुसार 'आकाश' को 'बादल' कहा गया है। अतः उत्तर 'बादल' होगा।"
@@ -234,19 +234,19 @@
       },
       "options": {
         "en": [
-          "Atmospheric Pressure",
           "Temperature",
+          "Atmospheric Pressure",
           "Current",
           "Earthquake"
         ],
         "hi": [
-          "वायुमंडलीय दबाव",
           "तापमान",
+          "वायुमंडलीय दबाव",
           "विद्युत धारा",
           "भूकंप"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Hygrometer is an instrument used to measure Humidity. Similarly, Barometer is used to measure Atmospheric Pressure.",
         "hi": "हाइग्रोमीटर से आर्द्रता मापी जाती है। उसी प्रकार बैरोमीटर से वायुमंडलीय दबाव (Atmospheric Pressure) मापा जाता है।"
@@ -268,19 +268,19 @@
       },
       "options": {
         "en": [
-          "121",
           "1331",
+          "121",
           "110",
           "144"
         ],
         "hi": [
-          "121",
           "1331",
+          "121",
           "110",
           "144"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Pattern is n : n².\n8² = 64.\n11² = 121.",
         "hi": "पैटर्न: n : n².\n8² = 64.\n11² = 121."
@@ -302,19 +302,19 @@
       },
       "options": {
         "en": [
-          "Cabbage",
           "Carrot",
           "Potato",
-          "Radish"
+          "Radish",
+          "Cabbage"
         ],
         "hi": [
-          "पत्तागोभी",
           "गाजर",
           "आलू",
-          "मूली"
+          "मूली",
+          "पत्तागोभी"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Carrot, radish, and potato grow underground (roots/tubers). Cabbage grows above the ground (leafy vegetable). Hence, Cabbage is the odd one out.",
         "hi": "गाजर, मूली और आलू जमीन के नीचे उगते हैं, जबकि पत्तागोभी जमीन के ऊपर उगती है। अतः पत्तागोभी विषम है।"
@@ -336,19 +336,19 @@
       },
       "options": {
         "en": [
-          "KMN",
           "BDF",
           "HJL",
+          "KMN",
           "PRT"
         ],
         "hi": [
-          "KMN",
           "BDF",
           "HJL",
+          "KMN",
           "PRT"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "In BDF, HJL, and PRT, the letters increase by +2 each (B→D→F, H→J→L, P→R→T).\nIn KMN, K(+2)=M, but M(+1)=N. Hence KMN is odd.",
         "hi": "BDF, HJL और PRT में प्रत्येक अक्षर के बीच +2 का अंतर है।\nKMN में K(+2)=M है, लेकिन M(+1)=N है। अतः KMN विषम है।"
@@ -370,19 +370,19 @@
       },
       "options": {
         "en": [
-          "127",
           "125",
+          "127",
           "129",
           "120"
         ],
         "hi": [
-          "127",
           "125",
+          "127",
           "129",
           "120"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Pattern is: (n × 2) + 1.\n3 × 2 + 1 = 7\n7 × 2 + 1 = 15\n15 × 2 + 1 = 31\n31 × 2 + 1 = 63\n63 × 2 + 1 = 127.",
         "hi": "पैटर्न: (संख्या × 2) + 1.\n3 × 2 + 1 = 7\n7 × 2 + 1 = 15\n15 × 2 + 1 = 31\n31 × 2 + 1 = 63\n63 × 2 + 1 = 127."
@@ -404,19 +404,19 @@
       },
       "options": {
         "en": [
-          "KP",
           "JP",
           "KQ",
-          "LO"
+          "LO",
+          "KP"
         ],
         "hi": [
-          "KP",
           "JP",
           "KQ",
-          "LO"
+          "LO",
+          "KP"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "First letter: C(+2)→E(+2)→G(+2)→I(+2)→K.\nSecond letter is the reverse alphabet pair: C↔X, E↔V, G↔T, I↔R, K↔P.\nHence, the next term is KP.",
         "hi": "पहला अक्षर: C(+2)→E(+2)→G(+2)→I(+2)→K.\nदूसरा अक्षर विपरीत अक्षर है: C↔X, E↔V, G↔T, I↔R, K↔P.\nअतः अगला पद KP है।"
@@ -438,19 +438,19 @@
       },
       "options": {
         "en": [
-          "49",
           "45",
           "54",
-          "48"
+          "48",
+          "49"
         ],
         "hi": [
-          "49",
           "45",
           "54",
-          "48"
+          "48",
+          "49"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "The sequence consists of squares of consecutive natural numbers starting from 2:\n2²=4, 3²=9, 4²=16, 5²=25, 6²=36, 7²=49.",
         "hi": "यह क्रमागत प्राकृतिक संख्याओं के वर्गों की श्रृंखला है:\n2²=4, 3²=9, 4²=16, 5²=25, 6²=36, 7²=49."
@@ -507,18 +507,18 @@
       "options": {
         "en": [
           "+ and -",
-          "÷ and ×",
           "+ and ×",
+          "÷ and ×",
           "- and ÷"
         ],
         "hi": [
           "+ और -",
-          "÷ और ×",
           "+ और ×",
+          "÷ और ×",
           "- और ÷"
         ]
       },
-      "answer": 1,
+      "answer": 2,
       "solution": {
         "en": "Interchanging the operators and testing using BODMAS gives the balanced equation.",
         "hi": "BODMAS नियम के अनुसार चिह्नों को परस्पर बदलकर संतुलित समीकरण प्राप्त होता है।"
@@ -540,19 +540,19 @@
       },
       "options": {
         "en": [
-          "52",
           "48",
           "50",
+          "52",
           "56"
         ],
         "hi": [
-          "52",
           "48",
           "50",
+          "52",
           "56"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Pattern is a² + b²:\n4² + 3² = 16 + 9 = 25\n5² + 2² = 25 + 4 = 29\n6² + 4² = 36 + 16 = 52.",
         "hi": "पैटर्न: a² + b²:\n4² + 3² = 16 + 9 = 25\n5² + 2² = 25 + 4 = 29\n6² + 4² = 36 + 16 = 52."
@@ -642,19 +642,19 @@
       },
       "options": {
         "en": [
-          "6 km East",
           "6 km West",
+          "6 km East",
           "10 km East",
           "16 km North"
         ],
         "hi": [
-          "6 किमी पूर्व",
           "6 किमी पश्चिम",
+          "6 किमी पूर्व",
           "10 किमी पूर्व",
           "16 किमी उत्तर"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "He moves 10 km North, then 6 km East, then 10 km South. The North and South cancel out, leaving him 6 km East of the starting point.",
         "hi": "वह 10 किमी उत्तर जाता है, फिर 6 किमी पूर्व, फिर 10 किमी दक्षिण। उत्तर और दक्षिण दूरी शून्य हो जाती है, अतः वह प्रारंभिक बिंदु से 6 किमी पूर्व में है।"
@@ -744,19 +744,19 @@
       },
       "options": {
         "en": [
-          "Two overlapping circles inside a large circle",
           "Three concentric circles",
+          "Two overlapping circles inside a large circle",
           "Three mutually exclusive circles",
           "Two separate circles inside one circle"
         ],
         "hi": [
-          "एक बड़े वृत्त के अंदर दो परस्पर प्रतिच्छेदी वृत्त",
           "तीन संकेंद्रीय वृत्त",
+          "एक बड़े वृत्त के अंदर दो परस्पर प्रतिच्छेदी वृत्त",
           "तीन अलग-अलग वृत्त",
           "एक बड़े वृत्त के अंदर दो अलग वृत्त"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Both pianists and guitarists are musicians (represented inside the big circle of Musicians). Some people play both instruments, so their circles intersect.",
         "hi": "पियानोवादक और गिटारवादक दोनों संगीतकार होते हैं (बड़े वृत्त के अंदर)। कुछ लोग दोनों बजा सकते हैं, अतः वे आपस में प्रतिच्छेद करते हैं।"
@@ -812,19 +812,19 @@
       },
       "options": {
         "en": [
-          "B",
           "E",
+          "B",
           "D",
           "A"
         ],
         "hi": [
-          "B",
           "E",
+          "B",
           "D",
           "A"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Positions 1 to 5 from left to right:\nC is in the middle → Position 3 is C.\nA is immediate left of C → Position 2 is A.\nRemaining left end Position 1 is D.\nE is to the right of C → Position 4 is E.\nB is immediate right of E → Position 5 is B.\nHence, B is at the extreme right end.",
         "hi": "बायें से दायें 1 से 5 स्थान:\nC बीच में है → स्थान 3 = C.\nA, C के ठीक बायें है → स्थान 2 = A.\nबायें छोर पर शेष स्थान 1 = D.\nE, C के दायें है → स्थान 4 = E.\nB, E के ठीक दायें है → स्थान 5 = B.\nअतः दायें छोर पर B बैठा है।"
@@ -846,19 +846,19 @@
       },
       "options": {
         "en": [
-          "40",
           "41",
           "39",
+          "40",
           "42"
         ],
         "hi": [
-          "40",
           "41",
           "39",
+          "40",
           "42"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Total students = Left position + Right position - 1\n= 14 + 27 - 1 = 41 - 1 = 40.",
         "hi": "कुल छात्र = बायें से स्थान + दायें से स्थान - 1\n= 14 + 27 - 1 = 41 - 1 = 40."
@@ -880,19 +880,19 @@
       },
       "options": {
         "en": [
-          "Q",
           "S",
           "P",
-          "Cannot be determined"
+          "Cannot be determined",
+          "Q"
         ],
         "hi": [
-          "Q",
           "S",
           "P",
-          "निर्धारित नहीं किया जा सकता"
+          "निर्धारित नहीं किया जा सकता",
+          "Q"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Let P be at 12 o'clock facing center (South). Right of P is 9 o'clock (West) or counter-clockwise. Since R is opposite at 6 o'clock facing North, R's left is to the West (same direction as Q or S depending on clock orientation). Testing clockwise: P at North, Q at East, R at South, S at West. R faces North, so R's right is East (Q) and R's left is West (S). Let's verify standard clockwise setup: P -> Q -> R -> S. Q is immediate left of R! Hence Q.",
         "hi": "P, Q, R, S वृत्ताकार मेज पर केंद्र की ओर मुख करके बैठे हैं। P के सामने R है और Q, P के दायें है। R के बायीं ओर Q होगा।"
@@ -914,19 +914,19 @@
       },
       "options": {
         "en": [
-          "T",
           "Q",
           "S",
-          "P"
+          "P",
+          "T"
         ],
         "hi": [
-          "T",
           "Q",
           "S",
-          "P"
+          "P",
+          "T"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "From the clues:\nP is tallest: P > ...\nT > Q > S > R.\nCombining gives: P > T > Q > S > R.\nThe second tallest is T.",
         "hi": "क्रम निर्धारण:\nP सबसे लंबा है: P > ...\nT > Q > S > R.\nपूर्ण क्रम: P > T > Q > S > R.\nअतः दूसरा सबसे लंबा T है।"
@@ -1084,19 +1084,19 @@
       },
       "options": {
         "en": [
-          "8",
           "6",
           "10",
+          "8",
           "4"
         ],
         "hi": [
-          "8",
           "6",
           "10",
+          "8",
           "4"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "A square divided by 2 diagonals produces 4 small single triangles and 4 larger triangles made by pairs of adjacent small triangles (4 × 2 = 8 triangles).",
         "hi": "दोनों विकर्णों से विभाजित वर्ग में 4 छोटे त्रिभुज तथा 2-2 छोटे त्रिभुजों से मिलकर बने 4 बड़े त्रिभुज होते हैं (कुल = 4 × 2 = 8 त्रिभुज)।"

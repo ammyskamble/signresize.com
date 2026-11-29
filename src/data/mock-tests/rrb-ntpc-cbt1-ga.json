@@ -98,19 +98,19 @@
       },
       "options": {
         "en": [
-          "Los Angeles, USA",
           "Brisbane, Australia",
           "Paris, France",
+          "Los Angeles, USA",
           "Tokyo, Japan"
         ],
         "hi": [
-          "लॉस एंजिल्स, संयुक्त राज्य अमेरिका",
           "ब्रिस्बेन, ऑस्ट्रेलिया",
           "पेरिस, फ्रांस",
+          "लॉस एंजिल्स, संयुक्त राज्य अमेरिका",
           "टोक्यो, जापान"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "The 2024 Olympic Games were held in Paris, France. The 2028 Summer Olympics will take place in Los Angeles, USA, and 2032 in Brisbane, Australia.",
         "hi": "2024 के ओलंपिक खेल पेरिस में आयोजित हुए। 2028 के ग्रीष्मकालीन ओलंपिक लॉस एंजिल्स (USA) में तथा 2032 के ब्रिस्बेन (ऑस्ट्रेलिया) में आयोजित होंगे।"
@@ -132,19 +132,19 @@
       },
       "options": {
         "en": [
-          "Shiv Shakti Point",
           "Tiranga Point",
           "Vikram Sthal",
+          "Shiv Shakti Point",
           "Kalam Point"
         ],
         "hi": [
-          "शिव शक्ति बिंदु (Shiv Shakti Point)",
           "तिरंगा बिंदु (Tiranga Point)",
           "विक्रम स्थल",
+          "शिव शक्ति बिंदु (Shiv Shakti Point)",
           "कलाम बिंदु"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "The landing site of Chandrayaan-3 on the lunar south pole was officially named 'Shiv Shakti Point', while the Chandrayaan-2 crash site is known as 'Tiranga Point'.",
         "hi": "चंद्रयान-3 के लैंडिंग स्थल को 'शिव शक्ति बिंदु' (Shiv Shakti Point) नाम दिया गया है, जबकि चंद्रयान-2 के पदचिह्न स्थल को 'तिरंगा पॉइंट' कहा जाता है।"
@@ -166,19 +166,19 @@
       },
       "options": {
         "en": [
-          "Brazil",
           "South Africa",
           "Indonesia",
-          "Germany"
+          "Germany",
+          "Brazil"
         ],
         "hi": [
-          "ब्राजील",
           "दक्षिण अफ्रीका",
           "इंडोनेशिया",
-          "जर्मनी"
+          "जर्मनी",
+          "ब्राजील"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Brazil assumed the G20 presidency in 2024, followed by South Africa in 2025.",
         "hi": "भारत के बाद 2024 में G20 की अध्यक्षता ब्राजील ने की तथा 2025 में दक्षिण अफ्रीका ने संभाली।"
@@ -200,19 +200,19 @@
       },
       "options": {
         "en": [
-          "Indian Cinema",
           "Literature",
           "Classical Music",
-          "Journalism"
+          "Journalism",
+          "Indian Cinema"
         ],
         "hi": [
-          "भारतीय सिनेमा",
           "साहित्य",
           "शास्त्रीय संगीत",
-          "पत्रकारिता"
+          "पत्रकारिता",
+          "भारतीय सिनेमा"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "The Dadasaheb Phalke Award is India's highest award in cinema, presented annually at the National Film Awards ceremony by the Directorate of Film Festivals.",
         "hi": "दादा साहेब फाल्के पुरस्कार भारतीय सिनेमा का सर्वोच्च सम्मान है, जो सिनेमा के विकास और संवर्धन में आजीवन योगदान के लिए दिया जाता है।"
@@ -234,19 +234,19 @@
       },
       "options": {
         "en": [
-          "₹6,000 in 3 installments",
           "₹5,000 in 2 installments",
+          "₹6,000 in 3 installments",
           "₹8,000 in 4 installments",
           "₹10,000 in 2 installments"
         ],
         "hi": [
-          "₹6,000 (3 समान किस्तों में)",
           "₹5,000 (2 किस्तों में)",
+          "₹6,000 (3 समान किस्तों में)",
           "₹8,000 (4 किस्तों में)",
           "₹10,000 (2 किस्तों में)"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Under PM-KISAN, eligible landholding farmer families receive an income support of ₹6,000 per year paid in three equal 4-monthly installments of ₹2,000 each.",
         "hi": "PM-KISAN योजना के तहत पात्र किसानों को ₹2,000 की तीन समान किस्तों में कुल ₹6,000 वार्षिक सहायता सीधे बैंक खातों में दी जाती है।"
@@ -302,19 +302,19 @@
       },
       "options": {
         "en": [
-          "Raman Effect by C.V. Raman",
           "Zero by Aryabhata",
+          "Raman Effect by C.V. Raman",
           "Photoelectric effect by S.N. Bose",
           "Radio Waves by J.C. Bose"
         ],
         "hi": [
-          "सी.वी. रमन द्वारा 'रमन प्रभाव'",
           "आर्यभट्ट द्वारा शून्य की खोज",
+          "सी.वी. रमन द्वारा 'रमन प्रभाव'",
           "एस.एन. बोस द्वारा बोसॉन",
           "जे.सी. बोस द्वारा रेडियो तरंगें"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "National Science Day is celebrated on February 28 to commemorate Sir C.V. Raman's discovery of the 'Raman Effect' on 28 Feb 1928, for which he won the Nobel Prize in Physics in 1930.",
         "hi": "28 फरवरी 1928 को सर सी.वी. रमन ने 'रमन प्रभाव' की ऐतिहासिक खोज की थी, जिसके लिए उन्हें 1930 में भौतिकी का नोबेल पुरस्कार मिला था।"
@@ -370,19 +370,19 @@
       },
       "options": {
         "en": [
-          "Convex mirror",
           "Concave mirror",
+          "Convex mirror",
           "Plane mirror",
           "Parabolic mirror"
         ],
         "hi": [
-          "उत्तल दर्पण (Convex mirror)",
           "अवतल दर्पण (Concave mirror)",
+          "उत्तल दर्पण (Convex mirror)",
           "समतल दर्पण (Plane mirror)",
           "परवलयाकार दर्पण"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Convex mirrors produce an erect and diminished image and offer a wider field of view, making them ideal as rear-view mirrors in vehicles.",
         "hi": "उत्तल दर्पण सीधा और छोटा प्रतिबिंब बनाते हैं तथा व्यापक दृष्टि-क्षेत्र (wider field of view) प्रदान करते हैं, इसलिए इनका उपयोग रियर-व्यू मिरर के रूप में किया जाता है।"
@@ -404,19 +404,19 @@
       },
       "options": {
         "en": [
-          "Volt",
           "Ampere",
+          "Volt",
           "Ohm",
           "Watt"
         ],
         "hi": [
-          "वोल्ट (Volt)",
           "एम्पीयर (Ampere)",
+          "वोल्ट (Volt)",
           "ओम (Ohm)",
           "वाट (Watt)"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "The SI unit of electric potential difference is Volt (V). Ampere is for current, Ohm is for electrical resistance, and Watt is for power.",
         "hi": "विद्युत विभवांतर का SI मात्रक वोल्ट (V) है। एम्पीयर विद्युत धारा का, ओम प्रतिरोध का और वाट शक्ति का मात्रक है।"
@@ -438,19 +438,19 @@
       },
       "options": {
         "en": [
-          "7 (Neutral)",
           "0 (Acidic)",
+          "7 (Neutral)",
           "14 (Basic)",
           "5.5 (Acidic)"
         ],
         "hi": [
-          "7 (उदासीन)",
           "0 (अम्लीय)",
+          "7 (उदासीन)",
           "14 (क्षारीय)",
           "5.5 (अम्लीय)"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "At 25°C, pure neutral water has a pH of 7. Values below 7 indicate acidity, and values above 7 indicate basicity.",
         "hi": "25°C पर शुद्ध जल का pH मान 7 (उदासीन) होता है। 7 से कम मान अम्लीय तथा 7 से अधिक मान क्षारीय होता है।"
@@ -472,19 +472,19 @@
       },
       "options": {
         "en": [
-          "Mercury (Hg)",
           "Bromine (Br)",
+          "Mercury (Hg)",
           "Sodium (Na)",
           "Lead (Pb)"
         ],
         "hi": [
-          "पारा / मरकरी (Hg)",
           "ब्रोमीन (Br)",
+          "पारा / मरकरी (Hg)",
           "सोडियम (Na)",
           "सीसा / लेड (Pb)"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "Mercury (Hg) is the only metal that is liquid at room temperature. Bromine (Br) is a liquid non-metal.",
         "hi": "पारा (Mercury, Hg) एकमात्र धातु है जो कमरे के तापमान पर द्रव अवस्था में होती है। ब्रोमीन (Br) द्रव अधातु है।"
@@ -608,19 +608,19 @@
       },
       "options": {
         "en": [
-          "Sodium bicarbonate (NaHCO₃)",
           "Sodium carbonate (Na₂CO₃)",
           "Calcium carbonate (CaCO₃)",
+          "Sodium bicarbonate (NaHCO₃)",
           "Sodium hydroxide (NaOH)"
         ],
         "hi": [
-          "सोडियम बाइकार्बोनेट (NaHCO₃)",
           "सोडियम कार्बोनेट (Na₂CO₃)",
           "कैल्शियम कार्बोनेट (CaCO₃)",
+          "सोडियम बाइकार्बोनेट (NaHCO₃)",
           "सोडियम हाइड्रॉक्साइड (NaOH)"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Baking Soda is Sodium bicarbonate (NaHCO₃). Washing Soda is Sodium carbonate decahydrate (Na₂CO₃·10H₂O).",
         "hi": "बेकिंग सोडा का रासायनिक नाम सोडियम बाइकार्बोनेट (NaHCO₃) है। धावन सोडा सोडियम कार्बोनेट (Na₂CO₃) होता है।"
@@ -642,19 +642,19 @@
       },
       "options": {
         "en": [
-          "1942",
           "1930",
           "1920",
-          "1919"
+          "1919",
+          "1942"
         ],
         "hi": [
-          "1942",
           "1930",
           "1920",
-          "1919"
+          "1919",
+          "1942"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Mahatma Gandhi launched the Quit India Movement on 8 August 1942 at the Gowalia Tank Maidan in Bombay with the call 'Do or Die' (Karo ya Maro).",
         "hi": "8 अगस्त 1942 को बॉम्बे के गोवालिया टैंक मैदान से महात्मा गांधी ने 'करो या मरो' के नारे के साथ भारत छोड़ो आंदोलन शुरू किया था।"
@@ -676,19 +676,19 @@
       },
       "options": {
         "en": [
-          "Chandragupta Maurya",
           "Ashoka the Great",
           "Bindusara",
-          "Samudragupta"
+          "Samudragupta",
+          "Chandragupta Maurya"
         ],
         "hi": [
-          "चन्द्रगुप्त मौर्य",
           "सम्राट अशोक",
           "बिन्दुसार",
-          "समुद्रगुप्त"
+          "समुद्रगुप्त",
+          "चन्द्रगुप्त मौर्य"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Chandragupta Maurya founded the Maurya Empire in 322 BCE with the guidance of his mentor and advisor Chanakya (Kautilya).",
         "hi": "चाणक्य (कौटिल्य) की सहायता से चन्द्रगुप्त मौर्य ने 322 ईसा पूर्व में नंद वंश को समाप्त कर मौर्य साम्राज्य की स्थापना की थी।"
@@ -744,19 +744,19 @@
       },
       "options": {
         "en": [
-          "1757",
           "1764",
+          "1757",
           "1857",
           "1761"
         ],
         "hi": [
-          "1757",
           "1764",
+          "1757",
           "1857",
           "1761"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "The Battle of Plassey was fought on 23 June 1757 between the British East India Company led by Robert Clive and the Nawab of Bengal, Siraj-ud-Daulah.",
         "hi": "23 जून 1757 को रॉबर्ट क्लाइव के नेतृत्व में ईस्ट इंडिया कंपनी और बंगाल के नवाब सिराजुद्दौला के बीच प्लासी का युद्ध लड़ा गया था।"
@@ -778,19 +778,19 @@
       },
       "options": {
         "en": [
-          "Meerut",
           "Barrackpore",
           "Delhi",
-          "Kanpur"
+          "Kanpur",
+          "Meerut"
         ],
         "hi": [
-          "मेरठ",
           "बैरकपुर",
           "दिल्ली",
-          "कानपुर"
+          "कानपुर",
+          "मेरठ"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "While Mangal Pandey rebelled at Barrackpore in March 1857, the organized sepoy mutiny broke out in Meerut on 10 May 1857.",
         "hi": "विद्रोह की शुरुआत 10 मई 1857 को मेरठ छावनी के सिपाहियों द्वारा की गई थी जहाँ से वे दिल्ली की ओर कूच कर गए।"
@@ -812,19 +812,19 @@
       },
       "options": {
         "en": [
-          "Article 14",
           "Article 19",
           "Article 21",
-          "Article 32"
+          "Article 32",
+          "Article 14"
         ],
         "hi": [
-          "अनुच्छेद 14",
           "अनुच्छेद 19",
           "अनुच्छेद 21",
-          "अनुच्छेद 32"
+          "अनुच्छेद 32",
+          "अनुच्छेद 14"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "Article 14 guarantees equality before the law and equal protection of the laws within the territory of India.",
         "hi": "अनुच्छेद 14 के अनुसार राज्य भारत के राज्यक्षेत्र में किसी व्यक्ति को विधि के समक्ष समानता या विधियों के समान संरक्षण से वंचित नहीं करेगा।"
@@ -846,19 +846,19 @@
       },
       "options": {
         "en": [
-          "President of India",
           "Prime Minister of India",
           "Chief Justice of India",
+          "President of India",
           "Speaker of Lok Sabha"
         ],
         "hi": [
-          "भारत के राष्ट्रपति",
           "भारत के प्रधानमंत्री",
           "भारत के मुख्य न्यायाधीश",
+          "भारत के राष्ट्रपति",
           "लोकसभा अध्यक्ष"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Under Article 324(2) of the Indian Constitution, the Chief Election Commissioner and other Election Commissioners are appointed by the President of India.",
         "hi": "अनुच्छेद 324 के अनुसार भारत के मुख्य चुनाव आयुक्त और अन्य चुनाव आयुक्तों की नियुक्ति भारत के राष्ट्रपति द्वारा की जाती है।"
@@ -880,19 +880,19 @@
       },
       "options": {
         "en": [
-          "44th Amendment Act, 1978",
           "42nd Amendment Act, 1976",
           "86th Amendment Act, 2002",
-          "73rd Amendment Act, 1992"
+          "73rd Amendment Act, 1992",
+          "44th Amendment Act, 1978"
         ],
         "hi": [
-          "44वाँ संशोधन अधिनियम, 1978",
           "42वाँ संशोधन अधिनियम, 1976",
           "86वाँ संशोधन अधिनियम, 2002",
-          "73वाँ संशोधन अधिनियम, 1992"
+          "73वाँ संशोधन अधिनियम, 1992",
+          "44वाँ संशोधन अधिनियम, 1978"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "The 44th Amendment Act of 1978 removed the Right to Property from Part III (Fundamental Rights) and made it a legal right under Article 300A in Part XII.",
         "hi": "44वें संविधान संशोधन (1978) द्वारा संपत्ति के अधिकार को मौलिक अधिकारों से हटाकर अनुच्छेद 300A के तहत कानूनी अधिकार बना दिया गया।"
@@ -948,19 +948,19 @@
       },
       "options": {
         "en": [
-          "Narmada",
           "Godavari",
+          "Narmada",
           "Krishna",
           "Cauvery"
         ],
         "hi": [
-          "नर्मदा",
           "गोदावरी",
+          "नर्मदा",
           "कृष्णा",
           "कावेरी"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "The Narmada and Tapti rivers flow westwards through a rift valley between the Vindhya and Satpura ranges and drain into the Arabian Sea.",
         "hi": "नर्मदा और ताप्ती नदियां विंध्य और सतपुड़ा पर्वत श्रृंखलाओं के बीच भ्रंश घाटी (Rift Valley) से होकर पश्चिम दिशा में बहती हैं और अरब सागर में गिरती हैं।"
@@ -1118,19 +1118,19 @@
       },
       "options": {
         "en": [
-          "Consumer Price Index (CPI)",
           "Wholesale Price Index (WPI)",
           "Index of Industrial Production (IIP)",
+          "Consumer Price Index (CPI)",
           "GDP Deflator"
         ],
         "hi": [
-          "उपभोक्ता मूल्य सूचकांक (CPI)",
           "थोक मूल्य सूचकांक (WPI)",
           "औद्योगिक उत्पादन सूचकांक (IIP)",
+          "उपभोक्ता मूल्य सूचकांक (CPI)",
           "सकल घरेलू उत्पाद अपस्फीतिकारक"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Since 2014, the Reserve Bank of India officially uses the Consumer Price Index - Combined (CPI) to measure headline inflation and formulate monetary policy.",
         "hi": "RBI मौद्रिक नीति और खुदरा महंगाई मापने के लिए उपभोक्ता मूल्य सूचकांक (CPI Combined) को मुख्य आधार मानता है।"
@@ -1152,19 +1152,19 @@
       },
       "options": {
         "en": [
-          "1 January 2015",
           "15 August 2014",
+          "1 January 2015",
           "26 January 2015",
           "1 April 2015"
         ],
         "hi": [
-          "1 जनवरी 2015",
           "15 अगस्त 2014",
+          "1 जनवरी 2015",
           "26 जनवरी 2015",
           "1 अप्रैल 2015"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "NITI (National Institution for Transforming India) Aayog was constituted on 1 January 2015 via a Union Cabinet resolution, replacing the 65-year-old Planning Commission.",
         "hi": "योजना आयोग के स्थान पर 1 जनवरी 2015 को नीति आयोग (National Institution for Transforming India) का गठन किया गया था।"
@@ -1186,19 +1186,19 @@
       },
       "options": {
         "en": [
-          "1024 MB",
           "1000 MB",
           "1048 MB",
+          "1024 MB",
           "512 MB"
         ],
         "hi": [
-          "1024 MB",
           "1000 MB",
           "1048 MB",
+          "1024 MB",
           "512 MB"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "In binary computer data measurement: 1 KB = 1024 Bytes, 1 MB = 1024 KB, and 1 GB = 1024 MB.",
         "hi": "कंप्यूटर बाइनरी प्रणाली में: 1 KB = 1024 Bytes, 1 MB = 1024 KB तथा 1 GB = 1024 MB होता है।"
@@ -1220,19 +1220,19 @@
       },
       "options": {
         "en": [
-          "Uniform Resource Locator",
           "Universal Resource Link",
           "Unified Reference Locator",
-          "Unique Resource Line"
+          "Unique Resource Line",
+          "Uniform Resource Locator"
         ],
         "hi": [
-          "यूनिफ़ॉर्म रिसोर्स लोकेटर (Uniform Resource Locator)",
           "यूनिवर्सल रिसोर्स लिंक",
           "यूनिफाइड रेफरेंस लोकेटर",
-          "यूनिक रिसोर्स लाइन"
+          "यूनिक रिसोर्स लाइन",
+          "यूनिफ़ॉर्म रिसोर्स लोकेटर (Uniform Resource Locator)"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "URL stands for Uniform Resource Locator, which is the global web address used to locate resources on the Internet.",
         "hi": "URL का पूर्ण रूप 'Uniform Resource Locator' है, जो इंटरनेट पर किसी वेबपेज या संसाधन का अनूठा पता होता है।"
@@ -1254,19 +1254,19 @@
       },
       "options": {
         "en": [
-          "ALU (Arithmetic Logic Unit)",
           "CU (Control Unit)",
           "RAM",
-          "Register"
+          "Register",
+          "ALU (Arithmetic Logic Unit)"
         ],
         "hi": [
-          "ALU (Arithmetic Logic Unit)",
           "CU (कंट्रोल यूनिट)",
           "RAM",
-          "रजिस्टर"
+          "रजिस्टर",
+          "ALU (Arithmetic Logic Unit)"
         ]
       },
-      "answer": 0,
+      "answer": 3,
       "solution": {
         "en": "The ALU (Arithmetic Logic Unit) executes all arithmetic (addition, subtraction, etc.) and logical comparisons inside the Central Processing Unit.",
         "hi": "ALU (Arithmetic Logic Unit) सेंट्रल प्रोसेसिंग यूनिट का वह घटक है जो सभी अंकगणितीय और तार्किक क्रियाएं करता है।"
@@ -1288,19 +1288,19 @@
       },
       "options": {
         "en": [
-          "Kerala",
           "Tamil Nadu",
           "Andhra Pradesh",
+          "Kerala",
           "Karnataka"
         ],
         "hi": [
-          "केरल",
           "तमिलनाडु",
           "आंध्र प्रदेश",
+          "केरल",
           "कर्नाटक"
         ]
       },
-      "answer": 0,
+      "answer": 2,
       "solution": {
         "en": "Kathakali and Mohiniyattam are classical dances of Kerala. Bharatanatyam is from Tamil Nadu, and Kuchipudi is from Andhra Pradesh.",
         "hi": "कथकली और मोहिनीअट्टम केरल के प्रमुख शास्त्रीय नृत्य हैं। भरतनाट्यम तमिलनाडु का तथा कुचिपुड़ी आंध्र प्रदेश का शास्त्रीय नृत्य है।"
@@ -1322,19 +1322,19 @@
       },
       "options": {
         "en": [
-          "1853",
           "1857",
+          "1853",
           "1885",
           "1850"
         ],
         "hi": [
-          "1853",
           "1857",
+          "1853",
           "1885",
           "1850"
         ]
       },
-      "answer": 0,
+      "answer": 1,
       "solution": {
         "en": "The first passenger train in India ran on 16 April 1853 between Bori Bunder (Mumbai) and Thane, covering a distance of 34 km with 14 carriages and 3 locomotives (Sindh, Sultan, and Sahib).",
         "hi": "16 अप्रैल 1853 को भारत में पहली ट्रेन बोरी बंदर (मुंबई) से ठाणे के बीच 34 किमी की दूरी पर चलाई गई थी।"
