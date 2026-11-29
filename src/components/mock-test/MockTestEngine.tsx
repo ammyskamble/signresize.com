@@ -663,7 +663,7 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
 
           {/* Question Text */}
           <div className="mt-4 flex-1">
-            <div className="text-sm font-semibold leading-relaxed text-slate-900 sm:text-base dark:text-slate-100">
+            <div className="whitespace-pre-line text-sm font-semibold leading-relaxed text-slate-900 sm:text-base dark:text-slate-100">
               {loc(currentQ?.text, activeLang)}
             </div>
 

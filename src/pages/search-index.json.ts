@@ -38,6 +38,18 @@ const CORE_TOOLS = [
   },
   {
     type: 'tool',
+    id: 'mock-upsc-prelims',
+    slug: 'mock-test/upsc-prelims',
+    title: 'UPSC Prelims GS Paper I Mock Test — English & Hindi',
+    shortCode: 'UPSC Mock',
+    desc: 'Free 100-question UPSC Civil Services Prelims GS Paper I mock, 2 hours, 200 marks, −0.67 negative marking, official 2024 cut-off comparison',
+    url: '/mock-test/upsc-prelims/',
+    category: 'Mock Tests',
+    badge: 'NEW',
+    keywords: 'upsc prelims mock test free ias mock test gs paper 1 civil services prelims test series hindi यूपीएससी मॉक टेस्ट प्रारंभिक परीक्षा',
+  },
+  {
+    type: 'tool',
     id: 'tool-signature-resizer',
     slug: '',
     title: 'Signature Resizer (10–20 KB, 140x60 px)',

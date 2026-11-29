@@ -1,0 +1,3710 @@
+{
+  "id": "upsc-prelims-gs1-mock-1",
+  "slug": "gs-paper-1-mock-test-1",
+  "exam": "upsc-prelims",
+  "examTitle": {
+    "en": "UPSC Civil Services Prelims",
+    "hi": "यूपीएससी सिविल सेवा प्रारंभिक परीक्षा"
+  },
+  "title": {
+    "en": "UPSC Prelims GS Paper I — Mock Test 1",
+    "hi": "यूपीएससी प्रारंभिक परीक्षा सामान्य अध्ययन प्रश्नपत्र-I — मॉक टेस्ट 1"
+  },
+  "subtitle": {
+    "en": "100 questions · 200 marks · 2 hours · −1/3 of marks (−0.67) for each wrong answer · English & Hindi",
+    "hi": "100 प्रश्न · 200 अंक · 2 घंटे · प्रत्येक गलत उत्तर पर 1/3 अंक (−0.67) की कटौती · अंग्रेज़ी व हिंदी"
+  },
+  "type": "full",
+  "durationMin": 120,
+  "marksPerCorrect": 2,
+  "negativeMark": 0.6666666666666666,
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "UPSC",
+  "sections": [
+    {
+      "id": "history",
+      "name": {
+        "en": "History & Culture",
+        "hi": "इतिहास एवं संस्कृति"
+      },
+      "questionCount": 15
+    },
+    {
+      "id": "geography",
+      "name": {
+        "en": "Geography",
+        "hi": "भूगोल"
+      },
+      "questionCount": 15
+    },
+    {
+      "id": "polity",
+      "name": {
+        "en": "Polity & Governance",
+        "hi": "राजव्यवस्था एवं शासन"
+      },
+      "questionCount": 15
+    },
+    {
+      "id": "economy",
+      "name": {
+        "en": "Economy",
+        "hi": "अर्थव्यवस्था"
+      },
+      "questionCount": 15
+    },
+    {
+      "id": "environment",
+      "name": {
+        "en": "Environment & Ecology",
+        "hi": "पर्यावरण एवं पारिस्थितिकी"
+      },
+      "questionCount": 15
+    },
+    {
+      "id": "science",
+      "name": {
+        "en": "Science & Technology",
+        "hi": "विज्ञान एवं प्रौद्योगिकी"
+      },
+      "questionCount": 10
+    },
+    {
+      "id": "current",
+      "name": {
+        "en": "Current Affairs & IR",
+        "hi": "समसामयिकी एवं अंतरराष्ट्रीय संबंध"
+      },
+      "questionCount": 15
+    }
+  ],
+  "categories": [
+    {
+      "id": "GEN",
+      "label": {
+        "en": "General",
+        "hi": "सामान्य"
+      },
+      "cutoff": 87.98
+    },
+    {
+      "id": "EWS",
+      "label": {
+        "en": "EWS",
+        "hi": "आर्थिक रूप से कमज़ोर वर्ग (EWS)"
+      },
+      "cutoff": 85.92
+    },
+    {
+      "id": "OBC",
+      "label": {
+        "en": "OBC",
+        "hi": "अन्य पिछड़ा वर्ग (OBC)"
+      },
+      "cutoff": 87.28
+    },
+    {
+      "id": "SC",
+      "label": {
+        "en": "SC",
+        "hi": "अनुसूचित जाति (SC)"
+      },
+      "cutoff": 79.03
+    },
+    {
+      "id": "ST",
+      "label": {
+        "en": "ST",
+        "hi": "अनुसूचित जनजाति (ST)"
+      },
+      "cutoff": 74.23
+    }
+  ],
+  "cutoffNote": {
+    "en": "Official UPSC CSE 2024 Prelims cut-offs for GS Paper I (out of 200), released by UPSC in April 2025. Cut-offs change every year; CSAT (Paper II) must also be cleared with 33%.",
+    "hi": "UPSC द्वारा अप्रैल 2025 में जारी CSE 2024 प्रारंभिक परीक्षा सामान्य अध्ययन प्रश्नपत्र-I के आधिकारिक कट-ऑफ़ (200 में से)। कट-ऑफ़ हर वर्ष बदलते हैं; CSAT (प्रश्नपत्र-II) में भी 33% अंक आवश्यक हैं।"
+  },
+  "syllabusTopics": [
+    {
+      "en": "History & Culture",
+      "hi": "इतिहास एवं संस्कृति"
+    },
+    {
+      "en": "Geography",
+      "hi": "भूगोल"
+    },
+    {
+      "en": "Polity & Governance",
+      "hi": "राजव्यवस्था एवं शासन"
+    },
+    {
+      "en": "Economy",
+      "hi": "अर्थव्यवस्था"
+    },
+    {
+      "en": "Environment & Ecology",
+      "hi": "पर्यावरण एवं पारिस्थितिकी"
+    },
+    {
+      "en": "Science & Technology",
+      "hi": "विज्ञान एवं प्रौद्योगिकी"
+    },
+    {
+      "en": "Current Affairs & IR",
+      "hi": "समसामयिकी एवं अंतरराष्ट्रीय संबंध"
+    }
+  ],
+  "sampleQuestionsPreview": [
+    {
+      "q": {
+        "en": "The Fourth Buddhist Council was held during the reign of:",
+        "hi": "चतुर्थ बौद्ध संगीति किसके शासनकाल में आयोजित हुई थी?"
+      },
+      "a": {
+        "en": "Kanishka",
+        "hi": "कनिष्क"
+      }
+    },
+    {
+      "q": {
+        "en": "Gross National Product (GNP) is equal to:",
+        "hi": "सकल राष्ट्रीय उत्पाद (GNP) किसके बराबर होता है?"
+      },
+      "a": {
+        "en": "GDP plus net factor income from abroad",
+        "hi": "GDP + विदेश से प्राप्त शुद्ध कारक आय"
+      }
+    },
+    {
+      "q": {
+        "en": "mRNA vaccines work by:",
+        "hi": "mRNA टीके कैसे काम करते हैं?"
+      },
+      "a": {
+        "en": "Giving cells instructions to make a harmless viral protein that trains the immune system",
+        "hi": "कोशिकाओं को एक हानिरहित वायरल प्रोटीन बनाने का निर्देश देकर, जिससे प्रतिरक्षा तंत्र प्रशिक्षित होता है"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "upsc-gs1-m1-q001",
+      "section": "history",
+      "topic": "ancient-medieval",
+      "topicName": {
+        "en": "Ancient & Medieval India",
+        "hi": "प्राचीन एवं मध्यकालीन भारत"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Consider the following statements about the Harappan civilisation:\n1. Dholavira had an elaborate system of reservoirs for water conservation.\n2. A structure interpreted as a dockyard has been found at Lothal.\n3. Iron tools were widely used by the Harappans.\nHow many of the statements given above are correct?",
+        "hi": "हड़प्पा सभ्यता के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. धोलावीरा में जल संरक्षण के लिए जलाशयों की एक विस्तृत प्रणाली थी।\n2. लोथल में गोदीवाड़ा (डॉकयार्ड) मानी जाने वाली एक संरचना मिली है।\n3. हड़प्पावासी लोहे के औज़ारों का व्यापक उपयोग करते थे।\nउपर्युक्त में से कितने कथन सही हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Only one",
+          "Only two",
+          "All three",
+          "None"
+        ],
+        "hi": [
+          "केवल एक",
+          "केवल दो",
+          "सभी तीन",
+          "कोई भी नहीं"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Statements 1 and 2 are correct: Dholavira (Gujarat) is known for its reservoirs and channels, and Lothal has a brick basin widely read as a dockyard. Statement 3 is wrong: the Harappans used copper and bronze; iron came into use in India much later, around 1200–1000 BCE.",
+        "hi": "कथन 1 और 2 सही हैं: धोलावीरा (गुजरात) अपने जलाशयों व नालियों के लिए प्रसिद्ध है, और लोथल की ईंटों की संरचना को सामान्यतः गोदीवाड़ा माना जाता है। कथन 3 गलत है: हड़प्पावासी ताँबे और काँसे का उपयोग करते थे; भारत में लोहे का प्रयोग बहुत बाद, लगभग 1200–1000 ई.पू. में शुरू हुआ।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q002",
+      "section": "history",
+      "topic": "ancient-medieval",
+      "topicName": {
+        "en": "Ancient & Medieval India",
+        "hi": "प्राचीन एवं मध्यकालीन भारत"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Fourth Buddhist Council was held during the reign of:",
+        "hi": "चतुर्थ बौद्ध संगीति किसके शासनकाल में आयोजित हुई थी?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Ashoka",
+          "Ajatashatru",
+          "Kalashoka",
+          "Kanishka"
+        ],
+        "hi": [
+          "अशोक",
+          "अजातशत्रु",
+          "कालाशोक",
+          "कनिष्क"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The Fourth Council met in Kashmir under the Kushana ruler Kanishka (1st–2nd century CE). The First Council was held at Rajagriha under Ajatashatru, the Second at Vaishali under Kalashoka, and the Third at Pataliputra under Ashoka.",
+        "hi": "चतुर्थ संगीति कुषाण शासक कनिष्क के काल (पहली–दूसरी शताब्दी ई.) में कश्मीर में हुई। प्रथम संगीति अजातशत्रु के काल में राजगृह में, द्वितीय कालाशोक के काल में वैशाली में और तृतीय अशोक के काल में पाटलिपुत्र में हुई थी।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q003",
+      "section": "history",
+      "topic": "ancient-medieval",
+      "topicName": {
+        "en": "Ancient & Medieval India",
+        "hi": "प्राचीन एवं मध्यकालीन भारत"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Consider the following statements about the inscriptions of Ashoka:\n1. Most of them are in Prakrit.\n2. The inscriptions in the north-west of the subcontinent use the Kharosthi script.\n3. A bilingual inscription at Kandahar is in Greek and Aramaic.\nHow many of the statements given above are correct?",
+        "hi": "अशोक के अभिलेखों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. उनमें से अधिकांश प्राकृत भाषा में हैं।\n2. उपमहाद्वीप के उत्तर-पश्चिम के अभिलेखों में खरोष्ठी लिपि का प्रयोग हुआ है।\n3. कंधार का एक द्विभाषी अभिलेख यूनानी और अरामाई भाषा में है।\nउपर्युक्त में से कितने कथन सही हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Only one",
+          "Only two",
+          "All three",
+          "None"
+        ],
+        "hi": [
+          "केवल एक",
+          "केवल दो",
+          "सभी तीन",
+          "कोई भी नहीं"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "All three are correct. Most edicts are in Prakrit written in Brahmi; those at Shahbazgarhi and Mansehra (north-west) use Kharosthi; and the Kandahar bilingual rock inscription is in Greek and Aramaic.",
+        "hi": "तीनों कथन सही हैं। अधिकांश अभिलेख ब्राह्मी लिपि में प्राकृत भाषा में हैं; शाहबाज़गढ़ी और मानसेहरा (उत्तर-पश्चिम) के अभिलेख खरोष्ठी में हैं; और कंधार का द्विभाषी शिलालेख यूनानी व अरामाई में है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q004",
+      "section": "history",
+      "topic": "ancient-medieval",
+      "topicName": {
+        "en": "Ancient & Medieval India",
+        "hi": "प्राचीन एवं मध्यकालीन भारत"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Uttaramerur inscriptions are an important source of information about:",
+        "hi": "उत्तरमेरूर अभिलेख किसके बारे में जानकारी का एक महत्वपूर्ण स्रोत हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Temple grants of the Pallava kings",
+          "Maritime trade of the Pandyas with Rome",
+          "The election and working of village assemblies under the Cholas",
+          "Land revenue system of the Chalukyas of Badami"
+        ],
+        "hi": [
+          "पल्लव राजाओं द्वारा मंदिरों को दिए गए अनुदान",
+          "पांड्यों का रोम के साथ समुद्री व्यापार",
+          "चोलों के अधीन ग्राम सभाओं का चुनाव और कार्यप्रणाली",
+          "बादामी के चालुक्यों की भू-राजस्व व्यवस्था"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Inscriptions of Parantaka I (10th century) at Uttaramerur (Tamil Nadu) describe how members of the village sabha were chosen by lot (the kudavolai system), their qualifications and their committees, showing local self-government under the Cholas.",
+        "hi": "उत्तरमेरूर (तमिलनाडु) में परांतक प्रथम (10वीं शताब्दी) के अभिलेख बताते हैं कि ग्राम सभा के सदस्य पर्चियाँ डालकर (कुडवोलै प्रणाली) कैसे चुने जाते थे, उनकी योग्यताएँ क्या थीं और उनकी समितियाँ कैसी थीं। यह चोलों के अधीन स्थानीय स्वशासन का प्रमाण है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q005",
+      "section": "history",
+      "topic": "ancient-medieval",
+      "topicName": {
+        "en": "Ancient & Medieval India",
+        "hi": "प्राचीन एवं मध्यकालीन भारत"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Consider the following pairs:\nBhakti saint — Region\n1. Sankardeva — Assam\n2. Basavanna — Karnataka\n3. Chaitanya Mahaprabhu — Gujarat\nHow many of the pairs given above are correctly matched?",
+        "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\nभक्ति संत — क्षेत्र\n1. शंकरदेव — असम\n2. बसवन्ना — कर्नाटक\n3. चैतन्य महाप्रभु — गुजरात\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Only one pair",
+          "Only two pairs",
+          "All three pairs",
+          "None of the pairs"
+        ],
+        "hi": [
+          "केवल एक युग्म",
+          "केवल दो युग्म",
+          "सभी तीनों युग्म",
+          "कोई भी युग्म नहीं"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Pairs 1 and 2 are correct: Sankardeva founded the Ekasarana tradition in Assam, and Basavanna led the Virashaiva (Lingayat) movement in Karnataka. Pair 3 is wrong: Chaitanya Mahaprabhu was active in Bengal and Odisha (Puri).",
+        "hi": "युग्म 1 और 2 सही हैं: शंकरदेव ने असम में एकशरण परंपरा की स्थापना की, और बसवन्ना ने कर्नाटक में वीरशैव (लिंगायत) आंदोलन का नेतृत्व किया। युग्म 3 गलत है: चैतन्य महाप्रभु बंगाल और ओडिशा (पुरी) में सक्रिय थे।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q006",
+      "section": "history",
+      "topic": "ancient-medieval",
+      "topicName": {
+        "en": "Ancient & Medieval India",
+        "hi": "प्राचीन एवं मध्यकालीन भारत"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Consider the following statements about the Mughal mansabdari system:\n1. It was introduced by Akbar.\n2. The “sawar” rank indicated the number of cavalrymen a mansabdar had to maintain.\n3. Mansabs were hereditary and passed automatically to the holder’s son.\nWhich of the statements given above are correct?",
+        "hi": "मुगल मनसबदारी व्यवस्था के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसे अकबर ने शुरू किया था।\n2. \"सवार\" पद यह दर्शाता था कि मनसबदार को कितने घुड़सवार रखने होते थे।\n3. मनसब वंशानुगत थे और अपने-आप धारक के पुत्र को मिल जाते थे।\nउपर्युक्त में से कौन-से कथन सही हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "2 and 3 only",
+          "1 and 3 only",
+          "1 and 2 only",
+          "1, 2 and 3"
+        ],
+        "hi": [
+          "केवल 2 और 3",
+          "केवल 1 और 3",
+          "केवल 1 और 2",
+          "1, 2 और 3"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Akbar introduced the mansabdari system, with a “zat” rank (personal status and pay) and a “sawar” rank (cavalry to be maintained). Mansabs were not hereditary; the emperor granted, changed and withdrew them, and a mansabdar’s assets could revert to the state on death.",
+        "hi": "अकबर ने मनसबदारी व्यवस्था शुरू की, जिसमें \"ज़ात\" पद (व्यक्तिगत दर्जा व वेतन) और \"सवार\" पद (रखे जाने वाले घुड़सवार) होता था। मनसब वंशानुगत नहीं थे; बादशाह उन्हें देता, बदलता और वापस लेता था, और मृत्यु पर मनसबदार की संपत्ति राज्य को लौट सकती थी।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q007",
+      "section": "history",
+      "topic": "modern-national",
+      "topicName": {
+        "en": "Modern India & National Movement",
+        "hi": "आधुनिक भारत एवं राष्ट्रीय आंदोलन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Permanent Settlement of land revenue in Bengal (1793) was introduced by:",
+        "hi": "बंगाल में भू-राजस्व का स्थायी बंदोबस्त (1793) किसने लागू किया?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Lord Wellesley",
+          "Warren Hastings",
+          "Lord Cornwallis",
+          "Lord Dalhousie"
+        ],
+        "hi": [
+          "लॉर्ड वेलेज़ली",
+          "वॉरेन हेस्टिंग्स",
+          "लॉर्ड कॉर्नवालिस",
+          "लॉर्ड डलहौज़ी"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Lord Cornwallis introduced the Permanent Settlement in 1793, fixing revenue permanently and recognising zamindars as owners of the land. Wellesley is known for the Subsidiary Alliance and Dalhousie for the Doctrine of Lapse.",
+        "hi": "लॉर्ड कॉर्नवालिस ने 1793 में स्थायी बंदोबस्त लागू किया, जिसमें राजस्व स्थायी रूप से तय किया गया और ज़मींदारों को भूमि का स्वामी माना गया। वेलेज़ली सहायक संधि और डलहौज़ी व्यपगत सिद्धांत के लिए जाने जाते हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q008",
+      "section": "history",
+      "topic": "modern-national",
+      "topicName": {
+        "en": "Modern India & National Movement",
+        "hi": "आधुनिक भारत एवं राष्ट्रीय आंदोलन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Ryotwari system of land revenue was first introduced in which region?",
+        "hi": "भू-राजस्व की रैयतवाड़ी व्यवस्था सबसे पहले किस क्षेत्र में लागू की गई थी?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Bengal Presidency",
+          "Punjab",
+          "Madras Presidency",
+          "Central Provinces"
+        ],
+        "hi": [
+          "बंगाल प्रेसीडेंसी",
+          "पंजाब",
+          "मद्रास प्रेसीडेंसी",
+          "मध्य प्रांत"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Thomas Munro and Alexander Read introduced Ryotwari in the Madras Presidency (around 1792–1820), settling revenue directly with the cultivator (ryot). It was later extended to Bombay. Bengal had the Permanent Settlement, and the Mahalwari system was used in north-western provinces and Punjab.",
+        "hi": "टॉमस मुनरो और अलेक्ज़ेंडर रीड ने मद्रास प्रेसीडेंसी में (लगभग 1792–1820) रैयतवाड़ी व्यवस्था लागू की, जिसमें राजस्व सीधे किसान (रैयत) से तय होता था। बाद में इसे बंबई तक बढ़ाया गया। बंगाल में स्थायी बंदोबस्त था, और पश्चिमोत्तर प्रांतों व पंजाब में महालवाड़ी व्यवस्था थी।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q009",
+      "section": "history",
+      "topic": "modern-national",
+      "topicName": {
+        "en": "Modern India & National Movement",
+        "hi": "आधुनिक भारत एवं राष्ट्रीय आंदोलन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The split of the Indian National Congress into Moderates and Extremists took place at which session?",
+        "hi": "भारतीय राष्ट्रीय कांग्रेस का नरमपंथियों और गरमपंथियों में विभाजन किस अधिवेशन में हुआ?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Lucknow, 1916",
+          "Calcutta, 1906",
+          "Lahore, 1929",
+          "Surat, 1907"
+        ],
+        "hi": [
+          "लखनऊ, 1916",
+          "कलकत्ता, 1906",
+          "लाहौर, 1929",
+          "सूरत, 1907"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The Congress split at the Surat session (1907), presided over by Rash Behari Ghosh. The two groups reunited at Lucknow (1916), and the Lahore session (1929) adopted Purna Swaraj as the goal.",
+        "hi": "कांग्रेस का विभाजन रासबिहारी घोष की अध्यक्षता में सूरत अधिवेशन (1907) में हुआ। दोनों गुट लखनऊ (1916) में फिर एक हुए, और लाहौर अधिवेशन (1929) में पूर्ण स्वराज को लक्ष्य घोषित किया गया।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q010",
+      "section": "history",
+      "topic": "modern-national",
+      "topicName": {
+        "en": "Modern India & National Movement",
+        "hi": "आधुनिक भारत एवं राष्ट्रीय आंदोलन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Arrange the following in chronological order:\n1. Champaran Satyagraha\n2. Rowlatt Satyagraha\n3. Non-Cooperation Movement\n4. Dandi March",
+        "hi": "निम्नलिखित को कालानुक्रम में व्यवस्थित कीजिए:\n1. चंपारण सत्याग्रह\n2. रौलट सत्याग्रह\n3. असहयोग आंदोलन\n4. दांडी यात्रा"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "1-2-3-4",
+          "2-1-3-4",
+          "1-3-2-4",
+          "2-3-1-4"
+        ],
+        "hi": [
+          "1-2-3-4",
+          "2-1-3-4",
+          "1-3-2-4",
+          "2-3-1-4"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Champaran (1917) was Gandhi’s first satyagraha in India, the Rowlatt Satyagraha followed in 1919, the Non-Cooperation Movement began in 1920, and the Dandi March was in 1930.",
+        "hi": "चंपारण (1917) भारत में गांधीजी का पहला सत्याग्रह था; इसके बाद 1919 में रौलट सत्याग्रह, 1920 में असहयोग आंदोलन और 1930 में दांडी यात्रा हुई।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q011",
+      "section": "history",
+      "topic": "modern-national",
+      "topicName": {
+        "en": "Modern India & National Movement",
+        "hi": "आधुनिक भारत एवं राष्ट्रीय आंदोलन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Cripps Mission (1942) offered India:",
+        "hi": "क्रिप्स मिशन (1942) ने भारत को क्या प्रस्ताव दिया था?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Immediate and complete independence",
+          "Partition into two dominions, India and Pakistan",
+          "Dominion status after the war, with an elected body to frame a constitution",
+          "Separate electorates for the depressed classes"
+        ],
+        "hi": [
+          "तत्काल और पूर्ण स्वतंत्रता",
+          "भारत और पाकिस्तान, दो डोमिनियनों में विभाजन",
+          "युद्ध के बाद डोमिनियन दर्जा और संविधान बनाने के लिए एक निर्वाचित निकाय",
+          "दलित वर्गों के लिए पृथक निर्वाचन"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Stafford Cripps proposed dominion status after the Second World War and a constitution-making body, with provinces free to stay out; Gandhi called it a “post-dated cheque”. Partition into two dominions came with the Mountbatten Plan (1947), and separate electorates for depressed classes with the Communal Award (1932).",
+        "hi": "स्टैफ़ोर्ड क्रिप्स ने द्वितीय विश्वयुद्ध के बाद डोमिनियन दर्जा और संविधान निर्मात्री निकाय का प्रस्ताव रखा, जिसमें प्रांतों को अलग रहने की छूट थी; गांधीजी ने इसे \"पोस्ट-डेटेड चेक\" कहा। दो डोमिनियनों में विभाजन माउंटबेटन योजना (1947) से और दलित वर्गों के लिए पृथक निर्वाचन सांप्रदायिक पंचाट (1932) से आया।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q012",
+      "section": "history",
+      "topic": "modern-national",
+      "topicName": {
+        "en": "Modern India & National Movement",
+        "hi": "आधुनिक भारत एवं राष्ट्रीय आंदोलन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Who among the following was NOT a member of the Cabinet Mission (1946)?",
+        "hi": "निम्नलिखित में से कौन कैबिनेट मिशन (1946) का सदस्य नहीं था?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Lord Pethick-Lawrence",
+          "Sir Stafford Cripps",
+          "Lord Mountbatten",
+          "A. V. Alexander"
+        ],
+        "hi": [
+          "लॉर्ड पेथिक-लॉरेंस",
+          "सर स्टैफ़ोर्ड क्रिप्स",
+          "लॉर्ड माउंटबेटन",
+          "ए. वी. अलेक्ज़ेंडर"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The Cabinet Mission had three British Cabinet ministers: Pethick-Lawrence (Secretary of State for India), Stafford Cripps and A. V. Alexander. Lord Mountbatten came to India as Viceroy in 1947.",
+        "hi": "कैबिनेट मिशन में तीन ब्रिटिश कैबिनेट मंत्री थे: पेथिक-लॉरेंस (भारत सचिव), स्टैफ़ोर्ड क्रिप्स और ए. वी. अलेक्ज़ेंडर। लॉर्ड माउंटबेटन 1947 में वायसराय बनकर भारत आए।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q013",
+      "section": "history",
+      "topic": "art-culture",
+      "topicName": {
+        "en": "Art & Culture",
+        "hi": "कला एवं संस्कृति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Sattriya, recognised as a classical dance by the Sangeet Natak Akademi in 2000, originated in which State?",
+        "hi": "वर्ष 2000 में संगीत नाटक अकादमी द्वारा शास्त्रीय नृत्य के रूप में मान्य सत्रिया किस राज्य से उत्पन्न हुआ?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Odisha",
+          "Assam",
+          "Manipur",
+          "Kerala"
+        ],
+        "hi": [
+          "ओडिशा",
+          "असम",
+          "मणिपुर",
+          "केरल"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Sattriya was developed in the sattras (Vaishnava monasteries) of Assam by Srimanta Sankardeva in the 15th–16th centuries. Odissi is from Odisha, Manipuri from Manipur, and Kathakali and Mohiniyattam from Kerala.",
+        "hi": "सत्रिया का विकास 15वीं–16वीं शताब्दी में श्रीमंत शंकरदेव ने असम के सत्रों (वैष्णव मठों) में किया। ओडिसी ओडिशा से, मणिपुरी मणिपुर से, तथा कथकली और मोहिनीअट्टम केरल से हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q014",
+      "section": "history",
+      "topic": "art-culture",
+      "topicName": {
+        "en": "Art & Culture",
+        "hi": "कला एवं संस्कृति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "In the Nagara style of temple architecture, the tower rising above the sanctum is called the:",
+        "hi": "मंदिर स्थापत्य की नागर शैली में गर्भगृह के ऊपर उठने वाले शिखर को क्या कहा जाता है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Vimana",
+          "Gopuram",
+          "Shikhara",
+          "Mandapa"
+        ],
+        "hi": [
+          "विमान",
+          "गोपुरम",
+          "शिखर",
+          "मंडप"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "In the northern Nagara style, the curvilinear tower over the garbhagriha is the shikhara. In the southern Dravida style, the pyramidal tower over the sanctum is the vimana, and the monumental gateway is the gopuram. A mandapa is a pillared hall.",
+        "hi": "उत्तर भारतीय नागर शैली में गर्भगृह के ऊपर का वक्ररेखीय शिखर \"शिखर\" कहलाता है। दक्षिण की द्रविड़ शैली में गर्भगृह के ऊपर का पिरामिडनुमा भाग \"विमान\" और विशाल प्रवेश द्वार \"गोपुरम\" कहलाता है। मंडप स्तंभयुक्त सभागार है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q015",
+      "section": "history",
+      "topic": "ancient-medieval",
+      "topicName": {
+        "en": "Ancient & Medieval India",
+        "hi": "प्राचीन एवं मध्यकालीन भारत"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Telugu work “Amuktamalyada” was composed by:",
+        "hi": "तेलुगु रचना \"आमुक्तमाल्यदा\" की रचना किसने की?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Harihara I",
+          "Devaraya II",
+          "Krishnadevaraya",
+          "Tenali Ramakrishna"
+        ],
+        "hi": [
+          "हरिहर प्रथम",
+          "देवराय द्वितीय",
+          "कृष्णदेवराय",
+          "तेनाली रामकृष्ण"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Vijayanagara ruler Krishnadevaraya (1509–1529) wrote Amuktamalyada in Telugu; it also contains ideas on statecraft. Tenali Ramakrishna, a poet in his court, wrote Panduranga Mahatyam.",
+        "hi": "विजयनगर शासक कृष्णदेवराय (1509–1529) ने तेलुगु में आमुक्तमाल्यदा लिखी; इसमें राज्य-शासन संबंधी विचार भी हैं। उनके दरबारी कवि तेनाली रामकृष्ण ने पांडुरंग माहात्म्यम् लिखा।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q016",
+      "section": "geography",
+      "topic": "climatology",
+      "topicName": {
+        "en": "Climatology",
+        "hi": "जलवायु विज्ञान"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Consider the following statements:\n1. El Niño refers to the abnormal warming of surface waters in the central and eastern equatorial Pacific Ocean.\n2. La Niña years are generally associated with drought in India.\n3. A positive Indian Ocean Dipole is generally favourable for the Indian summer monsoon.\nWhich of the statements given above are correct?",
+        "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. एल नीनो मध्य और पूर्वी विषुवतीय प्रशांत महासागर के सतही जल के असामान्य रूप से गर्म होने को कहते हैं।\n2. ला नीना वर्ष सामान्यतः भारत में सूखे से जुड़े होते हैं।\n3. धनात्मक हिंद महासागर द्विध्रुव सामान्यतः भारतीय ग्रीष्मकालीन मानसून के लिए अनुकूल होता है।\nउपर्युक्त में से कौन-से कथन सही हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3",
+          "1 and 3 only"
+        ],
+        "hi": [
+          "केवल 1 और 2",
+          "केवल 2 और 3",
+          "1, 2 और 3",
+          "केवल 1 और 3"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Statements 1 and 3 are correct. El Niño warms the central–eastern equatorial Pacific and tends to weaken the Indian monsoon, while a positive IOD (warmer western Indian Ocean) tends to strengthen it. Statement 2 is wrong: La Niña years usually bring normal or above-normal monsoon rain to India.",
+        "hi": "कथन 1 और 3 सही हैं। एल नीनो मध्य-पूर्वी विषुवतीय प्रशांत को गर्म करता है और भारतीय मानसून को कमज़ोर करता है, जबकि धनात्मक IOD (पश्चिमी हिंद महासागर का गर्म होना) उसे मज़बूत करता है। कथन 2 गलत है: ला नीना वर्षों में भारत में प्रायः सामान्य या उससे अधिक वर्षा होती है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q017",
+      "section": "geography",
+      "topic": "india-rivers-physical",
+      "topicName": {
+        "en": "Indian Rivers & Physical Geography",
+        "hi": "भारत की नदियाँ एवं भौतिक भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Which one of the following rivers does NOT originate in the Western Ghats?",
+        "hi": "निम्नलिखित में से कौन-सी नदी पश्चिमी घाट से नहीं निकलती?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Godavari",
+          "Krishna",
+          "Kaveri",
+          "Mahanadi"
+        ],
+        "hi": [
+          "गोदावरी",
+          "कृष्णा",
+          "कावेरी",
+          "महानदी"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The Mahanadi rises near Sihawa in Chhattisgarh (Dandakaranya region). The Godavari (Trimbakeshwar), Krishna (Mahabaleshwar) and Kaveri (Talakaveri, Brahmagiri hills) all rise in the Western Ghats.",
+        "hi": "महानदी छत्तीसगढ़ में सिहावा के पास (दंडकारण्य क्षेत्र) से निकलती है। गोदावरी (त्र्यंबकेश्वर), कृष्णा (महाबलेश्वर) और कावेरी (तालकावेरी, ब्रह्मगिरि पहाड़ियाँ) पश्चिमी घाट से निकलती हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q018",
+      "section": "geography",
+      "topic": "india-rivers-physical",
+      "topicName": {
+        "en": "Indian Rivers & Physical Geography",
+        "hi": "भारत की नदियाँ एवं भौतिक भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Which pair of rivers flows westward through rift valleys into the Arabian Sea?",
+        "hi": "नदियों का कौन-सा युग्म भ्रंश घाटियों से होकर पश्चिम की ओर अरब सागर में गिरता है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Narmada and Tapi",
+          "Godavari and Krishna",
+          "Mahanadi and Brahmani",
+          "Kaveri and Tungabhadra"
+        ],
+        "hi": [
+          "नर्मदा और तापी",
+          "गोदावरी और कृष्णा",
+          "महानदी और ब्राह्मणी",
+          "कावेरी और तुंगभद्रा"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The Narmada (between the Vindhyas and Satpuras) and the Tapi flow west through rift valleys and form estuaries, not deltas. The other pairs flow east into the Bay of Bengal.",
+        "hi": "नर्मदा (विंध्य और सतपुड़ा के बीच) और तापी भ्रंश घाटियों से होकर पश्चिम की ओर बहती हैं और डेल्टा के बजाय ज्वारनदमुख बनाती हैं। अन्य युग्म पूर्व की ओर बंगाल की खाड़ी में गिरते हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q019",
+      "section": "geography",
+      "topic": "india-rivers-physical",
+      "topicName": {
+        "en": "Indian Rivers & Physical Geography",
+        "hi": "भारत की नदियाँ एवं भौतिक भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Bhitarkanika mangroves are located in which State?",
+        "hi": "भितरकनिका मैंग्रोव किस राज्य में स्थित हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "West Bengal",
+          "Andhra Pradesh",
+          "Gujarat",
+          "Odisha"
+        ],
+        "hi": [
+          "पश्चिम बंगाल",
+          "आंध्र प्रदेश",
+          "गुजरात",
+          "ओडिशा"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Bhitarkanika, in the Brahmani–Baitarani delta of Odisha, is India’s second largest mangrove ecosystem and a Ramsar site known for saltwater crocodiles. The Sundarbans, the largest, are in West Bengal.",
+        "hi": "ओडिशा के ब्राह्मणी–बैतरणी डेल्टा में स्थित भितरकनिका भारत का दूसरा सबसे बड़ा मैंग्रोव पारितंत्र और खारे पानी के मगरमच्छों के लिए प्रसिद्ध रामसर स्थल है। सबसे बड़ा, सुंदरबन, पश्चिम बंगाल में है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q020",
+      "section": "geography",
+      "topic": "india-rivers-physical",
+      "topicName": {
+        "en": "Indian Rivers & Physical Geography",
+        "hi": "भारत की नदियाँ एवं भौतिक भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Laterite soils in India are mainly formed by:",
+        "hi": "भारत में लैटेराइट मृदा मुख्य रूप से कैसे बनती है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Intense leaching under high temperature and heavy rainfall",
+          "Deposition of silt by rivers in flood plains",
+          "Weathering of basalt under low rainfall",
+          "Deposition of sand by wind in arid regions"
+        ],
+        "hi": [
+          "उच्च तापमान और भारी वर्षा में तीव्र निक्षालन से",
+          "बाढ़ के मैदानों में नदियों द्वारा गाद के जमाव से",
+          "कम वर्षा में बेसाल्ट के अपक्षय से",
+          "शुष्क क्षेत्रों में हवा द्वारा रेत के जमाव से"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Heavy rain and high temperatures leach away silica and bases, leaving iron and aluminium oxides, which give laterite its red colour. Alluvial soils come from river deposits, black soil from Deccan basalt, and desert soils from wind deposition.",
+        "hi": "भारी वर्षा और उच्च तापमान सिलिका व क्षारों को बहा ले जाते हैं और लोहा व एल्युमिनियम के ऑक्साइड बच जाते हैं, जिनसे लैटेराइट लाल रंग की होती है। जलोढ़ मृदा नदी जमाव से, काली मृदा दक्कन के बेसाल्ट से और मरुस्थलीय मृदा हवा के जमाव से बनती है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q021",
+      "section": "geography",
+      "topic": "world-economic-geo",
+      "topicName": {
+        "en": "World & Economic Geography",
+        "hi": "विश्व एवं आर्थिक भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Which one of the following is a cold ocean current?",
+        "hi": "निम्नलिखित में से कौन-सी एक ठंडी महासागरीय धारा है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Gulf Stream",
+          "Labrador Current",
+          "Kuroshio Current",
+          "Brazil Current"
+        ],
+        "hi": [
+          "गल्फ स्ट्रीम",
+          "लैब्राडोर धारा",
+          "क्यूरोशियो धारा",
+          "ब्राज़ील धारा"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The Labrador Current carries cold Arctic water south along Canada; where it meets the warm Gulf Stream, dense fog forms near Newfoundland’s Grand Banks. The Gulf Stream, Kuroshio and Brazil currents are warm.",
+        "hi": "लैब्राडोर धारा आर्कटिक का ठंडा जल कनाडा के साथ दक्षिण की ओर ले जाती है; गर्म गल्फ स्ट्रीम से मिलने पर न्यूफ़ाउंडलैंड के ग्रैंड बैंक्स के पास घना कोहरा बनता है। गल्फ स्ट्रीम, क्यूरोशियो और ब्राज़ील धाराएँ गर्म हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q022",
+      "section": "geography",
+      "topic": "world-economic-geo",
+      "topicName": {
+        "en": "World & Economic Geography",
+        "hi": "विश्व एवं आर्थिक भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Strait of Hormuz connects:",
+        "hi": "होर्मुज़ जलडमरूमध्य किन्हें जोड़ता है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "The Persian Gulf and the Gulf of Oman",
+          "The Red Sea and the Gulf of Aden",
+          "The Mediterranean Sea and the Atlantic Ocean",
+          "The Black Sea and the Sea of Marmara"
+        ],
+        "hi": [
+          "फ़ारस की खाड़ी और ओमान की खाड़ी",
+          "लाल सागर और अदन की खाड़ी",
+          "भूमध्य सागर और अटलांटिक महासागर",
+          "काला सागर और मरमरा सागर"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Hormuz, between Iran and Oman, links the Persian Gulf to the Gulf of Oman and is a key route for oil exports. Bab-el-Mandeb links the Red Sea and Gulf of Aden, Gibraltar links the Mediterranean and Atlantic, and the Bosporus links the Black Sea and Sea of Marmara.",
+        "hi": "ईरान और ओमान के बीच स्थित होर्मुज़ फ़ारस की खाड़ी को ओमान की खाड़ी से जोड़ता है और तेल निर्यात का प्रमुख मार्ग है। बाब-अल-मंदेब लाल सागर व अदन की खाड़ी को, जिब्राल्टर भूमध्य सागर व अटलांटिक को, और बोस्पोरस काला सागर व मरमरा सागर को जोड़ता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q023",
+      "section": "geography",
+      "topic": "climatology",
+      "topicName": {
+        "en": "Climatology",
+        "hi": "जलवायु विज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Consider the following statements about tropical cyclones:\n1. In the Northern Hemisphere they rotate clockwise.\n2. They generally need sea-surface temperatures above about 26–27 °C to form.\n3. They rarely form within about 5° of the Equator because the Coriolis force there is too weak.\nWhich of the statements given above are correct?",
+        "hi": "उष्णकटिबंधीय चक्रवातों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. उत्तरी गोलार्ध में वे दक्षिणावर्त (क्लॉकवाइज़) घूमते हैं।\n2. उनके बनने के लिए सामान्यतः समुद्री सतह का तापमान लगभग 26–27 °C से अधिक होना चाहिए।\n3. विषुवत रेखा के लगभग 5° के भीतर वे कम बनते हैं, क्योंकि वहाँ कोरिऑलिस बल बहुत कमज़ोर होता है।\nउपर्युक्त में से कौन-से कथन सही हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "hi": [
+          "केवल 1 और 2",
+          "केवल 2 और 3",
+          "केवल 1 और 3",
+          "1, 2 और 3"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Statements 2 and 3 are correct: cyclones draw energy from warm ocean water and need a Coriolis force to start spinning. Statement 1 is wrong: Northern Hemisphere cyclones rotate anticlockwise; those in the Southern Hemisphere rotate clockwise.",
+        "hi": "कथन 2 और 3 सही हैं: चक्रवात गर्म समुद्री जल से ऊर्जा लेते हैं और घूमना शुरू करने के लिए कोरिऑलिस बल आवश्यक है। कथन 1 गलत है: उत्तरी गोलार्ध में चक्रवात वामावर्त (एंटीक्लॉकवाइज़) और दक्षिणी गोलार्ध में दक्षिणावर्त घूमते हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q024",
+      "section": "geography",
+      "topic": "india-rivers-physical",
+      "topicName": {
+        "en": "Indian Rivers & Physical Geography",
+        "hi": "भारत की नदियाँ एवं भौतिक भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "“Phumdis”, floating masses of vegetation and soil, are a feature of which lake?",
+        "hi": "\"फुमदी\", यानी वनस्पति और मिट्टी के तैरते हुए समूह, किस झील की विशेषता हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Chilika Lake",
+          "Wular Lake",
+          "Loktak Lake",
+          "Dal Lake"
+        ],
+        "hi": [
+          "चिल्का झील",
+          "वुलर झील",
+          "लोकटक झील",
+          "डल झील"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Loktak Lake in Manipur is known for phumdis. Keibul Lamjao, on these floating mats, is the world’s only floating national park and the home of the sangai (brow-antlered deer).",
+        "hi": "मणिपुर की लोकटक झील फुमदी के लिए प्रसिद्ध है। इन तैरते हुए समूहों पर स्थित केइबुल लामजाओ विश्व का एकमात्र तैरता राष्ट्रीय उद्यान है और संगाई हिरण का निवास है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q025",
+      "section": "geography",
+      "topic": "world-economic-geo",
+      "topicName": {
+        "en": "World & Economic Geography",
+        "hi": "विश्व एवं आर्थिक भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Jharia coalfield is located in:",
+        "hi": "झरिया कोयला क्षेत्र कहाँ स्थित है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Odisha",
+          "Chhattisgarh",
+          "Jharkhand",
+          "West Bengal"
+        ],
+        "hi": [
+          "ओडिशा",
+          "छत्तीसगढ़",
+          "झारखंड",
+          "पश्चिम बंगाल"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Jharia, in Dhanbad district of Jharkhand in the Damodar valley, is India’s main source of coking coal and is known for long-burning underground mine fires. Raniganj is in West Bengal and Talcher in Odisha.",
+        "hi": "दामोदर घाटी में झारखंड के धनबाद ज़िले का झरिया भारत में कोकिंग कोयले का मुख्य स्रोत है और लंबे समय से जल रही भूमिगत खदान की आग के लिए जाना जाता है। रानीगंज पश्चिम बंगाल में और तालचेर ओडिशा में है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q026",
+      "section": "geography",
+      "topic": "world-economic-geo",
+      "topicName": {
+        "en": "World & Economic Geography",
+        "hi": "विश्व एवं आर्थिक भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Which one of the following is a kharif crop?",
+        "hi": "निम्नलिखित में से कौन-सी एक खरीफ़ फ़सल है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Rice",
+          "Wheat",
+          "Mustard",
+          "Gram"
+        ],
+        "hi": [
+          "धान (चावल)",
+          "गेहूँ",
+          "सरसों",
+          "चना"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Kharif crops are sown with the onset of the south-west monsoon (June–July) and harvested in autumn: rice, maize, cotton, soybean. Wheat, mustard and gram are rabi crops sown in winter.",
+        "hi": "खरीफ़ फ़सलें दक्षिण-पश्चिम मानसून के आगमन (जून–जुलाई) के साथ बोई जाती हैं और शरद ऋतु में काटी जाती हैं: धान, मक्का, कपास, सोयाबीन। गेहूँ, सरसों और चना सर्दियों में बोई जाने वाली रबी फ़सलें हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q027",
+      "section": "geography",
+      "topic": "india-rivers-physical",
+      "topicName": {
+        "en": "Indian Rivers & Physical Geography",
+        "hi": "भारत की नदियाँ एवं भौतिक भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Majuli, one of the largest river islands in the world, lies in which river?",
+        "hi": "विश्व के सबसे बड़े नदी द्वीपों में से एक, माजुली, किस नदी में स्थित है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Ganga",
+          "Brahmaputra",
+          "Godavari",
+          "Mahanadi"
+        ],
+        "hi": [
+          "गंगा",
+          "ब्रह्मपुत्र",
+          "गोदावरी",
+          "महानदी"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Majuli is in the Brahmaputra in Assam and is a centre of neo-Vaishnavite sattras. In 2016 it became India’s first island district. It is shrinking because of riverbank erosion.",
+        "hi": "माजुली असम में ब्रह्मपुत्र नदी में स्थित है और नव-वैष्णव सत्रों का केंद्र है। 2016 में यह भारत का पहला द्वीप ज़िला बना। नदी कटाव के कारण इसका आकार घट रहा है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q028",
+      "section": "geography",
+      "topic": "india-rivers-physical",
+      "topicName": {
+        "en": "Indian Rivers & Physical Geography",
+        "hi": "भारत की नदियाँ एवं भौतिक भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "India’s only confirmed active volcano is located on:",
+        "hi": "भारत का एकमात्र पुष्ट सक्रिय ज्वालामुखी कहाँ स्थित है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Narcondam Island",
+          "Havelock Island",
+          "Barren Island",
+          "Minicoy Island"
+        ],
+        "hi": [
+          "नारकोंडम द्वीप",
+          "हैवलॉक द्वीप",
+          "बैरन द्वीप",
+          "मिनिकॉय द्वीप"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Barren Island in the Andaman Sea is India’s only active volcano and has erupted several times since 1991. Narcondam Island is a dormant volcano. Havelock is in the Andamans, and Minicoy is a coral island in Lakshadweep.",
+        "hi": "अंडमान सागर का बैरन द्वीप भारत का एकमात्र सक्रिय ज्वालामुखी है, जो 1991 से कई बार फटा है। नारकोंडम द्वीप एक सुप्त ज्वालामुखी है। हैवलॉक अंडमान में है और मिनिकॉय लक्षद्वीप का प्रवाल द्वीप है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q029",
+      "section": "geography",
+      "topic": "climatology",
+      "topicName": {
+        "en": "Climatology",
+        "hi": "जलवायु विज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The troposphere is thickest over:",
+        "hi": "क्षोभमंडल (ट्रोपोस्फ़ियर) सबसे अधिक मोटा कहाँ होता है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "The Poles",
+          "The Equator",
+          "The Tropic of Cancer",
+          "60° latitudes"
+        ],
+        "hi": [
+          "ध्रुवों पर",
+          "विषुवत रेखा पर",
+          "कर्क रेखा पर",
+          "60° अक्षांशों पर"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Strong heating at the Equator lifts air convectively, so the troposphere reaches about 16–18 km there, against about 8 km over the poles.",
+        "hi": "विषुवत रेखा पर तीव्र तापन से हवा संवहन द्वारा ऊपर उठती है, इसलिए वहाँ क्षोभमंडल लगभग 16–18 किमी तक होता है, जबकि ध्रुवों पर लगभग 8 किमी।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q030",
+      "section": "geography",
+      "topic": "world-economic-geo",
+      "topicName": {
+        "en": "World & Economic Geography",
+        "hi": "विश्व एवं आर्थिक भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Which one of the following countries does NOT border the Caspian Sea?",
+        "hi": "निम्नलिखित में से कौन-सा देश कैस्पियन सागर की सीमा से नहीं लगता?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Azerbaijan",
+          "Turkmenistan",
+          "Kazakhstan",
+          "Armenia"
+        ],
+        "hi": [
+          "अज़रबैजान",
+          "तुर्कमेनिस्तान",
+          "कज़ाख़स्तान",
+          "आर्मेनिया"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The five Caspian littoral states are Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan. Armenia is landlocked and does not touch the Caspian.",
+        "hi": "कैस्पियन सागर के पाँच तटीय देश रूस, कज़ाख़स्तान, तुर्कमेनिस्तान, ईरान और अज़रबैजान हैं। आर्मेनिया स्थलरुद्ध है और कैस्पियन से नहीं लगता।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q031",
+      "section": "polity",
+      "topic": "constitution-rights",
+      "topicName": {
+        "en": "Constitution, Rights & Judiciary",
+        "hi": "संविधान, अधिकार एवं न्यायपालिका"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The “basic structure” doctrine of the Constitution was laid down by the Supreme Court in:",
+        "hi": "संविधान के \"मूल ढाँचे\" का सिद्धांत सर्वोच्च न्यायालय ने किस मामले में प्रतिपादित किया?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Kesavananda Bharati v. State of Kerala (1973)",
+          "Golaknath v. State of Punjab (1967)",
+          "Minerva Mills v. Union of India (1980)",
+          "Maneka Gandhi v. Union of India (1978)"
+        ],
+        "hi": [
+          "केशवानंद भारती बनाम केरल राज्य (1973)",
+          "गोलकनाथ बनाम पंजाब राज्य (1967)",
+          "मिनर्वा मिल्स बनाम भारत संघ (1980)",
+          "मेनका गांधी बनाम भारत संघ (1978)"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "In Kesavananda Bharati (1973), a 13-judge bench held that Parliament can amend any part of the Constitution but cannot alter its basic structure. Golaknath had held that Fundamental Rights could not be amended, Minerva Mills applied the basic structure doctrine, and Maneka Gandhi widened Article 21.",
+        "hi": "केशवानंद भारती (1973) में 13 न्यायाधीशों की पीठ ने कहा कि संसद संविधान के किसी भी भाग में संशोधन कर सकती है, पर उसके मूल ढाँचे को नहीं बदल सकती। गोलकनाथ में कहा गया था कि मौलिक अधिकारों में संशोधन नहीं हो सकता; मिनर्वा मिल्स ने मूल ढाँचे के सिद्धांत को लागू किया; मेनका गांधी ने अनुच्छेद 21 का दायरा बढ़ाया।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q032",
+      "section": "polity",
+      "topic": "parliament-executive",
+      "topicName": {
+        "en": "Parliament, Executive & Constitutional Bodies",
+        "hi": "संसद, कार्यपालिका एवं संवैधानिक निकाय"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Consider the following statements about the Rajya Sabha:\n1. It is a permanent House and is not subject to dissolution.\n2. One-third of its members retire every second year.\n3. A Money Bill can be introduced in the Rajya Sabha.\nWhich of the statements given above are correct?",
+        "hi": "राज्यसभा के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह एक स्थायी सदन है और इसका विघटन नहीं होता।\n2. इसके एक-तिहाई सदस्य हर दूसरे वर्ष सेवानिवृत्त होते हैं।\n3. धन विधेयक राज्यसभा में पुरःस्थापित किया जा सकता है।\nउपर्युक्त में से कौन-से कथन सही हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "hi": [
+          "केवल 1 और 2",
+          "केवल 2 और 3",
+          "केवल 1 और 3",
+          "1, 2 और 3"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Statements 1 and 2 are correct (Article 83). Statement 3 is wrong: under Article 109 a Money Bill can be introduced only in the Lok Sabha; the Rajya Sabha can only make recommendations within 14 days.",
+        "hi": "कथन 1 और 2 सही हैं (अनुच्छेद 83)। कथन 3 गलत है: अनुच्छेद 109 के अनुसार धन विधेयक केवल लोकसभा में पुरःस्थापित हो सकता है; राज्यसभा 14 दिनों के भीतर केवल सिफ़ारिशें कर सकती है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q033",
+      "section": "polity",
+      "topic": "constitution-rights",
+      "topicName": {
+        "en": "Constitution, Rights & Judiciary",
+        "hi": "संविधान, अधिकार एवं न्यायपालिका"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Provisions on disqualification on grounds of defection are contained in which Schedule of the Constitution?",
+        "hi": "दल-बदल के आधार पर निरर्हता के प्रावधान संविधान की किस अनुसूची में हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Ninth Schedule",
+          "Tenth Schedule",
+          "Eighth Schedule",
+          "Twelfth Schedule"
+        ],
+        "hi": [
+          "नौवीं अनुसूची",
+          "दसवीं अनुसूची",
+          "आठवीं अनुसूची",
+          "बारहवीं अनुसूची"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The Tenth Schedule (anti-defection law) was added by the 52nd Amendment Act, 1985. The Ninth Schedule protects certain laws from judicial review, the Eighth lists languages, and the Twelfth lists municipal functions.",
+        "hi": "दसवीं अनुसूची (दल-बदल विरोधी कानून) 52वें संशोधन अधिनियम, 1985 द्वारा जोड़ी गई। नौवीं अनुसूची कुछ कानूनों को न्यायिक समीक्षा से संरक्षण देती है, आठवीं में भाषाएँ हैं और बारहवीं में नगरपालिकाओं के कार्य।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q034",
+      "section": "polity",
+      "topic": "constitution-rights",
+      "topicName": {
+        "en": "Constitution, Rights & Judiciary",
+        "hi": "संविधान, अधिकार एवं न्यायपालिका"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Dr. B. R. Ambedkar described which Article as the “heart and soul” of the Constitution?",
+        "hi": "डॉ. बी. आर. आंबेडकर ने किस अनुच्छेद को संविधान का \"हृदय और आत्मा\" कहा था?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Article 21",
+          "Article 14",
+          "Article 19",
+          "Article 32"
+        ],
+        "hi": [
+          "अनुच्छेद 21",
+          "अनुच्छेद 14",
+          "अनुच्छेद 19",
+          "अनुच्छेद 32"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Article 32 gives the right to move the Supreme Court directly to enforce Fundamental Rights through writs. Without it the other rights would have no remedy, which is why Ambedkar called it the heart and soul of the Constitution.",
+        "hi": "अनुच्छेद 32 मौलिक अधिकारों को लागू कराने के लिए रिट के माध्यम से सीधे सर्वोच्च न्यायालय जाने का अधिकार देता है। इसके बिना अन्य अधिकारों का कोई उपचार नहीं होता, इसलिए आंबेडकर ने इसे संविधान का हृदय और आत्मा कहा।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q035",
+      "section": "polity",
+      "topic": "constitution-rights",
+      "topicName": {
+        "en": "Constitution, Rights & Judiciary",
+        "hi": "संविधान, अधिकार एवं न्यायपालिका"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The writ of quo warranto is issued to:",
+        "hi": "अधिकार-पृच्छा (क्वो वारंटो) रिट किसलिए जारी की जाती है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Produce a detained person before the court",
+          "Inquire into the legality of a person’s claim to a public office",
+          "Direct a public official to perform a legal duty",
+          "Stop a lower court from exceeding its jurisdiction"
+        ],
+        "hi": [
+          "हिरासत में रखे व्यक्ति को अदालत के समक्ष पेश करने के लिए",
+          "किसी व्यक्ति के लोक पद पर दावे की वैधता की जाँच के लिए",
+          "किसी लोक अधिकारी को कानूनी कर्तव्य निभाने का निर्देश देने के लिए",
+          "किसी अधीनस्थ न्यायालय को अधिकार क्षेत्र से बाहर जाने से रोकने के लिए"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Quo warranto (“by what authority”) asks a person to show by what right they hold a public office. Producing a detainee is habeas corpus, directing a duty is mandamus, and stopping a lower court is prohibition.",
+        "hi": "क्वो वारंटो (\"किस अधिकार से\") में व्यक्ति से पूछा जाता है कि वह किस अधिकार से लोक पद पर है। बंदी को पेश करना बंदी प्रत्यक्षीकरण, कर्तव्य निभाने का निर्देश परमादेश और अधीनस्थ न्यायालय को रोकना प्रतिषेध रिट है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q036",
+      "section": "polity",
+      "topic": "parliament-executive",
+      "topicName": {
+        "en": "Parliament, Executive & Constitutional Bodies",
+        "hi": "संसद, कार्यपालिका एवं संवैधानिक निकाय"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Consider the following statements about the Attorney General of India:\n1. The Attorney General is appointed by the President.\n2. The Attorney General has the right to vote in Parliament.\n3. A person appointed as Attorney General must be qualified to be appointed a judge of the Supreme Court.\nWhich of the statements given above are correct?",
+        "hi": "भारत के महान्यायवादी के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. महान्यायवादी की नियुक्ति राष्ट्रपति करते हैं।\n2. महान्यायवादी को संसद में मतदान का अधिकार है।\n3. महान्यायवादी नियुक्त व्यक्ति में सर्वोच्च न्यायालय का न्यायाधीश बनने की योग्यता होनी चाहिए।\nउपर्युक्त में से कौन-से कथन सही हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "1 and 2 only",
+          "1 and 3 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ],
+        "hi": [
+          "केवल 1 और 2",
+          "केवल 1 और 3",
+          "केवल 2 और 3",
+          "1, 2 और 3"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Under Article 76 the President appoints the Attorney General, who must be qualified to be a Supreme Court judge. Under Article 88 the Attorney General may speak and take part in the proceedings of either House but has no right to vote.",
+        "hi": "अनुच्छेद 76 के तहत राष्ट्रपति महान्यायवादी की नियुक्ति करते हैं, जिसमें सर्वोच्च न्यायालय का न्यायाधीश बनने की योग्यता होनी चाहिए। अनुच्छेद 88 के तहत वह किसी भी सदन की कार्यवाही में बोल व भाग ले सकता है, पर उसे मतदान का अधिकार नहीं है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q037",
+      "section": "polity",
+      "topic": "federalism-local",
+      "topicName": {
+        "en": "Federalism & Local Government",
+        "hi": "संघवाद एवं स्थानीय शासन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The President may establish an Inter-State Council under which Article?",
+        "hi": "राष्ट्रपति किस अनुच्छेद के तहत अंतर-राज्य परिषद स्थापित कर सकते हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Article 262",
+          "Article 263",
+          "Article 280",
+          "Article 312"
+        ],
+        "hi": [
+          "अनुच्छेद 262",
+          "अनुच्छेद 263",
+          "अनुच्छेद 280",
+          "अनुच्छेद 312"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Article 263 allows the President to set up an Inter-State Council to inquire into and advise on disputes and common interests of States; one was set up in 1990 on the Sarkaria Commission’s advice. Article 262 covers inter-State river water disputes, Article 280 the Finance Commission, and Article 312 the All India Services.",
+        "hi": "अनुच्छेद 263 राष्ट्रपति को राज्यों के विवादों और साझा हितों पर जाँच व सलाह के लिए अंतर-राज्य परिषद बनाने का अधिकार देता है; सरकारिया आयोग की सलाह पर 1990 में इसे स्थापित किया गया। अनुच्छेद 262 अंतर-राज्यीय नदी जल विवाद, 280 वित्त आयोग और 312 अखिल भारतीय सेवाओं से संबंधित है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q038",
+      "section": "polity",
+      "topic": "federalism-local",
+      "topicName": {
+        "en": "Federalism & Local Government",
+        "hi": "संघवाद एवं स्थानीय शासन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Goods and Services Tax Council is provided for in which Article of the Constitution?",
+        "hi": "वस्तु एवं सेवा कर परिषद का प्रावधान संविधान के किस अनुच्छेद में है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Article 279A",
+          "Article 246A",
+          "Article 269A",
+          "Article 268A"
+        ],
+        "hi": [
+          "अनुच्छेद 279A",
+          "अनुच्छेद 246A",
+          "अनुच्छेद 269A",
+          "अनुच्छेद 268A"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Article 279A (inserted by the 101st Amendment, 2016) creates the GST Council, chaired by the Union Finance Minister with State Finance Ministers as members. Article 246A gives Parliament and State legislatures concurrent power to make GST laws, and Article 269A covers GST on inter-State supply.",
+        "hi": "अनुच्छेद 279A (101वें संशोधन, 2016 द्वारा जोड़ा गया) GST परिषद बनाता है, जिसके अध्यक्ष केंद्रीय वित्त मंत्री और सदस्य राज्यों के वित्त मंत्री होते हैं। अनुच्छेद 246A संसद व राज्य विधानमंडलों को GST कानून बनाने की समवर्ती शक्ति देता है, और 269A अंतर-राज्यीय आपूर्ति पर GST से संबंधित है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q039",
+      "section": "polity",
+      "topic": "federalism-local",
+      "topicName": {
+        "en": "Federalism & Local Government",
+        "hi": "संघवाद एवं स्थानीय शासन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Sixth Schedule of the Constitution applies to tribal areas in which group of States?",
+        "hi": "संविधान की छठी अनुसूची किन राज्यों के जनजातीय क्षेत्रों पर लागू होती है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Assam, Nagaland, Manipur and Arunachal Pradesh",
+          "Assam, Meghalaya, Tripura and Mizoram",
+          "Meghalaya, Sikkim, Tripura and Manipur",
+          "Mizoram, Nagaland, Sikkim and Assam"
+        ],
+        "hi": [
+          "असम, नागालैंड, मणिपुर और अरुणाचल प्रदेश",
+          "असम, मेघालय, त्रिपुरा और मिज़ोरम",
+          "मेघालय, सिक्किम, त्रिपुरा और मणिपुर",
+          "मिज़ोरम, नागालैंड, सिक्किम और असम"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The Sixth Schedule provides Autonomous District Councils for tribal areas of Assam, Meghalaya, Tripura and Mizoram (Article 244(2)). Scheduled Areas in other States come under the Fifth Schedule.",
+        "hi": "छठी अनुसूची असम, मेघालय, त्रिपुरा और मिज़ोरम के जनजातीय क्षेत्रों के लिए स्वायत्त ज़िला परिषदों का प्रावधान करती है (अनुच्छेद 244(2))। अन्य राज्यों के अनुसूचित क्षेत्र पाँचवीं अनुसूची के अंतर्गत आते हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q040",
+      "section": "polity",
+      "topic": "parliament-executive",
+      "topicName": {
+        "en": "Parliament, Executive & Constitutional Bodies",
+        "hi": "संसद, कार्यपालिका एवं संवैधानिक निकाय"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Consider the following:\n1. Elected members of the Rajya Sabha\n2. Nominated members of the Rajya Sabha\n3. Elected members of State Legislative Councils\nHow many of the above are part of the electoral college that elects the President of India?",
+        "hi": "निम्नलिखित पर विचार कीजिए:\n1. राज्यसभा के निर्वाचित सदस्य\n2. राज्यसभा के मनोनीत सदस्य\n3. राज्य विधान परिषदों के निर्वाचित सदस्य\nउपर्युक्त में से कितने भारत के राष्ट्रपति का चुनाव करने वाले निर्वाचक मंडल का भाग हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Only one",
+          "Only two",
+          "All three",
+          "None"
+        ],
+        "hi": [
+          "केवल एक",
+          "केवल दो",
+          "सभी तीन",
+          "कोई भी नहीं"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Only the elected members of both Houses of Parliament and of the Legislative Assemblies of the States (including Delhi and Puducherry) form the electoral college (Article 54). Nominated members of either House and members of Legislative Councils do not vote, though nominated members do vote in the Vice-President’s election.",
+        "hi": "निर्वाचक मंडल में केवल संसद के दोनों सदनों और राज्यों (दिल्ली व पुदुच्चेरी सहित) की विधानसभाओं के निर्वाचित सदस्य होते हैं (अनुच्छेद 54)। किसी भी सदन के मनोनीत सदस्य और विधान परिषदों के सदस्य मतदान नहीं करते, हालाँकि उपराष्ट्रपति के चुनाव में मनोनीत सदस्य मतदान करते हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q041",
+      "section": "polity",
+      "topic": "parliament-executive",
+      "topicName": {
+        "en": "Parliament, Executive & Constitutional Bodies",
+        "hi": "संसद, कार्यपालिका एवं संवैधानिक निकाय"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "An ordinance issued by the President ceases to operate if it is not approved by Parliament within:",
+        "hi": "राष्ट्रपति द्वारा जारी अध्यादेश यदि संसद द्वारा कितने समय में अनुमोदित न हो, तो वह प्रभावहीन हो जाता है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Six weeks from the reassembly of Parliament",
+          "Six months from its promulgation",
+          "Three months from its promulgation",
+          "14 days from the reassembly of Parliament"
+        ],
+        "hi": [
+          "संसद के पुनः समवेत होने से छह सप्ताह",
+          "जारी होने की तिथि से छह महीने",
+          "जारी होने की तिथि से तीन महीने",
+          "संसद के पुनः समवेत होने से 14 दिन"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Under Article 123(2), an ordinance lapses six weeks after Parliament reassembles unless both Houses approve it earlier. Since the gap between sessions cannot exceed six months, an ordinance can last at most about six months and six weeks.",
+        "hi": "अनुच्छेद 123(2) के अनुसार संसद के पुनः समवेत होने के छह सप्ताह बाद अध्यादेश समाप्त हो जाता है, जब तक कि दोनों सदन उसे पहले अनुमोदित न कर दें। सत्रों के बीच का अंतर छह महीने से अधिक नहीं हो सकता, इसलिए अध्यादेश अधिकतम लगभग छह महीने और छह सप्ताह चल सकता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q042",
+      "section": "polity",
+      "topic": "parliament-executive",
+      "topicName": {
+        "en": "Parliament, Executive & Constitutional Bodies",
+        "hi": "संसद, कार्यपालिका एवं संवैधानिक निकाय"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Under the Chief Election Commissioner and Other Election Commissioners Act, 2023, the selection committee that recommends names for appointment consists of:",
+        "hi": "मुख्य निर्वाचन आयुक्त और अन्य निर्वाचन आयुक्त अधिनियम, 2023 के तहत नियुक्ति हेतु नामों की सिफ़ारिश करने वाली चयन समिति में कौन होते हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "The Prime Minister, the Leader of the Opposition in the Lok Sabha and the Chief Justice of India",
+          "The President, the Prime Minister and the Speaker of the Lok Sabha",
+          "The Prime Minister, the Chief Justice of India and the Speaker of the Lok Sabha",
+          "The Prime Minister, the Leader of the Opposition in the Lok Sabha and a Union Cabinet Minister nominated by the Prime Minister"
+        ],
+        "hi": [
+          "प्रधानमंत्री, लोकसभा में विपक्ष के नेता और भारत के मुख्य न्यायाधीश",
+          "राष्ट्रपति, प्रधानमंत्री और लोकसभा अध्यक्ष",
+          "प्रधानमंत्री, भारत के मुख्य न्यायाधीश और लोकसभा अध्यक्ष",
+          "प्रधानमंत्री, लोकसभा में विपक्ष के नेता और प्रधानमंत्री द्वारा नामित एक केंद्रीय कैबिनेट मंत्री"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The 2023 Act set up a committee of the Prime Minister, the Leader of the Opposition (or leader of the largest opposition party) in the Lok Sabha and a Cabinet Minister nominated by the PM. The Supreme Court’s Anoop Baranwal judgment (March 2023) had included the Chief Justice of India until Parliament made a law.",
+        "hi": "2023 के अधिनियम ने प्रधानमंत्री, लोकसभा में विपक्ष के नेता (या सबसे बड़े विपक्षी दल के नेता) और प्रधानमंत्री द्वारा नामित एक कैबिनेट मंत्री की समिति बनाई। सर्वोच्च न्यायालय के अनूप बरनवाल निर्णय (मार्च 2023) ने संसद के कानून बनाने तक इसमें भारत के मुख्य न्यायाधीश को शामिल किया था।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q043",
+      "section": "polity",
+      "topic": "federalism-local",
+      "topicName": {
+        "en": "Federalism & Local Government",
+        "hi": "संघवाद एवं स्थानीय शासन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Which Article of the Constitution deals with the powers and functions of the Gram Sabha?",
+        "hi": "संविधान का कौन-सा अनुच्छेद ग्राम सभा की शक्तियों और कार्यों से संबंधित है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Article 243G",
+          "Article 243A",
+          "Article 243K",
+          "Article 40"
+        ],
+        "hi": [
+          "अनुच्छेद 243G",
+          "अनुच्छेद 243A",
+          "अनुच्छेद 243K",
+          "अनुच्छेद 40"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Article 243A says a Gram Sabha may exercise powers and perform functions at the village level as the State Legislature provides by law. Article 243G covers the powers of Panchayats, 243K the State Election Commission, and Article 40 is the Directive Principle on village panchayats.",
+        "hi": "अनुच्छेद 243A कहता है कि ग्राम सभा गाँव स्तर पर वे शक्तियाँ और कार्य करेगी जो राज्य विधानमंडल कानून द्वारा तय करे। अनुच्छेद 243G पंचायतों की शक्तियों, 243K राज्य निर्वाचन आयोग, और अनुच्छेद 40 ग्राम पंचायतों संबंधी नीति-निदेशक तत्व से संबंधित है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q044",
+      "section": "polity",
+      "topic": "constitution-rights",
+      "topicName": {
+        "en": "Constitution, Rights & Judiciary",
+        "hi": "संविधान, अधिकार एवं न्यायपालिका"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Which one of the following Fundamental Rights is available to foreigners as well as to citizens?",
+        "hi": "निम्नलिखित में से कौन-सा मौलिक अधिकार नागरिकों के साथ-साथ विदेशियों को भी उपलब्ध है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Protection from discrimination on grounds of religion, race, caste, sex or place of birth (Article 15)",
+          "Equality of opportunity in public employment (Article 16)",
+          "Equality before law (Article 14)",
+          "Freedom of speech and expression (Article 19)"
+        ],
+        "hi": [
+          "धर्म, मूलवंश, जाति, लिंग या जन्मस्थान के आधार पर भेदभाव से संरक्षण (अनुच्छेद 15)",
+          "लोक नियोजन में अवसर की समानता (अनुच्छेद 16)",
+          "विधि के समक्ष समता (अनुच्छेद 14)",
+          "वाक् एवं अभिव्यक्ति की स्वतंत्रता (अनुच्छेद 19)"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Article 14 applies to “any person”, so foreigners are covered too, as with Articles 20, 21, 21A, 22 and 25–28. Articles 15, 16, 19, 29 and 30 are available only to citizens.",
+        "hi": "अनुच्छेद 14 \"किसी व्यक्ति\" पर लागू होता है, इसलिए विदेशी भी इसके दायरे में आते हैं; यही बात अनुच्छेद 20, 21, 21A, 22 और 25–28 पर भी लागू है। अनुच्छेद 15, 16, 19, 29 और 30 केवल नागरिकों को उपलब्ध हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q045",
+      "section": "polity",
+      "topic": "parliament-executive",
+      "topicName": {
+        "en": "Parliament, Executive & Constitutional Bodies",
+        "hi": "संसद, कार्यपालिका एवं संवैधानिक निकाय"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Within how many days must the Rajya Sabha return a Money Bill to the Lok Sabha?",
+        "hi": "राज्यसभा को धन विधेयक कितने दिनों के भीतर लोकसभा को लौटाना होता है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "30 days",
+          "14 days",
+          "6 weeks",
+          "6 months"
+        ],
+        "hi": [
+          "30 दिन",
+          "14 दिन",
+          "6 सप्ताह",
+          "6 महीने"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Under Article 109, the Rajya Sabha must return a Money Bill with or without recommendations within 14 days; otherwise it is deemed passed by both Houses. The Lok Sabha may accept or reject the recommendations.",
+        "hi": "अनुच्छेद 109 के अनुसार राज्यसभा को धन विधेयक सिफ़ारिशों सहित या उनके बिना 14 दिनों में लौटाना होता है; अन्यथा उसे दोनों सदनों द्वारा पारित माना जाता है। लोकसभा सिफ़ारिशें मान भी सकती है और अस्वीकार भी कर सकती है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q046",
+      "section": "economy",
+      "topic": "macro-fiscal",
+      "topicName": {
+        "en": "National Income, Fiscal Policy & Development",
+        "hi": "राष्ट्रीय आय, राजकोषीय नीति एवं विकास"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Gross National Product (GNP) is equal to:",
+        "hi": "सकल राष्ट्रीय उत्पाद (GNP) किसके बराबर होता है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "GDP plus net factor income from abroad",
+          "GDP minus depreciation",
+          "GDP plus indirect taxes",
+          "GDP minus subsidies"
+        ],
+        "hi": [
+          "GDP + विदेश से प्राप्त शुद्ध कारक आय",
+          "GDP − मूल्यह्रास",
+          "GDP + अप्रत्यक्ष कर",
+          "GDP − सब्सिडी"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "GNP adds to GDP the income residents earn abroad and subtracts what foreigners earn in the country (net factor income from abroad). GDP minus depreciation gives NDP; the adjustment for indirect taxes and subsidies converts market-price values to factor-cost values.",
+        "hi": "GNP में GDP के साथ निवासियों द्वारा विदेश में अर्जित आय जोड़ी जाती है और विदेशियों द्वारा देश में अर्जित आय घटाई जाती है (विदेश से शुद्ध कारक आय)। GDP − मूल्यह्रास = NDP; अप्रत्यक्ष कर और सब्सिडी का समायोजन बाज़ार मूल्य को साधन लागत में बदलता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q047",
+      "section": "economy",
+      "topic": "money-banking",
+      "topicName": {
+        "en": "Money, Banking & Inflation",
+        "hi": "मुद्रा, बैंकिंग एवं मुद्रास्फीति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Statutory Liquidity Ratio (SLR) refers to the share of a bank’s net demand and time liabilities that must be:",
+        "hi": "वैधानिक तरलता अनुपात (SLR) बैंक की शुद्ध मांग और सावधि देयताओं का वह हिस्सा है जिसे:"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Kept as cash balance with the Reserve Bank of India",
+          "Held in liquid assets such as cash, gold and approved government securities",
+          "Lent to priority sectors such as agriculture",
+          "Paid as deposit insurance premium to DICGC"
+        ],
+        "hi": [
+          "भारतीय रिज़र्व बैंक के पास नकद शेष के रूप में रखना होता है",
+          "नकदी, सोना और अनुमोदित सरकारी प्रतिभूतियों जैसी तरल परिसंपत्तियों में रखना होता है",
+          "कृषि जैसे प्राथमिकता क्षेत्रों को उधार देना होता है",
+          "DICGC को जमा बीमा प्रीमियम के रूप में देना होता है"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "SLR is kept by banks themselves in liquid assets, mostly government securities. The cash balance kept with the RBI is the Cash Reserve Ratio (CRR). Priority sector lending targets are separate norms.",
+        "hi": "SLR बैंक स्वयं तरल परिसंपत्तियों, अधिकतर सरकारी प्रतिभूतियों, में रखते हैं। RBI के पास रखा नकद शेष नकद आरक्षित अनुपात (CRR) है। प्राथमिकता क्षेत्र ऋण लक्ष्य अलग मानदंड हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q048",
+      "section": "economy",
+      "topic": "money-banking",
+      "topicName": {
+        "en": "Money, Banking & Inflation",
+        "hi": "मुद्रा, बैंकिंग एवं मुद्रास्फीति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "When the RBI buys government securities through open market operations, it:",
+        "hi": "जब RBI खुले बाज़ार परिचालन द्वारा सरकारी प्रतिभूतियाँ ख़रीदता है, तो वह:"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Absorbs liquidity from the banking system",
+          "Raises the repo rate automatically",
+          "Has no effect on money supply",
+          "Injects liquidity into the banking system"
+        ],
+        "hi": [
+          "बैंकिंग प्रणाली से तरलता सोखता है",
+          "रेपो दर अपने-आप बढ़ा देता है",
+          "मुद्रा आपूर्ति पर कोई प्रभाव नहीं डालता",
+          "बैंकिंग प्रणाली में तरलता डालता है"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "When the RBI buys securities it pays banks money, so reserves and liquidity rise; selling securities does the opposite. The repo rate is set separately by the Monetary Policy Committee.",
+        "hi": "RBI प्रतिभूतियाँ ख़रीदने पर बैंकों को धन देता है, जिससे आरक्षित निधि और तरलता बढ़ती है; प्रतिभूतियाँ बेचने पर उल्टा होता है। रेपो दर मौद्रिक नीति समिति अलग से तय करती है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q049",
+      "section": "economy",
+      "topic": "money-banking",
+      "topicName": {
+        "en": "Money, Banking & Inflation",
+        "hi": "मुद्रा, बैंकिंग एवं मुद्रास्फीति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Consider the following statements about the Monetary Policy Committee (MPC) of India:\n1. It has six members.\n2. The RBI Governor chairs it and has a casting vote in case of a tie.\n3. Three of its members are appointed by the Central Government.\nHow many of the statements given above are correct?",
+        "hi": "भारत की मौद्रिक नीति समिति (MPC) के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसमें छह सदस्य होते हैं।\n2. RBI गवर्नर इसकी अध्यक्षता करते हैं और मत बराबर होने पर उनके पास निर्णायक मत होता है।\n3. इसके तीन सदस्यों की नियुक्ति केंद्र सरकार करती है।\nउपर्युक्त में से कितने कथन सही हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Only one",
+          "Only two",
+          "All three",
+          "None"
+        ],
+        "hi": [
+          "केवल एक",
+          "केवल दो",
+          "सभी तीन",
+          "कोई भी नहीं"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "All three are correct. Under the amended RBI Act, the MPC has three RBI members (the Governor as chair, a Deputy Governor and one officer) and three external members appointed by the Central Government. Decisions are by majority, and the Governor has a casting vote.",
+        "hi": "तीनों कथन सही हैं। संशोधित RBI अधिनियम के तहत MPC में RBI के तीन सदस्य (अध्यक्ष के रूप में गवर्नर, एक डिप्टी गवर्नर और एक अधिकारी) और केंद्र सरकार द्वारा नियुक्त तीन बाहरी सदस्य होते हैं। निर्णय बहुमत से होते हैं और गवर्नर के पास निर्णायक मत होता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q050",
+      "section": "economy",
+      "topic": "macro-fiscal",
+      "topicName": {
+        "en": "National Income, Fiscal Policy & Development",
+        "hi": "राष्ट्रीय आय, राजकोषीय नीति एवं विकास"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Fiscal Responsibility and Budget Management (FRBM) Act was enacted in:",
+        "hi": "राजकोषीय उत्तरदायित्व और बजट प्रबंधन (FRBM) अधिनियम किस वर्ष बना?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "1991",
+          "2008",
+          "2017",
+          "2003"
+        ],
+        "hi": [
+          "1991",
+          "2008",
+          "2017",
+          "2003"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The FRBM Act, 2003 set targets to reduce the fiscal and revenue deficits and to make fiscal policy transparent. 1991 marks economic liberalisation and 2017 the launch of GST.",
+        "hi": "FRBM अधिनियम, 2003 ने राजकोषीय और राजस्व घाटा घटाने के लक्ष्य तय किए और राजकोषीय नीति को पारदर्शी बनाने का प्रावधान किया। 1991 आर्थिक उदारीकरण और 2017 GST लागू होने का वर्ष है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q051",
+      "section": "economy",
+      "topic": "money-banking",
+      "topicName": {
+        "en": "Money, Banking & Inflation",
+        "hi": "मुद्रा, बैंकिंग एवं मुद्रास्फीति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Under RBI norms, the overall priority sector lending target for domestic scheduled commercial banks is:",
+        "hi": "RBI के मानदंडों के अनुसार घरेलू अनुसूचित वाणिज्यिक बैंकों के लिए कुल प्राथमिकता क्षेत्र ऋण लक्ष्य क्या है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "18% of total deposits",
+          "75% of Adjusted Net Bank Credit",
+          "25% of net profit",
+          "40% of Adjusted Net Bank Credit or credit equivalent of off-balance-sheet exposure, whichever is higher"
+        ],
+        "hi": [
+          "कुल जमा का 18%",
+          "समायोजित शुद्ध बैंक ऋण का 75%",
+          "शुद्ध लाभ का 25%",
+          "समायोजित शुद्ध बैंक ऋण या तुलन-पत्र से इतर एक्सपोज़र के ऋण समतुल्य का 40%, जो भी अधिक हो"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Domestic scheduled commercial banks must lend 40% of ANBC (or CEOBE, whichever is higher) to priority sectors. Within it, 18% is the sub-target for agriculture. Regional Rural Banks have a higher target of 75%.",
+        "hi": "घरेलू अनुसूचित वाणिज्यिक बैंकों को ANBC (या CEOBE, जो अधिक हो) का 40% प्राथमिकता क्षेत्रों को देना होता है। इसके भीतर कृषि का उप-लक्ष्य 18% है। क्षेत्रीय ग्रामीण बैंकों का लक्ष्य अधिक, 75%, है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q052",
+      "section": "economy",
+      "topic": "macro-fiscal",
+      "topicName": {
+        "en": "National Income, Fiscal Policy & Development",
+        "hi": "राष्ट्रीय आय, राजकोषीय नीति एवं विकास"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "“Disguised unemployment” refers to a situation where:",
+        "hi": "\"प्रच्छन्न बेरोज़गारी\" उस स्थिति को कहते हैं जहाँ:"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Workers lose jobs during an economic slowdown",
+          "More people are engaged in work than needed, so the marginal productivity of the extra workers is close to zero",
+          "Workers’ skills do not match available jobs",
+          "Workers are unemployed during the off-season"
+        ],
+        "hi": [
+          "आर्थिक मंदी में श्रमिकों की नौकरी चली जाए",
+          "आवश्यकता से अधिक लोग काम में लगे हों, जिससे अतिरिक्त श्रमिकों की सीमांत उत्पादकता लगभग शून्य हो",
+          "श्रमिकों के कौशल उपलब्ध नौकरियों से मेल न खाएँ",
+          "श्रमिक बेमौसम के समय बेरोज़गार रहें"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Disguised unemployment is common in Indian agriculture, where removing some family workers would not reduce output. Job loss in a slowdown is cyclical, a skill mismatch is structural, and off-season idleness is seasonal unemployment.",
+        "hi": "प्रच्छन्न बेरोज़गारी भारतीय कृषि में आम है, जहाँ परिवार के कुछ सदस्यों को हटाने से भी उत्पादन नहीं घटता। मंदी में नौकरी जाना चक्रीय, कौशल का बेमेल संरचनात्मक और बेमौसम बेकारी मौसमी बेरोज़गारी है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q053",
+      "section": "economy",
+      "topic": "macro-fiscal",
+      "topicName": {
+        "en": "National Income, Fiscal Policy & Development",
+        "hi": "राष्ट्रीय आय, राजकोषीय नीति एवं विकास"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Gini coefficient is a measure of:",
+        "hi": "गिनी गुणांक किसका माप है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Inequality in the distribution of income or wealth",
+          "The rate of inflation",
+          "The growth rate of GDP",
+          "The level of unemployment"
+        ],
+        "hi": [
+          "आय या संपत्ति के वितरण में असमानता",
+          "मुद्रास्फीति की दर",
+          "GDP की वृद्धि दर",
+          "बेरोज़गारी का स्तर"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The Gini coefficient ranges from 0 (perfect equality) to 1 (perfect inequality) and is derived from the Lorenz curve.",
+        "hi": "गिनी गुणांक 0 (पूर्ण समानता) से 1 (पूर्ण असमानता) तक होता है और लॉरेंज़ वक्र से निकाला जाता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q054",
+      "section": "economy",
+      "topic": "external-agri",
+      "topicName": {
+        "en": "External Sector & Agriculture",
+        "hi": "बाह्य क्षेत्र एवं कृषि"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Which one of the following is recorded in the capital account of India’s balance of payments?",
+        "hi": "निम्नलिखित में से कौन भारत के भुगतान संतुलन के पूँजी खाते में दर्ज होता है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Remittances from Indians working abroad",
+          "Export of software services",
+          "Interest paid on foreign loans",
+          "External commercial borrowings"
+        ],
+        "hi": [
+          "विदेश में कार्यरत भारतीयों द्वारा भेजी गई धनराशि",
+          "सॉफ़्टवेयर सेवाओं का निर्यात",
+          "विदेशी ऋणों पर चुकाया गया ब्याज",
+          "बाह्य वाणिज्यिक उधार"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "External commercial borrowings create a liability and so go into the capital account, along with FDI and portfolio flows. Remittances (secondary income), software exports (services) and interest payments (primary income) are all part of the current account.",
+        "hi": "बाह्य वाणिज्यिक उधार देयता बनाते हैं, इसलिए FDI और पोर्टफ़ोलियो प्रवाह के साथ पूँजी खाते में जाते हैं। प्रेषित धन (द्वितीयक आय), सॉफ़्टवेयर निर्यात (सेवाएँ) और ब्याज भुगतान (प्राथमिक आय) चालू खाते के भाग हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q055",
+      "section": "economy",
+      "topic": "money-banking",
+      "topicName": {
+        "en": "Money, Banking & Inflation",
+        "hi": "मुद्रा, बैंकिंग एवं मुद्रास्फीति"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Consider the following statements:\n1. The Wholesale Price Index (WPI) is released by the Office of the Economic Adviser, DPIIT.\n2. The Consumer Price Index (Combined) is released by the National Statistics Office.\n3. The RBI’s inflation target is set in terms of CPI (Combined).\nHow many of the statements given above are correct?",
+        "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. थोक मूल्य सूचकांक (WPI) आर्थिक सलाहकार कार्यालय, DPIIT द्वारा जारी किया जाता है।\n2. उपभोक्ता मूल्य सूचकांक (संयुक्त) राष्ट्रीय सांख्यिकी कार्यालय द्वारा जारी किया जाता है।\n3. RBI का मुद्रास्फीति लक्ष्य CPI (संयुक्त) के रूप में तय है।\nउपर्युक्त में से कितने कथन सही हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Only one",
+          "Only two",
+          "All three",
+          "None"
+        ],
+        "hi": [
+          "केवल एक",
+          "केवल दो",
+          "सभी तीन",
+          "कोई भी नहीं"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "All three are correct. WPI is compiled by the Office of the Economic Adviser in the Department for Promotion of Industry and Internal Trade; CPI (Rural, Urban, Combined) is released by the NSO under MoSPI; and the inflation target of 4% ±2% is in terms of CPI (Combined).",
+        "hi": "तीनों कथन सही हैं। WPI उद्योग संवर्धन और आंतरिक व्यापार विभाग का आर्थिक सलाहकार कार्यालय तैयार करता है; CPI (ग्रामीण, शहरी, संयुक्त) सांख्यिकी मंत्रालय का NSO जारी करता है; और 4% ±2% का मुद्रास्फीति लक्ष्य CPI (संयुक्त) के रूप में है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q056",
+      "section": "economy",
+      "topic": "external-agri",
+      "topicName": {
+        "en": "External Sector & Agriculture",
+        "hi": "बाह्य क्षेत्र एवं कृषि"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Minimum Support Prices (MSP) for crops are recommended by:",
+        "hi": "फ़सलों के न्यूनतम समर्थन मूल्य (MSP) की सिफ़ारिश कौन करता है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "NABARD",
+          "The Food Corporation of India",
+          "The Commission for Agricultural Costs and Prices (CACP)",
+          "NITI Aayog"
+        ],
+        "hi": [
+          "नाबार्ड",
+          "भारतीय खाद्य निगम",
+          "कृषि लागत और मूल्य आयोग (CACP)",
+          "नीति आयोग"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The CACP, an attached office of the Ministry of Agriculture, recommends MSPs; the Cabinet Committee on Economic Affairs takes the final decision. The Food Corporation of India procures and stores grain at these prices.",
+        "hi": "कृषि मंत्रालय का संलग्न कार्यालय CACP MSP की सिफ़ारिश करता है; अंतिम निर्णय आर्थिक मामलों की मंत्रिमंडलीय समिति लेती है। भारतीय खाद्य निगम इन कीमतों पर अनाज की ख़रीद और भंडारण करता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q057",
+      "section": "economy",
+      "topic": "macro-fiscal",
+      "topicName": {
+        "en": "National Income, Fiscal Policy & Development",
+        "hi": "राष्ट्रीय आय, राजकोषीय नीति एवं विकास"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Laffer curve shows the relationship between:",
+        "hi": "लैफ़र वक्र किनके बीच संबंध दर्शाता है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Inflation and unemployment",
+          "Income and consumption",
+          "Interest rates and investment",
+          "Tax rates and tax revenue"
+        ],
+        "hi": [
+          "मुद्रास्फीति और बेरोज़गारी",
+          "आय और उपभोग",
+          "ब्याज दरों और निवेश",
+          "कर दरों और कर राजस्व"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The Laffer curve suggests that beyond a point, higher tax rates reduce total tax revenue by discouraging activity and encouraging evasion. The inflation–unemployment trade-off is the Phillips curve.",
+        "hi": "लैफ़र वक्र बताता है कि एक सीमा के बाद ऊँची कर दरें गतिविधि को हतोत्साहित और कर चोरी को प्रोत्साहित करके कुल कर राजस्व घटा देती हैं। मुद्रास्फीति–बेरोज़गारी का संबंध फ़िलिप्स वक्र दर्शाता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q058",
+      "section": "economy",
+      "topic": "money-banking",
+      "topicName": {
+        "en": "Money, Banking & Inflation",
+        "hi": "मुद्रा, बैंकिंग एवं मुद्रास्फीति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "A loan is generally classified as a Non-Performing Asset (NPA) when interest or principal remains overdue for more than:",
+        "hi": "किसी ऋण को सामान्यतः गैर-निष्पादित परिसंपत्ति (NPA) कब माना जाता है, जब ब्याज या मूलधन कितने समय से अधिक बकाया रहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "30 days",
+          "180 days",
+          "365 days",
+          "90 days"
+        ],
+        "hi": [
+          "30 दिन",
+          "180 दिन",
+          "365 दिन",
+          "90 दिन"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Under RBI norms, a term loan becomes an NPA when interest or instalment remains overdue for more than 90 days. Before that it is tracked as a Special Mention Account (SMA-0, SMA-1, SMA-2).",
+        "hi": "RBI मानदंडों के अनुसार सावधि ऋण तब NPA बनता है जब ब्याज या किस्त 90 दिनों से अधिक बकाया रहे। उससे पहले इसे विशेष उल्लेख खाता (SMA-0, SMA-1, SMA-2) के रूप में देखा जाता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q059",
+      "section": "economy",
+      "topic": "money-banking",
+      "topicName": {
+        "en": "Money, Banking & Inflation",
+        "hi": "मुद्रा, बैंकिंग एवं मुद्रास्फीति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "When market interest rates rise, the prices of existing bonds generally:",
+        "hi": "जब बाज़ार की ब्याज दरें बढ़ती हैं, तो मौजूदा बॉन्डों की कीमतें सामान्यतः:"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Rise",
+          "Remain unchanged",
+          "Double",
+          "Fall"
+        ],
+        "hi": [
+          "बढ़ती हैं",
+          "अपरिवर्तित रहती हैं",
+          "दोगुनी हो जाती हैं",
+          "गिरती हैं"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Existing bonds pay a fixed coupon. When new bonds offer higher rates, old bonds become less attractive and their prices fall until their yield matches the market. Bond prices and yields move in opposite directions.",
+        "hi": "मौजूदा बॉन्ड निश्चित कूपन देते हैं। जब नए बॉन्ड ऊँची दर देते हैं, तो पुराने बॉन्ड कम आकर्षक हो जाते हैं और उनकी कीमतें तब तक गिरती हैं जब तक उनका प्रतिफल बाज़ार के बराबर न हो जाए। बॉन्ड की कीमत और प्रतिफल विपरीत दिशा में चलते हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q060",
+      "section": "economy",
+      "topic": "external-agri",
+      "topicName": {
+        "en": "External Sector & Agriculture",
+        "hi": "बाह्य क्षेत्र एवं कृषि"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Special Drawing Rights (SDRs) are issued by:",
+        "hi": "विशेष आहरण अधिकार (SDR) कौन जारी करता है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "The World Bank",
+          "The Bank for International Settlements",
+          "The International Monetary Fund",
+          "The Asian Development Bank"
+        ],
+        "hi": [
+          "विश्व बैंक",
+          "अंतरराष्ट्रीय निपटान बैंक",
+          "अंतरराष्ट्रीय मुद्रा कोष",
+          "एशियाई विकास बैंक"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "SDRs are an international reserve asset created by the IMF in 1969. Their value is based on a basket of five currencies: the US dollar, euro, Chinese renminbi, Japanese yen and British pound.",
+        "hi": "SDR अंतरराष्ट्रीय आरक्षित परिसंपत्ति है जिसे IMF ने 1969 में बनाया। इसका मूल्य पाँच मुद्राओं की टोकरी पर आधारित है: अमेरिकी डॉलर, यूरो, चीनी रेनमिनबी, जापानी येन और ब्रिटिश पाउंड।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q061",
+      "section": "environment",
+      "topic": "conventions-climate",
+      "topicName": {
+        "en": "Environmental Conventions & Climate Change",
+        "hi": "पर्यावरण अभिसमय एवं जलवायु परिवर्तन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Ramsar Convention on wetlands was signed in 1971 in:",
+        "hi": "आर्द्रभूमियों पर रामसर अभिसमय 1971 में कहाँ हस्ताक्षरित हुआ?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Iran",
+          "Switzerland",
+          "Brazil",
+          "Japan"
+        ],
+        "hi": [
+          "ईरान",
+          "स्विट्ज़रलैंड",
+          "ब्राज़ील",
+          "जापान"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The Convention on Wetlands was signed at Ramsar, Iran, on 2 February 1971 (now observed as World Wetlands Day). Chilika and Keoladeo (1981) were India’s first Ramsar sites.",
+        "hi": "आर्द्रभूमि अभिसमय 2 फ़रवरी 1971 को ईरान के रामसर में हस्ताक्षरित हुआ (यह दिन अब विश्व आर्द्रभूमि दिवस है)। चिल्का और केवलादेव (1981) भारत के पहले रामसर स्थल थे।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q062",
+      "section": "environment",
+      "topic": "conventions-climate",
+      "topicName": {
+        "en": "Environmental Conventions & Climate Change",
+        "hi": "पर्यावरण अभिसमय एवं जलवायु परिवर्तन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Kigali Amendment (2016) to the Montreal Protocol aims to phase down:",
+        "hi": "मॉन्ट्रियल प्रोटोकॉल में किगाली संशोधन (2016) का उद्देश्य किसे चरणबद्ध रूप से कम करना है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Hydrofluorocarbons (HFCs)",
+          "Chlorofluorocarbons (CFCs)",
+          "Mercury",
+          "Persistent organic pollutants"
+        ],
+        "hi": [
+          "हाइड्रोफ़्लोरोकार्बन (HFC)",
+          "क्लोरोफ़्लोरोकार्बन (CFC)",
+          "पारा",
+          "स्थायी कार्बनिक प्रदूषक"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "HFCs replaced ozone-depleting CFCs but are powerful greenhouse gases; the Kigali Amendment phases them down. CFCs were dealt with by the original Montreal Protocol, mercury by the Minamata Convention, and POPs by the Stockholm Convention.",
+        "hi": "HFC ने ओज़ोन-क्षयकारी CFC की जगह ली, पर ये शक्तिशाली ग्रीनहाउस गैसें हैं; किगाली संशोधन इन्हें चरणबद्ध रूप से घटाता है। CFC मूल मॉन्ट्रियल प्रोटोकॉल से, पारा मिनामाता अभिसमय से और POP स्टॉकहोम अभिसमय से नियंत्रित हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q063",
+      "section": "environment",
+      "topic": "biodiversity-protected",
+      "topicName": {
+        "en": "Biodiversity & Protected Areas",
+        "hi": "जैव-विविधता एवं संरक्षित क्षेत्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "What is the IUCN Red List status of the Great Indian Bustard?",
+        "hi": "ग्रेट इंडियन बस्टर्ड (गोडावण) की IUCN रेड लिस्ट स्थिति क्या है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Critically Endangered",
+          "Endangered",
+          "Vulnerable",
+          "Near Threatened"
+        ],
+        "hi": [
+          "गंभीर रूप से संकटग्रस्त",
+          "संकटग्रस्त",
+          "सुभेद्य",
+          "संकट के निकट"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The Great Indian Bustard is Critically Endangered; it survives mainly in Rajasthan’s Thar region, with collisions with power lines a major threat. It is the State bird of Rajasthan.",
+        "hi": "ग्रेट इंडियन बस्टर्ड गंभीर रूप से संकटग्रस्त है; यह मुख्यतः राजस्थान के थार क्षेत्र में बचा है और बिजली लाइनों से टकराना बड़ा ख़तरा है। यह राजस्थान का राज्य पक्षी है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q064",
+      "section": "environment",
+      "topic": "biodiversity-protected",
+      "topicName": {
+        "en": "Biodiversity & Protected Areas",
+        "hi": "जैव-विविधता एवं संरक्षित क्षेत्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Consider the following:\n1. The Himalaya\n2. Indo-Burma\n3. The Western Ghats and Sri Lanka\n4. Sundaland\nHow many of the above are global biodiversity hotspots that include parts of India?",
+        "hi": "निम्नलिखित पर विचार कीजिए:\n1. हिमालय\n2. इंडो-बर्मा\n3. पश्चिमी घाट और श्रीलंका\n4. सुंडालैंड\nउपर्युक्त में से कितने ऐसे वैश्विक जैव-विविधता हॉटस्पॉट हैं जिनमें भारत के भाग शामिल हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Only one",
+          "Only two",
+          "Only three",
+          "All four"
+        ],
+        "hi": [
+          "केवल एक",
+          "केवल दो",
+          "केवल तीन",
+          "सभी चार"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "All four include Indian territory: the Himalaya, Indo-Burma (north-east India), the Western Ghats and Sri Lanka, and Sundaland (through the Nicobar Islands).",
+        "hi": "चारों में भारतीय क्षेत्र शामिल है: हिमालय, इंडो-बर्मा (पूर्वोत्तर भारत), पश्चिमी घाट और श्रीलंका, तथा सुंडालैंड (निकोबार द्वीपों के माध्यम से)।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q065",
+      "section": "environment",
+      "topic": "conventions-climate",
+      "topicName": {
+        "en": "Environmental Conventions & Climate Change",
+        "hi": "पर्यावरण अभिसमय एवं जलवायु परिवर्तन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Which of the following greenhouse gases has the highest global warming potential?",
+        "hi": "निम्नलिखित ग्रीनहाउस गैसों में से किसकी वैश्विक तापन क्षमता (GWP) सबसे अधिक है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Sulphur hexafluoride (SF₆)",
+          "Carbon dioxide (CO₂)",
+          "Methane (CH₄)",
+          "Nitrous oxide (N₂O)"
+        ],
+        "hi": [
+          "सल्फ़र हेक्साफ़्लोराइड (SF₆)",
+          "कार्बन डाइऑक्साइड (CO₂)",
+          "मीथेन (CH₄)",
+          "नाइट्रस ऑक्साइड (N₂O)"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "SF₆, used in electrical switchgear, has a 100-year GWP of over 20,000 times that of CO₂ and lasts thousands of years. Methane is about 28 and nitrous oxide about 265 on the same scale, with CO₂ as 1.",
+        "hi": "विद्युत स्विचगियर में प्रयुक्त SF₆ की 100-वर्षीय GWP CO₂ से 20,000 गुना से अधिक है और यह हज़ारों वर्ष टिकती है। इसी पैमाने पर (CO₂ = 1) मीथेन लगभग 28 और नाइट्रस ऑक्साइड लगभग 265 है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q066",
+      "section": "environment",
+      "topic": "ecology-pollution",
+      "topicName": {
+        "en": "Ecology, Ecosystems & Pollution",
+        "hi": "पारिस्थितिकी, पारितंत्र एवं प्रदूषण"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Eutrophication of a water body is mainly caused by:",
+        "hi": "किसी जलाशय का सुपोषण (यूट्रोफ़िकेशन) मुख्यतः किससे होता है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Excess dissolved oxygen",
+          "A fall in water temperature",
+          "Excess nutrients such as nitrates and phosphates",
+          "Excess salinity"
+        ],
+        "hi": [
+          "अतिरिक्त घुलित ऑक्सीजन से",
+          "पानी के तापमान में गिरावट से",
+          "नाइट्रेट और फ़ॉस्फ़ेट जैसे अतिरिक्त पोषक तत्वों से",
+          "अतिरिक्त लवणता से"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Runoff from fertilisers and sewage adds nitrates and phosphates, which trigger algal blooms. When the algae die and decompose, dissolved oxygen falls and fish die.",
+        "hi": "उर्वरकों और सीवेज के बहाव से नाइट्रेट व फ़ॉस्फ़ेट आते हैं, जो शैवाल प्रस्फुटन करते हैं। शैवाल के मरने और सड़ने पर घुलित ऑक्सीजन घटती है और मछलियाँ मरने लगती हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q067",
+      "section": "environment",
+      "topic": "ecology-pollution",
+      "topicName": {
+        "en": "Ecology, Ecosystems & Pollution",
+        "hi": "पारिस्थितिकी, पारितंत्र एवं प्रदूषण"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Biomagnification refers to:",
+        "hi": "जैव-आवर्धन (बायोमैग्निफ़िकेशन) का अर्थ है:"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "The increase in the number of species in an ecosystem over time",
+          "The growth of algae due to excess nutrients",
+          "The breakdown of pollutants by microbes",
+          "The increase in concentration of persistent toxins such as DDT at successive trophic levels"
+        ],
+        "hi": [
+          "समय के साथ किसी पारितंत्र में प्रजातियों की संख्या बढ़ना",
+          "अतिरिक्त पोषक तत्वों से शैवाल का बढ़ना",
+          "सूक्ष्मजीवों द्वारा प्रदूषकों का विघटन",
+          "DDT जैसे स्थायी विषैले पदार्थों की सांद्रता का क्रमिक पोषी स्तरों पर बढ़ना"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Substances that are not broken down or excreted, such as DDT and mercury, become more concentrated at each step up the food chain, so top predators like fish-eating birds carry the highest loads. Algal growth from nutrients is eutrophication, and microbial breakdown is bioremediation.",
+        "hi": "जो पदार्थ न टूटते हैं न शरीर से निकलते हैं, जैसे DDT और पारा, वे खाद्य शृंखला में हर ऊपरी स्तर पर अधिक सांद्र हो जाते हैं, इसलिए मछली खाने वाले पक्षियों जैसे शीर्ष शिकारियों में सबसे अधिक मात्रा होती है। पोषक तत्वों से शैवाल वृद्धि सुपोषण है और सूक्ष्मजीवों द्वारा विघटन जैवोपचार।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q068",
+      "section": "environment",
+      "topic": "biodiversity-protected",
+      "topicName": {
+        "en": "Biodiversity & Protected Areas",
+        "hi": "जैव-विविधता एवं संरक्षित क्षेत्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The National Tiger Conservation Authority (NTCA) is a statutory body constituted under:",
+        "hi": "राष्ट्रीय बाघ संरक्षण प्राधिकरण (NTCA) किस कानून के तहत गठित एक वैधानिक निकाय है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "The Wildlife (Protection) Act, 1972, as amended in 2006",
+          "The Environment (Protection) Act, 1986",
+          "The Forest (Conservation) Act, 1980",
+          "The Biological Diversity Act, 2002"
+        ],
+        "hi": [
+          "वन्यजीव (संरक्षण) अधिनियम, 1972, जैसा 2006 में संशोधित",
+          "पर्यावरण (संरक्षण) अधिनियम, 1986",
+          "वन (संरक्षण) अधिनियम, 1980",
+          "जैविक विविधता अधिनियम, 2002"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The 2006 amendment to the Wildlife (Protection) Act created the NTCA, chaired by the Union Environment Minister, to oversee Project Tiger (launched in 1973) and the tiger reserves.",
+        "hi": "वन्यजीव (संरक्षण) अधिनियम में 2006 के संशोधन से NTCA बना, जिसके अध्यक्ष केंद्रीय पर्यावरण मंत्री हैं; यह प्रोजेक्ट टाइगर (1973 में शुरू) और बाघ अभयारण्यों की देखरेख करता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q069",
+      "section": "environment",
+      "topic": "ecology-pollution",
+      "topicName": {
+        "en": "Ecology, Ecosystems & Pollution",
+        "hi": "पारिस्थितिकी, पारितंत्र एवं प्रदूषण"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Coral bleaching is caused mainly by:",
+        "hi": "प्रवाल विरंजन (कोरल ब्लीचिंग) मुख्यतः किस कारण से होता है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Corals being covered by sand during storms",
+          "A fall in ocean salinity due to melting ice",
+          "Overgrowth of seaweed on reefs",
+          "Corals expelling their symbiotic algae (zooxanthellae) under heat stress"
+        ],
+        "hi": [
+          "तूफ़ानों में प्रवालों का रेत से ढक जाना",
+          "बर्फ़ पिघलने से समुद्री लवणता का घटना",
+          "भित्तियों पर समुद्री शैवाल की अधिक वृद्धि",
+          "ताप तनाव के कारण प्रवालों द्वारा अपने सहजीवी शैवाल (ज़ूज़ैंथेली) को बाहर निकाल देना"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Zooxanthellae give corals most of their food and colour. When the water stays unusually warm, corals expel them and turn white; if the heat persists, the corals starve and die.",
+        "hi": "ज़ूज़ैंथेली प्रवालों को अधिकांश भोजन और रंग देते हैं। जब पानी लंबे समय तक असामान्य रूप से गर्म रहता है, तो प्रवाल उन्हें बाहर निकाल देते हैं और सफ़ेद हो जाते हैं; गर्मी बनी रहने पर प्रवाल भूखे रहकर मर जाते हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q070",
+      "section": "environment",
+      "topic": "conventions-climate",
+      "topicName": {
+        "en": "Environmental Conventions & Climate Change",
+        "hi": "पर्यावरण अभिसमय एवं जलवायु परिवर्तन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "CITES regulates:",
+        "hi": "CITES किसका नियमन करता है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Trans-boundary movement of hazardous wastes",
+          "Emissions of greenhouse gases",
+          "International trade in endangered species of wild fauna and flora",
+          "Conservation of migratory species"
+        ],
+        "hi": [
+          "ख़तरनाक कचरे के सीमा-पार आवागमन का",
+          "ग्रीनहाउस गैसों के उत्सर्जन का",
+          "वन्य जीवों और वनस्पतियों की संकटग्रस्त प्रजातियों के अंतरराष्ट्रीय व्यापार का",
+          "प्रवासी प्रजातियों के संरक्षण का"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "CITES (the Washington Convention, 1973) controls international trade in listed species through Appendices I–III. Hazardous waste movement is covered by the Basel Convention and migratory species by the Convention on Migratory Species (Bonn).",
+        "hi": "CITES (वाशिंगटन अभिसमय, 1973) परिशिष्ट I–III में सूचीबद्ध प्रजातियों के अंतरराष्ट्रीय व्यापार को नियंत्रित करता है। ख़तरनाक कचरे का आवागमन बासेल अभिसमय और प्रवासी प्रजातियाँ बॉन अभिसमय (CMS) के अंतर्गत आती हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q071",
+      "section": "environment",
+      "topic": "ecology-pollution",
+      "topicName": {
+        "en": "Ecology, Ecosystems & Pollution",
+        "hi": "पारिस्थितिकी, पारितंत्र एवं प्रदूषण"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "In primary succession on bare rock, the usual pioneer species are:",
+        "hi": "नग्न चट्टान पर प्राथमिक अनुक्रमण में सामान्यतः अग्रणी प्रजातियाँ कौन होती हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Grasses",
+          "Lichens",
+          "Shrubs",
+          "Trees"
+        ],
+        "hi": [
+          "घास",
+          "लाइकेन",
+          "झाड़ियाँ",
+          "पेड़"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Lichens secrete acids that weather rock and help form the first thin soil, which then allows mosses, grasses, shrubs and finally trees (the climax community) to establish.",
+        "hi": "लाइकेन अम्ल स्रावित करके चट्टान का अपक्षय करते हैं और पहली पतली मृदा बनाने में मदद करते हैं; इसके बाद मॉस, घास, झाड़ियाँ और अंत में पेड़ (चरम समुदाय) स्थापित होते हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q072",
+      "section": "environment",
+      "topic": "ecology-pollution",
+      "topicName": {
+        "en": "Ecology, Ecosystems & Pollution",
+        "hi": "पारिस्थितिकी, पारितंत्र एवं प्रदूषण"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Pneumatophores (breathing roots) are a characteristic feature of:",
+        "hi": "न्यूमेटोफ़ोर (श्वसन मूल) किसकी विशेषता हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Desert plants",
+          "Mangroves",
+          "Alpine meadows",
+          "Tropical grasslands"
+        ],
+        "hi": [
+          "मरुस्थलीय पौधे",
+          "मैंग्रोव",
+          "अल्पाइन घास के मैदान",
+          "उष्णकटिबंधीय घास के मैदान"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Mangrove soils are waterlogged and low in oxygen, so species like Avicennia send up vertical roots that take in air through small pores (lenticels).",
+        "hi": "मैंग्रोव की मृदा जलभराव वाली और कम ऑक्सीजन वाली होती है, इसलिए एविसेनिया जैसी प्रजातियाँ ऊर्ध्वाधर जड़ें ऊपर भेजती हैं जो छोटे छिद्रों (वातरंध्रों) से हवा लेती हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q073",
+      "section": "environment",
+      "topic": "conventions-climate",
+      "topicName": {
+        "en": "Environmental Conventions & Climate Change",
+        "hi": "पर्यावरण अभिसमय एवं जलवायु परिवर्तन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "India has announced a target of achieving net-zero emissions by:",
+        "hi": "भारत ने शुद्ध-शून्य उत्सर्जन प्राप्त करने का लक्ष्य किस वर्ष तक घोषित किया है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "2050",
+          "2070",
+          "2060",
+          "2047"
+        ],
+        "hi": [
+          "2050",
+          "2070",
+          "2060",
+          "2047"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "India announced its 2070 net-zero target at COP26 in Glasgow (2021) as part of the “Panchamrit” commitments. China has a 2060 target and many developed countries target 2050.",
+        "hi": "भारत ने ग्लासगो में COP26 (2021) में \"पंचामृत\" प्रतिबद्धताओं के हिस्से के रूप में 2070 का शुद्ध-शून्य लक्ष्य घोषित किया। चीन का लक्ष्य 2060 है और कई विकसित देशों का 2050।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q074",
+      "section": "environment",
+      "topic": "conventions-climate",
+      "topicName": {
+        "en": "Environmental Conventions & Climate Change",
+        "hi": "पर्यावरण अभिसमय एवं जलवायु परिवर्तन"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Consider the following statements about the Paris Agreement:\n1. It aims to hold the rise in global average temperature to well below 2 °C above pre-industrial levels and to pursue efforts to limit it to 1.5 °C.\n2. Countries that miss their Nationally Determined Contributions face financial penalties under the Agreement.\n3. It was adopted at COP25 in Madrid.\nHow many of the statements given above are correct?",
+        "hi": "पेरिस समझौते के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसका उद्देश्य वैश्विक औसत तापमान वृद्धि को पूर्व-औद्योगिक स्तर से 2 °C से काफ़ी नीचे रखना और इसे 1.5 °C तक सीमित करने का प्रयास करना है।\n2. अपने राष्ट्रीय स्तर पर निर्धारित योगदान (NDC) पूरे न करने वाले देशों पर समझौते के तहत आर्थिक दंड लगता है।\n3. इसे मैड्रिड में COP25 में अपनाया गया था।\nउपर्युक्त में से कितने कथन सही हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Only one",
+          "Only two",
+          "All three",
+          "None"
+        ],
+        "hi": [
+          "केवल एक",
+          "केवल दो",
+          "सभी तीन",
+          "कोई भी नहीं"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Only statement 1 is correct. The Agreement has no penalties: NDCs are nationally set, and compliance works through transparency and a facilitative committee. It was adopted at COP21 in Paris in December 2015.",
+        "hi": "केवल कथन 1 सही है। समझौते में कोई दंड नहीं है: NDC राष्ट्र स्वयं तय करते हैं, और अनुपालन पारदर्शिता व एक सुविधाकारी समिति के माध्यम से होता है। इसे दिसंबर 2015 में पेरिस में COP21 में अपनाया गया था।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q075",
+      "section": "environment",
+      "topic": "biodiversity-protected",
+      "topicName": {
+        "en": "Biodiversity & Protected Areas",
+        "hi": "जैव-विविधता एवं संरक्षित क्षेत्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Sacred groves called “Devrai” are traditionally protected in which State?",
+        "hi": "\"देवराई\" कहे जाने वाले पवित्र उपवन परंपरागत रूप से किस राज्य में संरक्षित हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Maharashtra",
+          "Kerala",
+          "Meghalaya",
+          "Rajasthan"
+        ],
+        "hi": [
+          "महाराष्ट्र",
+          "केरल",
+          "मेघालय",
+          "राजस्थान"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Devrai (or Devrahati) are sacred groves of Maharashtra, especially in the Western Ghats. In Kerala they are called Kavu, in Meghalaya Law Kyntang, and in Rajasthan Oran.",
+        "hi": "देवराई (या देवराहाटी) महाराष्ट्र, विशेषकर पश्चिमी घाट, के पवित्र उपवन हैं। केरल में इन्हें कावु, मेघालय में लॉ क्यंतांग और राजस्थान में ओरण कहते हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q076",
+      "section": "science",
+      "topic": "bio-health",
+      "topicName": {
+        "en": "Biotechnology & Health",
+        "hi": "जैव प्रौद्योगिकी एवं स्वास्थ्य"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "mRNA vaccines work by:",
+        "hi": "mRNA टीके कैसे काम करते हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Giving cells instructions to make a harmless viral protein that trains the immune system",
+          "Injecting a live but weakened form of the virus",
+          "Permanently changing the DNA of the recipient’s cells",
+          "Supplying ready-made antibodies against the virus"
+        ],
+        "hi": [
+          "कोशिकाओं को एक हानिरहित वायरल प्रोटीन बनाने का निर्देश देकर, जिससे प्रतिरक्षा तंत्र प्रशिक्षित होता है",
+          "वायरस का जीवित पर कमज़ोर रूप डालकर",
+          "प्राप्तकर्ता की कोशिकाओं के DNA को स्थायी रूप से बदलकर",
+          "वायरस के विरुद्ध तैयार एंटीबॉडी देकर"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The mRNA is translated in the cytoplasm into an antigen (such as the coronavirus spike protein); it never enters the nucleus or alters DNA, and it breaks down within days. Live attenuated vaccines use weakened pathogens, and ready-made antibodies give passive immunity.",
+        "hi": "mRNA कोशिका द्रव्य में एक प्रतिजन (जैसे कोरोनावायरस का स्पाइक प्रोटीन) में अनूदित होता है; यह न केंद्रक में जाता है न DNA बदलता है, और कुछ दिनों में नष्ट हो जाता है। जीवित क्षीण टीकों में कमज़ोर रोगाणु होते हैं, और तैयार एंटीबॉडी निष्क्रिय प्रतिरक्षा देती हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q077",
+      "section": "science",
+      "topic": "bio-health",
+      "topicName": {
+        "en": "Biotechnology & Health",
+        "hi": "जैव प्रौद्योगिकी एवं स्वास्थ्य"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "CRISPR-Cas9 is best described as a:",
+        "hi": "CRISPR-Cas9 का सबसे उपयुक्त वर्णन क्या है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Vaccine delivery system",
+          "Gene-editing technology",
+          "Type of stem cell",
+          "Diagnostic imaging technique"
+        ],
+        "hi": [
+          "टीका वितरण प्रणाली",
+          "जीन-संपादन तकनीक",
+          "एक प्रकार की स्टेम कोशिका",
+          "नैदानिक इमेजिंग तकनीक"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "CRISPR-Cas9 uses a guide RNA to lead the Cas9 enzyme to a specific DNA sequence and cut it, allowing genes to be removed or changed. Emmanuelle Charpentier and Jennifer Doudna received the 2020 Nobel Prize in Chemistry for it.",
+        "hi": "CRISPR-Cas9 में एक गाइड RNA, Cas9 एंज़ाइम को DNA के किसी विशिष्ट अनुक्रम तक ले जाता है और उसे काटता है, जिससे जीन हटाए या बदले जा सकते हैं। इसके लिए इमैनुएल शार्पेंटियर और जेनिफ़र डाउडना को 2020 का रसायन नोबेल मिला।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q078",
+      "section": "science",
+      "topic": "emerging-tech",
+      "topicName": {
+        "en": "Emerging Technologies",
+        "hi": "उभरती प्रौद्योगिकियाँ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "A qubit differs from a classical bit because it:",
+        "hi": "क्यूबिट एक पारंपरिक बिट से किस प्रकार भिन्न है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Can store only the value 1",
+          "Works only at room temperature",
+          "Cannot be entangled with other qubits",
+          "Can exist in a superposition of 0 and 1"
+        ],
+        "hi": [
+          "यह केवल मान 1 संग्रहीत कर सकता है",
+          "यह केवल कमरे के तापमान पर काम करता है",
+          "यह अन्य क्यूबिट्स के साथ उलझ (एंटैंगल) नहीं सकता",
+          "यह 0 और 1 की अध्यारोपण (सुपरपोज़िशन) अवस्था में हो सकता है"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "A qubit can be in a combination of 0 and 1 until measured, and qubits can be entangled, which lets quantum computers work on many possibilities at once. Most qubits today need temperatures near absolute zero.",
+        "hi": "मापे जाने तक क्यूबिट 0 और 1 के संयोजन में हो सकता है, और क्यूबिट्स उलझ सकते हैं, जिससे क्वांटम कंप्यूटर कई संभावनाओं पर एक साथ काम कर पाते हैं। आज अधिकांश क्यूबिट्स को परम शून्य के निकट तापमान चाहिए।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q079",
+      "section": "science",
+      "topic": "space-energy",
+      "topicName": {
+        "en": "Space & Energy",
+        "hi": "अंतरिक्ष एवं ऊर्जा"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "A cryogenic rocket engine typically uses:",
+        "hi": "क्रायोजेनिक रॉकेट इंजन में सामान्यतः क्या प्रयुक्त होता है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Kerosene as fuel and liquid oxygen as oxidiser",
+          "Liquid hydrogen as fuel and liquid oxygen as oxidiser",
+          "UDMH as fuel and nitrogen tetroxide as oxidiser",
+          "A solid propellant such as HTPB"
+        ],
+        "hi": [
+          "ईंधन के रूप में केरोसिन और ऑक्सीकारक के रूप में द्रव ऑक्सीजन",
+          "ईंधन के रूप में द्रव हाइड्रोजन और ऑक्सीकारक के रूप में द्रव ऑक्सीजन",
+          "ईंधन के रूप में UDMH और ऑक्सीकारक के रूप में नाइट्रोजन टेट्रॉक्साइड",
+          "HTPB जैसा ठोस प्रणोदक"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Cryogenic stages store hydrogen at about −253 °C and oxygen at about −183 °C and give high efficiency; ISRO’s CE-20 powers the LVM3 upper stage. Kerosene with liquid oxygen is a semi-cryogenic engine, UDMH with N₂O₄ is the storable propellant of the Vikas engine, and HTPB is a solid propellant.",
+        "hi": "क्रायोजेनिक चरणों में हाइड्रोजन लगभग −253 °C और ऑक्सीजन लगभग −183 °C पर रखी जाती है, जिससे उच्च दक्षता मिलती है; ISRO का CE-20 LVM3 के ऊपरी चरण को शक्ति देता है। केरोसिन व द्रव ऑक्सीजन अर्ध-क्रायोजेनिक इंजन है, UDMH व N₂O₄ विकास इंजन का भंडारण योग्य प्रणोदक है और HTPB ठोस प्रणोदक है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q080",
+      "section": "science",
+      "topic": "space-energy",
+      "topicName": {
+        "en": "Space & Energy",
+        "hi": "अंतरिक्ष एवं ऊर्जा"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Why is the Sun–Earth Lagrange point L1 a preferred location for a solar observatory?",
+        "hi": "सूर्य–पृथ्वी लैग्रेंज बिंदु L1 सौर वेधशाला के लिए पसंदीदा स्थान क्यों है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "It is the point closest to the Sun in the Solar System",
+          "It lies inside the Earth’s atmosphere",
+          "A spacecraft there can view the Sun continuously without being blocked by the Earth or Moon",
+          "Spacecraft there need no communication with the Earth"
+        ],
+        "hi": [
+          "यह सौरमंडल में सूर्य का निकटतम बिंदु है",
+          "यह पृथ्वी के वायुमंडल के भीतर है",
+          "वहाँ स्थित अंतरिक्ष यान पृथ्वी या चंद्रमा की बाधा के बिना सूर्य को लगातार देख सकता है",
+          "वहाँ के अंतरिक्ष यान को पृथ्वी से संचार की आवश्यकता नहीं होती"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "L1 lies about 1.5 million km from the Earth towards the Sun, where the pull of the two bodies lets a spacecraft keep pace with the Earth. From a halo orbit around it, the Sun is never eclipsed. India’s Aditya-L1 and NASA–ESA’s SOHO observe the Sun from there.",
+        "hi": "L1 पृथ्वी से सूर्य की ओर लगभग 15 लाख किमी पर है, जहाँ दोनों पिंडों का आकर्षण अंतरिक्ष यान को पृथ्वी के साथ चलने देता है। इसके चारों ओर की हेलो कक्षा से सूर्य कभी ग्रहण में नहीं आता। भारत का आदित्य-L1 और NASA–ESA का SOHO वहीं से सूर्य का अध्ययन करते हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q081",
+      "section": "science",
+      "topic": "bio-health",
+      "topicName": {
+        "en": "Biotechnology & Health",
+        "hi": "जैव प्रौद्योगिकी एवं स्वास्थ्य"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Antibiotics such as penicillin are effective against:",
+        "hi": "पेनिसिलिन जैसे प्रतिजैविक (एंटीबायोटिक) किसके विरुद्ध प्रभावी हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Bacteria",
+          "Viruses",
+          "Prions",
+          "All microbes equally"
+        ],
+        "hi": [
+          "जीवाणु",
+          "विषाणु",
+          "प्रायॉन",
+          "सभी सूक्ष्मजीवों पर समान रूप से"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Antibiotics target structures found in bacteria, such as the cell wall, so they do not work against viruses like those causing the common cold or influenza. Using them needlessly drives antimicrobial resistance.",
+        "hi": "प्रतिजैविक जीवाणुओं की संरचनाओं, जैसे कोशिका भित्ति, को निशाना बनाते हैं, इसलिए वे सर्दी-ज़ुकाम या इन्फ़्लुएंज़ा जैसे विषाणुओं पर काम नहीं करते। इनके अनावश्यक उपयोग से रोगाणुरोधी प्रतिरोध बढ़ता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q082",
+      "section": "science",
+      "topic": "emerging-tech",
+      "topicName": {
+        "en": "Emerging Technologies",
+        "hi": "उभरती प्रौद्योगिकियाँ"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Graphene is:",
+        "hi": "ग्राफ़ीन क्या है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "An alloy of graphite and iron",
+          "A form of silicon used in solar cells",
+          "A single layer of carbon atoms arranged in a hexagonal lattice",
+          "A polymer made from petroleum"
+        ],
+        "hi": [
+          "ग्रेफ़ाइट और लोहे की मिश्रधातु",
+          "सौर सेलों में प्रयुक्त सिलिकॉन का एक रूप",
+          "षट्कोणीय जालक में व्यवस्थित कार्बन परमाणुओं की एकल परत",
+          "पेट्रोलियम से बना एक बहुलक"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Graphene is a one-atom-thick sheet of carbon; graphite is many such sheets stacked. It is very strong, light and an excellent conductor. Andre Geim and Konstantin Novoselov received the 2010 Nobel Prize in Physics for isolating it.",
+        "hi": "ग्राफ़ीन कार्बन की एक परमाणु मोटी परत है; ग्रेफ़ाइट ऐसी अनेक परतों से बनता है। यह अत्यंत मज़बूत, हल्का और उत्कृष्ट चालक है। इसे अलग करने के लिए आंद्रे गीम और कॉन्स्टेंटिन नोवोसेलोव को 2010 का भौतिकी नोबेल मिला।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q083",
+      "section": "science",
+      "topic": "emerging-tech",
+      "topicName": {
+        "en": "Emerging Technologies",
+        "hi": "उभरती प्रौद्योगिकियाँ"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "A blockchain is best described as:",
+        "hi": "ब्लॉकचेन का सबसे उपयुक्त वर्णन क्या है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "A central database controlled by a single bank",
+          "A type of computer virus",
+          "A high-speed internet cable",
+          "A distributed ledger in which linked blocks of records are hard to alter"
+        ],
+        "hi": [
+          "एक बैंक द्वारा नियंत्रित केंद्रीय डेटाबेस",
+          "एक प्रकार का कंप्यूटर वायरस",
+          "एक तीव्र गति वाली इंटरनेट केबल",
+          "एक वितरित बहीखाता जिसमें अभिलेखों के जुड़े हुए ब्लॉकों को बदलना कठिन होता है"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Each block stores a cryptographic hash of the previous block and copies of the ledger are held by many participants, so changing past records would require changing every later block across the network. It underlies cryptocurrencies and is also used for supply-chain and land-record systems.",
+        "hi": "हर ब्लॉक पिछले ब्लॉक का क्रिप्टोग्राफ़िक हैश रखता है और बहीखाते की प्रतियाँ अनेक प्रतिभागियों के पास होती हैं, इसलिए पुराने अभिलेख बदलने के लिए पूरे नेटवर्क में बाद के हर ब्लॉक को बदलना होगा। यह क्रिप्टोकरेंसी का आधार है और आपूर्ति शृंखला व भूमि अभिलेखों में भी प्रयुक्त होता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q084",
+      "section": "science",
+      "topic": "space-energy",
+      "topicName": {
+        "en": "Space & Energy",
+        "hi": "अंतरिक्ष एवं ऊर्जा"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The third stage of India’s three-stage nuclear power programme is based on:",
+        "hi": "भारत के त्रि-चरणीय परमाणु ऊर्जा कार्यक्रम का तीसरा चरण किस पर आधारित है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Natural uranium in pressurised heavy water reactors",
+          "Thorium",
+          "Plutonium in fast breeder reactors",
+          "Nuclear fusion"
+        ],
+        "hi": [
+          "दाबित भारी जल रिएक्टरों में प्राकृतिक यूरेनियम",
+          "थोरियम",
+          "फ़ास्ट ब्रीडर रिएक्टरों में प्लूटोनियम",
+          "नाभिकीय संलयन"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Homi Bhabha’s plan uses natural uranium in PHWRs (stage 1), plutonium in fast breeder reactors (stage 2), and thorium-based reactors (stage 3) to use India’s large thorium reserves, much of it in monazite sands.",
+        "hi": "होमी भाभा की योजना में PHWR में प्राकृतिक यूरेनियम (चरण 1), फ़ास्ट ब्रीडर रिएक्टरों में प्लूटोनियम (चरण 2) और थोरियम-आधारित रिएक्टर (चरण 3) हैं, ताकि मोनाज़ाइट रेत में मौजूद भारत के विशाल थोरियम भंडार का उपयोग हो सके।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q085",
+      "section": "science",
+      "topic": "space-energy",
+      "topicName": {
+        "en": "Space & Energy",
+        "hi": "अंतरिक्ष एवं ऊर्जा"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "“Green hydrogen” is produced by:",
+        "hi": "\"ग्रीन हाइड्रोजन\" कैसे उत्पादित होता है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Steam reforming of natural gas",
+          "Steam reforming of natural gas with carbon capture",
+          "Gasification of coal",
+          "Electrolysis of water using renewable electricity"
+        ],
+        "hi": [
+          "प्राकृतिक गैस के भाप सुधार द्वारा",
+          "कार्बन कैप्चर के साथ प्राकृतिक गैस के भाप सुधार द्वारा",
+          "कोयले के गैसीकरण द्वारा",
+          "नवीकरणीय बिजली से पानी के विद्युत अपघटन द्वारा"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Green hydrogen comes from splitting water with renewable power and so has almost no emissions. Hydrogen from natural gas is called grey, from natural gas with carbon capture blue, and from coal brown or black. India’s National Green Hydrogen Mission was launched in 2023.",
+        "hi": "ग्रीन हाइड्रोजन नवीकरणीय बिजली से पानी को विघटित करके बनता है, इसलिए लगभग उत्सर्जन-रहित है। प्राकृतिक गैस से बना हाइड्रोजन ग्रे, कार्बन कैप्चर सहित प्राकृतिक गैस से ब्लू, और कोयले से ब्राउन या ब्लैक कहलाता है। भारत का राष्ट्रीय ग्रीन हाइड्रोजन मिशन 2023 में शुरू हुआ।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q086",
+      "section": "current",
+      "topic": "ca-international",
+      "topicName": {
+        "en": "Current Affairs: International",
+        "hi": "समसामयिकी: अंतरराष्ट्रीय"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The India–Middle East–Europe Economic Corridor (IMEC) was announced at:",
+        "hi": "भारत–मध्य पूर्व–यूरोप आर्थिक गलियारा (IMEC) कहाँ घोषित किया गया था?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "The BRICS Summit in Johannesburg, 2023",
+          "The SCO Summit hosted by India, 2023",
+          "The G20 Summit in New Delhi, 2023",
+          "COP28 in Dubai, 2023"
+        ],
+        "hi": [
+          "जोहान्सबर्ग में ब्रिक्स शिखर सम्मेलन, 2023",
+          "भारत की मेज़बानी में SCO शिखर सम्मेलन, 2023",
+          "नई दिल्ली में G20 शिखर सम्मेलन, 2023",
+          "दुबई में COP28, 2023"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "IMEC was announced on the sidelines of the New Delhi G20 Summit (September 2023) by India, the USA, Saudi Arabia, the UAE, the EU, France, Germany and Italy. It plans ship and rail links from India through the Gulf to Europe.",
+        "hi": "IMEC की घोषणा नई दिल्ली G20 शिखर सम्मेलन (सितंबर 2023) के दौरान भारत, अमेरिका, सऊदी अरब, UAE, यूरोपीय संघ, फ़्रांस, जर्मनी और इटली ने की। इसमें भारत से खाड़ी होते हुए यूरोप तक जहाज़ और रेल संपर्क की योजना है।"
+      },
+      "asOf": "2023-09"
+    },
+    {
+      "id": "upsc-gs1-m1-q087",
+      "section": "current",
+      "topic": "ca-international",
+      "topicName": {
+        "en": "Current Affairs: International",
+        "hi": "समसामयिकी: अंतरराष्ट्रीय"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "BRICS was expanded from 1 January 2024. Which one of the following countries was invited but declined to join?",
+        "hi": "1 जनवरी 2024 से ब्रिक्स का विस्तार हुआ। निम्नलिखित में से किस देश को आमंत्रित किया गया था पर उसने शामिल होने से इनकार कर दिया?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Argentina",
+          "Egypt",
+          "Ethiopia",
+          "Iran"
+        ],
+        "hi": [
+          "अर्जेंटीना",
+          "मिस्र",
+          "इथियोपिया",
+          "ईरान"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The 2023 Johannesburg summit invited six countries. Egypt, Ethiopia, Iran and the UAE joined on 1 January 2024; Argentina declined after a change of government, and Saudi Arabia did not formally confirm.",
+        "hi": "2023 के जोहान्सबर्ग शिखर सम्मेलन में छह देशों को आमंत्रित किया गया। मिस्र, इथियोपिया, ईरान और UAE 1 जनवरी 2024 को शामिल हुए; सरकार बदलने के बाद अर्जेंटीना ने इनकार किया, और सऊदी अरब ने औपचारिक पुष्टि नहीं की।"
+      },
+      "asOf": "2024-01"
+    },
+    {
+      "id": "upsc-gs1-m1-q088",
+      "section": "current",
+      "topic": "ca-governance-economy",
+      "topicName": {
+        "en": "Current Affairs: Governance, Schemes & Economy",
+        "hi": "समसामयिकी: शासन, योजनाएँ एवं अर्थव्यवस्था"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Digital Personal Data Protection Act, 2023 provides for the establishment of:",
+        "hi": "डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023 किसकी स्थापना का प्रावधान करता है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "The Cyber Appellate Tribunal",
+          "The Data Protection Board of India",
+          "CERT-In",
+          "The National Data Governance Office"
+        ],
+        "hi": [
+          "साइबर अपीलीय अधिकरण",
+          "भारतीय डेटा संरक्षण बोर्ड",
+          "CERT-In",
+          "राष्ट्रीय डेटा शासन कार्यालय"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The DPDP Act sets up the Data Protection Board of India to inquire into breaches and impose penalties of up to ₹250 crore per instance. CERT-In is the national cyber-security incident response agency under the IT Act.",
+        "hi": "DPDP अधिनियम उल्लंघनों की जाँच और प्रति मामले ₹250 करोड़ तक का दंड लगाने के लिए भारतीय डेटा संरक्षण बोर्ड स्थापित करता है। CERT-In आईटी अधिनियम के तहत राष्ट्रीय साइबर सुरक्षा घटना प्रतिक्रिया एजेंसी है।"
+      },
+      "asOf": "2023-08"
+    },
+    {
+      "id": "upsc-gs1-m1-q089",
+      "section": "current",
+      "topic": "ca-governance-economy",
+      "topicName": {
+        "en": "Current Affairs: Governance, Schemes & Economy",
+        "hi": "समसामयिकी: शासन, योजनाएँ एवं अर्थव्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The PM Vishwakarma scheme (2023) supports:",
+        "hi": "पीएम विश्वकर्मा योजना (2023) किसे सहायता देती है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Artisans and craftspeople in 18 traditional trades",
+          "Street vendors in cities",
+          "Export-oriented MSMEs",
+          "Landless agricultural labourers"
+        ],
+        "hi": [
+          "18 पारंपरिक व्यवसायों के कारीगरों और शिल्पकारों को",
+          "शहरों के रेहड़ी-पटरी विक्रेताओं को",
+          "निर्यात-उन्मुख MSME को",
+          "भूमिहीन कृषि श्रमिकों को"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "PM Vishwakarma gives artisans in 18 trades (such as carpenters, blacksmiths, potters and goldsmiths) recognition, skill training, a toolkit grant and collateral-free loans at concessional interest. Street vendors are covered by PM SVANidhi.",
+        "hi": "पीएम विश्वकर्मा 18 व्यवसायों (जैसे बढ़ई, लोहार, कुम्हार, सुनार) के कारीगरों को पहचान, कौशल प्रशिक्षण, टूलकिट अनुदान और रियायती ब्याज पर बिना गारंटी ऋण देती है। रेहड़ी-पटरी विक्रेता पीएम स्वनिधि के अंतर्गत आते हैं।"
+      },
+      "asOf": "2023-09"
+    },
+    {
+      "id": "upsc-gs1-m1-q090",
+      "section": "current",
+      "topic": "ca-env-sci-culture",
+      "topicName": {
+        "en": "Current Affairs: Environment, Science & Culture",
+        "hi": "समसामयिकी: पर्यावरण, विज्ञान एवं संस्कृति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The International Big Cat Alliance, launched by India in 2023, covers how many big cat species?",
+        "hi": "भारत द्वारा 2023 में शुरू किया गया अंतरराष्ट्रीय बिग कैट गठबंधन कितनी बड़ी बिल्ली प्रजातियों को शामिल करता है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Five",
+          "Seven",
+          "Four",
+          "Nine"
+        ],
+        "hi": [
+          "पाँच",
+          "सात",
+          "चार",
+          "नौ"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Launched at Mysuru to mark 50 years of Project Tiger, the alliance covers the tiger, lion, leopard, snow leopard, cheetah, jaguar and puma. India is home to five of these.",
+        "hi": "प्रोजेक्ट टाइगर के 50 वर्ष पूरे होने पर मैसूरु में शुरू किया गया यह गठबंधन बाघ, शेर, तेंदुआ, हिम तेंदुआ, चीता, जगुआर और प्यूमा को शामिल करता है। इनमें से पाँच भारत में पाए जाते हैं।"
+      },
+      "asOf": "2023-04"
+    },
+    {
+      "id": "upsc-gs1-m1-q091",
+      "section": "current",
+      "topic": "ca-env-sci-culture",
+      "topicName": {
+        "en": "Current Affairs: Environment, Science & Culture",
+        "hi": "समसामयिकी: पर्यावरण, विज्ञान एवं संस्कृति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Laser-Induced Breakdown Spectroscope on Chandrayaan-3’s Pragyan rover confirmed the presence of which element near the lunar south pole?",
+        "hi": "चंद्रयान-3 के प्रज्ञान रोवर पर लगे लेज़र-इंड्यूस्ड ब्रेकडाउन स्पेक्ट्रोस्कोप ने चंद्र दक्षिणी ध्रुव के पास किस तत्व की उपस्थिति की पुष्टि की?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Sulphur",
+          "Gold",
+          "Helium-3",
+          "Uranium"
+        ],
+        "hi": [
+          "सल्फ़र (गंधक)",
+          "सोना",
+          "हीलियम-3",
+          "यूरेनियम"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "In August 2023 ISRO reported that the LIBS instrument made the first in-situ confirmation of sulphur in the lunar south polar region, along with aluminium, calcium, iron, chromium, titanium, manganese, silicon and oxygen.",
+        "hi": "अगस्त 2023 में ISRO ने बताया कि LIBS उपकरण ने चंद्र दक्षिणी ध्रुवीय क्षेत्र में सल्फ़र की पहली स्थल-पर पुष्टि की, साथ ही एल्युमिनियम, कैल्शियम, लोहा, क्रोमियम, टाइटेनियम, मैंगनीज़, सिलिकॉन और ऑक्सीजन भी मिले।"
+      },
+      "asOf": "2023-08"
+    },
+    {
+      "id": "upsc-gs1-m1-q092",
+      "section": "current",
+      "topic": "ca-env-sci-culture",
+      "topicName": {
+        "en": "Current Affairs: Environment, Science & Culture",
+        "hi": "समसामयिकी: पर्यावरण, विज्ञान एवं संस्कृति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The “Moidams”, inscribed on the UNESCO World Heritage List in 2024, are:",
+        "hi": "2024 में यूनेस्को विश्व धरोहर सूची में शामिल \"मोइदाम\" क्या हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Rock-cut Buddhist caves in Maharashtra",
+          "Stepwells of Gujarat",
+          "Hill forts of Rajasthan",
+          "Mound-burial sites of the Ahom dynasty in Assam"
+        ],
+        "hi": [
+          "महाराष्ट्र की चट्टान काटकर बनी बौद्ध गुफाएँ",
+          "गुजरात की बावड़ियाँ",
+          "राजस्थान के पहाड़ी किले",
+          "असम में अहोम राजवंश के टीले वाले समाधि स्थल"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The Moidams at Charaideo, Assam, are burial mounds of Ahom kings and royals. They became India’s 43rd World Heritage Site in 2024 and the first cultural site from the north-east.",
+        "hi": "असम के चराइदेव में मोइदाम अहोम राजाओं और राजपरिवार के समाधि टीले हैं। 2024 में ये भारत का 43वाँ विश्व धरोहर स्थल और पूर्वोत्तर का पहला सांस्कृतिक स्थल बने।"
+      },
+      "asOf": "2024-07"
+    },
+    {
+      "id": "upsc-gs1-m1-q093",
+      "section": "current",
+      "topic": "ca-governance-economy",
+      "topicName": {
+        "en": "Current Affairs: Governance, Schemes & Economy",
+        "hi": "समसामयिकी: शासन, योजनाएँ एवं अर्थव्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The High-Level Committee on “One Nation, One Election”, which submitted its report in March 2024, was chaired by:",
+        "hi": "मार्च 2024 में अपनी रिपोर्ट सौंपने वाली \"एक राष्ट्र, एक चुनाव\" पर उच्च-स्तरीय समिति के अध्यक्ष कौन थे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Ranjan Gogoi",
+          "Arvind Panagariya",
+          "Ram Nath Kovind",
+          "Rajiv Kumar"
+        ],
+        "hi": [
+          "रंजन गोगोई",
+          "अरविंद पनगढ़िया",
+          "राम नाथ कोविंद",
+          "राजीव कुमार"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The committee headed by former President Ram Nath Kovind recommended holding Lok Sabha and Assembly elections together, followed by local body elections within 100 days. The Union Cabinet accepted the recommendations in September 2024.",
+        "hi": "पूर्व राष्ट्रपति राम नाथ कोविंद की अध्यक्षता वाली समिति ने लोकसभा और विधानसभा चुनाव एक साथ कराने और उसके 100 दिनों के भीतर स्थानीय निकाय चुनाव कराने की सिफ़ारिश की। केंद्रीय मंत्रिमंडल ने सितंबर 2024 में ये सिफ़ारिशें स्वीकार कीं।"
+      },
+      "asOf": "2024-03"
+    },
+    {
+      "id": "upsc-gs1-m1-q094",
+      "section": "current",
+      "topic": "ca-governance-economy",
+      "topicName": {
+        "en": "Current Affairs: Governance, Schemes & Economy",
+        "hi": "समसामयिकी: शासन, योजनाएँ एवं अर्थव्यवस्था"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Micron Technology’s semiconductor assembly and test facility, approved in 2023 under the India Semiconductor Mission, is being set up at:",
+        "hi": "इंडिया सेमीकंडक्टर मिशन के तहत 2023 में स्वीकृत माइक्रॉन टेक्नोलॉजी की सेमीकंडक्टर असेंबली और परीक्षण इकाई कहाँ स्थापित की जा रही है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Dholera, Gujarat",
+          "Hosur, Tamil Nadu",
+          "Sanand, Gujarat",
+          "Noida, Uttar Pradesh"
+        ],
+        "hi": [
+          "धोलेरा, गुजरात",
+          "होसुर, तमिलनाडु",
+          "साणंद, गुजरात",
+          "नोएडा, उत्तर प्रदेश"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Micron’s ATMP (assembly, testing, marking and packaging) unit at Sanand was the first project approved under the India Semiconductor Mission. Tata Electronics’ fabrication plant is at Dholera.",
+        "hi": "साणंद में माइक्रॉन की ATMP (असेंबली, परीक्षण, मार्किंग और पैकेजिंग) इकाई इंडिया सेमीकंडक्टर मिशन के तहत स्वीकृत पहली परियोजना थी। टाटा इलेक्ट्रॉनिक्स का फ़ैब्रिकेशन संयंत्र धोलेरा में है।"
+      },
+      "asOf": "2023-06"
+    },
+    {
+      "id": "upsc-gs1-m1-q095",
+      "section": "current",
+      "topic": "ca-international",
+      "topicName": {
+        "en": "Current Affairs: International",
+        "hi": "समसामयिकी: अंतरराष्ट्रीय"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Nobel Peace Prize 2024 was awarded to:",
+        "hi": "नोबेल शांति पुरस्कार 2024 किसे दिया गया?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "The World Food Programme",
+          "Narges Mohammadi",
+          "The International Campaign to Abolish Nuclear Weapons (ICAN)",
+          "Nihon Hidankyo"
+        ],
+        "hi": [
+          "विश्व खाद्य कार्यक्रम",
+          "नरगिस मोहम्मदी",
+          "परमाणु हथियार उन्मूलन अंतरराष्ट्रीय अभियान (ICAN)",
+          "निहोन हिदांक्यो"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Nihon Hidankyo, the Japanese organisation of atomic bomb survivors (hibakusha) of Hiroshima and Nagasaki, won in 2024 for its work towards a world free of nuclear weapons. Narges Mohammadi won in 2023, the WFP in 2020 and ICAN in 2017.",
+        "hi": "हिरोशिमा और नागासाकी के परमाणु बम पीड़ितों (हिबाकुशा) के जापानी संगठन निहोन हिदांक्यो को परमाणु हथियार-मुक्त विश्व के लिए काम हेतु 2024 का पुरस्कार मिला। नरगिस मोहम्मदी को 2023, WFP को 2020 और ICAN को 2017 में मिला था।"
+      },
+      "asOf": "2024-10"
+    },
+    {
+      "id": "upsc-gs1-m1-q096",
+      "section": "current",
+      "topic": "ca-env-sci-culture",
+      "topicName": {
+        "en": "Current Affairs: Environment, Science & Culture",
+        "hi": "समसामयिकी: पर्यावरण, विज्ञान एवं संस्कृति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Which of the following was operationalised at COP28 in Dubai (2023)?",
+        "hi": "दुबई में COP28 (2023) में निम्नलिखित में से किसे क्रियाशील बनाया गया?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "The Green Climate Fund",
+          "The Kyoto Protocol’s Clean Development Mechanism",
+          "The Loss and Damage Fund",
+          "The Paris Agreement"
+        ],
+        "hi": [
+          "हरित जलवायु कोष",
+          "क्योटो प्रोटोकॉल का स्वच्छ विकास तंत्र",
+          "हानि और क्षति कोष",
+          "पेरिस समझौता"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "COP27 (Sharm el-Sheikh, 2022) agreed to create a Loss and Damage Fund, and it was operationalised on the first day of COP28. COP28 also concluded the first Global Stocktake. The Green Climate Fund dates from COP16 (2010) and the Paris Agreement from COP21 (2015).",
+        "hi": "COP27 (शर्म अल-शेख, 2022) में हानि और क्षति कोष बनाने पर सहमति हुई, और COP28 के पहले दिन इसे क्रियाशील बनाया गया। COP28 में पहला वैश्विक स्टॉकटेक भी पूरा हुआ। हरित जलवायु कोष COP16 (2010) और पेरिस समझौता COP21 (2015) से है।"
+      },
+      "asOf": "2023-12"
+    },
+    {
+      "id": "upsc-gs1-m1-q097",
+      "section": "current",
+      "topic": "ca-env-sci-culture",
+      "topicName": {
+        "en": "Current Affairs: Environment, Science & Culture",
+        "hi": "समसामयिकी: पर्यावरण, विज्ञान एवं संस्कृति"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Under the New Collective Quantified Goal (NCQG) on climate finance agreed at COP29 in Baku (2024), developed countries are to lead in mobilising at least how much per year by 2035?",
+        "hi": "बाकू में COP29 (2024) में जलवायु वित्त पर तय नए सामूहिक परिमाणित लक्ष्य (NCQG) के तहत विकसित देशों को 2035 तक प्रति वर्ष कम से कम कितनी राशि जुटाने में अग्रणी भूमिका निभानी है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "USD 100 billion",
+          "USD 300 billion",
+          "USD 1.3 trillion",
+          "USD 500 billion"
+        ],
+        "hi": [
+          "100 अरब अमेरिकी डॉलर",
+          "300 अरब अमेरिकी डॉलर",
+          "1.3 ट्रिलियन अमेरिकी डॉलर",
+          "500 अरब अमेरिकी डॉलर"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "COP29 set a goal of at least USD 300 billion a year by 2035, led by developed countries, and called on all actors to scale up total climate finance towards USD 1.3 trillion a year. It replaces the earlier USD 100 billion goal. India called the outcome inadequate.",
+        "hi": "COP29 ने 2035 तक प्रति वर्ष कम से कम 300 अरब डॉलर का लक्ष्य तय किया, जिसमें विकसित देश अग्रणी होंगे, और सभी पक्षों से कुल जलवायु वित्त को प्रति वर्ष 1.3 ट्रिलियन डॉलर की ओर बढ़ाने का आह्वान किया। यह पहले के 100 अरब डॉलर के लक्ष्य की जगह लेता है। भारत ने इस परिणाम को अपर्याप्त बताया।"
+      },
+      "asOf": "2024-11"
+    },
+    {
+      "id": "upsc-gs1-m1-q098",
+      "section": "current",
+      "topic": "ca-env-sci-culture",
+      "topicName": {
+        "en": "Current Affairs: Environment, Science & Culture",
+        "hi": "समसामयिकी: पर्यावरण, विज्ञान एवं संस्कृति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Katalin Karikó and Drew Weissman received the 2023 Nobel Prize in Physiology or Medicine for discoveries that enabled:",
+        "hi": "कैटालिन कारिको और ड्रू वाइसमैन को 2023 का फ़िज़ियोलॉजी या मेडिसिन का नोबेल किन खोजों के लिए मिला, जिनसे संभव हुआ:"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Gene editing with CRISPR-Cas9",
+          "Treatment of hepatitis C",
+          "The discovery of microRNA",
+          "Effective mRNA vaccines against COVID-19"
+        ],
+        "hi": [
+          "CRISPR-Cas9 द्वारा जीन संपादन",
+          "हेपेटाइटिस C का उपचार",
+          "माइक्रो-RNA की खोज",
+          "COVID-19 के विरुद्ध प्रभावी mRNA टीके"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Their work on nucleoside base modifications stopped mRNA from triggering harmful inflammation, making mRNA vaccines practical. CRISPR won the 2020 Chemistry prize, hepatitis C the 2020 Medicine prize, and microRNA the 2024 Medicine prize.",
+        "hi": "न्यूक्लियोसाइड क्षार संशोधनों पर उनके काम से mRNA हानिकारक सूजन पैदा करना बंद कर सका, जिससे mRNA टीके व्यावहारिक बने। CRISPR को 2020 का रसायन, हेपेटाइटिस C को 2020 का मेडिसिन और माइक्रो-RNA को 2024 का मेडिसिन नोबेल मिला।"
+      },
+      "asOf": "2023-10"
+    },
+    {
+      "id": "upsc-gs1-m1-q099",
+      "section": "current",
+      "topic": "ca-env-sci-culture",
+      "topicName": {
+        "en": "Current Affairs: Environment, Science & Culture",
+        "hi": "समसामयिकी: पर्यावरण, विज्ञान एवं संस्कृति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Which pair of Indian sites was inscribed on the UNESCO World Heritage List in 2023?",
+        "hi": "भारत के किस स्थल-युग्म को 2023 में यूनेस्को विश्व धरोहर सूची में शामिल किया गया?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Santiniketan and the Sacred Ensembles of the Hoysalas",
+          "Dholavira and the Ramappa Temple",
+          "The Jaipur City and the Moidams",
+          "Hampi and Khangchendzonga National Park"
+        ],
+        "hi": [
+          "शांतिनिकेतन और होयसलों के पवित्र मंदिर समूह",
+          "धोलावीरा और रामप्पा मंदिर",
+          "जयपुर शहर और मोइदाम",
+          "हम्पी और कंचनजंगा राष्ट्रीय उद्यान"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Santiniketan (West Bengal) and the Hoysala temples at Belur, Halebidu and Somanathapura (Karnataka) were inscribed in September 2023. Dholavira and Ramappa were added in 2021, Jaipur in 2019 and the Moidams in 2024.",
+        "hi": "शांतिनिकेतन (पश्चिम बंगाल) और बेलूर, हलेबिडु व सोमनाथपुरा (कर्नाटक) के होयसल मंदिर सितंबर 2023 में शामिल हुए। धोलावीरा और रामप्पा 2021 में, जयपुर 2019 में और मोइदाम 2024 में जुड़े।"
+      },
+      "asOf": "2023-09"
+    },
+    {
+      "id": "upsc-gs1-m1-q100",
+      "section": "current",
+      "topic": "ca-governance-economy",
+      "topicName": {
+        "en": "Current Affairs: Governance, Schemes & Economy",
+        "hi": "समसामयिकी: शासन, योजनाएँ एवं अर्थव्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "INS Vikrant, India’s first indigenously built aircraft carrier commissioned in 2022, was built by:",
+        "hi": "2022 में कमीशन किया गया भारत का पहला स्वदेशी विमानवाहक पोत आईएनएस विक्रांत किसने बनाया?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Mazagon Dock Shipbuilders",
+          "Garden Reach Shipbuilders and Engineers",
+          "Hindustan Shipyard Limited",
+          "Cochin Shipyard Limited"
+        ],
+        "hi": [
+          "मझगांव डॉक शिपबिल्डर्स",
+          "गार्डन रीच शिपबिल्डर्स एंड इंजीनियर्स",
+          "हिंदुस्तान शिपयार्ड लिमिटेड",
+          "कोचीन शिपयार्ड लिमिटेड"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "INS Vikrant was designed by the Navy’s Warship Design Bureau, built by Cochin Shipyard Limited in Kochi, and commissioned on 2 September 2022. It carries the name of India’s first carrier, which was bought from Britain.",
+        "hi": "आईएनएस विक्रांत को नौसेना के युद्धपोत डिज़ाइन ब्यूरो ने डिज़ाइन किया, कोच्चि में कोचीन शिपयार्ड लिमिटेड ने बनाया, और 2 सितंबर 2022 को कमीशन किया गया। इसका नाम भारत के पहले विमानवाहक पोत पर है, जिसे ब्रिटेन से ख़रीदा गया था।"
+      },
+      "asOf": "2022-09"
+    }
+  ]
+}

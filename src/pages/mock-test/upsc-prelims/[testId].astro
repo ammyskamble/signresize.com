@@ -1,0 +1,120 @@
+---
+// src/pages/mock-test/upsc-prelims/[testId].astro
+import '../../../styles/global.css';
+import '../../../styles/minimal-borders.css';
+import GoogleAnalytics from '../../../components/GoogleAnalytics.astro';
+import ThemeScript from '../../../components/ThemeScript.astro';
+import { getTestsByExam } from '../../../data/mock-tests';
+import { MockTestEngine } from '../../../components/mock-test/MockTestEngine';
+
+export function getStaticPaths() {
+  const tests = getTestsByExam('upsc-prelims');
+  return tests.map((test) => ({
+    params: { testId: test.slug },
+    props: { manifest: test },
+  }));
+}
+
+const { manifest } = Astro.props;
+
+if (!manifest) {
+  return Astro.redirect('/mock-test/upsc-prelims/');
+}
+
+const pageTitle = `${manifest.title.en} — Free, No Login (English & Hindi) | SignResize`;
+const pageDescription = `${manifest.title.en}: ${manifest.questions.length} questions, ${manifest.questions.length * manifest.marksPerCorrect} marks, ${manifest.durationMin / 60} hours, −0.67 per wrong answer, in English and Hindi. Free UPSC Civil Services Prelims practice test with official 2024 cut-off comparison, topic-wise weakness report and solutions.`;
+const canonicalUrl = `https://signresize.in/mock-test/upsc-prelims/${manifest.slug}/`;
+---
+
+<!doctype html>
+<html lang="en-IN" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:image" content="https://signresize.in/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content="https://signresize.in/og-image.png" />
+
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://signresize.in/' },
+        { '@type': 'ListItem', position: 2, name: 'Mock Tests', item: 'https://signresize.in/mock-test/' },
+        { '@type': 'ListItem', position: 3, name: 'UPSC Prelims', item: 'https://signresize.in/mock-test/upsc-prelims/' },
+        { '@type': 'ListItem', position: 4, name: manifest.title.en, item: canonicalUrl },
+      ],
+    })} />
+  </head>
+  <body class="min-h-screen bg-slate-100 text-slate-800 antialiased dark:bg-slate-950 dark:text-slate-100">
+    <div id="mock-test-root">
+      <MockTestEngine client:only="react" manifest={manifest} />
+    </div>
+
+    {/* Pre-rendered crawlable content below the interactive engine */}
+    <aside class="mx-auto mt-12 max-w-4xl px-4 py-8 text-xs text-slate-600 dark:text-slate-400">
+      <div class="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+        <h2 class="text-sm font-bold text-slate-900 dark:text-white">
+          {manifest.title.en} · {manifest.title.hi}
+        </h2>
+        <p class="mt-1 leading-relaxed">
+          This practice test follows the UPSC Civil Services Preliminary Examination GS Paper I pattern: {manifest.questions.length} questions,
+          {manifest.questions.length * manifest.marksPerCorrect} marks, {manifest.durationMin} minutes, {manifest.marksPerCorrect} marks for each correct answer
+          and one-third of that (about 0.67) deducted for each wrong answer. The real exam is an OMR paper; this online version keeps its
+          pattern, marking and bilingual English–Hindi questions.
+        </p>
+
+        {manifest.syllabusTopics && manifest.syllabusTopics.length > 0 && (
+          <div class="mt-4">
+            <h3 class="font-bold text-slate-800 dark:text-slate-200">Syllabus covered · पाठ्यक्रम:</h3>
+            <ul class="mt-1 list-inside list-disc space-y-1">
+              {manifest.syllabusTopics.map((topic) => (
+                <li>{topic.en} ({topic.hi})</li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        {manifest.sampleQuestionsPreview && manifest.sampleQuestionsPreview.length > 0 && (
+          <div class="mt-4">
+            <h3 class="font-bold text-slate-800 dark:text-slate-200">Sample questions · नमूना प्रश्न:</h3>
+            <ul class="mt-1 list-inside list-decimal space-y-1">
+              {manifest.sampleQuestionsPreview.map((s) => (
+                <li>{s.q.en} — <strong>{s.a.en}</strong></li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        <div class="mt-6 border-t border-slate-100 pt-4 dark:border-slate-800">
+          <a href="/mock-test/upsc-prelims/" class="font-semibold text-violet-600 hover:underline dark:text-violet-400">
+            ← All UPSC Prelims mock tests · सभी यूपीएससी मॉक टेस्ट
+          </a>
+        </div>
+      </div>
+    </aside>
+  </body>
+</html>

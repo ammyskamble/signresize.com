@@ -434,7 +434,7 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
                     </span>
                   </div>
 
-                  <p className="mt-3 text-sm font-semibold text-slate-900 dark:text-white">
+                  <p className="mt-3 whitespace-pre-line text-sm font-semibold text-slate-900 dark:text-white">
                     {loc(q.text, lang)}
                   </p>
 

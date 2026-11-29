@@ -18,6 +18,9 @@ import rrbGroupDMock1 from './rrb-group-d-cbt-mock-1.json';
 // MPSC Combined Prelims (Group B & C) manifests
 import mpscCombinedMock1 from './mpsc-combined-prelims-mock-1.json';
 
+// UPSC Civil Services Prelims manifests
+import upscGs1Mock1 from './upsc-prelims-gs1-mock-1.json';
+
 export const allMockTests: Record<string, TestManifest> = {
   'cbt-1-mock-test-1': rrbNtpcMock1 as unknown as TestManifest,
   'cbt-1-maths-sectional-test': rrbNtpcMaths as unknown as TestManifest,
@@ -27,6 +30,7 @@ export const allMockTests: Record<string, TestManifest> = {
   'ssc-gd-cbt-mock-test-1': sscGdMock1 as unknown as TestManifest,
   'rrb-group-d-cbt-mock-test-1': rrbGroupDMock1 as unknown as TestManifest,
   'mpsc-combined-prelims-mock-test-1': mpscCombinedMock1 as unknown as TestManifest,
+  'upsc-prelims-gs1-mock-test-1': upscGs1Mock1 as unknown as TestManifest,
 };
 
 export const testsByExam: Record<string, TestManifest[]> = {
@@ -47,6 +51,9 @@ export const testsByExam: Record<string, TestManifest[]> = {
   ],
   'mpsc-combined': [
     mpscCombinedMock1 as unknown as TestManifest,
+  ],
+  'upsc-prelims': [
+    upscGs1Mock1 as unknown as TestManifest,
   ],
 };
 
@@ -324,6 +331,49 @@ export const examsMetadata: Record<string, ExamInfo> = {
     languages: ['mr', 'en'],
     documentToolUrl: '/mpsc-signature-resize/',
     documentToolLabel: 'Resize MPSC Photo & Signature',
+  },
+  'upsc-prelims': {
+    id: 'upsc-prelims',
+    slug: 'upsc-prelims',
+    name: {
+      en: 'UPSC Civil Services Prelims (IAS / IPS / IFS)',
+      hi: 'यूपीएससी सिविल सेवा प्रारंभिक परीक्षा (IAS / IPS / IFS)',
+    },
+    authority: 'Union Public Service Commission (UPSC)',
+    officialNotice: 'Civil Services (Preliminary) Examination',
+    badge: 'UPSC CSE',
+    description: {
+      en: 'Two objective papers on the same day. GS Paper I (100 questions, 200 marks, 2 hours) decides selection for Mains; CSAT Paper II (80 questions, 200 marks, 2 hours) is qualifying at 33%. Each wrong answer costs one-third of the question’s marks.',
+      hi: 'एक ही दिन दो वस्तुनिष्ठ प्रश्नपत्र। सामान्य अध्ययन प्रश्नपत्र-I (100 प्रश्न, 200 अंक, 2 घंटे) से मुख्य परीक्षा के लिए चयन होता है; CSAT प्रश्नपत्र-II (80 प्रश्न, 200 अंक, 2 घंटे) 33% के साथ केवल क्वालीफ़ाइंग है। प्रत्येक गलत उत्तर पर प्रश्न के अंकों का एक-तिहाई कटता है।',
+    },
+    patternSummary: {
+      totalQuestions: 100,
+      totalMarks: 200,
+      durationMin: 120,
+      negativeMarkingText: '-0.67 (1/3 of 2 marks)',
+      marksPerCorrect: 2,
+      negativeMark: 2 / 3,
+    },
+    patternTable: [
+      { sectionName: { en: 'History & Culture', hi: 'इतिहास एवं संस्कृति' }, questions: 15, marks: 30, negativeMarkText: '-0.67', timeText: '120 Minutes (Composite)' },
+      { sectionName: { en: 'Geography', hi: 'भूगोल' }, questions: 15, marks: 30, negativeMarkText: '-0.67' },
+      { sectionName: { en: 'Polity & Governance', hi: 'राजव्यवस्था एवं शासन' }, questions: 15, marks: 30, negativeMarkText: '-0.67' },
+      { sectionName: { en: 'Economy', hi: 'अर्थव्यवस्था' }, questions: 15, marks: 30, negativeMarkText: '-0.67' },
+      { sectionName: { en: 'Environment & Ecology', hi: 'पर्यावरण एवं पारिस्थितिकी' }, questions: 15, marks: 30, negativeMarkText: '-0.67' },
+      { sectionName: { en: 'Science & Technology', hi: 'विज्ञान एवं प्रौद्योगिकी' }, questions: 10, marks: 20, negativeMarkText: '-0.67' },
+      { sectionName: { en: 'Current Affairs & IR', hi: 'समसामयिकी एवं अंतरराष्ट्रीय संबंध' }, questions: 15, marks: 30, negativeMarkText: '-0.67' },
+    ],
+    categoryCutoffs: {
+      UR: 87.98,
+      OBC: 87.28,
+      EWS: 85.92,
+      SC: 79.03,
+      ST: 74.23,
+    },
+    categories: (upscGs1Mock1 as unknown as TestManifest).categories,
+    languages: ['en', 'hi'],
+    documentToolUrl: '/upsc-photo-resize/',
+    documentToolLabel: 'Resize UPSC Photo & Signature',
   },
 };
 

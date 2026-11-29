@@ -178,7 +178,7 @@ export const QuestionPaperModal: React.FC<QuestionPaperModalProps> = ({
                 </span>
                 <span>{tr(lang, 'Marks', 'अंक', 'गुण')}: +{fmtMark(marksPerCorrect)}, -{fmtMark(negativeMark)}</span>
               </div>
-              <p className="mt-2 text-sm font-medium text-slate-800 dark:text-slate-100">
+              <p className="mt-2 whitespace-pre-line text-sm font-medium text-slate-800 dark:text-slate-100">
                 {loc(q.text, lang)}
               </p>
               <div className="mt-3 grid grid-cols-1 gap-2 text-xs sm:grid-cols-2">
