@@ -534,6 +534,40 @@ const GENERIC_DOC_PRESET_IDS = new Set<string>([
   'degree-certificate'
 ]);
 
+// Neutral starting sizes for a mode the selected country has no official preset for.
+// They are applied as "Custom" (no preset selected), never presented as a portal rule.
+const COUNTRY_CUSTOM_BASE = {
+  authority: 'Custom size', category: 'General', notes: '', inkRequirement: 'Any Ink', format: 'JPG',
+} as const;
+const COUNTRY_CUSTOM_PRESETS: Record<ToolTargetMode, ExamPreset> = {
+  signature: { ...COUNTRY_CUSTOM_BASE, id: 'custom-signature', name: 'Custom Signature', shortCode: 'Custom', widthPx: 350, heightPx: 150, minKb: 5, maxKb: 100, recommendedKb: 30, dpi: 200, aspectRatio: 350 / 150, targetType: 'signature' },
+  photo: { ...COUNTRY_CUSTOM_BASE, id: 'custom-photo', name: 'Custom Photo', shortCode: 'Custom', widthPx: 413, heightPx: 531, minKb: 20, maxKb: 500, recommendedKb: 150, dpi: 300, aspectRatio: 413 / 531, targetType: 'photo' },
+  document: { ...COUNTRY_CUSTOM_BASE, id: 'custom-document', name: 'Custom Document', shortCode: 'Custom', widthPx: 1240, heightPx: 1754, minKb: 50, maxKb: 500, recommendedKb: 250, dpi: 150, aspectRatio: 1240 / 1754, targetType: 'document' },
+};
+
+// Pick the closest preset from the anchor's own country: same exam family first, then same authority, then popular.
+const PRESET_MODE_WORDS = new Set(['photo', 'sign', 'signature', 'doc', 'document', 'thumb', 'preset']);
+const presetFamilyTokens = (id: string, country: string) =>
+  id.toLowerCase().split('-').filter(token => token && token !== country.toLowerCase() && !PRESET_MODE_WORDS.has(token));
+const pickCountryPreset = (presets: ExamPreset[], anchor: ExamPreset, anchorId: string): ExamPreset | undefined => {
+  const country = anchor.country!;
+  const candidates = presets.filter(p => p.country === country);
+  if (!candidates.length) return undefined;
+  const exact = candidates.find(p => p.id.toLowerCase() === anchorId);
+  if (exact) return exact;
+  const anchorTokens = new Set(presetFamilyTokens(anchorId, country));
+  let best: ExamPreset | undefined;
+  let bestScore = 0;
+  for (const p of candidates) {
+    const score = presetFamilyTokens(p.id, country).filter(token => anchorTokens.has(token)).length;
+    if (score > bestScore) { best = p; bestScore = score; }
+  }
+  return best ||
+    candidates.find(p => p.authority && p.authority === anchor.authority) ||
+    candidates.find(p => p.isPopular) ||
+    candidates[0];
+};
+
 const findPresetByKey = (key: string): ExamPreset | undefined => {
   const norm = key.toLowerCase().trim();
   const aliasId = PRESET_ALIASES[norm] || norm;
@@ -922,7 +956,8 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
 
     let targetPreset: ExamPreset | undefined;
 
-    const isUSContext = Boolean(
+    const isOtherCountryAnchor = Boolean(contextPreset?.country && contextPreset.country !== 'US' && contextPreset.country !== 'IN' && contextPreset.country !== 'GLOBAL');
+    const isUSContext = !isOtherCountryAnchor && Boolean(
       (typeof window !== 'undefined' && window.location.pathname.startsWith('/us')) ||
       contextPreset?.country === 'US' ||
       examAnchor.startsWith('us-') ||
@@ -974,6 +1009,8 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
       curAuth.includes('kharagpur')
     );
 
+    let useCountryCustom = false;
+
     // 0b. Nepal (PPSC Pradesh, NTC, NEA, Federal Lok Sewa, University Entrance, Driving License eDLVRS)
     // Evaluated BEFORE India blocks so rules like 'driving license' or 'psc' never hijack Nepal exams.
     if (isNPContext) {
@@ -1006,6 +1043,39 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
         else if (newType === 'photo') targetPreset = PHOTO_PRESETS.find(p => p.id === 'loksewa-np');
         else targetPreset = DOCUMENT_PRESETS.find(p => p.id === 'loksewa-doc-np');
       }
+    }
+    // 0c. Bangladesh Recruitment & Admission Portals (Teletalk, BPSC BCS, Bangladesh Bank, DPE, NTRCA)
+    // Evaluated BEFORE India blocks so rules like 'police' or 'bpsc' never hijack Bangladesh exams.
+    else if (contextPreset?.country === 'BD' || matchesExam('teletalk', 'bpsc-bd', 'bangladesh', 'alljobs', 'erecruitment.bb.org.bd') || examAnchor.includes('-bd')) {
+      if (newType === 'signature') {
+        if (examAnchor.includes('bank')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'bangladesh-bank-sign-bd');
+        else if (examAnchor.includes('dpe') || examAnchor.includes('primary')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'dpe-primary-sign-bd');
+        else if (examAnchor.includes('ntrca')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'ntrca-sign-bd');
+        else if (examAnchor.includes('police')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'police-bd-sign');
+        else if (examAnchor.includes('medical') || examAnchor.includes('dgme')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'dgme-medical-sign-bd');
+        else if (examAnchor.includes('bpsc') || examAnchor.includes('bcs')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'bpsc-sign-bd');
+        else targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'teletalk-sign-bd');
+      } else if (newType === 'photo') {
+        if (examAnchor.includes('bank')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'bangladesh-bank-photo-bd');
+        else if (examAnchor.includes('dpe') || examAnchor.includes('primary')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'dpe-primary-teacher-bd' || p.id === 'dpe-primary-teacher-photo-bd');
+        else if (examAnchor.includes('ntrca')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'ntrca-teacher-bd' || p.id === 'ntrca-teacher-photo-bd');
+        else if (examAnchor.includes('police')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'police-bd-photo');
+        else if (examAnchor.includes('du') || examAnchor.includes('dhaka')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'du-admission-photo-bd');
+        else if (examAnchor.includes('ru') || examAnchor.includes('rajshahi')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'ru-admission-photo-bd');
+        else if (examAnchor.includes('medical') || examAnchor.includes('dgme')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'dgme-medical-photo-bd');
+        else if (examAnchor.includes('bpsc') || examAnchor.includes('bcs')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'bpsc-bd' || p.id === 'bpsc-photo-bd');
+        else targetPreset = PHOTO_PRESETS.find(p => p.id === 'teletalk-bd' || p.id === 'teletalk-photo-bd');
+      } else if (newType === 'document') {
+        // No Bangladesh document preset exists; use neutral custom settings, not an Indian marksheet.
+        useCountryCustom = true;
+      }
+    }
+    // 0d. Other countries (UK, CA, AU, PK, PH, SA, SG, QA, BR, TH, KE, ...): stay within the
+    // country's own presets; when it has none for this mode, use neutral custom settings
+    // instead of falling back to an Indian exam such as SSC.
+    else if (isOtherCountryAnchor) {
+      targetPreset = pickCountryPreset(presets, contextPreset!, examAnchor);
+      if (!targetPreset) useCountryCustom = true;
     }
     // 1. IIT JAM (JOAPS)
     else if (isJam) {
@@ -1276,30 +1346,6 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
         targetPreset = DOCUMENT_PRESETS.find(p => p.id === 'tnpsc-document');
       }
     }
-    // 23. Bangladesh Recruitment & Admission Portals (Teletalk, BPSC BCS, Bangladesh Bank, DPE, NTRCA)
-    else if (matchesExam('teletalk', 'bpsc-bd', 'bangladesh', 'alljobs', 'erecruitment.bb.org.bd') || examAnchor.includes('-bd')) {
-      if (newType === 'signature') {
-        if (examAnchor.includes('bank')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'bangladesh-bank-sign-bd');
-        else if (examAnchor.includes('dpe') || examAnchor.includes('primary')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'dpe-primary-sign-bd');
-        else if (examAnchor.includes('ntrca')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'ntrca-sign-bd');
-        else if (examAnchor.includes('police')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'police-bd-sign');
-        else if (examAnchor.includes('medical') || examAnchor.includes('dgme')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'dgme-medical-sign-bd');
-        else if (examAnchor.includes('bpsc') || examAnchor.includes('bcs')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'bpsc-sign-bd');
-        else targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'teletalk-sign-bd');
-      } else if (newType === 'photo') {
-        if (examAnchor.includes('bank')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'bangladesh-bank-photo-bd');
-        else if (examAnchor.includes('dpe') || examAnchor.includes('primary')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'dpe-primary-teacher-bd' || p.id === 'dpe-primary-teacher-photo-bd');
-        else if (examAnchor.includes('ntrca')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'ntrca-teacher-bd' || p.id === 'ntrca-teacher-photo-bd');
-        else if (examAnchor.includes('police')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'police-bd-photo');
-        else if (examAnchor.includes('du') || examAnchor.includes('dhaka')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'du-admission-photo-bd');
-        else if (examAnchor.includes('ru') || examAnchor.includes('rajshahi')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'ru-admission-photo-bd');
-        else if (examAnchor.includes('medical') || examAnchor.includes('dgme')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'dgme-medical-photo-bd');
-        else if (examAnchor.includes('bpsc') || examAnchor.includes('bcs')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'bpsc-bd' || p.id === 'bpsc-photo-bd');
-        else targetPreset = PHOTO_PRESETS.find(p => p.id === 'teletalk-bd' || p.id === 'teletalk-photo-bd');
-      } else if (newType === 'document') {
-        targetPreset = DOCUMENT_PRESETS.find(p => p.id === 'marksheet-10th') || DOCUMENT_PRESETS[0];
-      }
-    }
     // Andhra Pradesh APPSC: keep the same exam family across all three modes.
     else if (examAnchor === 'appsc-preset' || examAnchor === 'appsc-photo' || examAnchor === 'appsc-document') {
       if (newType === 'signature') targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'appsc-preset');
@@ -1330,7 +1376,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
     }
 
     // Default fallback: Never fall back to Indian presets for US users!
-    const defaultPreset = 
+    const defaultPreset = useCountryCustom ? COUNTRY_CUSTOM_PRESETS[newType] :
       targetPreset || 
       presets.find(p => p.id === examAnchor) ||
       (isUSContext ? (newType === 'photo' ? (PHOTO_PRESETS.find(p => p.id === 'us-passport') || PHOTO_PRESETS.find(p => p.id === 'us-ds160')) : newType === 'document' ? DOCUMENT_PRESETS.find(p => p.id === 'us-usajobs') : (SIGNATURE_PRESETS.find(p => p.id === 'us-digital-signature') || SIGNATURE_PRESETS.find(p => p.country === 'US'))) : undefined) ||
@@ -1340,7 +1386,18 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
       presets.find(p => !p.country || p.country === 'IN') || 
       presets[0];
 
-    applyPreset(defaultPreset, true, (examAnchor === 'rrb-ntpc' || examAnchor === 'rrb-station-master') && newType === 'photo');
+    const presetParamBefore = typeof window !== 'undefined' ? new URL(window.location.href).searchParams.get('preset') : null;
+    applyPreset(defaultPreset, true, useCountryCustom || ((examAnchor === 'rrb-ntpc' || examAnchor === 'rrb-station-master') && newType === 'photo'));
+    if (useCountryCustom) {
+      // Neutral starting size only, not an official rule: show it as Custom.
+      setSelectedPreset(null);
+      // Restore ?preset= exactly as it was: a changed value would make the page-default effect re-apply the page's own preset.
+      if (typeof window !== 'undefined') {
+        const url = new URL(window.location.href);
+        if (presetParamBefore) url.searchParams.set('preset', presetParamBefore); else url.searchParams.delete('preset');
+        window.history.replaceState({}, '', url.toString());
+      }
+    }
     // NTPC uses live photo capture; do not present a different exam's photo preset as its rule.
     if ((examAnchor === 'rrb-ntpc' || examAnchor === 'rrb-station-master') && newType === 'photo') setSelectedPreset(null);
     if (newType === 'photo') {
