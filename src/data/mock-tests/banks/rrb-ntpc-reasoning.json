@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "ntpc-bank-reasoning-001",
+    "section": "reasoning",
+    "topic": "coding-decoding",
+    "topicName": {
+      "en": "Coding-Decoding",
+      "hi": "कोडिंग-डिकोडिंग"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "In a code language 'GARDEN' is written as 'HBSEFO'. How is 'FLOWER' written in that code?",
+      "hi": "एक कूट भाषा में 'GARDEN' को 'HBSEFO' लिखा जाता है। उसी कूट में 'FLOWER' कैसे लिखा जाएगा?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "GMPXFS",
+        "GMPXES",
+        "EKNVDQ",
+        "GNPXFS"
+      ],
+      "hi": [
+        "GMPXFS",
+        "GMPXES",
+        "EKNVDQ",
+        "GNPXFS"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Each letter moves one step forward: F→G, L→M, O→P, W→X, E→F, R→S = GMPXFS.",
+      "hi": "प्रत्येक अक्षर एक स्थान आगे: F→G, L→M, O→P, W→X, E→F, R→S = GMPXFS."
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-002",
+    "section": "reasoning",
+    "topic": "coding-decoding",
+    "topicName": {
+      "en": "Coding-Decoding",
+      "hi": "कोडिंग-डिकोडिंग"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "If 'PEN' is coded as 35, how is 'INK' coded?",
+      "hi": "यदि 'PEN' को 35 लिखा जाता है, तो 'INK' को क्या लिखा जाएगा?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "32",
+        "34",
+        "36",
+        "30"
+      ],
+      "hi": [
+        "32",
+        "34",
+        "36",
+        "30"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Code = sum of letter positions: P(16) + E(5) + N(14) = 35. INK = 9 + 14 + 11 = 34.",
+      "hi": "कूट = अक्षरों के स्थानों का योग: P(16) + E(5) + N(14) = 35. INK = 9 + 14 + 11 = 34."
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-003",
+    "section": "reasoning",
+    "topic": "coding-decoding",
+    "topicName": {
+      "en": "Coding-Decoding",
+      "hi": "कोडिंग-डिकोडिंग"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "In a code language 'NOTE' is written as 'ETON'. How is 'BOOK' written in that code?",
+      "hi": "एक कूट भाषा में 'NOTE' को 'ETON' लिखा जाता है। उसी कूट में 'BOOK' कैसे लिखा जाएगा?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "KOBO",
+        "OKOB",
+        "KOOB",
+        "BKOO"
+      ],
+      "hi": [
+        "KOBO",
+        "OKOB",
+        "KOOB",
+        "BKOO"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The word is written in reverse order: BOOK → KOOB.",
+      "hi": "शब्द को उलटे क्रम में लिखा गया है: BOOK → KOOB."
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-004",
+    "section": "reasoning",
+    "topic": "coding-decoding",
+    "topicName": {
+      "en": "Coding-Decoding",
+      "hi": "कोडिंग-डिकोडिंग"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "In a code language each letter is replaced by its opposite letter in the alphabet (A↔Z, B↔Y, …). How is 'DOG' written?",
+      "hi": "एक कूट भाषा में प्रत्येक अक्षर को वर्णमाला में उसके विपरीत अक्षर से बदला जाता है (A↔Z, B↔Y, …)। 'DOG' कैसे लिखा जाएगा?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "WLT",
+        "XLT",
+        "WKT",
+        "WLS"
+      ],
+      "hi": [
+        "WLT",
+        "XLT",
+        "WKT",
+        "WLS"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Opposite letter = 27 − position. D(4)→W(23), O(15)→L(12), G(7)→T(20): WLT.",
+      "hi": "विपरीत अक्षर = 27 − स्थान। D(4)→W(23), O(15)→L(12), G(7)→T(20): WLT."
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-005",
+    "section": "reasoning",
+    "topic": "coding-decoding",
+    "topicName": {
+      "en": "Coding-Decoding",
+      "hi": "कोडिंग-डिकोडिंग"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "If 'red' means 'blue', 'blue' means 'green' and 'green' means 'yellow', what is the colour of a clear sky?",
+      "hi": "यदि 'लाल' का अर्थ 'नीला', 'नीला' का अर्थ 'हरा' और 'हरा' का अर्थ 'पीला' हो, तो साफ़ आकाश का रंग क्या होगा?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Blue",
+        "Red",
+        "Green",
+        "Yellow"
+      ],
+      "hi": [
+        "नीला",
+        "लाल",
+        "हरा",
+        "पीला"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "A clear sky is blue, and 'blue' is called 'green' in this code.",
+      "hi": "साफ़ आकाश नीला होता है, और इस कूट में 'नीला' को 'हरा' कहा जाता है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-006",
+    "section": "reasoning",
+    "topic": "coding-decoding",
+    "topicName": {
+      "en": "Coding-Decoding",
+      "hi": "कोडिंग-डिकोडिंग"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "In a code language, '2 8 6' means 'sun is bright' and '5 7 8' means 'moon is pale'. What is the code for 'is'?",
+      "hi": "एक कूट भाषा में '2 8 6' का अर्थ 'sun is bright' और '5 7 8' का अर्थ 'moon is pale' है। 'is' का कूट क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "2",
+        "8",
+        "6",
+        "5"
+      ],
+      "hi": [
+        "2",
+        "8",
+        "6",
+        "5"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "'is' is the only word common to both sentences, and 8 is the only common number.",
+      "hi": "'is' दोनों वाक्यों में उभयनिष्ठ एकमात्र शब्द है और 8 एकमात्र उभयनिष्ठ संख्या है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-007",
+    "section": "reasoning",
+    "topic": "analogy-class",
+    "topicName": {
+      "en": "Analogy & Classification",
+      "hi": "सादृश्यता एवं वर्गीकरण"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Select the related word:\nDoctor : Hospital :: Teacher : ?",
+      "hi": "संबंधित शब्द चुनिए:\nडॉक्टर : अस्पताल :: शिक्षक : ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Book",
+        "School",
+        "Student",
+        "Classroom board"
+      ],
+      "hi": [
+        "पुस्तक",
+        "विद्यालय",
+        "विद्यार्थी",
+        "श्यामपट्ट"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "A doctor works in a hospital; a teacher works in a school.",
+      "hi": "डॉक्टर अस्पताल में काम करता है; शिक्षक विद्यालय में।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-008",
+    "section": "reasoning",
+    "topic": "analogy-class",
+    "topicName": {
+      "en": "Analogy & Classification",
+      "hi": "सादृश्यता एवं वर्गीकरण"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Select the related number:\n3 : 27 :: 4 : ?",
+      "hi": "संबंधित संख्या चुनिए:\n3 : 27 :: 4 : ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "16",
+        "48",
+        "64",
+        "81"
+      ],
+      "hi": [
+        "16",
+        "48",
+        "64",
+        "81"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "27 = 3³, so the answer is 4³ = 64.",
+      "hi": "27 = 3³, अतः उत्तर 4³ = 64."
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-009",
+    "section": "reasoning",
+    "topic": "analogy-class",
+    "topicName": {
+      "en": "Analogy & Classification",
+      "hi": "सादृश्यता एवं वर्गीकरण"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Find the odd one out:",
+      "hi": "विषम का चयन कीजिए:"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Iron",
+        "Copper",
+        "Zinc",
+        "Wood"
+      ],
+      "hi": [
+        "लोहा",
+        "तांबा",
+        "जस्ता",
+        "लकड़ी"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Iron, copper and zinc are metals; wood is not.",
+      "hi": "लोहा, तांबा और जस्ता धातुएँ हैं; लकड़ी नहीं।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-010",
+    "section": "reasoning",
+    "topic": "analogy-class",
+    "topicName": {
+      "en": "Analogy & Classification",
+      "hi": "सादृश्यता एवं वर्गीकरण"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Find the odd number out: 13, 17, 21, 29",
+      "hi": "विषम संख्या चुनिए: 13, 17, 21, 29"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "13",
+        "17",
+        "21",
+        "29"
+      ],
+      "hi": [
+        "13",
+        "17",
+        "21",
+        "29"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "13, 17 and 29 are prime; 21 = 3 × 7 is not.",
+      "hi": "13, 17 और 29 अभाज्य हैं; 21 = 3 × 7 नहीं।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-011",
+    "section": "reasoning",
+    "topic": "analogy-class",
+    "topicName": {
+      "en": "Analogy & Classification",
+      "hi": "सादृश्यता एवं वर्गीकरण"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Find the odd letter group out:",
+      "hi": "विषम अक्षर-समूह चुनिए:"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "ACE",
+        "BDF",
+        "GIK",
+        "MNO"
+      ],
+      "hi": [
+        "ACE",
+        "BDF",
+        "GIK",
+        "MNO"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "ACE, BDF and GIK skip one letter each time; MNO uses consecutive letters.",
+      "hi": "ACE, BDF और GIK में हर बार एक अक्षर छोड़ा गया है; MNO में लगातार अक्षर हैं।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-012",
+    "section": "reasoning",
+    "topic": "analogy-class",
+    "topicName": {
+      "en": "Analogy & Classification",
+      "hi": "सादृश्यता एवं वर्गीकरण"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Select the related word:\nBook : Author :: Painting : ?",
+      "hi": "संबंधित शब्द चुनिए:\nपुस्तक : लेखक :: चित्र : ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Canvas",
+        "Painter",
+        "Brush",
+        "Gallery"
+      ],
+      "hi": [
+        "कैनवास",
+        "चित्रकार",
+        "ब्रश",
+        "कला दीर्घा"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "A book is created by an author; a painting is created by a painter.",
+      "hi": "पुस्तक लेखक द्वारा रची जाती है; चित्र चित्रकार द्वारा।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-013",
+    "section": "reasoning",
+    "topic": "series",
+    "topicName": {
+      "en": "Series",
+      "hi": "श्रृंखला"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Find the next number:\n2, 6, 12, 20, 30, ?",
+      "hi": "अगली संख्या ज्ञात कीजिए:\n2, 6, 12, 20, 30, ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "40",
+        "42",
+        "44",
+        "36"
+      ],
+      "hi": [
+        "40",
+        "42",
+        "44",
+        "36"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Terms are n(n + 1): 1×2, 2×3, 3×4, 4×5, 5×6, so next is 6×7 = 42.",
+      "hi": "पद n(n + 1) हैं: 1×2, 2×3, 3×4, 4×5, 5×6; अगला 6×7 = 42."
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-014",
+    "section": "reasoning",
+    "topic": "series",
+    "topicName": {
+      "en": "Series",
+      "hi": "श्रृंखला"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Find the next number:\n1, 8, 27, 64, ?",
+      "hi": "अगली संख्या ज्ञात कीजिए:\n1, 8, 27, 64, ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "100",
+        "125",
+        "81",
+        "216"
+      ],
+      "hi": [
+        "100",
+        "125",
+        "81",
+        "216"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "These are cubes 1³, 2³, 3³, 4³, so next is 5³ = 125.",
+      "hi": "ये घन हैं 1³, 2³, 3³, 4³; अगला 5³ = 125."
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-015",
+    "section": "reasoning",
+    "topic": "series",
+    "topicName": {
+      "en": "Series",
+      "hi": "श्रृंखला"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Find the next letter:\nB, D, G, K, P, ?",
+      "hi": "अगला अक्षर ज्ञात कीजिए:\nB, D, G, K, P, ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "U",
+        "W",
+        "V",
+        "T"
+      ],
+      "hi": [
+        "U",
+        "W",
+        "V",
+        "T"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Positions 2, 4, 7, 11, 16 increase by 2, 3, 4, 5; next +6 gives 22 = V.",
+      "hi": "स्थान 2, 4, 7, 11, 16 क्रमशः 2, 3, 4, 5 बढ़ते हैं; अगला +6 = 22 = V."
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-016",
+    "section": "reasoning",
+    "topic": "series",
+    "topicName": {
+      "en": "Series",
+      "hi": "श्रृंखला"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Find the next number:\n64, 32, 16, 8, ?",
+      "hi": "अगली संख्या ज्ञात कीजिए:\n64, 32, 16, 8, ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "6",
+        "2",
+        "4",
+        "0"
+      ],
+      "hi": [
+        "6",
+        "2",
+        "4",
+        "0"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Each term is half of the previous one: 8 ÷ 2 = 4.",
+      "hi": "प्रत्येक पद पिछले का आधा है: 8 ÷ 2 = 4."
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-017",
+    "section": "reasoning",
+    "topic": "series",
+    "topicName": {
+      "en": "Series",
+      "hi": "श्रृंखला"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Find the next number:\n3, 6, 18, 72, ?",
+      "hi": "अगली संख्या ज्ञात कीजिए:\n3, 6, 18, 72, ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "288",
+        "360",
+        "216",
+        "144"
+      ],
+      "hi": [
+        "288",
+        "360",
+        "216",
+        "144"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Multiply by 2, 3, 4, then 5: 72 × 5 = 360.",
+      "hi": "क्रमशः 2, 3, 4 और फिर 5 से गुणा: 72 × 5 = 360."
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-018",
+    "section": "reasoning",
+    "topic": "series",
+    "topicName": {
+      "en": "Series",
+      "hi": "श्रृंखला"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Find the next term:\nAB, DE, GH, JK, ?",
+      "hi": "अगला पद ज्ञात कीजिए:\nAB, DE, GH, JK, ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "LM",
+        "MN",
+        "NO",
+        "KL"
+      ],
+      "hi": [
+        "LM",
+        "MN",
+        "NO",
+        "KL"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Each pair starts 3 letters after the previous one: A, D, G, J, M → MN.",
+      "hi": "हर जोड़ा पिछले से 3 अक्षर आगे शुरू होता है: A, D, G, J, M → MN."
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-019",
+    "section": "reasoning",
+    "topic": "math-ops",
+    "topicName": {
+      "en": "Mathematical Operations",
+      "hi": "गणितीय संक्रियाएँ"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "If A means '+', B means '−', C means '×' and D means '÷', find the value of:\n20 D 4 C 3 A 6 B 2",
+      "hi": "यदि A का अर्थ '+', B का अर्थ '−', C का अर्थ '×' और D का अर्थ '÷' हो, तो मान ज्ञात कीजिए:\n20 D 4 C 3 A 6 B 2"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "17",
+        "19",
+        "21",
+        "23"
+      ],
+      "hi": [
+        "17",
+        "19",
+        "21",
+        "23"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "20 ÷ 4 × 3 + 6 − 2 = 15 + 6 − 2 = 19.",
+      "hi": "20 ÷ 4 × 3 + 6 − 2 = 15 + 6 − 2 = 19."
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-020",
+    "section": "reasoning",
+    "topic": "math-ops",
+    "topicName": {
+      "en": "Mathematical Operations",
+      "hi": "गणितीय संक्रियाएँ"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "If 3 * 4 = 25 and 5 * 12 = 169, then 6 * 8 = ?",
+      "hi": "यदि 3 * 4 = 25 और 5 * 12 = 169, तो 6 * 8 = ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "48",
+        "100",
+        "14",
+        "64"
+      ],
+      "hi": [
+        "48",
+        "100",
+        "14",
+        "64"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The rule is a² + b²: 9 + 16 = 25, 25 + 144 = 169, so 36 + 64 = 100.",
+      "hi": "नियम a² + b² है: 9 + 16 = 25, 25 + 144 = 169, अतः 36 + 64 = 100."
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-021",
+    "section": "reasoning",
+    "topic": "math-ops",
+    "topicName": {
+      "en": "Mathematical Operations",
+      "hi": "गणितीय संक्रियाएँ"
+    },
+    "difficulty": "hard",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Which two signs should be interchanged to make the equation correct?\n8 + 6 × 2 − 4 ÷ 2 = 48",
+      "hi": "समीकरण को सही करने के लिए किन दो चिह्नों को आपस में बदलना होगा?\n8 + 6 × 2 − 4 ÷ 2 = 48"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "+ and ×",
+        "− and ÷",
+        "× and ÷",
+        "+ and −"
+      ],
+      "hi": [
+        "+ और ×",
+        "− और ÷",
+        "× और ÷",
+        "+ और −"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Swapping + and ×: 8 × 6 + 2 − 4 ÷ 2 = 48 + 2 − 2 = 48. No other swap gives 48.",
+      "hi": "+ और × बदलने पर: 8 × 6 + 2 − 4 ÷ 2 = 48 + 2 − 2 = 48. कोई अन्य बदलाव 48 नहीं देता।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-022",
+    "section": "reasoning",
+    "topic": "math-ops",
+    "topicName": {
+      "en": "Mathematical Operations",
+      "hi": "गणितीय संक्रियाएँ"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "If P means '÷', Q means '×', R means '+' and S means '−', find the value of:\n36 P 4 Q 2 R 5 S 3",
+      "hi": "यदि P का अर्थ '÷', Q का अर्थ '×', R का अर्थ '+' और S का अर्थ '−' हो, तो मान ज्ञात कीजिए:\n36 P 4 Q 2 R 5 S 3"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "18",
+        "20",
+        "22",
+        "24"
+      ],
+      "hi": [
+        "18",
+        "20",
+        "22",
+        "24"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "36 ÷ 4 × 2 + 5 − 3 = 18 + 5 − 3 = 20.",
+      "hi": "36 ÷ 4 × 2 + 5 − 3 = 18 + 5 − 3 = 20."
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-023",
+    "section": "reasoning",
+    "topic": "math-ops",
+    "topicName": {
+      "en": "Mathematical Operations",
+      "hi": "गणितीय संक्रियाएँ"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "If 5 # 3 = 16 and 6 # 2 = 16, then 7 # 4 = ?",
+      "hi": "यदि 5 # 3 = 16 और 6 # 2 = 16, तो 7 # 4 = ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "22",
+        "28",
+        "33",
+        "11"
+      ],
+      "hi": [
+        "22",
+        "28",
+        "33",
+        "11"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "The rule is 2(a + b): 2 × 8 = 16 and 2 × 8 = 16, so 2 × 11 = 22.",
+      "hi": "नियम 2(a + b) है: 2 × 8 = 16 और 2 × 8 = 16, अतः 2 × 11 = 22."
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-024",
+    "section": "reasoning",
+    "topic": "math-ops",
+    "topicName": {
+      "en": "Mathematical Operations",
+      "hi": "गणितीय संक्रियाएँ"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Select the related number:\n9 : 80 :: 10 : ?",
+      "hi": "संबंधित संख्या चुनिए:\n9 : 80 :: 10 : ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "90",
+        "99",
+        "100",
+        "101"
+      ],
+      "hi": [
+        "90",
+        "99",
+        "100",
+        "101"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The rule is n² − 1: 81 − 1 = 80, so 100 − 1 = 99.",
+      "hi": "नियम n² − 1 है: 81 − 1 = 80, अतः 100 − 1 = 99."
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-025",
+    "section": "reasoning",
+    "topic": "blood-relations",
+    "topicName": {
+      "en": "Blood Relations",
+      "hi": "रक्त संबंध"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "A is the father of B. B is the sister of C. C is the husband of D. How is D related to A?",
+      "hi": "A, B का पिता है। B, C की बहन है। C, D का पति है। D का A से क्या संबंध है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Daughter",
+        "Daughter-in-law",
+        "Niece",
+        "Sister"
+      ],
+      "hi": [
+        "पुत्री",
+        "पुत्रवधू",
+        "भतीजी",
+        "बहन"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "C is A's son (B's brother), and D is C's wife, so D is A's daughter-in-law.",
+      "hi": "C, A का पुत्र है (B का भाई), और D, C की पत्नी है; अतः D, A की पुत्रवधू है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-026",
+    "section": "reasoning",
+    "topic": "blood-relations",
+    "topicName": {
+      "en": "Blood Relations",
+      "hi": "रक्त संबंध"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "X is the brother of Y. Y is the daughter of Z. Z is the wife of W. How is Z related to X?",
+      "hi": "X, Y का भाई है। Y, Z की पुत्री है। Z, W की पत्नी है। Z का X से क्या संबंध है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Sister",
+        "Aunt",
+        "Mother",
+        "Grandmother"
+      ],
+      "hi": [
+        "बहन",
+        "चाची",
+        "माँ",
+        "दादी"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "X and Y are siblings, and Z is Y's mother (Z is a woman, W's wife). So Z is X's mother.",
+      "hi": "X और Y भाई-बहन हैं, और Z, Y की माँ है (Z महिला है, W की पत्नी)। अतः Z, X की माँ है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-027",
+    "section": "reasoning",
+    "topic": "blood-relations",
+    "topicName": {
+      "en": "Blood Relations",
+      "hi": "रक्त संबंध"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Pointing to a photograph, Rahul says, 'She is the daughter of my grandfather's only son.' How is the girl related to Rahul?",
+      "hi": "एक तस्वीर की ओर इशारा करते हुए राहुल कहता है, 'यह मेरे दादा के इकलौते पुत्र की पुत्री है।' लड़की का राहुल से क्या संबंध है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Cousin",
+        "Sister",
+        "Niece",
+        "Aunt"
+      ],
+      "hi": [
+        "चचेरी बहन",
+        "बहन",
+        "भतीजी",
+        "बुआ"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Rahul's grandfather's only son is Rahul's father, so the girl is Rahul's sister.",
+      "hi": "राहुल के दादा का इकलौता पुत्र राहुल का पिता है, अतः लड़की राहुल की बहन है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-028",
+    "section": "reasoning",
+    "topic": "blood-relations",
+    "topicName": {
+      "en": "Blood Relations",
+      "hi": "रक्त संबंध"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "'P × Q' means P is the mother of Q, 'P + Q' means P is the father of Q and 'P − Q' means P is the brother of Q. In 'A + B − C', how is A related to C?",
+      "hi": "'P × Q' का अर्थ P, Q की माँ है; 'P + Q' का अर्थ P, Q का पिता है; और 'P − Q' का अर्थ P, Q का भाई है। 'A + B − C' में A का C से क्या संबंध है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Father",
+        "Brother",
+        "Uncle",
+        "Grandfather"
+      ],
+      "hi": [
+        "पिता",
+        "भाई",
+        "चाचा",
+        "दादा"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "A is the father of B, and B is the brother of C, so A is also the father of C.",
+      "hi": "A, B का पिता है और B, C का भाई है; अतः A, C का भी पिता है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-029",
+    "section": "reasoning",
+    "topic": "blood-relations",
+    "topicName": {
+      "en": "Blood Relations",
+      "hi": "रक्त संबंध"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "N is a woman. M's mother is N's only daughter. How is N related to M?",
+      "hi": "N एक महिला है। M की माँ, N की इकलौती पुत्री है। N का M से क्या संबंध है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Mother",
+        "Aunt",
+        "Maternal grandmother",
+        "Sister"
+      ],
+      "hi": [
+        "माँ",
+        "मौसी",
+        "नानी",
+        "बहन"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "N is the mother of M's mother, i.e. M's maternal grandmother.",
+      "hi": "N, M की माँ की माँ है, अर्थात् M की नानी।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-030",
+    "section": "reasoning",
+    "topic": "blood-relations",
+    "topicName": {
+      "en": "Blood Relations",
+      "hi": "रक्त संबंध"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "How is Ravi related to the son of his father's sister?",
+      "hi": "रवि अपने पिता की बहन के पुत्र का क्या लगता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Brother",
+        "Nephew",
+        "Cousin",
+        "Uncle"
+      ],
+      "hi": [
+        "भाई",
+        "भतीजा",
+        "ममेरा/फुफेरा भाई (कज़िन)",
+        "चाचा"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "His father's sister is his aunt (bua); her son is his cousin, and Ravi is that boy's cousin too.",
+      "hi": "पिता की बहन उसकी बुआ है; उनका पुत्र उसका फुफेरा भाई (कज़िन) है, और रवि भी उसका कज़िन है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-031",
+    "section": "reasoning",
+    "topic": "direction-sense",
+    "topicName": {
+      "en": "Direction Sense",
+      "hi": "दिशा ज्ञान"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Mohan walks 6 km south, then turns left and walks 8 km. How far is he from the starting point?",
+      "hi": "मोहन 6 किमी दक्षिण चलता है, फिर बाएँ मुड़कर 8 किमी चलता है। वह प्रारंभिक बिंदु से कितनी दूर है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "14 km",
+        "10 km",
+        "2 km",
+        "12 km"
+      ],
+      "hi": [
+        "14 किमी",
+        "10 किमी",
+        "2 किमी",
+        "12 किमी"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Turning left from south means facing east. Distance = √(6² + 8²) = 10 km.",
+      "hi": "दक्षिण से बाएँ मुड़ने पर दिशा पूर्व होती है। दूरी = √(6² + 8²) = 10 किमी।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-032",
+    "section": "reasoning",
+    "topic": "direction-sense",
+    "topicName": {
+      "en": "Direction Sense",
+      "hi": "दिशा ज्ञान"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Starting from a point, Rita walks 4 km west, then 3 km north, then 4 km east. Where is she now with respect to the starting point?",
+      "hi": "एक बिंदु से रीता 4 किमी पश्चिम, फिर 3 किमी उत्तर, फिर 4 किमी पूर्व चलती है। अब वह प्रारंभिक बिंदु के सापेक्ष कहाँ है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "3 km north",
+        "3 km south",
+        "4 km east",
+        "7 km north"
+      ],
+      "hi": [
+        "3 किमी उत्तर",
+        "3 किमी दक्षिण",
+        "4 किमी पूर्व",
+        "7 किमी उत्तर"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "The 4 km west and 4 km east cancel out, leaving her 3 km north of the start.",
+      "hi": "4 किमी पश्चिम और 4 किमी पूर्व एक-दूसरे को निरस्त कर देते हैं; वह प्रारंभ से 3 किमी उत्तर में है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-033",
+    "section": "reasoning",
+    "topic": "direction-sense",
+    "topicName": {
+      "en": "Direction Sense",
+      "hi": "दिशा ज्ञान"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "A man is facing west. He turns 90° clockwise and then 180°. Which direction is he facing now?",
+      "hi": "एक व्यक्ति पश्चिम की ओर मुख करके खड़ा है। वह 90° दक्षिणावर्त घूमता है और फिर 180°। अब उसका मुख किस दिशा में है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "hi": [
+        "उत्तर",
+        "दक्षिण",
+        "पूर्व",
+        "पश्चिम"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "West turned 90° clockwise is north; turning 180° from north gives south.",
+      "hi": "पश्चिम से 90° दक्षिणावर्त = उत्तर; उत्तर से 180° = दक्षिण।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-034",
+    "section": "reasoning",
+    "topic": "direction-sense",
+    "topicName": {
+      "en": "Direction Sense",
+      "hi": "दिशा ज्ञान"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "One evening before sunset, Ajay stood with his shadow falling exactly to his right. Which direction was he facing?",
+      "hi": "एक शाम सूर्यास्त से पहले अजय खड़ा था और उसकी परछाईं ठीक उसके दाईं ओर पड़ रही थी। उसका मुख किस दिशा में था?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "South",
+        "North",
+        "East",
+        "West"
+      ],
+      "hi": [
+        "दक्षिण",
+        "उत्तर",
+        "पूर्व",
+        "पश्चिम"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "In the evening the sun is in the west, so shadows fall to the east. With east on his right, he is facing north.",
+      "hi": "शाम को सूर्य पश्चिम में होता है, अतः परछाईं पूर्व की ओर पड़ती है। पूर्व दाईं ओर हो तो मुख उत्तर की ओर है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-035",
+    "section": "reasoning",
+    "topic": "direction-sense",
+    "topicName": {
+      "en": "Direction Sense",
+      "hi": "दिशा ज्ञान"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "A is to the north of B, and C is to the east of A. In which direction is C with respect to B?",
+      "hi": "A, B के उत्तर में है और C, A के पूर्व में है। C, B के सापेक्ष किस दिशा में है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "North-West",
+        "South-East",
+        "North-East",
+        "South-West"
+      ],
+      "hi": [
+        "उत्तर-पश्चिम",
+        "दक्षिण-पूर्व",
+        "उत्तर-पूर्व",
+        "दक्षिण-पश्चिम"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "C is north (via A) and east of B, so C is north-east of B.",
+      "hi": "C, B से उत्तर (A के माध्यम से) और पूर्व में है, अतः उत्तर-पूर्व में।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-036",
+    "section": "reasoning",
+    "topic": "direction-sense",
+    "topicName": {
+      "en": "Direction Sense",
+      "hi": "दिशा ज्ञान"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Town Q is 10 km south of town P, and town R is 10 km east of Q. In which direction is R from P?",
+      "hi": "नगर Q, नगर P से 10 किमी दक्षिण में है, और नगर R, Q से 10 किमी पूर्व में है। R, P से किस दिशा में है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "South-East",
+        "North-East",
+        "South-West",
+        "East"
+      ],
+      "hi": [
+        "दक्षिण-पूर्व",
+        "उत्तर-पूर्व",
+        "दक्षिण-पश्चिम",
+        "पूर्व"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "R is 10 km south and 10 km east of P, so it lies to the south-east.",
+      "hi": "R, P से 10 किमी दक्षिण और 10 किमी पूर्व में है, अतः दक्षिण-पूर्व में।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-037",
+    "section": "reasoning",
+    "topic": "syllogism-venn",
+    "topicName": {
+      "en": "Syllogism & Venn Diagrams",
+      "hi": "न्याय निगमन एवं वेन आरेख"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Statements:\n1. All dogs are animals.\n2. Some animals are wild.\nConclusions:\nI. Some dogs are wild.\nII. All animals are dogs.",
+      "hi": "कथन:\n1. सभी कुत्ते जानवर हैं।\n2. कुछ जानवर जंगली हैं।\nनिष्कर्ष:\nI. कुछ कुत्ते जंगली हैं।\nII. सभी जानवर कुत्ते हैं।"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow",
+        "Neither conclusion I nor II follows"
+      ],
+      "hi": [
+        "केवल निष्कर्ष I अनुसरण करता है",
+        "केवल निष्कर्ष II अनुसरण करता है",
+        "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+        "न तो निष्कर्ष I और न ही II अनुसरण करता है"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "The wild animals need not include any dogs, so I does not follow. Dogs are only some animals, so II does not follow.",
+      "hi": "जंगली जानवरों में कुत्ते होना आवश्यक नहीं, अतः I नहीं। कुत्ते जानवरों का केवल एक भाग हैं, अतः II भी नहीं।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-038",
+    "section": "reasoning",
+    "topic": "syllogism-venn",
+    "topicName": {
+      "en": "Syllogism & Venn Diagrams",
+      "hi": "न्याय निगमन एवं वेन आरेख"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Statements:\n1. No fruit is a vegetable.\n2. All apples are fruits.\nConclusions:\nI. No apple is a vegetable.\nII. Some fruits are apples.",
+      "hi": "कथन:\n1. कोई फल सब्ज़ी नहीं है।\n2. सभी सेब फल हैं।\nनिष्कर्ष:\nI. कोई सेब सब्ज़ी नहीं है।\nII. कुछ फल सेब हैं।"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow",
+        "Neither conclusion I nor II follows"
+      ],
+      "hi": [
+        "केवल निष्कर्ष I अनुसरण करता है",
+        "केवल निष्कर्ष II अनुसरण करता है",
+        "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+        "न तो निष्कर्ष I और न ही II अनुसरण करता है"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Apples lie inside fruits, which do not touch vegetables, so I follows. Since all apples are fruits, some fruits are apples, so II follows.",
+      "hi": "सेब फलों के अंदर हैं और फल सब्ज़ियों से अलग हैं, अतः I सही। सभी सेब फल हैं, तो कुछ फल सेब हैं, अतः II भी सही।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-039",
+    "section": "reasoning",
+    "topic": "syllogism-venn",
+    "topicName": {
+      "en": "Syllogism & Venn Diagrams",
+      "hi": "न्याय निगमन एवं वेन आरेख"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Statements:\n1. Some boys are tall.\n2. All tall persons are strong.\nConclusions:\nI. Some boys are strong.\nII. All strong persons are boys.",
+      "hi": "कथन:\n1. कुछ लड़के लंबे हैं।\n2. सभी लंबे व्यक्ति बलवान हैं।\nनिष्कर्ष:\nI. कुछ लड़के बलवान हैं।\nII. सभी बलवान व्यक्ति लड़के हैं।"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow",
+        "Neither conclusion I nor II follows"
+      ],
+      "hi": [
+        "केवल निष्कर्ष I अनुसरण करता है",
+        "केवल निष्कर्ष II अनुसरण करता है",
+        "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+        "न तो निष्कर्ष I और न ही II अनुसरण करता है"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "The tall boys are strong, so I follows. Nothing says all strong persons are boys, so II does not follow.",
+      "hi": "लंबे लड़के बलवान हैं, अतः I सही। सभी बलवान लड़के हों, ऐसा नहीं कहा गया, अतः II नहीं।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-040",
+    "section": "reasoning",
+    "topic": "syllogism-venn",
+    "topicName": {
+      "en": "Syllogism & Venn Diagrams",
+      "hi": "न्याय निगमन एवं वेन आरेख"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Which arrangement of circles best represents the relationship among Mammals, Dogs and Cats?",
+      "hi": "स्तनधारी, कुत्ते और बिल्लियाँ के बीच संबंध को वृत्तों की कौन सी व्यवस्था सबसे अच्छी तरह दर्शाती है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Two separate circles inside a bigger circle",
+        "Three separate circles",
+        "Three concentric circles",
+        "Two overlapping circles inside a bigger circle"
+      ],
+      "hi": [
+        "एक बड़े वृत्त के अंदर दो अलग-अलग वृत्त",
+        "तीन अलग-अलग वृत्त",
+        "तीन संकेंद्रीय वृत्त",
+        "एक बड़े वृत्त के अंदर दो प्रतिच्छेदी वृत्त"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Dogs and cats are both mammals but no dog is a cat, so two separate circles lie inside the Mammals circle.",
+      "hi": "कुत्ते और बिल्लियाँ दोनों स्तनधारी हैं पर कोई कुत्ता बिल्ली नहीं, अतः स्तनधारी के वृत्त के अंदर दो अलग वृत्त।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-041",
+    "section": "reasoning",
+    "topic": "syllogism-venn",
+    "topicName": {
+      "en": "Syllogism & Venn Diagrams",
+      "hi": "न्याय निगमन एवं वेन आरेख"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Which arrangement of circles best represents the relationship among Kerala, India and Asia?",
+      "hi": "केरल, भारत और एशिया के बीच संबंध को वृत्तों की कौन सी व्यवस्था सबसे अच्छी तरह दर्शाती है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Three separate circles",
+        "Two overlapping circles and one separate",
+        "Three concentric circles",
+        "Two separate circles inside a bigger circle"
+      ],
+      "hi": [
+        "तीन अलग-अलग वृत्त",
+        "दो प्रतिच्छेदी वृत्त और एक अलग",
+        "तीन संकेंद्रीय वृत्त",
+        "एक बड़े वृत्त के अंदर दो अलग वृत्त"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Kerala is part of India, which is part of Asia, so the three circles lie one inside another.",
+      "hi": "केरल भारत का भाग है और भारत एशिया का, अतः तीनों वृत्त एक के अंदर एक हैं।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-042",
+    "section": "reasoning",
+    "topic": "syllogism-venn",
+    "topicName": {
+      "en": "Syllogism & Venn Diagrams",
+      "hi": "न्याय निगमन एवं वेन आरेख"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Statements:\n1. All pens are pencils.\n2. No pencil is an eraser.\nConclusions:\nI. No pen is an eraser.\nII. Some pencils are pens.",
+      "hi": "कथन:\n1. सभी पेन पेंसिल हैं।\n2. कोई पेंसिल रबड़ नहीं है।\nनिष्कर्ष:\nI. कोई पेन रबड़ नहीं है।\nII. कुछ पेंसिल पेन हैं।"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow",
+        "Neither conclusion I nor II follows"
+      ],
+      "hi": [
+        "केवल निष्कर्ष I अनुसरण करता है",
+        "केवल निष्कर्ष II अनुसरण करता है",
+        "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+        "न तो निष्कर्ष I और न ही II अनुसरण करता है"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Pens lie inside pencils, which are apart from erasers, so I follows. All pens are pencils, so some pencils are pens: II follows.",
+      "hi": "पेन पेंसिलों के अंदर हैं जो रबड़ से अलग हैं, अतः I सही। सभी पेन पेंसिल हैं, तो कुछ पेंसिल पेन हैं: II सही।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-043",
+    "section": "reasoning",
+    "topic": "seating-puzzle",
+    "topicName": {
+      "en": "Seating, Ranking & Puzzles",
+      "hi": "बैठक व्यवस्था, रैंकिंग एवं पहेली"
+    },
+    "difficulty": "hard",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "In a row, A is 7th from the left and B is 12th from the right. When they interchange their positions, A becomes 15th from the left. How many people are in the row?",
+      "hi": "एक पंक्ति में A बाएँ से 7वें और B दाएँ से 12वें स्थान पर है। स्थान बदलने पर A बाएँ से 15वें स्थान पर आ जाता है। पंक्ति में कितने लोग हैं?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "25",
+        "26",
+        "27",
+        "28"
+      ],
+      "hi": [
+        "25",
+        "26",
+        "27",
+        "28"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "A takes B's old place, which is 15th from the left and 12th from the right. Total = 15 + 12 − 1 = 26.",
+      "hi": "A, B के पुराने स्थान पर आता है, जो बाएँ से 15वाँ और दाएँ से 12वाँ है। कुल = 15 + 12 − 1 = 26."
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-044",
+    "section": "reasoning",
+    "topic": "seating-puzzle",
+    "topicName": {
+      "en": "Seating, Ranking & Puzzles",
+      "hi": "बैठक व्यवस्था, रैंकिंग एवं पहेली"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Five people sit in a row facing north. S is at the left end. T sits immediately to the right of S. P sits immediately to the right of T. Q sits to the right of P and to the left of R. Who sits in the middle?",
+      "hi": "पाँच व्यक्ति उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। S बाएँ छोर पर है। T, S के ठीक दाईं ओर है। P, T के ठीक दाईं ओर है। Q, P के दाईं ओर और R के बाईं ओर है। बीच में कौन है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "T",
+        "P",
+        "Q",
+        "R"
+      ],
+      "hi": [
+        "T",
+        "P",
+        "Q",
+        "R"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The order from the left is S, T, P, Q, R, so P is in the middle.",
+      "hi": "बाएँ से क्रम S, T, P, Q, R है, अतः बीच में P है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-045",
+    "section": "reasoning",
+    "topic": "seating-puzzle",
+    "topicName": {
+      "en": "Seating, Ranking & Puzzles",
+      "hi": "बैठक व्यवस्था, रैंकिंग एवं पहेली"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "A is taller than B but shorter than C. D is the shortest. E is taller than C. Who is the tallest?",
+      "hi": "A, B से लंबा पर C से छोटा है। D सबसे छोटा है। E, C से लंबा है। सबसे लंबा कौन है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "A",
+        "C",
+        "E",
+        "B"
+      ],
+      "hi": [
+        "A",
+        "C",
+        "E",
+        "B"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "E > C > A > B > D, so E is the tallest.",
+      "hi": "E > C > A > B > D, अतः E सबसे लंबा है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-046",
+    "section": "reasoning",
+    "topic": "seating-puzzle",
+    "topicName": {
+      "en": "Seating, Ranking & Puzzles",
+      "hi": "बैठक व्यवस्था, रैंकिंग एवं पहेली"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "In a class of 40 students, Neha's rank is 9th from the top. What is her rank from the bottom?",
+      "hi": "40 विद्यार्थियों की कक्षा में नेहा का स्थान ऊपर से 9वाँ है। नीचे से उसका स्थान क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "31st",
+        "32nd",
+        "33rd",
+        "30th"
+      ],
+      "hi": [
+        "31वाँ",
+        "32वाँ",
+        "33वाँ",
+        "30वाँ"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Rank from bottom = 40 − 9 + 1 = 32.",
+      "hi": "नीचे से स्थान = 40 − 9 + 1 = 32."
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-047",
+    "section": "reasoning",
+    "topic": "seating-puzzle",
+    "topicName": {
+      "en": "Seating, Ranking & Puzzles",
+      "hi": "बैठक व्यवस्था, रैंकिंग एवं पहेली"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "A, B, C and D sit around a circular table facing the centre. B is to the immediate right of A, and C sits opposite A. Who sits opposite B?",
+      "hi": "A, B, C और D एक गोल मेज़ के चारों ओर केंद्र की ओर मुख करके बैठे हैं। B, A के ठीक दाईं ओर है और C, A के सामने है। B के सामने कौन है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "A",
+        "C",
+        "D",
+        "Cannot be determined"
+      ],
+      "hi": [
+        "A",
+        "C",
+        "D",
+        "निर्धारित नहीं किया जा सकता"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "With four seats, A's two neighbours are B and D, and C is opposite A. So B and D are opposite each other.",
+      "hi": "चार स्थानों में A के दोनों पड़ोसी B और D हैं, और C, A के सामने। अतः B और D आमने-सामने हैं।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-048",
+    "section": "reasoning",
+    "topic": "seating-puzzle",
+    "topicName": {
+      "en": "Seating, Ranking & Puzzles",
+      "hi": "बैठक व्यवस्था, रैंकिंग एवं पहेली"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "P is heavier than Q. R is lighter than Q. S is heavier than P. Who is the lightest?",
+      "hi": "P, Q से भारी है। R, Q से हल्का है। S, P से भारी है। सबसे हल्का कौन है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "P",
+        "Q",
+        "R",
+        "S"
+      ],
+      "hi": [
+        "P",
+        "Q",
+        "R",
+        "S"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "S > P > Q > R, so R is the lightest.",
+      "hi": "S > P > Q > R, अतः R सबसे हल्का है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-049",
+    "section": "reasoning",
+    "topic": "statement-concl",
+    "topicName": {
+      "en": "Statements, Conclusions & Assumptions",
+      "hi": "कथन, निष्कर्ष एवं पूर्वधारणा"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Statement: Smoking is injurious to health.\nConclusions:\nI. Smoking can harm the body.\nII. Everyone who smokes will die young.",
+      "hi": "कथन: धूम्रपान स्वास्थ्य के लिए हानिकारक है।\nनिष्कर्ष:\nI. धूम्रपान शरीर को नुकसान पहुँचा सकता है।\nII. धूम्रपान करने वाला हर व्यक्ति कम उम्र में मर जाएगा।"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow",
+        "Neither conclusion I nor II follows"
+      ],
+      "hi": [
+        "केवल निष्कर्ष I अनुसरण करता है",
+        "केवल निष्कर्ष II अनुसरण करता है",
+        "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+        "न तो निष्कर्ष I और न ही II अनुसरण करता है"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "I restates the statement. II is an extreme generalisation not supported by it.",
+      "hi": "I कथन को ही दोहराता है। II एक अतिशयोक्तिपूर्ण सामान्यीकरण है जिसका कथन समर्थन नहीं करता।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-050",
+    "section": "reasoning",
+    "topic": "statement-concl",
+    "topicName": {
+      "en": "Statements, Conclusions & Assumptions",
+      "hi": "कथन, निष्कर्ष एवं पूर्वधारणा"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Statement: The railways have introduced Vande Bharat trains to reduce travel time between major cities.\nConclusions:\nI. Vande Bharat trains are faster than many existing trains.\nII. All other trains between these cities will be withdrawn.",
+      "hi": "कथन: बड़े शहरों के बीच यात्रा समय घटाने के लिए रेलवे ने वंदे भारत ट्रेनें शुरू की हैं।\nनिष्कर्ष:\nI. वंदे भारत ट्रेनें कई मौजूदा ट्रेनों से तेज़ हैं।\nII. इन शहरों के बीच अन्य सभी ट्रेनें बंद कर दी जाएँगी।"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow",
+        "Neither conclusion I nor II follows"
+      ],
+      "hi": [
+        "केवल निष्कर्ष I अनुसरण करता है",
+        "केवल निष्कर्ष II अनुसरण करता है",
+        "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+        "न तो निष्कर्ष I और न ही II अनुसरण करता है"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Reducing travel time implies the trains are faster (I). Nothing suggests other trains will be withdrawn (II).",
+      "hi": "यात्रा समय घटाने का अर्थ है कि ये तेज़ हैं (I)। अन्य ट्रेनें बंद होने का कोई संकेत नहीं (II)।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-051",
+    "section": "reasoning",
+    "topic": "statement-concl",
+    "topicName": {
+      "en": "Statements, Conclusions & Assumptions",
+      "hi": "कथन, निष्कर्ष एवं पूर्वधारणा"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Statement: \"Please carry a valid photo ID while travelling in reserved coaches.\" — A railway notice\nAssumptions:\nI. Ticket checkers may ask passengers to show an ID.\nII. Some people may try to travel on tickets booked in another person’s name.",
+      "hi": "कथन: \"आरक्षित डिब्बों में यात्रा करते समय वैध फ़ोटो पहचान पत्र साथ रखें।\" — रेलवे सूचना\nपूर्वधारणाएँ:\nI. टिकट जाँचकर्ता यात्रियों से पहचान पत्र माँग सकते हैं।\nII. कुछ लोग किसी अन्य व्यक्ति के नाम पर बुक टिकट पर यात्रा करने का प्रयास कर सकते हैं।"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Only assumption I is implicit",
+        "Only assumption II is implicit",
+        "Both I and II are implicit",
+        "Neither I nor II is implicit"
+      ],
+      "hi": [
+        "केवल पूर्वधारणा I निहित है",
+        "केवल पूर्वधारणा II निहित है",
+        "I और II दोनों निहित हैं",
+        "न तो I और न ही II निहित है"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The notice assumes IDs will be checked (I) and that this is needed because tickets could be misused by others (II).",
+      "hi": "सूचना मानती है कि पहचान पत्र जाँचे जाएँगे (I) और यह इसलिए आवश्यक है क्योंकि टिकटों का दुरुपयोग हो सकता है (II)।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-052",
+    "section": "reasoning",
+    "topic": "statement-concl",
+    "topicName": {
+      "en": "Statements, Conclusions & Assumptions",
+      "hi": "कथन, निष्कर्ष एवं पूर्वधारणा"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Statement: Several passengers fell ill after eating food from a station canteen.\nCourses of action:\nI. Food safety officials should inspect the canteen.\nII. All station canteens in the country should be closed.",
+      "hi": "कथन: स्टेशन की एक कैंटीन का खाना खाने के बाद कई यात्री बीमार पड़ गए।\nकार्यवाहियाँ:\nI. खाद्य सुरक्षा अधिकारियों को कैंटीन का निरीक्षण करना चाहिए।\nII. देश की सभी स्टेशन कैंटीन बंद कर देनी चाहिए।"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Only course of action I follows",
+        "Only course of action II follows",
+        "Both I and II follow",
+        "Neither I nor II follows"
+      ],
+      "hi": [
+        "केवल कार्यवाही I अनुसरण करती है",
+        "केवल कार्यवाही II अनुसरण करती है",
+        "I और II दोनों अनुसरण करती हैं",
+        "न तो I और न ही II अनुसरण करती है"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Inspecting the canteen addresses the problem (I). Closing every canteen in the country is an excessive, impractical step (II).",
+      "hi": "कैंटीन का निरीक्षण समस्या का समाधान है (I)। देश की सभी कैंटीन बंद करना अतिवादी और अव्यावहारिक कदम है (II)।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-053",
+    "section": "reasoning",
+    "topic": "statement-concl",
+    "topicName": {
+      "en": "Statements, Conclusions & Assumptions",
+      "hi": "कथन, निष्कर्ष एवं पूर्वधारणा"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Statement: All students who score above 90% will get a scholarship. Riya scored 92%.\nConclusions:\nI. Riya will get a scholarship.\nII. Riya is the class topper.",
+      "hi": "कथन: 90% से अधिक अंक पाने वाले सभी विद्यार्थियों को छात्रवृत्ति मिलेगी। रिया ने 92% अंक पाए।\nनिष्कर्ष:\nI. रिया को छात्रवृत्ति मिलेगी।\nII. रिया कक्षा में प्रथम है।"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow",
+        "Neither conclusion I nor II follows"
+      ],
+      "hi": [
+        "केवल निष्कर्ष I अनुसरण करता है",
+        "केवल निष्कर्ष II अनुसरण करता है",
+        "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+        "न तो निष्कर्ष I और न ही II अनुसरण करता है"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Riya scored above 90%, so she gets the scholarship (I). Others may have scored more than her, so II does not follow.",
+      "hi": "रिया के 90% से अधिक अंक हैं, अतः उसे छात्रवृत्ति मिलेगी (I)। दूसरों के अंक अधिक हो सकते हैं, अतः II नहीं।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-054",
+    "section": "reasoning",
+    "topic": "statement-concl",
+    "topicName": {
+      "en": "Statements, Conclusions & Assumptions",
+      "hi": "कथन, निष्कर्ष एवं पूर्वधारणा"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Statement: \"No parking here. Vehicles will be towed away.\" — A sign board\nAssumptions:\nI. Some people may park their vehicles at this place.\nII. The authority has the power to tow away vehicles.",
+      "hi": "कथन: \"यहाँ पार्किंग निषेध है। वाहन उठा लिए जाएँगे।\" — एक सूचना पट्ट\nपूर्वधारणाएँ:\nI. कुछ लोग यहाँ अपने वाहन खड़े कर सकते हैं।\nII. प्राधिकरण के पास वाहन उठाने का अधिकार है।"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Only assumption I is implicit",
+        "Only assumption II is implicit",
+        "Both I and II are implicit",
+        "Neither I nor II is implicit"
+      ],
+      "hi": [
+        "केवल पूर्वधारणा I निहित है",
+        "केवल पूर्वधारणा II निहित है",
+        "I और II दोनों निहित हैं",
+        "न तो I और न ही II निहित है"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The warning is put up because people might park there (I), and it threatens towing because the authority can do so (II).",
+      "hi": "चेतावनी इसलिए है क्योंकि लोग यहाँ वाहन खड़े कर सकते हैं (I), और वाहन उठाने की बात इसलिए क्योंकि प्राधिकरण ऐसा कर सकता है (II)।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-055",
+    "section": "reasoning",
+    "topic": "non-verbal",
+    "topicName": {
+      "en": "Non-Verbal Reasoning",
+      "hi": "अशाब्दिक तर्क"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Which of the following words will look exactly the same when seen in a vertical mirror placed beside it?",
+      "hi": "निम्नलिखित में से कौन सा शब्द उसके बगल में रखे ऊर्ध्वाधर दर्पण में बिल्कुल वैसा ही दिखेगा?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "MOM",
+        "DAD",
+        "BOB",
+        "NUN"
+      ],
+      "hi": [
+        "MOM",
+        "DAD",
+        "BOB",
+        "NUN"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "A vertical mirror reverses the order and flips each letter. MOM is a palindrome and M and O look the same when flipped. D, B and N do not.",
+      "hi": "ऊर्ध्वाधर दर्पण क्रम उलट देता है और हर अक्षर को पलट देता है। MOM पैलिंड्रोम है और M व O पलटने पर वैसे ही दिखते हैं। D, B और N नहीं।"
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-056",
+    "section": "reasoning",
+    "topic": "non-verbal",
+    "topicName": {
+      "en": "Non-Verbal Reasoning",
+      "hi": "अशाब्दिक तर्क"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "A square is divided into a 2 × 2 grid of four equal small squares. How many squares are there in all?",
+      "hi": "एक वर्ग को 2 × 2 ग्रिड में चार बराबर छोटे वर्गों में बाँटा गया है। कुल कितने वर्ग हैं?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ],
+      "hi": [
+        "4",
+        "5",
+        "6",
+        "8"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "There are 4 small squares plus the 1 large outer square: 5.",
+      "hi": "4 छोटे वर्ग और 1 बड़ा बाहरी वर्ग: कुल 5."
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-057",
+    "section": "reasoning",
+    "topic": "non-verbal",
+    "topicName": {
+      "en": "Non-Verbal Reasoning",
+      "hi": "अशाब्दिक तर्क"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "A line is drawn from the top vertex of a triangle to a point on its base. How many triangles are there in the figure?",
+      "hi": "एक त्रिभुज के शीर्ष से उसके आधार के एक बिंदु तक एक रेखा खींची गई है। आकृति में कुल कितने त्रिभुज हैं?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "hi": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The line creates 2 smaller triangles, and the original large triangle makes 3.",
+      "hi": "रेखा से 2 छोटे त्रिभुज बनते हैं, और मूल बड़ा त्रिभुज मिलाकर कुल 3."
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-058",
+    "section": "reasoning",
+    "topic": "non-verbal",
+    "topicName": {
+      "en": "Non-Verbal Reasoning",
+      "hi": "अशाब्दिक तर्क"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "A clock shows 3:40. What time will its mirror image (in a vertical mirror) show?",
+      "hi": "एक घड़ी 3:40 दिखा रही है। उसका दर्पण प्रतिबिंब (ऊर्ध्वाधर दर्पण में) कौन सा समय दिखाएगा?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "8:20",
+        "9:20",
+        "8:40",
+        "4:20"
+      ],
+      "hi": [
+        "8:20",
+        "9:20",
+        "8:40",
+        "4:20"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Mirror time = 11:60 − actual time = 11:60 − 3:40 = 8:20.",
+      "hi": "दर्पण समय = 11:60 − वास्तविक समय = 11:60 − 3:40 = 8:20."
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-059",
+    "section": "reasoning",
+    "topic": "non-verbal",
+    "topicName": {
+      "en": "Non-Verbal Reasoning",
+      "hi": "अशाब्दिक तर्क"
+    },
+    "difficulty": "hard",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "A cube painted on all faces is cut into 27 equal smaller cubes. How many small cubes have exactly two faces painted?",
+      "hi": "सभी फलकों पर रंगे एक घन को 27 बराबर छोटे घनों में काटा गया। कितने छोटे घनों के ठीक दो फलक रंगे हैं?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "8",
+        "12",
+        "6",
+        "1"
+      ],
+      "hi": [
+        "8",
+        "12",
+        "6",
+        "1"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Cubes with two painted faces sit on the edges (not corners): 12 edges × 1 = 12.",
+      "hi": "दो रंगे फलक वाले घन किनारों पर (कोनों को छोड़कर) होते हैं: 12 किनारे × 1 = 12."
+    }
+  },
+  {
+    "id": "ntpc-bank-reasoning-060",
+    "section": "reasoning",
+    "topic": "non-verbal",
+    "topicName": {
+      "en": "Non-Verbal Reasoning",
+      "hi": "अशाब्दिक तर्क"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "A cube painted on all faces is cut into 27 equal smaller cubes. How many small cubes have no face painted?",
+      "hi": "सभी फलकों पर रंगे एक घन को 27 बराबर छोटे घनों में काटा गया। कितने छोटे घनों का कोई भी फलक रंगा नहीं है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "0",
+        "1",
+        "6",
+        "8"
+      ],
+      "hi": [
+        "0",
+        "1",
+        "6",
+        "8"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Only the single central cube is hidden from all faces: (3 − 2)³ = 1.",
+      "hi": "केवल बीच का एक घन सभी फलकों से छिपा रहता है: (3 − 2)³ = 1."
+    }
+  }
+]

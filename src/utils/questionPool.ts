@@ -25,12 +25,38 @@ const BANK_LOADERS: Record<string, () => Promise<Question[]>> = {
     ]);
     return parts.flatMap((p) => p.default as unknown as Question[]);
   },
+  'rrb-ntpc': async () => {
+    const parts = await Promise.all([
+      import('../data/mock-tests/banks/rrb-ntpc-maths.json'),
+      import('../data/mock-tests/banks/rrb-ntpc-reasoning.json'),
+      import('../data/mock-tests/banks/rrb-ntpc-ga.json'),
+    ]);
+    return parts.flatMap((p) => p.default as unknown as Question[]);
+  },
 };
+
+/**
+ * Tests that share one bank. Sectional tests reuse the full mock's questions, so
+ * they draw from the same pool (filtered to their sections) and share
+ * seen-question tracking: a question met in a sectional counts as seen in the
+ * full mock too. Tests not listed here use their own id.
+ */
+const SHARED_POOLS: Record<string, string> = {
+  'rrb-ntpc-cbt1-mock-1': 'rrb-ntpc',
+  'rrb-ntpc-cbt1-maths-sectional': 'rrb-ntpc',
+  'rrb-ntpc-cbt1-reasoning-sectional': 'rrb-ntpc',
+  'rrb-ntpc-cbt1-ga-sectional': 'rrb-ntpc',
+};
+
+/** Key for this test's bank and its seen-question record on the device. */
+export function poolKey(manifest: TestManifest): string {
+  return SHARED_POOLS[manifest.id] ?? manifest.id;
+}
 
 const cache = new Map<string, Promise<Question[]>>();
 
 export function hasQuestionBank(manifest: TestManifest): boolean {
-  return manifest.id in BANK_LOADERS;
+  return poolKey(manifest) in BANK_LOADERS;
 }
 
 /** All questions an attempt of this test may be drawn from (authored paper first). */
@@ -38,7 +64,7 @@ export function loadQuestionPool(manifest: TestManifest): Promise<Question[]> {
   const cached = cache.get(manifest.id);
   if (cached) return cached;
 
-  const loader = BANK_LOADERS[manifest.id];
+  const loader = BANK_LOADERS[poolKey(manifest)];
   const promise = (loader ? loader() : Promise.resolve([]))
     .then((bank) => {
       const sectionIds = new Set(manifest.sections.map((s) => s.id));

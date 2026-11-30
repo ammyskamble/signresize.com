@@ -20,7 +20,7 @@ import {
   markQuestionsSeen,
 } from '../../utils/mockTestStorage';
 import { createPaperOrder, applyPaperOrder } from '../../utils/paperShuffle';
-import { loadQuestionPool, hasQuestionBank } from '../../utils/questionPool';
+import { loadQuestionPool, hasQuestionBank, poolKey } from '../../utils/questionPool';
 import { TcsIonPalette } from './TcsIonPalette';
 import {
   InstructionsModal,
@@ -88,7 +88,7 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
     loadQuestionPool(authoredManifest).then((questions) => {
       if (cancelled) return;
       setPool(questions);
-      const { lastSeen } = getSeenQuestions(authoredManifest.id);
+      const { lastSeen } = getSeenQuestions(poolKey(authoredManifest));
       setUnseenCount(questions.filter((q) => lastSeen[q.id] === undefined).length);
     });
     return () => {
@@ -107,11 +107,11 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
     const order = createPaperOrder(
       authoredManifest,
       questions,
-      getSeenQuestions(authoredManifest.id).lastSeen
+      getSeenQuestions(poolKey(authoredManifest)).lastSeen
     );
     const paper = applyPaperOrder(authoredManifest, order, questions) || authoredManifest;
-    markQuestionsSeen(authoredManifest.id, order.questionOrder);
-    const { lastSeen } = getSeenQuestions(authoredManifest.id);
+    markQuestionsSeen(poolKey(authoredManifest), order.questionOrder);
+    const { lastSeen } = getSeenQuestions(poolKey(authoredManifest));
     setUnseenCount(questions.filter((q) => lastSeen[q.id] === undefined).length);
 
     const initialResponses: Record<string, CandidateResponse> = {};

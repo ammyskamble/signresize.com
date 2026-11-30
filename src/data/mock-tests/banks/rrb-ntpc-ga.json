@@ -1,0 +1,2812 @@
+[
+  {
+    "id": "ntpc-bank-ga-001",
+    "section": "ga",
+    "topic": "current-affairs",
+    "topicName": {
+      "en": "Current Affairs",
+      "hi": "समसामयिकी"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Which team won the ICC Champions Trophy 2025?",
+      "hi": "ICC चैंपियंस ट्रॉफी 2025 किस टीम ने जीती?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Australia",
+        "New Zealand",
+        "India",
+        "Pakistan"
+      ],
+      "hi": [
+        "ऑस्ट्रेलिया",
+        "न्यूज़ीलैंड",
+        "भारत",
+        "पाकिस्तान"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "India beat New Zealand by four wickets in the final at Dubai on 9 March 2025.",
+      "hi": "भारत ने 9 मार्च 2025 को दुबई में फ़ाइनल में न्यूज़ीलैंड को चार विकेट से हराया।"
+    },
+    "asOf": "2025-03"
+  },
+  {
+    "id": "ntpc-bank-ga-002",
+    "section": "ga",
+    "topic": "current-affairs",
+    "topicName": {
+      "en": "Current Affairs",
+      "hi": "समसामयिकी"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Who was elected the 15th Vice-President of India in September 2025?",
+      "hi": "सितंबर 2025 में भारत के 15वें उपराष्ट्रपति के रूप में कौन चुने गए?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Jagdeep Dhankhar",
+        "C. P. Radhakrishnan",
+        "Om Birla",
+        "B. Sudershan Reddy"
+      ],
+      "hi": [
+        "जगदीप धनखड़",
+        "सी. पी. राधाकृष्णन",
+        "ओम बिरला",
+        "बी. सुदर्शन रेड्डी"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "C. P. Radhakrishnan, then Governor of Maharashtra, won the election on 9 September 2025 after Jagdeep Dhankhar resigned in July 2025.",
+      "hi": "जुलाई 2025 में जगदीप धनखड़ के इस्तीफ़े के बाद तत्कालीन महाराष्ट्र राज्यपाल सी. पी. राधाकृष्णन ने 9 सितंबर 2025 को चुनाव जीता।"
+    },
+    "asOf": "2025-09"
+  },
+  {
+    "id": "ntpc-bank-ga-003",
+    "section": "ga",
+    "topic": "current-affairs",
+    "topicName": {
+      "en": "Current Affairs",
+      "hi": "समसामयिकी"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Which Indian became the youngest undisputed World Chess Champion in December 2024?",
+      "hi": "दिसंबर 2024 में कौन भारतीय सबसे कम उम्र का निर्विवाद विश्व शतरंज चैंपियन बना?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "R. Praggnanandhaa",
+        "Arjun Erigaisi",
+        "D. Gukesh",
+        "Viswanathan Anand"
+      ],
+      "hi": [
+        "आर. प्रज्ञानानंद",
+        "अर्जुन एरिगैसी",
+        "डी. गुकेश",
+        "विश्वनाथन आनंद"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "D. Gukesh defeated China’s Ding Liren in Singapore to become world champion at 18.",
+      "hi": "डी. गुकेश ने सिंगापुर में चीन के डिंग लिरेन को हराकर 18 वर्ष की आयु में विश्व चैंपियनशिप जीती।"
+    },
+    "asOf": "2024-12"
+  },
+  {
+    "id": "ntpc-bank-ga-004",
+    "section": "ga",
+    "topic": "current-affairs",
+    "topicName": {
+      "en": "Current Affairs",
+      "hi": "समसामयिकी"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Under which mission did Group Captain Shubhanshu Shukla travel to the International Space Station in 2025?",
+      "hi": "ग्रुप कैप्टन शुभांशु शुक्ला 2025 में किस मिशन के तहत अंतर्राष्ट्रीय अंतरिक्ष स्टेशन गए?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Gaganyaan-1",
+        "Axiom Mission 4 (Ax-4)",
+        "Artemis II",
+        "Soyuz MS-27"
+      ],
+      "hi": [
+        "गगनयान-1",
+        "एक्सिओम मिशन 4 (Ax-4)",
+        "आर्टेमिस II",
+        "सोयुज़ MS-27"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Shubhanshu Shukla flew on Axiom Mission 4 in June–July 2025, becoming the first Indian to visit the ISS. Gaganyaan is ISRO’s own crewed programme.",
+      "hi": "शुभांशु शुक्ला जून–जुलाई 2025 में एक्सिओम मिशन 4 पर गए और ISS जाने वाले पहले भारतीय बने। गगनयान इसरो का अपना मानवयुक्त कार्यक्रम है।"
+    },
+    "asOf": "2025-07"
+  },
+  {
+    "id": "ntpc-bank-ga-005",
+    "section": "ga",
+    "topic": "current-affairs",
+    "topicName": {
+      "en": "Current Affairs",
+      "hi": "समसामयिकी"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "The Chenab Bridge, the world’s highest railway arch bridge, inaugurated in June 2025, is in:",
+      "hi": "जून 2025 में उद्घाटित विश्व का सबसे ऊँचा रेलवे आर्च पुल, चिनाब पुल, कहाँ है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Himachal Pradesh",
+        "Uttarakhand",
+        "Jammu and Kashmir",
+        "Sikkim"
+      ],
+      "hi": [
+        "हिमाचल प्रदेश",
+        "उत्तराखंड",
+        "जम्मू और कश्मीर",
+        "सिक्किम"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The Chenab Bridge in Reasi district, about 359 m above the river, is part of the Udhampur–Srinagar–Baramulla Rail Link.",
+      "hi": "रियासी ज़िले में नदी से लगभग 359 मीटर ऊँचा चिनाब पुल उधमपुर–श्रीनगर–बारामूला रेल लिंक का हिस्सा है।"
+    },
+    "asOf": "2025-06"
+  },
+  {
+    "id": "ntpc-bank-ga-006",
+    "section": "ga",
+    "topic": "current-affairs",
+    "topicName": {
+      "en": "Current Affairs",
+      "hi": "समसामयिकी"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "India’s first vertical-lift railway sea bridge, opened in April 2025, is the new:",
+      "hi": "अप्रैल 2025 में खुला भारत का पहला वर्टिकल-लिफ़्ट रेलवे समुद्री पुल कौन सा है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Pamban Bridge",
+        "Bogibeel Bridge",
+        "Atal Setu",
+        "Dhola–Sadiya Bridge"
+      ],
+      "hi": [
+        "पंबन पुल",
+        "बोगीबील पुल",
+        "अटल सेतु",
+        "ढोला–सदिया पुल"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "The new Pamban Bridge links Rameswaram island with mainland Tamil Nadu; its central span lifts vertically to let ships pass.",
+      "hi": "नया पंबन पुल रामेश्वरम द्वीप को तमिलनाडु की मुख्य भूमि से जोड़ता है; जहाज़ों के लिए इसका मध्य भाग ऊपर उठता है।"
+    },
+    "asOf": "2025-04"
+  },
+  {
+    "id": "ntpc-bank-ga-007",
+    "section": "ga",
+    "topic": "current-affairs",
+    "topicName": {
+      "en": "Current Affairs",
+      "hi": "समसामयिकी"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Who presented the Union Budget 2025–26 in Parliament?",
+      "hi": "संसद में केंद्रीय बजट 2025–26 किसने प्रस्तुत किया?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Piyush Goyal",
+        "Nirmala Sitharaman",
+        "Arun Jaitley",
+        "Pankaj Chaudhary"
+      ],
+      "hi": [
+        "पीयूष गोयल",
+        "निर्मला सीतारमण",
+        "अरुण जेटली",
+        "पंकज चौधरी"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Finance Minister Nirmala Sitharaman presented the Budget on 1 February 2025, her eighth consecutive budget.",
+      "hi": "वित्त मंत्री निर्मला सीतारमण ने 1 फ़रवरी 2025 को अपना लगातार आठवाँ बजट प्रस्तुत किया।"
+    },
+    "asOf": "2025-02"
+  },
+  {
+    "id": "ntpc-bank-ga-008",
+    "section": "ga",
+    "topic": "current-affairs",
+    "topicName": {
+      "en": "Current Affairs",
+      "hi": "समसामयिकी"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Where was the Maha Kumbh Mela of 2025 held?",
+      "hi": "महाकुंभ मेला 2025 कहाँ आयोजित हुआ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Haridwar",
+        "Nashik",
+        "Ujjain",
+        "Prayagraj"
+      ],
+      "hi": [
+        "हरिद्वार",
+        "नासिक",
+        "उज्जैन",
+        "प्रयागराज"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "The Maha Kumbh was held at Prayagraj (Uttar Pradesh), at the confluence of the Ganga, Yamuna and mythical Saraswati, from January to February 2025.",
+      "hi": "महाकुंभ जनवरी से फ़रवरी 2025 तक प्रयागराज (उत्तर प्रदेश) में गंगा, यमुना और पौराणिक सरस्वती के संगम पर आयोजित हुआ।"
+    },
+    "asOf": "2025-02"
+  },
+  {
+    "id": "ntpc-bank-ga-009",
+    "section": "ga",
+    "topic": "current-affairs",
+    "topicName": {
+      "en": "Current Affairs",
+      "hi": "समसामयिकी"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "India’s first high-speed (bullet train) rail corridor, under construction, will connect Mumbai with:",
+      "hi": "भारत का निर्माणाधीन पहला हाई-स्पीड (बुलेट ट्रेन) रेल कॉरिडोर मुंबई को किस शहर से जोड़ेगा?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Pune",
+        "Ahmedabad",
+        "Delhi",
+        "Hyderabad"
+      ],
+      "hi": [
+        "पुणे",
+        "अहमदाबाद",
+        "दिल्ली",
+        "हैदराबाद"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The Mumbai–Ahmedabad High Speed Rail corridor (about 508 km) is being built with Japanese Shinkansen technology by NHSRCL.",
+      "hi": "लगभग 508 किमी लंबा मुंबई–अहमदाबाद हाई स्पीड रेल कॉरिडोर NHSRCL जापानी शिंकानसेन तकनीक से बना रहा है।"
+    },
+    "asOf": "2025-06"
+  },
+  {
+    "id": "ntpc-bank-ga-010",
+    "section": "ga",
+    "topic": "current-affairs",
+    "topicName": {
+      "en": "Current Affairs",
+      "hi": "समसामयिकी"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Which name did the new Pope elected in May 2025 take?",
+      "hi": "मई 2025 में चुने गए नए पोप ने कौन सा नाम धारण किया?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Francis II",
+        "Leo XIV",
+        "John Paul III",
+        "Benedict XVII"
+      ],
+      "hi": [
+        "फ़्रांसिस द्वितीय",
+        "लियो चौदहवें",
+        "जॉन पॉल तृतीय",
+        "बेनेडिक्ट सत्रहवें"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Cardinal Robert Prevost of the USA was elected on 8 May 2025 and took the name Leo XIV, the first Pope from the United States.",
+      "hi": "अमेरिका के कार्डिनल रॉबर्ट प्रेवोस्ट 8 मई 2025 को चुने गए और लियो चौदहवें नाम धारण किया; वे अमेरिका से पहले पोप हैं।"
+    },
+    "asOf": "2025-05"
+  },
+  {
+    "id": "ntpc-bank-ga-011",
+    "section": "ga",
+    "topic": "general-science",
+    "topicName": {
+      "en": "General Science",
+      "hi": "सामान्य विज्ञान"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "What is the SI unit of electric current?",
+      "hi": "विद्युत धारा का SI मात्रक क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Volt",
+        "Ohm",
+        "Ampere",
+        "Watt"
+      ],
+      "hi": [
+        "वोल्ट",
+        "ओम",
+        "ऐम्पियर",
+        "वाट"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Electric current is measured in amperes (A).",
+      "hi": "विद्युत धारा ऐम्पियर (A) में मापी जाती है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-012",
+    "section": "ga",
+    "topic": "general-science",
+    "topicName": {
+      "en": "General Science",
+      "hi": "सामान्य विज्ञान"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "What is the SI unit of electrical resistance?",
+      "hi": "विद्युत प्रतिरोध का SI मात्रक क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Ohm",
+        "Ampere",
+        "Coulomb",
+        "Farad"
+      ],
+      "hi": [
+        "ओम",
+        "ऐम्पियर",
+        "कूलॉम",
+        "फ़ैराड"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Resistance is measured in ohms (Ω). By Ohm’s law, R = V/I.",
+      "hi": "प्रतिरोध ओम (Ω) में मापा जाता है। ओम के नियम से R = V/I."
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-013",
+    "section": "ga",
+    "topic": "general-science",
+    "topicName": {
+      "en": "General Science",
+      "hi": "सामान्य विज्ञान"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Which device converts alternating current (AC) into direct current (DC)?",
+      "hi": "कौन सा उपकरण प्रत्यावर्ती धारा (AC) को दिष्ट धारा (DC) में बदलता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Transformer",
+        "Rectifier",
+        "Inverter",
+        "Generator"
+      ],
+      "hi": [
+        "ट्रांसफ़ॉर्मर",
+        "दिष्टकारी (रेक्टिफ़ायर)",
+        "इन्वर्टर",
+        "जनित्र"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "A rectifier converts AC to DC. An inverter does the reverse, and a transformer changes AC voltage.",
+      "hi": "दिष्टकारी AC को DC में बदलता है। इन्वर्टर इसका उल्टा करता है और ट्रांसफ़ॉर्मर AC वोल्टेज बदलता है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-014",
+    "section": "ga",
+    "topic": "general-science",
+    "topicName": {
+      "en": "General Science",
+      "hi": "सामान्य विज्ञान"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Which instrument records earthquake waves?",
+      "hi": "कौन सा यंत्र भूकंपीय तरंगों को रिकॉर्ड करता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Barometer",
+        "Hygrometer",
+        "Altimeter",
+        "Seismograph"
+      ],
+      "hi": [
+        "बैरोमीटर",
+        "हाइग्रोमीटर",
+        "अल्टीमीटर",
+        "सिस्मोग्राफ़"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "A seismograph records seismic waves. An altimeter measures altitude.",
+      "hi": "सिस्मोग्राफ़ भूकंपीय तरंगें दर्ज करता है। अल्टीमीटर ऊँचाई मापता है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-015",
+    "section": "ga",
+    "topic": "general-science",
+    "topicName": {
+      "en": "General Science",
+      "hi": "सामान्य विज्ञान"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "What is the approximate speed of sound in air at about 20 °C?",
+      "hi": "लगभग 20 °C पर वायु में ध्वनि की चाल लगभग कितनी होती है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "343 m/s",
+        "1,500 m/s",
+        "3 × 10⁸ m/s",
+        "120 m/s"
+      ],
+      "hi": [
+        "343 मी/से",
+        "1,500 मी/से",
+        "3 × 10⁸ मी/से",
+        "120 मी/से"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Sound travels at about 343 m/s in air. It is about 1,500 m/s in water; 3 × 10⁸ m/s is the speed of light.",
+      "hi": "वायु में ध्वनि लगभग 343 मी/से चलती है; जल में लगभग 1,500 मी/से। 3 × 10⁸ मी/से प्रकाश की चाल है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-016",
+    "section": "ga",
+    "topic": "general-science",
+    "topicName": {
+      "en": "General Science",
+      "hi": "सामान्य विज्ञान"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Which colour of visible light has the longest wavelength?",
+      "hi": "दृश्य प्रकाश के किस रंग की तरंगदैर्ध्य सबसे अधिक होती है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Violet",
+        "Blue",
+        "Green",
+        "Red"
+      ],
+      "hi": [
+        "बैंगनी",
+        "नीला",
+        "हरा",
+        "लाल"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Red light has the longest wavelength and violet the shortest. That is why red is used for danger signals — it scatters least and is seen from far.",
+      "hi": "लाल प्रकाश की तरंगदैर्ध्य सबसे अधिक और बैंगनी की सबसे कम होती है। इसलिए खतरे के संकेत लाल होते हैं — यह सबसे कम प्रकीर्णित होकर दूर तक दिखता है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-017",
+    "section": "ga",
+    "topic": "general-science",
+    "topicName": {
+      "en": "General Science",
+      "hi": "सामान्य विज्ञान"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Optical fibres work on the principle of:",
+      "hi": "ऑप्टिकल फ़ाइबर किस सिद्धांत पर कार्य करते हैं?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Total internal reflection",
+        "Dispersion",
+        "Diffraction",
+        "Polarisation"
+      ],
+      "hi": [
+        "पूर्ण आंतरिक परावर्तन",
+        "विक्षेपण",
+        "विवर्तन",
+        "ध्रुवण"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Light inside the fibre keeps reflecting totally at the core–cladding boundary, so it travels long distances with little loss.",
+      "hi": "फ़ाइबर के अंदर प्रकाश कोर–क्लैडिंग सीमा पर बार-बार पूर्ण परावर्तित होता है, इसलिए कम हानि के साथ दूर तक जाता है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-018",
+    "section": "ga",
+    "topic": "general-science",
+    "topicName": {
+      "en": "General Science",
+      "hi": "सामान्य विज्ञान"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Which gas is known as 'marsh gas'?",
+      "hi": "किस गैस को 'मार्श गैस' कहा जाता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Ethane",
+        "Methane",
+        "Propane",
+        "Ammonia"
+      ],
+      "hi": [
+        "एथेन",
+        "मीथेन",
+        "प्रोपेन",
+        "अमोनिया"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Methane (CH₄) forms from decaying plant matter in marshes, hence the name marsh gas. It is the main component of CNG and biogas.",
+      "hi": "मीथेन (CH₄) दलदलों में सड़ते पौधों से बनती है, इसलिए इसे मार्श गैस कहते हैं। यह CNG और बायोगैस का मुख्य घटक है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-019",
+    "section": "ga",
+    "topic": "general-science",
+    "topicName": {
+      "en": "General Science",
+      "hi": "सामान्य विज्ञान"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Which acid is present in vinegar?",
+      "hi": "सिरके में कौन सा अम्ल होता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Citric acid",
+        "Lactic acid",
+        "Acetic acid",
+        "Tartaric acid"
+      ],
+      "hi": [
+        "साइट्रिक अम्ल",
+        "लैक्टिक अम्ल",
+        "ऐसीटिक अम्ल",
+        "टार्टरिक अम्ल"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Vinegar is a dilute solution (about 5–8%) of acetic acid.",
+      "hi": "सिरका ऐसीटिक अम्ल का तनु विलयन (लगभग 5–8%) है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-020",
+    "section": "ga",
+    "topic": "general-science",
+    "topicName": {
+      "en": "General Science",
+      "hi": "सामान्य विज्ञान"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Which acid is mainly found in lemons?",
+      "hi": "नींबू में मुख्य रूप से कौन सा अम्ल पाया जाता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Citric acid",
+        "Oxalic acid",
+        "Formic acid",
+        "Malic acid"
+      ],
+      "hi": [
+        "साइट्रिक अम्ल",
+        "ऑक्सैलिक अम्ल",
+        "फ़ॉर्मिक अम्ल",
+        "मैलिक अम्ल"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Lemons and other citrus fruits contain citric acid. Formic acid is found in ant stings.",
+      "hi": "नींबू और अन्य खट्टे फलों में साइट्रिक अम्ल होता है। फ़ॉर्मिक अम्ल चींटी के डंक में होता है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-021",
+    "section": "ga",
+    "topic": "general-science",
+    "topicName": {
+      "en": "General Science",
+      "hi": "सामान्य विज्ञान"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Galvanisation of iron means coating it with:",
+      "hi": "लोहे के यशदलेपन (गैल्वनीकरण) का अर्थ है उस पर किसकी परत चढ़ाना?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Tin",
+        "Copper",
+        "Chromium",
+        "Zinc"
+      ],
+      "hi": [
+        "टिन",
+        "तांबा",
+        "क्रोमियम",
+        "जस्ता"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Galvanisation coats iron or steel with zinc to prevent rusting.",
+      "hi": "गैल्वनीकरण में जंग से बचाने के लिए लोहे या इस्पात पर जस्ते की परत चढ़ाई जाती है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-022",
+    "section": "ga",
+    "topic": "general-science",
+    "topicName": {
+      "en": "General Science",
+      "hi": "सामान्य विज्ञान"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "What is the atomic number of carbon?",
+      "hi": "कार्बन का परमाणु क्रमांक क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "12",
+        "6",
+        "8",
+        "14"
+      ],
+      "hi": [
+        "12",
+        "6",
+        "8",
+        "14"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Carbon has 6 protons, so its atomic number is 6. Its common mass number is 12.",
+      "hi": "कार्बन में 6 प्रोटॉन होते हैं, अतः परमाणु क्रमांक 6 है। इसकी सामान्य द्रव्यमान संख्या 12 है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-023",
+    "section": "ga",
+    "topic": "general-science",
+    "topicName": {
+      "en": "General Science",
+      "hi": "सामान्य विज्ञान"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Which element is the most abundant in the Earth’s crust?",
+      "hi": "पृथ्वी की भूपर्पटी में सबसे अधिक मात्रा में कौन सा तत्व है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Silicon",
+        "Aluminium",
+        "Oxygen",
+        "Iron"
+      ],
+      "hi": [
+        "सिलिकॉन",
+        "ऐलुमिनियम",
+        "ऑक्सीजन",
+        "लोहा"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Oxygen (about 46%) is the most abundant element in the crust, followed by silicon. Aluminium is the most abundant metal.",
+      "hi": "भूपर्पटी में ऑक्सीजन (लगभग 46%) सबसे अधिक है, उसके बाद सिलिकॉन। ऐलुमिनियम सबसे प्रचुर धातु है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-024",
+    "section": "ga",
+    "topic": "general-science",
+    "topicName": {
+      "en": "General Science",
+      "hi": "सामान्य विज्ञान"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Bile juice is produced by the:",
+      "hi": "पित्त रस किसके द्वारा बनाया जाता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Gall bladder",
+        "Pancreas",
+        "Liver",
+        "Stomach"
+      ],
+      "hi": [
+        "पित्ताशय",
+        "अग्न्याशय",
+        "यकृत",
+        "आमाशय"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Bile is made by the liver and stored in the gall bladder. It helps digest fats.",
+      "hi": "पित्त यकृत में बनता है और पित्ताशय में संग्रहित होता है। यह वसा के पाचन में सहायक है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-025",
+    "section": "ga",
+    "topic": "general-science",
+    "topicName": {
+      "en": "General Science",
+      "hi": "सामान्य विज्ञान"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "What is the structural and functional unit of the kidney?",
+      "hi": "वृक्क (गुर्दे) की संरचनात्मक और कार्यात्मक इकाई क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Neuron",
+        "Nephron",
+        "Alveolus",
+        "Villus"
+      ],
+      "hi": [
+        "न्यूरॉन",
+        "नेफ़्रॉन",
+        "कूपिका",
+        "रसांकुर"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Each kidney has about a million nephrons that filter blood. Neurons are nerve cells and alveoli are air sacs in the lungs.",
+      "hi": "प्रत्येक वृक्क में लगभग दस लाख नेफ़्रॉन होते हैं जो रक्त छानते हैं। न्यूरॉन तंत्रिका कोशिका है और कूपिकाएँ फेफड़ों की वायु-थैलियाँ हैं।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-026",
+    "section": "ga",
+    "topic": "general-science",
+    "topicName": {
+      "en": "General Science",
+      "hi": "सामान्य विज्ञान"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Which vitamin helps in the clotting of blood?",
+      "hi": "कौन सा विटामिन रक्त का थक्का बनने में सहायक है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Vitamin A",
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin K"
+      ],
+      "hi": [
+        "विटामिन A",
+        "विटामिन C",
+        "विटामिन D",
+        "विटामिन K"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Vitamin K is needed to make the proteins that clot blood.",
+      "hi": "रक्त का थक्का बनाने वाले प्रोटीन के लिए विटामिन K आवश्यक है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-027",
+    "section": "ga",
+    "topic": "general-science",
+    "topicName": {
+      "en": "General Science",
+      "hi": "सामान्य विज्ञान"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "What is the normal blood pressure of a healthy adult?",
+      "hi": "एक स्वस्थ वयस्क का सामान्य रक्तचाप कितना होता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "80/40 mm Hg",
+        "120/80 mm Hg",
+        "160/100 mm Hg",
+        "100/120 mm Hg"
+      ],
+      "hi": [
+        "80/40 mm Hg",
+        "120/80 mm Hg",
+        "160/100 mm Hg",
+        "100/120 mm Hg"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Normal blood pressure is about 120/80 mm Hg: 120 systolic and 80 diastolic.",
+      "hi": "सामान्य रक्तचाप लगभग 120/80 mm Hg होता है: 120 सिस्टोलिक और 80 डायस्टोलिक।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-028",
+    "section": "ga",
+    "topic": "general-science",
+    "topicName": {
+      "en": "General Science",
+      "hi": "सामान्य विज्ञान"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Deficiency of iodine in the diet causes:",
+      "hi": "आहार में आयोडीन की कमी से कौन सा रोग होता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Anaemia",
+        "Rickets",
+        "Goitre",
+        "Scurvy"
+      ],
+      "hi": [
+        "रक्ताल्पता",
+        "सूखा रोग",
+        "घेंघा",
+        "स्कर्वी"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Iodine is needed by the thyroid gland; its deficiency causes goitre (an enlarged thyroid). Iodised salt prevents it.",
+      "hi": "थायरॉयड ग्रंथि को आयोडीन चाहिए; इसकी कमी से घेंघा (थायरॉयड का बढ़ना) होता है। आयोडीन युक्त नमक इसे रोकता है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-029",
+    "section": "ga",
+    "topic": "general-science",
+    "topicName": {
+      "en": "General Science",
+      "hi": "सामान्य विज्ञान"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Which of these is present in plant cells but absent in animal cells?",
+      "hi": "इनमें से क्या पादप कोशिकाओं में होता है पर जंतु कोशिकाओं में नहीं?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Cell membrane",
+        "Nucleus",
+        "Mitochondria",
+        "Cell wall"
+      ],
+      "hi": [
+        "कोशिका झिल्ली",
+        "केंद्रक",
+        "माइटोकॉन्ड्रिया",
+        "कोशिका भित्ति"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Plant cells have a rigid cell wall made of cellulose; animal cells do not.",
+      "hi": "पादप कोशिकाओं में सेलुलोज़ की बनी दृढ़ कोशिका भित्ति होती है; जंतु कोशिकाओं में नहीं।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-030",
+    "section": "ga",
+    "topic": "general-science",
+    "topicName": {
+      "en": "General Science",
+      "hi": "सामान्य विज्ञान"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Depletion of the ozone layer is caused mainly by:",
+      "hi": "ओज़ोन परत का क्षरण मुख्यतः किसके कारण होता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Carbon dioxide",
+        "Chlorofluorocarbons (CFCs)",
+        "Nitrogen",
+        "Water vapour"
+      ],
+      "hi": [
+        "कार्बन डाइऑक्साइड",
+        "क्लोरोफ़्लोरोकार्बन (CFC)",
+        "नाइट्रोजन",
+        "जलवाष्प"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "CFCs, once used in refrigerators and aerosol sprays, release chlorine that breaks down ozone. The Montreal Protocol (1987) phased them out.",
+      "hi": "रेफ़्रिजरेटर और एयरोसोल में प्रयुक्त CFC क्लोरीन छोड़ते हैं जो ओज़ोन को तोड़ता है। मॉन्ट्रियल प्रोटोकॉल (1987) ने इन्हें चरणबद्ध रूप से हटाया।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-031",
+    "section": "ga",
+    "topic": "history",
+    "topicName": {
+      "en": "History",
+      "hi": "इतिहास"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "In the First Battle of Tarain (1191), Muhammad Ghori was defeated by:",
+      "hi": "तराइन के प्रथम युद्ध (1191) में मुहम्मद गोरी को किसने हराया?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Jaichand",
+        "Prithviraj Chauhan",
+        "Rana Kumbha",
+        "Hemu"
+      ],
+      "hi": [
+        "जयचंद",
+        "पृथ्वीराज चौहान",
+        "राणा कुंभा",
+        "हेमू"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Prithviraj Chauhan won the first battle in 1191, but Ghori defeated him in the Second Battle of Tarain in 1192.",
+      "hi": "पृथ्वीराज चौहान ने 1191 का पहला युद्ध जीता, पर 1192 में तराइन के दूसरे युद्ध में गोरी ने उन्हें हरा दिया।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-032",
+    "section": "ga",
+    "topic": "history",
+    "topicName": {
+      "en": "History",
+      "hi": "इतिहास"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Who founded the Khalji dynasty of the Delhi Sultanate?",
+      "hi": "दिल्ली सल्तनत के ख़िलजी वंश की स्थापना किसने की?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Alauddin Khalji",
+        "Jalaluddin Khalji",
+        "Qutbuddin Mubarak Shah",
+        "Ghiyasuddin Tughlaq"
+      ],
+      "hi": [
+        "अलाउद्दीन ख़िलजी",
+        "जलालुद्दीन ख़िलजी",
+        "कुतुबुद्दीन मुबारक शाह",
+        "ग़ियासुद्दीन तुग़लक़"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Jalaluddin Khalji founded the dynasty in 1290. His nephew Alauddin Khalji was its most powerful ruler.",
+      "hi": "जलालुद्दीन ख़िलजी ने 1290 में इस वंश की स्थापना की। उनका भतीजा अलाउद्दीन ख़िलजी इसका सबसे शक्तिशाली शासक था।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-033",
+    "section": "ga",
+    "topic": "history",
+    "topicName": {
+      "en": "History",
+      "hi": "इतिहास"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "The Buland Darwaza at Fatehpur Sikri was built by:",
+      "hi": "फ़तेहपुर सीकरी का बुलंद दरवाज़ा किसने बनवाया?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Babur",
+        "Shah Jahan",
+        "Akbar",
+        "Jahangir"
+      ],
+      "hi": [
+        "बाबर",
+        "शाहजहाँ",
+        "अकबर",
+        "जहाँगीर"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Akbar built the Buland Darwaza around 1575 to commemorate his victory in Gujarat.",
+      "hi": "अकबर ने गुजरात विजय की स्मृति में लगभग 1575 में बुलंद दरवाज़ा बनवाया।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-034",
+    "section": "ga",
+    "topic": "history",
+    "topicName": {
+      "en": "History",
+      "hi": "इतिहास"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Who was the founder of Sikhism?",
+      "hi": "सिख धर्म के संस्थापक कौन थे?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Guru Gobind Singh",
+        "Guru Arjan Dev",
+        "Guru Tegh Bahadur",
+        "Guru Nanak Dev"
+      ],
+      "hi": [
+        "गुरु गोबिंद सिंह",
+        "गुरु अर्जन देव",
+        "गुरु तेग बहादुर",
+        "गुरु नानक देव"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Guru Nanak Dev (1469–1539) was the first Sikh Guru. Guru Gobind Singh, the tenth Guru, founded the Khalsa in 1699.",
+      "hi": "गुरु नानक देव (1469–1539) पहले सिख गुरु थे। दसवें गुरु गोबिंद सिंह ने 1699 में खालसा की स्थापना की।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-035",
+    "section": "ga",
+    "topic": "history",
+    "topicName": {
+      "en": "History",
+      "hi": "इतिहास"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "The Arya Samaj was founded in 1875 by:",
+      "hi": "आर्य समाज की स्थापना 1875 में किसने की?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Swami Vivekananda",
+        "Swami Dayananda Saraswati",
+        "Raja Ram Mohan Roy",
+        "Keshab Chandra Sen"
+      ],
+      "hi": [
+        "स्वामी विवेकानंद",
+        "स्वामी दयानंद सरस्वती",
+        "राजा राम मोहन राय",
+        "केशवचंद्र सेन"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Swami Dayananda Saraswati founded the Arya Samaj in Bombay in 1875 and wrote Satyarth Prakash.",
+      "hi": "स्वामी दयानंद सरस्वती ने 1875 में बंबई में आर्य समाज की स्थापना की और सत्यार्थ प्रकाश लिखा।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-036",
+    "section": "ga",
+    "topic": "history",
+    "topicName": {
+      "en": "History",
+      "hi": "इतिहास"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Who founded the Brahmo Samaj (originally the Brahmo Sabha, 1828)?",
+      "hi": "ब्रह्म समाज (मूलतः ब्रह्म सभा, 1828) की स्थापना किसने की?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Raja Ram Mohan Roy",
+        "Ishwar Chandra Vidyasagar",
+        "Debendranath Tagore",
+        "Jyotiba Phule"
+      ],
+      "hi": [
+        "राजा राम मोहन राय",
+        "ईश्वरचंद्र विद्यासागर",
+        "देवेंद्रनाथ टैगोर",
+        "ज्योतिबा फुले"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Raja Ram Mohan Roy founded the Brahmo Sabha in 1828; he also campaigned for the abolition of Sati (1829).",
+      "hi": "राजा राम मोहन राय ने 1828 में ब्रह्म सभा स्थापित की; उन्होंने सती प्रथा उन्मूलन (1829) के लिए भी अभियान चलाया।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-037",
+    "section": "ga",
+    "topic": "history",
+    "topicName": {
+      "en": "History",
+      "hi": "इतिहास"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Mahatma Gandhi withdrew the Non-Cooperation Movement in 1922 after the incident at:",
+      "hi": "महात्मा गांधी ने 1922 में किस घटना के बाद असहयोग आंदोलन वापस लिया?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Jallianwala Bagh",
+        "Chauri Chaura",
+        "Champaran",
+        "Kheda"
+      ],
+      "hi": [
+        "जलियाँवाला बाग",
+        "चौरी चौरा",
+        "चंपारण",
+        "खेड़ा"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "In February 1922 a mob set fire to a police station at Chauri Chaura (Gorakhpur), killing 22 policemen, and Gandhi called off the movement.",
+      "hi": "फ़रवरी 1922 में चौरी चौरा (गोरखपुर) में भीड़ ने थाने में आग लगा दी जिसमें 22 पुलिसकर्मी मारे गए, और गांधीजी ने आंदोलन वापस ले लिया।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-038",
+    "section": "ga",
+    "topic": "history",
+    "topicName": {
+      "en": "History",
+      "hi": "इतिहास"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "In which year did the Simon Commission arrive in India?",
+      "hi": "साइमन कमीशन भारत किस वर्ष पहुँचा?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "1919",
+        "1927",
+        "1928",
+        "1930"
+      ],
+      "hi": [
+        "1919",
+        "1927",
+        "1928",
+        "1930"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The commission was appointed in 1927 and arrived in 1928. It was boycotted with the slogan \"Simon Go Back\" because it had no Indian member.",
+      "hi": "आयोग 1927 में नियुक्त हुआ और 1928 में भारत पहुँचा। इसमें कोई भारतीय सदस्य न होने से \"साइमन वापस जाओ\" के नारे के साथ इसका बहिष्कार हुआ।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-039",
+    "section": "ga",
+    "topic": "history",
+    "topicName": {
+      "en": "History",
+      "hi": "इतिहास"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Who was the first woman President of the Indian National Congress?",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस की पहली महिला अध्यक्ष कौन थीं?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Sarojini Naidu",
+        "Annie Besant",
+        "Indira Gandhi",
+        "Vijaya Lakshmi Pandit"
+      ],
+      "hi": [
+        "सरोजिनी नायडू",
+        "एनी बेसेंट",
+        "इंदिरा गांधी",
+        "विजयलक्ष्मी पंडित"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Annie Besant presided over the Calcutta session of 1917. Sarojini Naidu (1925) was the first Indian woman President.",
+      "hi": "एनी बेसेंट ने 1917 के कलकत्ता अधिवेशन की अध्यक्षता की। सरोजिनी नायडू (1925) पहली भारतीय महिला अध्यक्ष थीं।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-040",
+    "section": "ga",
+    "topic": "history",
+    "topicName": {
+      "en": "History",
+      "hi": "इतिहास"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "The Lahore Session of the Congress (1929), which adopted 'Purna Swaraj' as its goal, was presided over by:",
+      "hi": "'पूर्ण स्वराज' को लक्ष्य घोषित करने वाले कांग्रेस के लाहौर अधिवेशन (1929) की अध्यक्षता किसने की?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Motilal Nehru",
+        "Mahatma Gandhi",
+        "Subhas Chandra Bose",
+        "Jawaharlal Nehru"
+      ],
+      "hi": [
+        "मोतीलाल नेहरू",
+        "महात्मा गांधी",
+        "सुभाष चंद्र बोस",
+        "जवाहरलाल नेहरू"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Jawaharlal Nehru presided; on 31 December 1929 he hoisted the tricolour on the banks of the Ravi, and 26 January 1930 was celebrated as Independence Day.",
+      "hi": "जवाहरलाल नेहरू ने अध्यक्षता की; 31 दिसंबर 1929 को रावी तट पर तिरंगा फहराया गया और 26 जनवरी 1930 को स्वतंत्रता दिवस मनाया गया।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-041",
+    "section": "ga",
+    "topic": "polity",
+    "topicName": {
+      "en": "Polity",
+      "hi": "राजव्यवस्था"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Which Article of the Constitution gives the Right to Constitutional Remedies?",
+      "hi": "संविधान का कौन सा अनुच्छेद संवैधानिक उपचारों का अधिकार देता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Article 19",
+        "Article 21",
+        "Article 32",
+        "Article 44"
+      ],
+      "hi": [
+        "अनुच्छेद 19",
+        "अनुच्छेद 21",
+        "अनुच्छेद 32",
+        "अनुच्छेद 44"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Article 32 lets citizens approach the Supreme Court directly to enforce Fundamental Rights; Dr. Ambedkar called it the heart and soul of the Constitution.",
+      "hi": "अनुच्छेद 32 नागरिकों को मौलिक अधिकारों के लिए सीधे सर्वोच्च न्यायालय जाने का अधिकार देता है; डॉ. आंबेडकर ने इसे संविधान का हृदय और आत्मा कहा।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-042",
+    "section": "ga",
+    "topic": "polity",
+    "topicName": {
+      "en": "Polity",
+      "hi": "राजव्यवस्था"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "What is the minimum age to become a member of the Lok Sabha?",
+      "hi": "लोकसभा का सदस्य बनने के लिए न्यूनतम आयु क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "18 years",
+        "21 years",
+        "25 years",
+        "30 years"
+      ],
+      "hi": [
+        "18 वर्ष",
+        "21 वर्ष",
+        "25 वर्ष",
+        "30 वर्ष"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "A Lok Sabha member must be at least 25 years old; for the Rajya Sabha the minimum is 30.",
+      "hi": "लोकसभा सदस्य की न्यूनतम आयु 25 वर्ष है; राज्यसभा के लिए 30 वर्ष।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-043",
+    "section": "ga",
+    "topic": "polity",
+    "topicName": {
+      "en": "Polity",
+      "hi": "राजव्यवस्था"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Who is the Supreme Commander of the armed forces of India?",
+      "hi": "भारत की सशस्त्र सेनाओं का सर्वोच्च कमांडर कौन है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "The Prime Minister",
+        "The Defence Minister",
+        "The Chief of Defence Staff",
+        "The President"
+      ],
+      "hi": [
+        "प्रधानमंत्री",
+        "रक्षा मंत्री",
+        "चीफ़ ऑफ़ डिफ़ेंस स्टाफ़",
+        "राष्ट्रपति"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Under Article 53(2), the supreme command of the defence forces is vested in the President.",
+      "hi": "अनुच्छेद 53(2) के अनुसार रक्षा सेनाओं की सर्वोच्च कमान राष्ट्रपति में निहित है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-044",
+    "section": "ga",
+    "topic": "polity",
+    "topicName": {
+      "en": "Polity",
+      "hi": "राजव्यवस्था"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "A Money Bill can be introduced only in:",
+      "hi": "धन विधेयक केवल कहाँ प्रस्तुत किया जा सकता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "The Rajya Sabha",
+        "The Lok Sabha",
+        "A joint sitting",
+        "Either House"
+      ],
+      "hi": [
+        "राज्यसभा",
+        "लोकसभा",
+        "संयुक्त बैठक",
+        "किसी भी सदन"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "A Money Bill can be introduced only in the Lok Sabha, on the President’s recommendation. The Rajya Sabha can delay it for at most 14 days.",
+      "hi": "धन विधेयक केवल लोकसभा में, राष्ट्रपति की सिफ़ारिश पर, प्रस्तुत हो सकता है। राज्यसभा इसे अधिकतम 14 दिन रोक सकती है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-045",
+    "section": "ga",
+    "topic": "polity",
+    "topicName": {
+      "en": "Polity",
+      "hi": "राजव्यवस्था"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "How many Fundamental Rights does the Constitution now guarantee?",
+      "hi": "संविधान वर्तमान में कितने मौलिक अधिकारों की गारंटी देता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "hi": [
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "There are six: equality, freedom, against exploitation, freedom of religion, cultural and educational rights, and constitutional remedies. The Right to Property was removed in 1978.",
+      "hi": "छह हैं: समानता, स्वतंत्रता, शोषण के विरुद्ध, धार्मिक स्वतंत्रता, सांस्कृतिक व शैक्षिक अधिकार, और संवैधानिक उपचार। संपत्ति का अधिकार 1978 में हटाया गया।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-046",
+    "section": "ga",
+    "topic": "polity",
+    "topicName": {
+      "en": "Polity",
+      "hi": "राजव्यवस्था"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "The Directive Principles of State Policy are contained in which Part of the Constitution?",
+      "hi": "राज्य के नीति निदेशक तत्व संविधान के किस भाग में हैं?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Part III",
+        "Part IV",
+        "Part IV-A",
+        "Part V"
+      ],
+      "hi": [
+        "भाग III",
+        "भाग IV",
+        "भाग IV-A",
+        "भाग V"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Part IV (Articles 36–51) contains the Directive Principles. Part III has Fundamental Rights and Part IV-A Fundamental Duties.",
+      "hi": "भाग IV (अनुच्छेद 36–51) में नीति निदेशक तत्व हैं। भाग III में मौलिक अधिकार और भाग IV-A में मौलिक कर्तव्य हैं।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-047",
+    "section": "ga",
+    "topic": "polity",
+    "topicName": {
+      "en": "Polity",
+      "hi": "राजव्यवस्था"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Who administers the oath of office to the Governor of a State?",
+      "hi": "किसी राज्य के राज्यपाल को पद की शपथ कौन दिलाता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "The President",
+        "The Chief Minister",
+        "The Chief Justice of the High Court",
+        "The Speaker of the Assembly"
+      ],
+      "hi": [
+        "राष्ट्रपति",
+        "मुख्यमंत्री",
+        "उच्च न्यायालय के मुख्य न्यायाधीश",
+        "विधानसभा अध्यक्ष"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Under Article 159, the Chief Justice of the State’s High Court (or the senior-most judge) administers the oath to the Governor.",
+      "hi": "अनुच्छेद 159 के अनुसार राज्य के उच्च न्यायालय के मुख्य न्यायाधीश (या वरिष्ठतम न्यायाधीश) राज्यपाल को शपथ दिलाते हैं।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-048",
+    "section": "ga",
+    "topic": "polity",
+    "topicName": {
+      "en": "Polity",
+      "hi": "राजव्यवस्था"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "On which date was the Supreme Court of India inaugurated?",
+      "hi": "भारत के सर्वोच्च न्यायालय का उद्घाटन किस तिथि को हुआ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "26 January 1950",
+        "28 January 1950",
+        "15 August 1947",
+        "26 November 1949"
+      ],
+      "hi": [
+        "26 जनवरी 1950",
+        "28 जनवरी 1950",
+        "15 अगस्त 1947",
+        "26 नवंबर 1949"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The Supreme Court was inaugurated on 28 January 1950, two days after the Constitution came into force. It replaced the Federal Court.",
+      "hi": "सर्वोच्च न्यायालय का उद्घाटन 28 जनवरी 1950 को, संविधान लागू होने के दो दिन बाद हुआ। इसने संघीय न्यायालय का स्थान लिया।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-049",
+    "section": "ga",
+    "topic": "geography",
+    "topicName": {
+      "en": "Geography",
+      "hi": "भूगोल"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Which is the longest river flowing within India?",
+      "hi": "भारत में बहने वाली सबसे लंबी नदी कौन सी है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Godavari",
+        "Yamuna",
+        "Ganga",
+        "Brahmaputra"
+      ],
+      "hi": [
+        "गोदावरी",
+        "यमुना",
+        "गंगा",
+        "ब्रह्मपुत्र"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The Ganga (about 2,525 km) is the longest river in India. The Godavari is the longest in peninsular India.",
+      "hi": "गंगा (लगभग 2,525 किमी) भारत की सबसे लंबी नदी है। गोदावरी प्रायद्वीपीय भारत की सबसे लंबी नदी है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-050",
+    "section": "ga",
+    "topic": "geography",
+    "topicName": {
+      "en": "Geography",
+      "hi": "भूगोल"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "The Sundarbans, the world’s largest delta, is formed by the Ganga and the:",
+      "hi": "विश्व का सबसे बड़ा डेल्टा, सुंदरबन, गंगा और किस नदी से बना है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Mahanadi",
+        "Brahmaputra",
+        "Godavari",
+        "Indus"
+      ],
+      "hi": [
+        "महानदी",
+        "ब्रह्मपुत्र",
+        "गोदावरी",
+        "सिंधु"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The Ganga–Brahmaputra delta (Sundarbans) is shared by India and Bangladesh and is home to the Royal Bengal tiger.",
+      "hi": "गंगा–ब्रह्मपुत्र डेल्टा (सुंदरबन) भारत और बांग्लादेश में फैला है और रॉयल बंगाल टाइगर का घर है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-051",
+    "section": "ga",
+    "topic": "geography",
+    "topicName": {
+      "en": "Geography",
+      "hi": "भूगोल"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Gir National Park, the only natural home of the Asiatic lion, is in:",
+      "hi": "एशियाई शेर का एकमात्र प्राकृतिक आवास, गिर राष्ट्रीय उद्यान, कहाँ है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Rajasthan",
+        "Madhya Pradesh",
+        "Gujarat",
+        "Maharashtra"
+      ],
+      "hi": [
+        "राजस्थान",
+        "मध्य प्रदेश",
+        "गुजरात",
+        "महाराष्ट्र"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Gir in Gujarat’s Saurashtra region is the only wild home of the Asiatic lion.",
+      "hi": "गुजरात के सौराष्ट्र क्षेत्र में स्थित गिर एशियाई शेर का एकमात्र प्राकृतिक आवास है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-052",
+    "section": "ga",
+    "topic": "geography",
+    "topicName": {
+      "en": "Geography",
+      "hi": "भूगोल"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Which planet is called the 'Red Planet'?",
+      "hi": "किस ग्रह को 'लाल ग्रह' कहा जाता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Venus",
+        "Jupiter",
+        "Mercury",
+        "Mars"
+      ],
+      "hi": [
+        "शुक्र",
+        "बृहस्पति",
+        "बुध",
+        "मंगल"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Mars looks red because of iron oxide (rust) on its surface.",
+      "hi": "मंगल की सतह पर आयरन ऑक्साइड (जंग) के कारण यह लाल दिखता है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-053",
+    "section": "ga",
+    "topic": "geography",
+    "topicName": {
+      "en": "Geography",
+      "hi": "भूगोल"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Which is the highest dam in India?",
+      "hi": "भारत का सबसे ऊँचा बाँध कौन सा है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Bhakra Dam",
+        "Tehri Dam",
+        "Sardar Sarovar Dam",
+        "Hirakud Dam"
+      ],
+      "hi": [
+        "भाखड़ा बाँध",
+        "टिहरी बाँध",
+        "सरदार सरोवर बाँध",
+        "हीराकुंड बाँध"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Tehri Dam on the Bhagirathi in Uttarakhand (about 260 m) is India’s highest. Hirakud is among the longest.",
+      "hi": "उत्तराखंड में भागीरथी पर टिहरी बाँध (लगभग 260 मीटर) भारत का सबसे ऊँचा बाँध है। हीराकुंड सबसे लंबे बाँधों में है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-054",
+    "section": "ga",
+    "topic": "geography",
+    "topicName": {
+      "en": "Geography",
+      "hi": "भूगोल"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Which State has the longest coastline in India?",
+      "hi": "भारत में सबसे लंबी तटरेखा किस राज्य की है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Andhra Pradesh",
+        "Tamil Nadu",
+        "Maharashtra",
+        "Gujarat"
+      ],
+      "hi": [
+        "आंध्र प्रदेश",
+        "तमिलनाडु",
+        "महाराष्ट्र",
+        "गुजरात"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Gujarat has the longest coastline of any Indian State, followed by Andhra Pradesh.",
+      "hi": "गुजरात की तटरेखा सबसे लंबी है, उसके बाद आंध्र प्रदेश।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-055",
+    "section": "ga",
+    "topic": "geography",
+    "topicName": {
+      "en": "Geography",
+      "hi": "भूगोल"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "The Nathu La pass connects Sikkim with:",
+      "hi": "नाथू ला दर्रा सिक्किम को किससे जोड़ता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Nepal",
+        "Bhutan",
+        "Tibet (China)",
+        "Bangladesh"
+      ],
+      "hi": [
+        "नेपाल",
+        "भूटान",
+        "तिब्बत (चीन)",
+        "बांग्लादेश"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Nathu La on the old Silk Route links Sikkim with Tibet; it is used for border trade and the Kailash Mansarovar Yatra.",
+      "hi": "पुराने रेशम मार्ग पर स्थित नाथू ला सिक्किम को तिब्बत से जोड़ता है; यह सीमा व्यापार और कैलाश मानसरोवर यात्रा के लिए प्रयुक्त होता है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-056",
+    "section": "ga",
+    "topic": "geography",
+    "topicName": {
+      "en": "Geography",
+      "hi": "भूगोल"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "The Indira Gandhi Canal mainly irrigates which State?",
+      "hi": "इंदिरा गांधी नहर मुख्यतः किस राज्य की सिंचाई करती है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Punjab",
+        "Haryana",
+        "Gujarat",
+        "Rajasthan"
+      ],
+      "hi": [
+        "पंजाब",
+        "हरियाणा",
+        "गुजरात",
+        "राजस्थान"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Starting from the Harike Barrage in Punjab, the canal carries water into the Thar desert of western Rajasthan.",
+      "hi": "पंजाब के हरिके बैराज से निकलकर यह नहर पश्चिमी राजस्थान के थार मरुस्थल तक पानी पहुँचाती है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-057",
+    "section": "ga",
+    "topic": "economy",
+    "topicName": {
+      "en": "Economy",
+      "hi": "अर्थव्यवस्था"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "From which year was the Railway Budget merged with the Union Budget?",
+      "hi": "रेल बजट को किस वर्ष से केंद्रीय बजट में मिला दिया गया?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "2015–16",
+        "2017–18",
+        "2019–20",
+        "2014–15"
+      ],
+      "hi": [
+        "2015–16",
+        "2017–18",
+        "2019–20",
+        "2014–15"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Following the Bibek Debroy Committee’s recommendation, the separate Railway Budget (since 1924) ended and was merged with the Union Budget from 2017–18.",
+      "hi": "बिबेक देबरॉय समिति की सिफ़ारिश पर 1924 से चला आ रहा अलग रेल बजट समाप्त हुआ और 2017–18 से केंद्रीय बजट में मिला दिया गया।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-058",
+    "section": "ga",
+    "topic": "economy",
+    "topicName": {
+      "en": "Economy",
+      "hi": "अर्थव्यवस्था"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "The terms 'bull' and 'bear' are associated with:",
+      "hi": "'बुल' और 'बियर' शब्द किससे संबंधित हैं?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Agriculture",
+        "Stock market",
+        "Banking regulation",
+        "Foreign trade"
+      ],
+      "hi": [
+        "कृषि",
+        "शेयर बाज़ार",
+        "बैंकिंग विनियमन",
+        "विदेश व्यापार"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "In the stock market a bull expects prices to rise and a bear expects them to fall.",
+      "hi": "शेयर बाज़ार में बुल (तेज़ड़िया) कीमतें बढ़ने की और बियर (मंदड़िया) कीमतें गिरने की आशा करता है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-059",
+    "section": "ga",
+    "topic": "economy",
+    "topicName": {
+      "en": "Economy",
+      "hi": "अर्थव्यवस्था"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "What is the currency of Bangladesh?",
+      "hi": "बांग्लादेश की मुद्रा क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Rupee",
+        "Taka",
+        "Ngultrum",
+        "Kyat"
+      ],
+      "hi": [
+        "रुपया",
+        "टका",
+        "न्गुल्त्रम",
+        "क्यात"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Bangladesh uses the taka. The ngultrum is Bhutan’s currency and the kyat is Myanmar’s.",
+      "hi": "बांग्लादेश की मुद्रा टका है। न्गुल्त्रम भूटान और क्यात म्यांमार की मुद्रा है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-060",
+    "section": "ga",
+    "topic": "economy",
+    "topicName": {
+      "en": "Economy",
+      "hi": "अर्थव्यवस्था"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Which institution is called the 'banker's bank' in India?",
+      "hi": "भारत में किस संस्था को 'बैंकों का बैंक' कहा जाता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "State Bank of India",
+        "NABARD",
+        "Reserve Bank of India",
+        "SEBI"
+      ],
+      "hi": [
+        "भारतीय स्टेट बैंक",
+        "नाबार्ड",
+        "भारतीय रिज़र्व बैंक",
+        "सेबी"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The RBI holds the reserves of commercial banks and lends to them, so it is the bankers’ bank.",
+      "hi": "RBI वाणिज्यिक बैंकों के रिज़र्व रखता है और उन्हें उधार देता है, इसलिए यह बैंकों का बैंक है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-061",
+    "section": "ga",
+    "topic": "economy",
+    "topicName": {
+      "en": "Economy",
+      "hi": "अर्थव्यवस्था"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Where is the headquarters of the World Bank?",
+      "hi": "विश्व बैंक का मुख्यालय कहाँ है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "New York",
+        "Geneva",
+        "Washington, D.C.",
+        "Paris"
+      ],
+      "hi": [
+        "न्यूयॉर्क",
+        "जिनेवा",
+        "वॉशिंगटन, डी.सी.",
+        "पेरिस"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The World Bank and the IMF are both headquartered in Washington, D.C.",
+      "hi": "विश्व बैंक और IMF दोनों का मुख्यालय वॉशिंगटन, डी.सी. में है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-062",
+    "section": "ga",
+    "topic": "economy",
+    "topicName": {
+      "en": "Economy",
+      "hi": "अर्थव्यवस्था"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "The Unified Payments Interface (UPI) was developed by:",
+      "hi": "यूनिफ़ाइड पेमेंट्स इंटरफ़ेस (UPI) किसने विकसित किया?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Reserve Bank of India",
+        "National Payments Corporation of India (NPCI)",
+        "State Bank of India",
+        "NITI Aayog"
+      ],
+      "hi": [
+        "भारतीय रिज़र्व बैंक",
+        "भारतीय राष्ट्रीय भुगतान निगम (NPCI)",
+        "भारतीय स्टेट बैंक",
+        "नीति आयोग"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "UPI was launched in 2016 by NPCI, an organisation set up under the RBI’s guidance. NPCI also runs RuPay.",
+      "hi": "UPI को 2016 में NPCI ने शुरू किया, जो RBI के मार्गदर्शन में बनी संस्था है। NPCI रुपे भी चलाता है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-063",
+    "section": "ga",
+    "topic": "computers",
+    "topicName": {
+      "en": "Computers",
+      "hi": "कंप्यूटर"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Who is known as the 'Father of the Computer'?",
+      "hi": "'कंप्यूटर का जनक' किसे कहा जाता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Alan Turing",
+        "Charles Babbage",
+        "Bill Gates",
+        "John von Neumann"
+      ],
+      "hi": [
+        "एलन ट्यूरिंग",
+        "चार्ल्स बैबेज",
+        "बिल गेट्स",
+        "जॉन वॉन न्यूमैन"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Charles Babbage designed the Analytical Engine in the 1830s, an early general-purpose mechanical computer.",
+      "hi": "चार्ल्स बैबेज ने 1830 के दशक में एनालिटिकल इंजन डिज़ाइन किया, जो एक प्रारंभिक सामान्य-उद्देश्य यांत्रिक कंप्यूटर था।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-064",
+    "section": "ga",
+    "topic": "computers",
+    "topicName": {
+      "en": "Computers",
+      "hi": "कंप्यूटर"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "What does RAM stand for?",
+      "hi": "RAM का पूरा नाम क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Read Access Memory",
+        "Random Access Memory",
+        "Rapid Action Memory",
+        "Run Access Module"
+      ],
+      "hi": [
+        "Read Access Memory",
+        "Random Access Memory",
+        "Rapid Action Memory",
+        "Run Access Module"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "RAM (Random Access Memory) is temporary, volatile memory that loses its data when power is switched off.",
+      "hi": "RAM (रैंडम एक्सेस मेमोरी) अस्थायी, वोलेटाइल मेमोरी है जिसका डेटा बिजली बंद होने पर मिट जाता है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-065",
+    "section": "ga",
+    "topic": "computers",
+    "topicName": {
+      "en": "Computers",
+      "hi": "कंप्यूटर"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Which of the following is NOT an input device?",
+      "hi": "निम्नलिखित में से कौन सा इनपुट डिवाइस नहीं है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Keyboard",
+        "Mouse",
+        "Scanner",
+        "Monitor"
+      ],
+      "hi": [
+        "कीबोर्ड",
+        "माउस",
+        "स्कैनर",
+        "मॉनिटर"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "A monitor is an output device that displays information. Keyboard, mouse and scanner send data into the computer.",
+      "hi": "मॉनिटर आउटपुट डिवाइस है जो जानकारी दिखाता है। कीबोर्ड, माउस और स्कैनर कंप्यूटर में डेटा भेजते हैं।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-066",
+    "section": "ga",
+    "topic": "computers",
+    "topicName": {
+      "en": "Computers",
+      "hi": "कंप्यूटर"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "How many bits make one byte?",
+      "hi": "एक बाइट में कितने बिट होते हैं?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "4",
+        "8",
+        "16",
+        "1024"
+      ],
+      "hi": [
+        "4",
+        "8",
+        "16",
+        "1024"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "1 byte = 8 bits. A nibble is 4 bits.",
+      "hi": "1 बाइट = 8 बिट। निबल 4 बिट का होता है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-067",
+    "section": "ga",
+    "topic": "computers",
+    "topicName": {
+      "en": "Computers",
+      "hi": "कंप्यूटर"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "In most applications, which keyboard shortcut undoes the last action?",
+      "hi": "अधिकांश एप्लिकेशन में कौन सा कीबोर्ड शॉर्टकट पिछली क्रिया को पूर्ववत (Undo) करता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Ctrl + Y",
+        "Ctrl + X",
+        "Ctrl + Z",
+        "Ctrl + U"
+      ],
+      "hi": [
+        "Ctrl + Y",
+        "Ctrl + X",
+        "Ctrl + Z",
+        "Ctrl + U"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Ctrl + Z undoes, Ctrl + Y redoes, Ctrl + X cuts and Ctrl + U underlines.",
+      "hi": "Ctrl + Z पूर्ववत, Ctrl + Y पुनः करना, Ctrl + X कट और Ctrl + U रेखांकित करता है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-068",
+    "section": "ga",
+    "topic": "computers",
+    "topicName": {
+      "en": "Computers",
+      "hi": "कंप्यूटर"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "What does 'HTTP' stand for?",
+      "hi": "'HTTP' का पूरा नाम क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "HyperText Transfer Protocol",
+        "High Transfer Text Protocol",
+        "HyperText Transmission Program",
+        "Host Transfer Text Process"
+      ],
+      "hi": [
+        "HyperText Transfer Protocol",
+        "High Transfer Text Protocol",
+        "HyperText Transmission Program",
+        "Host Transfer Text Process"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "HTTP (HyperText Transfer Protocol) is used to transfer web pages; HTTPS is its secure, encrypted version.",
+      "hi": "HTTP (हाइपरटेक्स्ट ट्रांसफ़र प्रोटोकॉल) वेब पेज भेजने के लिए प्रयुक्त होता है; HTTPS इसका सुरक्षित, एन्क्रिप्टेड रूप है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-069",
+    "section": "ga",
+    "topic": "computers",
+    "topicName": {
+      "en": "Computers",
+      "hi": "कंप्यूटर"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Which of the following is an operating system?",
+      "hi": "निम्नलिखित में से कौन सा एक ऑपरेटिंग सिस्टम है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "MS Word",
+        "Linux",
+        "Python",
+        "Photoshop"
+      ],
+      "hi": [
+        "MS Word",
+        "Linux",
+        "Python",
+        "Photoshop"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Linux is an operating system. MS Word and Photoshop are applications, and Python is a programming language.",
+      "hi": "लिनक्स एक ऑपरेटिंग सिस्टम है। MS Word और फ़ोटोशॉप एप्लिकेशन हैं, और पायथन एक प्रोग्रामिंग भाषा है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-070",
+    "section": "ga",
+    "topic": "computers",
+    "topicName": {
+      "en": "Computers",
+      "hi": "कंप्यूटर"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "What is the binary equivalent of the decimal number 10?",
+      "hi": "दशमलव संख्या 10 का द्विआधारी (बाइनरी) रूप क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "1001",
+        "1010",
+        "1100",
+        "0110"
+      ],
+      "hi": [
+        "1001",
+        "1010",
+        "1100",
+        "0110"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "10 = 8 + 2 = 1×2³ + 0×2² + 1×2¹ + 0×2⁰ = 1010.",
+      "hi": "10 = 8 + 2 = 1×2³ + 0×2² + 1×2¹ + 0×2⁰ = 1010."
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-071",
+    "section": "ga",
+    "topic": "static-gk",
+    "topicName": {
+      "en": "Static GK & Railways",
+      "hi": "स्थैतिक सामान्य ज्ञान एवं रेलवे"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "What is the National Animal of India?",
+      "hi": "भारत का राष्ट्रीय पशु क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Lion",
+        "Elephant",
+        "Tiger",
+        "Peacock"
+      ],
+      "hi": [
+        "शेर",
+        "हाथी",
+        "बाघ",
+        "मोर"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The Royal Bengal tiger is the National Animal; the elephant is the National Heritage Animal.",
+      "hi": "रॉयल बंगाल टाइगर राष्ट्रीय पशु है; हाथी राष्ट्रीय धरोहर पशु है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-072",
+    "section": "ga",
+    "topic": "static-gk",
+    "topicName": {
+      "en": "Static GK & Railways",
+      "hi": "स्थैतिक सामान्य ज्ञान एवं रेलवे"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Who wrote India's National Song 'Vande Mataram'?",
+      "hi": "भारत का राष्ट्रीय गीत 'वंदे मातरम्' किसने लिखा?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Rabindranath Tagore",
+        "Bankim Chandra Chattopadhyay",
+        "Muhammad Iqbal",
+        "Sarojini Naidu"
+      ],
+      "hi": [
+        "रवींद्रनाथ टैगोर",
+        "बंकिम चंद्र चट्टोपाध्याय",
+        "मुहम्मद इक़बाल",
+        "सरोजिनी नायडू"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Bankim Chandra Chattopadhyay wrote Vande Mataram; it appears in his novel Anandamath (1882). Tagore wrote the National Anthem.",
+      "hi": "वंदे मातरम् बंकिम चंद्र चट्टोपाध्याय ने लिखा; यह उनके उपन्यास आनंदमठ (1882) में है। राष्ट्रगान टैगोर ने लिखा।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-073",
+    "section": "ga",
+    "topic": "static-gk",
+    "topicName": {
+      "en": "Static GK & Railways",
+      "hi": "स्थैतिक सामान्य ज्ञान एवं रेलवे"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "What is the prescribed playing time of the full version of the National Anthem?",
+      "hi": "राष्ट्रगान के पूर्ण संस्करण को गाने का निर्धारित समय कितना है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "About 52 seconds",
+        "About 20 seconds",
+        "About 65 seconds",
+        "About 90 seconds"
+      ],
+      "hi": [
+        "लगभग 52 सेकंड",
+        "लगभग 20 सेकंड",
+        "लगभग 65 सेकंड",
+        "लगभग 90 सेकंड"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "The full version takes about 52 seconds; a short version (first and last lines) takes about 20 seconds.",
+      "hi": "पूर्ण संस्करण लगभग 52 सेकंड का है; संक्षिप्त संस्करण (पहली और अंतिम पंक्तियाँ) लगभग 20 सेकंड का।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-074",
+    "section": "ga",
+    "topic": "static-gk",
+    "topicName": {
+      "en": "Static GK & Railways",
+      "hi": "स्थैतिक सामान्य ज्ञान एवं रेलवे"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Which animal is the National Heritage Animal of India?",
+      "hi": "भारत का राष्ट्रीय धरोहर पशु कौन सा है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Tiger",
+        "Elephant",
+        "Gangetic dolphin",
+        "One-horned rhinoceros"
+      ],
+      "hi": [
+        "बाघ",
+        "हाथी",
+        "गंगा डॉल्फ़िन",
+        "एक सींग वाला गैंडा"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The elephant was declared the National Heritage Animal in 2010. The Gangetic dolphin is the National Aquatic Animal.",
+      "hi": "हाथी को 2010 में राष्ट्रीय धरोहर पशु घोषित किया गया। गंगा डॉल्फ़िन राष्ट्रीय जलीय जीव है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-075",
+    "section": "ga",
+    "topic": "static-gk",
+    "topicName": {
+      "en": "Static GK & Railways",
+      "hi": "स्थैतिक सामान्य ज्ञान एवं रेलवे"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Where is the headquarters of the Central Railway zone?",
+      "hi": "मध्य रेलवे ज़ोन का मुख्यालय कहाँ है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Mumbai (CSMT)",
+        "Bhopal",
+        "Jabalpur",
+        "Nagpur"
+      ],
+      "hi": [
+        "मुंबई (CSMT)",
+        "भोपाल",
+        "जबलपुर",
+        "नागपुर"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Central Railway is headquartered at Chhatrapati Shivaji Maharaj Terminus, Mumbai. West Central Railway is at Jabalpur.",
+      "hi": "मध्य रेलवे का मुख्यालय छत्रपति शिवाजी महाराज टर्मिनस, मुंबई में है। पश्चिम मध्य रेलवे का मुख्यालय जबलपुर में है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-076",
+    "section": "ga",
+    "topic": "static-gk",
+    "topicName": {
+      "en": "Static GK & Railways",
+      "hi": "स्थैतिक सामान्य ज्ञान एवं रेलवे"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "The world’s longest railway platform, at Shree Siddharoodha Swamiji station, is in which city?",
+      "hi": "विश्व का सबसे लंबा रेलवे प्लेटफ़ॉर्म, श्री सिद्धारूढ़ स्वामीजी स्टेशन पर, किस शहर में है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Gorakhpur",
+        "Kollam",
+        "Hubballi",
+        "Kharagpur"
+      ],
+      "hi": [
+        "गोरखपुर",
+        "कोल्लम",
+        "हुबली",
+        "खड़गपुर"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The platform at Hubballi, Karnataka (about 1,507 m), opened in 2023 and holds the world record, overtaking Gorakhpur.",
+      "hi": "हुबली, कर्नाटक का प्लेटफ़ॉर्म (लगभग 1,507 मीटर) 2023 में खुला और गोरखपुर को पीछे छोड़कर विश्व रिकॉर्ड बनाया।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-077",
+    "section": "ga",
+    "topic": "static-gk",
+    "topicName": {
+      "en": "Static GK & Railways",
+      "hi": "स्थैतिक सामान्य ज्ञान एवं रेलवे"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "The Integral Coach Factory (ICF) of Indian Railways is located at:",
+      "hi": "भारतीय रेलवे की इंटीग्रल कोच फ़ैक्ट्री (ICF) कहाँ स्थित है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Kapurthala",
+        "Chennai",
+        "Varanasi",
+        "Rae Bareli"
+      ],
+      "hi": [
+        "कपूरथला",
+        "चेन्नई",
+        "वाराणसी",
+        "रायबरेली"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "ICF is at Perambur, Chennai; it built the first Vande Bharat trains. Kapurthala and Rae Bareli have other coach factories.",
+      "hi": "ICF पेरंबूर, चेन्नई में है; इसी ने पहली वंदे भारत ट्रेनें बनाईं। कपूरथला और रायबरेली में अन्य कोच फ़ैक्ट्रियाँ हैं।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-078",
+    "section": "ga",
+    "topic": "static-gk",
+    "topicName": {
+      "en": "Static GK & Railways",
+      "hi": "स्थैतिक सामान्य ज्ञान एवं रेलवे"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Chittaranjan Locomotive Works (CLW) is located in which State?",
+      "hi": "चित्तरंजन लोकोमोटिव वर्क्स (CLW) किस राज्य में स्थित है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Jharkhand",
+        "Odisha",
+        "Bihar",
+        "West Bengal"
+      ],
+      "hi": [
+        "झारखंड",
+        "ओडिशा",
+        "बिहार",
+        "पश्चिम बंगाल"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "CLW at Chittaranjan, West Bengal, builds electric locomotives. It is named after Deshbandhu Chittaranjan Das.",
+      "hi": "पश्चिम बंगाल के चित्तरंजन में CLW विद्युत इंजन बनाता है। इसका नाम देशबंधु चित्तरंजन दास के नाम पर है।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-079",
+    "section": "ga",
+    "topic": "static-gk",
+    "topicName": {
+      "en": "Static GK & Railways",
+      "hi": "स्थैतिक सामान्य ज्ञान एवं रेलवे"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Which Governor-General is called the 'Father of Indian Railways'?",
+      "hi": "किस गवर्नर-जनरल को 'भारतीय रेलवे का जनक' कहा जाता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Lord Dalhousie",
+        "Lord Curzon",
+        "Lord Ripon",
+        "Lord Wellesley"
+      ],
+      "hi": [
+        "लॉर्ड डलहौज़ी",
+        "लॉर्ड कर्ज़न",
+        "लॉर्ड रिपन",
+        "लॉर्ड वेलेज़ली"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Lord Dalhousie’s 1853 minute laid out a railway plan for India, and the first passenger train ran during his tenure.",
+      "hi": "लॉर्ड डलहौज़ी के 1853 के प्रस्ताव में भारत के लिए रेलवे योजना थी, और पहली यात्री ट्रेन उन्हीं के कार्यकाल में चली।"
+    }
+  },
+  {
+    "id": "ntpc-bank-ga-080",
+    "section": "ga",
+    "topic": "static-gk",
+    "topicName": {
+      "en": "Static GK & Railways",
+      "hi": "स्थैतिक सामान्य ज्ञान एवं रेलवे"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "RRB NTPC CBT-1 style",
+    "text": {
+      "en": "Which of the following was among the first recipients of the Bharat Ratna in 1954?",
+      "hi": "निम्नलिखित में से कौन 1954 में भारत रत्न पाने वाले पहले व्यक्तियों में थे?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Jawaharlal Nehru",
+        "C. V. Raman",
+        "Mother Teresa",
+        "Lal Bahadur Shastri"
+      ],
+      "hi": [
+        "जवाहरलाल नेहरू",
+        "सी. वी. रमन",
+        "मदर टेरेसा",
+        "लाल बहादुर शास्त्री"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The first Bharat Ratna awards (1954) went to C. Rajagopalachari, Dr. S. Radhakrishnan and Sir C. V. Raman. Nehru received it in 1955.",
+      "hi": "पहले भारत रत्न (1954) सी. राजगोपालाचारी, डॉ. एस. राधाकृष्णन और सर सी. वी. रमन को मिले। नेहरू को यह 1955 में मिला।"
+    }
+  }
+]
