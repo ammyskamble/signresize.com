@@ -158,8 +158,16 @@ export interface TestResultSummary {
   };
 }
 
+/** Per-attempt shuffle: question ids in display order and, per question, the authored option index shown at each position. */
+export interface PaperOrder {
+  questionOrder: string[];
+  optionOrder: Record<string, number[]>;
+}
+
 export interface AttemptState {
   testId: string;
+  /** Shuffled order for this attempt. Missing on attempts saved before shuffling existed (authored order). */
+  paperOrder?: PaperOrder;
   startedAt: number;
   remainingSec: number;
   currentSectionId: SectionId;

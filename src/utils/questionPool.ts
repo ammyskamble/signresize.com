@@ -1,0 +1,51 @@
+import type { Question, TestManifest } from '../types/mockTest';
+
+/**
+ * Extra questions per test, beyond the authored paper. Each attempt draws its
+ * paper from manifest.questions + bank, so a restart serves new questions.
+ * Banks are loaded with a dynamic import, so they ship as a separate chunk
+ * fetched only when the test page needs them (not inlined into the HTML).
+ */
+const BANK_LOADERS: Record<string, () => Promise<Question[]>> = {
+  'mpsc-combined-prelims-mock-1': async () => {
+    const parts = await Promise.all([
+      import('../data/mock-tests/banks/mpsc-combined-history-geography.json'),
+      import('../data/mock-tests/banks/mpsc-combined-polity-economy.json'),
+      import('../data/mock-tests/banks/mpsc-combined-science-current.json'),
+      import('../data/mock-tests/banks/mpsc-combined-aptitude.json'),
+    ]);
+    return parts.flatMap((p) => p.default as unknown as Question[]);
+  },
+};
+
+const cache = new Map<string, Promise<Question[]>>();
+
+export function hasQuestionBank(manifest: TestManifest): boolean {
+  return manifest.id in BANK_LOADERS;
+}
+
+/** All questions an attempt of this test may be drawn from (authored paper first). */
+export function loadQuestionPool(manifest: TestManifest): Promise<Question[]> {
+  const cached = cache.get(manifest.id);
+  if (cached) return cached;
+
+  const loader = BANK_LOADERS[manifest.id];
+  const promise = (loader ? loader() : Promise.resolve([]))
+    .then((bank) => {
+      const sectionIds = new Set(manifest.sections.map((s) => s.id));
+      const seen = new Set<string>();
+      return [...manifest.questions, ...bank].filter((q) => {
+        if (seen.has(q.id) || !sectionIds.has(q.section)) return false;
+        seen.add(q.id);
+        return true;
+      });
+    })
+    .catch((err) => {
+      console.error('Failed to load question bank, using the authored paper', err);
+      cache.delete(manifest.id);
+      return manifest.questions;
+    });
+
+  cache.set(manifest.id, promise);
+  return promise;
+}

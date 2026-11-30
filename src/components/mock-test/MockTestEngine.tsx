@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
 import type {
   TestManifest,
   AttemptState,
@@ -6,6 +6,8 @@ import type {
   SectionId,
   QuestionState,
   MockLang,
+  PaperOrder,
+  Question,
 } from '../../types/mockTest';
 import { tr, loc, locOptions, fmtMark, penaltyLabel, getLanguages, LANG_LABELS, hubHref } from './mockI18n';
 import {
@@ -14,7 +16,11 @@ import {
   clearAttempt,
   calculateTestResult,
   saveToHistory,
+  getSeenQuestions,
+  markQuestionsSeen,
 } from '../../utils/mockTestStorage';
+import { createPaperOrder, applyPaperOrder } from '../../utils/paperShuffle';
+import { loadQuestionPool, hasQuestionBank } from '../../utils/questionPool';
 import { TcsIonPalette } from './TcsIonPalette';
 import {
   InstructionsModal,
@@ -27,9 +33,23 @@ interface MockTestEngineProps {
   manifest: TestManifest;
 }
 
-export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
+export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: authoredManifest }) => {
+  // Every fresh attempt draws a new paper from the question pool (authored paper +
+  // question bank, unseen questions first) and shuffles question and option order.
+  // `manifest` below is the paper as shown in this attempt (answers remapped).
+  const [pool, setPool] = useState<Question[]>(authoredManifest.questions);
+  const [paperOrder, setPaperOrder] = useState<PaperOrder | null>(null);
+  const [isPreparing, setIsPreparing] = useState<boolean>(false);
+  const [unseenCount, setUnseenCount] = useState<number | null>(null);
+  const manifest = useMemo(
+    () =>
+      (paperOrder && applyPaperOrder(authoredManifest, paperOrder, pool)) || authoredManifest,
+    [authoredManifest, paperOrder, pool]
+  );
   const languages = getLanguages(manifest);
   const isNeutral = manifest.interfaceStyle === 'neutral';
+  const showBankInfo =
+    hasQuestionBank(authoredManifest) && pool.length > authoredManifest.questions.length;
   // Test Lifecycle: 'intro' | 'running' | 'result'
   const [phase, setPhase] = useState<'intro' | 'running' | 'result'>('intro');
   const [hasSavedAttempt, setHasSavedAttempt] = useState<boolean>(false);
@@ -62,11 +82,40 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
     }
   }, [manifest.id]);
 
-  // Start Fresh Test
-  const startFreshTest = () => {
+  // Load the question bank (separate chunk) so the intro can show how many questions are still unseen
+  useEffect(() => {
+    let cancelled = false;
+    loadQuestionPool(authoredManifest).then((questions) => {
+      if (cancelled) return;
+      setPool(questions);
+      const { lastSeen } = getSeenQuestions(authoredManifest.id);
+      setUnseenCount(questions.filter((q) => lastSeen[q.id] === undefined).length);
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [authoredManifest]);
+
+  // Start Fresh Test: draw a new paper
+  const startFreshTest = async () => {
+    if (isPreparing) return;
+    setIsPreparing(true);
+    const questions = await loadQuestionPool(authoredManifest);
+    setIsPreparing(false);
+
     clearAttempt(manifest.id);
+    const order = createPaperOrder(
+      authoredManifest,
+      questions,
+      getSeenQuestions(authoredManifest.id).lastSeen
+    );
+    const paper = applyPaperOrder(authoredManifest, order, questions) || authoredManifest;
+    markQuestionsSeen(authoredManifest.id, order.questionOrder);
+    const { lastSeen } = getSeenQuestions(authoredManifest.id);
+    setUnseenCount(questions.filter((q) => lastSeen[q.id] === undefined).length);
+
     const initialResponses: Record<string, CandidateResponse> = {};
-    manifest.questions.forEach((q) => {
+    paper.questions.forEach((q) => {
       initialResponses[q.id] = {
         chosenOption: null,
         state: 'NOT_VISITED',
@@ -75,13 +124,16 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
     });
 
     // Mark question 0 as visited (Not Answered)
-    const firstQId = manifest.questions[0]?.id;
+    const firstQId = paper.questions[0]?.id;
     if (firstQId) {
       initialResponses[firstQId].state = 'NOT_ANSWERED';
     }
 
+    setPool(questions);
+    setPaperOrder(order);
+    setFinalResult(null);
     setResponses(initialResponses);
-    setCurrentSectionId(manifest.sections[0]?.id || 'maths');
+    setCurrentSectionId(paper.questions[0]?.section || manifest.sections[0]?.id || 'maths');
     setCurrentQuestionIndex(0);
     setRemainingSec(manifest.durationMin * 60);
     setActiveLang(defaultLanguage);
@@ -89,19 +141,28 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
   };
 
   // Resume Test from LocalStorage
-  const resumeTest = () => {
+  const resumeTest = async () => {
     const saved = loadAttempt(manifest.id);
-    if (saved) {
-      setResponses(saved.responses);
-      setCurrentSectionId(saved.currentSectionId);
-      setCurrentQuestionIndex(saved.currentQuestionIndex);
-      setRemainingSec(saved.remainingSec);
-      setDefaultLanguage(saved.defaultLanguage);
-      setActiveLang(saved.currentLanguage);
-      setPhase('running');
-    } else {
-      startFreshTest();
+    if (!saved) return startFreshTest();
+
+    setIsPreparing(true);
+    const questions = await loadQuestionPool(authoredManifest);
+    setIsPreparing(false);
+    // Older saves have no paperOrder: their answers refer to the authored paper.
+    // If a saved question no longer exists, the attempt can't be restored, so start fresh.
+    if (saved.paperOrder && !applyPaperOrder(authoredManifest, saved.paperOrder, questions)) {
+      return startFreshTest();
     }
+
+    setPool(questions);
+    setPaperOrder(saved.paperOrder ?? null);
+    setResponses(saved.responses);
+    setCurrentSectionId(saved.currentSectionId);
+    setCurrentQuestionIndex(saved.currentQuestionIndex);
+    setRemainingSec(saved.remainingSec);
+    setDefaultLanguage(saved.defaultLanguage);
+    setActiveLang(saved.currentLanguage);
+    setPhase('running');
   };
 
   // Timer countdown loop
@@ -144,6 +205,7 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
 
     const attemptState: AttemptState = {
       testId: manifest.id,
+      paperOrder: paperOrder ?? undefined,
       startedAt: Date.now(),
       remainingSec,
       currentSectionId,
@@ -154,7 +216,7 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
       isSubmitted: false,
     };
     saveAttempt(attemptState);
-  }, [phase, remainingSec, currentSectionId, currentQuestionIndex, responses, activeLang]);
+  }, [phase, paperOrder, remainingSec, currentSectionId, currentQuestionIndex, responses, activeLang]);
 
   // Navigate to Question
   const goToQuestion = (index: number) => {
@@ -297,6 +359,7 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
     // Mark attempt as submitted in localStorage
     saveAttempt({
       testId: manifest.id,
+      paperOrder: paperOrder ?? undefined,
       startedAt: Date.now(),
       remainingSec: 0,
       currentSectionId,
@@ -404,6 +467,34 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
                   {tr(defaultLanguage, 'Start Fresh', 'नया शुरू करें', 'नव्याने सुरू करा')}
                 </button>
               </div>
+            </div>
+          )}
+
+          {showBankInfo && (
+            <div className="mt-6 rounded-xl border border-emerald-200 bg-emerald-50 p-4 text-xs text-emerald-900 dark:border-emerald-900 dark:bg-emerald-950/40 dark:text-emerald-200">
+              <p className="font-bold">
+                🔄 {tr(
+                  defaultLanguage,
+                  `New questions every attempt — question bank of ${pool.length} questions`,
+                  `हर प्रयास में नए प्रश्न — ${pool.length} प्रश्नों का प्रश्न-संग्रह`,
+                  `प्रत्येक प्रयत्नात नवीन प्रश्न — ${pool.length} प्रश्नांची प्रश्नपेढी`
+                )}
+              </p>
+              <p className="mt-1">
+                {unseenCount !== null && unseenCount > 0
+                  ? tr(
+                      defaultLanguage,
+                      `Each start draws a fresh paper. The ${unseenCount} questions you have not seen yet on this device are used first.`,
+                      `हर बार नया पेपर बनता है। इस डिवाइस पर अब तक न देखे गए ${unseenCount} प्रश्न पहले आएँगे।`,
+                      `प्रत्येक वेळी नवीन प्रश्नपत्रिका तयार होते. या डिव्हाइसवर अजून न पाहिलेले ${unseenCount} प्रश्न आधी येतील.`
+                    )
+                  : tr(
+                      defaultLanguage,
+                      'You have seen every question in the bank on this device, so the ones you saw longest ago come back first.',
+                      'आपने इस डिवाइस पर सभी प्रश्न देख लिए हैं, इसलिए सबसे पहले देखे गए प्रश्न पहले दोहराए जाएँगे।',
+                      'या डिव्हाइसवर प्रश्नपेढीतील सर्व प्रश्न पाहून झाले आहेत, त्यामुळे सर्वात आधी पाहिलेले प्रश्न आधी पुन्हा येतील.'
+                    )}
+              </p>
             </div>
           )}
 
@@ -533,9 +624,9 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest }) => {
           <div className="mt-6 flex justify-end">
             <button
               onClick={startFreshTest}
-              disabled={!agreedToTerms}
+              disabled={!agreedToTerms || isPreparing}
               className={`rounded-xl px-8 py-3.5 text-sm font-bold text-white shadow-lg transition ${
-                agreedToTerms
+                agreedToTerms && !isPreparing
                   ? 'bg-sky-600 hover:bg-sky-700 active:scale-95'
                   : 'cursor-not-allowed bg-slate-300 dark:bg-slate-700'
               }`}

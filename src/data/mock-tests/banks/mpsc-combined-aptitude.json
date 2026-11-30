@@ -1,0 +1,702 @@
+[
+  {
+    "id": "mpsc-bank-aptitude-001",
+    "section": "aptitude",
+    "topic": "arithmetic",
+    "topicName": {
+      "en": "Arithmetic",
+      "mr": "अंकगणित"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "What is the simple interest on ₹5,000 at 8% per annum for 3 years?",
+      "mr": "₹५,००० चे द.सा.द.शे. ८ दराने ३ वर्षांचे सरळव्याज किती?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "₹1,000",
+        "₹1,200",
+        "₹1,500",
+        "₹800"
+      ],
+      "mr": [
+        "₹१,०००",
+        "₹१,२००",
+        "₹१,५००",
+        "₹८००"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "SI = P × R × T / 100 = 5,000 × 8 × 3 / 100 = ₹1,200.",
+      "mr": "सरळव्याज = मुद्दल × दर × मुदत / १०० = ५,००० × ८ × ३ / १०० = ₹१,२००."
+    }
+  },
+  {
+    "id": "mpsc-bank-aptitude-002",
+    "section": "aptitude",
+    "topic": "arithmetic",
+    "topicName": {
+      "en": "Arithmetic",
+      "mr": "अंकगणित"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "What is the compound interest on ₹10,000 at 10% per annum for 2 years, compounded annually?",
+      "mr": "₹१०,००० चे द.सा.द.शे. १० दराने २ वर्षांचे वार्षिक चक्रवाढ व्याज किती?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "₹2,000",
+        "₹2,200",
+        "₹2,100",
+        "₹2,010"
+      ],
+      "mr": [
+        "₹२,०००",
+        "₹२,२००",
+        "₹२,१००",
+        "₹२,०१०"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Amount = 10,000 × (1.1)² = ₹12,100, so CI = 12,100 − 10,000 = ₹2,100. (Simple interest would be only ₹2,000.)",
+      "mr": "रास = १०,००० × (१.१)² = ₹१२,१००, म्हणून चक्रवाढ व्याज = १२,१०० − १०,००० = ₹२,१००. (सरळव्याज फक्त ₹२,००० झाले असते.)"
+    }
+  },
+  {
+    "id": "mpsc-bank-aptitude-003",
+    "section": "aptitude",
+    "topic": "arithmetic",
+    "topicName": {
+      "en": "Arithmetic",
+      "mr": "अंकगणित"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "What is the average of the first 10 natural numbers?",
+      "mr": "पहिल्या १० नैसर्गिक संख्यांची सरासरी किती?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "5.5",
+        "5",
+        "6",
+        "10"
+      ],
+      "mr": [
+        "५.५",
+        "५",
+        "६",
+        "१०"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Sum of 1 to 10 = 10 × 11 / 2 = 55, so the average = 55 / 10 = 5.5.",
+      "mr": "१ ते १० ची बेरीज = १० × ११ / २ = ५५, म्हणून सरासरी = ५५ / १० = ५.५."
+    }
+  },
+  {
+    "id": "mpsc-bank-aptitude-004",
+    "section": "aptitude",
+    "topic": "arithmetic",
+    "topicName": {
+      "en": "Arithmetic",
+      "mr": "अंकगणित"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "What is 20% of 250 plus 25% of 200?",
+      "mr": "२५० चे २०% अधिक २०० चे २५% किती?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "90",
+        "110",
+        "120",
+        "100"
+      ],
+      "mr": [
+        "९०",
+        "११०",
+        "१२०",
+        "१००"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "20% of 250 = 50 and 25% of 200 = 50, so the total is 50 + 50 = 100.",
+      "mr": "२५० चे २०% = ५० आणि २०० चे २५% = ५०, म्हणून एकूण ५० + ५० = १००."
+    }
+  },
+  {
+    "id": "mpsc-bank-aptitude-005",
+    "section": "aptitude",
+    "topic": "arithmetic",
+    "topicName": {
+      "en": "Arithmetic",
+      "mr": "अंकगणित"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "A car covers 360 km in 4 hours 30 minutes. What is its average speed?",
+      "mr": "एक मोटार ४ तास ३० मिनिटांत ३६० किमी अंतर कापते. तिचा सरासरी वेग किती?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "75 km/h",
+        "80 km/h",
+        "85 km/h",
+        "90 km/h"
+      ],
+      "mr": [
+        "७५ किमी/तास",
+        "८० किमी/तास",
+        "८५ किमी/तास",
+        "९० किमी/तास"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Speed = distance / time = 360 / 4.5 = 80 km/h.",
+      "mr": "वेग = अंतर / वेळ = ३६० / ४.५ = ८० किमी/तास."
+    }
+  },
+  {
+    "id": "mpsc-bank-aptitude-006",
+    "section": "aptitude",
+    "topic": "arithmetic",
+    "topicName": {
+      "en": "Arithmetic",
+      "mr": "अंकगणित"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Pipe A can fill a tank in 6 hours and pipe B can empty it in 12 hours. If both are opened together on an empty tank, in how many hours will it be full?",
+      "mr": "नळ अ एक टाकी ६ तासांत भरतो आणि नळ ब ती १२ तासांत रिकामी करतो. रिकाम्या टाकीसाठी दोन्ही नळ एकदम उघडल्यास टाकी किती तासांत भरेल?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "6 hours",
+        "8 hours",
+        "12 hours",
+        "18 hours"
+      ],
+      "mr": [
+        "६ तास",
+        "८ तास",
+        "१२ तास",
+        "१८ तास"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "In one hour the tank fills by 1/6 − 1/12 = 1/12 of its capacity, so it is full in 12 hours.",
+      "mr": "एका तासात टाकीचा १/६ − १/१२ = १/१२ भाग भरतो, म्हणून ती १२ तासांत भरेल."
+    }
+  },
+  {
+    "id": "mpsc-bank-aptitude-007",
+    "section": "aptitude",
+    "topic": "arithmetic",
+    "topicName": {
+      "en": "Arithmetic",
+      "mr": "अंकगणित"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "An article marked at ₹800 is sold at a discount of 15%. What is its selling price?",
+      "mr": "₹८०० छापील किंमत असलेली वस्तू १५% सूट देऊन विकली. तिची विक्री किंमत किती?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "₹680",
+        "₹700",
+        "₹720",
+        "₹650"
+      ],
+      "mr": [
+        "₹६८०",
+        "₹७००",
+        "₹७२०",
+        "₹६५०"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Discount = 15% of 800 = ₹120, so selling price = 800 − 120 = ₹680.",
+      "mr": "सूट = ८०० चे १५% = ₹१२०, म्हणून विक्री किंमत = ८०० − १२० = ₹६८०."
+    }
+  },
+  {
+    "id": "mpsc-bank-aptitude-008",
+    "section": "aptitude",
+    "topic": "arithmetic",
+    "topicName": {
+      "en": "Arithmetic",
+      "mr": "अंकगणित"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "₹1,200 is divided between A and B in the ratio 3 : 5. How much does B get?",
+      "mr": "₹१,२०० हे अ व ब यांच्यात ३ : ५ या प्रमाणात वाटले. ब ला किती रुपये मिळतील?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "₹450",
+        "₹600",
+        "₹720",
+        "₹750"
+      ],
+      "mr": [
+        "₹४५०",
+        "₹६००",
+        "₹७२०",
+        "₹७५०"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Total parts = 3 + 5 = 8. B’s share = 1,200 × 5 / 8 = ₹750 (A gets ₹450).",
+      "mr": "एकूण भाग = ३ + ५ = ८. ब चा हिस्सा = १,२०० × ५ / ८ = ₹७५० (अ ला ₹४५०)."
+    }
+  },
+  {
+    "id": "mpsc-bank-aptitude-009",
+    "section": "aptitude",
+    "topic": "arithmetic",
+    "topicName": {
+      "en": "Arithmetic",
+      "mr": "अंकगणित"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The price of a book rises from ₹40 to ₹50. What is the percentage increase?",
+      "mr": "एका पुस्तकाची किंमत ₹४० वरून ₹५० झाली. किंमतीत शेकडा किती वाढ झाली?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "20%",
+        "25%",
+        "10%",
+        "30%"
+      ],
+      "mr": [
+        "२०%",
+        "२५%",
+        "१०%",
+        "३०%"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Increase = 10 on the original 40, so the percentage increase = 10 / 40 × 100 = 25%.",
+      "mr": "मूळ ४० वर वाढ = १०, म्हणून शेकडा वाढ = १० / ४० × १०० = २५%."
+    }
+  },
+  {
+    "id": "mpsc-bank-aptitude-010",
+    "section": "aptitude",
+    "topic": "arithmetic",
+    "topicName": {
+      "en": "Arithmetic",
+      "mr": "अंकगणित"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "What is the LCM of 12, 18 and 24?",
+      "mr": "१२, १८ व २४ यांचा लसावि किती?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "36",
+        "48",
+        "72",
+        "144"
+      ],
+      "mr": [
+        "३६",
+        "४८",
+        "७२",
+        "१४४"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "12 = 2² × 3, 18 = 2 × 3², 24 = 2³ × 3. LCM = 2³ × 3² = 72.",
+      "mr": "१२ = २² × ३, १८ = २ × ३², २४ = २³ × ३. लसावि = २³ × ३² = ७२."
+    }
+  },
+  {
+    "id": "mpsc-bank-aptitude-011",
+    "section": "aptitude",
+    "topic": "arithmetic",
+    "topicName": {
+      "en": "Arithmetic",
+      "mr": "अंकगणित"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "A train 200 m long running at 72 km/h crosses a platform 300 m long. How long does it take?",
+      "mr": "७२ किमी/तास वेगाने धावणारी २०० मी लांबीची आगगाडी ३०० मी लांबीचा फलाट किती वेळात ओलांडेल?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "25 seconds",
+        "20 seconds",
+        "30 seconds",
+        "15 seconds"
+      ],
+      "mr": [
+        "२५ सेकंद",
+        "२० सेकंद",
+        "३० सेकंद",
+        "१५ सेकंद"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "72 km/h = 72 × 5/18 = 20 m/s. Distance = train + platform = 200 + 300 = 500 m. Time = 500 / 20 = 25 seconds.",
+      "mr": "७२ किमी/तास = ७२ × ५/१८ = २० मी/से. अंतर = गाडी + फलाट = २०० + ३०० = ५०० मी. वेळ = ५०० / २० = २५ सेकंद."
+    }
+  },
+  {
+    "id": "mpsc-bank-aptitude-012",
+    "section": "aptitude",
+    "topic": "arithmetic",
+    "topicName": {
+      "en": "Arithmetic",
+      "mr": "अंकगणित"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The sum of the ages of A and B is 50 years, and A is 10 years older than B. What is B’s age?",
+      "mr": "अ व ब यांच्या वयांची बेरीज ५० वर्षे आहे आणि अ हा ब पेक्षा १० वर्षांनी मोठा आहे. ब चे वय किती?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "30 years",
+        "25 years",
+        "15 years",
+        "20 years"
+      ],
+      "mr": [
+        "३० वर्षे",
+        "२५ वर्षे",
+        "१५ वर्षे",
+        "२० वर्षे"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "B + (B + 10) = 50, so 2B = 40 and B = 20 years (A = 30 years).",
+      "mr": "ब + (ब + १०) = ५०, म्हणून २ब = ४० व ब = २० वर्षे (अ = ३० वर्षे)."
+    }
+  },
+  {
+    "id": "mpsc-bank-aptitude-013",
+    "section": "aptitude",
+    "topic": "reasoning",
+    "topicName": {
+      "en": "Reasoning",
+      "mr": "बुद्धिमत्ता चाचणी"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Find the next number in the series: 3, 9, 27, 81, ?",
+      "mr": "मालिकेतील पुढील संख्या शोधा: ३, ९, २७, ८१, ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "162",
+        "243",
+        "324",
+        "216"
+      ],
+      "mr": [
+        "१६२",
+        "२४३",
+        "३२४",
+        "२१६"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Each term is multiplied by 3: 81 × 3 = 243.",
+      "mr": "प्रत्येक पद ३ ने गुणले आहे: ८१ × ३ = २४३."
+    }
+  },
+  {
+    "id": "mpsc-bank-aptitude-014",
+    "section": "aptitude",
+    "topic": "reasoning",
+    "topicName": {
+      "en": "Reasoning",
+      "mr": "बुद्धिमत्ता चाचणी"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Find the next letter in the series: A, C, F, J, O, ?",
+      "mr": "मालिकेतील पुढील अक्षर शोधा: A, C, F, J, O, ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "T",
+        "S",
+        "U",
+        "V"
+      ],
+      "mr": [
+        "T",
+        "S",
+        "U",
+        "V"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The gaps increase by one: A(1) +2 → C(3) +3 → F(6) +4 → J(10) +5 → O(15) +6 → U(21).",
+      "mr": "अंतर एकेकाने वाढते: A(१) +२ → C(३) +३ → F(६) +४ → J(१०) +५ → O(१५) +६ → U(२१)."
+    }
+  },
+  {
+    "id": "mpsc-bank-aptitude-015",
+    "section": "aptitude",
+    "topic": "reasoning",
+    "topicName": {
+      "en": "Reasoning",
+      "mr": "बुद्धिमत्ता चाचणी"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Which number is the odd one out: 3, 5, 9, 11, 13?",
+      "mr": "गटात न बसणारी संख्या कोणती: ३, ५, ९, ११, १३?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "9",
+        "11",
+        "13",
+        "5"
+      ],
+      "mr": [
+        "९",
+        "११",
+        "१३",
+        "५"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "3, 5, 11 and 13 are prime numbers; 9 = 3 × 3 is not prime.",
+      "mr": "३, ५, ११ व १३ या मूळ संख्या आहेत; ९ = ३ × ३ ही मूळ संख्या नाही."
+    }
+  },
+  {
+    "id": "mpsc-bank-aptitude-016",
+    "section": "aptitude",
+    "topic": "reasoning",
+    "topicName": {
+      "en": "Reasoning",
+      "mr": "बुद्धिमत्ता चाचणी"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "If CAT is coded as 24 (C = 3, A = 1, T = 20), what is the code for DOG?",
+      "mr": "जर CAT चा सांकेतिक अंक २४ असेल (C = ३, A = १, T = २०), तर DOG चा सांकेतिक अंक किती?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "24",
+        "25",
+        "27",
+        "26"
+      ],
+      "mr": [
+        "२४",
+        "२५",
+        "२७",
+        "२६"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "The code is the sum of letter positions: D (4) + O (15) + G (7) = 26.",
+      "mr": "सांकेतिक अंक म्हणजे अक्षरांच्या स्थानांची बेरीज: D (४) + O (१५) + G (७) = २६."
+    }
+  },
+  {
+    "id": "mpsc-bank-aptitude-017",
+    "section": "aptitude",
+    "topic": "reasoning",
+    "topicName": {
+      "en": "Reasoning",
+      "mr": "बुद्धिमत्ता चाचणी"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Pointing to a boy, Seema says, “He is the son of my father’s only son.” How is the boy related to Seema?",
+      "mr": "एका मुलाकडे बोट दाखवून सीमा म्हणते, “तो माझ्या वडिलांच्या एकुलत्या एका मुलाचा मुलगा आहे.” तो मुलगा सीमाचा कोण?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Brother",
+        "Nephew",
+        "Son",
+        "Cousin"
+      ],
+      "mr": [
+        "भाऊ",
+        "पुतण्या",
+        "मुलगा",
+        "चुलत भाऊ"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Seema’s father’s only son is Seema’s brother. The boy is her brother’s son, i.e. her nephew.",
+      "mr": "सीमाच्या वडिलांचा एकुलता एक मुलगा म्हणजे सीमाचा भाऊ. तो मुलगा तिच्या भावाचा मुलगा, म्हणजे तिचा पुतण्या."
+    }
+  },
+  {
+    "id": "mpsc-bank-aptitude-018",
+    "section": "aptitude",
+    "topic": "reasoning",
+    "topicName": {
+      "en": "Reasoning",
+      "mr": "बुद्धिमत्ता चाचणी"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "A man facing north turns 90° to his right, then 90° to his right again, and then 90° to his left. Which direction is he facing now?",
+      "mr": "उत्तरेकडे तोंड करून उभा असलेला माणूस उजवीकडे ९०° वळतो, पुन्हा उजवीकडे ९०° वळतो आणि मग डावीकडे ९०° वळतो. आता त्याचे तोंड कोणत्या दिशेला आहे?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "North",
+        "South",
+        "East",
+        "West"
+      ],
+      "mr": [
+        "उत्तर",
+        "दक्षिण",
+        "पूर्व",
+        "पश्चिम"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "North → right → East → right → South → left → East.",
+      "mr": "उत्तर → उजवीकडे → पूर्व → उजवीकडे → दक्षिण → डावीकडे → पूर्व."
+    }
+  },
+  {
+    "id": "mpsc-bank-aptitude-019",
+    "section": "aptitude",
+    "topic": "reasoning",
+    "topicName": {
+      "en": "Reasoning",
+      "mr": "बुद्धिमत्ता चाचणी"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "1 January 2025 was a Wednesday. Which day of the week was 1 January 2026?",
+      "mr": "१ जानेवारी २०२५ रोजी बुधवार होता. १ जानेवारी २०२६ रोजी कोणता वार होता?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Thursday",
+        "Friday",
+        "Wednesday",
+        "Tuesday"
+      ],
+      "mr": [
+        "गुरुवार",
+        "शुक्रवार",
+        "बुधवार",
+        "मंगळवार"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "2025 is not a leap year, so it has 365 days = 52 weeks + 1 day. The day moves forward by one: Wednesday → Thursday.",
+      "mr": "२०२५ हे लीप वर्ष नाही, म्हणून त्यात ३६५ दिवस = ५२ आठवडे + १ दिवस. वार एकने पुढे सरकतो: बुधवार → गुरुवार."
+    }
+  },
+  {
+    "id": "mpsc-bank-aptitude-020",
+    "section": "aptitude",
+    "topic": "reasoning",
+    "topicName": {
+      "en": "Reasoning",
+      "mr": "बुद्धिमत्ता चाचणी"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Pen : Write :: Knife : ?",
+      "mr": "पेन : लिहिणे :: सुरी : ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Kitchen",
+        "Sharp",
+        "Steel",
+        "Cut"
+      ],
+      "mr": [
+        "स्वयंपाकघर",
+        "धारदार",
+        "पोलाद",
+        "कापणे"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "A pen is used to write; in the same way a knife is used to cut. The relation is tool : function.",
+      "mr": "पेन लिहिण्यासाठी वापरतात; त्याचप्रमाणे सुरी कापण्यासाठी वापरतात. संबंध साधन : कार्य असा आहे."
+    }
+  }
+]

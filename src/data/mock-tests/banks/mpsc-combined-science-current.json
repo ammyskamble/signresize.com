@@ -1,0 +1,2132 @@
+[
+  {
+    "id": "mpsc-bank-science-001",
+    "section": "science",
+    "topic": "biology-health",
+    "topicName": {
+      "en": "Biology & Health",
+      "mr": "जीवशास्त्र व आरोग्य"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Rickets in children is caused by the deficiency of which vitamin?",
+      "mr": "मुलांमध्ये मुडदूस (रिकेट्स) हा रोग कोणत्या जीवनसत्त्वाच्या कमतरतेमुळे होतो?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Vitamin A",
+        "Vitamin B1",
+        "Vitamin D",
+        "Vitamin K"
+      ],
+      "mr": [
+        "जीवनसत्त्व अ",
+        "जीवनसत्त्व ब१",
+        "जीवनसत्त्व ड",
+        "जीवनसत्त्व के"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Vitamin D helps the body absorb calcium and phosphorus; its deficiency causes soft, bent bones (rickets) in children. Skin makes vitamin D in sunlight.",
+      "mr": "जीवनसत्त्व ड शरीराला कॅल्शियम व फॉस्फरस शोषण्यास मदत करते; त्याच्या कमतरतेमुळे मुलांची हाडे मऊ व वाकडी होतात (मुडदूस). सूर्यप्रकाशात त्वचा जीवनसत्त्व ड तयार करते."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-002",
+    "section": "science",
+    "topic": "biology-health",
+    "topicName": {
+      "en": "Biology & Health",
+      "mr": "जीवशास्त्र व आरोग्य"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Night blindness is caused by the deficiency of which vitamin?",
+      "mr": "रातांधळेपणा कोणत्या जीवनसत्त्वाच्या कमतरतेमुळे होतो?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Vitamin A",
+        "Vitamin C",
+        "Vitamin E",
+        "Vitamin B12"
+      ],
+      "mr": [
+        "जीवनसत्त्व अ",
+        "जीवनसत्त्व क",
+        "जीवनसत्त्व ई",
+        "जीवनसत्त्व ब१२"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Vitamin A is needed to make rhodopsin, the pigment that lets the eye see in dim light. Carrots, green leafy vegetables and milk are good sources.",
+      "mr": "मंद प्रकाशात पाहण्यासाठी लागणारे र्‍होडॉप्सिन हे रंगद्रव्य तयार होण्यासाठी जीवनसत्त्व अ आवश्यक असते. गाजर, हिरव्या पालेभाज्या व दूध हे त्याचे चांगले स्रोत आहेत."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-003",
+    "section": "science",
+    "topic": "biology-health",
+    "topicName": {
+      "en": "Biology & Health",
+      "mr": "जीवशास्त्र व आरोग्य"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Haemoglobin in red blood cells contains which metal?",
+      "mr": "तांबड्या रक्तपेशींतील हिमोग्लोबिनमध्ये कोणता धातू असतो?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Magnesium",
+        "Iron",
+        "Copper",
+        "Zinc"
+      ],
+      "mr": [
+        "मॅग्नेशियम",
+        "लोह",
+        "तांबे",
+        "जस्त"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Haemoglobin contains iron, which binds oxygen and carries it to the tissues. Iron deficiency causes anaemia. Magnesium is found in chlorophyll.",
+      "mr": "हिमोग्लोबिनमध्ये लोह असते; ते ऑक्सिजनशी जोडले जाऊन तो ऊतींपर्यंत पोहोचवते. लोहाच्या कमतरतेमुळे पंडुरोग (ॲनिमिया) होतो. मॅग्नेशियम हरितद्रव्यात असते."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-004",
+    "section": "science",
+    "topic": "biology-health",
+    "topicName": {
+      "en": "Biology & Health",
+      "mr": "जीवशास्त्र व आरोग्य"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Which is the smallest bone in the human body?",
+      "mr": "मानवी शरीरातील सर्वात लहान हाड कोणते?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Femur",
+        "Tibia",
+        "Incus",
+        "Stapes"
+      ],
+      "mr": [
+        "मांडीचे हाड (फीमर)",
+        "नडगीचे हाड (टिबिया)",
+        "ऐरण (इन्कस)",
+        "रिकिब (स्टेपीज)"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "The stapes, one of the three tiny bones of the middle ear, is the smallest bone. The femur (thigh bone) is the longest and strongest.",
+      "mr": "मध्यकर्णातील तीन लहान हाडांपैकी रिकिब (स्टेपीज) हे सर्वात लहान हाड आहे. मांडीचे हाड (फीमर) सर्वात लांब व मजबूत आहे."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-005",
+    "section": "science",
+    "topic": "biology-health",
+    "topicName": {
+      "en": "Biology & Health",
+      "mr": "जीवशास्त्र व आरोग्य"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "What is the normal body temperature of a healthy human being?",
+      "mr": "निरोगी माणसाचे सामान्य शरीर तापमान किती असते?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "37 °C (98.6 °F)",
+        "35 °C (95 °F)",
+        "39 °C (102.2 °F)",
+        "40 °C (104 °F)"
+      ],
+      "mr": [
+        "३७ °C (९८.६ °F)",
+        "३५ °C (९५ °F)",
+        "३९ °C (१०२.२ °F)",
+        "४० °C (१०४ °F)"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Normal human body temperature is about 37 °C, or 98.6 °F. A temperature above about 38 °C is generally treated as fever.",
+      "mr": "माणसाचे सामान्य शरीर तापमान सुमारे ३७ °C म्हणजे ९८.६ °F असते. साधारणतः ३८ °C पेक्षा जास्त तापमानाला ताप मानले जाते."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-006",
+    "section": "science",
+    "topic": "biology-health",
+    "topicName": {
+      "en": "Biology & Health",
+      "mr": "जीवशास्त्र व आरोग्य"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "In adults, red blood cells are produced mainly in the:",
+      "mr": "प्रौढांमध्ये तांबड्या रक्तपेशी प्रामुख्याने कोठे तयार होतात?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Liver",
+        "Spleen",
+        "Bone marrow",
+        "Kidneys"
+      ],
+      "mr": [
+        "यकृत",
+        "प्लीहा",
+        "अस्थिमज्जा",
+        "मूत्रपिंड"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Red blood cells are made in the red bone marrow. They live about 120 days, after which old cells are broken down mainly in the spleen and liver.",
+      "mr": "तांबड्या रक्तपेशी तांबड्या अस्थिमज्जेत तयार होतात. त्यांचे आयुष्य सुमारे १२० दिवस असते; त्यानंतर जुन्या पेशी प्रामुख्याने प्लीहा व यकृतात नष्ट होतात."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-007",
+    "section": "science",
+    "topic": "biology-health",
+    "topicName": {
+      "en": "Biology & Health",
+      "mr": "जीवशास्त्र व आरोग्य"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Tuberculosis is caused by a:",
+      "mr": "क्षयरोग (टीबी) कशामुळे होतो?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Virus",
+        "Bacterium",
+        "Fungus",
+        "Protozoan"
+      ],
+      "mr": [
+        "विषाणू",
+        "जीवाणू",
+        "बुरशी",
+        "आदिजीव"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Tuberculosis is caused by the bacterium Mycobacterium tuberculosis, discovered by Robert Koch in 1882. It spreads through the air when an infected person coughs or sneezes.",
+      "mr": "क्षयरोग मायकोबॅक्टेरियम ट्युबरक्युलोसिस या जीवाणूमुळे होतो; त्याचा शोध रॉबर्ट कॉख यांनी १८८२ मध्ये लावला. बाधित व्यक्ती खोकल्यास किंवा शिंकल्यास तो हवेतून पसरतो."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-008",
+    "section": "science",
+    "topic": "biology-health",
+    "topicName": {
+      "en": "Biology & Health",
+      "mr": "जीवशास्त्र व आरोग्य"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The BCG vaccine given to newborns protects against:",
+      "mr": "नवजात बालकांना दिली जाणारी बीसीजी लस कोणत्या रोगापासून संरक्षण देते?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Polio",
+        "Measles",
+        "Tetanus",
+        "Tuberculosis"
+      ],
+      "mr": [
+        "पोलिओ",
+        "गोवर",
+        "धनुर्वात",
+        "क्षयरोग"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "BCG (Bacillus Calmette–Guérin) vaccine protects children against severe forms of tuberculosis. It is given at birth under the Universal Immunisation Programme.",
+      "mr": "बीसीजी (बॅसिलस कॅल्मेट-गेरिन) लस मुलांना क्षयरोगाच्या गंभीर प्रकारांपासून संरक्षण देते. सार्वत्रिक लसीकरण कार्यक्रमात ती जन्मतःच दिली जाते."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-009",
+    "section": "science",
+    "topic": "biology-health",
+    "topicName": {
+      "en": "Biology & Health",
+      "mr": "जीवशास्त्र व आरोग्य"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Which cell organelle is known as the “powerhouse of the cell”?",
+      "mr": "पेशीचे “ऊर्जाकेंद्र” म्हणून कोणते पेशीअंगक ओळखले जाते?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Mitochondria",
+        "Ribosome",
+        "Golgi body",
+        "Nucleus"
+      ],
+      "mr": [
+        "तंतुकणिका (मायटोकॉन्ड्रिया)",
+        "रायबोसोम",
+        "गॉल्गी काय",
+        "केंद्रक"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Mitochondria carry out cellular respiration and produce ATP, the cell’s energy currency. Ribosomes make proteins and the nucleus holds the genetic material.",
+      "mr": "तंतुकणिका पेशीय श्वसन करून ATP तयार करतात, जे पेशीचे ऊर्जा-चलन आहे. रायबोसोम प्रथिने तयार करतात आणि केंद्रकात जनुकीय द्रव्य असते."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-010",
+    "section": "science",
+    "topic": "biology-health",
+    "topicName": {
+      "en": "Biology & Health",
+      "mr": "जीवशास्त्र व आरोग्य"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Which gas do green plants release during photosynthesis?",
+      "mr": "प्रकाशसंश्लेषणादरम्यान हिरव्या वनस्पती कोणता वायू बाहेर सोडतात?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Carbon dioxide",
+        "Nitrogen",
+        "Oxygen",
+        "Hydrogen"
+      ],
+      "mr": [
+        "कार्बन डायऑक्साइड",
+        "नायट्रोजन",
+        "ऑक्सिजन",
+        "हायड्रोजन"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "In photosynthesis, plants use carbon dioxide and water in sunlight to make glucose and release oxygen. The oxygen comes from the splitting of water molecules.",
+      "mr": "प्रकाशसंश्लेषणात वनस्पती सूर्यप्रकाशात कार्बन डायऑक्साइड व पाणी वापरून ग्लुकोज तयार करतात आणि ऑक्सिजन बाहेर सोडतात. हा ऑक्सिजन पाण्याच्या रेणूंच्या विघटनातून मिळतो."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-011",
+    "section": "science",
+    "topic": "physics",
+    "topicName": {
+      "en": "Physics",
+      "mr": "भौतिकशास्त्र"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "What is the SI unit of power?",
+      "mr": "शक्तीचे (power) SI एकक कोणते?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Joule",
+        "Watt",
+        "Pascal",
+        "Newton"
+      ],
+      "mr": [
+        "ज्यूल",
+        "वॅट",
+        "पास्कल",
+        "न्यूटन"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Power is the rate of doing work; its SI unit is the watt (1 W = 1 joule per second). The joule is the unit of work/energy and the pascal of pressure.",
+      "mr": "कार्य करण्याचा दर म्हणजे शक्ती; तिचे SI एकक वॅट आहे (१ W = १ ज्यूल प्रति सेकंद). ज्यूल हे कार्य/ऊर्जेचे तर पास्कल दाबाचे एकक आहे."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-012",
+    "section": "science",
+    "topic": "physics",
+    "topicName": {
+      "en": "Physics",
+      "mr": "भौतिकशास्त्र"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "What is the approximate speed of light in a vacuum?",
+      "mr": "निर्वातातील प्रकाशाचा वेग सुमारे किती असतो?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "3 × 10⁶ m/s",
+        "3 × 10⁵ m/s",
+        "340 m/s",
+        "3 × 10⁸ m/s"
+      ],
+      "mr": [
+        "३ × १०⁶ मी/से",
+        "३ × १०⁵ मी/से",
+        "३४० मी/से",
+        "३ × १०⁸ मी/से"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Light travels at about 3 × 10⁸ m/s (about 3 lakh km per second) in a vacuum. About 340 m/s is the speed of sound in air.",
+      "mr": "निर्वातात प्रकाश सुमारे ३ × १०⁸ मी/से (सेकंदाला सुमारे ३ लाख किमी) वेगाने प्रवास करतो. सुमारे ३४० मी/से हा हवेतील ध्वनीचा वेग आहे."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-013",
+    "section": "science",
+    "topic": "physics",
+    "topicName": {
+      "en": "Physics",
+      "mr": "भौतिकशास्त्र"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The kilowatt-hour (kWh), the “unit” on an electricity bill, is a unit of:",
+      "mr": "वीजबिलावरील “युनिट” म्हणजे किलोवॅट-तास (kWh) हे कशाचे एकक आहे?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Energy",
+        "Power",
+        "Current",
+        "Voltage"
+      ],
+      "mr": [
+        "ऊर्जा",
+        "शक्ती",
+        "विद्युतधारा",
+        "विभवांतर"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "A kilowatt-hour is the energy used by a 1 kW appliance running for one hour; 1 kWh = 3.6 × 10⁶ joules. Power is measured in watts.",
+      "mr": "एक किलोवॅट-तास म्हणजे १ kW चे उपकरण एक तास चालल्यास वापरली जाणारी ऊर्जा; १ kWh = ३.६ × १०⁶ ज्यूल. शक्ती वॅटमध्ये मोजली जाते."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-014",
+    "section": "science",
+    "topic": "physics",
+    "topicName": {
+      "en": "Physics",
+      "mr": "भौतिकशास्त्र"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The splitting of white light into seven colours by a glass prism is called:",
+      "mr": "काचेच्या लोलकामुळे पांढऱ्या प्रकाशाचे सात रंगांत विभाजन होणे याला काय म्हणतात?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Reflection",
+        "Diffraction",
+        "Dispersion",
+        "Polarisation"
+      ],
+      "mr": [
+        "परावर्तन",
+        "विवर्तन",
+        "अपस्करण",
+        "ध्रुवीकरण"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Dispersion happens because each colour bends by a different amount in glass; violet bends the most and red the least. A rainbow forms by dispersion of sunlight in raindrops.",
+      "mr": "काचेत प्रत्येक रंग वेगवेगळ्या प्रमाणात वळतो म्हणून अपस्करण होते; जांभळा रंग सर्वात जास्त तर तांबडा सर्वात कमी वळतो. पावसाच्या थेंबांत सूर्यप्रकाशाच्या अपस्करणाने इंद्रधनुष्य तयार होते."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-015",
+    "section": "science",
+    "topic": "physics",
+    "topicName": {
+      "en": "Physics",
+      "mr": "भौतिकशास्त्र"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Newton’s first law of motion is also known as the law of:",
+      "mr": "न्यूटनच्या गतीविषयक पहिल्या नियमाला कोणता नियम असेही म्हणतात?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Action and reaction",
+        "Inertia",
+        "Gravitation",
+        "Momentum"
+      ],
+      "mr": [
+        "क्रिया-प्रतिक्रिया",
+        "जडत्व",
+        "गुरुत्वाकर्षण",
+        "संवेग"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The first law says a body stays at rest or in uniform motion unless an external force acts on it; this property is inertia. The third law is about action and reaction.",
+      "mr": "पहिला नियम सांगतो की बाह्य बल लागेपर्यंत वस्तू विरामावस्थेत किंवा एकसमान गतीत राहते; या गुणधर्माला जडत्व म्हणतात. तिसरा नियम क्रिया-प्रतिक्रियेचा आहे."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-016",
+    "section": "science",
+    "topic": "physics",
+    "topicName": {
+      "en": "Physics",
+      "mr": "भौतिकशास्त्र"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The acceleration due to gravity (g) near the Earth’s surface is about:",
+      "mr": "पृथ्वीच्या पृष्ठभागाजवळ गुरुत्वीय त्वरण (g) सुमारे किती असते?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "9.8 m/s²",
+        "6.67 m/s²",
+        "1.6 m/s²",
+        "98 m/s²"
+      ],
+      "mr": [
+        "९.८ मी/से²",
+        "६.६७ मी/से²",
+        "१.६ मी/से²",
+        "९८ मी/से²"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "g is about 9.8 m/s² on Earth. On the Moon it is about 1.6 m/s², roughly one-sixth. 6.67 × 10⁻¹¹ N·m²/kg² is the universal gravitational constant G.",
+      "mr": "पृथ्वीवर g सुमारे ९.८ मी/से² असते. चंद्रावर ते सुमारे १.६ मी/से² म्हणजे सुमारे एक-षष्ठांश असते. ६.६७ × १०⁻¹¹ N·m²/kg² हा सार्वत्रिक गुरुत्व स्थिरांक G आहे."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-017",
+    "section": "science",
+    "topic": "chemistry",
+    "topicName": {
+      "en": "Chemistry",
+      "mr": "रसायनशास्त्र"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "What is the chemical name of common salt?",
+      "mr": "मिठाचे रासायनिक नाव काय आहे?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Sodium carbonate",
+        "Potassium chloride",
+        "Calcium chloride",
+        "Sodium chloride"
+      ],
+      "mr": [
+        "सोडियम कार्बोनेट",
+        "पोटॅशियम क्लोराइड",
+        "कॅल्शियम क्लोराइड",
+        "सोडियम क्लोराइड"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Common salt is sodium chloride (NaCl). Sodium carbonate is washing soda.",
+      "mr": "मीठ म्हणजे सोडियम क्लोराइड (NaCl). सोडियम कार्बोनेट म्हणजे धुण्याचा सोडा."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-018",
+    "section": "science",
+    "topic": "chemistry",
+    "topicName": {
+      "en": "Chemistry",
+      "mr": "रसायनशास्त्र"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "What is the chemical name of baking soda?",
+      "mr": "खाण्याच्या सोड्याचे (बेकिंग सोडा) रासायनिक नाव काय आहे?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Sodium carbonate",
+        "Sodium hydrogen carbonate",
+        "Calcium carbonate",
+        "Sodium hydroxide"
+      ],
+      "mr": [
+        "सोडियम कार्बोनेट",
+        "सोडियम हायड्रोजन कार्बोनेट",
+        "कॅल्शियम कार्बोनेट",
+        "सोडियम हायड्रॉक्साइड"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Baking soda is sodium hydrogen carbonate (sodium bicarbonate, NaHCO₃). On heating it releases carbon dioxide, which makes dough rise. Washing soda is sodium carbonate.",
+      "mr": "खाण्याचा सोडा म्हणजे सोडियम हायड्रोजन कार्बोनेट (सोडियम बायकार्बोनेट, NaHCO₃). तापवल्यावर तो कार्बन डायऑक्साइड सोडतो, त्यामुळे पीठ फुगते. धुण्याचा सोडा म्हणजे सोडियम कार्बोनेट."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-019",
+    "section": "science",
+    "topic": "chemistry",
+    "topicName": {
+      "en": "Chemistry",
+      "mr": "रसायनशास्त्र"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Liquefied petroleum gas (LPG) used for cooking consists mainly of:",
+      "mr": "स्वयंपाकासाठी वापरला जाणारा द्रवरूप पेट्रोलियम वायू (LPG) मुख्यतः कशाचा बनलेला असतो?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Methane and ethane",
+        "Hydrogen and carbon monoxide",
+        "Propane and butane",
+        "Nitrogen and oxygen"
+      ],
+      "mr": [
+        "मिथेन व इथेन",
+        "हायड्रोजन व कार्बन मोनॉक्साइड",
+        "प्रोपेन व ब्युटेन",
+        "नायट्रोजन व ऑक्सिजन"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "LPG is mainly butane and propane. A strong-smelling compound (ethyl mercaptan) is added so leaks can be detected. CNG is mainly methane.",
+      "mr": "LPG मुख्यतः ब्युटेन व प्रोपेन यांचे मिश्रण असते. गळती ओळखता यावी म्हणून त्यात तीव्र वासाचे संयुग (इथाइल मरकॅप्टन) मिसळले जाते. CNG मुख्यतः मिथेन असते."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-020",
+    "section": "science",
+    "topic": "chemistry",
+    "topicName": {
+      "en": "Chemistry",
+      "mr": "रसायनशास्त्र"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Which gas makes up the largest part of the Earth’s atmosphere?",
+      "mr": "पृथ्वीच्या वातावरणात सर्वाधिक प्रमाण कोणत्या वायूचे आहे?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Nitrogen",
+        "Oxygen",
+        "Carbon dioxide",
+        "Argon"
+      ],
+      "mr": [
+        "नायट्रोजन",
+        "ऑक्सिजन",
+        "कार्बन डायऑक्साइड",
+        "आरगॉन"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Dry air is about 78% nitrogen, 21% oxygen and about 0.9% argon; carbon dioxide is only about 0.04%.",
+      "mr": "कोरड्या हवेत सुमारे ७८% नायट्रोजन, २१% ऑक्सिजन व सुमारे ०.९% आरगॉन असतो; कार्बन डायऑक्साइड फक्त सुमारे ०.०४% असतो."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-021",
+    "section": "science",
+    "topic": "chemistry",
+    "topicName": {
+      "en": "Chemistry",
+      "mr": "रसायनशास्त्र"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Which element has the chemical symbol “Na”?",
+      "mr": "“Na” ही रासायनिक संज्ञा कोणत्या मूलद्रव्याची आहे?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Nitrogen",
+        "Nickel",
+        "Neon",
+        "Sodium"
+      ],
+      "mr": [
+        "नायट्रोजन",
+        "निकेल",
+        "निऑन",
+        "सोडियम"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "“Na” comes from natrium, the Latin name for sodium. Nitrogen is N, nickel Ni and neon Ne.",
+      "mr": "“Na” ही संज्ञा सोडियमच्या लॅटिन नावावरून (नॅट्रियम) आली आहे. नायट्रोजनची संज्ञा N, निकेलची Ni व निऑनची Ne आहे."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-022",
+    "section": "science",
+    "topic": "chemistry",
+    "topicName": {
+      "en": "Chemistry",
+      "mr": "रसायनशास्त्र"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Rusting of iron requires the presence of:",
+      "mr": "लोखंड गंजण्यासाठी कशाची उपस्थिती आवश्यक असते?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Oxygen only",
+        "Both oxygen and water (moisture)",
+        "Water only",
+        "Carbon dioxide only"
+      ],
+      "mr": [
+        "फक्त ऑक्सिजन",
+        "ऑक्सिजन व पाणी (आर्द्रता) दोन्ही",
+        "फक्त पाणी",
+        "फक्त कार्बन डायऑक्साइड"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Iron rusts when it reacts with oxygen in the presence of water, forming hydrated iron oxide. Painting, oiling and galvanising (zinc coating) prevent rusting.",
+      "mr": "पाण्याच्या उपस्थितीत लोखंडाची ऑक्सिजनशी अभिक्रिया होऊन जलयुक्त आयर्न ऑक्साइड तयार होते, तोच गंज. रंग देणे, तेल लावणे व जस्तलेपन (गॅल्व्हनायझेशन) यांमुळे गंज टळतो."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-023",
+    "section": "science",
+    "topic": "chemistry",
+    "topicName": {
+      "en": "Chemistry",
+      "mr": "रसायनशास्त्र"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Which gas is known as “laughing gas”?",
+      "mr": "“हास्यवायू” म्हणून कोणता वायू ओळखला जातो?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Nitrogen dioxide",
+        "Carbon monoxide",
+        "Nitrous oxide",
+        "Sulphur dioxide"
+      ],
+      "mr": [
+        "नायट्रोजन डायऑक्साइड",
+        "कार्बन मोनॉक्साइड",
+        "नायट्रस ऑक्साइड",
+        "सल्फर डायऑक्साइड"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Nitrous oxide (N₂O) is called laughing gas because inhaling it can cause euphoria. It is used as a mild anaesthetic, especially in dentistry.",
+      "mr": "नायट्रस ऑक्साइड (N₂O) श्वासात घेतल्यावर आनंदी भावना येते म्हणून त्याला हास्यवायू म्हणतात. तो सौम्य भूल देण्यासाठी, विशेषतः दंतचिकित्सेत, वापरला जातो."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-024",
+    "section": "science",
+    "topic": "chemistry",
+    "topicName": {
+      "en": "Chemistry",
+      "mr": "रसायनशास्त्र"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Which is the hardest naturally occurring substance?",
+      "mr": "निसर्गात आढळणारा सर्वात कठीण पदार्थ कोणता?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Diamond",
+        "Graphite",
+        "Quartz",
+        "Iron"
+      ],
+      "mr": [
+        "हिरा",
+        "ग्रॅफाइट",
+        "क्वार्ट्झ",
+        "लोह"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Diamond is the hardest natural substance (10 on the Mohs scale). Both diamond and graphite are forms (allotropes) of carbon, but graphite is soft and slippery.",
+      "mr": "हिरा हा निसर्गातील सर्वात कठीण पदार्थ आहे (मोह्स श्रेणीवर १०). हिरा व ग्रॅफाइट ही दोन्ही कार्बनची अपरूपे आहेत, पण ग्रॅफाइट मऊ व गुळगुळीत असते."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-025",
+    "section": "science",
+    "topic": "environment",
+    "topicName": {
+      "en": "Environment",
+      "mr": "पर्यावरण"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The Kyoto Protocol (1997) is an international agreement concerned with:",
+      "mr": "क्योटो करार (१९९७) हा कोणत्या विषयाशी संबंधित आंतरराष्ट्रीय करार आहे?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Protection of the ozone layer",
+        "Conservation of biodiversity",
+        "Protection of wetlands",
+        "Reducing greenhouse gas emissions"
+      ],
+      "mr": [
+        "ओझोन थराचे संरक्षण",
+        "जैवविविधतेचे संवर्धन",
+        "पाणथळ जागांचे संरक्षण",
+        "हरितगृह वायू उत्सर्जन कमी करणे"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "The Kyoto Protocol under the UN climate convention set binding emission-reduction targets for developed countries. The Montreal Protocol deals with ozone and the Ramsar Convention with wetlands.",
+      "mr": "संयुक्त राष्ट्रांच्या हवामान करारांतर्गत क्योटो कराराने विकसित देशांसाठी उत्सर्जन कपातीची बंधनकारक उद्दिष्टे ठरवली. मॉन्ट्रियल करार ओझोनशी आणि रामसर करार पाणथळ जागांशी संबंधित आहे."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-026",
+    "section": "science",
+    "topic": "environment",
+    "topicName": {
+      "en": "Environment",
+      "mr": "पर्यावरण"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The Montreal Protocol (1987) aims to:",
+      "mr": "मॉन्ट्रियल कराराचा (१९८७) उद्देश काय आहे?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Limit the global temperature rise to 1.5 °C",
+        "Phase out substances that deplete the ozone layer",
+        "Protect migratory species",
+        "Control trade in hazardous waste"
+      ],
+      "mr": [
+        "जागतिक तापमानवाढ १.५ °C पर्यंत मर्यादित ठेवणे",
+        "ओझोन थराचा ऱ्हास करणारे पदार्थ टप्प्याटप्प्याने बंद करणे",
+        "स्थलांतरित प्रजातींचे संरक्षण",
+        "घातक कचऱ्याच्या व्यापारावर नियंत्रण"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The Montreal Protocol phases out ozone-depleting substances such as CFCs. 16 September is World Ozone Day. The 1.5 °C goal belongs to the Paris Agreement (2015).",
+      "mr": "मॉन्ट्रियल करार CFC सारखे ओझोनचा ऱ्हास करणारे पदार्थ टप्प्याटप्प्याने बंद करतो. १६ सप्टेंबर हा जागतिक ओझोन दिन आहे. १.५ °C चे उद्दिष्ट पॅरिस कराराचे (२०१५) आहे."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-027",
+    "section": "science",
+    "topic": "biology-health",
+    "topicName": {
+      "en": "Biology & Health",
+      "mr": "जीवशास्त्र व आरोग्य"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Dengue is spread by which mosquito?",
+      "mr": "डेंग्यूचा प्रसार कोणत्या डासामुळे होतो?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Anopheles",
+        "Culex",
+        "Aedes",
+        "Mansonia"
+      ],
+      "mr": [
+        "ॲनॉफिलिस",
+        "क्युलेक्स",
+        "एडिस",
+        "मॅन्सोनिया"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Dengue, a viral disease, is spread by the Aedes aegypti mosquito, which bites in the daytime and breeds in clean stored water. Anopheles spreads malaria and Culex spreads filaria.",
+      "mr": "डेंग्यू हा विषाणूजन्य रोग एडिस इजिप्ती डासामुळे पसरतो; हा डास दिवसा चावतो व साठवलेल्या स्वच्छ पाण्यात वाढतो. ॲनॉफिलिस मलेरिया तर क्युलेक्स हत्तीरोग पसरवतो."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-028",
+    "section": "science",
+    "topic": "biology-health",
+    "topicName": {
+      "en": "Biology & Health",
+      "mr": "जीवशास्त्र व आरोग्य"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "How many chromosomes are normally present in a human body cell?",
+      "mr": "मानवी शरीरपेशीत सामान्यतः किती गुणसूत्रे असतात?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "46",
+        "23",
+        "44",
+        "48"
+      ],
+      "mr": [
+        "४६",
+        "२३",
+        "४४",
+        "४८"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Human body cells have 46 chromosomes in 23 pairs: 22 pairs of autosomes and one pair of sex chromosomes (XX or XY). Egg and sperm cells carry 23.",
+      "mr": "मानवी शरीरपेशीत २३ जोड्यांत ४६ गुणसूत्रे असतात: २२ जोड्या अलिंगी गुणसूत्रे व एक जोडी लिंग गुणसूत्रे (XX किंवा XY). अंडपेशी व शुक्रपेशीत २३ गुणसूत्रे असतात."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-029",
+    "section": "science",
+    "topic": "physics",
+    "topicName": {
+      "en": "Physics",
+      "mr": "भौतिकशास्त्र"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Which type of mirror is used as a rear-view mirror in vehicles?",
+      "mr": "वाहनांमध्ये मागील दृश्य दाखवणारा आरसा म्हणून कोणता आरसा वापरतात?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Plane mirror",
+        "Concave mirror",
+        "Cylindrical mirror",
+        "Convex mirror"
+      ],
+      "mr": [
+        "सपाट आरसा",
+        "अंतर्गोल आरसा",
+        "दंडगोलाकार आरसा",
+        "बहिर्गोल आरसा"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "A convex mirror always forms a small, upright image and covers a wider field of view, so drivers can see more of the traffic behind. Concave mirrors are used in torches and by dentists.",
+      "mr": "बहिर्गोल आरसा नेहमी लहान, सुलट प्रतिमा देतो व विस्तृत दृश्य दाखवतो, त्यामुळे चालकाला मागील वाहतूक जास्त दिसते. अंतर्गोल आरसे विजेरी व दंतवैद्यांकडून वापरले जातात."
+    }
+  },
+  {
+    "id": "mpsc-bank-science-030",
+    "section": "science",
+    "topic": "chemistry",
+    "topicName": {
+      "en": "Chemistry",
+      "mr": "रसायनशास्त्र"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The pH of human blood is about:",
+      "mr": "मानवी रक्ताचा pH सुमारे किती असतो?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "6.4",
+        "7.4",
+        "8.4",
+        "5.5"
+      ],
+      "mr": [
+        "६.४",
+        "७.४",
+        "८.४",
+        "५.५"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Blood is slightly alkaline, with a pH of about 7.35–7.45. Buffer systems such as bicarbonate keep it within this narrow range.",
+      "mr": "रक्त किंचित आम्लारीधर्मी असून त्याचा pH सुमारे ७.३५–७.४५ असतो. बायकार्बोनेटसारख्या बफर प्रणाली तो या मर्यादेत ठेवतात."
+    }
+  },
+  {
+    "id": "mpsc-bank-current-001",
+    "section": "current",
+    "topic": "ca-national",
+    "topicName": {
+      "en": "Current Affairs: National, Polity & Space",
+      "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "ISRO’s Aditya-L1 mission, placed in a halo orbit around the L1 point in January 2024, studies:",
+      "mr": "जानेवारी २०२४ मध्ये L1 बिंदूभोवती हॅलो कक्षेत स्थापन झालेली इस्रोची आदित्य-L1 मोहीम कशाचा अभ्यास करते?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "The Moon",
+        "Mars",
+        "The Sun",
+        "Venus"
+      ],
+      "mr": [
+        "चंद्र",
+        "मंगळ",
+        "सूर्य",
+        "शुक्र"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Aditya-L1, India’s first solar observatory in space, was launched on 2 September 2023 and reached its halo orbit around Lagrange point L1, about 15 lakh km from Earth, on 6 January 2024.",
+      "mr": "आदित्य-L1 ही भारताची अवकाशातील पहिली सौर वेधशाळा २ सप्टेंबर २०२३ रोजी प्रक्षेपित झाली आणि ६ जानेवारी २०२४ रोजी पृथ्वीपासून सुमारे १५ लाख किमी अंतरावरील लाग्रांज बिंदू L1 भोवतीच्या हॅलो कक्षेत पोहोचली."
+    },
+    "asOf": "2024-01"
+  },
+  {
+    "id": "mpsc-bank-current-002",
+    "section": "current",
+    "topic": "ca-sports-world",
+    "topicName": {
+      "en": "Current Affairs: Sports & World",
+      "mr": "चालू घडामोडी: क्रीडा व जग"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Which medal did Neeraj Chopra win in men’s javelin at the Paris 2024 Olympics?",
+      "mr": "पॅरिस २०२४ ऑलिम्पिकमध्ये पुरुष भालाफेकीत नीरज चोप्राने कोणते पदक जिंकले?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Gold",
+        "Silver",
+        "Bronze",
+        "No medal (4th place)"
+      ],
+      "mr": [
+        "सुवर्ण",
+        "रौप्य",
+        "कांस्य",
+        "पदक नाही (चौथे स्थान)"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Neeraj Chopra won silver at Paris 2024 with a throw of 89.45 m; Pakistan’s Arshad Nadeem took gold. Chopra had won gold at Tokyo 2020.",
+      "mr": "नीरज चोप्राने पॅरिस २०२४ मध्ये ८९.४५ मी फेकीसह रौप्यपदक जिंकले; पाकिस्तानच्या अर्शद नदीमला सुवर्ण मिळाले. चोप्राने टोकियो २०२० मध्ये सुवर्ण जिंकले होते."
+    },
+    "asOf": "2024-08"
+  },
+  {
+    "id": "mpsc-bank-current-003",
+    "section": "current",
+    "topic": "ca-sports-world",
+    "topicName": {
+      "en": "Current Affairs: Sports & World",
+      "mr": "चालू घडामोडी: क्रीडा व जग"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "How many medals did India win in total at the Paris 2024 Olympics?",
+      "mr": "पॅरिस २०२४ ऑलिम्पिकमध्ये भारताने एकूण किती पदके जिंकली?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "6",
+        "7",
+        "5",
+        "8"
+      ],
+      "mr": [
+        "६",
+        "७",
+        "५",
+        "८"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "India won 6 medals at Paris 2024: 1 silver (Neeraj Chopra) and 5 bronze, one fewer than the record 7 at Tokyo 2020.",
+      "mr": "भारताने पॅरिस २०२४ मध्ये ६ पदके जिंकली: १ रौप्य (नीरज चोप्रा) व ५ कांस्य; टोकियो २०२० मधील विक्रमी ७ पदकांपेक्षा एक कमी."
+    },
+    "asOf": "2024-08"
+  },
+  {
+    "id": "mpsc-bank-current-004",
+    "section": "current",
+    "topic": "ca-sports-world",
+    "topicName": {
+      "en": "Current Affairs: Sports & World",
+      "mr": "चालू घडामोडी: क्रीडा व जग"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Which shooter became the first Indian since independence to win two medals at a single Olympics (Paris 2024)?",
+      "mr": "स्वातंत्र्यानंतर एकाच ऑलिम्पिकमध्ये (पॅरिस २०२४) दोन पदके जिंकणारी पहिली भारतीय नेमबाज कोण?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Sift Kaur Samra",
+        "Mehuli Ghosh",
+        "Avani Lekhara",
+        "Manu Bhaker"
+      ],
+      "mr": [
+        "सिफ्त कौर समरा",
+        "मेहुली घोष",
+        "अवनी लेखरा",
+        "मनू भाकर"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Manu Bhaker won bronze in the women’s 10 m air pistol and another bronze with Sarabjot Singh in the 10 m air pistol mixed team event.",
+      "mr": "मनू भाकरने महिलांच्या १० मी एअर पिस्तूलमध्ये कांस्य आणि सरबजोत सिंगसोबत १० मी एअर पिस्तूल मिश्र सांघिक प्रकारात आणखी एक कांस्यपदक जिंकले."
+    },
+    "asOf": "2024-08"
+  },
+  {
+    "id": "mpsc-bank-current-005",
+    "section": "current",
+    "topic": "ca-sports-world",
+    "topicName": {
+      "en": "Current Affairs: Sports & World",
+      "mr": "चालू घडामोडी: क्रीडा व जग"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "India won the ICC Men’s T20 World Cup in June 2024 by defeating which team in the final?",
+      "mr": "जून २०२४ मध्ये भारताने अंतिम सामन्यात कोणत्या संघाला हरवून ICC पुरुष टी-२० विश्वचषक जिंकला?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Australia",
+        "South Africa",
+        "England",
+        "New Zealand"
+      ],
+      "mr": [
+        "ऑस्ट्रेलिया",
+        "दक्षिण आफ्रिका",
+        "इंग्लंड",
+        "न्यूझीलंड"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "India, led by Rohit Sharma, beat South Africa by 7 runs in the final at Barbados on 29 June 2024 to win their second T20 World Cup title (the first was in 2007).",
+      "mr": "रोहित शर्माच्या नेतृत्वाखाली भारताने २९ जून २०२४ रोजी बार्बाडोस येथे अंतिम सामन्यात दक्षिण आफ्रिकेला ७ धावांनी हरवून दुसरे टी-२० विश्वविजेतेपद मिळवले (पहिले २००७ मध्ये)."
+    },
+    "asOf": "2024-06"
+  },
+  {
+    "id": "mpsc-bank-current-006",
+    "section": "current",
+    "topic": "ca-sports-world",
+    "topicName": {
+      "en": "Current Affairs: Sports & World",
+      "mr": "चालू घडामोडी: क्रीडा व जग"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "India won the ICC Champions Trophy in March 2025 by defeating which team in the final at Dubai?",
+      "mr": "मार्च २०२५ मध्ये दुबई येथील अंतिम सामन्यात कोणत्या संघाला हरवून भारताने ICC चॅम्पियन्स ट्रॉफी जिंकली?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Australia",
+        "Pakistan",
+        "New Zealand",
+        "South Africa"
+      ],
+      "mr": [
+        "ऑस्ट्रेलिया",
+        "पाकिस्तान",
+        "न्यूझीलंड",
+        "दक्षिण आफ्रिका"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "India beat New Zealand by four wickets in the final on 9 March 2025, winning the Champions Trophy for a third time (after 2002, shared, and 2013).",
+      "mr": "भारताने ९ मार्च २०२५ रोजी अंतिम सामन्यात न्यूझीलंडवर चार गडी राखून विजय मिळवला आणि तिसऱ्यांदा (२००२ – संयुक्त, २०१३ नंतर) चॅम्पियन्स ट्रॉफी जिंकली."
+    },
+    "asOf": "2025-03"
+  },
+  {
+    "id": "mpsc-bank-current-007",
+    "section": "current",
+    "topic": "ca-sports-world",
+    "topicName": {
+      "en": "Current Affairs: Sports & World",
+      "mr": "चालू घडामोडी: क्रीडा व जग"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "India won its first ICC Women’s ODI World Cup in November 2025, defeating which team in the final at Navi Mumbai?",
+      "mr": "नोव्हेंबर २०२५ मध्ये नवी मुंबई येथील अंतिम सामन्यात कोणत्या संघाला हरवून भारताने पहिला ICC महिला एकदिवसीय विश्वचषक जिंकला?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Australia",
+        "England",
+        "New Zealand",
+        "South Africa"
+      ],
+      "mr": [
+        "ऑस्ट्रेलिया",
+        "इंग्लंड",
+        "न्यूझीलंड",
+        "दक्षिण आफ्रिका"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Harmanpreet Kaur’s team beat South Africa by 52 runs at the DY Patil Stadium, Navi Mumbai, on 2 November 2025, India’s first women’s ODI World Cup title.",
+      "mr": "हरमनप्रीत कौरच्या संघाने २ नोव्हेंबर २०२५ रोजी नवी मुंबईच्या डी. वाय. पाटील स्टेडियमवर दक्षिण आफ्रिकेला ५२ धावांनी हरवले; हे भारताचे पहिले महिला एकदिवसीय विश्वविजेतेपद आहे."
+    },
+    "asOf": "2025-11"
+  },
+  {
+    "id": "mpsc-bank-current-008",
+    "section": "current",
+    "topic": "ca-national",
+    "topicName": {
+      "en": "Current Affairs: National, Polity & Space",
+      "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Which of the following was NOT among those announced for the Bharat Ratna in 2024?",
+      "mr": "२०२४ मध्ये भारतरत्न जाहीर झालेल्यांमध्ये खालीलपैकी कोणाचा समावेश नव्हता?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Karpoori Thakur",
+        "L. K. Advani",
+        "Chaudhary Charan Singh",
+        "Pranab Mukherjee"
+      ],
+      "mr": [
+        "कर्पूरी ठाकूर",
+        "लालकृष्ण अडवाणी",
+        "चौधरी चरणसिंह",
+        "प्रणव मुखर्जी"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "The Bharat Ratna for 2024 was announced for Karpoori Thakur, L. K. Advani, P. V. Narasimha Rao, Chaudhary Charan Singh and M. S. Swaminathan. Pranab Mukherjee received it in 2019.",
+      "mr": "२०२४ साठी कर्पूरी ठाकूर, लालकृष्ण अडवाणी, पी. व्ही. नरसिंह राव, चौधरी चरणसिंह व एम. एस. स्वामीनाथन यांना भारतरत्न जाहीर झाला. प्रणव मुखर्जी यांना तो २०१९ मध्ये मिळाला."
+    },
+    "asOf": "2024-02"
+  },
+  {
+    "id": "mpsc-bank-current-009",
+    "section": "current",
+    "topic": "ca-national",
+    "topicName": {
+      "en": "Current Affairs: National, Polity & Space",
+      "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The Pran Pratishtha (consecration) ceremony at the Shri Ram Janmabhoomi temple, Ayodhya, was held on:",
+      "mr": "अयोध्येतील श्रीराम जन्मभूमी मंदिरातील प्राणप्रतिष्ठा सोहळा कोणत्या दिवशी झाला?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "22 January 2024",
+        "5 August 2020",
+        "26 January 2024",
+        "9 November 2019"
+      ],
+      "mr": [
+        "२२ जानेवारी २०२४",
+        "५ ऑगस्ट २०२०",
+        "२६ जानेवारी २०२४",
+        "९ नोव्हेंबर २०१९"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "The consecration took place on 22 January 2024. The foundation-laying (bhoomi pujan) was on 5 August 2020, and the Supreme Court verdict on 9 November 2019.",
+      "mr": "प्राणप्रतिष्ठा २२ जानेवारी २०२४ रोजी झाली. भूमिपूजन ५ ऑगस्ट २०२० रोजी आणि सर्वोच्च न्यायालयाचा निकाल ९ नोव्हेंबर २०१९ रोजी झाला होता."
+    },
+    "asOf": "2024-01"
+  },
+  {
+    "id": "mpsc-bank-current-010",
+    "section": "current",
+    "topic": "ca-national",
+    "topicName": {
+      "en": "Current Affairs: National, Polity & Space",
+      "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Who was elected Speaker of the 18th Lok Sabha in June 2024?",
+      "mr": "जून २०२४ मध्ये १८ व्या लोकसभेच्या अध्यक्षपदी कोणाची निवड झाली?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "K. Suresh",
+        "Om Birla",
+        "Sumitra Mahajan",
+        "Rajnath Singh"
+      ],
+      "mr": [
+        "के. सुरेश",
+        "ओम बिर्ला",
+        "सुमित्रा महाजन",
+        "राजनाथ सिंह"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Om Birla was elected Speaker by voice vote on 26 June 2024, becoming Speaker for a second consecutive term. K. Suresh was the opposition’s candidate.",
+      "mr": "ओम बिर्ला यांची २६ जून २०२४ रोजी आवाजी मतदानाने अध्यक्षपदी निवड झाली; ते सलग दुसऱ्यांदा अध्यक्ष झाले. के. सुरेश हे विरोधकांचे उमेदवार होते."
+    },
+    "asOf": "2024-06"
+  },
+  {
+    "id": "mpsc-bank-current-011",
+    "section": "current",
+    "topic": "ca-maharashtra",
+    "topicName": {
+      "en": "Current Affairs: Maharashtra",
+      "mr": "चालू घडामोडी: महाराष्ट्र"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Which party won the most seats in the Maharashtra Legislative Assembly election of November 2024?",
+      "mr": "नोव्हेंबर २०२४ च्या महाराष्ट्र विधानसभा निवडणुकीत सर्वाधिक जागा कोणत्या पक्षाने जिंकल्या?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Shiv Sena",
+        "Nationalist Congress Party",
+        "Bharatiya Janata Party",
+        "Indian National Congress"
+      ],
+      "mr": [
+        "शिवसेना",
+        "राष्ट्रवादी काँग्रेस पक्ष",
+        "भारतीय जनता पक्ष",
+        "भारतीय राष्ट्रीय काँग्रेस"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "In results declared on 23 November 2024, the BJP won 132 of the 288 seats, its best-ever tally in Maharashtra. The ruling Mahayuti alliance won a large majority and Devendra Fadnavis became Chief Minister.",
+      "mr": "२३ नोव्हेंबर २०२४ रोजी जाहीर झालेल्या निकालात भाजपने २८८ पैकी १३२ जागा जिंकल्या; महाराष्ट्रातील ही त्यांची आजवरची सर्वोत्तम कामगिरी होती. सत्ताधारी महायुतीला मोठे बहुमत मिळाले व देवेंद्र फडणवीस मुख्यमंत्री झाले."
+    },
+    "asOf": "2024-11"
+  },
+  {
+    "id": "mpsc-bank-current-012",
+    "section": "current",
+    "topic": "ca-maharashtra",
+    "topicName": {
+      "en": "Current Affairs: Maharashtra",
+      "mr": "चालू घडामोडी: महाराष्ट्र"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The Hindu Hruday Samrat Balasaheb Thackeray Maharashtra Samruddhi Mahamarg, fully opened in June 2025, links Nagpur with:",
+      "mr": "जून २०२५ मध्ये पूर्णपणे खुला झालेला हिंदुहृदयसम्राट बाळासाहेब ठाकरे महाराष्ट्र समृद्धी महामार्ग नागपूरला कोणत्या शहराशी जोडतो?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Mumbai",
+        "Pune",
+        "Goa",
+        "Solapur"
+      ],
+      "mr": [
+        "मुंबई",
+        "पुणे",
+        "गोवा",
+        "सोलापूर"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "The roughly 700 km Samruddhi Mahamarg connects Nagpur with Mumbai (ending near Bhiwandi, Thane). Its last stretch, Igatpuri to Amane, opened in June 2025.",
+      "mr": "सुमारे ७०० किमी लांबीचा समृद्धी महामार्ग नागपूरला मुंबईशी (भिवंडी, ठाणेजवळ शेवट) जोडतो. इगतपुरी ते आमणे हा शेवटचा टप्पा जून २०२५ मध्ये खुला झाला."
+    },
+    "asOf": "2025-06"
+  },
+  {
+    "id": "mpsc-bank-current-013",
+    "section": "current",
+    "topic": "ca-national",
+    "topicName": {
+      "en": "Current Affairs: National, Polity & Space",
+      "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Who took oath as the 53rd Chief Justice of India in November 2025?",
+      "mr": "नोव्हेंबर २०२५ मध्ये भारताचे ५३ वे सरन्यायाधीश म्हणून कोणी शपथ घेतली?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Sanjiv Khanna",
+        "B. V. Nagarathna",
+        "Surya Kant",
+        "Vikram Nath"
+      ],
+      "mr": [
+        "संजीव खन्ना",
+        "बी. व्ही. नागरत्ना",
+        "सूर्यकांत",
+        "विक्रम नाथ"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Justice Surya Kant, from Haryana, took oath as the 53rd CJI on 24 November 2025, succeeding Justice B. R. Gavai of Amravati.",
+      "mr": "हरियाणाचे न्या. सूर्यकांत यांनी २४ नोव्हेंबर २०२५ रोजी ५३ वे सरन्यायाधीश म्हणून शपथ घेतली; त्यांनी अमरावतीचे न्या. भूषण गवई यांची जागा घेतली."
+    },
+    "asOf": "2025-11"
+  },
+  {
+    "id": "mpsc-bank-current-014",
+    "section": "current",
+    "topic": "ca-maharashtra",
+    "topicName": {
+      "en": "Current Affairs: Maharashtra",
+      "mr": "चालू घडामोडी: महाराष्ट्र"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "In September 2025, which person, then Governor of Maharashtra, was elected Vice-President of India?",
+      "mr": "सप्टेंबर २०२५ मध्ये त्या वेळचे महाराष्ट्राचे राज्यपाल असलेल्या कोणाची भारताच्या उपराष्ट्रपतीपदी निवड झाली?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Jagdeep Dhankhar",
+        "C. P. Radhakrishnan",
+        "B. Sudershan Reddy",
+        "Bhagat Singh Koshyari"
+      ],
+      "mr": [
+        "जगदीप धनखड",
+        "सी. पी. राधाकृष्णन",
+        "बी. सुदर्शन रेड्डी",
+        "भगतसिंह कोश्यारी"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "C. P. Radhakrishnan defeated B. Sudershan Reddy on 9 September 2025 to become the 15th Vice-President, after Jagdeep Dhankhar resigned in July 2025. He had been Governor of Maharashtra since July 2024.",
+      "mr": "जुलै २०२५ मध्ये जगदीप धनखड यांनी राजीनामा दिल्यानंतर ९ सप्टेंबर २०२५ रोजी सी. पी. राधाकृष्णन यांनी बी. सुदर्शन रेड्डी यांचा पराभव करून १५ वे उपराष्ट्रपती पद मिळवले. ते जुलै २०२४ पासून महाराष्ट्राचे राज्यपाल होते."
+    },
+    "asOf": "2025-09"
+  },
+  {
+    "id": "mpsc-bank-current-015",
+    "section": "current",
+    "topic": "ca-sports-world",
+    "topicName": {
+      "en": "Current Affairs: Sports & World",
+      "mr": "चालू घडामोडी: क्रीडा व जग"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "What was India’s result at the 45th Chess Olympiad in Budapest (September 2024)?",
+      "mr": "बुडापेस्ट येथील ४५ व्या बुद्धिबळ ऑलिम्पियाडमध्ये (सप्टेंबर २०२४) भारताची कामगिरी काय होती?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Gold in both the open and women’s sections",
+        "Gold in the open section only",
+        "Gold in the women’s section only",
+        "Silver in both sections"
+      ],
+      "mr": [
+        "खुला व महिला दोन्ही गटांत सुवर्ण",
+        "फक्त खुल्या गटात सुवर्ण",
+        "फक्त महिला गटात सुवर्ण",
+        "दोन्ही गटांत रौप्य"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "India won its first-ever Chess Olympiad gold medals in both the open and women’s sections at Budapest in 2024. Gukesh and Arjun Erigaisi also won individual board golds.",
+      "mr": "२०२४ मध्ये बुडापेस्ट येथे भारताने प्रथमच बुद्धिबळ ऑलिम्पियाडमध्ये खुला व महिला दोन्ही गटांत सुवर्णपदक जिंकले. गुकेश व अर्जुन एरिगैसी यांनी वैयक्तिक बोर्ड सुवर्णपदकेही जिंकली."
+    },
+    "asOf": "2024-09"
+  },
+  {
+    "id": "mpsc-bank-current-016",
+    "section": "current",
+    "topic": "ca-sports-world",
+    "topicName": {
+      "en": "Current Affairs: Sports & World",
+      "mr": "चालू घडामोडी: क्रीडा व जग"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Which 19-year-old from Nagpur won the FIDE Women’s World Cup in July 2025, becoming a Grandmaster?",
+      "mr": "जुलै २०२५ मध्ये फिडे महिला विश्वचषक जिंकून ग्रँडमास्टर बनलेली नागपूरची १९ वर्षीय खेळाडू कोण?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Koneru Humpy",
+        "R. Vaishali",
+        "Harika Dronavalli",
+        "Divya Deshmukh"
+      ],
+      "mr": [
+        "कोनेरू हम्पी",
+        "आर. वैशाली",
+        "हरिका द्रोणवल्ली",
+        "दिव्या देशमुख"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Divya Deshmukh beat Koneru Humpy in the all-Indian final at Batumi, Georgia, winning the Women’s World Cup and the Grandmaster title. She became India’s 88th GM.",
+      "mr": "जॉर्जियातील बातुमी येथे झालेल्या भारतीय खेळाडूंच्या अंतिम लढतीत दिव्या देशमुखने कोनेरू हम्पीला हरवून महिला विश्वचषक व ग्रँडमास्टर किताब मिळवला. ती भारताची ८८ वी ग्रँडमास्टर ठरली."
+    },
+    "asOf": "2025-07"
+  },
+  {
+    "id": "mpsc-bank-current-017",
+    "section": "current",
+    "topic": "ca-national",
+    "topicName": {
+      "en": "Current Affairs: National, Polity & Space",
+      "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "“Operation Sindoor” (May 2025) was India’s military response to the terrorist attack at:",
+      "mr": "“ऑपरेशन सिंदूर” (मे २०२५) ही कोणत्या दहशतवादी हल्ल्याला भारताने दिलेली लष्करी प्रत्युत्तर कारवाई होती?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Pulwama",
+        "Pahalgam",
+        "Uri",
+        "Gulmarg"
+      ],
+      "mr": [
+        "पुलवामा",
+        "पहलगाम",
+        "उरी",
+        "गुलमर्ग"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "After the terrorist attack at Baisaran near Pahalgam on 22 April 2025, India struck terror infrastructure in Pakistan and Pakistan-occupied Kashmir on 7 May 2025 under Operation Sindoor.",
+      "mr": "२२ एप्रिल २०२५ रोजी पहलगामजवळील बैसरन येथे झालेल्या दहशतवादी हल्ल्यानंतर भारताने ७ मे २०२५ रोजी ऑपरेशन सिंदूरअंतर्गत पाकिस्तान व पाकव्याप्त काश्मीरमधील दहशतवादी ठिकाणांवर हल्ले केले."
+    },
+    "asOf": "2025-05"
+  },
+  {
+    "id": "mpsc-bank-current-018",
+    "section": "current",
+    "topic": "ca-national",
+    "topicName": {
+      "en": "Current Affairs: National, Polity & Space",
+      "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "India’s first vertical-lift railway sea bridge, the new Pamban Bridge (opened April 2025), is in which State?",
+      "mr": "भारतातील पहिला उभा उचलता (व्हर्टिकल लिफ्ट) रेल्वे सागरी पूल, नवा पांबन पूल (एप्रिल २०२५), कोणत्या राज्यात आहे?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Kerala",
+        "Gujarat",
+        "Tamil Nadu",
+        "Odisha"
+      ],
+      "mr": [
+        "केरळ",
+        "गुजरात",
+        "तमिळनाडू",
+        "ओडिशा"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The new Pamban Bridge links Rameswaram island with the mainland in Tamil Nadu. Its central span lifts vertically to let ships pass. It was inaugurated on 6 April 2025.",
+      "mr": "नवा पांबन पूल तमिळनाडूतील रामेश्वरम बेटाला मुख्य भूमीशी जोडतो. जहाजांना वाट देण्यासाठी त्याचा मधला भाग उभा वर उचलला जातो. त्याचे उद्घाटन ६ एप्रिल २०२५ रोजी झाले."
+    },
+    "asOf": "2025-04"
+  },
+  {
+    "id": "mpsc-bank-current-019",
+    "section": "current",
+    "topic": "ca-national",
+    "topicName": {
+      "en": "Current Affairs: National, Polity & Space",
+      "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The Chenab Bridge, the world’s highest railway arch bridge, opened in June 2025 in:",
+      "mr": "जगातील सर्वात उंच रेल्वे कमान पूल असलेला चिनाब पूल जून २०२५ मध्ये कोठे सुरू झाला?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Jammu and Kashmir",
+        "Himachal Pradesh",
+        "Uttarakhand",
+        "Sikkim"
+      ],
+      "mr": [
+        "जम्मू व काश्मीर",
+        "हिमाचल प्रदेश",
+        "उत्तराखंड",
+        "सिक्कीम"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "The Chenab Bridge in Reasi district, about 359 m above the river, is part of the Udhampur–Srinagar–Baramulla rail link. It was inaugurated on 6 June 2025, along with the Vande Bharat service to Srinagar.",
+      "mr": "रियासी जिल्ह्यातील नदीपासून सुमारे ३५९ मी उंचीवरील चिनाब पूल उधमपूर–श्रीनगर–बारामुल्ला रेल्वे मार्गाचा भाग आहे. ६ जून २०२५ रोजी श्रीनगरसाठीच्या वंदे भारत सेवेसह त्याचे उद्घाटन झाले."
+    },
+    "asOf": "2025-06"
+  },
+  {
+    "id": "mpsc-bank-current-020",
+    "section": "current",
+    "topic": "ca-national",
+    "topicName": {
+      "en": "Current Affairs: National, Polity & Space",
+      "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Under the new income tax regime announced in the Union Budget 2025–26, salaried individuals pay no tax on income up to about:",
+      "mr": "केंद्रीय अर्थसंकल्प २०२५–२६ मध्ये जाहीर झालेल्या नव्या आयकर प्रणालीत पगारदारांना सुमारे किती उत्पन्नापर्यंत कर भरावा लागत नाही?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "₹7 lakh",
+        "₹10 lakh",
+        "₹5 lakh",
+        "₹12 lakh"
+      ],
+      "mr": [
+        "₹७ लाख",
+        "₹१० लाख",
+        "₹५ लाख",
+        "₹१२ लाख"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Budget 2025–26 raised the rebate so that no tax is payable on income up to ₹12 lakh under the new regime; with the ₹75,000 standard deduction, salaried people pay nothing up to ₹12.75 lakh.",
+      "mr": "अर्थसंकल्प २०२५–२६ मध्ये सवलत वाढवल्याने नव्या प्रणालीत ₹१२ लाखांपर्यंतच्या उत्पन्नावर कर नाही; ₹७५,००० च्या प्रमाणित वजावटीमुळे पगारदारांना ₹१२.७५ लाखांपर्यंत कर लागत नाही."
+    },
+    "asOf": "2025-02"
+  },
+  {
+    "id": "mpsc-bank-current-021",
+    "section": "current",
+    "topic": "ca-national",
+    "topicName": {
+      "en": "Current Affairs: National, Polity & Space",
+      "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Under the GST rate reform effective from 22 September 2025, most goods and services fall into which two main slabs?",
+      "mr": "२२ सप्टेंबर २०२५ पासून लागू झालेल्या जीएसटी दर सुधारणेनंतर बहुतेक वस्तू व सेवा कोणत्या दोन मुख्य टप्प्यांत येतात?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "5% and 12%",
+        "5% and 18%",
+        "12% and 18%",
+        "12% and 28%"
+      ],
+      "mr": [
+        "५% व १२%",
+        "५% व १८%",
+        "१२% व १८%",
+        "१२% व २८%"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The GST Council merged the earlier four-slab structure into two main rates, 5% and 18%, with a special 40% rate for a few luxury and “sin” goods.",
+      "mr": "जीएसटी परिषदेने पूर्वीची चार टप्प्यांची रचना बदलून ५% व १८% असे दोन मुख्य दर केले; काही चैनीच्या व हानिकारक वस्तूंसाठी ४०% चा विशेष दर ठेवला."
+    },
+    "asOf": "2025-09"
+  },
+  {
+    "id": "mpsc-bank-current-022",
+    "section": "current",
+    "topic": "ca-maharashtra",
+    "topicName": {
+      "en": "Current Affairs: Maharashtra",
+      "mr": "चालू घडामोडी: महाराष्ट्र"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The first World Audio Visual and Entertainment Summit (WAVES) was held in May 2025 in:",
+      "mr": "पहिली जागतिक दृकश्राव्य व मनोरंजन शिखर परिषद (WAVES) मे २०२५ मध्ये कोठे झाली?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Mumbai",
+        "Goa",
+        "New Delhi",
+        "Hyderabad"
+      ],
+      "mr": [
+        "मुंबई",
+        "गोवा",
+        "नवी दिल्ली",
+        "हैदराबाद"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "WAVES 2025 was held at the Jio World Centre, Mumbai, from 1 to 4 May 2025 and was inaugurated by the Prime Minister. It focused on media, film, gaming and animation.",
+      "mr": "WAVES २०२५ ही परिषद १ ते ४ मे २०२५ दरम्यान मुंबईतील जिओ वर्ल्ड सेंटर येथे झाली व पंतप्रधानांच्या हस्ते तिचे उद्घाटन झाले. माध्यमे, चित्रपट, गेमिंग व ॲनिमेशन हा तिचा केंद्रबिंदू होता."
+    },
+    "asOf": "2025-05"
+  },
+  {
+    "id": "mpsc-bank-current-023",
+    "section": "current",
+    "topic": "ca-national",
+    "topicName": {
+      "en": "Current Affairs: National, Polity & Space",
+      "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "India’s next Census, which will also count castes, has which reference date for most of the country?",
+      "mr": "जातिनिहाय गणनाही होणाऱ्या भारताच्या पुढील जनगणनेची देशातील बहुतांश भागासाठी संदर्भ तारीख कोणती?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "1 March 2026",
+        "1 October 2025",
+        "1 March 2027",
+        "1 January 2028"
+      ],
+      "mr": [
+        "१ मार्च २०२६",
+        "१ ऑक्टोबर २०२५",
+        "१ मार्च २०२७",
+        "१ जानेवारी २०२८"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The government notified in June 2025 that the Census will have a reference date of 1 March 2027, and 1 October 2026 for snow-bound areas such as Ladakh, Jammu and Kashmir, Himachal Pradesh and Uttarakhand.",
+      "mr": "जून २०२५ मध्ये सरकारने अधिसूचित केले की जनगणनेची संदर्भ तारीख १ मार्च २०२७ असेल; लडाख, जम्मू-काश्मीर, हिमाचल प्रदेश व उत्तराखंडसारख्या बर्फाळ भागांसाठी ती १ ऑक्टोबर २०२६ असेल."
+    },
+    "asOf": "2025-06"
+  },
+  {
+    "id": "mpsc-bank-current-024",
+    "section": "current",
+    "topic": "ca-sports-world",
+    "topicName": {
+      "en": "Current Affairs: Sports & World",
+      "mr": "चालू घडामोडी: क्रीडा व जग"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Who was awarded the Nobel Peace Prize for 2025?",
+      "mr": "२०२५ चा नोबेल शांतता पुरस्कार कोणाला मिळाला?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Narges Mohammadi",
+        "María Corina Machado",
+        "Nihon Hidankyo",
+        "Volodymyr Zelenskyy"
+      ],
+      "mr": [
+        "नर्गिस मोहम्मदी",
+        "मारिया कोरिना मचाडो",
+        "निहोन हिदांक्यो",
+        "वोलोदिमिर झेलेन्स्की"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The 2025 Peace Prize went to Venezuelan opposition leader María Corina Machado for her struggle for democracy. Nihon Hidankyo won in 2024 and Narges Mohammadi in 2023.",
+      "mr": "२०२५ चा शांतता पुरस्कार लोकशाहीसाठीच्या लढ्याबद्दल व्हेनेझुएलाच्या विरोधी नेत्या मारिया कोरिना मचाडो यांना मिळाला. निहोन हिदांक्यो यांना २०२४ मध्ये व नर्गिस मोहम्मदी यांना २०२३ मध्ये मिळाला."
+    },
+    "asOf": "2025-10"
+  },
+  {
+    "id": "mpsc-bank-current-025",
+    "section": "current",
+    "topic": "ca-sports-world",
+    "topicName": {
+      "en": "Current Affairs: Sports & World",
+      "mr": "चालू घडामोडी: क्रीडा व जग"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "What name did Cardinal Robert Prevost take on being elected Pope in May 2025?",
+      "mr": "मे २०२५ मध्ये पोपपदी निवड झाल्यावर कार्डिनल रॉबर्ट प्रेव्होस्ट यांनी कोणते नाव धारण केले?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Francis II",
+        "John XXIV",
+        "Benedict XVII",
+        "Leo XIV"
+      ],
+      "mr": [
+        "फ्रान्सिस दुसरे",
+        "जॉन चोविसावे",
+        "बेनेडिक्ट सतरावे",
+        "लिओ चौदावे"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Robert Francis Prevost, born in Chicago, was elected on 8 May 2025 after the death of Pope Francis and took the name Leo XIV. He is the first Pope from the United States.",
+      "mr": "शिकागोमध्ये जन्मलेले रॉबर्ट फ्रान्सिस प्रेव्होस्ट पोप फ्रान्सिस यांच्या निधनानंतर ८ मे २०२५ रोजी निवडले गेले व त्यांनी लिओ चौदावे हे नाव धारण केले. ते अमेरिकेतील पहिले पोप आहेत."
+    },
+    "asOf": "2025-05"
+  },
+  {
+    "id": "mpsc-bank-current-026",
+    "section": "current",
+    "topic": "ca-sports-world",
+    "topicName": {
+      "en": "Current Affairs: Sports & World",
+      "mr": "चालू घडामोडी: क्रीडा व जग"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "What was the theme of India’s G20 Presidency (2023)?",
+      "mr": "भारताच्या G20 अध्यक्षपदाची (२०२३) संकल्पना (थीम) काय होती?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Vasudhaiva Kutumbakam — One Earth, One Family, One Future",
+        "Recover Together, Recover Stronger",
+        "Building a Just World and a Sustainable Planet",
+        "Sabka Saath, Sabka Vikas"
+      ],
+      "mr": [
+        "वसुधैव कुटुंबकम् — एक पृथ्वी, एक कुटुंब, एक भविष्य",
+        "एकत्र सावरूया, अधिक मजबूत होऊया",
+        "न्याय्य जग व शाश्वत पृथ्वीची उभारणी",
+        "सबका साथ, सबका विकास"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "India’s G20 theme was “Vasudhaiva Kutumbakam — One Earth, One Family, One Future”. “Recover Together, Recover Stronger” was Indonesia’s (2022) and “Building a Just World and a Sustainable Planet” Brazil’s (2024).",
+      "mr": "भारताची G20 संकल्पना “वसुधैव कुटुंबकम् — एक पृथ्वी, एक कुटुंब, एक भविष्य” होती. “रिकव्हर टुगेदर, रिकव्हर स्ट्राँगर” ही इंडोनेशियाची (२०२२) व “न्याय्य जग व शाश्वत पृथ्वीची उभारणी” ही ब्राझीलची (२०२४) संकल्पना होती."
+    },
+    "asOf": "2023-09"
+  },
+  {
+    "id": "mpsc-bank-current-027",
+    "section": "current",
+    "topic": "ca-maharashtra",
+    "topicName": {
+      "en": "Current Affairs: Maharashtra",
+      "mr": "चालू घडामोडी: महाराष्ट्र"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Ahmednagar city and district have been renamed after which historical figure?",
+      "mr": "अहमदनगर शहर व जिल्ह्याचे नाव कोणत्या ऐतिहासिक व्यक्तीच्या नावावरून बदलण्यात आले आहे?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Chhatrapati Shivaji Maharaj",
+        "Chhatrapati Sambhaji Maharaj",
+        "Punyashlok Ahilyabai Holkar",
+        "Rajmata Jijau"
+      ],
+      "mr": [
+        "छत्रपती शिवाजी महाराज",
+        "छत्रपती संभाजी महाराज",
+        "पुण्यश्लोक अहिल्यादेवी होळकर",
+        "राजमाता जिजाऊ"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Ahmednagar has been renamed Ahilyanagar after Ahilyabai Holkar, the Holkar queen born at Chondi in the district. Aurangabad became Chhatrapati Sambhajinagar and Osmanabad became Dharashiv in 2023.",
+      "mr": "जिल्ह्यातील चोंडी येथे जन्मलेल्या होळकर राणी अहिल्यादेवी होळकर यांच्या नावावरून अहमदनगरचे नाव अहिल्यानगर करण्यात आले. २०२३ मध्ये औरंगाबादचे छत्रपती संभाजीनगर व उस्मानाबादचे धाराशिव झाले."
+    },
+    "asOf": "2024-10"
+  },
+  {
+    "id": "mpsc-bank-current-028",
+    "section": "current",
+    "topic": "ca-maharashtra",
+    "topicName": {
+      "en": "Current Affairs: Maharashtra",
+      "mr": "चालू घडामोडी: महाराष्ट्र"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Osmanabad city and district in Marathwada have been renamed as:",
+      "mr": "मराठवाड्यातील उस्मानाबाद शहर व जिल्ह्याचे नवे नाव काय आहे?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Tuljapur",
+        "Dharashiv",
+        "Chhatrapati Sambhajinagar",
+        "Ahilyanagar"
+      ],
+      "mr": [
+        "तुळजापूर",
+        "धाराशिव",
+        "छत्रपती संभाजीनगर",
+        "अहिल्यानगर"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The Centre approved renaming Osmanabad as Dharashiv in 2023, along with Aurangabad as Chhatrapati Sambhajinagar. Dharashiv is an old name of the area, linked to the nearby Dharashiv caves.",
+      "mr": "२०२३ मध्ये केंद्राने उस्मानाबादचे धाराशिव आणि औरंगाबादचे छत्रपती संभाजीनगर असे नामांतर मंजूर केले. धाराशिव हे या भागाचे जुने नाव असून जवळच्या धाराशिव लेण्यांशी संबंधित आहे."
+    },
+    "asOf": "2023-02"
+  },
+  {
+    "id": "mpsc-bank-current-029",
+    "section": "current",
+    "topic": "ca-maharashtra",
+    "topicName": {
+      "en": "Current Affairs: Maharashtra",
+      "mr": "चालू घडामोडी: महाराष्ट्र"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Mumbai Metro Line 3 (Aqua Line), the city’s first fully underground metro, fully opened in October 2025, runs between:",
+      "mr": "ऑक्टोबर २०२५ मध्ये पूर्णपणे सुरू झालेली मुंबईची पहिली संपूर्ण भुयारी मेट्रो, मेट्रो मार्ग ३ (ॲक्वा लाइन), कोणत्या दोन ठिकाणांदरम्यान धावते?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Cuffe Parade (Colaba) and Aarey JVLR (SEEPZ)",
+        "Versova and Ghatkopar",
+        "Dahisar and Andheri East",
+        "Wadala and Thane"
+      ],
+      "mr": [
+        "कफ परेड (कुलाबा) व आरे JVLR (सीप्झ)",
+        "वर्सोवा व घाटकोपर",
+        "दहिसर व अंधेरी पूर्व",
+        "वडाळा व ठाणे"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "The Aqua Line runs about 33.5 km underground from Cuffe Parade in south Mumbai to Aarey JVLR near SEEPZ, via Bandra-Kurla Complex and the airport. Versova–Ghatkopar is Line 1.",
+      "mr": "ॲक्वा लाइन दक्षिण मुंबईतील कफ परेडपासून वांद्रे-कुर्ला संकुल व विमानतळामार्गे सीप्झजवळील आरे JVLR पर्यंत सुमारे ३३.५ किमी भुयारी मार्गाने धावते. वर्सोवा–घाटकोपर हा मार्ग १ आहे."
+    },
+    "asOf": "2025-10"
+  },
+  {
+    "id": "mpsc-bank-current-030",
+    "section": "current",
+    "topic": "ca-sports-world",
+    "topicName": {
+      "en": "Current Affairs: Sports & World",
+      "mr": "चालू घडामोडी: क्रीडा व जग"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "How many medals did India win at the Paris 2024 Paralympics, its best-ever tally?",
+      "mr": "पॅरिस २०२४ पॅरालिम्पिकमध्ये भारताने आजवरची सर्वोत्तम कामगिरी करत किती पदके जिंकली?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "19",
+        "22",
+        "25",
+        "29"
+      ],
+      "mr": [
+        "१९",
+        "२२",
+        "२५",
+        "२९"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "India won 29 medals (7 gold, 9 silver, 13 bronze) at the Paris 2024 Paralympics, beating the 19 won at Tokyo 2020. Avani Lekhara defended her 10 m air rifle gold.",
+      "mr": "भारताने पॅरिस २०२४ पॅरालिम्पिकमध्ये २९ पदके (७ सुवर्ण, ९ रौप्य, १३ कांस्य) जिंकली; टोकियो २०२० मधील १९ पदकांचा विक्रम मोडला. अवनी लेखराने १० मी एअर रायफलचे सुवर्णपदक राखले."
+    },
+    "asOf": "2024-09"
+  }
+]

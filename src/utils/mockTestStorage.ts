@@ -52,6 +52,43 @@ export function clearAttempt(testId: string): void {
   }
 }
 
+const SEEN_PREFIX = 'signresize_mock_seen_';
+
+interface SeenQuestions {
+  /** Number of papers drawn so far on this device. */
+  draws: number;
+  /** Question id -> draw number in which it was last served. */
+  lastSeen: Record<string, number>;
+}
+
+/** Which questions of this test were served in earlier attempts on this device. */
+export function getSeenQuestions(testId: string): SeenQuestions {
+  if (typeof window === 'undefined') return { draws: 0, lastSeen: {} };
+  try {
+    const raw = window.localStorage.getItem(`${SEEN_PREFIX}${testId}`);
+    if (!raw) return { draws: 0, lastSeen: {} };
+    const parsed = JSON.parse(raw) as SeenQuestions;
+    return { draws: parsed.draws || 0, lastSeen: parsed.lastSeen || {} };
+  } catch {
+    return { draws: 0, lastSeen: {} };
+  }
+}
+
+export function markQuestionsSeen(testId: string, questionIds: string[]): void {
+  if (typeof window === 'undefined') return;
+  try {
+    const seen = getSeenQuestions(testId);
+    const draw = seen.draws + 1;
+    for (const id of questionIds) seen.lastSeen[id] = draw;
+    window.localStorage.setItem(
+      `${SEEN_PREFIX}${testId}`,
+      JSON.stringify({ draws: draw, lastSeen: seen.lastSeen })
+    );
+  } catch (err) {
+    console.error('Failed to record seen questions', err);
+  }
+}
+
 export function getAttemptHistory(): AttemptHistoryItem[] {
   if (typeof window === 'undefined') return [];
   try {

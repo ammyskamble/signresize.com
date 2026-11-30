@@ -1,0 +1,2102 @@
+[
+  {
+    "id": "mpsc-bank-polity-001",
+    "section": "polity",
+    "topic": "legislature",
+    "topicName": {
+      "en": "Parliament & State Legislature",
+      "mr": "संसद व राज्य विधिमंडळ"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "What is the total strength of the Maharashtra Legislative Council (Vidhan Parishad)?",
+      "mr": "महाराष्ट्र विधान परिषदेची एकूण सदस्यसंख्या किती आहे?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "66",
+        "72",
+        "78",
+        "88"
+      ],
+      "mr": [
+        "६६",
+        "७२",
+        "७८",
+        "८८"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The Maharashtra Legislative Council has 78 members, elected by MLAs, local bodies, graduates and teachers, plus 12 nominated by the Governor. A Council’s strength cannot exceed one-third of the Assembly (288).",
+      "mr": "महाराष्ट्र विधान परिषदेत ७८ सदस्य आहेत; ते आमदार, स्थानिक स्वराज्य संस्था, पदवीधर व शिक्षक यांच्याकडून निवडले जातात आणि १२ राज्यपाल नियुक्त करतात. परिषदेची सदस्यसंख्या विधानसभेच्या (२८८) एक-तृतीयांशापेक्षा जास्त असू शकत नाही."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-002",
+    "section": "polity",
+    "topic": "constitution-judiciary",
+    "topicName": {
+      "en": "Constitution & Judiciary",
+      "mr": "राज्यघटना व न्यायव्यवस्था"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Who was elected the permanent President of the Constituent Assembly?",
+      "mr": "संविधान सभेचे कायमस्वरूपी अध्यक्ष म्हणून कोणाची निवड झाली?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Dr. Rajendra Prasad",
+        "Dr. B. R. Ambedkar",
+        "Jawaharlal Nehru",
+        "Sachchidananda Sinha"
+      ],
+      "mr": [
+        "डॉ. राजेंद्र प्रसाद",
+        "डॉ. बाबासाहेब आंबेडकर",
+        "जवाहरलाल नेहरू",
+        "सच्चिदानंद सिन्हा"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Dr. Rajendra Prasad was elected permanent President on 11 December 1946. Sachchidananda Sinha was the temporary chairman of the first sitting, and Dr. Ambedkar chaired the Drafting Committee.",
+      "mr": "डॉ. राजेंद्र प्रसाद यांची ११ डिसेंबर १९४६ रोजी कायमस्वरूपी अध्यक्ष म्हणून निवड झाली. पहिल्या बैठकीचे हंगामी अध्यक्ष सच्चिदानंद सिन्हा होते आणि मसुदा समितीचे अध्यक्ष डॉ. आंबेडकर होते."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-003",
+    "section": "polity",
+    "topic": "constitution-judiciary",
+    "topicName": {
+      "en": "Constitution & Judiciary",
+      "mr": "राज्यघटना व न्यायव्यवस्था"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "On which date was the Constitution of India adopted, now observed as Constitution Day (Samvidhan Divas)?",
+      "mr": "भारतीय संविधान कोणत्या दिवशी स्वीकारले गेले, जो आता संविधान दिन म्हणून पाळला जातो?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "26 January 1950",
+        "15 August 1947",
+        "9 December 1946",
+        "26 November 1949"
+      ],
+      "mr": [
+        "२६ जानेवारी १९५०",
+        "१५ ऑगस्ट १९४७",
+        "९ डिसेंबर १९४६",
+        "२६ नोव्हेंबर १९४९"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "The Constituent Assembly adopted the Constitution on 26 November 1949; it came fully into force on 26 January 1950 (Republic Day). 9 December 1946 was the Assembly’s first sitting.",
+      "mr": "संविधान सभेने २६ नोव्हेंबर १९४९ रोजी संविधान स्वीकारले; ते २६ जानेवारी १९५० (प्रजासत्ताक दिन) पासून पूर्णपणे अमलात आले. ९ डिसेंबर १९४६ रोजी सभेची पहिली बैठक झाली."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-004",
+    "section": "polity",
+    "topic": "rights-duties-dpsp",
+    "topicName": {
+      "en": "Preamble, Rights, Duties & DPSP",
+      "mr": "सरनामा, हक्क, कर्तव्ये व मार्गदर्शक तत्त्वे"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The Right to Education (Article 21A) was added to the Constitution by which amendment?",
+      "mr": "शिक्षणाचा हक्क (अनुच्छेद २१अ) कोणत्या घटनादुरुस्तीने संविधानात समाविष्ट करण्यात आला?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "73rd Amendment",
+        "86th Amendment",
+        "91st Amendment",
+        "101st Amendment"
+      ],
+      "mr": [
+        "७३ वी घटनादुरुस्ती",
+        "८६ वी घटनादुरुस्ती",
+        "९१ वी घटनादुरुस्ती",
+        "१०१ वी घटनादुरुस्ती"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The 86th Amendment (2002) inserted Article 21A, making free and compulsory education a Fundamental Right for children aged 6 to 14. The RTE Act, 2009 gives effect to it.",
+      "mr": "८६ व्या घटनादुरुस्तीने (२००२) अनुच्छेद २१अ समाविष्ट करून ६ ते १४ वयोगटातील मुलांसाठी मोफत व सक्तीचे शिक्षण हा मूलभूत हक्क केला. शिक्षण हक्क कायदा, २००९ द्वारे तो अमलात आला."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-005",
+    "section": "polity",
+    "topic": "rights-duties-dpsp",
+    "topicName": {
+      "en": "Preamble, Rights, Duties & DPSP",
+      "mr": "सरनामा, हक्क, कर्तव्ये व मार्गदर्शक तत्त्वे"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The Right to Property was removed from the list of Fundamental Rights by which amendment?",
+      "mr": "मालमत्तेचा हक्क कोणत्या घटनादुरुस्तीने मूलभूत हक्कांच्या यादीतून काढण्यात आला?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "42nd Amendment",
+        "24th Amendment",
+        "44th Amendment",
+        "52nd Amendment"
+      ],
+      "mr": [
+        "४२ वी घटनादुरुस्ती",
+        "२४ वी घटनादुरुस्ती",
+        "४४ वी घटनादुरुस्ती",
+        "५२ वी घटनादुरुस्ती"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The 44th Amendment (1978) deleted the Right to Property from Part III. It is now a constitutional (legal) right under Article 300A.",
+      "mr": "४४ व्या घटनादुरुस्तीने (१९७८) मालमत्तेचा हक्क भाग ३ मधून वगळला. आता तो अनुच्छेद ३००अ अंतर्गत घटनात्मक (कायदेशीर) हक्क आहे."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-006",
+    "section": "polity",
+    "topic": "rights-duties-dpsp",
+    "topicName": {
+      "en": "Preamble, Rights, Duties & DPSP",
+      "mr": "सरनामा, हक्क, कर्तव्ये व मार्गदर्शक तत्त्वे"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Which writ is issued to free a person who has been detained unlawfully?",
+      "mr": "बेकायदेशीरपणे स्थानबद्ध केलेल्या व्यक्तीच्या सुटकेसाठी कोणते रिट (आदेश) काढले जाते?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Habeas corpus",
+        "Mandamus",
+        "Certiorari",
+        "Quo warranto"
+      ],
+      "mr": [
+        "बंदी प्रत्यक्षीकरण (हेबियस कॉर्पस)",
+        "परमादेश (मँडेमस)",
+        "उत्प्रेषण (सर्शिओरारी)",
+        "अधिकारपृच्छा (को वॉरंटो)"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Habeas corpus (“produce the body”) requires the detaining authority to bring the person before the court and justify the detention. Mandamus orders a public official to perform a duty; quo warranto questions the right to hold an office.",
+      "mr": "हेबियस कॉर्पस (“शरीर हजर करा”) द्वारे स्थानबद्ध करणाऱ्या प्राधिकरणाला ती व्यक्ती न्यायालयासमोर हजर करून स्थानबद्धतेचे समर्थन करावे लागते. मँडेमस अधिकाऱ्याला कर्तव्य बजावण्याचा आदेश देते; को वॉरंटो पद धारण करण्याच्या अधिकाराबद्दल विचारणा करते."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-007",
+    "section": "polity",
+    "topic": "rights-duties-dpsp",
+    "topicName": {
+      "en": "Preamble, Rights, Duties & DPSP",
+      "mr": "सरनामा, हक्क, कर्तव्ये व मार्गदर्शक तत्त्वे"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Dr. Ambedkar called which Article the “heart and soul” of the Constitution?",
+      "mr": "डॉ. आंबेडकरांनी कोणत्या अनुच्छेदाला संविधानाचा “हृदय व आत्मा” म्हटले?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Article 14",
+        "Article 19",
+        "Article 21",
+        "Article 32"
+      ],
+      "mr": [
+        "अनुच्छेद १४",
+        "अनुच्छेद १९",
+        "अनुच्छेद २१",
+        "अनुच्छेद ३२"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Article 32 gives the right to move the Supreme Court directly to enforce Fundamental Rights. Without it the other rights could not be enforced, which is why Ambedkar called it the heart and soul of the Constitution.",
+      "mr": "अनुच्छेद ३२ मूलभूत हक्कांच्या अंमलबजावणीसाठी थेट सर्वोच्च न्यायालयात जाण्याचा हक्क देतो. त्याशिवाय इतर हक्क अमलात आणता येणार नाहीत, म्हणून आंबेडकरांनी त्याला संविधानाचा हृदय व आत्मा म्हटले."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-008",
+    "section": "polity",
+    "topic": "rights-duties-dpsp",
+    "topicName": {
+      "en": "Preamble, Rights, Duties & DPSP",
+      "mr": "सरनामा, हक्क, कर्तव्ये व मार्गदर्शक तत्त्वे"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Which Article of the Constitution abolishes untouchability?",
+      "mr": "संविधानातील कोणता अनुच्छेद अस्पृश्यता नष्ट करतो?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Article 15",
+        "Article 17",
+        "Article 18",
+        "Article 23"
+      ],
+      "mr": [
+        "अनुच्छेद १५",
+        "अनुच्छेद १७",
+        "अनुच्छेद १८",
+        "अनुच्छेद २३"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Article 17 abolishes untouchability and forbids its practice in any form. Article 15 prohibits discrimination, Article 18 abolishes titles and Article 23 prohibits forced labour and trafficking.",
+      "mr": "अनुच्छेद १७ अस्पृश्यता नष्ट करतो व तिच्या कोणत्याही प्रकारच्या आचरणास मनाई करतो. अनुच्छेद १५ भेदभावास मनाई, अनुच्छेद १८ पदव्या रद्द, तर अनुच्छेद २३ वेठबिगारी व मानवी व्यापारास मनाई करतो."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-009",
+    "section": "polity",
+    "topic": "executive-emergency",
+    "topicName": {
+      "en": "Executive, Emergency & Lokayukta",
+      "mr": "कार्यकारी मंडळ, आणीबाणी व लोकायुक्त"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "What is the minimum age to be elected President of India?",
+      "mr": "भारताचे राष्ट्रपती होण्यासाठी किमान वय किती असावे लागते?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "25 years",
+        "30 years",
+        "35 years",
+        "40 years"
+      ],
+      "mr": [
+        "२५ वर्षे",
+        "३० वर्षे",
+        "३५ वर्षे",
+        "४० वर्षे"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Under Article 58 a candidate for President must be a citizen of India, at least 35 years old and qualified to be a member of the Lok Sabha.",
+      "mr": "अनुच्छेद ५८ नुसार राष्ट्रपतीपदाचा उमेदवार भारतीय नागरिक, किमान ३५ वर्षांचा आणि लोकसभा सदस्य होण्यास पात्र असला पाहिजे."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-010",
+    "section": "polity",
+    "topic": "executive-emergency",
+    "topicName": {
+      "en": "Executive, Emergency & Lokayukta",
+      "mr": "कार्यकारी मंडळ, आणीबाणी व लोकायुक्त"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Who administers the oath of office to the President of India?",
+      "mr": "भारताच्या राष्ट्रपतींना पदाची शपथ कोण देतात?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Chief Justice of India",
+        "Vice-President of India",
+        "Speaker of the Lok Sabha",
+        "Prime Minister"
+      ],
+      "mr": [
+        "भारताचे सरन्यायाधीश",
+        "भारताचे उपराष्ट्रपती",
+        "लोकसभा अध्यक्ष",
+        "पंतप्रधान"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Under Article 60 the Chief Justice of India (or, in their absence, the senior-most Supreme Court judge) administers the oath to the President.",
+      "mr": "अनुच्छेद ६० नुसार भारताचे सरन्यायाधीश (त्यांच्या अनुपस्थितीत सर्वोच्च न्यायालयातील सर्वात ज्येष्ठ न्यायाधीश) राष्ट्रपतींना शपथ देतात."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-011",
+    "section": "polity",
+    "topic": "legislature",
+    "topicName": {
+      "en": "Parliament & State Legislature",
+      "mr": "संसद व राज्य विधिमंडळ"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "How many members of the Rajya Sabha are nominated by the President?",
+      "mr": "राष्ट्रपती राज्यसभेवर किती सदस्यांची नियुक्ती करतात?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "10",
+        "12",
+        "14",
+        "2"
+      ],
+      "mr": [
+        "१०",
+        "१२",
+        "१४",
+        "२"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The President nominates 12 members to the Rajya Sabha for their special knowledge in literature, science, art and social service (Article 80).",
+      "mr": "साहित्य, विज्ञान, कला व समाजसेवा या क्षेत्रांतील विशेष ज्ञानासाठी राष्ट्रपती राज्यसभेवर १२ सदस्य नियुक्त करतात (अनुच्छेद ८०)."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-012",
+    "section": "polity",
+    "topic": "local-government",
+    "topicName": {
+      "en": "Panchayati Raj & Local Bodies",
+      "mr": "पंचायत राज व स्थानिक स्वराज्य संस्था"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "In Maharashtra’s three-tier Panchayati Raj system, the Panchayat Samiti works at which level?",
+      "mr": "महाराष्ट्राच्या त्रिस्तरीय पंचायतराज व्यवस्थेत पंचायत समिती कोणत्या स्तरावर कार्य करते?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Village",
+        "District",
+        "Revenue division",
+        "Block (taluka)"
+      ],
+      "mr": [
+        "गाव",
+        "जिल्हा",
+        "महसूल विभाग",
+        "गट (तालुका)"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "The three tiers are the Gram Panchayat (village), Panchayat Samiti (block/taluka) and Zilla Parishad (district). The Block Development Officer (BDO) is the administrative head of the Panchayat Samiti.",
+      "mr": "तीन स्तर म्हणजे ग्रामपंचायत (गाव), पंचायत समिती (गट/तालुका) आणि जिल्हा परिषद (जिल्हा). गटविकास अधिकारी (BDO) हे पंचायत समितीचे प्रशासकीय प्रमुख असतात."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-013",
+    "section": "polity",
+    "topic": "local-government",
+    "topicName": {
+      "en": "Panchayati Raj & Local Bodies",
+      "mr": "पंचायत राज व स्थानिक स्वराज्य संस्था"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The Gram Sabha of a village consists of:",
+      "mr": "गावाच्या ग्रामसभेत कोणाचा समावेश असतो?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Only the elected members of the Gram Panchayat",
+        "The Sarpanch and the Gram Sevak",
+        "All persons registered as voters in the village",
+        "All adult landowners of the village"
+      ],
+      "mr": [
+        "फक्त ग्रामपंचायतीचे निवडून आलेले सदस्य",
+        "सरपंच व ग्रामसेवक",
+        "गावातील मतदार यादीत नाव असलेल्या सर्व व्यक्ती",
+        "गावातील सर्व प्रौढ जमीनमालक"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Under Article 243(b), the Gram Sabha is the body of all persons registered in the electoral rolls of the village panchayat area. It approves plans and reviews the Panchayat’s work.",
+      "mr": "अनुच्छेद २४३(ब) नुसार ग्रामपंचायत क्षेत्राच्या मतदार यादीत नाव असलेल्या सर्व व्यक्तींची मिळून ग्रामसभा बनते. ती योजना मंजूर करते व ग्रामपंचायतीच्या कामाचा आढावा घेते."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-014",
+    "section": "polity",
+    "topic": "local-government",
+    "topicName": {
+      "en": "Panchayati Raj & Local Bodies",
+      "mr": "पंचायत राज व स्थानिक स्वराज्य संस्था"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "In Maharashtra, the Chief Executive Officer (CEO) of a Zilla Parishad is:",
+      "mr": "महाराष्ट्रात जिल्हा परिषदेचे मुख्य कार्यकारी अधिकारी (CEO) कोण असतात?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "An IAS officer appointed by the State Government",
+        "The elected President of the Zilla Parishad",
+        "The District Collector",
+        "The Divisional Commissioner"
+      ],
+      "mr": [
+        "राज्य शासनाने नेमलेले IAS अधिकारी",
+        "जिल्हा परिषदेचे निवडून आलेले अध्यक्ष",
+        "जिल्हाधिकारी",
+        "विभागीय आयुक्त"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "The CEO of a Zilla Parishad is an IAS officer appointed by the State Government and heads its administration. The elected President chairs the Zilla Parishad’s meetings.",
+      "mr": "जिल्हा परिषदेचे मुख्य कार्यकारी अधिकारी हे राज्य शासनाने नेमलेले IAS अधिकारी असून ते प्रशासनाचे प्रमुख असतात. निवडून आलेले अध्यक्ष जिल्हा परिषदेच्या सभांचे अध्यक्षस्थान भूषवतात."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-015",
+    "section": "polity",
+    "topic": "local-government",
+    "topicName": {
+      "en": "Panchayati Raj & Local Bodies",
+      "mr": "पंचायत राज व स्थानिक स्वराज्य संस्था"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The Twelfth Schedule, listing the functions of municipalities, was added by which amendment?",
+      "mr": "नगरपालिकांची कार्ये नमूद करणारी बारावी अनुसूची कोणत्या घटनादुरुस्तीने जोडली गेली?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "73rd Amendment",
+        "74th Amendment",
+        "61st Amendment",
+        "52nd Amendment"
+      ],
+      "mr": [
+        "७३ वी घटनादुरुस्ती",
+        "७४ वी घटनादुरुस्ती",
+        "६१ वी घटनादुरुस्ती",
+        "५२ वी घटनादुरुस्ती"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The 74th Amendment (1992) gave constitutional status to urban local bodies and added the Twelfth Schedule with 18 subjects. The 73rd Amendment added the Eleventh Schedule (29 subjects) for Panchayats.",
+      "mr": "७४ व्या घटनादुरुस्तीने (१९९२) नागरी स्थानिक स्वराज्य संस्थांना घटनात्मक दर्जा दिला आणि १८ विषयांची बारावी अनुसूची जोडली. ७३ व्या दुरुस्तीने पंचायतींसाठी अकरावी अनुसूची (२९ विषय) जोडली."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-016",
+    "section": "polity",
+    "topic": "legislature",
+    "topicName": {
+      "en": "Parliament & State Legislature",
+      "mr": "संसद व राज्य विधिमंडळ"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The anti-defection law (Tenth Schedule) was added by which amendment?",
+      "mr": "पक्षांतरबंदी कायदा (दहावी अनुसूची) कोणत्या घटनादुरुस्तीने जोडला गेला?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "42nd Amendment",
+        "44th Amendment",
+        "61st Amendment",
+        "52nd Amendment"
+      ],
+      "mr": [
+        "४२ वी घटनादुरुस्ती",
+        "४४ वी घटनादुरुस्ती",
+        "६१ वी घटनादुरुस्ती",
+        "५२ वी घटनादुरुस्ती"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "The 52nd Amendment (1985) added the Tenth Schedule, which disqualifies legislators who defect from their party. The 91st Amendment (2003) removed the “split” exception.",
+      "mr": "५२ व्या घटनादुरुस्तीने (१९८५) दहावी अनुसूची जोडली; पक्षांतर करणारे लोकप्रतिनिधी त्याअंतर्गत अपात्र ठरतात. ९१ व्या दुरुस्तीने (२००३) “फूट” हा अपवाद रद्द केला."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-017",
+    "section": "polity",
+    "topic": "legislature",
+    "topicName": {
+      "en": "Parliament & State Legislature",
+      "mr": "संसद व राज्य विधिमंडळ"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The voting age was lowered from 21 to 18 years by which amendment?",
+      "mr": "मतदानाचे वय २१ वरून १८ वर्षे कोणत्या घटनादुरुस्तीने करण्यात आले?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "42nd Amendment",
+        "52nd Amendment",
+        "61st Amendment",
+        "73rd Amendment"
+      ],
+      "mr": [
+        "४२ वी घटनादुरुस्ती",
+        "५२ वी घटनादुरुस्ती",
+        "६१ वी घटनादुरुस्ती",
+        "७३ वी घटनादुरुस्ती"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The 61st Amendment (1988) amended Article 326 to reduce the voting age from 21 to 18 years; it applied from 1989.",
+      "mr": "६१ व्या घटनादुरुस्तीने (१९८८) अनुच्छेद ३२६ मध्ये बदल करून मतदानाचे वय २१ वरून १८ वर्षे केले; ते १९८९ पासून लागू झाले."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-018",
+    "section": "polity",
+    "topic": "executive-emergency",
+    "topicName": {
+      "en": "Executive, Emergency & Lokayukta",
+      "mr": "कार्यकारी मंडळ, आणीबाणी व लोकायुक्त"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "A Financial Emergency can be proclaimed under which Article?",
+      "mr": "आर्थिक आणीबाणी कोणत्या अनुच्छेदाखाली जाहीर करता येते?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Article 360",
+        "Article 352",
+        "Article 356",
+        "Article 365"
+      ],
+      "mr": [
+        "अनुच्छेद ३६०",
+        "अनुच्छेद ३५२",
+        "अनुच्छेद ३५६",
+        "अनुच्छेद ३६५"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Article 360 covers Financial Emergency, which has never been declared. Article 352 covers National Emergency and Article 356 President’s Rule in a State.",
+      "mr": "अनुच्छेद ३६० आर्थिक आणीबाणीशी संबंधित असून ती आजवर कधीही जाहीर झालेली नाही. अनुच्छेद ३५२ राष्ट्रीय आणीबाणी व अनुच्छेद ३५६ राज्यात राष्ट्रपती राजवटीशी संबंधित आहे."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-019",
+    "section": "polity",
+    "topic": "constitution-judiciary",
+    "topicName": {
+      "en": "Constitution & Judiciary",
+      "mr": "राज्यघटना व न्यायव्यवस्था"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "How can a judge of the Supreme Court be removed?",
+      "mr": "सर्वोच्च न्यायालयाच्या न्यायाधीशाला पदावरून कसे काढता येते?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "By the Chief Justice of India on grounds of misconduct",
+        "By an order of the President after an address by both Houses of Parliament passed by a special majority",
+        "By the Prime Minister on the advice of the Cabinet",
+        "By a resolution of the Lok Sabha alone"
+      ],
+      "mr": [
+        "गैरवर्तनाच्या कारणावरून सरन्यायाधीशांकडून",
+        "संसदेच्या दोन्ही सभागृहांनी विशेष बहुमताने संबोधन (ठराव) मंजूर केल्यानंतर राष्ट्रपतींच्या आदेशाने",
+        "मंत्रिमंडळाच्या सल्ल्याने पंतप्रधानांकडून",
+        "फक्त लोकसभेच्या ठरावाने"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Under Article 124(4), a judge can be removed only for proved misbehaviour or incapacity, by the President’s order after each House passes an address by a majority of its total membership and two-thirds of members present and voting.",
+      "mr": "अनुच्छेद १२४(४) नुसार सिद्ध गैरवर्तन किंवा अक्षमतेसाठीच न्यायाधीशाला हटवता येते; त्यासाठी प्रत्येक सभागृहाने एकूण सदस्यसंख्येच्या बहुमताने व उपस्थित आणि मतदान करणाऱ्यांच्या दोन-तृतीयांश बहुमताने संबोधन मंजूर केल्यावर राष्ट्रपती आदेश देतात."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-020",
+    "section": "polity",
+    "topic": "constitution-judiciary",
+    "topicName": {
+      "en": "Constitution & Judiciary",
+      "mr": "राज्यघटना व न्यायव्यवस्था"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "At what age do judges of a High Court retire?",
+      "mr": "उच्च न्यायालयाचे न्यायाधीश कोणत्या वयात निवृत्त होतात?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "60 years",
+        "65 years",
+        "62 years",
+        "58 years"
+      ],
+      "mr": [
+        "६० वर्षे",
+        "६५ वर्षे",
+        "६२ वर्षे",
+        "५८ वर्षे"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "High Court judges hold office until the age of 62, while Supreme Court judges retire at 65.",
+      "mr": "उच्च न्यायालयाचे न्यायाधीश वयाच्या ६२ व्या वर्षापर्यंत पदावर राहतात, तर सर्वोच्च न्यायालयाचे न्यायाधीश ६५ व्या वर्षी निवृत्त होतात."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-021",
+    "section": "polity",
+    "topic": "executive-emergency",
+    "topicName": {
+      "en": "Executive, Emergency & Lokayukta",
+      "mr": "कार्यकारी मंडळ, आणीबाणी व लोकायुक्त"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The Comptroller and Auditor General of India (CAG) is appointed under which Article?",
+      "mr": "भारताचे नियंत्रक व महालेखापरीक्षक (CAG) कोणत्या अनुच्छेदाखाली नेमले जातात?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Article 76",
+        "Article 124",
+        "Article 280",
+        "Article 148"
+      ],
+      "mr": [
+        "अनुच्छेद ७६",
+        "अनुच्छेद १२४",
+        "अनुच्छेद २८०",
+        "अनुच्छेद १४८"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Article 148 provides for the CAG, who audits the accounts of the Union and the States. Article 76 is for the Attorney General, 124 for the Supreme Court and 280 for the Finance Commission.",
+      "mr": "अनुच्छेद १४८ मध्ये CAG ची तरतूद आहे; ते केंद्र व राज्यांच्या हिशेबांचे लेखापरीक्षण करतात. अनुच्छेद ७६ महान्यायवादी, १२४ सर्वोच्च न्यायालय व २८० वित्त आयोगाशी संबंधित आहे."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-022",
+    "section": "polity",
+    "topic": "executive-emergency",
+    "topicName": {
+      "en": "Executive, Emergency & Lokayukta",
+      "mr": "कार्यकारी मंडळ, आणीबाणी व लोकायुक्त"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The Advocate General of a State is appointed under which Article?",
+      "mr": "राज्याचे महाधिवक्ता कोणत्या अनुच्छेदाखाली नेमले जातात?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Article 76",
+        "Article 165",
+        "Article 148",
+        "Article 243"
+      ],
+      "mr": [
+        "अनुच्छेद ७६",
+        "अनुच्छेद १६५",
+        "अनुच्छेद १४८",
+        "अनुच्छेद २४३"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Under Article 165 the Governor appoints the Advocate General, the State’s highest law officer. The Attorney General of India is appointed under Article 76.",
+      "mr": "अनुच्छेद १६५ नुसार राज्यपाल राज्याचे सर्वोच्च विधि अधिकारी असलेले महाधिवक्ता नेमतात. भारताचे महान्यायवादी अनुच्छेद ७६ अंतर्गत नेमले जातात."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-023",
+    "section": "polity",
+    "topic": "legislature",
+    "topicName": {
+      "en": "Parliament & State Legislature",
+      "mr": "संसद व राज्य विधिमंडळ"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "For how long can a State Legislative Council hold back a Money Bill passed by the Assembly?",
+      "mr": "विधानसभेने मंजूर केलेले धन विधेयक विधान परिषद जास्तीत जास्त किती काळ रोखू शकते?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "14 days",
+        "1 month",
+        "3 months",
+        "6 months"
+      ],
+      "mr": [
+        "१४ दिवस",
+        "१ महिना",
+        "३ महिने",
+        "६ महिने"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "A Money Bill can be introduced only in the Legislative Assembly. The Council must return it within 14 days with or without recommendations, which the Assembly may accept or reject (Article 198).",
+      "mr": "धन विधेयक फक्त विधानसभेतच मांडता येते. विधान परिषदेने ते १४ दिवसांत शिफारशींसह किंवा शिफारशींशिवाय परत करावे लागते; त्या शिफारशी स्वीकारायच्या की नाही हे विधानसभा ठरवते (अनुच्छेद १९८)."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-024",
+    "section": "polity",
+    "topic": "legislature",
+    "topicName": {
+      "en": "Parliament & State Legislature",
+      "mr": "संसद व राज्य विधिमंडळ"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "To whom does the Speaker of the Lok Sabha address their resignation?",
+      "mr": "लोकसभा अध्यक्ष आपला राजीनामा कोणाकडे देतात?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "The President",
+        "The Prime Minister",
+        "The Deputy Speaker",
+        "The Vice-President"
+      ],
+      "mr": [
+        "राष्ट्रपती",
+        "पंतप्रधान",
+        "लोकसभा उपाध्यक्ष",
+        "उपराष्ट्रपती"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Under Article 94, the Speaker resigns by writing to the Deputy Speaker, and the Deputy Speaker resigns by writing to the Speaker.",
+      "mr": "अनुच्छेद ९४ नुसार लोकसभा अध्यक्ष उपाध्यक्षांना लेखी राजीनामा देतात आणि उपाध्यक्ष अध्यक्षांना."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-025",
+    "section": "polity",
+    "topic": "rights-duties-dpsp",
+    "topicName": {
+      "en": "Preamble, Rights, Duties & DPSP",
+      "mr": "सरनामा, हक्क, कर्तव्ये व मार्गदर्शक तत्त्वे"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Which Part of the Constitution contains the Fundamental Rights?",
+      "mr": "संविधानाच्या कोणत्या भागात मूलभूत हक्क आहेत?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Part II",
+        "Part III",
+        "Part IV",
+        "Part IV-A"
+      ],
+      "mr": [
+        "भाग २",
+        "भाग ३",
+        "भाग ४",
+        "भाग ४-अ"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Part III (Articles 12–35) contains the Fundamental Rights. Part II deals with citizenship, Part IV with the Directive Principles and Part IV-A with Fundamental Duties.",
+      "mr": "भाग ३ (अनुच्छेद १२–३५) मध्ये मूलभूत हक्क आहेत. भाग २ नागरिकत्व, भाग ४ मार्गदर्शक तत्त्वे व भाग ४-अ मूलभूत कर्तव्यांशी संबंधित आहे."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-026",
+    "section": "polity",
+    "topic": "rights-duties-dpsp",
+    "topicName": {
+      "en": "Preamble, Rights, Duties & DPSP",
+      "mr": "सरनामा, हक्क, कर्तव्ये व मार्गदर्शक तत्त्वे"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The idea of Directive Principles of State Policy was borrowed from the constitution of:",
+      "mr": "राज्य धोरणाची मार्गदर्शक तत्त्वे ही संकल्पना कोणत्या देशाच्या संविधानातून घेतली आहे?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "USA",
+        "United Kingdom",
+        "Canada",
+        "Ireland"
+      ],
+      "mr": [
+        "अमेरिका",
+        "युनायटेड किंगडम",
+        "कॅनडा",
+        "आयर्लंड"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "The Directive Principles were inspired by the Irish Constitution of 1937. Fundamental Rights and judicial review draw on the US, and the parliamentary system on the UK.",
+      "mr": "मार्गदर्शक तत्त्वे १९३७ च्या आयर्लंडच्या संविधानातून प्रेरित आहेत. मूलभूत हक्क व न्यायालयीन पुनर्विलोकन अमेरिकेकडून, तर संसदीय पद्धत इंग्लंडकडून घेतली आहे."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-027",
+    "section": "polity",
+    "topic": "constitution-judiciary",
+    "topicName": {
+      "en": "Constitution & Judiciary",
+      "mr": "राज्यघटना व न्यायव्यवस्था"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The idea of a federation with a strong Centre was borrowed from the constitution of:",
+      "mr": "प्रबळ केंद्र असलेले संघराज्य ही संकल्पना कोणत्या देशाच्या संविधानातून घेतली आहे?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Canada",
+        "Australia",
+        "USA",
+        "Ireland"
+      ],
+      "mr": [
+        "कॅनडा",
+        "ऑस्ट्रेलिया",
+        "अमेरिका",
+        "आयर्लंड"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "India’s quasi-federal structure, with a strong Centre and residuary powers vested in the Union, follows the Canadian model. The Concurrent List idea came from Australia.",
+      "mr": "प्रबळ केंद्र व शेषाधिकार केंद्राकडे असलेली भारताची अर्ध-संघराज्यीय रचना कॅनडाच्या प्रारूपावर आधारित आहे. समवर्ती सूचीची कल्पना ऑस्ट्रेलियाकडून घेतली आहे."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-028",
+    "section": "polity",
+    "topic": "executive-emergency",
+    "topicName": {
+      "en": "Executive, Emergency & Lokayukta",
+      "mr": "कार्यकारी मंडळ, आणीबाणी व लोकायुक्त"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The Election Commission of India is established under which Article?",
+      "mr": "भारतीय निवडणूक आयोग कोणत्या अनुच्छेदाखाली स्थापन झाला आहे?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Article 315",
+        "Article 280",
+        "Article 324",
+        "Article 326"
+      ],
+      "mr": [
+        "अनुच्छेद ३१५",
+        "अनुच्छेद २८०",
+        "अनुच्छेद ३२४",
+        "अनुच्छेद ३२६"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Article 324 vests the superintendence, direction and control of elections to Parliament, State legislatures and the offices of President and Vice-President in the Election Commission. Article 326 provides for adult suffrage.",
+      "mr": "अनुच्छेद ३२४ नुसार संसद, राज्य विधिमंडळे, राष्ट्रपती व उपराष्ट्रपती यांच्या निवडणुकांचे अधीक्षण, निर्देशन व नियंत्रण निवडणूक आयोगाकडे आहे. अनुच्छेद ३२६ प्रौढ मताधिकाराची तरतूद करतो."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-029",
+    "section": "polity",
+    "topic": "legislature",
+    "topicName": {
+      "en": "Parliament & State Legislature",
+      "mr": "संसद व राज्य विधिमंडळ"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Who decides whether a Bill is a Money Bill?",
+      "mr": "एखादे विधेयक धन विधेयक आहे की नाही हे कोण ठरवते?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "The Speaker of the Lok Sabha",
+        "The President",
+        "The Finance Minister",
+        "The Chairman of the Rajya Sabha"
+      ],
+      "mr": [
+        "लोकसभा अध्यक्ष",
+        "राष्ट्रपती",
+        "अर्थमंत्री",
+        "राज्यसभेचे सभापती"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Under Article 110(3), if a question arises whether a Bill is a Money Bill, the decision of the Speaker of the Lok Sabha is final.",
+      "mr": "अनुच्छेद ११०(३) नुसार एखादे विधेयक धन विधेयक आहे की नाही असा प्रश्न उपस्थित झाल्यास लोकसभा अध्यक्षांचा निर्णय अंतिम असतो."
+    }
+  },
+  {
+    "id": "mpsc-bank-polity-030",
+    "section": "polity",
+    "topic": "local-government",
+    "topicName": {
+      "en": "Panchayati Raj & Local Bodies",
+      "mr": "पंचायत राज व स्थानिक स्वराज्य संस्था"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Panchayati Raj was first inaugurated on 2 October 1959 at:",
+      "mr": "२ ऑक्टोबर १९५९ रोजी पंचायतराजचे पहिले उद्घाटन कोठे झाले?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Nashik, Maharashtra",
+        "Nagaur, Rajasthan",
+        "Anantapur, Andhra Pradesh",
+        "Mehsana, Gujarat"
+      ],
+      "mr": [
+        "नाशिक, महाराष्ट्र",
+        "नागौर, राजस्थान",
+        "अनंतपूर, आंध्र प्रदेश",
+        "मेहसाणा, गुजरात"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Following the Balwant Rai Mehta Committee (1957), Prime Minister Nehru inaugurated Panchayati Raj at Nagaur in Rajasthan on 2 October 1959. Maharashtra set up its Zilla Parishads in 1962.",
+      "mr": "बलवंतराय मेहता समितीच्या (१९५७) शिफारशीनुसार पंतप्रधान नेहरू यांनी २ ऑक्टोबर १९५९ रोजी राजस्थानमधील नागौर येथे पंचायतराजचे उद्घाटन केले. महाराष्ट्रात जिल्हा परिषदा १९६२ मध्ये स्थापन झाल्या."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-001",
+    "section": "economy",
+    "topic": "banking-money",
+    "topicName": {
+      "en": "Banking, Money & Inflation",
+      "mr": "बँकिंग, पैसा व महागाई"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "In which year was the Reserve Bank of India nationalised?",
+      "mr": "भारतीय रिझर्व्ह बँकेचे राष्ट्रीयीकरण कोणत्या वर्षी झाले?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "1935",
+        "1947",
+        "1949",
+        "1969"
+      ],
+      "mr": [
+        "१९३५",
+        "१९४७",
+        "१९४९",
+        "१९६९"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The RBI was set up as a shareholders’ bank in 1935 and nationalised on 1 January 1949. In 1969 fourteen major commercial banks were nationalised.",
+      "mr": "रिझर्व्ह बँक १९३५ मध्ये भागधारकांची बँक म्हणून स्थापन झाली व १ जानेवारी १९४९ रोजी तिचे राष्ट्रीयीकरण झाले. १९६९ मध्ये १४ मोठ्या व्यापारी बँकांचे राष्ट्रीयीकरण झाले."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-002",
+    "section": "economy",
+    "topic": "banking-money",
+    "topicName": {
+      "en": "Banking, Money & Inflation",
+      "mr": "बँकिंग, पैसा व महागाई"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Fourteen major commercial banks were nationalised in India in:",
+      "mr": "भारतात १४ मोठ्या व्यापारी बँकांचे राष्ट्रीयीकरण कोणत्या वर्षी झाले?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "1969",
+        "1980",
+        "1955",
+        "1991"
+      ],
+      "mr": [
+        "१९६९",
+        "१९८०",
+        "१९५५",
+        "१९९१"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "On 19 July 1969 the government nationalised 14 banks with deposits above ₹50 crore. Six more banks were nationalised in 1980.",
+      "mr": "१९ जुलै १९६९ रोजी ₹५० कोटींपेक्षा जास्त ठेवी असलेल्या १४ बँकांचे राष्ट्रीयीकरण झाले. १९८० मध्ये आणखी सहा बँकांचे राष्ट्रीयीकरण झाले."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-003",
+    "section": "economy",
+    "topic": "banking-money",
+    "topicName": {
+      "en": "Banking, Money & Inflation",
+      "mr": "बँकिंग, पैसा व महागाई"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The State Bank of India was formed in 1955 by taking over:",
+      "mr": "१९५५ मध्ये कोणती बँक ताब्यात घेऊन स्टेट बँक ऑफ इंडिया स्थापन झाली?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Bank of Bombay",
+        "Allahabad Bank",
+        "Punjab National Bank",
+        "The Imperial Bank of India"
+      ],
+      "mr": [
+        "बँक ऑफ बॉम्बे",
+        "अलाहाबाद बँक",
+        "पंजाब नॅशनल बँक",
+        "इम्पीरियल बँक ऑफ इंडिया"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "SBI was created on 1 July 1955 by taking over the Imperial Bank of India, on the recommendation of the A. D. Gorwala committee. The Imperial Bank itself had been formed in 1921 by merging the three Presidency banks.",
+      "mr": "ए. डी. गोरवाला समितीच्या शिफारशीनुसार १ जुलै १९५५ रोजी इम्पीरियल बँक ऑफ इंडिया ताब्यात घेऊन SBI स्थापन झाली. इम्पीरियल बँक १९२१ मध्ये तीन प्रेसिडेन्सी बँकांच्या विलीनीकरणातून बनली होती."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-004",
+    "section": "economy",
+    "topic": "banking-money",
+    "topicName": {
+      "en": "Banking, Money & Inflation",
+      "mr": "बँकिंग, पैसा व महागाई"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The “reverse repo rate” is the rate at which:",
+      "mr": "“रिव्हर्स रेपो दर” म्हणजे कोणता दर?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Banks lend to their best customers",
+        "The RBI borrows money from commercial banks",
+        "The government borrows from the RBI",
+        "Banks pay interest on savings accounts"
+      ],
+      "mr": [
+        "बँका आपल्या उत्तम ग्राहकांना कर्ज देतात तो दर",
+        "रिझर्व्ह बँक व्यापारी बँकांकडून पैसे उसने घेते तो दर",
+        "सरकार रिझर्व्ह बँकेकडून कर्ज घेते तो दर",
+        "बँका बचत खात्यावर व्याज देतात तो दर"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Under the reverse repo, the RBI absorbs surplus liquidity by borrowing from banks. The repo rate is the opposite: the rate at which the RBI lends to banks.",
+      "mr": "रिव्हर्स रेपोअंतर्गत रिझर्व्ह बँक बँकांकडून पैसे उसने घेऊन अतिरिक्त तरलता शोषून घेते. रेपो दर याच्या उलट, म्हणजे रिझर्व्ह बँक बँकांना कर्ज देते तो दर."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-005",
+    "section": "economy",
+    "topic": "banking-money",
+    "topicName": {
+      "en": "Banking, Money & Inflation",
+      "mr": "बँकिंग, पैसा व महागाई"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The Cash Reserve Ratio (CRR) is the share of a bank’s deposits that it must:",
+      "mr": "रोख राखीव प्रमाण (CRR) म्हणजे बँकेच्या ठेवींपैकी किती भाग बँकेला काय करावे लागते?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Invest in government securities",
+        "Lend to the priority sector",
+        "Keep as cash balance with the RBI",
+        "Pay as dividend to shareholders"
+      ],
+      "mr": [
+        "सरकारी रोख्यांत गुंतवावा लागतो",
+        "प्राधान्य क्षेत्राला कर्ज म्हणून द्यावा लागतो",
+        "रिझर्व्ह बँकेकडे रोख शिल्लक म्हणून ठेवावा लागतो",
+        "भागधारकांना लाभांश म्हणून द्यावा लागतो"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "CRR is the share of net demand and time liabilities that banks must keep as cash with the RBI; it earns no interest. The Statutory Liquidity Ratio (SLR) is kept in liquid assets such as government securities.",
+      "mr": "CRR म्हणजे बँकांनी आपल्या निव्वळ मागणी व मुदत दायित्वांपैकी रिझर्व्ह बँकेकडे रोख स्वरूपात ठेवावा लागणारा भाग; त्यावर व्याज मिळत नाही. वैधानिक तरलता प्रमाण (SLR) सरकारी रोख्यांसारख्या तरल मालमत्तेत ठेवले जाते."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-006",
+    "section": "economy",
+    "topic": "banking-money",
+    "topicName": {
+      "en": "Banking, Money & Inflation",
+      "mr": "बँकिंग, पैसा व महागाई"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "NABARD, the apex bank for agriculture and rural development, was set up in:",
+      "mr": "शेती व ग्रामीण विकासासाठीची शिखर बँक नाबार्ड कोणत्या वर्षी स्थापन झाली?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "1982",
+        "1969",
+        "1975",
+        "1990"
+      ],
+      "mr": [
+        "१९८२",
+        "१९६९",
+        "१९७५",
+        "१९९०"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "NABARD was established on 12 July 1982 on the recommendation of the B. Sivaraman Committee. It is headquartered in Mumbai.",
+      "mr": "बी. शिवरामन समितीच्या शिफारशीनुसार १२ जुलै १९८२ रोजी नाबार्डची स्थापना झाली. तिचे मुख्यालय मुंबई येथे आहे."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-007",
+    "section": "economy",
+    "topic": "banking-money",
+    "topicName": {
+      "en": "Banking, Money & Inflation",
+      "mr": "बँकिंग, पैसा व महागाई"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Where is the headquarters of SEBI, the securities market regulator?",
+      "mr": "रोखे बाजाराचे नियामक असलेल्या सेबी (SEBI) चे मुख्यालय कोठे आहे?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "New Delhi",
+        "Kolkata",
+        "Chennai",
+        "Mumbai"
+      ],
+      "mr": [
+        "नवी दिल्ली",
+        "कोलकाता",
+        "चेन्नई",
+        "मुंबई"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "SEBI was set up in 1988 and given statutory powers by the SEBI Act, 1992. Its headquarters is at the Bandra-Kurla Complex in Mumbai.",
+      "mr": "सेबीची स्थापना १९८८ मध्ये झाली व सेबी कायदा, १९९२ द्वारे तिला वैधानिक अधिकार मिळाले. तिचे मुख्यालय मुंबईतील वांद्रे-कुर्ला संकुलात आहे."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-008",
+    "section": "economy",
+    "topic": "banking-money",
+    "topicName": {
+      "en": "Banking, Money & Inflation",
+      "mr": "बँकिंग, पैसा व महागाई"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Which currency note is issued by the Government of India (Ministry of Finance) and not by the RBI?",
+      "mr": "कोणती चलनी नोट रिझर्व्ह बँकेऐवजी भारत सरकार (वित्त मंत्रालय) जारी करते?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "₹5 note",
+        "₹1 note",
+        "₹2 note",
+        "₹10 note"
+      ],
+      "mr": [
+        "₹५ ची नोट",
+        "₹१ ची नोट",
+        "₹२ ची नोट",
+        "₹१० ची नोट"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The ₹1 note is issued by the Ministry of Finance and carries the signature of the Finance Secretary. All other notes are issued by the RBI and signed by the Governor. Coins are also minted by the government.",
+      "mr": "₹१ ची नोट वित्त मंत्रालय जारी करते आणि तिच्यावर वित्त सचिवांची स्वाक्षरी असते. इतर सर्व नोटा रिझर्व्ह बँक जारी करते व त्यांवर गव्हर्नरची स्वाक्षरी असते. नाणीही सरकारच पाडते."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-009",
+    "section": "economy",
+    "topic": "public-finance-tax",
+    "topicName": {
+      "en": "Public Finance & Taxation",
+      "mr": "सार्वजनिक वित्त व करप्रणाली"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Who chairs the GST Council?",
+      "mr": "जीएसटी परिषदेचे अध्यक्ष कोण असतात?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "The Prime Minister",
+        "The RBI Governor",
+        "The Union Finance Minister",
+        "The President"
+      ],
+      "mr": [
+        "पंतप्रधान",
+        "रिझर्व्ह बँकेचे गव्हर्नर",
+        "केंद्रीय अर्थमंत्री",
+        "राष्ट्रपती"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The GST Council, set up under Article 279A (101st Amendment, 2016), is chaired by the Union Finance Minister. State finance ministers are its members.",
+      "mr": "अनुच्छेद २७९अ (१०१ वी घटनादुरुस्ती, २०१६) अंतर्गत स्थापन झालेल्या जीएसटी परिषदेचे अध्यक्ष केंद्रीय अर्थमंत्री असतात. राज्यांचे अर्थमंत्री तिचे सदस्य असतात."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-010",
+    "section": "economy",
+    "topic": "planning-development",
+    "topicName": {
+      "en": "Planning, Agriculture & External Sector",
+      "mr": "नियोजन, शेती व बाह्य क्षेत्र"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Gross Domestic Product (GDP) is the market value of:",
+      "mr": "स्थूल देशांतर्गत उत्पादन (GDP) म्हणजे कशाचे बाजारमूल्य?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "All final goods and services produced within a country in a year",
+        "All goods exported by a country in a year",
+        "All goods and services produced by a country’s citizens anywhere in the world",
+        "All raw materials used by industries in a year"
+      ],
+      "mr": [
+        "एका वर्षात देशाच्या सीमेत उत्पादित सर्व अंतिम वस्तू व सेवा",
+        "एका वर्षात देशाने निर्यात केलेल्या सर्व वस्तू",
+        "देशाच्या नागरिकांनी जगात कोठेही उत्पादित केलेल्या सर्व वस्तू व सेवा",
+        "एका वर्षात उद्योगांनी वापरलेला सर्व कच्चा माल"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "GDP measures final goods and services produced within the country’s borders in a period. Output of citizens anywhere in the world is measured by Gross National Product (GNP).",
+      "mr": "GDP एका कालावधीत देशाच्या सीमेत उत्पादित अंतिम वस्तू व सेवांचे मूल्य मोजते. नागरिकांनी जगात कोठेही केलेले उत्पादन स्थूल राष्ट्रीय उत्पादन (GNP) मध्ये मोजले जाते."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-011",
+    "section": "economy",
+    "topic": "planning-development",
+    "topicName": {
+      "en": "Planning, Agriculture & External Sector",
+      "mr": "नियोजन, शेती व बाह्य क्षेत्र"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Who was the Union Finance Minister when the economic reforms of 1991 (liberalisation, privatisation, globalisation) began?",
+      "mr": "१९९१ च्या आर्थिक सुधारणांना (उदारीकरण, खासगीकरण, जागतिकीकरण) सुरुवात झाली तेव्हा केंद्रीय अर्थमंत्री कोण होते?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "P. Chidambaram",
+        "Yashwant Sinha",
+        "Pranab Mukherjee",
+        "Dr. Manmohan Singh"
+      ],
+      "mr": [
+        "पी. चिदंबरम",
+        "यशवंत सिन्हा",
+        "प्रणव मुखर्जी",
+        "डॉ. मनमोहन सिंग"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Under Prime Minister P. V. Narasimha Rao, Finance Minister Dr. Manmohan Singh presented the July 1991 budget that launched the LPG reforms after the balance-of-payments crisis.",
+      "mr": "पंतप्रधान पी. व्ही. नरसिंह राव यांच्या काळात अर्थमंत्री डॉ. मनमोहन सिंग यांनी जुलै १९९१ चा अर्थसंकल्प मांडला; त्याद्वारे परकीय चलन संकटानंतर उदारीकरण-खासगीकरण-जागतिकीकरण सुधारणा सुरू झाल्या."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-012",
+    "section": "economy",
+    "topic": "public-finance-tax",
+    "topicName": {
+      "en": "Public Finance & Taxation",
+      "mr": "सार्वजनिक वित्त व करप्रणाली"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The Fiscal Responsibility and Budget Management (FRBM) Act was passed in:",
+      "mr": "राजकोषीय जबाबदारी व अर्थसंकल्प व्यवस्थापन (FRBM) कायदा कोणत्या वर्षी मंजूर झाला?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "2000",
+        "2003",
+        "2008",
+        "1991"
+      ],
+      "mr": [
+        "२०००",
+        "२००३",
+        "२००८",
+        "१९९१"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The FRBM Act, 2003 set targets to reduce the fiscal and revenue deficits and bring discipline to government borrowing.",
+      "mr": "FRBM कायदा, २००३ ने राजकोषीय व महसुली तूट कमी करण्याची उद्दिष्टे ठरवून सरकारी कर्जउभारणीत शिस्त आणली."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-013",
+    "section": "economy",
+    "topic": "public-finance-tax",
+    "topicName": {
+      "en": "Public Finance & Taxation",
+      "mr": "सार्वजनिक वित्त व करप्रणाली"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The Union Budget is called the “Annual Financial Statement” under which Article?",
+      "mr": "कोणत्या अनुच्छेदानुसार केंद्रीय अर्थसंकल्पाला “वार्षिक वित्तीय विवरणपत्र” म्हणतात?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Article 110",
+        "Article 280",
+        "Article 112",
+        "Article 266"
+      ],
+      "mr": [
+        "अनुच्छेद ११०",
+        "अनुच्छेद २८०",
+        "अनुच्छेद ११२",
+        "अनुच्छेद २६६"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Article 112 requires the President to lay the Annual Financial Statement before Parliament every year. The word “budget” itself does not appear in the Constitution.",
+      "mr": "अनुच्छेद ११२ नुसार राष्ट्रपतींनी दरवर्षी वार्षिक वित्तीय विवरणपत्र संसदेसमोर ठेवले पाहिजे. “अर्थसंकल्प” हा शब्द संविधानात नाही."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-014",
+    "section": "economy",
+    "topic": "public-finance-tax",
+    "topicName": {
+      "en": "Public Finance & Taxation",
+      "mr": "सार्वजनिक वित्त व करप्रणाली"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The Consolidated Fund of India is provided for under which Article?",
+      "mr": "भारताचा एकत्रित निधी कोणत्या अनुच्छेदात नमूद आहे?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Article 266",
+        "Article 267",
+        "Article 112",
+        "Article 148"
+      ],
+      "mr": [
+        "अनुच्छेद २६६",
+        "अनुच्छेद २६७",
+        "अनुच्छेद ११२",
+        "अनुच्छेद १४८"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Article 266 creates the Consolidated Fund, into which all government revenues and loans go. Article 267 creates the Contingency Fund for unforeseen expenditure.",
+      "mr": "अनुच्छेद २६६ एकत्रित निधीची तरतूद करतो; सरकारचे सर्व महसूल व कर्जे त्यात जमा होतात. अनुच्छेद २६७ अनपेक्षित खर्चासाठी आकस्मिकता निधीची तरतूद करतो."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-015",
+    "section": "economy",
+    "topic": "maha-economy",
+    "topicName": {
+      "en": "Economy of Maharashtra",
+      "mr": "महाराष्ट्राची अर्थव्यवस्था"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Which State has the largest Gross State Domestic Product (GSDP) in India?",
+      "mr": "भारतातील सर्वाधिक स्थूल राज्य देशांतर्गत उत्पादन (GSDP) असलेले राज्य कोणते?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Tamil Nadu",
+        "Gujarat",
+        "Uttar Pradesh",
+        "Maharashtra"
+      ],
+      "mr": [
+        "तमिळनाडू",
+        "गुजरात",
+        "उत्तर प्रदेश",
+        "महाराष्ट्र"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Maharashtra has the largest state economy in India, contributing around 13% of national GDP. Mumbai is the country’s financial capital.",
+      "mr": "महाराष्ट्राची अर्थव्यवस्था देशातील सर्वात मोठी असून राष्ट्रीय GDP मध्ये तिचा वाटा सुमारे १३% आहे. मुंबई ही देशाची आर्थिक राजधानी आहे."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-016",
+    "section": "economy",
+    "topic": "banking-money",
+    "topicName": {
+      "en": "Banking, Money & Inflation",
+      "mr": "बँकिंग, पैसा व महागाई"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Where is the central office (headquarters) of the Reserve Bank of India?",
+      "mr": "भारतीय रिझर्व्ह बँकेचे मध्यवर्ती कार्यालय (मुख्यालय) कोठे आहे?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "New Delhi",
+        "Mumbai",
+        "Kolkata",
+        "Nagpur"
+      ],
+      "mr": [
+        "नवी दिल्ली",
+        "मुंबई",
+        "कोलकाता",
+        "नागपूर"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The RBI’s central office was first in Calcutta and moved permanently to Mumbai in 1937. Nagpur houses one of its major currency chests and offices.",
+      "mr": "रिझर्व्ह बँकेचे मध्यवर्ती कार्यालय सुरुवातीला कलकत्ता येथे होते व १९३७ मध्ये ते कायमचे मुंबईला हलवले गेले. नागपूर येथे बँकेचे महत्त्वाचे कार्यालय व चलन तिजोरी आहे."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-017",
+    "section": "economy",
+    "topic": "maha-economy",
+    "topicName": {
+      "en": "Economy of Maharashtra",
+      "mr": "महाराष्ट्राची अर्थव्यवस्था"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "MIHAN (Multi-modal International Cargo Hub and Airport) is being developed at:",
+      "mr": "मिहान (मल्टी-मोडल इंटरनॅशनल कार्गो हब अँड एअरपोर्ट) कोठे विकसित होत आहे?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Nagpur",
+        "Pune",
+        "Chhatrapati Sambhajinagar",
+        "Nashik"
+      ],
+      "mr": [
+        "नागपूर",
+        "पुणे",
+        "छत्रपती संभाजीनगर",
+        "नाशिक"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "MIHAN is built around Nagpur’s Dr. Babasaheb Ambedkar International Airport, using the city’s central location in India. It includes a Special Economic Zone.",
+      "mr": "मिहान नागपूरच्या डॉ. बाबासाहेब आंबेडकर आंतरराष्ट्रीय विमानतळाभोवती, शहराच्या देशातील मध्यवर्ती स्थानाचा लाभ घेत उभारले जात आहे. त्यात विशेष आर्थिक क्षेत्राचाही समावेश आहे."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-018",
+    "section": "economy",
+    "topic": "maha-economy",
+    "topicName": {
+      "en": "Economy of Maharashtra",
+      "mr": "महाराष्ट्राची अर्थव्यवस्था"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "India’s first Cooperative Credit Societies Act was passed in:",
+      "mr": "भारतातील पहिला सहकारी पतसंस्था कायदा कोणत्या वर्षी मंजूर झाला?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "1912",
+        "1919",
+        "1904",
+        "1947"
+      ],
+      "mr": [
+        "१९१२",
+        "१९१९",
+        "१९०४",
+        "१९४७"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The Co-operative Credit Societies Act, 1904 started the cooperative movement in India to free farmers from moneylenders. The 1912 Act widened it to non-credit societies.",
+      "mr": "शेतकऱ्यांना सावकारांच्या तावडीतून सोडवण्यासाठी सहकारी पतसंस्था कायदा, १९०४ ने भारतात सहकारी चळवळ सुरू झाली. १९१२ च्या कायद्याने बिगर-पत संस्थांचाही समावेश केला."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-019",
+    "section": "economy",
+    "topic": "planning-development",
+    "topicName": {
+      "en": "Planning, Agriculture & External Sector",
+      "mr": "नियोजन, शेती व बाह्य क्षेत्र"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Who is known as the “Father of the White Revolution” in India?",
+      "mr": "भारतातील “धवलक्रांतीचे जनक” म्हणून कोणाला ओळखले जाते?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "M. S. Swaminathan",
+        "Dr. Verghese Kurien",
+        "Norman Borlaug",
+        "C. Subramaniam"
+      ],
+      "mr": [
+        "एम. एस. स्वामीनाथन",
+        "डॉ. वर्गीस कुरियन",
+        "नॉर्मन बोरलॉग",
+        "सी. सुब्रमण्यम"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Dr. Verghese Kurien led Operation Flood (from 1970) through the National Dairy Development Board and Amul, making India the world’s largest milk producer. 26 November, his birthday, is National Milk Day.",
+      "mr": "डॉ. वर्गीस कुरियन यांनी राष्ट्रीय दुग्ध विकास मंडळ व अमूलद्वारे ऑपरेशन फ्लडचे (१९७० पासून) नेतृत्व केले आणि भारताला जगातील सर्वात मोठा दूध उत्पादक देश बनवले. त्यांचा जन्मदिवस २६ नोव्हेंबर हा राष्ट्रीय दूध दिन आहे."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-020",
+    "section": "economy",
+    "topic": "planning-development",
+    "topicName": {
+      "en": "Planning, Agriculture & External Sector",
+      "mr": "नियोजन, शेती व बाह्य क्षेत्र"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The “Blue Revolution” is associated with:",
+      "mr": "“नीलक्रांती” कशाशी संबंधित आहे?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Milk production",
+        "Oilseeds",
+        "Egg production",
+        "Fisheries"
+      ],
+      "mr": [
+        "दूध उत्पादन",
+        "तेलबिया",
+        "अंडी उत्पादन",
+        "मत्स्यव्यवसाय"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "The Blue Revolution refers to growth in fish and aquaculture production. The White Revolution is milk, the Yellow Revolution oilseeds and the Silver Revolution eggs.",
+      "mr": "नीलक्रांती म्हणजे मत्स्य व जलसंवर्धन उत्पादनातील वाढ. धवलक्रांती दूध, पीतक्रांती तेलबिया तर रजतक्रांती अंडी उत्पादनाशी संबंधित आहे."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-021",
+    "section": "economy",
+    "topic": "planning-development",
+    "topicName": {
+      "en": "Planning, Agriculture & External Sector",
+      "mr": "नियोजन, शेती व बाह्य क्षेत्र"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "MGNREGA guarantees how many days of wage employment per rural household in a financial year?",
+      "mr": "मनरेगा प्रत्येक ग्रामीण कुटुंबाला एका आर्थिक वर्षात किती दिवसांच्या मजुरी रोजगाराची हमी देते?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "50 days",
+        "75 days",
+        "100 days",
+        "150 days"
+      ],
+      "mr": [
+        "५० दिवस",
+        "७५ दिवस",
+        "१०० दिवस",
+        "१५० दिवस"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "MGNREGA (2005) guarantees at least 100 days of unskilled wage employment a year to every rural household whose adult members volunteer for it. If work is not given within 15 days, an unemployment allowance is payable.",
+      "mr": "मनरेगा (२००५) अंगमेहनतीचे काम करण्यास तयार असलेल्या प्रत्येक ग्रामीण कुटुंबाला वर्षाला किमान १०० दिवसांच्या अकुशल रोजगाराची हमी देते. १५ दिवसांत काम न मिळाल्यास बेरोजगारी भत्ता देय असतो."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-022",
+    "section": "economy",
+    "topic": "planning-development",
+    "topicName": {
+      "en": "Planning, Agriculture & External Sector",
+      "mr": "नियोजन, शेती व बाह्य क्षेत्र"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Who wrote “Planned Economy for India” (1934) and is often called the father of Indian economic planning?",
+      "mr": "“प्लॅन्ड इकॉनॉमी फॉर इंडिया” (१९३४) कोणी लिहिले, ज्यांना भारतीय आर्थिक नियोजनाचे जनक म्हटले जाते?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Sir M. Visvesvaraya",
+        "Jawaharlal Nehru",
+        "P. C. Mahalanobis",
+        "Dadabhai Naoroji"
+      ],
+      "mr": [
+        "सर एम. विश्वेश्वरय्या",
+        "जवाहरलाल नेहरू",
+        "पी. सी. महालनोबिस",
+        "दादाभाई नौरोजी"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Engineer-statesman Sir M. Visvesvaraya proposed a ten-year plan to double national income in “Planned Economy for India” (1934). His birthday, 15 September, is observed as Engineers’ Day.",
+      "mr": "अभियंता व मुत्सद्दी सर एम. विश्वेश्वरय्या यांनी “प्लॅन्ड इकॉनॉमी फॉर इंडिया” (१९३४) मध्ये राष्ट्रीय उत्पन्न दुप्पट करण्यासाठी दहा वर्षांची योजना मांडली. त्यांचा जन्मदिवस १५ सप्टेंबर हा अभियंता दिन म्हणून पाळला जातो."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-023",
+    "section": "economy",
+    "topic": "planning-development",
+    "topicName": {
+      "en": "Planning, Agriculture & External Sector",
+      "mr": "नियोजन, शेती व बाह्य क्षेत्र"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The “drain of wealth” theory, explaining how British rule drained India’s wealth, was put forward by:",
+      "mr": "ब्रिटिश राजवटीमुळे भारताची संपत्ती बाहेर कशी गेली हे सांगणारा “संपत्तीच्या निःसारणाचा” सिद्धांत कोणी मांडला?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "R. C. Dutt",
+        "M. G. Ranade",
+        "Gopal Krishna Gokhale",
+        "Dadabhai Naoroji"
+      ],
+      "mr": [
+        "आर. सी. दत्त",
+        "म. गो. रानडे",
+        "गोपाळ कृष्ण गोखले",
+        "दादाभाई नौरोजी"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Dadabhai Naoroji set out the drain theory in “Poverty and Un-British Rule in India” (1901). R. C. Dutt and Ranade also wrote on British economic policy, but the theory is chiefly linked to Naoroji.",
+      "mr": "दादाभाई नौरोजी यांनी “पॉव्हर्टी अँड अन-ब्रिटिश रूल इन इंडिया” (१९०१) मध्ये निःसारण सिद्धांत मांडला. आर. सी. दत्त व रानडे यांनीही ब्रिटिश आर्थिक धोरणांवर लिहिले, पण हा सिद्धांत प्रामुख्याने नौरोजींशी जोडला जातो."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-024",
+    "section": "economy",
+    "topic": "planning-development",
+    "topicName": {
+      "en": "Planning, Agriculture & External Sector",
+      "mr": "नियोजन, शेती व बाह्य क्षेत्र"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The Second Five Year Plan (1956–61), which stressed heavy industry, was based on the model of:",
+      "mr": "अवजड उद्योगांवर भर देणारी दुसरी पंचवार्षिक योजना (१९५६–६१) कोणाच्या प्रतिमानावर आधारित होती?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Harrod and Domar",
+        "P. C. Mahalanobis",
+        "D. R. Gadgil",
+        "V. K. R. V. Rao"
+      ],
+      "mr": [
+        "हॅरॉड व डोमर",
+        "पी. सी. महालनोबिस",
+        "धनंजयराव गाडगीळ",
+        "व्ही. के. आर. व्ही. राव"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The Second Plan followed the Mahalanobis model, which gave priority to heavy and basic industries. The First Plan was based on the Harrod-Domar model.",
+      "mr": "दुसरी योजना अवजड व मूलभूत उद्योगांना प्राधान्य देणाऱ्या महालनोबिस प्रतिमानावर आधारित होती. पहिली योजना हॅरॉड-डोमर प्रतिमानावर आधारित होती."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-025",
+    "section": "economy",
+    "topic": "planning-development",
+    "topicName": {
+      "en": "Planning, Agriculture & External Sector",
+      "mr": "नियोजन, शेती व बाह्य क्षेत्र"
+    },
+    "difficulty": "hard",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The “Gadgil Formula” (1969), named after the economist D. R. Gadgil, was used for:",
+      "mr": "अर्थतज्ज्ञ धनंजयराव गाडगीळ यांच्या नावाचे “गाडगीळ सूत्र” (१९६९) कशासाठी वापरले गेले?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Fixing minimum support prices for crops",
+        "Measuring the poverty line",
+        "Allocating central assistance among States for their plans",
+        "Dividing river waters between States"
+      ],
+      "mr": [
+        "पिकांचे किमान आधारभूत भाव ठरवणे",
+        "दारिद्र्यरेषा मोजणे",
+        "राज्यांच्या योजनांसाठी केंद्रीय सहाय्याचे राज्यांमध्ये वाटप करणे",
+        "राज्यांमध्ये नदीपाण्याचे वाटप करणे"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The Gadgil Formula, adopted for the Fourth Plan, distributed central plan assistance among States using population, per-capita income and other criteria. D. R. Gadgil was then Deputy Chairman of the Planning Commission.",
+      "mr": "चौथ्या योजनेसाठी स्वीकारलेल्या गाडगीळ सूत्रानुसार लोकसंख्या, दरडोई उत्पन्न इत्यादी निकषांवर राज्यांमध्ये केंद्रीय योजना सहाय्याचे वाटप होत असे. त्या वेळी धनंजयराव गाडगीळ नियोजन आयोगाचे उपाध्यक्ष होते."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-026",
+    "section": "economy",
+    "topic": "public-finance-tax",
+    "topicName": {
+      "en": "Public Finance & Taxation",
+      "mr": "सार्वजनिक वित्त व करप्रणाली"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Which of the following taxes can only be levied by State governments?",
+      "mr": "खालीलपैकी कोणता कर फक्त राज्य सरकारेच आकारू शकतात?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Corporation tax",
+        "Customs duty",
+        "Tax on agricultural income",
+        "Income tax on salaries"
+      ],
+      "mr": [
+        "कंपनी कर",
+        "सीमाशुल्क",
+        "शेती उत्पन्नावरील कर",
+        "पगारावरील आयकर"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Taxes on agricultural income are in the State List, so only States can levy them; the Union income tax excludes agricultural income. Corporation tax and customs duty are Union taxes.",
+      "mr": "शेती उत्पन्नावरील कर राज्य सूचीत असल्याने फक्त राज्येच तो आकारू शकतात; केंद्राच्या आयकरातून शेती उत्पन्न वगळलेले आहे. कंपनी कर व सीमाशुल्क हे केंद्राचे कर आहेत."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-027",
+    "section": "economy",
+    "topic": "public-finance-tax",
+    "topicName": {
+      "en": "Public Finance & Taxation",
+      "mr": "सार्वजनिक वित्त व करप्रणाली"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The Consumer Price Index (CPI) for India is compiled and released by:",
+      "mr": "भारताचा ग्राहक किंमत निर्देशांक (CPI) कोण संकलित करून प्रसिद्ध करते?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "The National Statistics Office (Ministry of Statistics and Programme Implementation)",
+        "The Reserve Bank of India",
+        "The Office of the Economic Adviser (Ministry of Commerce and Industry)",
+        "NITI Aayog"
+      ],
+      "mr": [
+        "राष्ट्रीय सांख्यिकी कार्यालय (सांख्यिकी व कार्यक्रम अंमलबजावणी मंत्रालय)",
+        "भारतीय रिझर्व्ह बँक",
+        "आर्थिक सल्लागार कार्यालय (वाणिज्य व उद्योग मंत्रालय)",
+        "नीती आयोग"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "The NSO under MoSPI releases CPI data every month; the RBI uses CPI inflation for its inflation target. The Wholesale Price Index (WPI) is released by the Office of the Economic Adviser.",
+      "mr": "सांख्यिकी मंत्रालयांतर्गत राष्ट्रीय सांख्यिकी कार्यालय दरमहा CPI प्रसिद्ध करते; रिझर्व्ह बँक महागाई लक्ष्यासाठी CPI महागाई वापरते. घाऊक किंमत निर्देशांक (WPI) आर्थिक सल्लागार कार्यालय प्रसिद्ध करते."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-028",
+    "section": "economy",
+    "topic": "public-finance-tax",
+    "topicName": {
+      "en": "Public Finance & Taxation",
+      "mr": "सार्वजनिक वित्त व करप्रणाली"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "“Stagflation” describes a situation of:",
+      "mr": "“स्टॅगफ्लेशन” (मंदीयुक्त महागाई) म्हणजे कोणती स्थिती?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Falling prices and rapid growth",
+        "High inflation together with stagnant growth and high unemployment",
+        "Stable prices with full employment",
+        "Rising exports and a falling currency"
+      ],
+      "mr": [
+        "घसरत्या किंमती व वेगवान वाढ",
+        "जास्त महागाईसोबत थांबलेली वाढ व जास्त बेरोजगारी",
+        "स्थिर किंमती व पूर्ण रोजगार",
+        "वाढती निर्यात व घसरते चलन"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Stagflation combines high inflation with stagnant output and high unemployment, as seen in many countries after the 1970s oil shocks. Deflation is a general fall in prices.",
+      "mr": "स्टॅगफ्लेशनमध्ये जास्त महागाईसोबत उत्पादनवाढ थांबलेली व बेरोजगारी जास्त असते; १९७० च्या दशकातील तेलसंकटानंतर अनेक देशांत असे दिसले. किंमतींची सर्वसाधारण घसरण म्हणजे चलनघट (डिफ्लेशन)."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-029",
+    "section": "economy",
+    "topic": "banking-money",
+    "topicName": {
+      "en": "Banking, Money & Inflation",
+      "mr": "बँकिंग, पैसा व महागाई"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "The Kisan Credit Card (KCC) scheme was launched in:",
+      "mr": "किसान क्रेडिट कार्ड (KCC) योजना कोणत्या वर्षी सुरू झाली?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "2004",
+        "1991",
+        "2014",
+        "1998"
+      ],
+      "mr": [
+        "२००४",
+        "१९९१",
+        "२०१४",
+        "१९९८"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "The Kisan Credit Card scheme was introduced in August 1998, based on the R. V. Gupta Committee’s recommendations, to give farmers timely and flexible short-term credit through banks.",
+      "mr": "आर. व्ही. गुप्ता समितीच्या शिफारशींनुसार ऑगस्ट १९९८ मध्ये किसान क्रेडिट कार्ड योजना सुरू झाली; शेतकऱ्यांना बँकांमार्फत वेळेवर व लवचीक अल्पमुदत कर्ज देणे हा उद्देश होता."
+    }
+  },
+  {
+    "id": "mpsc-bank-economy-030",
+    "section": "economy",
+    "topic": "planning-development",
+    "topicName": {
+      "en": "Planning, Agriculture & External Sector",
+      "mr": "नियोजन, शेती व बाह्य क्षेत्र"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "MPSC Combined Prelims style",
+    "text": {
+      "en": "Under PM-KISAN, eligible farmer families receive how much income support per year?",
+      "mr": "पीएम-किसान योजनेत पात्र शेतकरी कुटुंबांना वर्षाला किती उत्पन्न सहाय्य मिळते?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "₹6,000 in three instalments",
+        "₹12,000 in four instalments",
+        "₹10,000 in two instalments",
+        "₹5,000 in one instalment"
+      ],
+      "mr": [
+        "तीन हप्त्यांत ₹६,०००",
+        "चार हप्त्यांत ₹१२,०००",
+        "दोन हप्त्यांत ₹१०,०००",
+        "एका हप्त्यात ₹५,०००"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "PM-KISAN (2019) pays ₹6,000 a year to eligible farmer families in three equal instalments of ₹2,000, directly into their bank accounts. Maharashtra adds ₹6,000 more through the Namo Shetkari Mahasanman Nidhi.",
+      "mr": "पीएम-किसान (२०१९) अंतर्गत पात्र शेतकरी कुटुंबांना वर्षाला ₹६,००० तीन समान ₹२,००० च्या हप्त्यांत थेट बँक खात्यात मिळतात. महाराष्ट्र नमो शेतकरी महासन्मान निधीद्वारे आणखी ₹६,००० देतो."
+    }
+  }
+]
