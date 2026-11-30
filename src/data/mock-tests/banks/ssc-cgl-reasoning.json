@@ -1,0 +1,1752 @@
+[
+  {
+    "id": "cgl-bank-reasoning-001",
+    "section": "reasoning",
+    "topic": "analogy",
+    "topicName": {
+      "en": "Number Analogy",
+      "hi": "संख्या सादृश्यता"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the related word:\nBird : Nest :: Bee : ?",
+      "hi": "संबंधित शब्द चुनिए:\nपक्षी : घोंसला :: मधुमक्खी : ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Hive",
+        "Den",
+        "Burrow",
+        "Stable"
+      ],
+      "hi": [
+        "छत्ता",
+        "मांद",
+        "बिल",
+        "अस्तबल"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "A bird lives in a nest; a bee lives in a hive.",
+      "hi": "पक्षी घोंसले में रहता है; मधुमक्खी छत्ते में रहती है।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-002",
+    "section": "reasoning",
+    "topic": "analogy",
+    "topicName": {
+      "en": "Number Analogy",
+      "hi": "संख्या सादृश्यता"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the related number:\n6 : 216 :: 9 : ?",
+      "hi": "संबंधित संख्या चुनिए:\n6 : 216 :: 9 : ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "81",
+        "729",
+        "512",
+        "648"
+      ],
+      "hi": [
+        "81",
+        "729",
+        "512",
+        "648"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "216 = 6³, so the number is 9³ = 729.",
+      "hi": "216 = 6³ है, अतः संख्या 9³ = 729 होगी।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-003",
+    "section": "reasoning",
+    "topic": "analogy",
+    "topicName": {
+      "en": "Number Analogy",
+      "hi": "संख्या सादृश्यता"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the related word:\nEye : Ophthalmologist :: Skin : ?",
+      "hi": "संबंधित शब्द चुनिए:\nआँख : नेत्र रोग विशेषज्ञ :: त्वचा : ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Cardiologist",
+        "Neurologist",
+        "Dermatologist",
+        "Orthopaedist"
+      ],
+      "hi": [
+        "हृदय रोग विशेषज्ञ",
+        "तंत्रिका रोग विशेषज्ञ",
+        "त्वचा रोग विशेषज्ञ",
+        "हड्डी रोग विशेषज्ञ"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "An ophthalmologist treats the eyes; a dermatologist treats the skin.",
+      "hi": "नेत्र रोग विशेषज्ञ आँखों का और त्वचा रोग विशेषज्ञ (डर्मेटोलॉजिस्ट) त्वचा का इलाज करता है।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-004",
+    "section": "reasoning",
+    "topic": "analogy",
+    "topicName": {
+      "en": "Number Analogy",
+      "hi": "संख्या सादृश्यता"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the related letter group:\nACE : BDF :: GIK : ?",
+      "hi": "संबंधित अक्षर-समूह चुनिए:\nACE : BDF :: GIK : ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "HIJ",
+        "GJL",
+        "IKM",
+        "HJL"
+      ],
+      "hi": [
+        "HIJ",
+        "GJL",
+        "IKM",
+        "HJL"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Each letter moves one step forward: A→B, C→D, E→F. So G→H, I→J, K→L gives HJL.",
+      "hi": "प्रत्येक अक्षर एक स्थान आगे बढ़ता है: A→B, C→D, E→F. अतः G→H, I→J, K→L = HJL."
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-005",
+    "section": "reasoning",
+    "topic": "analogy",
+    "topicName": {
+      "en": "Number Analogy",
+      "hi": "संख्या सादृश्यता"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the related number:\n25 : 36 :: 49 : ?",
+      "hi": "संबंधित संख्या चुनिए:\n25 : 36 :: 49 : ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "64",
+        "81",
+        "56",
+        "100"
+      ],
+      "hi": [
+        "64",
+        "81",
+        "56",
+        "100"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "25 = 5² and 36 = 6² (next square). 49 = 7², so the answer is 8² = 64.",
+      "hi": "25 = 5² और 36 = 6² (अगला वर्ग)। 49 = 7² है, अतः उत्तर 8² = 64."
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-006",
+    "section": "reasoning",
+    "topic": "analogy",
+    "topicName": {
+      "en": "Number Analogy",
+      "hi": "संख्या सादृश्यता"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the related word:\nCricket : Pitch :: Boxing : ?",
+      "hi": "संबंधित शब्द चुनिए:\nक्रिकेट : पिच :: मुक्केबाजी : ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Court",
+        "Ring",
+        "Rink",
+        "Arena"
+      ],
+      "hi": [
+        "कोर्ट",
+        "रिंग",
+        "रिंक",
+        "मैदान"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Cricket is played on a pitch; boxing takes place in a ring.",
+      "hi": "क्रिकेट पिच पर खेला जाता है; मुक्केबाजी रिंग में होती है।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-007",
+    "section": "reasoning",
+    "topic": "classification",
+    "topicName": {
+      "en": "Letter Classification",
+      "hi": "वर्ण वर्गीकरण"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Find the odd one out:",
+      "hi": "विषम का चयन कीजिए:"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Mercury",
+        "Venus",
+        "Moon",
+        "Mars"
+      ],
+      "hi": [
+        "बुध",
+        "शुक्र",
+        "चंद्रमा",
+        "मंगल"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Mercury, Venus and Mars are planets; the Moon is a natural satellite of the Earth.",
+      "hi": "बुध, शुक्र और मंगल ग्रह हैं; चंद्रमा पृथ्वी का प्राकृतिक उपग्रह है।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-008",
+    "section": "reasoning",
+    "topic": "classification",
+    "topicName": {
+      "en": "Letter Classification",
+      "hi": "वर्ण वर्गीकरण"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Find the odd number out: 27, 64, 125, 150",
+      "hi": "विषम संख्या चुनिए: 27, 64, 125, 150"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "27",
+        "64",
+        "125",
+        "150"
+      ],
+      "hi": [
+        "27",
+        "64",
+        "125",
+        "150"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "27 = 3³, 64 = 4³ and 125 = 5³ are perfect cubes; 150 is not.",
+      "hi": "27 = 3³, 64 = 4³ और 125 = 5³ पूर्ण घन हैं; 150 नहीं है।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-009",
+    "section": "reasoning",
+    "topic": "classification",
+    "topicName": {
+      "en": "Letter Classification",
+      "hi": "वर्ण वर्गीकरण"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Find the odd letter cluster out:",
+      "hi": "विषम अक्षर-समूह चुनिए:"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "BDF",
+        "TVY",
+        "HJL",
+        "NPR"
+      ],
+      "hi": [
+        "BDF",
+        "TVY",
+        "HJL",
+        "NPR"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "In BDF, HJL and NPR the letters increase by 2 each time. In TVY the second gap is 3 (V→Y).",
+      "hi": "BDF, HJL और NPR में अक्षर हर बार 2 बढ़ते हैं। TVY में दूसरा अंतर 3 (V→Y) है।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-010",
+    "section": "reasoning",
+    "topic": "classification",
+    "topicName": {
+      "en": "Letter Classification",
+      "hi": "वर्ण वर्गीकरण"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Find the odd one out:",
+      "hi": "विषम का चयन कीजिए:"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Violin",
+        "Flute",
+        "Sitar",
+        "Guitar"
+      ],
+      "hi": [
+        "वायलिन",
+        "बाँसुरी",
+        "सितार",
+        "गिटार"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Violin, sitar and guitar are string instruments; the flute is a wind instrument.",
+      "hi": "वायलिन, सितार और गिटार तार वाद्य हैं; बाँसुरी सुषिर (फूँक से बजने वाला) वाद्य है।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-011",
+    "section": "reasoning",
+    "topic": "series",
+    "topicName": {
+      "en": "Alpha-Numeric Series",
+      "hi": "वर्ण-संख्या श्रृंखला"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Find the next number in the series:\n2, 5, 10, 17, 26, ?",
+      "hi": "श्रृंखला की अगली संख्या ज्ञात कीजिए:\n2, 5, 10, 17, 26, ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "35",
+        "37",
+        "36",
+        "39"
+      ],
+      "hi": [
+        "35",
+        "37",
+        "36",
+        "39"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Terms are n² + 1: 1+1, 4+1, 9+1, 16+1, 25+1, so the next is 36 + 1 = 37.",
+      "hi": "पद n² + 1 हैं: 1+1, 4+1, 9+1, 16+1, 25+1; अतः अगला 36 + 1 = 37."
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-012",
+    "section": "reasoning",
+    "topic": "series",
+    "topicName": {
+      "en": "Alpha-Numeric Series",
+      "hi": "वर्ण-संख्या श्रृंखला"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Find the next number in the series:\n1, 2, 6, 24, 120, ?",
+      "hi": "श्रृंखला की अगली संख्या ज्ञात कीजिए:\n1, 2, 6, 24, 120, ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "720",
+        "600",
+        "840",
+        "360"
+      ],
+      "hi": [
+        "720",
+        "600",
+        "840",
+        "360"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Multiply by 2, 3, 4, 5, then 6: 120 × 6 = 720.",
+      "hi": "क्रमशः 2, 3, 4, 5 और फिर 6 से गुणा: 120 × 6 = 720."
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-013",
+    "section": "reasoning",
+    "topic": "series",
+    "topicName": {
+      "en": "Alpha-Numeric Series",
+      "hi": "वर्ण-संख्या श्रृंखला"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Find the next number in the series:\n5, 11, 23, 47, 95, ?",
+      "hi": "श्रृंखला की अगली संख्या ज्ञात कीजिए:\n5, 11, 23, 47, 95, ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "189",
+        "190",
+        "191",
+        "193"
+      ],
+      "hi": [
+        "189",
+        "190",
+        "191",
+        "193"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Each term = previous × 2 + 1: 95 × 2 + 1 = 191.",
+      "hi": "प्रत्येक पद = पिछला पद × 2 + 1: 95 × 2 + 1 = 191."
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-014",
+    "section": "reasoning",
+    "topic": "series",
+    "topicName": {
+      "en": "Alpha-Numeric Series",
+      "hi": "वर्ण-संख्या श्रृंखला"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Find the next number in the series:\n100, 96, 87, 71, 46, ?",
+      "hi": "श्रृंखला की अगली संख्या ज्ञात कीजिए:\n100, 96, 87, 71, 46, ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "10",
+        "12",
+        "8",
+        "14"
+      ],
+      "hi": [
+        "10",
+        "12",
+        "8",
+        "14"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "The differences are −4, −9, −16, −25 (squares), so next is 46 − 36 = 10.",
+      "hi": "अंतर −4, −9, −16, −25 (वर्ग) हैं, अतः अगला 46 − 36 = 10."
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-015",
+    "section": "reasoning",
+    "topic": "series",
+    "topicName": {
+      "en": "Alpha-Numeric Series",
+      "hi": "वर्ण-संख्या श्रृंखला"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Find the next letter in the series:\nZ, X, U, Q, L, ?",
+      "hi": "श्रृंखला का अगला अक्षर ज्ञात कीजिए:\nZ, X, U, Q, L, ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "G",
+        "E",
+        "F",
+        "H"
+      ],
+      "hi": [
+        "G",
+        "E",
+        "F",
+        "H"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Positions 26, 24, 21, 17, 12 fall by 2, 3, 4, 5; next fall is 6: 12 − 6 = 6 = F.",
+      "hi": "स्थान 26, 24, 21, 17, 12 क्रमशः 2, 3, 4, 5 घटते हैं; अगला 6 घटेगा: 12 − 6 = 6 = F."
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-016",
+    "section": "reasoning",
+    "topic": "series",
+    "topicName": {
+      "en": "Alpha-Numeric Series",
+      "hi": "वर्ण-संख्या श्रृंखला"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Find the next term:\nAZ, BY, CX, DW, ?",
+      "hi": "अगला पद ज्ञात कीजिए:\nAZ, BY, CX, DW, ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "FU",
+        "EV",
+        "EW",
+        "DV"
+      ],
+      "hi": [
+        "FU",
+        "EV",
+        "EW",
+        "DV"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The first letter moves forward (A, B, C, D, E) and the second moves backward (Z, Y, X, W, V): EV.",
+      "hi": "पहला अक्षर आगे बढ़ता है (A, B, C, D, E) और दूसरा पीछे (Z, Y, X, W, V): EV."
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-017",
+    "section": "reasoning",
+    "topic": "coding",
+    "topicName": {
+      "en": "Substitution Coding",
+      "hi": "प्रतिस्थापन कूट"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "In a code language 'TABLE' is written as 'UBCMF'. How is 'CHAIR' written in that code?",
+      "hi": "एक कूट भाषा में 'TABLE' को 'UBCMF' लिखा जाता है। उसी कूट में 'CHAIR' कैसे लिखा जाएगा?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "DIBJS",
+        "DGBJS",
+        "DIBKS",
+        "BIBJS"
+      ],
+      "hi": [
+        "DIBJS",
+        "DGBJS",
+        "DIBKS",
+        "BIBJS"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Each letter is replaced by the next letter: C→D, H→I, A→B, I→J, R→S = DIBJS.",
+      "hi": "प्रत्येक अक्षर को अगले अक्षर से बदला गया है: C→D, H→I, A→B, I→J, R→S = DIBJS."
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-018",
+    "section": "reasoning",
+    "topic": "coding",
+    "topicName": {
+      "en": "Substitution Coding",
+      "hi": "प्रतिस्थापन कूट"
+    },
+    "difficulty": "hard",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "In a code language 'MONKEY' is written as 'XDJMNL'. How is 'TIGER' written in that code?",
+      "hi": "एक कूट भाषा में 'MONKEY' को 'XDJMNL' लिखा जाता है। उसी कूट में 'TIGER' कैसे लिखा जाएगा?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "SDFHQ",
+        "QDGHS",
+        "QDFHS",
+        "UJHFS"
+      ],
+      "hi": [
+        "SDFHQ",
+        "QDGHS",
+        "QDFHS",
+        "UJHFS"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The word is reversed (YEKNOM) and each letter moved one step back (XDJMNL). TIGER reversed is REGIT; one step back gives QDFHS.",
+      "hi": "शब्द को उलटकर (YEKNOM) प्रत्येक अक्षर एक स्थान पीछे किया गया (XDJMNL)। TIGER उलटकर REGIT, एक स्थान पीछे = QDFHS."
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-019",
+    "section": "reasoning",
+    "topic": "coding",
+    "topicName": {
+      "en": "Substitution Coding",
+      "hi": "प्रतिस्थापन कूट"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "If 'RED' is coded as 27, how is 'BLUE' coded?",
+      "hi": "यदि 'RED' को 27 लिखा जाता है, तो 'BLUE' को क्या लिखा जाएगा?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "38",
+        "40",
+        "42",
+        "44"
+      ],
+      "hi": [
+        "38",
+        "40",
+        "42",
+        "44"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Code = sum of alphabet positions: R(18) + E(5) + D(4) = 27. BLUE = 2 + 12 + 21 + 5 = 40.",
+      "hi": "कूट = अक्षरों के स्थानों का योग: R(18) + E(5) + D(4) = 27. BLUE = 2 + 12 + 21 + 5 = 40."
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-020",
+    "section": "reasoning",
+    "topic": "coding",
+    "topicName": {
+      "en": "Substitution Coding",
+      "hi": "प्रतिस्थापन कूट"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "In a code language 'FATHER' is written as 'HCVJGT'. How is 'MOTHER' written in that code?",
+      "hi": "एक कूट भाषा में 'FATHER' को 'HCVJGT' लिखा जाता है। उसी कूट में 'MOTHER' कैसे लिखा जाएगा?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "NPUIFS",
+        "OQVKGT",
+        "OPVJGT",
+        "OQVJGT"
+      ],
+      "hi": [
+        "NPUIFS",
+        "OQVKGT",
+        "OPVJGT",
+        "OQVJGT"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Each letter moves two steps forward (F→H, A→C, ...). MOTHER → M→O, O→Q, T→V, H→J, E→G, R→T = OQVJGT.",
+      "hi": "प्रत्येक अक्षर दो स्थान आगे बढ़ता है (F→H, A→C, ...)। MOTHER → O, Q, V, J, G, T = OQVJGT."
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-021",
+    "section": "reasoning",
+    "topic": "blood-rel",
+    "topicName": {
+      "en": "Coded Relations",
+      "hi": "कोडेड संबंध"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "A is B's sister. C is B's mother. D is C's father. How is A related to D?",
+      "hi": "A, B की बहन है। C, B की माँ है। D, C के पिता हैं। A का D से क्या संबंध है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Grandmother",
+        "Granddaughter",
+        "Daughter",
+        "Niece"
+      ],
+      "hi": [
+        "दादी/नानी",
+        "नातिन (दोहती)",
+        "पुत्री",
+        "भतीजी"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "A and B are C's children, and D is C's father. So A is the daughter's daughter of D, i.e. D's granddaughter.",
+      "hi": "A और B, C की संतान हैं और D, C के पिता हैं। अतः A, D की पुत्री की पुत्री, अर्थात् नातिन है।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-022",
+    "section": "reasoning",
+    "topic": "blood-rel",
+    "topicName": {
+      "en": "Coded Relations",
+      "hi": "कोडेड संबंध"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Introducing a man, a woman says, 'His mother is the only daughter of my mother.' How is the woman related to the man?",
+      "hi": "एक व्यक्ति का परिचय कराते हुए एक महिला कहती है, 'इसकी माँ मेरी माँ की इकलौती पुत्री है।' महिला का उस व्यक्ति से क्या संबंध है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Sister",
+        "Mother",
+        "Aunt",
+        "Grandmother"
+      ],
+      "hi": [
+        "बहन",
+        "माँ",
+        "मौसी",
+        "दादी"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The only daughter of the woman's mother is the woman herself. So she is the man's mother.",
+      "hi": "महिला की माँ की इकलौती पुत्री स्वयं वह महिला है। अतः वह उस व्यक्ति की माँ है।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-023",
+    "section": "reasoning",
+    "topic": "blood-rel",
+    "topicName": {
+      "en": "Coded Relations",
+      "hi": "कोडेड संबंध"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Y is the wife of the only brother of X's father. How is Y related to X?",
+      "hi": "Y, X के पिता के इकलौते भाई की पत्नी है। Y का X से क्या संबंध है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Mother",
+        "Sister",
+        "Aunt",
+        "Grandmother"
+      ],
+      "hi": [
+        "माँ",
+        "बहन",
+        "चाची",
+        "दादी"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The father's brother is X's uncle (chacha); his wife is X's aunt (chachi).",
+      "hi": "पिता का भाई X का चाचा है; उनकी पत्नी X की चाची है।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-024",
+    "section": "reasoning",
+    "topic": "direction",
+    "topicName": {
+      "en": "Direction Test",
+      "hi": "दिशा परीक्षण"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Ram walks 4 km east, then turns left and walks 3 km. How far is he from his starting point?",
+      "hi": "राम 4 किमी पूर्व की ओर चलता है, फिर बाएँ मुड़कर 3 किमी चलता है। वह प्रारंभिक बिंदु से कितनी दूर है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "7 km",
+        "5 km",
+        "1 km",
+        "6 km"
+      ],
+      "hi": [
+        "7 किमी",
+        "5 किमी",
+        "1 किमी",
+        "6 किमी"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Turning left from east means going north. The two legs are at right angles, so distance = √(4² + 3²) = 5 km.",
+      "hi": "पूर्व से बाएँ मुड़ने पर दिशा उत्तर होती है। दोनों भुजाएँ समकोण पर हैं, अतः दूरी = √(4² + 3²) = 5 किमी।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-025",
+    "section": "reasoning",
+    "topic": "direction",
+    "topicName": {
+      "en": "Direction Test",
+      "hi": "दिशा परीक्षण"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "One morning after sunrise, Sita was standing with her shadow falling exactly to her right. Which direction was she facing?",
+      "hi": "एक सुबह सूर्योदय के बाद सीता खड़ी थी और उसकी परछाईं ठीक उसके दाईं ओर पड़ रही थी। उसका मुख किस दिशा में था?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "East",
+        "West",
+        "South",
+        "North"
+      ],
+      "hi": [
+        "पूर्व",
+        "पश्चिम",
+        "दक्षिण",
+        "उत्तर"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "In the morning the sun is in the east, so shadows fall to the west. If west is on her right, she is facing south.",
+      "hi": "सुबह सूर्य पूर्व में होता है, अतः परछाईं पश्चिम की ओर पड़ती है। यदि पश्चिम उसके दाईं ओर है, तो उसका मुख दक्षिण की ओर है।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-026",
+    "section": "reasoning",
+    "topic": "direction",
+    "topicName": {
+      "en": "Direction Test",
+      "hi": "दिशा परीक्षण"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "A man is facing south. He turns 135° anticlockwise. Which direction is he facing now?",
+      "hi": "एक व्यक्ति दक्षिण की ओर मुख करके खड़ा है। वह 135° वामावर्त (एंटीक्लॉकवाइज़) घूमता है। अब उसका मुख किस दिशा में है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "North-East",
+        "North-West",
+        "South-East",
+        "South-West"
+      ],
+      "hi": [
+        "उत्तर-पूर्व",
+        "उत्तर-पश्चिम",
+        "दक्षिण-पूर्व",
+        "दक्षिण-पश्चिम"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Anticlockwise from south: 90° brings him to east, and a further 45° to north-east.",
+      "hi": "दक्षिण से वामावर्त 90° घूमने पर पूर्व, और 45° और घूमने पर उत्तर-पूर्व।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-027",
+    "section": "reasoning",
+    "topic": "syllogism",
+    "topicName": {
+      "en": "Syllogisms",
+      "hi": "न्याय निगमन"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Statements:\n1. Some pens are books.\n2. All books are tables.\nConclusions:\nI. Some pens are tables.\nII. All tables are books.",
+      "hi": "कथन:\n1. कुछ पेन किताबें हैं।\n2. सभी किताबें मेज़ हैं।\nनिष्कर्ष:\nI. कुछ पेन मेज़ हैं।\nII. सभी मेज़ किताबें हैं।"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow",
+        "Neither conclusion I nor II follows"
+      ],
+      "hi": [
+        "केवल निष्कर्ष I अनुसरण करता है",
+        "केवल निष्कर्ष II अनुसरण करता है",
+        "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+        "न तो निष्कर्ष I और न ही II अनुसरण करता है"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "The pens that are books are also tables, so I follows. \"All books are tables\" does not mean all tables are books, so II does not follow.",
+      "hi": "जो पेन किताबें हैं वे मेज़ भी हैं, अतः I अनुसरण करता है। \"सभी किताबें मेज़ हैं\" से यह नहीं निकलता कि सभी मेज़ किताबें हैं, अतः II नहीं।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-028",
+    "section": "reasoning",
+    "topic": "syllogism",
+    "topicName": {
+      "en": "Syllogisms",
+      "hi": "न्याय निगमन"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Statements:\n1. All roses are flowers.\n2. Some flowers are red.\nConclusions:\nI. Some roses are red.\nII. All flowers are roses.",
+      "hi": "कथन:\n1. सभी गुलाब फूल हैं।\n2. कुछ फूल लाल हैं।\nनिष्कर्ष:\nI. कुछ गुलाब लाल हैं।\nII. सभी फूल गुलाब हैं।"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow",
+        "Neither conclusion I nor II follows"
+      ],
+      "hi": [
+        "केवल निष्कर्ष I अनुसरण करता है",
+        "केवल निष्कर्ष II अनुसरण करता है",
+        "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+        "न तो निष्कर्ष I और न ही II अनुसरण करता है"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "The red flowers need not include any roses, so I does not follow. Roses are only part of flowers, so II does not follow either.",
+      "hi": "लाल फूलों में गुलाब होना आवश्यक नहीं, अतः I नहीं। गुलाब फूलों का केवल एक भाग हैं, अतः II भी नहीं।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-029",
+    "section": "reasoning",
+    "topic": "syllogism",
+    "topicName": {
+      "en": "Syllogisms",
+      "hi": "न्याय निगमन"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Statements:\n1. All teachers are educated.\n2. All educated people are respected.\nConclusions:\nI. All teachers are respected.\nII. Some respected people are teachers.",
+      "hi": "कथन:\n1. सभी शिक्षक शिक्षित हैं।\n2. सभी शिक्षित लोग सम्मानित हैं।\nनिष्कर्ष:\nI. सभी शिक्षक सम्मानित हैं।\nII. कुछ सम्मानित लोग शिक्षक हैं।"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow",
+        "Neither conclusion I nor II follows"
+      ],
+      "hi": [
+        "केवल निष्कर्ष I अनुसरण करता है",
+        "केवल निष्कर्ष II अनुसरण करता है",
+        "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+        "न तो निष्कर्ष I और न ही II अनुसरण करता है"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Teachers ⊂ educated ⊂ respected, so all teachers are respected (I). Since teachers are among the respected, some respected people are teachers (II).",
+      "hi": "शिक्षक ⊂ शिक्षित ⊂ सम्मानित, अतः सभी शिक्षक सम्मानित हैं (I)। शिक्षक सम्मानित लोगों में शामिल हैं, अतः कुछ सम्मानित लोग शिक्षक हैं (II)।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-030",
+    "section": "reasoning",
+    "topic": "math-op",
+    "topicName": {
+      "en": "Mathematical Operations",
+      "hi": "गणितीय संक्रियाएं"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "If '×' means '+', '+' means '÷', '−' means '×' and '÷' means '−', find the value of:\n8 × 12 + 4 − 3 ÷ 5",
+      "hi": "यदि '×' का अर्थ '+', '+' का अर्थ '÷', '−' का अर्थ '×' और '÷' का अर्थ '−' हो, तो मान ज्ञात कीजिए:\n8 × 12 + 4 − 3 ÷ 5"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "12",
+        "10",
+        "14",
+        "16"
+      ],
+      "hi": [
+        "12",
+        "10",
+        "14",
+        "16"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Replacing the signs: 8 + 12 ÷ 4 × 3 − 5 = 8 + 9 − 5 = 12 (BODMAS).",
+      "hi": "चिह्न बदलने पर: 8 + 12 ÷ 4 × 3 − 5 = 8 + 9 − 5 = 12 (BODMAS)।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-031",
+    "section": "reasoning",
+    "topic": "math-op",
+    "topicName": {
+      "en": "Mathematical Operations",
+      "hi": "गणितीय संक्रियाएं"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "If P means '×', Q means '+', R means '÷' and S means '−', find the value of:\n18 R 3 P 4 Q 6 S 2",
+      "hi": "यदि P का अर्थ '×', Q का अर्थ '+', R का अर्थ '÷' और S का अर्थ '−' हो, तो मान ज्ञात कीजिए:\n18 R 3 P 4 Q 6 S 2"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "26",
+        "28",
+        "30",
+        "32"
+      ],
+      "hi": [
+        "26",
+        "28",
+        "30",
+        "32"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "18 ÷ 3 × 4 + 6 − 2 = 6 × 4 + 6 − 2 = 24 + 6 − 2 = 28.",
+      "hi": "18 ÷ 3 × 4 + 6 − 2 = 6 × 4 + 6 − 2 = 24 + 6 − 2 = 28."
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-032",
+    "section": "reasoning",
+    "topic": "order-rank",
+    "topicName": {
+      "en": "Order and Ranking",
+      "hi": "क्रम एवं श्रेणी"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "In a class, Meena is 12th from the top and 23rd from the bottom. How many students are in the class?",
+      "hi": "एक कक्षा में मीना ऊपर से 12वें और नीचे से 23वें स्थान पर है। कक्षा में कितने विद्यार्थी हैं?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "35",
+        "34",
+        "33",
+        "36"
+      ],
+      "hi": [
+        "35",
+        "34",
+        "33",
+        "36"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Total = 12 + 23 − 1 = 34 (Meena is counted twice).",
+      "hi": "कुल = 12 + 23 − 1 = 34 (मीना दो बार गिनी गई है)।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-033",
+    "section": "reasoning",
+    "topic": "order-rank",
+    "topicName": {
+      "en": "Order and Ranking",
+      "hi": "क्रम एवं श्रेणी"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "A is taller than B. B is taller than C. D is taller than A. Who is the shortest?",
+      "hi": "A, B से लंबा है। B, C से लंबा है। D, A से लंबा है। सबसे छोटा कौन है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "hi": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "D > A > B > C, so C is the shortest.",
+      "hi": "D > A > B > C, अतः C सबसे छोटा है।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-034",
+    "section": "reasoning",
+    "topic": "order-rank",
+    "topicName": {
+      "en": "Order and Ranking",
+      "hi": "क्रम एवं श्रेणी"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "In a row of 30 boys, R is 9th from the left and S is 16th from the right. How many boys are there between R and S?",
+      "hi": "30 लड़कों की एक पंक्ति में R बाएँ से 9वें और S दाएँ से 16वें स्थान पर है। R और S के बीच कितने लड़के हैं?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "hi": [
+        "4",
+        "5",
+        "6",
+        "7"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "S's position from the left = 30 − 16 + 1 = 15. Boys between positions 9 and 15 = 15 − 9 − 1 = 5.",
+      "hi": "S का बाएँ से स्थान = 30 − 16 + 1 = 15. स्थान 9 और 15 के बीच = 15 − 9 − 1 = 5 लड़के।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-035",
+    "section": "reasoning",
+    "topic": "clock",
+    "topicName": {
+      "en": "Clock & Calendar",
+      "hi": "घड़ी एवं कैलेंडर"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "What is the angle between the hour hand and the minute hand of a clock at 4:20?",
+      "hi": "घड़ी में 4:20 बजे घंटे और मिनट की सुई के बीच कितना कोण होगा?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "10°",
+        "20°",
+        "0°",
+        "5°"
+      ],
+      "hi": [
+        "10°",
+        "20°",
+        "0°",
+        "5°"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Angle = |30H − 5.5M| = |30 × 4 − 5.5 × 20| = |120 − 110| = 10°.",
+      "hi": "कोण = |30H − 5.5M| = |30 × 4 − 5.5 × 20| = |120 − 110| = 10°."
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-036",
+    "section": "reasoning",
+    "topic": "clock",
+    "topicName": {
+      "en": "Clock & Calendar",
+      "hi": "घड़ी एवं कैलेंडर"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "How many times do the hour hand and the minute hand of a clock coincide in 12 hours?",
+      "hi": "12 घंटों में घड़ी की घंटे और मिनट की सुई कितनी बार एक-दूसरे पर आती हैं?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "12",
+        "11",
+        "22",
+        "24"
+      ],
+      "hi": [
+        "12",
+        "11",
+        "22",
+        "24"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The hands coincide 11 times in 12 hours (only once between 11 and 1 o’clock, at 12:00). So they coincide 22 times in a day.",
+      "hi": "सुइयाँ 12 घंटों में 11 बार मिलती हैं (11 और 1 बजे के बीच केवल एक बार, 12:00 पर)। एक दिन में 22 बार।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-037",
+    "section": "reasoning",
+    "topic": "clock",
+    "topicName": {
+      "en": "Clock & Calendar",
+      "hi": "घड़ी एवं कैलेंडर"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "15 August 2025 was a Friday. Which day of the week was 15 August 2026?",
+      "hi": "15 अगस्त 2025 को शुक्रवार था। 15 अगस्त 2026 को कौन सा दिन था?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Saturday",
+        "Sunday",
+        "Friday",
+        "Monday"
+      ],
+      "hi": [
+        "शनिवार",
+        "रविवार",
+        "शुक्रवार",
+        "सोमवार"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "The period contains February 2026, which has 28 days (2026 is not a leap year), so there are 365 days = 52 weeks + 1 day. Friday + 1 = Saturday.",
+      "hi": "इस अवधि में फरवरी 2026 आती है जिसमें 28 दिन हैं (2026 लीप वर्ष नहीं), अतः 365 दिन = 52 सप्ताह + 1 दिन। शुक्रवार + 1 = शनिवार।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-038",
+    "section": "reasoning",
+    "topic": "missing-num",
+    "topicName": {
+      "en": "Missing Number",
+      "hi": "लुप्त संख्या"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Find the missing number:\n(2, 3) → 13\n(4, 5) → 41\n(6, 7) → ?",
+      "hi": "लुप्त संख्या ज्ञात कीजिए:\n(2, 3) → 13\n(4, 5) → 41\n(6, 7) → ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "84",
+        "91",
+        "85",
+        "72"
+      ],
+      "hi": [
+        "84",
+        "91",
+        "85",
+        "72"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The rule is a² + b²: 4 + 9 = 13, 16 + 25 = 41, so 36 + 49 = 85.",
+      "hi": "नियम a² + b² है: 4 + 9 = 13, 16 + 25 = 41, अतः 36 + 49 = 85."
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-039",
+    "section": "reasoning",
+    "topic": "missing-num",
+    "topicName": {
+      "en": "Missing Number",
+      "hi": "लुप्त संख्या"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "If 3 → 10 and 5 → 26, then 7 → ?",
+      "hi": "यदि 3 → 10 और 5 → 26, तो 7 → ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "48",
+        "49",
+        "50",
+        "51"
+      ],
+      "hi": [
+        "48",
+        "49",
+        "50",
+        "51"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The rule is n² + 1: 9 + 1 = 10, 25 + 1 = 26, so 49 + 1 = 50.",
+      "hi": "नियम n² + 1 है: 9 + 1 = 10, 25 + 1 = 26, अतः 49 + 1 = 50."
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-040",
+    "section": "reasoning",
+    "topic": "word-form",
+    "topicName": {
+      "en": "Dictionary Order",
+      "hi": "शब्दकोश क्रम"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Arrange the words in dictionary order:\n1. Abandon\n2. Abacus\n3. Abate\n4. Abbey",
+      "hi": "शब्दों को शब्दकोश के क्रम में व्यवस्थित कीजिए:\n1. Abandon\n2. Abacus\n3. Abate\n4. Abbey"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "2, 1, 3, 4",
+        "1, 2, 3, 4",
+        "2, 3, 1, 4",
+        "1, 3, 2, 4"
+      ],
+      "hi": [
+        "2, 1, 3, 4",
+        "1, 2, 3, 4",
+        "2, 3, 1, 4",
+        "1, 3, 2, 4"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Compare the third letters of the \"Aba-\" words: Abac- (c), Aban- (n), Abat- (t); Abbey comes after all \"Aba-\" words. Order: Abacus, Abandon, Abate, Abbey = 2, 1, 3, 4.",
+      "hi": "\"Aba-\" वाले शब्दों का चौथा अक्षर देखें: Abac- (c), Aban- (n), Abat- (t); Abbey सबसे बाद में। क्रम: Abacus, Abandon, Abate, Abbey = 2, 1, 3, 4."
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-041",
+    "section": "reasoning",
+    "topic": "word-form",
+    "topicName": {
+      "en": "Dictionary Order",
+      "hi": "शब्दकोश क्रम"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Which word cannot be formed using the letters of the word 'EXAMINATION'?",
+      "hi": "'EXAMINATION' शब्द के अक्षरों से कौन सा शब्द नहीं बनाया जा सकता?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "NATION",
+        "MOTION",
+        "TAXI",
+        "ANIMATE"
+      ],
+      "hi": [
+        "NATION",
+        "MOTION",
+        "TAXI",
+        "ANIMATE"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "EXAMINATION has only one 'O', but MOTION needs two. NATION, TAXI and ANIMATE can all be formed.",
+      "hi": "EXAMINATION में केवल एक 'O' है, जबकि MOTION में दो 'O' चाहिए। NATION, TAXI और ANIMATE बन सकते हैं।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-042",
+    "section": "reasoning",
+    "topic": "inequality",
+    "topicName": {
+      "en": "Inequality",
+      "hi": "असमानता"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "If A > B ≥ C = D < E, which of the following is definitely true?",
+      "hi": "यदि A > B ≥ C = D < E, तो निम्नलिखित में से कौन सा निश्चित रूप से सत्य है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "A > D",
+        "C > E",
+        "B < D",
+        "E > A"
+      ],
+      "hi": [
+        "A > D",
+        "C > E",
+        "B < D",
+        "E > A"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "A > B ≥ C = D gives A > D. C and E: C = D < E, so C < E (option 2 is false). B ≥ D, so B < D is false. E and A cannot be compared.",
+      "hi": "A > B ≥ C = D से A > D. C = D < E, अतः C < E (दूसरा विकल्प असत्य)। B ≥ D, अतः B < D असत्य। E और A की तुलना संभव नहीं।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-043",
+    "section": "reasoning",
+    "topic": "inequality",
+    "topicName": {
+      "en": "Inequality",
+      "hi": "असमानता"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "If P ≤ Q < R = S > T, which of the following is definitely true?",
+      "hi": "यदि P ≤ Q < R = S > T, तो निम्नलिखित में से कौन सा निश्चित रूप से सत्य है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "P > R",
+        "T < Q",
+        "Q < S",
+        "S ≤ P"
+      ],
+      "hi": [
+        "P > R",
+        "T < Q",
+        "Q < S",
+        "S ≤ P"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Q < R = S gives Q < S. P ≤ Q < R means P < R, so P > R and S ≤ P are false. T and Q cannot be compared.",
+      "hi": "Q < R = S से Q < S. P ≤ Q < R से P < R, अतः P > R और S ≤ P असत्य। T और Q की तुलना संभव नहीं।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-044",
+    "section": "reasoning",
+    "topic": "seating",
+    "topicName": {
+      "en": "Seating Arrangement",
+      "hi": "बैठक व्यवस्था"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Five friends A, B, C, D and E sit in a row facing north. C is in the middle. A sits immediately to the left of C. E sits at the right end. B is not next to C. Who sits at the left end?",
+      "hi": "पाँच मित्र A, B, C, D और E उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। C बीच में है। A, C के ठीक बाईं ओर है। E दाएँ छोर पर है। B, C के बगल में नहीं है। बाएँ छोर पर कौन है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ],
+      "hi": [
+        "A",
+        "B",
+        "D",
+        "E"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Positions 1–5 from the left: C = 3, A = 2, E = 5. B and D take 1 and 4; B is not next to C, so B = 1 and D = 4. B is at the left end.",
+      "hi": "बाएँ से स्थान 1–5: C = 3, A = 2, E = 5. B और D के लिए 1 और 4; B, C के बगल में नहीं, अतः B = 1, D = 4. बाएँ छोर पर B है।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-045",
+    "section": "reasoning",
+    "topic": "seating",
+    "topicName": {
+      "en": "Seating Arrangement",
+      "hi": "बैठक व्यवस्था"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "A, B, C and D sit around a square table facing the centre. A sits opposite C. B sits to the immediate left of A. Who sits to the immediate right of A?",
+      "hi": "A, B, C और D एक वर्गाकार मेज़ के चारों ओर केंद्र की ओर मुख करके बैठे हैं। A, C के सामने बैठा है। B, A के ठीक बाईं ओर है। A के ठीक दाईं ओर कौन है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "B",
+        "C",
+        "D",
+        "Cannot be determined"
+      ],
+      "hi": [
+        "B",
+        "C",
+        "D",
+        "निर्धारित नहीं किया जा सकता"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "A's two neighbours are B and D (C is opposite). B is on A's left, so D is on A's right.",
+      "hi": "A के दो पड़ोसी B और D हैं (C सामने है)। B बाईं ओर है, अतः D दाईं ओर है।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-046",
+    "section": "reasoning",
+    "topic": "statement-concl",
+    "topicName": {
+      "en": "Statements & Conclusions",
+      "hi": "कथन एवं निष्कर्ष"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Statement: The government has announced free bus travel for senior citizens in the city.\nConclusions:\nI. Senior citizens will find it easier to travel in the city.\nII. Buses will no longer carry other passengers.",
+      "hi": "कथन: सरकार ने शहर में वरिष्ठ नागरिकों के लिए मुफ़्त बस यात्रा की घोषणा की है।\nनिष्कर्ष:\nI. वरिष्ठ नागरिकों के लिए शहर में यात्रा करना आसान होगा।\nII. बसें अब अन्य यात्रियों को नहीं ले जाएँगी।"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Only conclusion I follows",
+        "Only conclusion II follows",
+        "Both conclusions I and II follow",
+        "Neither conclusion I nor II follows"
+      ],
+      "hi": [
+        "केवल निष्कर्ष I अनुसरण करता है",
+        "केवल निष्कर्ष II अनुसरण करता है",
+        "निष्कर्ष I और II दोनों अनुसरण करते हैं",
+        "न तो निष्कर्ष I और न ही II अनुसरण करता है"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Free travel makes travel easier for senior citizens, so I follows. Nothing in the statement says other passengers are excluded, so II does not follow.",
+      "hi": "मुफ़्त यात्रा से वरिष्ठ नागरिकों की यात्रा आसान होगी, अतः I अनुसरण करता है। कथन में अन्य यात्रियों को रोकने की बात नहीं है, अतः II नहीं।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-047",
+    "section": "reasoning",
+    "topic": "statement-concl",
+    "topicName": {
+      "en": "Statements & Conclusions",
+      "hi": "कथन एवं निष्कर्ष"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Statement: 'Use BrightSmile toothpaste for whiter teeth.' — an advertisement\nAssumptions:\nI. People want whiter teeth.\nII. People pay attention to advertisements.",
+      "hi": "कथन: 'सफ़ेद दाँतों के लिए ब्राइटस्माइल टूथपेस्ट का उपयोग करें।' — एक विज्ञापन\nपूर्वधारणाएँ:\nI. लोग सफ़ेद दाँत चाहते हैं।\nII. लोग विज्ञापनों पर ध्यान देते हैं।"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Only assumption I is implicit",
+        "Only assumption II is implicit",
+        "Both I and II are implicit",
+        "Neither I nor II is implicit"
+      ],
+      "hi": [
+        "केवल पूर्वधारणा I निहित है",
+        "केवल पूर्वधारणा II निहित है",
+        "I और II दोनों निहित हैं",
+        "न तो I और न ही II निहित है"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The advertiser promises whiter teeth because people want them (I), and advertises because people notice advertisements (II). Both are implicit.",
+      "hi": "विज्ञापनदाता सफ़ेद दाँतों का वादा इसलिए करता है क्योंकि लोग उन्हें चाहते हैं (I), और विज्ञापन इसलिए देता है क्योंकि लोग उन पर ध्यान देते हैं (II)। दोनों निहित हैं।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-048",
+    "section": "reasoning",
+    "topic": "alphabet",
+    "topicName": {
+      "en": "Alphabet Test",
+      "hi": "वर्णमाला परीक्षण"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "In the English alphabet, which letter is 7th to the right of the 10th letter from the left?",
+      "hi": "अंग्रेज़ी वर्णमाला में बाएँ से 10वें अक्षर के दाईं ओर 7वाँ अक्षर कौन सा है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "P",
+        "Q",
+        "R",
+        "O"
+      ],
+      "hi": [
+        "P",
+        "Q",
+        "R",
+        "O"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The 10th letter from the left is J. 7th to its right is position 10 + 7 = 17, which is Q.",
+      "hi": "बाएँ से 10वाँ अक्षर J है। उसके दाईं ओर 7वाँ = स्थान 10 + 7 = 17, अर्थात् Q."
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-049",
+    "section": "reasoning",
+    "topic": "alphabet",
+    "topicName": {
+      "en": "Alphabet Test",
+      "hi": "वर्णमाला परीक्षण"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "If the letters of the word 'PLANET' are arranged in alphabetical order, which letter will be 4th from the left?",
+      "hi": "यदि 'PLANET' शब्द के अक्षरों को वर्णमाला क्रम में व्यवस्थित किया जाए, तो बाएँ से चौथा अक्षर कौन सा होगा?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "L",
+        "N",
+        "P",
+        "E"
+      ],
+      "hi": [
+        "L",
+        "N",
+        "P",
+        "E"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "In alphabetical order: A, E, L, N, P, T. The 4th from the left is N.",
+      "hi": "वर्णमाला क्रम में: A, E, L, N, P, T. बाएँ से चौथा N है।"
+    }
+  },
+  {
+    "id": "cgl-bank-reasoning-050",
+    "section": "reasoning",
+    "topic": "math-op",
+    "topicName": {
+      "en": "Mathematical Operations",
+      "hi": "गणितीय संक्रियाएं"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "How many numbers from 1 to 50 are divisible by both 3 and 4?",
+      "hi": "1 से 50 तक कितनी संख्याएँ 3 और 4 दोनों से विभाज्य हैं?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "hi": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Divisible by both 3 and 4 means divisible by 12: 12, 24, 36, 48 — four numbers.",
+      "hi": "3 और 4 दोनों से विभाज्य अर्थात् 12 से विभाज्य: 12, 24, 36, 48 — चार संख्याएँ।"
+    }
+  }
+]

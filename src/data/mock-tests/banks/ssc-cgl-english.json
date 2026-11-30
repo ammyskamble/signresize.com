@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "cgl-bank-english-001",
+    "section": "english",
+    "topic": "synonyms",
+    "topicName": {
+      "en": "Synonyms",
+      "hi": "समानार्थी शब्द"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the most appropriate synonym of the given word:\nABUNDANT",
+      "hi": "दिए गए शब्द का सबसे उपयुक्त समानार्थी शब्द चुनिए:\nABUNDANT"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Scarce",
+        "Plentiful",
+        "Rare",
+        "Empty"
+      ],
+      "hi": [
+        "Scarce",
+        "Plentiful",
+        "Rare",
+        "Empty"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "'Abundant' means existing in large quantities, i.e. plentiful.",
+      "hi": "'Abundant' का अर्थ है प्रचुर मात्रा में, अर्थात् Plentiful."
+    }
+  },
+  {
+    "id": "cgl-bank-english-002",
+    "section": "english",
+    "topic": "synonyms",
+    "topicName": {
+      "en": "Synonyms",
+      "hi": "समानार्थी शब्द"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the most appropriate synonym of the given word:\nBENEVOLENT",
+      "hi": "दिए गए शब्द का सबसे उपयुक्त समानार्थी शब्द चुनिए:\nBENEVOLENT"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Cruel",
+        "Greedy",
+        "Kind",
+        "Lazy"
+      ],
+      "hi": [
+        "Cruel",
+        "Greedy",
+        "Kind",
+        "Lazy"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "'Benevolent' means well-meaning and kind.",
+      "hi": "'Benevolent' का अर्थ है दयालु, परोपकारी — Kind."
+    }
+  },
+  {
+    "id": "cgl-bank-english-003",
+    "section": "english",
+    "topic": "synonyms",
+    "topicName": {
+      "en": "Synonyms",
+      "hi": "समानार्थी शब्द"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the most appropriate synonym of the given word:\nDILIGENT",
+      "hi": "दिए गए शब्द का सबसे उपयुक्त समानार्थी शब्द चुनिए:\nDILIGENT"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Hardworking",
+        "Careless",
+        "Idle",
+        "Clever"
+      ],
+      "hi": [
+        "Hardworking",
+        "Careless",
+        "Idle",
+        "Clever"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "'Diligent' means showing care and effort in one's work — hardworking.",
+      "hi": "'Diligent' का अर्थ है परिश्रमी — Hardworking."
+    }
+  },
+  {
+    "id": "cgl-bank-english-004",
+    "section": "english",
+    "topic": "synonyms",
+    "topicName": {
+      "en": "Synonyms",
+      "hi": "समानार्थी शब्द"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the most appropriate synonym of the given word:\nLUCID",
+      "hi": "दिए गए शब्द का सबसे उपयुक्त समानार्थी शब्द चुनिए:\nLUCID"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Confusing",
+        "Dark",
+        "Lengthy",
+        "Clear"
+      ],
+      "hi": [
+        "Confusing",
+        "Dark",
+        "Lengthy",
+        "Clear"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "'Lucid' means expressed clearly and easy to understand.",
+      "hi": "'Lucid' का अर्थ है स्पष्ट, आसानी से समझ में आने वाला — Clear."
+    }
+  },
+  {
+    "id": "cgl-bank-english-005",
+    "section": "english",
+    "topic": "antonyms",
+    "topicName": {
+      "en": "Antonyms",
+      "hi": "विलोम शब्द"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the most appropriate antonym of the given word:\nFRUGAL",
+      "hi": "दिए गए शब्द का सबसे उपयुक्त विलोम शब्द चुनिए:\nFRUGAL"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Thrifty",
+        "Extravagant",
+        "Careful",
+        "Simple"
+      ],
+      "hi": [
+        "Thrifty",
+        "Extravagant",
+        "Careful",
+        "Simple"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "'Frugal' means economical; its opposite is 'extravagant' (spending wastefully). 'Thrifty' is a synonym.",
+      "hi": "'Frugal' का अर्थ मितव्ययी है; विलोम 'Extravagant' (फ़िज़ूलख़र्च) है। 'Thrifty' समानार्थी है।"
+    }
+  },
+  {
+    "id": "cgl-bank-english-006",
+    "section": "english",
+    "topic": "antonyms",
+    "topicName": {
+      "en": "Antonyms",
+      "hi": "विलोम शब्द"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the most appropriate antonym of the given word:\nTRANSPARENT",
+      "hi": "दिए गए शब्द का सबसे उपयुक्त विलोम शब्द चुनिए:\nTRANSPARENT"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Clear",
+        "Glassy",
+        "Opaque",
+        "Bright"
+      ],
+      "hi": [
+        "Clear",
+        "Glassy",
+        "Opaque",
+        "Bright"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "'Transparent' means letting light through; 'opaque' means not letting light through.",
+      "hi": "'Transparent' का अर्थ पारदर्शी है; 'Opaque' का अर्थ अपारदर्शी है।"
+    }
+  },
+  {
+    "id": "cgl-bank-english-007",
+    "section": "english",
+    "topic": "antonyms",
+    "topicName": {
+      "en": "Antonyms",
+      "hi": "विलोम शब्द"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the most appropriate antonym of the given word:\nHOSTILE",
+      "hi": "दिए गए शब्द का सबसे उपयुक्त विलोम शब्द चुनिए:\nHOSTILE"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Friendly",
+        "Angry",
+        "Aggressive",
+        "Unkind"
+      ],
+      "hi": [
+        "Friendly",
+        "Angry",
+        "Aggressive",
+        "Unkind"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "'Hostile' means unfriendly or aggressive; its opposite is 'friendly'.",
+      "hi": "'Hostile' का अर्थ शत्रुतापूर्ण है; विलोम 'Friendly' (मैत्रीपूर्ण) है।"
+    }
+  },
+  {
+    "id": "cgl-bank-english-008",
+    "section": "english",
+    "topic": "antonyms",
+    "topicName": {
+      "en": "Antonyms",
+      "hi": "विलोम शब्द"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the most appropriate antonym of the given word:\nEXPAND",
+      "hi": "दिए गए शब्द का सबसे उपयुक्त विलोम शब्द चुनिए:\nEXPAND"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Enlarge",
+        "Extend",
+        "Increase",
+        "Contract"
+      ],
+      "hi": [
+        "Enlarge",
+        "Extend",
+        "Increase",
+        "Contract"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "'Expand' means to become larger; 'contract' means to become smaller.",
+      "hi": "'Expand' का अर्थ फैलना/बढ़ना है; 'Contract' का अर्थ सिकुड़ना है।"
+    }
+  },
+  {
+    "id": "cgl-bank-english-009",
+    "section": "english",
+    "topic": "idioms",
+    "topicName": {
+      "en": "Idioms",
+      "hi": "मुहावरे"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the most appropriate meaning of the idiom:\n'Once in a blue moon'",
+      "hi": "मुहावरे का सबसे उपयुक्त अर्थ चुनिए:\n'Once in a blue moon'"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Very often",
+        "Very rarely",
+        "At night",
+        "In the future"
+      ],
+      "hi": [
+        "Very often",
+        "Very rarely",
+        "At night",
+        "In the future"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "'Once in a blue moon' means very rarely.",
+      "hi": "'Once in a blue moon' का अर्थ है बहुत कम, कभी-कभार।"
+    }
+  },
+  {
+    "id": "cgl-bank-english-010",
+    "section": "english",
+    "topic": "idioms",
+    "topicName": {
+      "en": "Idioms",
+      "hi": "मुहावरे"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the most appropriate meaning of the idiom:\n'To let the cat out of the bag'",
+      "hi": "मुहावरे का सबसे उपयुक्त अर्थ चुनिए:\n'To let the cat out of the bag'"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "To reveal a secret",
+        "To set an animal free",
+        "To make a mistake",
+        "To create confusion"
+      ],
+      "hi": [
+        "To reveal a secret",
+        "To set an animal free",
+        "To make a mistake",
+        "To create confusion"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "'To let the cat out of the bag' means to reveal a secret, usually by accident.",
+      "hi": "इसका अर्थ है कोई रहस्य (प्रायः अनजाने में) उजागर कर देना।"
+    }
+  },
+  {
+    "id": "cgl-bank-english-011",
+    "section": "english",
+    "topic": "idioms",
+    "topicName": {
+      "en": "Idioms",
+      "hi": "मुहावरे"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the most appropriate meaning of the idiom:\n'To hit the nail on the head'",
+      "hi": "मुहावरे का सबसे उपयुक्त अर्थ चुनिए:\n'To hit the nail on the head'"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "To hurt oneself",
+        "To work very hard",
+        "To describe something exactly right",
+        "To lose one’s temper"
+      ],
+      "hi": [
+        "To hurt oneself",
+        "To work very hard",
+        "To describe something exactly right",
+        "To lose one’s temper"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "'To hit the nail on the head' means to say or describe something exactly right.",
+      "hi": "इसका अर्थ है बिल्कुल सही बात कहना।"
+    }
+  },
+  {
+    "id": "cgl-bank-english-012",
+    "section": "english",
+    "topic": "idioms",
+    "topicName": {
+      "en": "Idioms",
+      "hi": "मुहावरे"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the most appropriate meaning of the idiom:\n'To turn a blind eye'",
+      "hi": "मुहावरे का सबसे उपयुक्त अर्थ चुनिए:\n'To turn a blind eye'"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "To lose eyesight",
+        "To look carefully",
+        "To be jealous",
+        "To deliberately ignore something"
+      ],
+      "hi": [
+        "To lose eyesight",
+        "To look carefully",
+        "To be jealous",
+        "To deliberately ignore something"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "'To turn a blind eye' means to pretend not to notice something wrong.",
+      "hi": "इसका अर्थ है जानबूझकर अनदेखा करना।"
+    }
+  },
+  {
+    "id": "cgl-bank-english-013",
+    "section": "english",
+    "topic": "idioms",
+    "topicName": {
+      "en": "Idioms",
+      "hi": "मुहावरे"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the most appropriate meaning of the idiom:\n'To break the ice'",
+      "hi": "मुहावरे का सबसे उपयुक्त अर्थ चुनिए:\n'To break the ice'"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "To start a conversation in an awkward situation",
+        "To break something valuable",
+        "To end a friendship",
+        "To win a competition"
+      ],
+      "hi": [
+        "To start a conversation in an awkward situation",
+        "To break something valuable",
+        "To end a friendship",
+        "To win a competition"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "'To break the ice' means to say or do something that makes people feel relaxed, especially at a first meeting.",
+      "hi": "इसका अर्थ है झिझक दूर करने के लिए बातचीत शुरू करना।"
+    }
+  },
+  {
+    "id": "cgl-bank-english-014",
+    "section": "english",
+    "topic": "one-word",
+    "topicName": {
+      "en": "One Word Substitution",
+      "hi": "अनेक शब्दों के लिए एक शब्द"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the word that best replaces the phrase:\n'A person who can speak many languages'",
+      "hi": "दिए गए वाक्यांश के लिए एक शब्द चुनिए:\n'A person who can speak many languages'"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Linguist",
+        "Polyglot",
+        "Bilingual",
+        "Translator"
+      ],
+      "hi": [
+        "Linguist",
+        "Polyglot",
+        "Bilingual",
+        "Translator"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "A 'polyglot' knows and uses several languages. A 'linguist' studies language; 'bilingual' means speaking two.",
+      "hi": "'Polyglot' अनेक भाषाएँ बोलने वाला व्यक्ति है। 'Linguist' भाषा का अध्येता है; 'Bilingual' दो भाषाएँ बोलने वाला।"
+    }
+  },
+  {
+    "id": "cgl-bank-english-015",
+    "section": "english",
+    "topic": "one-word",
+    "topicName": {
+      "en": "One Word Substitution",
+      "hi": "अनेक शब्दों के लिए एक शब्द"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the word that best replaces the phrase:\n'A speech made without any preparation'",
+      "hi": "दिए गए वाक्यांश के लिए एक शब्द चुनिए:\n'A speech made without any preparation'"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Extempore",
+        "Eloquent",
+        "Monologue",
+        "Rehearsed"
+      ],
+      "hi": [
+        "Extempore",
+        "Eloquent",
+        "Monologue",
+        "Rehearsed"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "'Extempore' means spoken or done without preparation.",
+      "hi": "'Extempore' का अर्थ है बिना तैयारी के बोला गया।"
+    }
+  },
+  {
+    "id": "cgl-bank-english-016",
+    "section": "english",
+    "topic": "one-word",
+    "topicName": {
+      "en": "One Word Substitution",
+      "hi": "अनेक शब्दों के लिए एक शब्द"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the word that best replaces the phrase:\n'An abnormal fear of heights'",
+      "hi": "दिए गए वाक्यांश के लिए एक शब्द चुनिए:\n'An abnormal fear of heights'"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Hydrophobia",
+        "Claustrophobia",
+        "Acrophobia",
+        "Xenophobia"
+      ],
+      "hi": [
+        "Hydrophobia",
+        "Claustrophobia",
+        "Acrophobia",
+        "Xenophobia"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Acrophobia is the fear of heights. Hydrophobia is fear of water, claustrophobia of closed spaces and xenophobia of foreigners.",
+      "hi": "Acrophobia ऊँचाई का डर है। Hydrophobia पानी का, Claustrophobia बंद जगह का और Xenophobia विदेशियों का डर है।"
+    }
+  },
+  {
+    "id": "cgl-bank-english-017",
+    "section": "english",
+    "topic": "one-word",
+    "topicName": {
+      "en": "One Word Substitution",
+      "hi": "अनेक शब्दों के लिए एक शब्द"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the word that best replaces the phrase:\n'A person who walks in their sleep'",
+      "hi": "दिए गए वाक्यांश के लिए एक शब्द चुनिए:\n'A person who walks in their sleep'"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Insomniac",
+        "Pedestrian",
+        "Somnolent",
+        "Somnambulist"
+      ],
+      "hi": [
+        "Insomniac",
+        "Pedestrian",
+        "Somnolent",
+        "Somnambulist"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "A 'somnambulist' is a sleepwalker. An 'insomniac' cannot sleep.",
+      "hi": "'Somnambulist' नींद में चलने वाला व्यक्ति है। 'Insomniac' वह है जिसे नींद नहीं आती।"
+    }
+  },
+  {
+    "id": "cgl-bank-english-018",
+    "section": "english",
+    "topic": "one-word",
+    "topicName": {
+      "en": "One Word Substitution",
+      "hi": "अनेक शब्दों के लिए एक शब्द"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the word that best replaces the phrase:\n'A place where birds are kept'",
+      "hi": "दिए गए वाक्यांश के लिए एक शब्द चुनिए:\n'A place where birds are kept'"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Aviary",
+        "Apiary",
+        "Aquarium",
+        "Kennel"
+      ],
+      "hi": [
+        "Aviary",
+        "Apiary",
+        "Aquarium",
+        "Kennel"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "An 'aviary' houses birds. An 'apiary' is for bees, an 'aquarium' for fish and a 'kennel' for dogs.",
+      "hi": "'Aviary' पक्षियों के लिए, 'Apiary' मधुमक्खियों के लिए, 'Aquarium' मछलियों के लिए और 'Kennel' कुत्तों के लिए स्थान है।"
+    }
+  },
+  {
+    "id": "cgl-bank-english-019",
+    "section": "english",
+    "topic": "fill-blanks",
+    "topicName": {
+      "en": "Prepositions",
+      "hi": "कारक/पूर्वसर्ग"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the most appropriate option to fill in the blank:\nShe is very good ______ mathematics.",
+      "hi": "रिक्त स्थान के लिए सबसे उपयुक्त विकल्प चुनिए:\nShe is very good ______ mathematics."
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "in",
+        "at",
+        "on",
+        "for"
+      ],
+      "hi": [
+        "in",
+        "at",
+        "on",
+        "for"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "We say 'good at' a subject or skill.",
+      "hi": "किसी विषय/कौशल के लिए 'good at' प्रयुक्त होता है।"
+    }
+  },
+  {
+    "id": "cgl-bank-english-020",
+    "section": "english",
+    "topic": "fill-blanks",
+    "topicName": {
+      "en": "Prepositions",
+      "hi": "कारक/पूर्वसर्ग"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the most appropriate option to fill in the blank:\nThe train had left before we ______ the station.",
+      "hi": "रिक्त स्थान के लिए सबसे उपयुक्त विकल्प चुनिए:\nThe train had left before we ______ the station."
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "reach",
+        "had reached",
+        "reached",
+        "have reached"
+      ],
+      "hi": [
+        "reach",
+        "had reached",
+        "reached",
+        "have reached"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "For two past actions, the earlier one takes the past perfect ('had left') and the later one the simple past ('reached').",
+      "hi": "दो भूतकालिक क्रियाओं में पहली के लिए past perfect ('had left') और बाद वाली के लिए simple past ('reached') आता है।"
+    }
+  },
+  {
+    "id": "cgl-bank-english-021",
+    "section": "english",
+    "topic": "fill-blanks",
+    "topicName": {
+      "en": "Prepositions",
+      "hi": "कारक/पूर्वसर्ग"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the most appropriate option to fill in the blank:\nHe insisted ______ paying the bill himself.",
+      "hi": "रिक्त स्थान के लिए सबसे उपयुक्त विकल्प चुनिए:\nHe insisted ______ paying the bill himself."
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "on",
+        "for",
+        "at",
+        "to"
+      ],
+      "hi": [
+        "on",
+        "for",
+        "at",
+        "to"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "'Insist' takes the preposition 'on': insist on doing something.",
+      "hi": "'Insist' के साथ 'on' आता है: insist on doing something."
+    }
+  },
+  {
+    "id": "cgl-bank-english-022",
+    "section": "english",
+    "topic": "fill-blanks",
+    "topicName": {
+      "en": "Prepositions",
+      "hi": "कारक/पूर्वसर्ग"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the most appropriate option to fill in the blank:\nIf I ______ you, I would accept the offer.",
+      "hi": "रिक्त स्थान के लिए सबसे उपयुक्त विकल्प चुनिए:\nIf I ______ you, I would accept the offer."
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "am",
+        "was being",
+        "had",
+        "were"
+      ],
+      "hi": [
+        "am",
+        "was being",
+        "had",
+        "were"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "In hypothetical (unreal) conditions, 'were' is used with all subjects: 'If I were you…'.",
+      "hi": "काल्पनिक शर्त में सभी कर्ताओं के साथ 'were' आता है: 'If I were you…'."
+    }
+  },
+  {
+    "id": "cgl-bank-english-023",
+    "section": "english",
+    "topic": "fill-blanks",
+    "topicName": {
+      "en": "Prepositions",
+      "hi": "कारक/पूर्वसर्ग"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the most appropriate option to fill in the blank:\nThe heavy rain prevented us ______ going out.",
+      "hi": "रिक्त स्थान के लिए सबसे उपयुक्त विकल्प चुनिए:\nThe heavy rain prevented us ______ going out."
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "to",
+        "from",
+        "of",
+        "with"
+      ],
+      "hi": [
+        "to",
+        "from",
+        "of",
+        "with"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "'Prevent' is followed by 'from': prevent someone from doing something.",
+      "hi": "'Prevent' के साथ 'from' आता है: prevent someone from doing something."
+    }
+  },
+  {
+    "id": "cgl-bank-english-024",
+    "section": "english",
+    "topic": "voice",
+    "topicName": {
+      "en": "Active and Passive Voice",
+      "hi": "वाच्य परिवर्तन"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the correct passive form of the sentence:\n'They are building a new bridge.'",
+      "hi": "वाक्य का सही कर्मवाच्य (Passive) रूप चुनिए:\n'They are building a new bridge.'"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "A new bridge is built by them.",
+        "A new bridge is being built by them.",
+        "A new bridge was being built by them.",
+        "A new bridge has been built by them."
+      ],
+      "hi": [
+        "A new bridge is built by them.",
+        "A new bridge is being built by them.",
+        "A new bridge was being built by them.",
+        "A new bridge has been built by them."
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Present continuous active (are building) becomes 'is/are being + past participle' in the passive: 'is being built'.",
+      "hi": "Present continuous (are building) का passive 'is/are being + V3' होता है: 'is being built'."
+    }
+  },
+  {
+    "id": "cgl-bank-english-025",
+    "section": "english",
+    "topic": "voice",
+    "topicName": {
+      "en": "Active and Passive Voice",
+      "hi": "वाच्य परिवर्तन"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the correct passive form of the sentence:\n'Who wrote this letter?'",
+      "hi": "वाक्य का सही कर्मवाच्य (Passive) रूप चुनिए:\n'Who wrote this letter?'"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "By whom was this letter written?",
+        "Who was this letter written?",
+        "By whom this letter was written?",
+        "By whom is this letter written?"
+      ],
+      "hi": [
+        "By whom was this letter written?",
+        "Who was this letter written?",
+        "By whom this letter was written?",
+        "By whom is this letter written?"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "'Who' becomes 'By whom' and the simple past takes 'was + past participle', keeping question order: 'By whom was this letter written?'",
+      "hi": "'Who' का 'By whom' बनता है और simple past में 'was + V3' आता है, प्रश्नवाचक क्रम के साथ: 'By whom was this letter written?'"
+    }
+  },
+  {
+    "id": "cgl-bank-english-026",
+    "section": "english",
+    "topic": "voice",
+    "topicName": {
+      "en": "Active and Passive Voice",
+      "hi": "वाच्य परिवर्तन"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the correct passive form of the sentence:\n'Close the door.'",
+      "hi": "वाक्य का सही कर्मवाच्य (Passive) रूप चुनिए:\n'Close the door.'"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "The door is closed.",
+        "The door should close.",
+        "Let the door be closed.",
+        "The door was closed."
+      ],
+      "hi": [
+        "The door is closed.",
+        "The door should close.",
+        "Let the door be closed.",
+        "The door was closed."
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Imperative sentences take 'Let + object + be + past participle' in the passive: 'Let the door be closed.'",
+      "hi": "आज्ञार्थक वाक्य का passive 'Let + object + be + V3' से बनता है: 'Let the door be closed.'"
+    }
+  },
+  {
+    "id": "cgl-bank-english-027",
+    "section": "english",
+    "topic": "narration",
+    "topicName": {
+      "en": "Direct and Indirect Speech",
+      "hi": "प्रत्यक्ष एवं अप्रत्यक्ष कथन"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the correct indirect form:\nShe said, \"I am tired.\"",
+      "hi": "सही अप्रत्यक्ष कथन चुनिए:\nShe said, \"I am tired.\""
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "She said that I am tired.",
+        "She said that she is tired.",
+        "She told that she was tired.",
+        "She said that she was tired."
+      ],
+      "hi": [
+        "She said that I am tired.",
+        "She said that she is tired.",
+        "She told that she was tired.",
+        "She said that she was tired."
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "The reporting verb is in the past, so 'am' becomes 'was' and 'I' becomes 'she'. 'Told' needs an object, so 'She told that…' is wrong.",
+      "hi": "Reporting verb भूतकाल में है, अतः 'am' → 'was' और 'I' → 'she'. 'Told' के बाद object चाहिए, इसलिए 'She told that…' गलत है।"
+    }
+  },
+  {
+    "id": "cgl-bank-english-028",
+    "section": "english",
+    "topic": "narration",
+    "topicName": {
+      "en": "Direct and Indirect Speech",
+      "hi": "प्रत्यक्ष एवं अप्रत्यक्ष कथन"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the correct indirect form:\nHe said to me, \"Please help me.\"",
+      "hi": "सही अप्रत्यक्ष कथन चुनिए:\nHe said to me, \"Please help me.\""
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "He requested me to help him.",
+        "He said me to please help him.",
+        "He requested me to help me.",
+        "He told me that please help him."
+      ],
+      "hi": [
+        "He requested me to help him.",
+        "He said me to please help him.",
+        "He requested me to help me.",
+        "He told me that please help him."
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "A polite request with 'please' is reported with 'requested + to-infinitive', and 'me' (the speaker) becomes 'him'.",
+      "hi": "'Please' वाले अनुरोध को 'requested + to + V1' से बदलते हैं और वक्ता का 'me' → 'him' हो जाता है।"
+    }
+  },
+  {
+    "id": "cgl-bank-english-029",
+    "section": "english",
+    "topic": "narration",
+    "topicName": {
+      "en": "Direct and Indirect Speech",
+      "hi": "प्रत्यक्ष एवं अप्रत्यक्ष कथन"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the correct indirect form:\nThe teacher said, \"The Earth revolves around the Sun.\"",
+      "hi": "सही अप्रत्यक्ष कथन चुनिए:\nThe teacher said, \"The Earth revolves around the Sun.\""
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "The teacher said that the Earth revolved around the Sun.",
+        "The teacher said that the Earth revolves around the Sun.",
+        "The teacher said that the Earth had revolved around the Sun.",
+        "The teacher told that the Earth revolves around the Sun."
+      ],
+      "hi": [
+        "The teacher said that the Earth revolved around the Sun.",
+        "The teacher said that the Earth revolves around the Sun.",
+        "The teacher said that the Earth had revolved around the Sun.",
+        "The teacher told that the Earth revolves around the Sun."
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "A universal truth keeps its present tense in indirect speech even when the reporting verb is in the past.",
+      "hi": "सार्वभौमिक सत्य का काल अप्रत्यक्ष कथन में नहीं बदलता, भले ही reporting verb भूतकाल में हो।"
+    }
+  },
+  {
+    "id": "cgl-bank-english-030",
+    "section": "english",
+    "topic": "spelling",
+    "topicName": {
+      "en": "Spelling",
+      "hi": "वर्तनी"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the correctly spelt word:",
+      "hi": "सही वर्तनी वाला शब्द चुनिए:"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Neccessary",
+        "Necesary",
+        "Necessary",
+        "Neccesary"
+      ],
+      "hi": [
+        "Neccessary",
+        "Necesary",
+        "Necessary",
+        "Neccesary"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Correct spelling: 'necessary' — one 'c', double 's'.",
+      "hi": "सही वर्तनी: 'necessary' — एक 'c', दो 's'."
+    }
+  },
+  {
+    "id": "cgl-bank-english-031",
+    "section": "english",
+    "topic": "spelling",
+    "topicName": {
+      "en": "Spelling",
+      "hi": "वर्तनी"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the correctly spelt word:",
+      "hi": "सही वर्तनी वाला शब्द चुनिए:"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Embarass",
+        "Embarrass",
+        "Embbarass",
+        "Embarras"
+      ],
+      "hi": [
+        "Embarass",
+        "Embarrass",
+        "Embbarass",
+        "Embarras"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Correct spelling: 'embarrass' — double 'r' and double 's'.",
+      "hi": "सही वर्तनी: 'embarrass' — दो 'r' और दो 's'."
+    }
+  },
+  {
+    "id": "cgl-bank-english-032",
+    "section": "english",
+    "topic": "spelling",
+    "topicName": {
+      "en": "Spelling",
+      "hi": "वर्तनी"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the correctly spelt word:",
+      "hi": "सही वर्तनी वाला शब्द चुनिए:"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Occurence",
+        "Ocurrence",
+        "Occurrance",
+        "Occurrence"
+      ],
+      "hi": [
+        "Occurence",
+        "Ocurrence",
+        "Occurrance",
+        "Occurrence"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Correct spelling: 'occurrence' — double 'c', double 'r', ending in '-ence'.",
+      "hi": "सही वर्तनी: 'occurrence' — दो 'c', दो 'r' और अंत में '-ence'."
+    }
+  },
+  {
+    "id": "cgl-bank-english-033",
+    "section": "english",
+    "topic": "improvement",
+    "topicName": {
+      "en": "Sentence Improvement",
+      "hi": "वाक्य सुधार"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the best improvement for the underlined part:\n'He did not knew the answer.' (underlined: knew)",
+      "hi": "रेखांकित भाग का सबसे उपयुक्त सुधार चुनिए:\n'He did not knew the answer.' (रेखांकित: knew)"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "know",
+        "known",
+        "knows",
+        "No improvement"
+      ],
+      "hi": [
+        "know",
+        "known",
+        "knows",
+        "No improvement"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "After the auxiliary 'did', the base form of the verb is used: 'did not know'.",
+      "hi": "सहायक क्रिया 'did' के बाद क्रिया का मूल रूप आता है: 'did not know'."
+    }
+  },
+  {
+    "id": "cgl-bank-english-034",
+    "section": "english",
+    "topic": "improvement",
+    "topicName": {
+      "en": "Sentence Improvement",
+      "hi": "वाक्य सुधार"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the best improvement for the underlined part:\n'I am living here since 2015.' (underlined: am living)",
+      "hi": "रेखांकित भाग का सबसे उपयुक्त सुधार चुनिए:\n'I am living here since 2015.' (रेखांकित: am living)"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "was living",
+        "have been living",
+        "had lived",
+        "No improvement"
+      ],
+      "hi": [
+        "was living",
+        "have been living",
+        "had lived",
+        "No improvement"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "An action that began in the past and continues now, with 'since', takes the present perfect continuous: 'have been living'.",
+      "hi": "जो क्रिया भूतकाल में शुरू होकर अब भी जारी है, 'since' के साथ present perfect continuous लेती है: 'have been living'."
+    }
+  },
+  {
+    "id": "cgl-bank-english-035",
+    "section": "english",
+    "topic": "improvement",
+    "topicName": {
+      "en": "Sentence Improvement",
+      "hi": "वाक्य सुधार"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Select the best improvement for the underlined part:\n'She is more taller than her sister.' (underlined: more taller)",
+      "hi": "रेखांकित भाग का सबसे उपयुक्त सुधार चुनिए:\n'She is more taller than her sister.' (रेखांकित: more taller)"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "most tall",
+        "much tall",
+        "taller",
+        "No improvement"
+      ],
+      "hi": [
+        "most tall",
+        "much tall",
+        "taller",
+        "No improvement"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "'Taller' is already comparative; adding 'more' creates a double comparative.",
+      "hi": "'Taller' पहले से तुलनात्मक है; 'more' जोड़ने से दोहरी तुलना हो जाती है।"
+    }
+  },
+  {
+    "id": "cgl-bank-english-036",
+    "section": "english",
+    "topic": "spot-error",
+    "topicName": {
+      "en": "Spotting Errors",
+      "hi": "त्रुटि पहचान"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Identify the segment that contains a grammatical error:\n'Each of the boys (A) / have completed (B) / the assignment on time (C) / No error (D)'",
+      "hi": "व्याकरणिक त्रुटि वाला भाग पहचानिए:\n'Each of the boys (A) / have completed (B) / the assignment on time (C) / No error (D)'"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "(A) Each of the boys",
+        "(B) have completed",
+        "(C) the assignment on time",
+        "(D) No error"
+      ],
+      "hi": [
+        "(A) Each of the boys",
+        "(B) have completed",
+        "(C) the assignment on time",
+        "(D) No error"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "'Each' is singular, so the verb must be singular: 'has completed'.",
+      "hi": "'Each' एकवचन है, अतः क्रिया भी एकवचन होगी: 'has completed'."
+    }
+  },
+  {
+    "id": "cgl-bank-english-037",
+    "section": "english",
+    "topic": "spot-error",
+    "topicName": {
+      "en": "Spotting Errors",
+      "hi": "त्रुटि पहचान"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Identify the segment that contains a grammatical error:\n'The news (A) / are not (B) / reliable at all (C) / No error (D)'",
+      "hi": "व्याकरणिक त्रुटि वाला भाग पहचानिए:\n'The news (A) / are not (B) / reliable at all (C) / No error (D)'"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "(A) The news",
+        "(B) are not",
+        "(C) reliable at all",
+        "(D) No error"
+      ],
+      "hi": [
+        "(A) The news",
+        "(B) are not",
+        "(C) reliable at all",
+        "(D) No error"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "'News' looks plural but is uncountable and singular, so it takes 'is': 'The news is not reliable'.",
+      "hi": "'News' बहुवचन जैसा दिखता है पर एकवचन है, अतः 'is' आएगा: 'The news is not reliable'."
+    }
+  },
+  {
+    "id": "cgl-bank-english-038",
+    "section": "english",
+    "topic": "spot-error",
+    "topicName": {
+      "en": "Spotting Errors",
+      "hi": "त्रुटि पहचान"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Identify the segment that contains a grammatical error:\n'She has been working (A) / in this office (B) / for 2018 (C) / No error (D)'",
+      "hi": "व्याकरणिक त्रुटि वाला भाग पहचानिए:\n'She has been working (A) / in this office (B) / for 2018 (C) / No error (D)'"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "(A) She has been working",
+        "(B) in this office",
+        "(C) for 2018",
+        "(D) No error"
+      ],
+      "hi": [
+        "(A) She has been working",
+        "(B) in this office",
+        "(C) for 2018",
+        "(D) No error"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "A point of time (2018) takes 'since'; 'for' is used with a period (e.g. for five years).",
+      "hi": "समय-बिंदु (2018) के साथ 'since' आता है; 'for' अवधि के साथ (जैसे for five years)।"
+    }
+  },
+  {
+    "id": "cgl-bank-english-039",
+    "section": "english",
+    "topic": "sentence-rearrange",
+    "topicName": {
+      "en": "Sentence Rearrangement",
+      "hi": "वाक्य पुनर्व्यवस्था"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Rearrange the parts to form a meaningful sentence:\nThe meeting\nP. was postponed\nQ. because the chairman\nR. had fallen ill\nS. at the last minute",
+      "hi": "सार्थक वाक्य बनाने के लिए भागों को व्यवस्थित कीजिए:\nThe meeting\nP. was postponed\nQ. because the chairman\nR. had fallen ill\nS. at the last minute"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "PSQR",
+        "PQRS",
+        "QRPS",
+        "SPQR"
+      ],
+      "hi": [
+        "PSQR",
+        "PQRS",
+        "QRPS",
+        "SPQR"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "'The meeting was postponed at the last minute because the chairman had fallen ill.' = PSQR.",
+      "hi": "'The meeting was postponed at the last minute because the chairman had fallen ill.' = PSQR."
+    }
+  },
+  {
+    "id": "cgl-bank-english-040",
+    "section": "english",
+    "topic": "sentence-rearrange",
+    "topicName": {
+      "en": "Sentence Rearrangement",
+      "hi": "वाक्य पुनर्व्यवस्था"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Rearrange the parts to form a meaningful sentence:\nEvery morning\nP. for a walk\nQ. my grandfather\nR. in the park\nS. goes",
+      "hi": "सार्थक वाक्य बनाने के लिए भागों को व्यवस्थित कीजिए:\nEvery morning\nP. for a walk\nQ. my grandfather\nR. in the park\nS. goes"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "QPSR",
+        "QSPR",
+        "SQPR",
+        "QSRP"
+      ],
+      "hi": [
+        "QPSR",
+        "QSPR",
+        "SQPR",
+        "QSRP"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "'Every morning my grandfather goes for a walk in the park.' = QSPR.",
+      "hi": "'Every morning my grandfather goes for a walk in the park.' = QSPR."
+    }
+  },
+  {
+    "id": "cgl-bank-english-041",
+    "section": "english",
+    "topic": "cloze-test",
+    "topicName": {
+      "en": "Cloze Test",
+      "hi": "क्लोज टेस्ट"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Read the passage and select the most appropriate option for blank (1):\n\nTrees are essential for life on Earth. They (1) ______ oxygen and absorb carbon dioxide. Forests also (2) ______ shelter to countless species of animals and birds. Sadly, large areas of forest are being (3) ______ every year for farming and construction. If this continues, we will face serious environmental (4) ______. It is therefore our duty to plant more trees and (5) ______ the ones that already exist.",
+      "hi": "गद्यांश पढ़कर रिक्त स्थान (1) के लिए सबसे उपयुक्त विकल्प चुनिए:\n\nTrees are essential for life on Earth. They (1) ______ oxygen and absorb carbon dioxide. Forests also (2) ______ shelter to countless species of animals and birds. Sadly, large areas of forest are being (3) ______ every year for farming and construction. If this continues, we will face serious environmental (4) ______. It is therefore our duty to plant more trees and (5) ______ the ones that already exist."
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "release",
+        "consume",
+        "destroy",
+        "store"
+      ],
+      "hi": [
+        "release",
+        "consume",
+        "destroy",
+        "store"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Trees release oxygen (through photosynthesis) while absorbing carbon dioxide.",
+      "hi": "पेड़ कार्बन डाइऑक्साइड अवशोषित करते हैं और ऑक्सीजन छोड़ते (release) हैं।"
+    },
+    "group": "cgl-bank-cloze-a"
+  },
+  {
+    "id": "cgl-bank-english-042",
+    "section": "english",
+    "topic": "cloze-test",
+    "topicName": {
+      "en": "Cloze Test",
+      "hi": "क्लोज टेस्ट"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Read the passage and select the most appropriate option for blank (2):\n\nTrees are essential for life on Earth. They (1) ______ oxygen and absorb carbon dioxide. Forests also (2) ______ shelter to countless species of animals and birds. Sadly, large areas of forest are being (3) ______ every year for farming and construction. If this continues, we will face serious environmental (4) ______. It is therefore our duty to plant more trees and (5) ______ the ones that already exist.",
+      "hi": "गद्यांश पढ़कर रिक्त स्थान (2) के लिए सबसे उपयुक्त विकल्प चुनिए:\n\nTrees are essential for life on Earth. They (1) ______ oxygen and absorb carbon dioxide. Forests also (2) ______ shelter to countless species of animals and birds. Sadly, large areas of forest are being (3) ______ every year for farming and construction. If this continues, we will face serious environmental (4) ______. It is therefore our duty to plant more trees and (5) ______ the ones that already exist."
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "take",
+        "provide",
+        "deny",
+        "borrow"
+      ],
+      "hi": [
+        "take",
+        "provide",
+        "deny",
+        "borrow"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Forests 'provide shelter' to animals and birds.",
+      "hi": "वन पशु-पक्षियों को आश्रय 'provide' करते हैं।"
+    },
+    "group": "cgl-bank-cloze-a"
+  },
+  {
+    "id": "cgl-bank-english-043",
+    "section": "english",
+    "topic": "cloze-test",
+    "topicName": {
+      "en": "Cloze Test",
+      "hi": "क्लोज टेस्ट"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Read the passage and select the most appropriate option for blank (3):\n\nTrees are essential for life on Earth. They (1) ______ oxygen and absorb carbon dioxide. Forests also (2) ______ shelter to countless species of animals and birds. Sadly, large areas of forest are being (3) ______ every year for farming and construction. If this continues, we will face serious environmental (4) ______. It is therefore our duty to plant more trees and (5) ______ the ones that already exist.",
+      "hi": "गद्यांश पढ़कर रिक्त स्थान (3) के लिए सबसे उपयुक्त विकल्प चुनिए:\n\nTrees are essential for life on Earth. They (1) ______ oxygen and absorb carbon dioxide. Forests also (2) ______ shelter to countless species of animals and birds. Sadly, large areas of forest are being (3) ______ every year for farming and construction. If this continues, we will face serious environmental (4) ______. It is therefore our duty to plant more trees and (5) ______ the ones that already exist."
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "grown",
+        "planted",
+        "cleared",
+        "protected"
+      ],
+      "hi": [
+        "grown",
+        "planted",
+        "cleared",
+        "protected"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "'Sadly' and 'for farming and construction' show forests are being cleared (cut down).",
+      "hi": "'Sadly' और 'for farming and construction' से स्पष्ट है कि वन साफ़ (cleared) किए जा रहे हैं।"
+    },
+    "group": "cgl-bank-cloze-a"
+  },
+  {
+    "id": "cgl-bank-english-044",
+    "section": "english",
+    "topic": "cloze-test",
+    "topicName": {
+      "en": "Cloze Test",
+      "hi": "क्लोज टेस्ट"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Read the passage and select the most appropriate option for blank (4):\n\nTrees are essential for life on Earth. They (1) ______ oxygen and absorb carbon dioxide. Forests also (2) ______ shelter to countless species of animals and birds. Sadly, large areas of forest are being (3) ______ every year for farming and construction. If this continues, we will face serious environmental (4) ______. It is therefore our duty to plant more trees and (5) ______ the ones that already exist.",
+      "hi": "गद्यांश पढ़कर रिक्त स्थान (4) के लिए सबसे उपयुक्त विकल्प चुनिए:\n\nTrees are essential for life on Earth. They (1) ______ oxygen and absorb carbon dioxide. Forests also (2) ______ shelter to countless species of animals and birds. Sadly, large areas of forest are being (3) ______ every year for farming and construction. If this continues, we will face serious environmental (4) ______. It is therefore our duty to plant more trees and (5) ______ the ones that already exist."
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "benefits",
+        "solutions",
+        "rewards",
+        "problems"
+      ],
+      "hi": [
+        "benefits",
+        "solutions",
+        "rewards",
+        "problems"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Continued deforestation leads to environmental problems, not benefits.",
+      "hi": "लगातार वनों की कटाई से पर्यावरणीय समस्याएँ (problems) होंगी।"
+    },
+    "group": "cgl-bank-cloze-a"
+  },
+  {
+    "id": "cgl-bank-english-045",
+    "section": "english",
+    "topic": "cloze-test",
+    "topicName": {
+      "en": "Cloze Test",
+      "hi": "क्लोज टेस्ट"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Read the passage and select the most appropriate option for blank (5):\n\nTrees are essential for life on Earth. They (1) ______ oxygen and absorb carbon dioxide. Forests also (2) ______ shelter to countless species of animals and birds. Sadly, large areas of forest are being (3) ______ every year for farming and construction. If this continues, we will face serious environmental (4) ______. It is therefore our duty to plant more trees and (5) ______ the ones that already exist.",
+      "hi": "गद्यांश पढ़कर रिक्त स्थान (5) के लिए सबसे उपयुक्त विकल्प चुनिए:\n\nTrees are essential for life on Earth. They (1) ______ oxygen and absorb carbon dioxide. Forests also (2) ______ shelter to countless species of animals and birds. Sadly, large areas of forest are being (3) ______ every year for farming and construction. If this continues, we will face serious environmental (4) ______. It is therefore our duty to plant more trees and (5) ______ the ones that already exist."
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "protect",
+        "cut",
+        "ignore",
+        "sell"
+      ],
+      "hi": [
+        "protect",
+        "cut",
+        "ignore",
+        "sell"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Our duty is to plant more trees and protect the existing ones.",
+      "hi": "हमारा कर्तव्य है अधिक पेड़ लगाना और मौजूदा पेड़ों की रक्षा (protect) करना।"
+    },
+    "group": "cgl-bank-cloze-a"
+  },
+  {
+    "id": "cgl-bank-english-046",
+    "section": "english",
+    "topic": "cloze-test",
+    "topicName": {
+      "en": "Cloze Test",
+      "hi": "क्लोज टेस्ट"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Read the passage and select the most appropriate option for blank (1):\n\nReading is one of the best habits a person can (1) ______. It improves our vocabulary and (2) ______ our knowledge of the world. A good book can (3) ______ us to places we have never visited. Unfortunately, many young people today spend more time (4) ______ screens than on books. Parents and teachers should (5) ______ children to read regularly.",
+      "hi": "गद्यांश पढ़कर रिक्त स्थान (1) के लिए सबसे उपयुक्त विकल्प चुनिए:\n\nReading is one of the best habits a person can (1) ______. It improves our vocabulary and (2) ______ our knowledge of the world. A good book can (3) ______ us to places we have never visited. Unfortunately, many young people today spend more time (4) ______ screens than on books. Parents and teachers should (5) ______ children to read regularly."
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "destroy",
+        "develop",
+        "forget",
+        "lose"
+      ],
+      "hi": [
+        "destroy",
+        "develop",
+        "forget",
+        "lose"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "One 'develops' a habit.",
+      "hi": "आदत 'develop' की जाती है।"
+    },
+    "group": "cgl-bank-cloze-b"
+  },
+  {
+    "id": "cgl-bank-english-047",
+    "section": "english",
+    "topic": "cloze-test",
+    "topicName": {
+      "en": "Cloze Test",
+      "hi": "क्लोज टेस्ट"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Read the passage and select the most appropriate option for blank (2):\n\nReading is one of the best habits a person can (1) ______. It improves our vocabulary and (2) ______ our knowledge of the world. A good book can (3) ______ us to places we have never visited. Unfortunately, many young people today spend more time (4) ______ screens than on books. Parents and teachers should (5) ______ children to read regularly.",
+      "hi": "गद्यांश पढ़कर रिक्त स्थान (2) के लिए सबसे उपयुक्त विकल्प चुनिए:\n\nReading is one of the best habits a person can (1) ______. It improves our vocabulary and (2) ______ our knowledge of the world. A good book can (3) ______ us to places we have never visited. Unfortunately, many young people today spend more time (4) ______ screens than on books. Parents and teachers should (5) ______ children to read regularly."
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "narrows",
+        "reduces",
+        "broadens",
+        "limits"
+      ],
+      "hi": [
+        "narrows",
+        "reduces",
+        "broadens",
+        "limits"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Reading broadens (widens) our knowledge; the other options are negative.",
+      "hi": "पढ़ना हमारे ज्ञान को व्यापक (broadens) बनाता है; अन्य विकल्प नकारात्मक हैं।"
+    },
+    "group": "cgl-bank-cloze-b"
+  },
+  {
+    "id": "cgl-bank-english-048",
+    "section": "english",
+    "topic": "cloze-test",
+    "topicName": {
+      "en": "Cloze Test",
+      "hi": "क्लोज टेस्ट"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Read the passage and select the most appropriate option for blank (3):\n\nReading is one of the best habits a person can (1) ______. It improves our vocabulary and (2) ______ our knowledge of the world. A good book can (3) ______ us to places we have never visited. Unfortunately, many young people today spend more time (4) ______ screens than on books. Parents and teachers should (5) ______ children to read regularly.",
+      "hi": "गद्यांश पढ़कर रिक्त स्थान (3) के लिए सबसे उपयुक्त विकल्प चुनिए:\n\nReading is one of the best habits a person can (1) ______. It improves our vocabulary and (2) ______ our knowledge of the world. A good book can (3) ______ us to places we have never visited. Unfortunately, many young people today spend more time (4) ______ screens than on books. Parents and teachers should (5) ______ children to read regularly."
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "prevent",
+        "forbid",
+        "restrict",
+        "transport"
+      ],
+      "hi": [
+        "prevent",
+        "forbid",
+        "restrict",
+        "transport"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "A good book can transport us (take us in imagination) to places we have never visited.",
+      "hi": "अच्छी किताब हमें कल्पना में अनदेखी जगहों तक ले जा (transport) सकती है।"
+    },
+    "group": "cgl-bank-cloze-b"
+  },
+  {
+    "id": "cgl-bank-english-049",
+    "section": "english",
+    "topic": "cloze-test",
+    "topicName": {
+      "en": "Cloze Test",
+      "hi": "क्लोज टेस्ट"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Read the passage and select the most appropriate option for blank (4):\n\nReading is one of the best habits a person can (1) ______. It improves our vocabulary and (2) ______ our knowledge of the world. A good book can (3) ______ us to places we have never visited. Unfortunately, many young people today spend more time (4) ______ screens than on books. Parents and teachers should (5) ______ children to read regularly.",
+      "hi": "गद्यांश पढ़कर रिक्त स्थान (4) के लिए सबसे उपयुक्त विकल्प चुनिए:\n\nReading is one of the best habits a person can (1) ______. It improves our vocabulary and (2) ______ our knowledge of the world. A good book can (3) ______ us to places we have never visited. Unfortunately, many young people today spend more time (4) ______ screens than on books. Parents and teachers should (5) ______ children to read regularly."
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "on",
+        "in",
+        "at",
+        "by"
+      ],
+      "hi": [
+        "on",
+        "in",
+        "at",
+        "by"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "We 'spend time on' something; the sentence also says 'than on books'.",
+      "hi": "'Spend time on' प्रयुक्त होता है; वाक्य में आगे 'than on books' भी है।"
+    },
+    "group": "cgl-bank-cloze-b"
+  },
+  {
+    "id": "cgl-bank-english-050",
+    "section": "english",
+    "topic": "cloze-test",
+    "topicName": {
+      "en": "Cloze Test",
+      "hi": "क्लोज टेस्ट"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Read the passage and select the most appropriate option for blank (5):\n\nReading is one of the best habits a person can (1) ______. It improves our vocabulary and (2) ______ our knowledge of the world. A good book can (3) ______ us to places we have never visited. Unfortunately, many young people today spend more time (4) ______ screens than on books. Parents and teachers should (5) ______ children to read regularly.",
+      "hi": "गद्यांश पढ़कर रिक्त स्थान (5) के लिए सबसे उपयुक्त विकल्प चुनिए:\n\nReading is one of the best habits a person can (1) ______. It improves our vocabulary and (2) ______ our knowledge of the world. A good book can (3) ______ us to places we have never visited. Unfortunately, many young people today spend more time (4) ______ screens than on books. Parents and teachers should (5) ______ children to read regularly."
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "discourage",
+        "encourage",
+        "forbid",
+        "stop"
+      ],
+      "hi": [
+        "discourage",
+        "encourage",
+        "forbid",
+        "stop"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Parents and teachers should encourage children to read regularly.",
+      "hi": "माता-पिता और शिक्षकों को बच्चों को नियमित पढ़ने के लिए प्रोत्साहित (encourage) करना चाहिए।"
+    },
+    "group": "cgl-bank-cloze-b"
+  }
+]

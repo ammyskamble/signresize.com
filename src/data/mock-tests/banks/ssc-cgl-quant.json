@@ -1,0 +1,1752 @@
+[
+  {
+    "id": "cgl-bank-quant-001",
+    "section": "quant",
+    "topic": "num-sys",
+    "topicName": {
+      "en": "Number System",
+      "hi": "संख्या पद्धति"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "What is the unit digit of 7^95?",
+      "hi": "7^95 का इकाई अंक क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "1",
+        "3",
+        "7",
+        "9"
+      ],
+      "hi": [
+        "1",
+        "3",
+        "7",
+        "9"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Unit digits of powers of 7 repeat in a cycle of 4: 7, 9, 3, 1. 95 = 4 × 23 + 3, so the unit digit is the 3rd in the cycle: 3.",
+      "hi": "7 की घातों के इकाई अंक 4 के चक्र में दोहराते हैं: 7, 9, 3, 1. 95 = 4 × 23 + 3, अतः इकाई अंक चक्र का तीसरा अंक 3 है।"
+    }
+  },
+  {
+    "id": "cgl-bank-quant-002",
+    "section": "quant",
+    "topic": "num-sys",
+    "topicName": {
+      "en": "Number System",
+      "hi": "संख्या पद्धति"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "What is the largest 4-digit number exactly divisible by 88?",
+      "hi": "88 से पूर्णतः विभाज्य सबसे बड़ी 4-अंकीय संख्या कौन सी है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "9944",
+        "9988",
+        "9900",
+        "9856"
+      ],
+      "hi": [
+        "9944",
+        "9988",
+        "9900",
+        "9856"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "9999 ÷ 88 leaves a remainder of 55 (88 × 113 = 9944). So the answer is 9999 − 55 = 9944.",
+      "hi": "9999 ÷ 88 का शेषफल 55 है (88 × 113 = 9944)। अतः उत्तर 9999 − 55 = 9944."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-003",
+    "section": "quant",
+    "topic": "age",
+    "topicName": {
+      "en": "Problems on Ages",
+      "hi": "आयु संबंधी प्रश्न"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "The ratio of the present ages of A and B is 4 : 5. After 5 years the ratio will be 5 : 6. What is A’s present age?",
+      "hi": "A और B की वर्तमान आयु का अनुपात 4 : 5 है। 5 वर्ष बाद यह अनुपात 5 : 6 होगा। A की वर्तमान आयु क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "16 years",
+        "20 years",
+        "24 years",
+        "25 years"
+      ],
+      "hi": [
+        "16 वर्ष",
+        "20 वर्ष",
+        "24 वर्ष",
+        "25 वर्ष"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "(4x + 5)/(5x + 5) = 5/6 → 24x + 30 = 25x + 25 → x = 5. A = 4 × 5 = 20 years.",
+      "hi": "(4x + 5)/(5x + 5) = 5/6 → 24x + 30 = 25x + 25 → x = 5. A = 4 × 5 = 20 वर्ष।"
+    }
+  },
+  {
+    "id": "cgl-bank-quant-004",
+    "section": "quant",
+    "topic": "num-sys",
+    "topicName": {
+      "en": "Number System",
+      "hi": "संख्या पद्धति"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "How many factors (divisors) does 72 have?",
+      "hi": "72 के कितने गुणनखंड (भाजक) हैं?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "8",
+        "10",
+        "12",
+        "9"
+      ],
+      "hi": [
+        "8",
+        "10",
+        "12",
+        "9"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "72 = 2³ × 3². Number of factors = (3 + 1)(2 + 1) = 12.",
+      "hi": "72 = 2³ × 3². गुणनखंडों की संख्या = (3 + 1)(2 + 1) = 12."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-005",
+    "section": "quant",
+    "topic": "percentage",
+    "topicName": {
+      "en": "Percentage",
+      "hi": "प्रतिशत"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "If 40% of a number is 120, what is 30% of that number?",
+      "hi": "यदि किसी संख्या का 40%, 120 है, तो उसका 30% क्या होगा?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "80",
+        "90",
+        "100",
+        "75"
+      ],
+      "hi": [
+        "80",
+        "90",
+        "100",
+        "75"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The number = 120 × 100/40 = 300. 30% of 300 = 90.",
+      "hi": "संख्या = 120 × 100/40 = 300. 300 का 30% = 90."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-006",
+    "section": "quant",
+    "topic": "percentage",
+    "topicName": {
+      "en": "Percentage",
+      "hi": "प्रतिशत"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "A's salary is 25% more than B's. By what percentage is B's salary less than A's?",
+      "hi": "A का वेतन B के वेतन से 25% अधिक है। B का वेतन A के वेतन से कितने प्रतिशत कम है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "25%",
+        "20%",
+        "15%",
+        "30%"
+      ],
+      "hi": [
+        "25%",
+        "20%",
+        "15%",
+        "30%"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Let B = 100, then A = 125. B is less by 25 on 125 = 25/125 × 100 = 20%.",
+      "hi": "माना B = 100, तो A = 125. B, 125 पर 25 कम है = 25/125 × 100 = 20%."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-007",
+    "section": "quant",
+    "topic": "percentage",
+    "topicName": {
+      "en": "Percentage",
+      "hi": "प्रतिशत"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "The population of a town is 10,000 and grows by 10% every year. What will it be after 2 years?",
+      "hi": "एक कस्बे की जनसंख्या 10,000 है और हर वर्ष 10% बढ़ती है। 2 वर्ष बाद जनसंख्या कितनी होगी?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "12,100",
+        "12,000",
+        "12,200",
+        "11,000"
+      ],
+      "hi": [
+        "12,100",
+        "12,000",
+        "12,200",
+        "11,000"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "10,000 × 1.1 × 1.1 = 12,100.",
+      "hi": "10,000 × 1.1 × 1.1 = 12,100."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-008",
+    "section": "quant",
+    "topic": "profit-loss",
+    "topicName": {
+      "en": "Profit and Loss",
+      "hi": "लाभ और हानि"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "The cost price of 12 articles equals the selling price of 10 articles. What is the profit percentage?",
+      "hi": "12 वस्तुओं का क्रय मूल्य 10 वस्तुओं के विक्रय मूल्य के बराबर है। लाभ प्रतिशत क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "16.67%",
+        "25%",
+        "15%",
+        "20%"
+      ],
+      "hi": [
+        "16.67%",
+        "25%",
+        "15%",
+        "20%"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Let CP of 1 article = ₹1, so CP of 12 = ₹12 = SP of 10. SP of 1 = ₹1.2, profit = 20%.",
+      "hi": "माना 1 वस्तु का क्रय मूल्य = ₹1, तो 12 का = ₹12 = 10 का विक्रय मूल्य। 1 का विक्रय मूल्य = ₹1.2, लाभ = 20%."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-009",
+    "section": "quant",
+    "topic": "profit-loss",
+    "topicName": {
+      "en": "Profit and Loss",
+      "hi": "लाभ और हानि"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "By selling an article for ₹540, a man loses 10%. At what price should he sell it to gain 10%?",
+      "hi": "एक वस्तु को ₹540 में बेचने पर एक व्यक्ति को 10% हानि होती है। 10% लाभ के लिए उसे वस्तु किस मूल्य पर बेचनी चाहिए?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "₹600",
+        "₹640",
+        "₹660",
+        "₹680"
+      ],
+      "hi": [
+        "₹600",
+        "₹640",
+        "₹660",
+        "₹680"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "CP = 540 × 100/90 = ₹600. For 10% gain, SP = 600 × 1.1 = ₹660.",
+      "hi": "क्रय मूल्य = 540 × 100/90 = ₹600. 10% लाभ के लिए विक्रय मूल्य = 600 × 1.1 = ₹660."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-010",
+    "section": "quant",
+    "topic": "profit-loss",
+    "topicName": {
+      "en": "Profit and Loss",
+      "hi": "लाभ और हानि"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Two articles are sold for ₹990 each — one at a 10% profit and the other at a 10% loss. What is the overall result?",
+      "hi": "दो वस्तुएँ ₹990 प्रत्येक में बेची जाती हैं — एक पर 10% लाभ और दूसरी पर 10% हानि। कुल परिणाम क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "No profit, no loss",
+        "1% loss",
+        "1% profit",
+        "2% loss"
+      ],
+      "hi": [
+        "न लाभ, न हानि",
+        "1% हानि",
+        "1% लाभ",
+        "2% हानि"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "When two items are sold at the same price with x% profit and x% loss, there is always a loss of x²/100 % = 100/100 = 1%.",
+      "hi": "जब दो वस्तुएँ समान मूल्य पर x% लाभ और x% हानि से बेची जाती हैं, तो सदा x²/100 % = 1% की हानि होती है।"
+    }
+  },
+  {
+    "id": "cgl-bank-quant-011",
+    "section": "quant",
+    "topic": "discount",
+    "topicName": {
+      "en": "Discount",
+      "hi": "छूट (बट्टा)"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Two successive discounts of 20% and 10% are equal to a single discount of:",
+      "hi": "20% और 10% की दो क्रमिक छूट किस एकल छूट के बराबर हैं?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "30%",
+        "28%",
+        "25%",
+        "27%"
+      ],
+      "hi": [
+        "30%",
+        "28%",
+        "25%",
+        "27%"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Single discount = 20 + 10 − (20 × 10)/100 = 28%.",
+      "hi": "एकल छूट = 20 + 10 − (20 × 10)/100 = 28%."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-012",
+    "section": "quant",
+    "topic": "discount",
+    "topicName": {
+      "en": "Discount",
+      "hi": "छूट (बट्टा)"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "An article marked at ₹1,500 is sold for ₹1,200. What is the rate of discount?",
+      "hi": "₹1,500 अंकित मूल्य वाली वस्तु ₹1,200 में बेची जाती है। छूट की दर क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "20%",
+        "25%",
+        "15%",
+        "30%"
+      ],
+      "hi": [
+        "20%",
+        "25%",
+        "15%",
+        "30%"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Discount = 300 on 1,500 = 300/1,500 × 100 = 20%.",
+      "hi": "छूट = 1,500 पर 300 = 300/1,500 × 100 = 20%."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-013",
+    "section": "quant",
+    "topic": "ratio",
+    "topicName": {
+      "en": "Ratio & Proportion",
+      "hi": "अनुपात एवं समानुपात"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "₹7,800 is divided among A, B and C in the ratio 1/2 : 1/3 : 1/4. What is A’s share?",
+      "hi": "₹7,800 को A, B और C में 1/2 : 1/3 : 1/4 के अनुपात में बाँटा जाता है। A का हिस्सा क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "₹2,400",
+        "₹1,800",
+        "₹3,900",
+        "₹3,600"
+      ],
+      "hi": [
+        "₹2,400",
+        "₹1,800",
+        "₹3,900",
+        "₹3,600"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Multiply by 12: 1/2 : 1/3 : 1/4 = 6 : 4 : 3 (total 13). A = 7,800 × 6/13 = ₹3,600.",
+      "hi": "12 से गुणा करने पर: 1/2 : 1/3 : 1/4 = 6 : 4 : 3 (कुल 13)। A = 7,800 × 6/13 = ₹3,600."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-014",
+    "section": "quant",
+    "topic": "ratio",
+    "topicName": {
+      "en": "Ratio & Proportion",
+      "hi": "अनुपात एवं समानुपात"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Two numbers are in the ratio 3 : 5. If 10 is added to each, the ratio becomes 5 : 7. What are the numbers?",
+      "hi": "दो संख्याओं का अनुपात 3 : 5 है। प्रत्येक में 10 जोड़ने पर अनुपात 5 : 7 हो जाता है। संख्याएँ क्या हैं?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "15 and 25",
+        "9 and 15",
+        "12 and 20",
+        "18 and 30"
+      ],
+      "hi": [
+        "15 और 25",
+        "9 और 15",
+        "12 और 20",
+        "18 और 30"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "(3x + 10)/(5x + 10) = 5/7 → 21x + 70 = 25x + 50 → x = 5. Numbers: 15 and 25.",
+      "hi": "(3x + 10)/(5x + 10) = 5/7 → 21x + 70 = 25x + 50 → x = 5. संख्याएँ: 15 और 25."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-015",
+    "section": "quant",
+    "topic": "time-work",
+    "topicName": {
+      "en": "Time and Work",
+      "hi": "कार्य और समय"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "A and B together can finish a work in 12 days. A alone can finish it in 20 days. In how many days can B alone finish it?",
+      "hi": "A और B मिलकर एक काम 12 दिनों में पूरा कर सकते हैं। A अकेला उसे 20 दिनों में पूरा कर सकता है। B अकेला उसे कितने दिनों में पूरा करेगा?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "24 days",
+        "30 days",
+        "36 days",
+        "40 days"
+      ],
+      "hi": [
+        "24 दिन",
+        "30 दिन",
+        "36 दिन",
+        "40 दिन"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "B's one-day work = 1/12 − 1/20 = (5 − 3)/60 = 1/30. So B alone takes 30 days.",
+      "hi": "B का एक दिन का काम = 1/12 − 1/20 = (5 − 3)/60 = 1/30. अतः B अकेला 30 दिन लेगा।"
+    }
+  },
+  {
+    "id": "cgl-bank-quant-016",
+    "section": "quant",
+    "topic": "time-work",
+    "topicName": {
+      "en": "Time and Work",
+      "hi": "कार्य और समय"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "15 men can finish a work in 20 days. In how many days will 25 men finish the same work?",
+      "hi": "15 व्यक्ति एक काम 20 दिनों में पूरा करते हैं। 25 व्यक्ति वही काम कितने दिनों में पूरा करेंगे?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "12 days",
+        "10 days",
+        "15 days",
+        "16 days"
+      ],
+      "hi": [
+        "12 दिन",
+        "10 दिन",
+        "15 दिन",
+        "16 दिन"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Total work = 15 × 20 = 300 man-days. 300 ÷ 25 = 12 days.",
+      "hi": "कुल काम = 15 × 20 = 300 मानव-दिवस। 300 ÷ 25 = 12 दिन।"
+    }
+  },
+  {
+    "id": "cgl-bank-quant-017",
+    "section": "quant",
+    "topic": "pipes",
+    "topicName": {
+      "en": "Pipes and Cisterns",
+      "hi": "नल और टंकी"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Pipe A can fill a tank in 20 minutes and pipe B in 30 minutes. If both are opened together, how long will it take to fill the tank?",
+      "hi": "नल A एक टंकी को 20 मिनट में और नल B 30 मिनट में भर सकता है। दोनों को एक साथ खोलने पर टंकी कितने समय में भरेगी?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "15 minutes",
+        "10 minutes",
+        "12 minutes",
+        "25 minutes"
+      ],
+      "hi": [
+        "15 मिनट",
+        "10 मिनट",
+        "12 मिनट",
+        "25 मिनट"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Together per minute: 1/20 + 1/30 = 5/60 = 1/12. So the tank fills in 12 minutes.",
+      "hi": "प्रति मिनट मिलकर: 1/20 + 1/30 = 5/60 = 1/12. अतः टंकी 12 मिनट में भरेगी।"
+    }
+  },
+  {
+    "id": "cgl-bank-quant-018",
+    "section": "quant",
+    "topic": "speed-dist",
+    "topicName": {
+      "en": "Speed Time Distance",
+      "hi": "चाल, समय और दूरी"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Two trains 150 m and 100 m long run at 60 km/h and 40 km/h in opposite directions. How long do they take to cross each other?",
+      "hi": "150 मीटर और 100 मीटर लंबी दो रेलगाड़ियाँ विपरीत दिशाओं में 60 किमी/घंटा और 40 किमी/घंटा की चाल से चल रही हैं। वे एक-दूसरे को कितने समय में पार करेंगी?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "9 seconds",
+        "10 seconds",
+        "12 seconds",
+        "15 seconds"
+      ],
+      "hi": [
+        "9 सेकंड",
+        "10 सेकंड",
+        "12 सेकंड",
+        "15 सेकंड"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Relative speed = 60 + 40 = 100 km/h = 250/9 m/s. Distance = 150 + 100 = 250 m. Time = 250 ÷ (250/9) = 9 seconds.",
+      "hi": "सापेक्ष चाल = 60 + 40 = 100 किमी/घंटा = 250/9 मी/से. दूरी = 150 + 100 = 250 मी. समय = 250 ÷ (250/9) = 9 सेकंड।"
+    }
+  },
+  {
+    "id": "cgl-bank-quant-019",
+    "section": "quant",
+    "topic": "speed-dist",
+    "topicName": {
+      "en": "Speed Time Distance",
+      "hi": "चाल, समय और दूरी"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "A car travels from P to Q at 40 km/h and returns from Q to P at 60 km/h. What is its average speed for the whole journey?",
+      "hi": "एक कार P से Q तक 40 किमी/घंटा और Q से P तक 60 किमी/घंटा की चाल से जाती है। पूरी यात्रा की औसत चाल क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "50 km/h",
+        "48 km/h",
+        "45 km/h",
+        "52 km/h"
+      ],
+      "hi": [
+        "50 किमी/घंटा",
+        "48 किमी/घंटा",
+        "45 किमी/घंटा",
+        "52 किमी/घंटा"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "For equal distances, average speed = 2xy/(x + y) = 2 × 40 × 60/100 = 48 km/h.",
+      "hi": "समान दूरियों के लिए औसत चाल = 2xy/(x + y) = 2 × 40 × 60/100 = 48 किमी/घंटा।"
+    }
+  },
+  {
+    "id": "cgl-bank-quant-020",
+    "section": "quant",
+    "topic": "speed-dist",
+    "topicName": {
+      "en": "Speed Time Distance",
+      "hi": "चाल, समय और दूरी"
+    },
+    "difficulty": "hard",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Walking at 5 km/h, a student reaches school 6 minutes late. Walking at 6 km/h, he reaches 4 minutes early. What is the distance to the school?",
+      "hi": "5 किमी/घंटा की चाल से चलकर एक छात्र स्कूल 6 मिनट देर से पहुँचता है। 6 किमी/घंटा से चलकर वह 4 मिनट पहले पहुँचता है। स्कूल की दूरी क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "4 km",
+        "5 km",
+        "6 km",
+        "7.5 km"
+      ],
+      "hi": [
+        "4 किमी",
+        "5 किमी",
+        "6 किमी",
+        "7.5 किमी"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The time difference is 10 minutes = 1/6 hour. d/5 − d/6 = 1/6 → d/30 = 1/6 → d = 5 km.",
+      "hi": "समय का अंतर 10 मिनट = 1/6 घंटा। d/5 − d/6 = 1/6 → d/30 = 1/6 → d = 5 किमी।"
+    }
+  },
+  {
+    "id": "cgl-bank-quant-021",
+    "section": "quant",
+    "topic": "boat-stream",
+    "topicName": {
+      "en": "Boats and Streams",
+      "hi": "नाव एवं धारा"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "The speed of a boat in still water is 10 km/h and the speed of the stream is 2 km/h. How long will it take to go 48 km downstream?",
+      "hi": "शांत जल में नाव की चाल 10 किमी/घंटा और धारा की चाल 2 किमी/घंटा है। धारा के अनुकूल 48 किमी जाने में कितना समय लगेगा?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "4 hours",
+        "6 hours",
+        "5 hours",
+        "3 hours"
+      ],
+      "hi": [
+        "4 घंटे",
+        "6 घंटे",
+        "5 घंटे",
+        "3 घंटे"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Downstream speed = 10 + 2 = 12 km/h. Time = 48 ÷ 12 = 4 hours.",
+      "hi": "अनुप्रवाह चाल = 10 + 2 = 12 किमी/घंटा। समय = 48 ÷ 12 = 4 घंटे।"
+    }
+  },
+  {
+    "id": "cgl-bank-quant-022",
+    "section": "quant",
+    "topic": "si",
+    "topicName": {
+      "en": "Simple Interest",
+      "hi": "साधारण ब्याज"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "The simple interest on ₹4,000 for 3 years is ₹960. What is the rate of interest per annum?",
+      "hi": "₹4,000 पर 3 वर्षों का साधारण ब्याज ₹960 है। वार्षिक ब्याज दर क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "6%",
+        "8%",
+        "10%",
+        "7%"
+      ],
+      "hi": [
+        "6%",
+        "8%",
+        "10%",
+        "7%"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "R = SI × 100/(P × T) = 960 × 100/(4,000 × 3) = 8%.",
+      "hi": "दर = साधारण ब्याज × 100/(मूलधन × समय) = 960 × 100/(4,000 × 3) = 8%."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-023",
+    "section": "quant",
+    "topic": "ci-si",
+    "topicName": {
+      "en": "Compound Interest",
+      "hi": "चक्रवृद्धि ब्याज"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "What is the difference between compound interest and simple interest on ₹5,000 for 2 years at 10% per annum?",
+      "hi": "₹5,000 पर 10% वार्षिक दर से 2 वर्षों के चक्रवृद्धि ब्याज और साधारण ब्याज का अंतर क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "₹40",
+        "₹50",
+        "₹55",
+        "₹100"
+      ],
+      "hi": [
+        "₹40",
+        "₹50",
+        "₹55",
+        "₹100"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "For 2 years, CI − SI = P(R/100)² = 5,000 × (0.1)² = ₹50.",
+      "hi": "2 वर्षों के लिए, चक्रवृद्धि − साधारण = P(R/100)² = 5,000 × (0.1)² = ₹50."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-024",
+    "section": "quant",
+    "topic": "ci-si",
+    "topicName": {
+      "en": "Compound Interest",
+      "hi": "चक्रवृद्धि ब्याज"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "A sum doubles itself in 5 years at compound interest. In how many years will it become 8 times?",
+      "hi": "चक्रवृद्धि ब्याज पर कोई राशि 5 वर्षों में दोगुनी हो जाती है। वह कितने वर्षों में 8 गुनी हो जाएगी?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "10 years",
+        "15 years",
+        "20 years",
+        "25 years"
+      ],
+      "hi": [
+        "10 वर्ष",
+        "15 वर्ष",
+        "20 वर्ष",
+        "25 वर्ष"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "8 = 2³, so it needs three doubling periods: 3 × 5 = 15 years.",
+      "hi": "8 = 2³, अतः तीन बार दोगुनी होनी होगी: 3 × 5 = 15 वर्ष।"
+    }
+  },
+  {
+    "id": "cgl-bank-quant-025",
+    "section": "quant",
+    "topic": "averages",
+    "topicName": {
+      "en": "Averages",
+      "hi": "औसत"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "The average of 10 numbers is 20. If one number, 38, is replaced by 18, what is the new average?",
+      "hi": "10 संख्याओं का औसत 20 है। यदि एक संख्या 38 को 18 से बदल दिया जाए, तो नया औसत क्या होगा?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "18",
+        "19",
+        "20",
+        "17"
+      ],
+      "hi": [
+        "18",
+        "19",
+        "20",
+        "17"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "The total falls by 38 − 18 = 20, so the average falls by 20/10 = 2: new average = 18.",
+      "hi": "योग 38 − 18 = 20 घटता है, अतः औसत 20/10 = 2 घटता है: नया औसत = 18."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-026",
+    "section": "quant",
+    "topic": "averages",
+    "topicName": {
+      "en": "Averages",
+      "hi": "औसत"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "The average age of 30 students is 15 years. When the teacher’s age is included, the average becomes 16 years. What is the teacher’s age?",
+      "hi": "30 छात्रों की औसत आयु 15 वर्ष है। शिक्षक की आयु शामिल करने पर औसत 16 वर्ष हो जाता है। शिक्षक की आयु क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "45 years",
+        "46 years",
+        "47 years",
+        "48 years"
+      ],
+      "hi": [
+        "45 वर्ष",
+        "46 वर्ष",
+        "47 वर्ष",
+        "48 वर्ष"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Teacher = 31 × 16 − 30 × 15 = 496 − 450 = 46 years.",
+      "hi": "शिक्षक = 31 × 16 − 30 × 15 = 496 − 450 = 46 वर्ष।"
+    }
+  },
+  {
+    "id": "cgl-bank-quant-027",
+    "section": "quant",
+    "topic": "alligation",
+    "topicName": {
+      "en": "Mixture and Alligation",
+      "hi": "मिश्रण एवं पृथक्करण"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "A 40-litre mixture contains milk and water in the ratio 3 : 1. How much water must be added to make the ratio 3 : 2?",
+      "hi": "40 लीटर मिश्रण में दूध और पानी का अनुपात 3 : 1 है। अनुपात 3 : 2 करने के लिए कितना पानी मिलाना होगा?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "5 litres",
+        "10 litres",
+        "15 litres",
+        "20 litres"
+      ],
+      "hi": [
+        "5 लीटर",
+        "10 लीटर",
+        "15 लीटर",
+        "20 लीटर"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Milk = 30 L, water = 10 L. For 3 : 2, water must be 20 L, so add 20 − 10 = 10 litres.",
+      "hi": "दूध = 30 ली, पानी = 10 ली. 3 : 2 के लिए पानी 20 ली होना चाहिए, अतः 20 − 10 = 10 लीटर मिलाएँ।"
+    }
+  },
+  {
+    "id": "cgl-bank-quant-028",
+    "section": "quant",
+    "topic": "lcm-hcf",
+    "topicName": {
+      "en": "HCF and LCM",
+      "hi": "म.स.प. एवं ल.स.प."
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "What is the HCF of 36 and 84?",
+      "hi": "36 और 84 का म.स.प. क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "6",
+        "12",
+        "18",
+        "24"
+      ],
+      "hi": [
+        "6",
+        "12",
+        "18",
+        "24"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "36 = 2² × 3², 84 = 2² × 3 × 7. HCF = 2² × 3 = 12.",
+      "hi": "36 = 2² × 3², 84 = 2² × 3 × 7. म.स.प. = 2² × 3 = 12."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-029",
+    "section": "quant",
+    "topic": "lcm-hcf",
+    "topicName": {
+      "en": "HCF and LCM",
+      "hi": "म.स.प. एवं ल.स.प."
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "What is the smallest number which, when divided by 6, 8 and 12, leaves a remainder of 2 in each case?",
+      "hi": "वह सबसे छोटी संख्या कौन सी है जिसे 6, 8 और 12 से भाग देने पर प्रत्येक स्थिति में शेषफल 2 बचता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "24",
+        "26",
+        "50",
+        "74"
+      ],
+      "hi": [
+        "24",
+        "26",
+        "50",
+        "74"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "LCM of 6, 8 and 12 = 24. Required number = 24 + 2 = 26.",
+      "hi": "6, 8 और 12 का ल.स.प. = 24. अभीष्ट संख्या = 24 + 2 = 26."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-030",
+    "section": "quant",
+    "topic": "algebra",
+    "topicName": {
+      "en": "Linear Equations",
+      "hi": "रैखिक समीकरण"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "If a + b = 10 and ab = 21, find a² + b².",
+      "hi": "यदि a + b = 10 और ab = 21, तो a² + b² ज्ञात कीजिए।"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "58",
+        "64",
+        "79",
+        "42"
+      ],
+      "hi": [
+        "58",
+        "64",
+        "79",
+        "42"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "a² + b² = (a + b)² − 2ab = 100 − 42 = 58.",
+      "hi": "a² + b² = (a + b)² − 2ab = 100 − 42 = 58."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-031",
+    "section": "quant",
+    "topic": "algebra",
+    "topicName": {
+      "en": "Linear Equations",
+      "hi": "रैखिक समीकरण"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "If x + 1/x = 5 and x > 1, find x − 1/x.",
+      "hi": "यदि x + 1/x = 5 और x > 1, तो x − 1/x ज्ञात कीजिए।"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "√21",
+        "√23",
+        "√29",
+        "21"
+      ],
+      "hi": [
+        "√21",
+        "√23",
+        "√29",
+        "21"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "(x − 1/x)² = (x + 1/x)² − 4 = 25 − 4 = 21. Since x > 1, x − 1/x is positive: √21.",
+      "hi": "(x − 1/x)² = (x + 1/x)² − 4 = 25 − 4 = 21. x > 1 होने से x − 1/x धनात्मक है: √21."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-032",
+    "section": "quant",
+    "topic": "algebra",
+    "topicName": {
+      "en": "Linear Equations",
+      "hi": "रैखिक समीकरण"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "If x = 2 + √3, find the value of x + 1/x.",
+      "hi": "यदि x = 2 + √3, तो x + 1/x का मान ज्ञात कीजिए।"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "2√3",
+        "4",
+        "2",
+        "4 + 2√3"
+      ],
+      "hi": [
+        "2√3",
+        "4",
+        "2",
+        "4 + 2√3"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "1/x = 1/(2 + √3) = 2 − √3 (since (2 + √3)(2 − √3) = 1). So x + 1/x = 4.",
+      "hi": "1/x = 1/(2 + √3) = 2 − √3 (क्योंकि (2 + √3)(2 − √3) = 1)। अतः x + 1/x = 4."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-033",
+    "section": "quant",
+    "topic": "algebra",
+    "topicName": {
+      "en": "Linear Equations",
+      "hi": "रैखिक समीकरण"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "If a + b = 5 and ab = 6, find a³ + b³.",
+      "hi": "यदि a + b = 5 और ab = 6, तो a³ + b³ ज्ञात कीजिए।"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "35",
+        "45",
+        "65",
+        "25"
+      ],
+      "hi": [
+        "35",
+        "45",
+        "65",
+        "25"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "a³ + b³ = (a + b)³ − 3ab(a + b) = 125 − 90 = 35.",
+      "hi": "a³ + b³ = (a + b)³ − 3ab(a + b) = 125 − 90 = 35."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-034",
+    "section": "quant",
+    "topic": "geometry",
+    "topicName": {
+      "en": "Circles & Tangents",
+      "hi": "वृत्त एवं स्पर्शरेखा"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "What is the sum of the interior angles of a hexagon?",
+      "hi": "एक षट्भुज के आंतरिक कोणों का योग कितना होता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "540°",
+        "720°",
+        "900°",
+        "1080°"
+      ],
+      "hi": [
+        "540°",
+        "720°",
+        "900°",
+        "1080°"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Sum of interior angles = (n − 2) × 180° = 4 × 180° = 720°.",
+      "hi": "आंतरिक कोणों का योग = (n − 2) × 180° = 4 × 180° = 720°."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-035",
+    "section": "quant",
+    "topic": "geometry",
+    "topicName": {
+      "en": "Circles & Tangents",
+      "hi": "वृत्त एवं स्पर्शरेखा"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Each exterior angle of a regular polygon is 30°. How many sides does it have?",
+      "hi": "एक सम बहुभुज का प्रत्येक बाह्य कोण 30° है। उसकी कितनी भुजाएँ हैं?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "10",
+        "12",
+        "8",
+        "15"
+      ],
+      "hi": [
+        "10",
+        "12",
+        "8",
+        "15"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Exterior angles of a polygon add up to 360°, so n = 360/30 = 12.",
+      "hi": "बहुभुज के बाह्य कोणों का योग 360° होता है, अतः n = 360/30 = 12."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-036",
+    "section": "quant",
+    "topic": "geometry",
+    "topicName": {
+      "en": "Circles & Tangents",
+      "hi": "वृत्त एवं स्पर्शरेखा"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "The angles of a triangle are in the ratio 2 : 3 : 4. What is the largest angle?",
+      "hi": "एक त्रिभुज के कोणों का अनुपात 2 : 3 : 4 है। सबसे बड़ा कोण क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "60°",
+        "80°",
+        "90°",
+        "100°"
+      ],
+      "hi": [
+        "60°",
+        "80°",
+        "90°",
+        "100°"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "2x + 3x + 4x = 180° → x = 20°. Largest angle = 4 × 20° = 80°.",
+      "hi": "2x + 3x + 4x = 180° → x = 20°. सबसे बड़ा कोण = 4 × 20° = 80°."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-037",
+    "section": "quant",
+    "topic": "geometry",
+    "topicName": {
+      "en": "Circles & Tangents",
+      "hi": "वृत्त एवं स्पर्शरेखा"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "A point is 13 cm from the centre of a circle of radius 5 cm. What is the length of the tangent drawn from the point to the circle?",
+      "hi": "एक बिंदु 5 सेमी त्रिज्या वाले वृत्त के केंद्र से 13 सेमी दूर है। उस बिंदु से वृत्त पर खींची गई स्पर्शरेखा की लंबाई क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "10 cm",
+        "12 cm",
+        "8 cm",
+        "13 cm"
+      ],
+      "hi": [
+        "10 सेमी",
+        "12 सेमी",
+        "8 सेमी",
+        "13 सेमी"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The radius is perpendicular to the tangent at the point of contact, so tangent = √(13² − 5²) = √144 = 12 cm.",
+      "hi": "स्पर्श बिंदु पर त्रिज्या स्पर्शरेखा पर लंब होती है, अतः स्पर्शरेखा = √(13² − 5²) = √144 = 12 सेमी।"
+    }
+  },
+  {
+    "id": "cgl-bank-quant-038",
+    "section": "quant",
+    "topic": "geometry",
+    "topicName": {
+      "en": "Circles & Tangents",
+      "hi": "वृत्त एवं स्पर्शरेखा"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "In what ratio does the centroid of a triangle divide each median (from the vertex)?",
+      "hi": "त्रिभुज का केंद्रक प्रत्येक माध्यिका को (शीर्ष की ओर से) किस अनुपात में विभाजित करता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "1 : 1",
+        "2 : 1",
+        "3 : 1",
+        "3 : 2"
+      ],
+      "hi": [
+        "1 : 1",
+        "2 : 1",
+        "3 : 1",
+        "3 : 2"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The centroid divides each median in the ratio 2 : 1, the longer part being towards the vertex.",
+      "hi": "केंद्रक प्रत्येक माध्यिका को 2 : 1 में बाँटता है; बड़ा भाग शीर्ष की ओर होता है।"
+    }
+  },
+  {
+    "id": "cgl-bank-quant-039",
+    "section": "quant",
+    "topic": "trigo",
+    "topicName": {
+      "en": "Trigonometry Values",
+      "hi": "त्रिकोणमिति मान"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Find the value of sin 30° + cos 60°.",
+      "hi": "sin 30° + cos 60° का मान ज्ञात कीजिए।"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "1",
+        "1/2",
+        "√3",
+        "0"
+      ],
+      "hi": [
+        "1",
+        "1/2",
+        "√3",
+        "0"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "sin 30° = 1/2 and cos 60° = 1/2, so the sum is 1.",
+      "hi": "sin 30° = 1/2 और cos 60° = 1/2, अतः योग 1 है।"
+    }
+  },
+  {
+    "id": "cgl-bank-quant-040",
+    "section": "quant",
+    "topic": "number-ops",
+    "topicName": {
+      "en": "Simplification",
+      "hi": "सरलीकरण"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Simplify: 15 + 25 × 4 − 60 ÷ 5",
+      "hi": "सरल कीजिए: 15 + 25 × 4 − 60 ÷ 5"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "148",
+        "103",
+        "88",
+        "115"
+      ],
+      "hi": [
+        "148",
+        "103",
+        "88",
+        "115"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "By BODMAS: 25 × 4 = 100 and 60 ÷ 5 = 12, so 15 + 100 − 12 = 103.",
+      "hi": "BODMAS के अनुसार: 25 × 4 = 100 और 60 ÷ 5 = 12, अतः 15 + 100 − 12 = 103."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-041",
+    "section": "quant",
+    "topic": "trigo",
+    "topicName": {
+      "en": "Trigonometry Values",
+      "hi": "त्रिकोणमिति मान"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "If sec θ + tan θ = 3, find sec θ − tan θ.",
+      "hi": "यदि sec θ + tan θ = 3, तो sec θ − tan θ ज्ञात कीजिए।"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "1/3",
+        "3",
+        "2/3",
+        "1"
+      ],
+      "hi": [
+        "1/3",
+        "3",
+        "2/3",
+        "1"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "sec²θ − tan²θ = 1, i.e. (sec θ + tan θ)(sec θ − tan θ) = 1. So sec θ − tan θ = 1/3.",
+      "hi": "sec²θ − tan²θ = 1, अर्थात् (sec θ + tan θ)(sec θ − tan θ) = 1. अतः sec θ − tan θ = 1/3."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-042",
+    "section": "quant",
+    "topic": "trigo",
+    "topicName": {
+      "en": "Trigonometry Values",
+      "hi": "त्रिकोणमिति मान"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "A 10 m ladder leans against a wall, making an angle of 60° with the ground. How far is the foot of the ladder from the wall?",
+      "hi": "10 मीटर लंबी सीढ़ी दीवार से टिकी है और ज़मीन से 60° का कोण बनाती है। सीढ़ी का निचला सिरा दीवार से कितनी दूर है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "5 m",
+        "5√3 m",
+        "10√3 m",
+        "8 m"
+      ],
+      "hi": [
+        "5 मी",
+        "5√3 मी",
+        "10√3 मी",
+        "8 मी"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Distance = 10 × cos 60° = 10 × 1/2 = 5 m.",
+      "hi": "दूरी = 10 × cos 60° = 10 × 1/2 = 5 मी."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-043",
+    "section": "quant",
+    "topic": "mensuration",
+    "topicName": {
+      "en": "3D Mensuration",
+      "hi": "क्षेत्रमिति (3D)"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "What is the area of an equilateral triangle with side 8 cm?",
+      "hi": "8 सेमी भुजा वाले समबाहु त्रिभुज का क्षेत्रफल क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "16√3 cm²",
+        "32√3 cm²",
+        "64√3 cm²",
+        "8√3 cm²"
+      ],
+      "hi": [
+        "16√3 सेमी²",
+        "32√3 सेमी²",
+        "64√3 सेमी²",
+        "8√3 सेमी²"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Area = (√3/4) × a² = (√3/4) × 64 = 16√3 cm².",
+      "hi": "क्षेत्रफल = (√3/4) × a² = (√3/4) × 64 = 16√3 सेमी²."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-044",
+    "section": "quant",
+    "topic": "mensuration",
+    "topicName": {
+      "en": "3D Mensuration",
+      "hi": "क्षेत्रमिति (3D)"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "The perimeter of a square is 48 cm. What is the length of its diagonal?",
+      "hi": "एक वर्ग का परिमाप 48 सेमी है। उसके विकर्ण की लंबाई क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "12√2 cm",
+        "24 cm",
+        "12 cm",
+        "6√2 cm"
+      ],
+      "hi": [
+        "12√2 सेमी",
+        "24 सेमी",
+        "12 सेमी",
+        "6√2 सेमी"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Side = 48 ÷ 4 = 12 cm. Diagonal = side × √2 = 12√2 cm.",
+      "hi": "भुजा = 48 ÷ 4 = 12 सेमी। विकर्ण = भुजा × √2 = 12√2 सेमी।"
+    }
+  },
+  {
+    "id": "cgl-bank-quant-045",
+    "section": "quant",
+    "topic": "mensuration",
+    "topicName": {
+      "en": "3D Mensuration",
+      "hi": "क्षेत्रमिति (3D)"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "The circumference of a circle is 44 cm. What is its area? (Take π = 22/7)",
+      "hi": "एक वृत्त की परिधि 44 सेमी है। उसका क्षेत्रफल क्या है? (π = 22/7 लें)"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "154 cm²",
+        "144 cm²",
+        "616 cm²",
+        "77 cm²"
+      ],
+      "hi": [
+        "154 सेमी²",
+        "144 सेमी²",
+        "616 सेमी²",
+        "77 सेमी²"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "2πr = 44 → r = 7 cm. Area = πr² = 22/7 × 49 = 154 cm².",
+      "hi": "2πr = 44 → r = 7 सेमी। क्षेत्रफल = πr² = 22/7 × 49 = 154 सेमी²."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-046",
+    "section": "quant",
+    "topic": "mensuration-3d",
+    "topicName": {
+      "en": "3D Mensuration",
+      "hi": "क्षेत्रमिति (3D)"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "The total surface area of a cube is 150 cm². What is its volume?",
+      "hi": "एक घन का संपूर्ण पृष्ठीय क्षेत्रफल 150 सेमी² है। उसका आयतन क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "125 cm³",
+        "150 cm³",
+        "100 cm³",
+        "216 cm³"
+      ],
+      "hi": [
+        "125 सेमी³",
+        "150 सेमी³",
+        "100 सेमी³",
+        "216 सेमी³"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "6a² = 150 → a² = 25 → a = 5 cm. Volume = a³ = 125 cm³.",
+      "hi": "6a² = 150 → a² = 25 → a = 5 सेमी। आयतन = a³ = 125 सेमी³."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-047",
+    "section": "quant",
+    "topic": "mensuration-3d",
+    "topicName": {
+      "en": "3D Mensuration",
+      "hi": "क्षेत्रमिति (3D)"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "What is the volume of a cylinder with radius 7 cm and height 10 cm? (Take π = 22/7)",
+      "hi": "7 सेमी त्रिज्या और 10 सेमी ऊँचाई वाले बेलन का आयतन क्या है? (π = 22/7 लें)"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "1540 cm³",
+        "770 cm³",
+        "3080 cm³",
+        "1320 cm³"
+      ],
+      "hi": [
+        "1540 सेमी³",
+        "770 सेमी³",
+        "3080 सेमी³",
+        "1320 सेमी³"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Volume = πr²h = 22/7 × 49 × 10 = 1540 cm³.",
+      "hi": "आयतन = πr²h = 22/7 × 49 × 10 = 1540 सेमी³."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-048",
+    "section": "quant",
+    "topic": "mensuration-3d",
+    "topicName": {
+      "en": "3D Mensuration",
+      "hi": "क्षेत्रमिति (3D)"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "What is the volume of a sphere of radius 3 cm?",
+      "hi": "3 सेमी त्रिज्या वाले गोले का आयतन क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "36π cm³",
+        "27π cm³",
+        "12π cm³",
+        "108π cm³"
+      ],
+      "hi": [
+        "36π सेमी³",
+        "27π सेमी³",
+        "12π सेमी³",
+        "108π सेमी³"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Volume = (4/3)πr³ = (4/3) × π × 27 = 36π cm³.",
+      "hi": "आयतन = (4/3)πr³ = (4/3) × π × 27 = 36π सेमी³."
+    }
+  },
+  {
+    "id": "cgl-bank-quant-049",
+    "section": "quant",
+    "topic": "di",
+    "topicName": {
+      "en": "Data Interpretation",
+      "hi": "आंकड़ों की व्याख्या"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Monthly sales of a shop (in units): January 120, February 150, March 180, April 90, May 160. What is the average monthly sales?",
+      "hi": "एक दुकान की मासिक बिक्री (इकाइयों में): जनवरी 120, फ़रवरी 150, मार्च 180, अप्रैल 90, मई 160. औसत मासिक बिक्री क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "140",
+        "150",
+        "130",
+        "145"
+      ],
+      "hi": [
+        "140",
+        "150",
+        "130",
+        "145"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Total = 120 + 150 + 180 + 90 + 160 = 700. Average = 700 ÷ 5 = 140 units.",
+      "hi": "योग = 120 + 150 + 180 + 90 + 160 = 700. औसत = 700 ÷ 5 = 140 इकाई।"
+    }
+  },
+  {
+    "id": "cgl-bank-quant-050",
+    "section": "quant",
+    "topic": "statistics",
+    "topicName": {
+      "en": "Statistics",
+      "hi": "सांख्यिकी"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "What is the mode of the data: 3, 5, 7, 5, 9, 5, 7?",
+      "hi": "आँकड़ों 3, 5, 7, 5, 9, 5, 7 का बहुलक क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "5",
+        "7",
+        "3",
+        "9"
+      ],
+      "hi": [
+        "5",
+        "7",
+        "3",
+        "9"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "The mode is the value that occurs most often: 5 appears three times.",
+      "hi": "बहुलक वह मान है जो सबसे अधिक बार आता है: 5 तीन बार आया है।"
+    }
+  }
+]

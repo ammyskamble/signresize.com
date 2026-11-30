@@ -2,11 +2,13 @@ import type { PaperOrder, Question, TestManifest } from '../types/mockTest';
 
 /**
  * Options whose meaning depends on their position or on the other options
- * ("All of the above", "Both I and II", "Only one", "1 and 3 only", "1-2-3-4")
- * must keep their authored order, so those questions are never option-shuffled.
+ * ("All of the above", "Both I and II", "Only one", statement combinations like
+ * "1 and 3 only", "1, 3, 2, 4", "1-2-3-4", "1-c, 2-b") must keep their authored
+ * order, so those questions are never option-shuffled. Plain values such as
+ * "12", "₹2,100" or "2 : 1" are shuffled.
  */
 const ORDER_DEPENDENT =
-  /\b(above|below|both|neither|none|all three|all four|all of|only one|only two|only three|pairs?)\b|^[\d\s,\-–:]+(and[\d\s,]+)?(only)?$/i;
+  /\b(above|below|both|neither|none|all three|all four|all of|only one|only two|only three|pairs?)\b|^\d\s*[-–,]\s*\w|\d\s+and\s+\d/i;
 
 function shuffle<T>(items: T[]): T[] {
   const arr = [...items];
@@ -39,16 +41,53 @@ export function createPaperOrder(
   ].filter((id, i, all) => all.indexOf(id) === i);
 
   for (const sectionId of sectionIds) {
-    const candidates = pool.filter((q) => q.section === sectionId);
     const count =
       manifest.sections.find((s) => s.id === sectionId)?.questionCount ??
       manifest.questions.filter((q) => q.section === sectionId).length;
 
-    // Shuffle first so ties (e.g. all unseen) are broken randomly, then stable-sort by recency.
-    const picked = shuffle(candidates)
-      .sort((a, b) => (lastSeen[a.id] ?? -1) - (lastSeen[b.id] ?? -1))
-      .slice(0, count);
-    questionOrder.push(...shuffle(picked.map((q) => q.id)));
+    // Units: a linked group (e.g. one cloze passage) or a single question.
+    const units: Question[][] = [];
+    const groupUnits = new Map<string, Question[]>();
+    for (const q of pool.filter((x) => x.section === sectionId)) {
+      if (!q.group) {
+        units.push([q]);
+      } else if (groupUnits.has(q.group)) {
+        groupUnits.get(q.group)!.push(q);
+      } else {
+        const unit = [q];
+        groupUnits.set(q.group, unit);
+        units.push(unit);
+      }
+    }
+    const recency = (unit: Question[]) => Math.max(...unit.map((q) => lastSeen[q.id] ?? -1));
+    // Keep the paper's pattern: as many linked groups (e.g. one cloze passage) as the authored paper has.
+    const groupsInPaper = new Set(
+      manifest.questions.filter((q) => q.section === sectionId && q.group).map((q) => q.group)
+    ).size;
+
+    // Shuffle first so ties (e.g. all unseen) are broken randomly, then stable-sort by
+    // recency and take whole units until the section is full.
+    const ranked = shuffle(units).sort((a, b) => recency(a) - recency(b));
+    const isGroup = (unit: Question[]) => !!unit[0].group;
+    const picked: Question[][] = [];
+    let taken = 0;
+    const take = (unit: Question[]) => {
+      if (taken + unit.length > count) return;
+      picked.push(unit);
+      taken += unit.length;
+    };
+    ranked.filter(isGroup).slice(0, groupsInPaper).forEach(take);
+    for (const unit of ranked.filter((u) => !isGroup(u))) {
+      if (taken === count) break;
+      take(unit);
+    }
+    // Not enough single questions: fill with further groups.
+    for (const unit of ranked.filter(isGroup).slice(groupsInPaper)) {
+      if (taken === count) break;
+      take(unit);
+    }
+    // Groups stay contiguous and in authored order; units themselves are shuffled.
+    questionOrder.push(...shuffle(picked).flatMap((unit) => unit.map((q) => q.id)));
   }
 
   const optionOrder: Record<string, number[]> = {};

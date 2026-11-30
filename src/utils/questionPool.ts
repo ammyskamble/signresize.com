@@ -16,6 +16,15 @@ const BANK_LOADERS: Record<string, () => Promise<Question[]>> = {
     ]);
     return parts.flatMap((p) => p.default as unknown as Question[]);
   },
+  'ssc-cgl-tier1-mock-1': async () => {
+    const parts = await Promise.all([
+      import('../data/mock-tests/banks/ssc-cgl-reasoning.json'),
+      import('../data/mock-tests/banks/ssc-cgl-ga.json'),
+      import('../data/mock-tests/banks/ssc-cgl-quant.json'),
+      import('../data/mock-tests/banks/ssc-cgl-english.json'),
+    ]);
+    return parts.flatMap((p) => p.default as unknown as Question[]);
+  },
 };
 
 const cache = new Map<string, Promise<Question[]>>();

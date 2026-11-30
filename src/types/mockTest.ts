@@ -49,6 +49,11 @@ export interface Question {
   solution: LocalizedString;
   /** For current-affairs questions: month the fact was checked (YYYY-MM). */
   asOf?: string;
+  /**
+   * Questions sharing a group id (e.g. the five blanks of one cloze passage) are
+   * drawn together and kept in their authored order when a paper is shuffled.
+   */
+  group?: string;
 }
 
 export interface TestSection {

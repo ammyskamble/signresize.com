@@ -1,0 +1,1754 @@
+[
+  {
+    "id": "cgl-bank-ga-001",
+    "section": "ga",
+    "topic": "polity",
+    "topicName": {
+      "en": "Emergency Provisions",
+      "hi": "आपातकालीन उपबंध"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Who appoints the Chief Election Commissioner of India?",
+      "hi": "भारत के मुख्य निर्वाचन आयुक्त की नियुक्ति कौन करता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "The Prime Minister",
+        "The President",
+        "The Chief Justice of India",
+        "Parliament"
+      ],
+      "hi": [
+        "प्रधानमंत्री",
+        "राष्ट्रपति",
+        "भारत के मुख्य न्यायाधीश",
+        "संसद"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The President appoints the Chief Election Commissioner and the other Election Commissioners under Article 324, on the recommendation of a selection committee.",
+      "hi": "अनुच्छेद 324 के तहत चयन समिति की सिफ़ारिश पर राष्ट्रपति मुख्य निर्वाचन आयुक्त और अन्य निर्वाचन आयुक्तों की नियुक्ति करते हैं।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-002",
+    "section": "ga",
+    "topic": "polity",
+    "topicName": {
+      "en": "Emergency Provisions",
+      "hi": "आपातकालीन उपबंध"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "How many Fundamental Duties are listed in Article 51A of the Constitution at present?",
+      "hi": "वर्तमान में संविधान के अनुच्छेद 51A में कितने मौलिक कर्तव्य हैं?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "10",
+        "11",
+        "12",
+        "9"
+      ],
+      "hi": [
+        "10",
+        "11",
+        "12",
+        "9"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The 42nd Amendment (1976) added 10 duties; the 86th Amendment (2002) added the 11th — the duty of parents to provide education to children aged 6–14.",
+      "hi": "42वें संशोधन (1976) ने 10 कर्तव्य जोड़े; 86वें संशोधन (2002) ने 11वाँ कर्तव्य जोड़ा — 6–14 वर्ष के बच्चों को शिक्षा का अवसर देना।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-003",
+    "section": "ga",
+    "topic": "polity",
+    "topicName": {
+      "en": "Emergency Provisions",
+      "hi": "आपातकालीन उपबंध"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Which Schedule of the Constitution lists the official languages recognised by the Constitution?",
+      "hi": "संविधान की कौन सी अनुसूची मान्यता प्राप्त भाषाओं की सूची देती है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Sixth Schedule",
+        "Seventh Schedule",
+        "Eighth Schedule",
+        "Tenth Schedule"
+      ],
+      "hi": [
+        "छठी अनुसूची",
+        "सातवीं अनुसूची",
+        "आठवीं अनुसूची",
+        "दसवीं अनुसूची"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The Eighth Schedule lists 22 languages. The Seventh Schedule has the Union, State and Concurrent Lists, and the Tenth deals with anti-defection.",
+      "hi": "आठवीं अनुसूची में 22 भाषाएँ हैं। सातवीं अनुसूची में संघ, राज्य और समवर्ती सूचियाँ हैं, और दसवीं दल-बदल विरोधी प्रावधानों से संबंधित है।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-004",
+    "section": "ga",
+    "topic": "polity",
+    "topicName": {
+      "en": "Emergency Provisions",
+      "hi": "आपातकालीन उपबंध"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "What is the term of a member of the Rajya Sabha?",
+      "hi": "राज्यसभा के सदस्य का कार्यकाल कितना होता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "6 years",
+        "5 years",
+        "4 years",
+        "2 years"
+      ],
+      "hi": [
+        "6 वर्ष",
+        "5 वर्ष",
+        "4 वर्ष",
+        "2 वर्ष"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Rajya Sabha members serve 6-year terms, and one-third of the members retire every 2 years. The Rajya Sabha itself is never dissolved.",
+      "hi": "राज्यसभा सदस्यों का कार्यकाल 6 वर्ष का होता है और हर 2 वर्ष में एक-तिहाई सदस्य सेवानिवृत्त होते हैं। राज्यसभा स्वयं कभी भंग नहीं होती।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-005",
+    "section": "ga",
+    "topic": "polity",
+    "topicName": {
+      "en": "Emergency Provisions",
+      "hi": "आपातकालीन उपबंध"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Who was the first President of India?",
+      "hi": "भारत के पहले राष्ट्रपति कौन थे?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Dr. S. Radhakrishnan",
+        "Dr. Zakir Husain",
+        "V. V. Giri",
+        "Dr. Rajendra Prasad"
+      ],
+      "hi": [
+        "डॉ. एस. राधाकृष्णन",
+        "डॉ. ज़ाकिर हुसैन",
+        "वी. वी. गिरि",
+        "डॉ. राजेंद्र प्रसाद"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Dr. Rajendra Prasad was President from 1950 to 1962, the only President to serve two full terms. Dr. Radhakrishnan was the first Vice-President.",
+      "hi": "डॉ. राजेंद्र प्रसाद 1950 से 1962 तक राष्ट्रपति रहे; वे दो पूर्ण कार्यकाल पूरे करने वाले एकमात्र राष्ट्रपति हैं। डॉ. राधाकृष्णन पहले उपराष्ट्रपति थे।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-006",
+    "section": "ga",
+    "topic": "polity",
+    "topicName": {
+      "en": "Emergency Provisions",
+      "hi": "आपातकालीन उपबंध"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Which Part of the Constitution deals with the Panchayats?",
+      "hi": "संविधान का कौन सा भाग पंचायतों से संबंधित है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Part VIII",
+        "Part IX",
+        "Part IX-A",
+        "Part X"
+      ],
+      "hi": [
+        "भाग VIII",
+        "भाग IX",
+        "भाग IX-A",
+        "भाग X"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Part IX (Articles 243–243O) was added by the 73rd Amendment for Panchayats. Part IX-A covers Municipalities and Part VIII the Union Territories.",
+      "hi": "भाग IX (अनुच्छेद 243–243O) 73वें संशोधन द्वारा पंचायतों के लिए जोड़ा गया। भाग IX-A नगरपालिकाओं और भाग VIII केंद्रशासित प्रदेशों से संबंधित है।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-007",
+    "section": "ga",
+    "topic": "polity",
+    "topicName": {
+      "en": "Emergency Provisions",
+      "hi": "आपातकालीन उपबंध"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "What is the quorum required for a sitting of the Lok Sabha?",
+      "hi": "लोकसभा की बैठक के लिए आवश्यक गणपूर्ति (कोरम) कितनी है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "One-fourth of the total members",
+        "One-third of the total members",
+        "One-tenth of the total members",
+        "Half of the total members"
+      ],
+      "hi": [
+        "कुल सदस्यों का एक-चौथाई",
+        "कुल सदस्यों का एक-तिहाई",
+        "कुल सदस्यों का दसवाँ भाग",
+        "कुल सदस्यों का आधा"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Under Article 100, the quorum for either House of Parliament is one-tenth of its total membership, including the presiding officer.",
+      "hi": "अनुच्छेद 100 के अनुसार संसद के किसी भी सदन की गणपूर्ति, पीठासीन अधिकारी सहित, कुल सदस्यों का दसवाँ भाग है।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-008",
+    "section": "ga",
+    "topic": "history",
+    "topicName": {
+      "en": "National Movements",
+      "hi": "राष्ट्रीय आंदोलन"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Where did Gautama Buddha attain enlightenment?",
+      "hi": "गौतम बुद्ध को ज्ञान (बोधि) कहाँ प्राप्त हुआ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Bodh Gaya",
+        "Sarnath",
+        "Kushinagar",
+        "Lumbini"
+      ],
+      "hi": [
+        "बोधगया",
+        "सारनाथ",
+        "कुशीनगर",
+        "लुम्बिनी"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Buddha attained enlightenment under the Bodhi tree at Bodh Gaya. He was born at Lumbini, gave his first sermon at Sarnath and attained mahaparinirvana at Kushinagar.",
+      "hi": "बुद्ध को बोधगया में बोधि वृक्ष के नीचे ज्ञान प्राप्त हुआ। उनका जन्म लुम्बिनी में, पहला उपदेश सारनाथ में और महापरिनिर्वाण कुशीनगर में हुआ।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-009",
+    "section": "ga",
+    "topic": "history",
+    "topicName": {
+      "en": "National Movements",
+      "hi": "राष्ट्रीय आंदोलन"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Who founded the Maurya dynasty?",
+      "hi": "मौर्य वंश की स्थापना किसने की?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Bindusara",
+        "Chandragupta Maurya",
+        "Ashoka",
+        "Bimbisara"
+      ],
+      "hi": [
+        "बिंदुसार",
+        "चंद्रगुप्त मौर्य",
+        "अशोक",
+        "बिंबिसार"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Chandragupta Maurya founded the Maurya dynasty around 321 BCE after defeating the Nandas, with the help of Chanakya. Bimbisara belonged to the earlier Haryanka dynasty.",
+      "hi": "चंद्रगुप्त मौर्य ने चाणक्य की सहायता से नंदों को हराकर लगभग 321 ई.पू. में मौर्य वंश की स्थापना की। बिंबिसार पूर्ववर्ती हर्यक वंश के थे।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-010",
+    "section": "ga",
+    "topic": "history",
+    "topicName": {
+      "en": "National Movements",
+      "hi": "राष्ट्रीय आंदोलन"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "In which year was the Kalinga War, which changed Emperor Ashoka, fought?",
+      "hi": "सम्राट अशोक का हृदय-परिवर्तन करने वाला कलिंग युद्ध किस वर्ष लड़ा गया?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "273 BCE",
+        "232 BCE",
+        "261 BCE",
+        "305 BCE"
+      ],
+      "hi": [
+        "273 ई.पू.",
+        "232 ई.पू.",
+        "261 ई.पू.",
+        "305 ई.पू."
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The Kalinga War was fought around 261 BCE. Its bloodshed led Ashoka to adopt Buddhism and the policy of Dhamma, as recorded in Rock Edict XIII.",
+      "hi": "कलिंग युद्ध लगभग 261 ई.पू. में लड़ा गया। इसके रक्तपात के बाद अशोक ने बौद्ध धर्म और धम्म की नीति अपनाई, जिसका उल्लेख शिलालेख XIII में है।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-011",
+    "section": "ga",
+    "topic": "history",
+    "topicName": {
+      "en": "National Movements",
+      "hi": "राष्ट्रीय आंदोलन"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "The ancient Nalanda University was founded by which Gupta ruler?",
+      "hi": "प्राचीन नालंदा विश्वविद्यालय की स्थापना किस गुप्त शासक ने की?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Harshavardhana",
+        "Ashoka",
+        "Kanishka",
+        "Kumaragupta I"
+      ],
+      "hi": [
+        "हर्षवर्धन",
+        "अशोक",
+        "कनिष्क",
+        "कुमारगुप्त प्रथम"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Nalanda Mahavihara in Bihar was founded in the 5th century CE by Kumaragupta I. Harshavardhana later patronised it, and Xuanzang studied there.",
+      "hi": "बिहार में नालंदा महाविहार की स्थापना 5वीं शताब्दी ई. में कुमारगुप्त प्रथम ने की। बाद में हर्षवर्धन ने इसे संरक्षण दिया और ह्वेनसांग ने यहाँ अध्ययन किया।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-012",
+    "section": "ga",
+    "topic": "history",
+    "topicName": {
+      "en": "National Movements",
+      "hi": "राष्ट्रीय आंदोलन"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Sangam literature is associated with which language?",
+      "hi": "संगम साहित्य किस भाषा से संबंधित है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Tamil",
+        "Telugu",
+        "Kannada",
+        "Malayalam"
+      ],
+      "hi": [
+        "तमिल",
+        "तेलुगु",
+        "कन्नड़",
+        "मलयालम"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Sangam literature is the earliest Tamil literature, composed in three assemblies (sangams) of poets under the patronage of the Pandya kings of Madurai.",
+      "hi": "संगम साहित्य सबसे प्राचीन तमिल साहित्य है, जो मदुरै के पांड्य राजाओं के संरक्षण में कवियों की तीन सभाओं (संगमों) में रचा गया।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-013",
+    "section": "ga",
+    "topic": "medieval-history",
+    "topicName": {
+      "en": "Medieval History",
+      "hi": "मध्यकालीन इतिहास"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "In the First Battle of Panipat (1526), Babur defeated:",
+      "hi": "पानीपत के प्रथम युद्ध (1526) में बाबर ने किसे हराया?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Hemu",
+        "Ibrahim Lodi",
+        "Rana Sanga",
+        "Sher Shah Suri"
+      ],
+      "hi": [
+        "हेमू",
+        "इब्राहिम लोदी",
+        "राणा सांगा",
+        "शेरशाह सूरी"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Babur defeated Ibrahim Lodi, the last Delhi Sultan, in 1526 and founded the Mughal Empire. He defeated Rana Sanga at Khanwa in 1527; Akbar’s forces defeated Hemu at Panipat in 1556.",
+      "hi": "बाबर ने 1526 में अंतिम दिल्ली सुल्तान इब्राहिम लोदी को हराकर मुग़ल साम्राज्य की स्थापना की। उसने 1527 में खानवा में राणा सांगा को हराया; 1556 में पानीपत में अकबर की सेना ने हेमू को हराया।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-014",
+    "section": "ga",
+    "topic": "medieval-history",
+    "topicName": {
+      "en": "Medieval History",
+      "hi": "मध्यकालीन इतिहास"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Construction of the Qutub Minar in Delhi was started by:",
+      "hi": "दिल्ली में कुतुब मीनार का निर्माण किसने शुरू करवाया?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Qutb-ud-din Aibak",
+        "Iltutmish",
+        "Alauddin Khilji",
+        "Balban"
+      ],
+      "hi": [
+        "कुतुबुद्दीन ऐबक",
+        "इल्तुतमिश",
+        "अलाउद्दीन खिलजी",
+        "बलबन"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Qutb-ud-din Aibak began the Qutub Minar around 1199; his successor Iltutmish completed it. It is a UNESCO World Heritage Site.",
+      "hi": "कुतुबुद्दीन ऐबक ने लगभग 1199 में कुतुब मीनार का निर्माण शुरू किया; उसके उत्तराधिकारी इल्तुतमिश ने इसे पूरा किया। यह यूनेस्को विश्व धरोहर स्थल है।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-015",
+    "section": "ga",
+    "topic": "medieval-history",
+    "topicName": {
+      "en": "Medieval History",
+      "hi": "मध्यकालीन इतिहास"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Which ruler introduced the silver coin called the 'Rupiya'?",
+      "hi": "'रुपया' नामक चाँदी का सिक्का किस शासक ने चलाया?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Akbar",
+        "Babur",
+        "Sher Shah Suri",
+        "Balban"
+      ],
+      "hi": [
+        "अकबर",
+        "बाबर",
+        "शेरशाह सूरी",
+        "बलबन"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Sher Shah Suri (1540–45) issued the silver Rupiya, the forerunner of the modern rupee. He also rebuilt the Grand Trunk Road.",
+      "hi": "शेरशाह सूरी (1540–45) ने चाँदी का रुपया चलाया, जो आधुनिक रुपये का पूर्वज है। उसने ग्रैंड ट्रंक रोड का भी पुनर्निर्माण कराया।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-016",
+    "section": "ga",
+    "topic": "medieval-history",
+    "topicName": {
+      "en": "Medieval History",
+      "hi": "मध्यकालीन इतिहास"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "The Vijayanagara Empire was founded in 1336 by:",
+      "hi": "विजयनगर साम्राज्य की स्थापना 1336 में किसने की?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Krishnadeva Raya",
+        "Devaraya II",
+        "Pulakeshin II",
+        "Harihara and Bukka"
+      ],
+      "hi": [
+        "कृष्णदेव राय",
+        "देवराय द्वितीय",
+        "पुलकेशिन द्वितीय",
+        "हरिहर और बुक्का"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "The brothers Harihara I and Bukka Raya founded Vijayanagara (capital Hampi) in 1336. Krishnadeva Raya (1509–29) was its most famous ruler.",
+      "hi": "भाइयों हरिहर प्रथम और बुक्का राय ने 1336 में विजयनगर (राजधानी हम्पी) की स्थापना की। कृष्णदेव राय (1509–29) इसके सबसे प्रसिद्ध शासक थे।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-017",
+    "section": "ga",
+    "topic": "modern-history",
+    "topicName": {
+      "en": "Modern History",
+      "hi": "आधुनिक इतिहास"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "The Indian National Congress was founded in 1885 by:",
+      "hi": "भारतीय राष्ट्रीय कांग्रेस की स्थापना 1885 में किसने की?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "A. O. Hume",
+        "Dadabhai Naoroji",
+        "W. C. Bonnerjee",
+        "Surendranath Banerjee"
+      ],
+      "hi": [
+        "ए. ओ. ह्यूम",
+        "दादाभाई नौरोजी",
+        "डब्ल्यू. सी. बनर्जी",
+        "सुरेंद्रनाथ बनर्जी"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Allan Octavian Hume, a retired British civil servant, founded the Congress in 1885. W. C. Bonnerjee presided over its first session in Bombay.",
+      "hi": "सेवानिवृत्त ब्रिटिश सिविल सेवक एलन ऑक्टेवियन ह्यूम ने 1885 में कांग्रेस की स्थापना की। बंबई में इसके पहले अधिवेशन की अध्यक्षता डब्ल्यू. सी. बनर्जी ने की।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-018",
+    "section": "ga",
+    "topic": "modern-history",
+    "topicName": {
+      "en": "Modern History",
+      "hi": "आधुनिक इतिहास"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "In which year did the Jallianwala Bagh massacre take place?",
+      "hi": "जलियाँवाला बाग हत्याकांड किस वर्ष हुआ?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "1917",
+        "1919",
+        "1921",
+        "1930"
+      ],
+      "hi": [
+        "1917",
+        "1919",
+        "1921",
+        "1930"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "On 13 April 1919 (Baisakhi), troops under General Dyer fired on an unarmed crowd at Jallianwala Bagh, Amritsar, protesting the Rowlatt Act.",
+      "hi": "13 अप्रैल 1919 (बैसाखी) को जनरल डायर के सैनिकों ने अमृतसर के जलियाँवाला बाग में रौलट एक्ट का विरोध कर रही निहत्थी भीड़ पर गोली चलाई।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-019",
+    "section": "ga",
+    "topic": "modern-history",
+    "topicName": {
+      "en": "Modern History",
+      "hi": "आधुनिक इतिहास"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "On which date did Mahatma Gandhi begin the Dandi March from Sabarmati Ashram?",
+      "hi": "महात्मा गांधी ने साबरमती आश्रम से दांडी यात्रा किस तिथि को शुरू की?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "26 January 1930",
+        "6 April 1930",
+        "12 March 1930",
+        "8 August 1942"
+      ],
+      "hi": [
+        "26 जनवरी 1930",
+        "6 अप्रैल 1930",
+        "12 मार्च 1930",
+        "8 अगस्त 1942"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The march began on 12 March 1930; Gandhi broke the salt law at Dandi on 6 April 1930, starting the Civil Disobedience Movement.",
+      "hi": "यात्रा 12 मार्च 1930 को शुरू हुई; गांधीजी ने 6 अप्रैल 1930 को दांडी में नमक कानून तोड़ा और सविनय अवज्ञा आंदोलन शुरू हुआ।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-020",
+    "section": "ga",
+    "topic": "modern-history",
+    "topicName": {
+      "en": "Modern History",
+      "hi": "आधुनिक इतिहास"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "The Partition of Bengal (1905) was carried out by which Viceroy?",
+      "hi": "बंगाल का विभाजन (1905) किस वायसराय ने किया?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Lord Ripon",
+        "Lord Dalhousie",
+        "Lord Minto",
+        "Lord Curzon"
+      ],
+      "hi": [
+        "लॉर्ड रिपन",
+        "लॉर्ड डलहौजी",
+        "लॉर्ड मिंटो",
+        "लॉर्ड कर्ज़न"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Lord Curzon partitioned Bengal in 1905, which triggered the Swadeshi Movement. The partition was annulled in 1911.",
+      "hi": "लॉर्ड कर्ज़न ने 1905 में बंगाल का विभाजन किया, जिससे स्वदेशी आंदोलन शुरू हुआ। 1911 में विभाजन रद्द कर दिया गया।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-021",
+    "section": "ga",
+    "topic": "modern-history",
+    "topicName": {
+      "en": "Modern History",
+      "hi": "आधुनिक इतिहास"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Who gave the slogan 'Give me blood, and I will give you freedom'?",
+      "hi": "'तुम मुझे खून दो, मैं तुम्हें आज़ादी दूँगा' का नारा किसने दिया?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Subhas Chandra Bose",
+        "Bhagat Singh",
+        "Chandra Shekhar Azad",
+        "Lala Lajpat Rai"
+      ],
+      "hi": [
+        "सुभाष चंद्र बोस",
+        "भगत सिंह",
+        "चंद्रशेखर आज़ाद",
+        "लाला लाजपत राय"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Subhas Chandra Bose gave this call to the Indian National Army (Azad Hind Fauj) in 1944. He also popularised the slogan \"Jai Hind\".",
+      "hi": "सुभाष चंद्र बोस ने 1944 में आज़ाद हिंद फ़ौज को यह आह्वान दिया। उन्होंने \"जय हिंद\" नारे को भी लोकप्रिय बनाया।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-022",
+    "section": "ga",
+    "topic": "modern-history",
+    "topicName": {
+      "en": "Modern History",
+      "hi": "आधुनिक इतिहास"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Who was the first and only Indian Governor-General of independent India?",
+      "hi": "स्वतंत्र भारत के पहले और एकमात्र भारतीय गवर्नर-जनरल कौन थे?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Lord Mountbatten",
+        "C. Rajagopalachari",
+        "Dr. Rajendra Prasad",
+        "Sardar Vallabhbhai Patel"
+      ],
+      "hi": [
+        "लॉर्ड माउंटबेटन",
+        "सी. राजगोपालाचारी",
+        "डॉ. राजेंद्र प्रसाद",
+        "सरदार वल्लभभाई पटेल"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "C. Rajagopalachari succeeded Lord Mountbatten in June 1948 and held the post until it was abolished on 26 January 1950.",
+      "hi": "सी. राजगोपालाचारी जून 1948 में लॉर्ड माउंटबेटन के उत्तराधिकारी बने और 26 जनवरी 1950 को पद समाप्त होने तक इस पर रहे।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-023",
+    "section": "ga",
+    "topic": "geography",
+    "topicName": {
+      "en": "Mineral Resources",
+      "hi": "खनिज संसाधन"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Which is the largest State of India by area?",
+      "hi": "क्षेत्रफल की दृष्टि से भारत का सबसे बड़ा राज्य कौन सा है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Rajasthan",
+        "Uttar Pradesh"
+      ],
+      "hi": [
+        "मध्य प्रदेश",
+        "महाराष्ट्र",
+        "राजस्थान",
+        "उत्तर प्रदेश"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Rajasthan (about 3.42 lakh sq km) is the largest State, followed by Madhya Pradesh and Maharashtra. Uttar Pradesh is the most populous.",
+      "hi": "राजस्थान (लगभग 3.42 लाख वर्ग किमी) सबसे बड़ा राज्य है; इसके बाद मध्य प्रदेश और महाराष्ट्र हैं। उत्तर प्रदेश सबसे अधिक जनसंख्या वाला है।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-024",
+    "section": "ga",
+    "topic": "geography",
+    "topicName": {
+      "en": "Mineral Resources",
+      "hi": "खनिज संसाधन"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Which is the largest freshwater lake in India?",
+      "hi": "भारत की सबसे बड़ी मीठे पानी की झील कौन सी है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Wular Lake",
+        "Dal Lake",
+        "Chilika Lake",
+        "Sambhar Lake"
+      ],
+      "hi": [
+        "वुलर झील",
+        "डल झील",
+        "चिल्का झील",
+        "सांभर झील"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Wular Lake in Jammu and Kashmir, fed by the Jhelum, is the largest freshwater lake. Chilika is a brackish-water lagoon and Sambhar is a salt lake.",
+      "hi": "जम्मू-कश्मीर की वुलर झील, जिसे झेलम पोषित करती है, सबसे बड़ी मीठे पानी की झील है। चिल्का खारे पानी का लैगून और सांभर नमक की झील है।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-025",
+    "section": "ga",
+    "topic": "geography",
+    "topicName": {
+      "en": "Mineral Resources",
+      "hi": "खनिज संसाधन"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "The Tropic of Cancer passes through how many Indian States?",
+      "hi": "कर्क रेखा भारत के कितने राज्यों से होकर गुजरती है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "6",
+        "7",
+        "9",
+        "8"
+      ],
+      "hi": [
+        "6",
+        "7",
+        "9",
+        "8"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "It passes through 8 States: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram.",
+      "hi": "यह 8 राज्यों से गुजरती है: गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा और मिज़ोरम।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-026",
+    "section": "ga",
+    "topic": "geography",
+    "topicName": {
+      "en": "Mineral Resources",
+      "hi": "खनिज संसाधन"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Loktak Lake, known for its floating 'phumdis', is in which State?",
+      "hi": "तैरते हुए 'फुमदी' के लिए प्रसिद्ध लोकटक झील किस राज्य में है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Assam",
+        "Manipur",
+        "Mizoram",
+        "Meghalaya"
+      ],
+      "hi": [
+        "असम",
+        "मणिपुर",
+        "मिज़ोरम",
+        "मेघालय"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Loktak Lake is in Manipur. Keibul Lamjao, the world’s only floating national park and home of the sangai deer, lies on its phumdis.",
+      "hi": "लोकटक झील मणिपुर में है। विश्व का एकमात्र तैरता राष्ट्रीय उद्यान केइबुल लामजाओ, जो संगाई हिरण का घर है, इसी के फुमदी पर है।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-027",
+    "section": "ga",
+    "topic": "geography",
+    "topicName": {
+      "en": "Mineral Resources",
+      "hi": "खनिज संसाधन"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Which is the southernmost point of India?",
+      "hi": "भारत का सबसे दक्षिणी बिंदु कौन सा है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Kanyakumari",
+        "Rameswaram",
+        "Indira Point",
+        "Port Blair"
+      ],
+      "hi": [
+        "कन्याकुमारी",
+        "रामेश्वरम",
+        "इंदिरा पॉइंट",
+        "पोर्ट ब्लेयर"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Indira Point on Great Nicobar Island is India’s southernmost point. Kanyakumari is the southern tip of the mainland.",
+      "hi": "ग्रेट निकोबार द्वीप पर इंदिरा पॉइंट भारत का सबसे दक्षिणी बिंदु है। कन्याकुमारी मुख्य भूमि का दक्षिणी छोर है।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-028",
+    "section": "ga",
+    "topic": "geography",
+    "topicName": {
+      "en": "Mineral Resources",
+      "hi": "खनिज संसाधन"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Mawsynram, one of the wettest places on Earth, is in which State?",
+      "hi": "पृथ्वी के सबसे अधिक वर्षा वाले स्थानों में से एक, मासिनराम किस राज्य में है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Meghalaya",
+        "Assam",
+        "Arunachal Pradesh",
+        "Sikkim"
+      ],
+      "hi": [
+        "मेघालय",
+        "असम",
+        "अरुणाचल प्रदेश",
+        "सिक्किम"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Mawsynram and nearby Cherrapunji (Sohra) in the Khasi Hills of Meghalaya receive extremely heavy rain from moist winds rising over the hills.",
+      "hi": "मेघालय की खासी पहाड़ियों में स्थित मासिनराम और पास का चेरापूंजी (सोहरा) पहाड़ियों पर चढ़ती नम हवाओं के कारण अत्यधिक वर्षा प्राप्त करते हैं।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-029",
+    "section": "ga",
+    "topic": "geography",
+    "topicName": {
+      "en": "Mineral Resources",
+      "hi": "खनिज संसाधन"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Which river is called the 'Dakshin Ganga'?",
+      "hi": "किस नदी को 'दक्षिण गंगा' कहा जाता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Krishna",
+        "Godavari",
+        "Kaveri",
+        "Mahanadi"
+      ],
+      "hi": [
+        "कृष्णा",
+        "गोदावरी",
+        "कावेरी",
+        "महानदी"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The Godavari, the longest river of peninsular India (about 1,465 km), is called the Dakshin Ganga. It rises at Trimbakeshwar in Maharashtra.",
+      "hi": "प्रायद्वीपीय भारत की सबसे लंबी नदी गोदावरी (लगभग 1,465 किमी) को दक्षिण गंगा कहा जाता है। यह महाराष्ट्र के त्र्यंबकेश्वर से निकलती है।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-030",
+    "section": "ga",
+    "topic": "world-geo",
+    "topicName": {
+      "en": "World Geography",
+      "hi": "विश्व भूगोल"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Which is the largest ocean in the world?",
+      "hi": "विश्व का सबसे बड़ा महासागर कौन सा है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Atlantic Ocean",
+        "Indian Ocean",
+        "Arctic Ocean",
+        "Pacific Ocean"
+      ],
+      "hi": [
+        "अटलांटिक महासागर",
+        "हिंद महासागर",
+        "आर्कटिक महासागर",
+        "प्रशांत महासागर"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "The Pacific Ocean is the largest and deepest; the Mariana Trench lies in it. The Arctic is the smallest.",
+      "hi": "प्रशांत महासागर सबसे बड़ा और सबसे गहरा है; मारियाना गर्त इसी में है। आर्कटिक सबसे छोटा है।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-031",
+    "section": "ga",
+    "topic": "world-geo",
+    "topicName": {
+      "en": "World Geography",
+      "hi": "विश्व भूगोल"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Which is the largest hot desert in the world?",
+      "hi": "विश्व का सबसे बड़ा गर्म मरुस्थल कौन सा है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Sahara",
+        "Thar",
+        "Gobi",
+        "Kalahari"
+      ],
+      "hi": [
+        "सहारा",
+        "थार",
+        "गोबी",
+        "कालाहारी"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "The Sahara in North Africa is the largest hot desert. Antarctica, a cold desert, is larger overall. The Gobi is a cold desert in Asia.",
+      "hi": "उत्तरी अफ़्रीका का सहारा सबसे बड़ा गर्म मरुस्थल है। ठंडा मरुस्थल अंटार्कटिका कुल मिलाकर इससे बड़ा है। गोबी एशिया का ठंडा मरुस्थल है।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-032",
+    "section": "ga",
+    "topic": "world-geo",
+    "topicName": {
+      "en": "World Geography",
+      "hi": "विश्व भूगोल"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Which line marks the boundary between India and Pakistan?",
+      "hi": "कौन सी रेखा भारत और पाकिस्तान के बीच की सीमा है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "McMahon Line",
+        "Durand Line",
+        "Radcliffe Line",
+        "38th Parallel"
+      ],
+      "hi": [
+        "मैकमोहन रेखा",
+        "डूरंड रेखा",
+        "रेडक्लिफ़ रेखा",
+        "38वीं समानांतर रेखा"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "The Radcliffe Line (1947) separates India and Pakistan. The McMahon Line is the India–China border in the east, and the Durand Line separates Pakistan and Afghanistan.",
+      "hi": "रेडक्लिफ़ रेखा (1947) भारत और पाकिस्तान को अलग करती है। मैकमोहन रेखा पूर्व में भारत–चीन सीमा है और डूरंड रेखा पाकिस्तान–अफ़ग़ानिस्तान को अलग करती है।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-033",
+    "section": "ga",
+    "topic": "economy",
+    "topicName": {
+      "en": "Inflation & Banking",
+      "hi": "मुद्रास्फीति एवं बैंकिंग"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Which body regulates the insurance sector in India?",
+      "hi": "भारत में बीमा क्षेत्र का नियामक कौन है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "SEBI",
+        "IRDAI",
+        "PFRDA",
+        "NABARD"
+      ],
+      "hi": [
+        "सेबी",
+        "आईआरडीएआई",
+        "पीएफआरडीए",
+        "नाबार्ड"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "The Insurance Regulatory and Development Authority of India (IRDAI), set up in 1999, regulates insurance. SEBI regulates securities and PFRDA regulates pensions.",
+      "hi": "भारतीय बीमा विनियामक और विकास प्राधिकरण (IRDAI), जिसकी स्थापना 1999 में हुई, बीमा क्षेत्र को नियंत्रित करता है। सेबी प्रतिभूतियों और PFRDA पेंशन क्षेत्र का नियामक है।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-034",
+    "section": "ga",
+    "topic": "economy",
+    "topicName": {
+      "en": "Inflation & Banking",
+      "hi": "मुद्रास्फीति एवं बैंकिंग"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "In India, 'fiscal policy' (taxation and government spending) is framed by:",
+      "hi": "भारत में 'राजकोषीय नीति' (कराधान और सरकारी व्यय) कौन बनाता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "The Ministry of Finance",
+        "The Reserve Bank of India",
+        "SEBI",
+        "NITI Aayog"
+      ],
+      "hi": [
+        "वित्त मंत्रालय",
+        "भारतीय रिज़र्व बैंक",
+        "सेबी",
+        "नीति आयोग"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "Fiscal policy — taxes, spending and borrowing — is set by the government through the Ministry of Finance and the Union Budget. Monetary policy is set by the RBI.",
+      "hi": "राजकोषीय नीति — कर, व्यय और उधार — सरकार वित्त मंत्रालय और केंद्रीय बजट के माध्यम से तय करती है। मौद्रिक नीति RBI तय करता है।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-035",
+    "section": "ga",
+    "topic": "economy",
+    "topicName": {
+      "en": "Inflation & Banking",
+      "hi": "मुद्रास्फीति एवं बैंकिंग"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "In which year was the 'Make in India' initiative launched?",
+      "hi": "'मेक इन इंडिया' पहल किस वर्ष शुरू की गई?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "2012",
+        "2016",
+        "2014",
+        "2015"
+      ],
+      "hi": [
+        "2012",
+        "2016",
+        "2014",
+        "2015"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "'Make in India' was launched on 25 September 2014 to make India a global manufacturing hub and attract investment.",
+      "hi": "'मेक इन इंडिया' 25 सितंबर 2014 को भारत को वैश्विक विनिर्माण केंद्र बनाने और निवेश आकर्षित करने के लिए शुरू की गई।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-036",
+    "section": "ga",
+    "topic": "economy",
+    "topicName": {
+      "en": "Inflation & Banking",
+      "hi": "मुद्रास्फीति एवं बैंकिंग"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "The 'Golden Revolution' in India is associated with:",
+      "hi": "भारत में 'स्वर्णिम क्रांति' किससे संबंधित है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Fisheries",
+        "Milk production",
+        "Oilseeds",
+        "Horticulture and honey"
+      ],
+      "hi": [
+        "मत्स्य पालन",
+        "दुग्ध उत्पादन",
+        "तिलहन",
+        "बागवानी और शहद"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "The Golden Revolution refers to growth in horticulture (fruits, vegetables) and honey production. Blue is fisheries, White is milk and Yellow is oilseeds.",
+      "hi": "स्वर्णिम क्रांति बागवानी (फल, सब्ज़ियाँ) और शहद उत्पादन में वृद्धि से जुड़ी है। नीली क्रांति मत्स्य, श्वेत क्रांति दूध और पीली क्रांति तिलहन से संबंधित है।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-037",
+    "section": "ga",
+    "topic": "current",
+    "topicName": {
+      "en": "Current Affairs & Sci-Tech",
+      "hi": "समसामयिकी एवं विज्ञान"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Who was appointed the 26th Governor of the Reserve Bank of India in December 2024?",
+      "hi": "दिसंबर 2024 में भारतीय रिज़र्व बैंक के 26वें गवर्नर के रूप में किसे नियुक्त किया गया?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Shaktikanta Das",
+        "Urjit Patel",
+        "Sanjay Malhotra",
+        "Raghuram Rajan"
+      ],
+      "hi": [
+        "शक्तिकांत दास",
+        "उर्जित पटेल",
+        "संजय मल्होत्रा",
+        "रघुराम राजन"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Sanjay Malhotra, then Revenue Secretary, took charge as the 26th RBI Governor on 11 December 2024, succeeding Shaktikanta Das.",
+      "hi": "तत्कालीन राजस्व सचिव संजय मल्होत्रा ने 11 दिसंबर 2024 को शक्तिकांत दास के बाद RBI के 26वें गवर्नर का पदभार संभाला।"
+    },
+    "asOf": "2024-12"
+  },
+  {
+    "id": "cgl-bank-ga-038",
+    "section": "ga",
+    "topic": "science",
+    "topicName": {
+      "en": "Atmosphere & Env",
+      "hi": "पर्यावरण विज्ञान"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "What is the SI unit of frequency?",
+      "hi": "आवृत्ति का SI मात्रक क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Decibel",
+        "Hertz",
+        "Watt",
+        "Joule"
+      ],
+      "hi": [
+        "डेसिबल",
+        "हर्ट्ज़",
+        "वाट",
+        "जूल"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Frequency is measured in hertz (Hz), meaning cycles per second. The decibel measures sound intensity level.",
+      "hi": "आवृत्ति हर्ट्ज़ (Hz) में मापी जाती है, अर्थात् प्रति सेकंड चक्र। डेसिबल ध्वनि की तीव्रता का स्तर मापता है।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-039",
+    "section": "ga",
+    "topic": "science",
+    "topicName": {
+      "en": "Atmosphere & Env",
+      "hi": "पर्यावरण विज्ञान"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Which instrument is used to measure atmospheric pressure?",
+      "hi": "वायुमंडलीय दाब मापने के लिए किस यंत्र का उपयोग किया जाता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Hygrometer",
+        "Thermometer",
+        "Barometer",
+        "Anemometer"
+      ],
+      "hi": [
+        "हाइग्रोमीटर",
+        "थर्मामीटर",
+        "बैरोमीटर",
+        "एनीमोमीटर"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "A barometer measures atmospheric pressure. A hygrometer measures humidity and an anemometer measures wind speed.",
+      "hi": "बैरोमीटर वायुमंडलीय दाब मापता है। हाइग्रोमीटर आर्द्रता और एनीमोमीटर पवन की गति मापता है।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-040",
+    "section": "ga",
+    "topic": "science",
+    "topicName": {
+      "en": "Atmosphere & Env",
+      "hi": "पर्यावरण विज्ञान"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "A 'light year' is a unit of:",
+      "hi": "'प्रकाश वर्ष' किसका मात्रक है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Time",
+        "Speed",
+        "Intensity of light",
+        "Distance"
+      ],
+      "hi": [
+        "समय",
+        "चाल",
+        "प्रकाश की तीव्रता",
+        "दूरी"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "A light year is the distance light travels in one year, about 9.46 × 10¹² km. It is used for distances between stars.",
+      "hi": "प्रकाश वर्ष वह दूरी है जो प्रकाश एक वर्ष में तय करता है, लगभग 9.46 × 10¹² किमी। इसका उपयोग तारों के बीच की दूरी के लिए होता है।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-041",
+    "section": "ga",
+    "topic": "current",
+    "topicName": {
+      "en": "Current Affairs & Sci-Tech",
+      "hi": "समसामयिकी एवं विज्ञान"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Which country hosted the G20 Leaders’ Summit in November 2025, the first held in Africa?",
+      "hi": "नवंबर 2025 में अफ़्रीका में पहली बार आयोजित G20 नेताओं के शिखर सम्मेलन की मेज़बानी किस देश ने की?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "South Africa",
+        "Brazil",
+        "Nigeria",
+        "Egypt"
+      ],
+      "hi": [
+        "दक्षिण अफ़्रीका",
+        "ब्राज़ील",
+        "नाइजीरिया",
+        "मिस्र"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "South Africa hosted the G20 summit in Johannesburg on 22–23 November 2025, the first on African soil. Brazil hosted in 2024 and India in 2023.",
+      "hi": "दक्षिण अफ़्रीका ने 22–23 नवंबर 2025 को जोहान्सबर्ग में G20 शिखर सम्मेलन की मेज़बानी की, जो अफ़्रीकी धरती पर पहला था। ब्राज़ील ने 2024 और भारत ने 2023 में मेज़बानी की।"
+    },
+    "asOf": "2025-11"
+  },
+  {
+    "id": "cgl-bank-ga-042",
+    "section": "ga",
+    "topic": "chemistry",
+    "topicName": {
+      "en": "Chemistry",
+      "hi": "रसायन विज्ञान"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "What is the chemical formula of washing soda?",
+      "hi": "धावन सोडा (वॉशिंग सोडा) का रासायनिक सूत्र क्या है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "NaHCO₃",
+        "Na₂CO₃·10H₂O",
+        "CaCO₃",
+        "NaOH"
+      ],
+      "hi": [
+        "NaHCO₃",
+        "Na₂CO₃·10H₂O",
+        "CaCO₃",
+        "NaOH"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Washing soda is sodium carbonate decahydrate, Na₂CO₃·10H₂O. NaHCO₃ is baking soda, CaCO₃ is limestone and NaOH is caustic soda.",
+      "hi": "धावन सोडा सोडियम कार्बोनेट डेकाहाइड्रेट Na₂CO₃·10H₂O है। NaHCO₃ खाने का सोडा, CaCO₃ चूना पत्थर और NaOH कास्टिक सोडा है।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-043",
+    "section": "ga",
+    "topic": "chemistry",
+    "topicName": {
+      "en": "Chemistry",
+      "hi": "रसायन विज्ञान"
+    },
+    "difficulty": "moderate",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Which compound is added to LPG so that a gas leak can be detected by its smell?",
+      "hi": "LPG में कौन सा यौगिक मिलाया जाता है ताकि गैस रिसाव का पता गंध से लगाया जा सके?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Methane",
+        "Butane",
+        "Ethyl mercaptan",
+        "Hydrogen sulphide"
+      ],
+      "hi": [
+        "मीथेन",
+        "ब्यूटेन",
+        "एथिल मरकैप्टन",
+        "हाइड्रोजन सल्फ़ाइड"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "LPG (mainly butane and propane) is odourless, so a strong-smelling sulphur compound, ethyl mercaptan, is added to warn of leaks.",
+      "hi": "LPG (मुख्यतः ब्यूटेन और प्रोपेन) गंधहीन होती है, इसलिए रिसाव की चेतावनी के लिए तीव्र गंध वाला सल्फ़र यौगिक एथिल मरकैप्टन मिलाया जाता है।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-044",
+    "section": "ga",
+    "topic": "biology",
+    "topicName": {
+      "en": "Biology",
+      "hi": "जीव विज्ञान"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Which blood cells help the body fight infections?",
+      "hi": "कौन सी रक्त कोशिकाएँ शरीर को संक्रमण से लड़ने में मदद करती हैं?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Red blood cells",
+        "Platelets",
+        "Haemoglobin molecules",
+        "White blood cells"
+      ],
+      "hi": [
+        "लाल रक्त कोशिकाएँ",
+        "प्लेटलेट्स",
+        "हीमोग्लोबिन अणु",
+        "श्वेत रक्त कोशिकाएँ"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "White blood cells (leucocytes) defend the body against infection. Red blood cells carry oxygen and platelets help blood clot.",
+      "hi": "श्वेत रक्त कोशिकाएँ (ल्यूकोसाइट्स) संक्रमण से शरीर की रक्षा करती हैं। लाल रक्त कोशिकाएँ ऑक्सीजन ले जाती हैं और प्लेटलेट्स रक्त का थक्का बनाने में मदद करती हैं।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-045",
+    "section": "ga",
+    "topic": "biology",
+    "topicName": {
+      "en": "Biology",
+      "hi": "जीव विज्ञान"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Which is the largest organ of the human body?",
+      "hi": "मानव शरीर का सबसे बड़ा अंग कौन सा है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Skin",
+        "Liver",
+        "Brain",
+        "Lungs"
+      ],
+      "hi": [
+        "त्वचा",
+        "यकृत",
+        "मस्तिष्क",
+        "फेफड़े"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "The skin is the largest organ by area and weight. The liver is the largest internal organ and the largest gland.",
+      "hi": "क्षेत्रफल और भार के अनुसार त्वचा सबसे बड़ा अंग है। यकृत सबसे बड़ा आंतरिक अंग और सबसे बड़ी ग्रंथि है।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-046",
+    "section": "ga",
+    "topic": "biology",
+    "topicName": {
+      "en": "Biology",
+      "hi": "जीव विज्ञान"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "In which cell organelle does photosynthesis take place?",
+      "hi": "प्रकाश संश्लेषण कोशिका के किस अंगक में होता है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Mitochondria",
+        "Chloroplast",
+        "Ribosome",
+        "Nucleus"
+      ],
+      "hi": [
+        "माइटोकॉन्ड्रिया",
+        "हरितलवक (क्लोरोप्लास्ट)",
+        "राइबोसोम",
+        "केंद्रक"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Photosynthesis takes place in chloroplasts, which contain the green pigment chlorophyll.",
+      "hi": "प्रकाश संश्लेषण हरितलवक (क्लोरोप्लास्ट) में होता है, जिनमें हरा वर्णक क्लोरोफ़िल होता है।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-047",
+    "section": "ga",
+    "topic": "biology",
+    "topicName": {
+      "en": "Biology",
+      "hi": "जीव विज्ञान"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Penicillin, the first widely used antibiotic, was discovered by:",
+      "hi": "पहली व्यापक रूप से प्रयुक्त एंटीबायोटिक, पेनिसिलिन, की खोज किसने की?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Louis Pasteur",
+        "Edward Jenner",
+        "Alexander Fleming",
+        "Robert Koch"
+      ],
+      "hi": [
+        "लुई पाश्चर",
+        "एडवर्ड जेनर",
+        "अलेक्ज़ेंडर फ़्लेमिंग",
+        "रॉबर्ट कोच"
+      ]
+    },
+    "answer": 2,
+    "solution": {
+      "en": "Alexander Fleming discovered penicillin from the Penicillium mould in 1928. Edward Jenner developed the smallpox vaccine.",
+      "hi": "अलेक्ज़ेंडर फ़्लेमिंग ने 1928 में पेनिसिलियम फफूंद से पेनिसिलिन की खोज की। एडवर्ड जेनर ने चेचक का टीका विकसित किया।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-048",
+    "section": "ga",
+    "topic": "culture",
+    "topicName": {
+      "en": "Art & Culture",
+      "hi": "कला एवं संस्कृति"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Kuchipudi is a classical dance form of which State?",
+      "hi": "कुचिपुड़ी किस राज्य का शास्त्रीय नृत्य है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Tamil Nadu",
+        "Odisha",
+        "Kerala",
+        "Andhra Pradesh"
+      ],
+      "hi": [
+        "तमिलनाडु",
+        "ओडिशा",
+        "केरल",
+        "आंध्र प्रदेश"
+      ]
+    },
+    "answer": 3,
+    "solution": {
+      "en": "Kuchipudi takes its name from Kuchipudi village in Andhra Pradesh. Bharatanatyam is from Tamil Nadu, Odissi from Odisha and Kathakali from Kerala.",
+      "hi": "कुचिपुड़ी का नाम आंध्र प्रदेश के कुचिपुड़ी गाँव से पड़ा है। भरतनाट्यम तमिलनाडु, ओडिसी ओडिशा और कथकली केरल का नृत्य है।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-049",
+    "section": "ga",
+    "topic": "sports",
+    "topicName": {
+      "en": "Sports & Awards",
+      "hi": "खेलकूद एवं पुरस्कार"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "The Durand Cup is associated with which sport?",
+      "hi": "डूरंड कप किस खेल से संबंधित है?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Football",
+        "Hockey",
+        "Cricket",
+        "Badminton"
+      ],
+      "hi": [
+        "फ़ुटबॉल",
+        "हॉकी",
+        "क्रिकेट",
+        "बैडमिंटन"
+      ]
+    },
+    "answer": 0,
+    "solution": {
+      "en": "The Durand Cup, first held in 1888, is a football tournament and one of the oldest in the world.",
+      "hi": "1888 में पहली बार आयोजित डूरंड कप एक फ़ुटबॉल प्रतियोगिता है और विश्व की सबसे पुरानी प्रतियोगिताओं में से एक है।"
+    }
+  },
+  {
+    "id": "cgl-bank-ga-050",
+    "section": "ga",
+    "topic": "books",
+    "topicName": {
+      "en": "Books & Authors",
+      "hi": "पुस्तकें एवं लेखक"
+    },
+    "difficulty": "easy",
+    "pyqStyle": "CGL Tier-1 style",
+    "text": {
+      "en": "Who wrote 'The Discovery of India'?",
+      "hi": "'द डिस्कवरी ऑफ़ इंडिया' किसने लिखी?"
+    },
+    "image": null,
+    "options": {
+      "en": [
+        "Mahatma Gandhi",
+        "Jawaharlal Nehru",
+        "Rabindranath Tagore",
+        "B. R. Ambedkar"
+      ],
+      "hi": [
+        "महात्मा गांधी",
+        "जवाहरलाल नेहरू",
+        "रवींद्रनाथ टैगोर",
+        "बी. आर. आंबेडकर"
+      ]
+    },
+    "answer": 1,
+    "solution": {
+      "en": "Jawaharlal Nehru wrote The Discovery of India in Ahmednagar Fort prison in 1944. Gandhi wrote My Experiments with Truth.",
+      "hi": "जवाहरलाल नेहरू ने 1944 में अहमदनगर किले की जेल में द डिस्कवरी ऑफ़ इंडिया लिखी। गांधीजी ने सत्य के प्रयोग लिखी।"
+    }
+  }
+]
