@@ -1,0 +1,104 @@
+---
+// src/pages/uptet-signature-resize.astro
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import GoogleAnalytics from '../components/GoogleAnalytics.astro';
+import GoogleFonts from '../components/GoogleFonts.astro';
+import ThemeScript from '../components/ThemeScript.astro';
+import { SignatureTool } from '../components/SignatureTool';
+import FaqSection from '../components/FaqSection.astro';
+
+const pageTitle = "UPTET Signature Resize 10 to 20 KB (140×60 px JPG) | SignResize";
+const metaDescription = "Free in-browser UPTET 2026 signature resizer. Format your black-ink running-handwriting signature to strictly 10–20 KB JPG/JPEG. No capital letters. Window 24 Nov – 23 Dec 2026.";
+const canonicalUrl = "https://signresize.in/uptet-signature-resize/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+
+const faqs = [
+  {
+    q: "What is the exact UPTET 2026 signature size and format?",
+    a: "UPTET requires a scanned signature in JPG/JPEG format strictly between 10 KB and 20 KB (3.5 × 1.5 cm / 140 × 60 px canvas), signed in black ink on unruled white paper."
+  },
+  {
+    q: "Are capital letters allowed in the UPTET signature?",
+    a: "No. Do NOT sign in ALL CAPITAL / block letters. Your signature must be in natural running handwriting in black ink on plain white unruled paper, or the form risks rejection."
+  },
+  {
+    q: "What if my UPTET signature is under 10 KB?",
+    a: "Files under 10 KB are rejected by the UPTET upload validator. SignResize targets ~15 KB and automatically pads small scans up into the 10–20 KB band."
+  },
+  {
+    q: "Where can I resize my UPTET photo (20–50 KB)?",
+    a: "Use our dedicated UPTET Photo Resizer (/uptet-photo-resize/) or the combined UPTET Photo & Signature page (/uptet-photo-signature-resize/)."
+  }
+];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": faqs.map(f => ({
+    "@type": "Question",
+    "name": f.q,
+    "acceptedAnswer": { "@type": "Answer", "text": f.a }
+  }))
+};
+---
+
+<!doctype html>
+<html lang="en-IN" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={metaDescription} />
+    <meta name="keywords" content="uptet signature resize, uptet signature resize 10 to 20 kb, uptet 2026 signature size, uptet signature capital letters rule" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={metaDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:image" content={ogImageUrl} />
+    <GoogleFonts />
+    <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+  </head>
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased">
+    <Header />
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-10 space-y-8">
+      <section class="space-y-4">
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span class="px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20 font-semibold">
+            Live Window · 24 Nov – 23 Dec 2026
+          </span>
+          <span class="px-2.5 py-1 rounded-full bg-primary/10 text-primary border border-primary/20 font-semibold">
+            Checked 2026-11-28
+          </span>
+        </div>
+
+        <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground">
+          UPTET Signature Resizer <span class="text-primary">(10–20 KB JPG)</span>
+        </h1>
+        <p class="text-sm sm:text-base text-muted-foreground max-w-3xl leading-relaxed">
+          Compress and pad your UPTET 2026 signature to strictly <strong>10–20 KB JPG/JPEG</strong> (140×60 px). Also need photo? <a href="/uptet-photo-resize/" class="text-primary font-semibold hover:underline">UPTET Photo Resizer (20–50 KB) &rarr;</a>
+        </p>
+
+        <div class="rounded-xl border border-amber-500/40 bg-amber-500/10 p-3.5 text-xs text-amber-900 dark:text-amber-200 max-w-3xl">
+          <strong>⚠️ Mandatory Rule — No Capital Letters:</strong> Sign in <strong>natural running handwriting</strong> with black ink on unruled white paper. <strong>Do NOT sign in ALL CAPITAL / block letters</strong> — capital-letter signatures are rejected.
+        </div>
+      </section>
+
+      <section id="tool-workspace" class="scroll-mt-20">
+        <SignatureTool client:idle initialPresetId="uptet-signature" initialTargetType="signature" />
+      </section>
+
+      <section class="space-y-6">
+        <FaqSection faqs={faqs} title="UPTET Signature Resizer FAQs" />
+      </section>
+    </main>
+    <Footer />
+  </body>
+</html>

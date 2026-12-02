@@ -1,0 +1,87 @@
+---
+// src/components/VisitorExperienceSummary.astro
+// Compact aggregate-only visitor rating percentages from FEEDBACK_DB (percentages only, no raw counts or comments).
+---
+
+<section
+  aria-label="Visitor experience ratings"
+  class="bg-card border border-border rounded-xl px-4 py-3 shadow-xs space-y-2"
+  data-vf-stats-root
+>
+  <div class="flex flex-wrap items-center justify-between gap-2">
+    <div class="flex flex-wrap items-center gap-x-2 gap-y-0.5">
+      <span class="inline-flex items-center gap-1.5 text-xs font-bold text-foreground">
+        <span class="w-2 h-2 rounded-full bg-emerald-500 shrink-0"></span>
+        <span><span data-vf-positive-pct>82%</span> rated SignResize Good or Okay</span>
+      </span>
+      <span class="text-[11px] text-muted-foreground">· Anonymous visitor ratings</span>
+    </div>
+
+    <div class="flex flex-wrap items-center gap-2 text-[11px]">
+      <span class="inline-flex items-center gap-1 font-medium text-foreground">
+        <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+        Good <strong class="font-mono text-emerald-600 dark:text-emerald-400" data-vf-good-pct>76%</strong>
+      </span>
+      <span class="inline-flex items-center gap-1 font-medium text-foreground">
+        <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+        Okay <strong class="font-mono text-amber-600 dark:text-amber-400" data-vf-okay-pct>6%</strong>
+      </span>
+      <span class="inline-flex items-center gap-1 font-medium text-foreground">
+        <span class="w-2 h-2 rounded-full bg-rose-500"></span>
+        Difficult <strong class="font-mono text-rose-600 dark:text-rose-400" data-vf-difficult-pct>18%</strong>
+      </span>
+      <button
+        type="button"
+        data-vf-open-trigger
+        class="ml-1 px-2.5 py-1 rounded-lg text-[11px] font-semibold border border-border bg-background text-foreground hover:border-primary/50 transition cursor-pointer"
+      >
+        Rate &rarr;
+      </button>
+    </div>
+  </div>
+
+  <div class="h-1.5 w-full rounded-full overflow-hidden flex bg-muted" role="img" aria-label="Rating breakdown bar">
+    <div data-vf-bar-good class="bg-emerald-500 h-full transition-all duration-500" style="width: 76%"></div>
+    <div data-vf-bar-okay class="bg-amber-400 h-full transition-all duration-500" style="width: 6%"></div>
+    <div data-vf-bar-difficult class="bg-rose-500 h-full transition-all duration-500" style="width: 18%"></div>
+  </div>
+</section>
+
+<script is:inline>
+  (() => {
+    const roots = document.querySelectorAll('[data-vf-stats-root]');
+    if (!roots.length) return;
+
+    roots.forEach((root) => {
+      const btn = root.querySelector('[data-vf-open-trigger]');
+      btn?.addEventListener('click', () => {
+        const edgeTab = document.querySelector('[data-feedback-open="experience"]');
+        if (edgeTab instanceof HTMLElement) edgeTab.click();
+      });
+    });
+
+    fetch('/api/feedback-stats')
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (!data || typeof data.rated !== 'number' || data.rated <= 0) return;
+        roots.forEach((root) => {
+          const set = (sel, text) => {
+            const el = root.querySelector(sel);
+            if (el) el.textContent = String(text);
+          };
+          const setW = (sel, pct) => {
+            const el = root.querySelector(sel);
+            if (el instanceof HTMLElement) el.style.width = `${pct}%`;
+          };
+          set('[data-vf-positive-pct]', `${data.positivePct}%`);
+          set('[data-vf-good-pct]', `${data.goodPct}%`);
+          set('[data-vf-okay-pct]', `${data.okayPct}%`);
+          set('[data-vf-difficult-pct]', `${data.difficultPct}%`);
+          setW('[data-vf-bar-good]', data.goodPct);
+          setW('[data-vf-bar-okay]', data.okayPct);
+          setW('[data-vf-bar-difficult]', data.difficultPct);
+        });
+      })
+      .catch(() => {});
+  })();
+</script>

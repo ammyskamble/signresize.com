@@ -207,6 +207,18 @@ export default defineConfig({
         const modified = post && new Date((post.lastUpdated || post.publishDate).replace(/Sept\b/i, 'Sep'));
 
         if ([
+          '/uptet-photo-signature-resize/',
+          '/uptet-photo-resize/',
+          '/uptet-signature-resize/',
+          '/nda-signature-resize/',
+          '/nda-photo-resize/',
+          '/cds-signature-resize/',
+          '/cds-photo-resize/',
+          '/np/',
+          '/bd/'
+        ].includes(pathname)) {
+          item.lastmod = '2026-12-02';
+        } else if ([
           '/rrb-station-master-signature-resize/',
           '/sa/',
           '/sa/saudi-evisa-photo-resizer/',

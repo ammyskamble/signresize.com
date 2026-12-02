@@ -352,6 +352,10 @@ const PRESET_ALIASES: Record<string, string> = {
   'cds-sign': 'cds-signature',
   'cds-signature': 'cds-signature',
   'cds-photo': 'cds-photo',
+  'upsc-direct-recruitment': 'upsc-direct-recruitment-photo',
+  'upsc-dr': 'upsc-direct-recruitment-photo',
+  'upsc-direct-recruitment-photo': 'upsc-direct-recruitment-photo',
+  'upsc-direct-recruitment-signature': 'upsc-direct-recruitment-signature',
   agniveer: 'agniveer-recruitment',
   coastguard: 'indian-coast-guard',
   wbpsc: 'wbpsc-west-bengal',
@@ -376,6 +380,10 @@ const PRESET_ALIASES: Record<string, string> = {
   'samiksha-adhikari': 'uppsc-ro-aro-signature',
   'uppsc-ro-aro-photo': 'uppsc-ro-aro-photo',
   'uppsc-ro-aro-thumb': 'uppsc-ro-aro-thumb',
+  'uppsc-pcs-j': 'uppsc-pcs-j-photo',
+  'pcs-j': 'uppsc-pcs-j-photo',
+  'uppsc-pcs-j-photo': 'uppsc-pcs-j-photo',
+  'uppsc-pcs-j-signature': 'uppsc-pcs-j-signature',
   bpsc: 'bpsc',
   mpsc: 'mpsc',
   appsc: 'appsc-preset',
@@ -441,6 +449,7 @@ const PRESET_ALIASES: Record<string, string> = {
   kuet: 'kuet-admission-photo-bd',
   'kuet-admission': 'kuet-admission-photo-bd',
   'kuet-photo': 'kuet-admission-photo-bd',
+  'kuet-sign': 'kuet-admission-sign-bd',
   ruet: 'ruet-admission-photo-bd',
   'ruet-admission': 'ruet-admission-photo-bd',
   'ruet-photo': 'ruet-admission-photo-bd',
@@ -1157,6 +1166,12 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
         targetPreset = DOCUMENT_PRESETS.find(p => p.id === 'ibps-handwritten-declaration') || DOCUMENT_PRESETS.find(p => p.id === 'handwritten-declaration');
       }
     }
+    // 5a. UPSC Direct Recruitment (URN + CAF): photo + triple signature pair
+    else if (examAnchor.startsWith('upsc-direct-recruitment')) {
+      if (newType === 'signature') targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'upsc-direct-recruitment-signature');
+      else if (newType === 'photo') targetPreset = PHOTO_PRESETS.find(p => p.id === 'upsc-direct-recruitment-photo');
+      else if (newType === 'document') targetPreset = DOCUMENT_PRESETS.find(p => p.id === 'id-proof-card' || p.id === 'degree-certificate');
+    }
     // 5b. UPSC NDA & NA
     else if (examAnchor.includes('nda') || matchesExam('nda', 'national defence academy')) {
       if (newType === 'signature') targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'nda-signature');
@@ -1353,6 +1368,11 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
       else targetPreset = DOCUMENT_PRESETS.find(p => p.id === 'appsc-document');
     }
     // 24. State Public Service Commissions (UPPSC, BPSC, MPSC, RPSC, KPSC, OPSC, GPSC, etc.)
+    else if (examAnchor.startsWith('uppsc-pcs-j')) {
+      // PCS-J 2026 is OTR-based: photo and signature only, no combined or document mode.
+      if (newType === 'signature') targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'uppsc-pcs-j-signature');
+      else targetPreset = PHOTO_PRESETS.find(p => p.id === 'uppsc-pcs-j-photo');
+    }
     else if (examAnchor === 'uppsc' || examAnchor.startsWith('uppsc-ro-aro')) {
       if (newType === 'signature') targetPreset = SIGNATURE_PRESETS.find(p => p.id === (examAnchor === 'uppsc' ? 'uppsc' : 'uppsc-ro-aro-signature'));
       else if (newType === 'photo') targetPreset = PHOTO_PRESETS.find(p => p.id === 'uppsc-ro-aro-photo');
@@ -1443,6 +1463,8 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
   }, [applyPreset, isSampleImage, sourceImage, loadSampleGenerators, focusedWorkspace, selectedPreset, resolvedPreset, initialPresetId, effectivePresetPropId]);
 
   const isJam2027Active = selectedPreset?.id === 'iit-jam' || selectedPreset?.id === 'iit-jam-photo';
+  const isUppscPcsJActive = selectedPreset?.id?.startsWith('uppsc-pcs-j') ?? false;
+  const twoModeTabsOnly = isJam2027Active || isUppscPcsJActive;
   const isNtpcActive = selectedPreset?.id === 'rrb-ntpc';
   const isStationMasterActive = selectedPreset?.id === 'rrb-station-master';
   const isIbpsActive = Boolean(
@@ -3339,7 +3361,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
         { id: 'teletalk-bd', short: 'Teletalk Photo', label: 'Teletalk Photo 300×300', specs: '300×300 • ≤100 KB' },
         { id: 'teletalk-sign-bd', short: 'Teletalk Sign', label: 'Teletalk Signature 300×80', specs: '300×80 • ≤60 KB' },
         { id: 'agri-cluster-photo-bd', short: 'Agri Cluster', label: 'Agri Universities Photo 300×300', specs: '300×300 • ≤100 KB' },
-        { id: 'buet-admission-photo-bd', short: 'BUET Admission', label: 'BUET Admission Photo 300×350', specs: '300×350 • ≤75 KB' },
+        { id: 'buet-admission-photo-bd', short: 'BUET Admission', label: 'BUET Admission Photo 350×450', specs: '350×450 • ≤100 KB' },
         { id: 'du-admission-photo-bd', short: 'DU Admission', label: 'DU Admission Photo 450×550', specs: '450×550 • ≤20 KB' },
         { id: 'ru-admission-photo-bd', short: 'RU Admission', label: 'RU Admission Photo 300×400', specs: '300×400 • 50–100 KB' }
       ]
@@ -3450,7 +3472,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
     ? [
         { id: 'ssc-cgl-photo', short: 'SSC CGL Photo', label: 'SSC CGL Photo', specs: '240×320 • 20–50 KB' },
         { id: 'ssc-photo', short: 'SSC Photo', label: 'SSC Photo', specs: '240×320 • 20–50 KB' },
-        { id: 'upsc-photo', short: 'UPSC Photo', label: 'UPSC Photo', specs: '350×350 • 20–300 KB' },
+        { id: 'upsc-photo', short: 'UPSC Photo', label: 'UPSC Photo (CAF)', specs: '20–200 KB JPG' },
         { id: 'ibps-photo', short: 'IBPS Photo', label: 'IBPS Photo', specs: '200×230 • 20–50 KB' },
         { id: 'neet-photo', short: 'NEET Photo', label: 'NEET Photo', specs: '3.5×4.5 • 10–200 KB' }
       ]
@@ -3466,7 +3488,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
         ...(isNtpcActive ? [{ id: 'rrb-ntpc', short: 'RRB NTPC', label: 'RRB NTPC Signature', specs: '280×160 • 30–49 KB' }] : []),
         { id: 'ssc-cgl', short: 'SSC CGL', label: 'SSC CGL 2026', specs: '140×60 • 10–20 KB' },
         { id: 'ssc-general', short: 'SSC Guide', label: 'SSC preparation preset', specs: '600×200 • 10–20 KB' },
-        { id: 'upsc-civil-services', short: 'UPSC CSE', label: 'UPSC CSE & IFoS', specs: '350×350 • 20–300 KB' },
+        { id: 'upsc-civil-services', short: 'UPSC CSE', label: 'UPSC Triple Signature (CAF)', specs: '400×400 • 20–100 KB' },
         { id: 'ibps-sbi', short: 'IBPS', label: 'IBPS (PO/Clerk)', specs: '140×60 • 10–20 KB' },
         { id: 'rrb-railway', short: 'RRB', label: 'RRB Railways', specs: '140×60 • 10–20 KB' }
       ];
@@ -3476,27 +3498,31 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
     return presets.filter((preset, index) => presets.findIndex(item => item.id === preset.id) === index);
   }, [targetType]);
 
-  // Filter presets for search inside combobox (searches current mode list first, falls back to all presets)
+  // Filter presets for search inside combobox (token-based match across name, specs, and searchTerms)
   const comboboxFilteredPresets = useMemo(() => {
     if (!comboboxSearch.trim()) return currentPresetList;
-    const q = comboboxSearch.trim().toLowerCase();
-    const matchesCurrent = currentPresetList.filter((p) => (
-      p.name?.toLowerCase().includes(q) ||
-      p.shortCode?.toLowerCase().includes(q) ||
-      p.authority?.toLowerCase().includes(q) ||
-      p.category?.toLowerCase().includes(q) ||
-      (p.country && p.country.toLowerCase().includes(q)) ||
-      (p.searchTerms && p.searchTerms.toLowerCase().includes(q))
-    ));
+    const tokens = comboboxSearch.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const matchesPreset = (p: ExamPreset) => {
+      const haystack = [
+        p.name,
+        p.shortCode,
+        p.authority,
+        p.category,
+        p.country,
+        p.searchTerms,
+        p.notes,
+        `${p.minKb} to ${p.maxKb} kb`,
+        `${p.minKb}-${p.maxKb} kb`,
+        'resize resizer',
+      ]
+        .filter(Boolean)
+        .join(' ')
+        .toLowerCase();
+      return tokens.every((tok) => haystack.includes(tok));
+    };
+    const matchesCurrent = currentPresetList.filter(matchesPreset);
     if (matchesCurrent.length > 0) return matchesCurrent;
-    return ALL_COMBINED_PRESETS.filter((preset, index) => ALL_COMBINED_PRESETS.findIndex(item => item.id === preset.id) === index).filter((p) => (
-      p.name?.toLowerCase().includes(q) ||
-      p.shortCode?.toLowerCase().includes(q) ||
-      p.authority?.toLowerCase().includes(q) ||
-      p.category?.toLowerCase().includes(q) ||
-      (p.country && p.country.toLowerCase().includes(q)) ||
-      (p.searchTerms && p.searchTerms.toLowerCase().includes(q))
-    ));
+    return ALL_COMBINED_PRESETS.filter((preset, index) => ALL_COMBINED_PRESETS.findIndex(item => item.id === preset.id) === index).filter(matchesPreset);
   }, [comboboxSearch, currentPresetList]);
 
 
@@ -3930,11 +3956,13 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                   : selectedPreset?.id === 'ru-admission-photo-bd'
                   ? 'Locked to strictly 300×400 px (50–100 KB) on white background · Verified for RU admission.ru.ac.bd'
                   : selectedPreset?.id === 'buet-admission-photo-bd'
-                  ? 'Locked to strictly 300×350 px (≤ 75 KB) on light background · Verified for BUET buet.ac.bd'
+                  ? 'Locked to strictly 350×450 px (≤ 100 KB) JPG on white background · BUET 2026-27 guidelines (buet.ac.bd)'
                   : selectedPreset?.id === 'buet-admission-sign-bd'
-                  ? 'Locked to strictly 300×80 px (≤ 20 KB) on clean white background · Verified for BUET Admission'
+                  ? 'Locked to strictly 300×80 px (≤ 20 KB) JPG on white background · BUET 2026-27 guidelines (buet.ac.bd)'
                   : selectedPreset?.id === 'kuet-admission-photo-bd'
-                  ? 'Locked to strictly 300×350 px (≤ 75 KB) on light background · Verified for KUET admission.kuet.ac.bd'
+                  ? 'Locked to 300×300 px (≤ 200 KB) JPG · KUET 2026-27 guidelines (admission.kuet.ac.bd)'
+                  : selectedPreset?.id === 'kuet-admission-sign-bd'
+                  ? 'Locked to 300×80 px (≤ 100 KB) JPG · KUET 2026-27 guidelines (admission.kuet.ac.bd)'
                   : selectedPreset?.id === 'ruet-admission-photo-bd'
                   ? 'Locked to strictly 300×350 px (≤ 75 KB) on light background · Verified for RUET ruet.ac.bd'
                   : selectedPreset?.id === 'agri-cluster-photo-bd'
@@ -4245,7 +4273,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
               </div>
             ) : studioModeTabs && (
               <div className="studio-mode-tabs" role="group" aria-label="Studio image type">
-                {(isJam2027Active ? (['signature', 'photo'] as const) : (['signature', 'photo', 'document'] as const)).map((type, index) => <button key={type} type="button" data-mode={type} data-step={`0${index + 1}`} aria-pressed={targetType === type} onClick={() => switchTargetType(type)}>
+                {(twoModeTabsOnly ? (['signature', 'photo'] as const) : (['signature', 'photo', 'document'] as const)).map((type, index) => <button key={type} type="button" data-mode={type} data-step={`0${index + 1}`} aria-pressed={targetType === type} onClick={() => switchTargetType(type)}>
                   {type === 'signature' ? <PenTool className="w-4 h-4" /> : type === 'photo' ? <Camera className="w-4 h-4" /> : <FileText className="w-4 h-4" />}
                   <span>{lang === 'hi' ? (type === 'signature' ? 'हस्ताक्षर' : type === 'photo' ? 'फोटो' : 'दस्तावेज़') : lang === 'mr' ? (type === 'signature' ? 'स्वाक्षरी' : type === 'photo' ? 'फोटो' : 'कागदपत्रे') : (type === 'signature' ? 'Signature' : type === 'photo' ? 'Photo' : 'Documents')}</span>
                   {lang === 'en' && <small className="studio-mode-description">{type === 'signature' ? 'Crop & clean' : type === 'photo' ? 'Portrait sizing' : 'Scan & compress'}</small>}
@@ -5086,7 +5114,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                       </div>
                     ) : studioModeTabs && (
                       <div className="studio-mode-tabs" role="group" aria-label="Studio image type">
-                        {(isJam2027Active ? (['signature', 'photo'] as const) : (['signature', 'photo', 'document'] as const)).map((type, index) => <button key={type} type="button" data-mode={type} data-step={`0${index + 1}`} aria-pressed={targetType === type} onClick={() => switchTargetType(type)}>
+                        {(twoModeTabsOnly ? (['signature', 'photo'] as const) : (['signature', 'photo', 'document'] as const)).map((type, index) => <button key={type} type="button" data-mode={type} data-step={`0${index + 1}`} aria-pressed={targetType === type} onClick={() => switchTargetType(type)}>
                           {type === 'signature' ? <PenTool className="w-4 h-4" /> : type === 'photo' ? <Camera className="w-4 h-4" /> : <FileText className="w-4 h-4" />}
                           <span>{lang === 'hi' ? (type === 'signature' ? 'हस्ताक्षर' : type === 'photo' ? 'फोटो' : 'दस्तावेज़') : lang === 'mr' ? (type === 'signature' ? 'स्वाक्षरी' : type === 'photo' ? 'फोटो' : 'कागदपत्रे') : (type === 'signature' ? 'Signature' : type === 'photo' ? 'Photo' : 'Documents')}</span>
                           {lang === 'en' && <small className="studio-mode-description">{type === 'signature' ? 'Crop & clean' : type === 'photo' ? 'Portrait sizing' : 'Scan & compress'}</small>}
@@ -5166,7 +5194,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                   )}
                 </div>
 
-                {focusedWorkspace && <WorkspacePresetPicker presets={workspacePresets} selected={selectedPreset} mode={targetType} width={targetWidthPx} height={targetHeightPx} minKb={minKb} maxKb={maxKb} onSelect={preset => applyPreset({ ...preset, targetType: presetMode(preset) })} />}
+                {focusedWorkspace && <WorkspacePresetPicker presets={workspacePresets} allPresets={ALL_COMBINED_PRESETS} selected={selectedPreset} mode={targetType} width={targetWidthPx} height={targetHeightPx} minKb={minKb} maxKb={maxKb} onSelect={preset => applyPreset({ ...preset, targetType: presetMode(preset) })} />}
                 {focusedWorkspace && <p className="mobile-studio-hint">{sourceImage ? "Resized automatically. Adjust the crop if needed, then preview and download." : "Choose your file type and preset, then upload. Resizing is automatic."}</p>}
 
                 {/* Selection Criteria Quick Bar (Auto-Fit, Aspect Ratios & Margins) */}
@@ -6853,7 +6881,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                 <div className="text-[10px] text-muted-foreground uppercase font-semibold">Portal Status</div>
                 <div className={`font-bold flex items-center justify-center gap-1 ${selectedPreset?.portalExactSpecsVerified === false || (selectedPreset && inspectExport(processedResult, selectedPreset).length > 0) ? 'text-amber-700 dark:text-amber-300' : 'text-emerald-600 dark:text-emerald-400'}`}>
                   <CheckCircle2 className="w-3.5 h-3.5" />
-                  <span>{selectedPreset?.portalExactSpecsVerified === false ? 'Check advertisement' : selectedPreset && inspectExport(processedResult, selectedPreset).length > 0 ? 'Preset mismatch' : 'Verified OK'}</span>
+                  <span>{isUppscPcsJActive && !(selectedPreset && inspectExport(processedResult, selectedPreset).length > 0) ? 'Ready for OTR upload' : selectedPreset?.portalExactSpecsVerified === false ? 'Check advertisement' : selectedPreset && inspectExport(processedResult, selectedPreset).length > 0 ? 'Preset mismatch' : 'Verified OK'}</span>
                 </div>
               </div>
             </div>

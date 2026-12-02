@@ -155,7 +155,7 @@ export default function ChatBot({ initialOpen = false }: { initialOpen?: boolean
     // UPSC
     if (q.includes('upsc') || q.includes('ias') || q.includes('cse') || q.includes('otr')) {
       return {
-        text: '🏛️ **UPSC Civil Services & OTR Standards:**\n\n• **Photograph:** 20 KB to 300 KB (Min 350 × 350 px, Max 1000 × 1000 px, 3/4th face coverage)\n• **Signature:** 20 KB to 300 KB (Min 350 × 350 px, black ink on white paper)\n• **Photo Requirement:** Name of candidate and date of photo capture must be stamped at the base.',
+        text: '🏛️ **UPSC Common Application Form (CAF) Standards:**\n\n• **Photograph:** JPG, 20 KB to 200 KB, plain white background, face covering at least 3/4 of the photo (UPSC sets no pixel size)\n• **Signature:** sign three times, one below the other, in black ink — one JPG, 20 KB to 100 KB, 350–500 px\n• **Live photo:** the form also captures a live photo that is matched against your upload.',
         action: { label: '🚀 Open UPSC Resizer', url: '/upsc-signature-resize/' }
       };
     }

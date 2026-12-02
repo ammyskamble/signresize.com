@@ -234,11 +234,11 @@
     "label": "BUET Admission",
     "opensOn": "2026-12-01",
     "closesOn": "2027-01-07",
-    "closingTime": null,
-    "toolUrl": "/bd/",
+    "closingTime": "15:00:00",
+    "toolUrl": "/bd/#buet-admission-2026-27",
     "sourceUrl": "https://www.buet.ac.bd/",
-    "verifiedOn": "2026-11-26",
-    "verification": "BUET Admission Schedule (test 1 Feb 2027)"
+    "verifiedOn": "2026-12-02",
+    "verification": "BUET UG Admission Guidelines 2026-27, Sections 5–6 (apply by 7 Jan 2027 3:00 PM; test 1 Feb 2027)"
   },
   {
     "id": "upsc-nda-1-2027",

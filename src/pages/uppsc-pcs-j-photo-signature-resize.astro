@@ -1,0 +1,312 @@
+---
+// src/pages/uppsc-pcs-j-photo-signature-resize.astro
+// UPPSC PCS-J (Civil Judge Jr. Division) 2026 — Advt. A-6/E-1/2026.
+// OTR-based application: photo and signature are two separate uploads in the OTR profile.
+// The advertisement publishes NO KB / pixel / format spec — every size on this page is a TOOL DEFAULT.
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import GoogleAnalytics from '../components/GoogleAnalytics.astro';
+import GoogleFonts from '../components/GoogleFonts.astro';
+import ThemeScript from '../components/ThemeScript.astro';
+import { SignatureTool } from '../components/SignatureTool';
+
+const pageTitle = "UPPSC PCS-J Photo & Signature Resize 2026 — OTR Profile Upload | SignResize";
+const metaDescription = "UPPSC PCS-J 2026 (Advt. A-6/E-1/2026, 365 posts) has no combined photo-signature scan — your photo and signature are uploaded separately in your OTR profile. Prepare both files free, in your browser.";
+const canonicalUrl = "https://signresize.in/uppsc-pcs-j-photo-signature-resize/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+
+const faqs = [
+  {
+    q: "What is the photo and signature size for UPPSC PCS-J 2026?",
+    a: "The detailed advertisement (A-6/E-1/2026) publishes no KB, pixel or cm size for the photo or signature. Both are uploaded once in your OTR profile at otr.pariksha.nic.in — a latest colour photograph and a signature in black ball-point pen, as two separate files. Prepare clean JPGs (this tool's defaults are ≤100 KB for the photo and ≤50 KB for the signature) and follow any limit the OTR screen itself shows at upload."
+  },
+  {
+    q: "Do I upload one combined photo and signature image for PCS-J 2026?",
+    a: "No. That combined-scan pattern belongs to an older UPPSC cycle and is not in this advertisement. PCS-J 2026 is OTR-based: photo and signature are separate uploads in your OTR profile and are fetched into the application automatically."
+  },
+  {
+    q: "I already have an OTR number from another UPPSC exam. Do I upload my photo again?",
+    a: "No. After you authenticate with your OTR number, all personal details as filled in OTR — including photo & signature — are displayed automatically in the application. Only change them in OTR if they are wrong, and synchronise the change on your Dashboard."
+  },
+  {
+    q: "What is the last date for UPPSC PCS-J 2026?",
+    a: "Online applications and bank fee payment close on 21 December 2026. Corrections/modifications and fee reconciliation close on 28 December 2026. The advertisement advises obtaining your OTR number 72 hours before submitting the application."
+  },
+  {
+    q: "What happens if my application has no photograph or signature?",
+    a: "Under the advertisement's General Instructions, applications found without requisite information and without photograph and signature, even if received in time, may be summarily rejected."
+  },
+  {
+    q: "Do I need printed photographs at any stage?",
+    a: "Yes — at the Interview stage. Candidates must furnish four passport-size photographs (two unattested and two attested by their Head of Department/Institution or a Gazetted Officer) when original certificates are verified at the interview."
+  }
+];
+
+const howToApply = [
+  { name: "Prepare both files", text: "Prepare the two files above — photograph and signature as separate JPGs." },
+  { name: "Complete OTR", text: "Go to otr.pariksha.nic.in and complete One Time Registration (email/mobile OTP, then \"Upload Photo and Signature\", then your personal details). Note your OTR number — the advertisement says to obtain it 72 hours before you submit the application." },
+  { name: "Authenticate with OTR", text: "On uppsc.up.nic.in, open Advt. No. A-6/E-1/2026 → Apply → Authenticate with O.T.R. Your personal details, including photo & signature, are displayed automatically from OTR." },
+  { name: "Pay and submit", text: "Fill the essential qualifications, pay the examination fee in the bank and final-submit by 21 December 2026. Take a print of the application and keep it safe." },
+  { name: "Corrections window", text: "Corrections/modifications and fee reconciliation stay open until 28 December 2026 (one modification via Candidate Dashboard Login). If you change any OTR personal detail, synchronise it on the Dashboard." }
+];
+---
+
+<!doctype html>
+<html lang="en-IN" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={metaDescription} />
+    <meta name="keywords" content="uppsc pcs-j photo signature, uppsc pcs j photo size, uppsc civil judge photo signature, pcs-j otr photo upload, uppsc judicial service 2026 signature, a-6/e-1/2026, otr.pariksha.nic.in photo signature" />
+    <meta name="author" content="SignResize.in" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={metaDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={metaDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+    <GoogleFonts />
+
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "UPPSC PCS-J 2026 OTR Photo & Signature Resizer",
+      "url": canonicalUrl,
+      "applicationCategory": "UtilityApplication",
+      "operatingSystem": "All (Android, iOS, Windows, macOS, Linux)",
+      "browserRequirements": "Requires JavaScript. Requires HTML5 Canvas support.",
+      "description": metaDescription,
+      "datePublished": "2026-12-02T09:00:00+05:30",
+      "dateModified": "2026-12-02T09:00:00+05:30",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
+    })} />
+
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://signresize.in/" },
+        { "@type": "ListItem", "position": 2, "name": "UPPSC Tools", "item": "https://signresize.in/uppsc-signature-resize/" },
+        { "@type": "ListItem", "position": 3, "name": "UPPSC PCS-J Photo & Signature (OTR)", "item": canonicalUrl }
+      ]
+    })} />
+
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": faqs.map(faq => ({
+        "@type": "Question",
+        "name": faq.q,
+        "acceptedAnswer": { "@type": "Answer", "text": faq.a }
+      }))
+    })} />
+  </head>
+
+  <body class="bg-background text-foreground selection:bg-primary/20 selection:text-primary min-h-screen flex flex-col antialiased">
+    <Header />
+
+    <main class="flex-1 w-full max-w-[1480px] mx-auto px-3 sm:px-6 lg:px-8 py-3 sm:py-5 space-y-4">
+
+      <nav class="flex items-center gap-2 text-xs text-muted-foreground" aria-label="Breadcrumb">
+        <a href="/" class="hover:text-primary transition">Home</a>
+        <span>/</span>
+        <a href="/uppsc-signature-resize/" class="hover:text-primary transition">UPPSC Tools</a>
+        <span>/</span>
+        <span class="text-foreground font-medium">PCS-J 2026 Photo &amp; Signature (OTR)</span>
+      </nav>
+
+      <!-- Hero + answer block -->
+      <section class="rounded-2xl border border-primary/20 bg-gradient-to-r from-card via-card/90 to-primary/5 p-4 sm:p-6 shadow-xs space-y-3">
+        <div class="flex items-center gap-2 flex-wrap">
+          <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-primary/10 text-primary border border-primary/20">
+            <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+            Advt. No. A-6/E-1/2026 · 365 Posts
+          </span>
+          <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded-md text-[11px] font-mono text-emerald-600 dark:text-emerald-400 bg-emerald-500/10 border border-emerald-500/20">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
+            100% Client-Side Private
+          </span>
+          <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-mono text-muted-foreground bg-muted/60 border border-border">
+            Checked 2026-12-02
+          </span>
+        </div>
+
+        <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground leading-[1.15]">
+          UPPSC PCS-J (Civil Judge) 2026 — Photo &amp; Signature for Your OTR Profile
+        </h1>
+
+        <div id="answer" class="rounded-xl border border-amber-500/30 bg-amber-500/10 p-4 space-y-2 text-sm text-foreground/90 leading-relaxed max-w-5xl">
+          <p>
+            <strong>U.P. Judicial Service Civil Judge (Junior Division) Examination 2026, Advertisement No. A-6/E-1/2026 — 365 posts.</strong> Apply online from <strong>20 November to 21 December 2026</strong>; corrections and fee reconciliation close <strong>28 December 2026</strong>.
+          </p>
+          <p>
+            <strong>There is no photo or signature upload inside the PCS-J application itself, and no combined photo+signature scan.</strong> PCS-J 2026 is an <strong>OTR-based application</strong>: your photograph and signature sit in your <strong>One Time Registration (OTR) profile</strong> at <code class="font-mono text-xs">otr.pariksha.nic.in</code> and are fetched into the application automatically. You upload them <strong>once, as two separate files</strong> — a <strong>latest colour photograph</strong> and a <strong>signature in black ball-point pen</strong>.
+          </p>
+          <p>
+            The advertisement publishes <strong>no KB or pixel size</strong> for these files, so prepare clean JPGs with the tool below and follow any limit the OTR screen itself shows when you upload. An application found <strong>without photograph and signature may be summarily rejected</strong> — check both files are in your OTR profile before you apply. <em class="text-muted-foreground">Source: UPPSC Advt. A-6/E-1/2026 (detailed advertisement, English) and the UPPSC OTR guideline · Checked 2026-12-02.</em>
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3 pt-1">
+          <button type="button" data-pcsj-preset="uppsc-pcs-j-photo" class="inline-flex min-h-11 items-center justify-center rounded-xl bg-primary px-4 py-2.5 text-xs sm:text-sm font-bold text-primary-foreground hover:opacity-90 transition shadow-xs cursor-pointer">
+            📷 Photograph (tool default 413×531 px · ≤100 KB)
+          </button>
+          <button type="button" data-pcsj-preset="uppsc-pcs-j-signature" class="inline-flex min-h-11 items-center justify-center rounded-xl border border-border bg-card px-4 py-2.5 text-xs sm:text-sm font-bold text-foreground hover:border-primary/50 transition cursor-pointer">
+            ✍️ Signature (tool default 560×160 px · ≤50 KB)
+          </button>
+          <a href="#spec-table" class="inline-flex min-h-11 items-center text-xs sm:text-sm font-semibold text-primary underline underline-offset-4">What the advertisement says ↓</a>
+        </div>
+      </section>
+
+      <!-- Tool: Photograph and Signature modes only -->
+      <section id="crop-workspace" class="scroll-mt-16 bg-transparent sm:bg-card border-0 sm:border border-border rounded-2xl p-0 sm:p-6 shadow-none sm:shadow-sm min-h-[920px] sm:min-h-[820px] lg:min-h-[680px]">
+        <SignatureTool
+          client:idle
+          initialPresetId="uppsc-pcs-j-photo"
+          initialMode="photo"
+        />
+      </section>
+
+      <!-- Spec table -->
+      <section id="spec-table" class="scroll-mt-16 rounded-2xl border border-border bg-card p-4 sm:p-6 space-y-4">
+        <div class="border-b border-border pb-3">
+          <h2 class="text-lg sm:text-xl font-bold text-foreground">PCS-J 2026 Photo &amp; Signature — What Advt. A-6/E-1/2026 Actually Says</h2>
+          <p class="text-xs text-muted-foreground">Size figures marked “tool default” are this tool's settings, not UPPSC numbers. If the OTR upload screen shows its own limit, that limit governs.</p>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full min-w-[720px] text-xs sm:text-sm text-left border border-border">
+            <caption class="sr-only">UPPSC PCS-J 2026 photo and signature upload facts</caption>
+            <thead class="bg-muted text-foreground font-semibold">
+              <tr>
+                <th scope="col" class="p-3 border-b">Upload</th>
+                <th scope="col" class="p-3 border-b">Where it goes</th>
+                <th scope="col" class="p-3 border-b">Taken as</th>
+                <th scope="col" class="p-3 border-b">Size / file limit</th>
+                <th scope="col" class="p-3 border-b">Format</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border">
+              <tr>
+                <th scope="row" class="p-3 font-semibold text-primary">Photograph</th>
+                <td class="p-3">OTR profile (<code class="font-mono">otr.pariksha.nic.in</code>)</td>
+                <td class="p-3">Separate file — “latest colored photo”</td>
+                <td class="p-3"><strong>Not published</strong> in Advt. A-6/E-1/2026 <span class="text-muted-foreground">(tool default: ≤100 KB)</span></td>
+                <td class="p-3">Not published <span class="text-muted-foreground">(tool outputs JPG)</span></td>
+              </tr>
+              <tr>
+                <th scope="row" class="p-3 font-semibold text-primary">Signature</th>
+                <td class="p-3">OTR profile (<code class="font-mono">otr.pariksha.nic.in</code>)</td>
+                <td class="p-3">Separate file — black ball-point pen</td>
+                <td class="p-3"><strong>Not published</strong> in Advt. A-6/E-1/2026 <span class="text-muted-foreground">(tool default: ≤50 KB)</span></td>
+                <td class="p-3">Not published <span class="text-muted-foreground">(tool outputs JPG)</span></td>
+              </tr>
+              <tr>
+                <th scope="row" class="p-3 font-semibold text-primary">Combined photo+signature scan</th>
+                <td class="p-3"><strong>Does not exist in this cycle</strong></td>
+                <td class="p-3">—</td>
+                <td class="p-3">The old 3.5 × 6.0 cm / 20 KB combined figure is NOT in this advertisement — do not use it</td>
+                <td class="p-3">—</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-xs text-muted-foreground">
+          Tool canvases: photograph 413 × 531 px (a 3.5 × 4.5 cm passport print at 300 DPI) and signature 560 × 160 px. These are tool canvases, not UPPSC-published dimensions.
+        </p>
+      </section>
+
+      <!-- Mistakes -->
+      <section class="rounded-2xl border border-border bg-card p-4 sm:p-6 space-y-3">
+        <h2 class="text-lg sm:text-xl font-bold text-foreground">Mistakes That Get PCS-J Applications Rejected</h2>
+        <ul class="list-disc pl-5 space-y-2 text-sm text-muted-foreground leading-relaxed">
+          <li><strong class="text-foreground">Preparing one combined photo+signature image.</strong> That was an older UPPSC flow. For PCS-J 2026 the photo and signature are two separate uploads inside your OTR profile.</li>
+          <li><strong class="text-foreground">Leaving OTR to the last day.</strong> The advertisement tells candidates to obtain the OTR number <strong>72 hours before</strong> submitting the application — and the application window itself closes 21 December 2026.</li>
+          <li><strong class="text-foreground">Signature in blue ink or pencil.</strong> The OTR upload box asks for a “Signature in Black ball point pen” — sign in black on plain white paper.</li>
+          <li><strong class="text-foreground">An old or dull photograph.</strong> The OTR upload box asks for a “latest colored photo”.</li>
+          <li><strong class="text-foreground">Changing your photo or signature in OTR and not synchronising.</strong> The advertisement (Special Instructions, para 4): “If any change is to be made in the personal detail mentioned in the O.T.R. it will be mandatory to Synchronise it on the Dashboard after that change, otherwise change will not be allowed.”</li>
+        </ul>
+      </section>
+
+      <!-- How to apply -->
+      <section class="rounded-2xl border border-border bg-card p-4 sm:p-6 space-y-3">
+        <h2 class="text-lg sm:text-xl font-bold text-foreground">How to Apply for UPPSC PCS-J 2026 (OTR Route)</h2>
+        <ol class="list-decimal pl-5 space-y-2 text-sm text-muted-foreground leading-relaxed">
+          {howToApply.map(step => (
+            <li><strong class="text-foreground">{step.name}.</strong> {step.text}</li>
+          ))}
+        </ol>
+      </section>
+
+      <!-- FAQs -->
+      <section class="rounded-2xl border border-border bg-card p-4 sm:p-6 space-y-4">
+        <h2 class="text-lg sm:text-xl font-bold text-foreground">UPPSC PCS-J 2026 Photo &amp; Signature FAQs</h2>
+        <div class="space-y-3">
+          {faqs.map(faq => (
+            <details class="rounded-xl border border-border bg-muted/10 p-3.5 sm:p-4 group">
+              <summary class="cursor-pointer font-semibold text-xs sm:text-sm text-foreground flex items-center justify-between">
+                <span>{faq.q}</span>
+                <span class="text-muted-foreground group-open:rotate-180 transition-transform">▼</span>
+              </summary>
+              <p class="pt-2.5 text-xs sm:text-sm text-muted-foreground leading-relaxed">{faq.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+
+      <!-- Internal links -->
+      <nav aria-label="Related UPPSC tools" class="rounded-2xl border border-border bg-card p-4 sm:p-6 space-y-3">
+        <h2 class="text-sm font-bold text-foreground">Related UPPSC Tools</h2>
+        <div class="flex flex-wrap gap-2.5">
+          <a href="/uppsc-ro-aro-photo-signature-resize/" class="min-h-11 inline-flex items-center rounded-xl border border-border bg-background px-4 py-2 text-xs font-semibold text-foreground hover:border-primary/50 hover:text-primary transition">
+            UPPSC RO/ARO Photo, Signature &amp; Thumb →
+          </a>
+          <a href="/uppsc-signature-resize/" class="min-h-11 inline-flex items-center rounded-xl border border-border bg-background px-4 py-2 text-xs font-semibold text-foreground hover:border-primary/50 hover:text-primary transition">
+            UPPSC Signature Resizer (generic tool) →
+          </a>
+        </div>
+        <p class="text-xs text-muted-foreground">RO/ARO is a separate UPPSC examination — it is also OTR-based.</p>
+      </nav>
+
+      <p class="text-[11px] text-muted-foreground text-center">
+        Checked 2026-12-02 · Source: UPPSC Advt. A-6/E-1/2026 detailed advertisement (English PDF, <span class="font-mono">uppsc.up.nic.in</span>) + UPPSC OTR guideline (<span class="font-mono">otr.pariksha.nic.in</span>)
+      </p>
+    </main>
+
+    <Footer />
+
+    <script is:inline>
+      document.querySelectorAll('[data-pcsj-preset]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const id = btn.getAttribute('data-pcsj-preset');
+          // Queue the choice in case the tool has not hydrated yet; the tool consumes it on load.
+          window.__signresizePendingPreset = id;
+          window.dispatchEvent(new CustomEvent('select-exam-preset', { detail: id }));
+          document.getElementById('crop-workspace')?.scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+    </script>
+  </body>
+</html>

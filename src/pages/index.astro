@@ -11,6 +11,7 @@ import FaqSection from '../components/FaqSection.astro';
 import PortalDiagnostics from '../components/PortalDiagnostics.astro';
 import ChangelogSection from '../components/ChangelogSection.astro';
 import AuthorBioSection from '../components/AuthorBioSection.astro';
+import VisitorExperienceSummary from '../components/VisitorExperienceSummary.astro';
 import Footer from '../components/Footer.astro';
 import GoogleAnalytics from '../components/GoogleAnalytics.astro';
 import GoogleFonts from '../components/GoogleFonts.astro';
@@ -120,7 +121,7 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
       },
       "author": {
         "@type": "Person",
-        "name": "Ammy Kamble",
+        "name": "Amol Kamble",
         "jobTitle": "Lead Technical Architect",
         "url": "https://github.com/ammyskamble",
         "sameAs": [
@@ -130,7 +131,7 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
       },
       "creator": {
         "@type": "Person",
-        "name": "Ammy Kamble",
+        "name": "Amol Kamble",
         "url": "https://github.com/ammyskamble"
       },
       "publisher": {
@@ -235,7 +236,7 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
     <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",
       "@type": "Person",
-      "name": "Ammy Kamble",
+      "name": "Amol Kamble",
       "jobTitle": "Lead Technical Architect & Systems Engineer",
       "url": "https://github.com/ammyskamble",
       "sameAs": [
@@ -331,6 +332,9 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
             <a href="/uppsc-ro-aro-photo-signature-resize/" class="px-2.5 py-1 rounded-lg bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 border border-amber-500/35 font-bold transition inline-flex items-center gap-1 shadow-2xs">
               🏛️ UPPSC RO/ARO 3-in-1
             </a>
+            <a href="/uppsc-pcs-j-photo-signature-resize/" class="px-2.5 py-1 rounded-lg bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 border border-amber-500/35 font-bold transition inline-flex items-center gap-1 shadow-2xs">
+              ⚖️ UPPSC PCS-J (Civil Judge) 2026 <span class="text-[10px] text-amber-200/80 font-normal">(photo &amp; signature for OTR)</span>
+            </a>
             <a href="/gujarat-police-photo-signature-resize/" class="px-2.5 py-1 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 border border-emerald-500/30 font-bold transition inline-flex items-center gap-1 shadow-2xs">
               👮 Gujarat Police <span class="text-[10px] text-emerald-200/80 font-normal">(&le;15 KB OJAS)</span>
             </a>
@@ -378,6 +382,8 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
       <section id="tool-workspace" class="scroll-mt-20 bg-card border border-border rounded-2xl p-3 sm:p-5 shadow-sm min-h-[920px] sm:min-h-[820px] lg:min-h-[680px]">
         <SignatureTool focusedWorkspace client:idle />
       </section>
+
+      <VisitorExperienceSummary />
 
       <ExamDayToolkit />
       <ExamDirectory />

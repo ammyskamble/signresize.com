@@ -86,6 +86,9 @@ const relatedTools = (examData.relatedTools || [])
     if (slug === 'uppsc-ro-aro-photo-signature-resize') {
       return { slug, label: 'UPPSC RO ARO signature resize' };
     }
+    if (slug === 'uppsc-pcs-j-photo-signature-resize') {
+      return { slug, label: 'UPPSC PCS-J 2026 photo & signature (OTR)' };
+    }
     const target = EXAM_PAGES_DATA.find(page => page.slug === slug);
     let label = target?.h1 || slug;
     label = label.replace(/\s*\(.*?\)\s*/g, ' ').replace(/\s*Online\s*-\s*SignResize\s*/gi, '').replace(/–\s*GOAPS Resizer.*$/i, '').trim();
@@ -428,6 +431,39 @@ const bottomBlogPosts = (!isCoastGuard && !isTnpsc) ? relevantBlogPosts.slice(1)
           canvasFirst={isStationMaster || isNtpc}
         />
       </div>
+
+      {examData.slug === 'upsc-signature-resize' && (
+        <section id="upsc-direct-recruitment" aria-labelledby="upsc-dr-heading" class="scroll-mt-20 rounded-2xl border border-primary/25 bg-primary/5 p-4 sm:p-5 space-y-3">
+          <div class="flex flex-wrap items-start justify-between gap-2">
+            <div class="space-y-1">
+              <h2 id="upsc-dr-heading" class="text-base sm:text-lg font-bold text-foreground">UPSC Direct Recruitment &mdash; Advt 13/2026</h2>
+              <p class="text-xs sm:text-sm font-semibold text-primary">Photo JPG 20–200 KB · Triple signature JPG 20–100 KB (350–500 px) · Apply by 4 Dec 2026</p>
+            </div>
+            <span class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">Checked 2026-12-02</span>
+          </div>
+          <p class="text-xs sm:text-sm text-muted-foreground leading-relaxed">
+            Dental Surgeon, Ayurveda Physician, Homeopathic Physician and Scientist &lsquo;B&rsquo; (13 posts). Direct recruitment now runs through the same Universal Registration Number (URN) + Common Application Form (CAF) as UPSC examinations, so the photo and signature rules are the same. Closing date: <strong class="text-foreground">1800 Hrs on 4 December 2026</strong>.
+          </p>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+            <div class="rounded-xl border border-border bg-card p-3.5 space-y-1.5">
+              <div class="text-xs font-bold uppercase tracking-wider text-primary">Photo &middot; photo.jpg</div>
+              <p class="text-xs text-muted-foreground leading-relaxed">Colour photo, JPG, <strong class="text-foreground">20–200 KB</strong>, plain white background, face covering at least 3/4 of the frame. Do not sign the photo. UPSC sets no pixel size for the photo &mdash; the tool's 400&times;400 px canvas is our choice, not a UPSC figure.</p>
+              <button type="button" onclick="window.__signresizePendingPreset='upsc-direct-recruitment-photo';window.dispatchEvent(new CustomEvent('select-exam-preset',{detail:'upsc-direct-recruitment-photo'}));document.getElementById('exam-tool')?.scrollIntoView({behavior:'smooth'});" class="min-h-[40px] inline-flex items-center rounded-xl bg-primary px-3.5 py-2 text-xs font-bold text-primary-foreground hover:opacity-90 transition cursor-pointer">Use UPSC Direct Recruitment (CAF) Photo &rarr;</button>
+            </div>
+            <div class="rounded-xl border border-border bg-card p-3.5 space-y-1.5">
+              <div class="text-xs font-bold uppercase tracking-wider text-primary">Triple signature &middot; signature.jpg</div>
+              <p class="text-xs text-muted-foreground leading-relaxed">Sign <strong class="text-foreground">three times, one below the other</strong>, in black ink on plain white unruled paper, and scan all three as one image with gaps between them. JPG, <strong class="text-foreground">20–100 KB</strong>; UPSC's image-dimension band is 350–500 pixels, and the tool outputs 400&times;400 px within it.</p>
+              <button type="button" onclick="window.__signresizePendingPreset='upsc-direct-recruitment-signature';window.dispatchEvent(new CustomEvent('select-exam-preset',{detail:'upsc-direct-recruitment-signature'}));document.getElementById('exam-tool')?.scrollIntoView({behavior:'smooth'});" class="min-h-[40px] inline-flex items-center rounded-xl bg-primary px-3.5 py-2 text-xs font-bold text-primary-foreground hover:opacity-90 transition cursor-pointer">Use UPSC Direct Recruitment (CAF) Signature &rarr;</button>
+            </div>
+          </div>
+          <p class="text-xs text-foreground/90 rounded-lg border border-amber-500/30 bg-amber-500/10 p-3 leading-relaxed">
+            UPSC also captures a <strong>live photograph</strong> inside the application form, and it is matched against the photo you upload &mdash; if the two don't match, the form will not let you proceed. This tool prepares your upload files (photo.jpg and signature.jpg) to the official sizes; the live capture itself happens on upsconline.nic.in and cannot be done here.
+          </p>
+          <p class="text-[11px] text-muted-foreground">
+            Specs from UPSC Advertisement No. 13/2026 (upsc.gov.in) and UPSC's &ldquo;Instructions for Uploading Photo and Signature&rdquo; (upsconline.nic.in). Checked 2026-12-02.
+          </p>
+        </section>
+      )}
 
       {examGuidance && !isNtpc && !isStationMaster && <ExamRequirements guidance={examGuidance} sources={examData.sources || []} />}
 
@@ -1727,6 +1763,14 @@ const bottomBlogPosts = (!isCoastGuard && !isTnpsc) ? relevantBlogPosts.slice(1)
                     </h2>
                     <p class="text-xs sm:text-sm text-muted-foreground leading-relaxed">
                       Applying for UPPSC RO/ARO 2026 (Review Officer / Assistant Review Officer)? The signature spec is stricter than other UPPSC posts: 140×60 px, 10–20 KB, black ink on white paper — with photo at 20–50 KB and left thumb impression at 10–20 KB under the OTR rules. Use the dedicated 3-in-1 tool to resize all three exactly to spec: <a href="/uppsc-ro-aro-photo-signature-resize/" class="font-bold text-primary underline">UPPSC RO ARO Signature Resize — 3-in-1 Tool &rarr;</a>
+                    </p>
+                  </section>
+                  <section id="uppsc-pcs-j-otr" aria-labelledby="uppsc-pcs-j-heading" class="scroll-mt-20 p-5 rounded-2xl bg-amber-500/5 border border-amber-500/25 space-y-2.5">
+                    <h2 id="uppsc-pcs-j-heading" class="text-base sm:text-lg font-bold text-foreground">
+                      UPPSC PCS-J (Civil Judge) 2026 — Photo &amp; Signature for OTR
+                    </h2>
+                    <p class="text-xs sm:text-sm text-muted-foreground leading-relaxed">
+                      Applying for PCS-J 2026 (Advt. A-6/E-1/2026)? It is OTR-based: your photo and signature are two separate uploads in your OTR profile, not a combined scan, and the advertisement publishes no KB or pixel size. <a href="/uppsc-pcs-j-photo-signature-resize/" class="font-bold text-primary underline">UPPSC PCS-J Photo &amp; Signature (OTR) &rarr;</a>
                     </p>
                   </section>
 

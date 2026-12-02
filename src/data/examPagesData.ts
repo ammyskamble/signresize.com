@@ -199,95 +199,99 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
   },
   {
     slug: 'upsc-signature-resize',
+    verifiedOn: '2026-12-02',
     presetId: 'upsc-civil-services',
-    pageTitle: 'UPSC Signature Resize 20 to 300 KB (350x350 px) Online - SignResize',
-    metaDescription: 'Free UPSC signature resize & cropper. Format signature to 350x350 px (3.5x3.5 cm), 20 to 300 KB file size for UPSC Civil Services (IAS, IPS, IFoS), CMS, and IES portals.',
-    keywords: 'upsc signature resize, upsc photo resize, upsc signature size 20 to 300 kb, upsc photo size 20 to 300 kb, upsc signature dimensions 350x350, upsc cse signature resizer, upsc ifos signature size, upsc ies signature cropper, ias exam signature resize, upsc otr signature resize',
-    h1: 'UPSC Signature Resize & Cropper (20 KB – 300 KB)',
-    subheading: 'Precise 350×350 px square ratio with 20 KB to 300 KB file size limits for UPSC Civil Services (CSE & IFoS), CMS, IES, and OTR registration.',
+    pageTitle: 'UPSC Signature Resize 20–100 KB (Triple Signature, CAF) - SignResize',
+    metaDescription: 'Free UPSC triple signature resizer for the Common Application Form (CAF): sign three times one below the other in black ink, JPG 20–100 KB, image dimensions 350–500 px. For UPSC CSE, CMS, IES and other exams.',
+    keywords: 'upsc signature resize, upsc triple signature, upsc signature size 20 to 100 kb, upsc caf signature, upsc signature 350 to 500 pixels, upsc cse signature resizer, upsc urn caf signature upload, ias exam signature resize, upsconline signature',
+    h1: 'UPSC Triple Signature Resize (20 KB – 100 KB, CAF)',
+    subheading: 'Three signatures, one below the other, black ink on plain white paper — scanned as one JPG of 20–100 KB within UPSC\'s 350–500 px image band, for the Common Application Form on upsconline.nic.in.',
     authority: 'Union Public Service Commission (UPSC)',
-    targetExams: 'UPSC Civil Services (IAS, IPS, IFS, IFoS), CMS, IES/ISS, CAPF, EPFO, UPSC OTR Registration',
-    widthPx: 350,
-    heightPx: 350,
+    targetExams: 'UPSC Civil Services (IAS, IPS, IFS, IFoS), CMS, IES/ISS, CAPF, EPFO and other UPSC exams applied through URN + Common Application Form (CAF)',
+    widthPx: 400,
+    heightPx: 400,
     widthCm: 3.5,
     heightCm: 3.5,
     minKb: 20,
-    maxKb: 300,
-    recommendedKb: 50,
+    maxKb: 100,
+    recommendedKb: 45,
     dpi: 200,
-    ink: 'Black Ballpoint Ink Only',
-    aspectRatioLabel: '1:1 Square (350×350 px)',
-    strictNotice: 'UPSC requires a square aspect ratio (minimum 350×350 px, maximum 1000×1000 px). Must be clearly legible on white background.',
+    ink: 'Black Ink Only',
+    aspectRatioLabel: '1:1 Square (400×400 px tool output, inside UPSC\'s 350–500 px band)',
+    strictNotice: 'UPSC CAF: sign three times, one below the other, in black ink on plain white unruled paper and scan all three as ONE image. JPG, 20–100 KB, image dimensions 350–500 px, saved as signature.jpg. UPSC states that signature files not meeting these specifications will be rejected.',
+    sources: [{ label: 'UPSC — Instructions for Uploading Photo and Signature (CAF)', url: 'https://upsconline.nic.in/caf/assets/PDF/instruction-photo-signature-upload-upsc.pdf' }, { label: 'UPSC Online (URN + CAF)', url: 'https://upsconline.nic.in/' }],
     relatedTools: ['upsc-photo-resize', 'nda-signature-resize', 'cds-signature-resize', 'photo-resizer'],
     tips: [
-      'Keep the aspect ratio set to 1:1 square; do not stretch or compress non-proportionately.',
-      'A file size between 40 KB and 80 KB ensures high sharpness while staying well within the 300 KB ceiling.',
-      'Avoid blurry phone photos or shadows; use good lighting and the Clean Paper filter.',
-      'Ensure the candidate name is spelled exactly as on the Matriculation certificate.'
+      'Sign three times vertically (one below the other) on plain white paper with no lines or colours, using black ink.',
+      'Leave clear gaps between the three signatures and scan all three in a single image.',
+      'Keep the file between 20 KB and 100 KB in JPG and save it with the file name signature.',
+      'Use good lighting and the Clean Paper filter so the white background stays white and the ink stays sharp.'
     ],
     faqs: [
       {
-        q: 'What is the required dimension for UPSC signature upload?',
-        a: 'UPSC requires signatures to have equal width and height (1:1 square ratio), with minimum dimensions of 350 × 350 pixels and maximum dimensions of 1000 × 1000 pixels.'
+        q: 'What is the UPSC signature size for the Common Application Form (CAF)?',
+        a: 'UPSC\'s "Instructions for Uploading Photo and Signature" set the signature file at 20 KB – 100 KB in JPG, with image dimensions of 350 – 500 pixels. This tool outputs a 400 × 400 px JPG, inside that band.'
       },
       {
-        q: 'What is the allowed file size for UPSC signature in 2026?',
-        a: 'The file size for UPSC signatures must be between 20 KB and 300 KB in JPG / JPEG format. SignResize automatically tunes your image to hit around 40–60 KB for optimal clarity.'
+        q: 'Why do I have to sign three times for UPSC?',
+        a: 'The CAF asks for a triple signature: sign three times vertically, one below the other, on plain white paper using black ink, and scan all three signatures as a single image saved as signature.jpg.'
+      },
+      {
+        q: 'Is the old 20–300 KB, 350–1000 px UPSC signature size still valid?',
+        a: 'No. Those figures come from UPSC\'s older OTR-era material for the retired application system. The current CAF instruction PDF on upsconline.nic.in sets 20–100 KB and 350–500 px for the signature.'
       },
       {
         q: 'Does UPSC accept blue ink signatures?',
-        a: 'UPSC guidelines mandate signing with black ink pen on clean white unruled paper to ensure high machine-readability during biometric document verification.'
-      },
-      {
-        q: 'How to crop signature for UPSC OTR (One Time Registration)?',
-        a: 'Upload your photo, select the UPSC preset on SignResize, center the square crop box over your signature, and download the portal-compliant JPG.'
+        a: 'No. The CAF instructions ask for signatures in black ink on plain white paper with no lines or colours.'
       }
     ]
   },
   {
     slug: 'upsc-photo-resize',
+    verifiedOn: '2026-12-02',
     presetId: 'upsc-photo',
-    pageTitle: 'UPSC Photo Resize 20 to 300 KB (350x350 px) Online - SignResize',
-    metaDescription: 'Free UPSC photo resize & compressor tool. Resize passport photo to 350x350 px (min 350x350 to 1000x1000 px), 20 to 300 KB JPG with Name and Date stamp for UPSC Civil Services (IAS, IFoS), CMS, and IES OTR registration.',
-    keywords: 'upsc photo resize, upsc photo size 20 to 300 kb, upsc photo dimensions 350x350, upsc otr photo resize, upsc photo with name and date, upsc cse photo resizer, upsc passport photo size, upsc photo compressor online, upsc civil services photo resize',
-    h1: 'UPSC Photo Resize & Compressor (20 KB – 300 KB)',
-    subheading: 'Official 1:1 square ratio (350×350 px to 1000×1000 px), 20–300 KB file limits, 75%+ face coverage, and Name & Date imprint for UPSC CSE (IAS, IFoS) and OTR registration.',
+    pageTitle: 'UPSC Photo Resize 20–200 KB (CAF, White Background) - SignResize',
+    metaDescription: 'Free UPSC photo resizer for the Common Application Form (CAF): colour JPG, 20–200 KB, plain white background, face covering at least 3/4 of the frame. For UPSC CSE, CMS, IES and other exams on upsconline.nic.in.',
+    keywords: 'upsc photo resize, upsc photo size 20 to 200 kb, upsc caf photo, upsc photo white background, upsc cse photo resizer, upsc passport photo size, upsc urn caf photo upload, upsc live photo, upsconline photo',
+    h1: 'UPSC Photo Resize & Compressor (20 KB – 200 KB, CAF)',
+    subheading: 'Colour JPG of 20–200 KB on a plain white background with your face covering at least 3/4 of the frame — the upload photo for the Common Application Form on upsconline.nic.in.',
     authority: 'Union Public Service Commission (UPSC)',
-    targetExams: 'UPSC Civil Services (IAS, IPS, IFS, IFoS), CMS, IES/ISS, CAPF, EPFO, UPSC OTR Registration',
-    widthPx: 350,
-    heightPx: 350,
+    targetExams: 'UPSC Civil Services (IAS, IPS, IFS, IFoS), CMS, IES/ISS, CAPF, EPFO and other UPSC exams applied through URN + Common Application Form (CAF)',
+    widthPx: 400,
+    heightPx: 400,
     widthCm: 3.5,
     heightCm: 3.5,
     minKb: 20,
-    maxKb: 300,
-    recommendedKb: 50,
+    maxKb: 200,
+    recommendedKb: 60,
     dpi: 200,
     ink: 'Any (Passport Photo)',
-    aspectRatioLabel: '1:1 Square (350×350 px)',
-    strictNotice: 'UPSC OTR portal mandates a recent color photo (captured within 10 days of application) with pure white background, candidate Name and Date of Photograph printed boldly at the bottom, and 3/4th (75%+) face coverage.',
-    relatedTools: ['upsc-signature-resize', 'nda-photo-resize', 'cds-photo-resize', 'photo-with-name-and-date-maker'],
+    aspectRatioLabel: '1:1 Square (400×400 px tool canvas — UPSC sets no pixel size)',
+    strictNotice: 'UPSC CAF: colour photo in JPG, 20–200 KB, saved as photo.jpg, plain white background, face covering at least 3/4 (75%) of the photo; do not sign the photo. UPSC sets no pixel size — the 400×400 px canvas is a tool choice. The CAF also captures a live photo that is matched against this upload; a mismatch stops the application.',
+    sources: [{ label: 'UPSC — Instructions for Uploading Photo and Signature (CAF)', url: 'https://upsconline.nic.in/caf/assets/PDF/instruction-photo-signature-upload-upsc.pdf' }, { label: 'UPSC Online (URN + CAF)', url: 'https://upsconline.nic.in/' }],
+    relatedTools: ['upsc-signature-resize', 'nda-photo-resize', 'cds-photo-resize', 'photo-resizer'],
     tips: [
-      'UPSC OTR rules require candidate full name and date of photo capture printed clearly at the bottom.',
-      'Ensure square aspect ratio (1:1) with minimum 350×350 pixels and file size between 20 KB and 300 KB.',
-      'Face should occupy at least 75% of the frame with both ears clearly visible against a light or white background.',
-      'Avoid dark glasses, hats, selfies, or shadows across your face to prevent automated OTR rejection.'
+      'Use a recent colour photo with a full frontal face, eyes open, both ears visible and a natural expression.',
+      'Keep the background plain white and make sure your face covers at least 75% of the photo.',
+      'Keep the file between 20 KB and 200 KB in JPG and save it with the file name photo.',
+      'Do not sign the photograph. The live photo captured in the form must match it, so use a current likeness.'
     ],
     faqs: [
       {
-        q: 'What is the required dimension and file size for UPSC photo upload?',
-        a: 'UPSC requires a square aspect ratio photograph (minimum 350 × 350 pixels, maximum 1000 × 1000 pixels) with a file size strictly between 20 KB and 300 KB in JPG format.'
+        q: 'What is the UPSC photo size for the Common Application Form (CAF)?',
+        a: 'UPSC\'s "Instructions for Uploading Photo and Signature" ask for a colour photo in JPG between 20 KB and 200 KB, saved as photo, on a plain white background. UPSC sets no pixel dimension for the photo; this tool uses a 400 × 400 px canvas as its own choice.'
       },
       {
-        q: 'Is Name and Date mandatory on UPSC photo?',
-        a: 'Yes. As per official UPSC OTR (One Time Registration) instructions, the candidate\'s full name and the date on which the photograph was taken must be clearly inscribed at the bottom of the photograph.'
+        q: 'How much of the photo should my face cover?',
+        a: 'At least 3/4 of the photo. UPSC\'s instructions say the face must cover at least 75% of the area in the photo.'
       },
       {
-        q: 'What is the 10-day recency rule for UPSC photograph?',
-        a: 'The photograph must not be older than 10 days from the date of starting of the online application process. The candidate\'s appearance on the examination day must match the photograph uploaded.'
+        q: 'Is the old 20–300 KB, 350–1000 px UPSC photo size still valid?',
+        a: 'No. Those figures come from UPSC\'s older OTR-era material for the retired application system. The current CAF instruction PDF on upsconline.nic.in sets 20–200 KB and no pixel size for the photo.'
       },
       {
-        q: 'How do I resize photo and signature for UPSC online?',
-        a: 'Use SignResize\'s UPSC Photo Resizer for 350×350 px (20–300 KB) with optional Name and Date stamp, and switch to UPSC Signature Resizer for 350×350 px / 140×60 px (20–300 KB) with zero quality loss.'
+        q: 'What is the live photo in the UPSC form?',
+        a: 'The CAF also captures a live photograph during the application, and it is matched against the photo you upload. If they do not match, you cannot proceed. The live capture happens on upsconline.nic.in, not in this tool.'
       }
     ]
   },
@@ -653,7 +657,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     pixelNote: '140×60 px prep preset (OTR PDF specifies physical 6×3 cm @ 200 DPI, no pixel mandate; UPPSC portals accept 140×60 px)',
     physicalSizeNote: 'Preset default 3.5×1.5 cm; official UPPSC OTR PDF states 6×3 cm (signature) & 5×6 cm (photo) at 200 DPI True Colour',
     fileSizeNote: 'Official UPPSC application portals specify 10–20 KB JPG (~15 KB target). The master OTR PDF ceiling is under 30 KB.',
-    relatedTools: ['uppsc-ro-aro-photo-signature-resize', 'thumb-impression-resize', 'photo-resizer', 'upsssc-pet-signature-resize', 'up-police-signature-resize'],
+    relatedTools: ['uppsc-ro-aro-photo-signature-resize', 'uppsc-pcs-j-photo-signature-resize', 'thumb-impression-resize', 'photo-resizer', 'upsssc-pet-signature-resize', 'up-police-signature-resize'],
     authority: 'Uttar Pradesh Public Service Commission (UPPSC)',
     targetExams: 'UPPSC Combined State / Upper Subordinate Services (PCS), UPPSC OTR (One Time Registration)',
     widthPx: 140,
@@ -1750,15 +1754,15 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     keywords: 'nda signature resize, nda 2027 signature size, upsc nda signature resize 20 to 100 kb, nda triple signature upload, upsc nda 1 2027 signature format, upsconline nda signature size',
     h1: 'UPSC NDA I 2027 Signature Resizer (20–100 KB)',
     datesStrip: 'NDA & NA (I) 2027 · Notification 2 Dec 2026 · Apply by 22 Dec 2026 · Exam 11 Apr 2027',
-    subheading: 'Pre-Dec 2 preparation preset (400×400 px square, 20–100 KB JPG/JPEG) aligned to recent upsconline.nic.in CAF signature instructions (triple black-ink vertical sheet). Confirm final rules against the 2 Dec 2026 NDA-I PDF.',
-    guidanceLabel: 'Pre-Dec 2 Preparation Guide',
-    verifiedOn: '2026-11-25',
+    subheading: 'Confirmed portal spec (400×400 px square, 20–100 KB JPG/JPEG) aligned to upsconline.nic.in CAF signature instructions (triple black-ink vertical sheet). Save file as signature.jpg (also prepare photo.jpg and id_card.jpg at 20–200 KB).',
+    guidanceLabel: 'UPSC Portal Spec Guide',
+    verifiedOn: '2026-12-02',
     hidePhysicalSize: true,
-    pixelNote: '400×400 px is an editable square preparation canvas sitting inside both 350–500 px (updated CAF) and 350–1000 px (OTR) boundaries.',
-    fileSizeNote: 'Preset bounds 20–100 KB (~45 KB target) match UPSC 2026-cycle upload rules & CAF instructions. Re-verify in the 2 Dec 2026 NDA-I notice.',
+    pixelNote: '400×400 px sits cleanly inside UPSC’s required 350–500 px signature width/height bounds.',
+    fileSizeNote: 'Preset bounds 20–100 KB (~45 KB target) match UPSC’s portal rule ("Allowed Signature size: 20 KB to 100 KB"). Name the exported file signature.jpg.',
     sources: [
-      { label: 'UPSC Annual Calendar 2027 (NDA & NA I Notification 2 Dec 2026, Exam 11 Apr 2027)', url: 'https://upsc.gov.in/content/annual-calendar-2027-0' },
-      { label: 'UPSC Online Application Portal (upsconline.nic.in)', url: 'https://upsconline.nic.in/' }
+      { label: 'UPSC Online Application Portal Instructions (upsconline.nic.in) · Checked 2 Dec 2026', url: 'https://upsconline.nic.in/' },
+      { label: 'UPSC Annual Calendar 2027 (NDA & NA I Notification 2 Dec 2026, Exam 11 Apr 2027)', url: 'https://upsc.gov.in/content/annual-calendar-2027-0' }
     ],
     authority: 'Union Public Service Commission (UPSC)',
     targetExams: 'UPSC NDA & NA (I) & (II) 2027 — Army, Navy & Air Force Wings (Khadakwasla)',
@@ -1771,31 +1775,31 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     recommendedKb: 45,
     dpi: 200,
     ink: 'Black Ink Pen on Plain White Unruled Paper',
-    aspectRatioLabel: '1:1 Square (400×400 px prep canvas)',
-    strictNotice: 'UPSC 2026 cycle CAF instructions require candidates to sign in black ink on clean white unruled paper (running cursive or 3 vertical stacked signatures on CAF) and upload as one JPG between 20 KB and 100 KB (width 350–500 px). Final specifications subject to verification on 2 Dec 2026 notification release.',
+    aspectRatioLabel: '1:1 Square (400×400 px · within 350–500 px)',
+    strictNotice: 'UPSC upsconline.nic.in requires: (1) Triple signature in black ink on clean white unruled paper, 350–500 px, 20–100 KB JPG named signature.jpg; (2) Passport photo 20–200 KB JPG named photo.jpg (+ live capture); (3) Photo ID 20–200 KB JPG named id_card.jpg.',
     relatedTools: ['nda-photo-resize', 'cds-signature-resize', 'upsc-signature-resize'],
     tips: [
-      'Check the 2 Dec 2026 NDA-I notification & CAF instructions on upsconline.nic.in to see whether the 3-signature vertical strip format is prompted for your form.',
-      'Sign clearly in black ink running handwriting on clean unruled white paper (avoid ALL CAPITAL letters or pale gel/blue ink).',
+      'Name your uploaded files exactly as UPSC requires: signature.jpg for signature, photo.jpg for photograph, and id_card.jpg for Photo ID.',
+      'Sign three times vertically (one below the other) in black ink running handwriting on clean unruled white paper (avoid ALL CAPITAL letters or pale gel/blue ink).',
       'Crop neatly into a square 1:1 frame (350–500 px; default 400×400 px keeps all three stacked signatures legible without distortion).',
-      'Export as JPG/JPEG between 20 KB and 100 KB (~45 KB recommended) and also prepare your separate 20–200 KB passport photo before live capture.'
+      'Export as JPG/JPEG between 20 KB and 100 KB (~45 KB recommended) and also prepare your separate 20–200 KB photo (photo.jpg) and Photo ID (id_card.jpg).'
     ],
     faqs: [
       {
-        q: 'What is the NDA signature size for UPSC NDA I 2027?',
-        a: 'Per UPSC’s 2027 Calendar, NDA & NA (I) 2027 notification publishes on 2 Dec 2026 (apply by 22 Dec 2026, exam 11 Apr 2027). Recent 2026 UPSC CAF/NDA instructions require a JPG/JPEG image between 20 KB and 100 KB (350–500 px square). SignResize defaults to 400×400 px (~45 KB) and will be verified directly against the 2 Dec 2026 PDF.'
+        q: 'What is the NDA signature size and exact file name for UPSC NDA I 2027?',
+        a: 'UPSC’s portal instructions specify 20 KB to 100 KB JPG/JPEG with height and width between 350 and 500 pixels (SignResize outputs 400×400 px, ~45 KB). You must name the file signature.jpg (and photo.jpg / id_card.jpg for the other two uploads).'
       },
       {
         q: 'Does UPSC NDA require 3 signatures (triple signature) on one paper?',
-        a: 'Yes, updated upsconline.nic.in CAF instructions have required candidates to sign three times vertically (one below the other) in black ink on a single clean white sheet and scan/upload all three together as one JPG file. Confirm the active prompt inside your NDA I 2027 form.'
+        a: 'Yes, upsconline.nic.in CAF instructions require candidates to sign three times vertically (one below the other) in black ink on a single clean white sheet and scan/upload all three together as one JPG file named signature.jpg.'
+      },
+      {
+        q: 'Does UPSC NDA also require a Photo ID upload?',
+        a: 'Yes. Along with photo.jpg and signature.jpg, the form requires a JPG scan of your valid Photo ID between 20 KB and 200 KB, named id_card.jpg.'
       },
       {
         q: 'Can I use blue ink or capital letters for the NDA signature?',
         a: 'Use a dark black ink pen on unruled white paper in natural running handwriting. Capital/block-letter signatures or faint scans with paper shadows risk scrutiny rejection.'
-      },
-      {
-        q: 'Why does the NDA signature tool use 400×400 px and 20–100 KB?',
-        a: '400×400 px sits inside both 350–500 px (updated CAF rules) and 350–1000 px (legacy OTR range), while 20–100 KB satisfies both 20–100 KB caps and older 20–300 KB bounds without blurring.'
       }
     ]
   },
@@ -1808,15 +1812,15 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     keywords: 'nda photo resize, upsc nda photo size 20 to 200 kb, nda 2027 passport photo dimensions, upsc nda 1 2027 photo upload, nda photo with name and date',
     h1: 'UPSC NDA I 2027 Photo Resizer (20–200 KB)',
     datesStrip: 'NDA & NA (I) 2027 · Notification 2 Dec 2026 · Apply by 22 Dec 2026 · Exam 11 Apr 2027',
-    subheading: 'Pre-Dec 2 preparation preset (400×400 px square, 20–200 KB JPG/JPEG) for upsconline.nic.in upload alongside mandatory portal live webcam/QR photo capture. Re-confirm final rules in the 2 Dec 2026 NDA-I PDF.',
-    guidanceLabel: 'Pre-Dec 2 Preparation Guide',
-    verifiedOn: '2026-11-25',
+    subheading: 'Confirmed portal spec (20–200 KB JPG/JPEG, white background, face ≥75% of frame; 400×400 px tool canvas) for upsconline.nic.in upload alongside mandatory live photo capture. Save file as photo.jpg (also prepare signature.jpg and id_card.jpg).',
+    guidanceLabel: 'UPSC Portal Spec Guide',
+    verifiedOn: '2026-12-02',
     hidePhysicalSize: true,
-    pixelNote: '400×400 px is an editable 1:1 square preparation canvas inside UPSC’s 350×350 px to 1000×1000 px pixel bounds.',
-    fileSizeNote: 'Preset bounds 20–200 KB (~60 KB target) match UPSC 2026-cycle upload rules (draft spec pending 2 Dec 2026 notification verification).',
+    pixelNote: 'UPSC sets no pixel dimensions for the NDA photograph — 400×400 px is a clean square tool canvas for framing ≥75% face coverage.',
+    fileSizeNote: 'Preset bounds 20–200 KB (~60 KB target) match UPSC’s portal rule. Name the exported photo file photo.jpg (and your Photo ID scan id_card.jpg, also 20–200 KB).',
     sources: [
-      { label: 'UPSC Annual Calendar 2027 (NDA & NA I Notification 2 Dec 2026, Exam 11 Apr 2027)', url: 'https://upsc.gov.in/content/annual-calendar-2027-0' },
-      { label: 'UPSC Online Application Portal (upsconline.nic.in)', url: 'https://upsconline.nic.in/' }
+      { label: 'UPSC Online Application Portal Instructions (upsconline.nic.in) · Checked 2 Dec 2026', url: 'https://upsconline.nic.in/' },
+      { label: 'UPSC Annual Calendar 2027 (NDA & NA I Notification 2 Dec 2026, Exam 11 Apr 2027)', url: 'https://upsc.gov.in/content/annual-calendar-2027-0' }
     ],
     authority: 'Union Public Service Commission (UPSC)',
     targetExams: 'UPSC NDA & NA (I) & (II) 2027 — Army, Navy & Air Force Wings',
@@ -1828,28 +1832,28 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     maxKb: 200,
     recommendedKb: 60,
     dpi: 200,
-    ink: 'Plain White or Light Background (Colour)',
-    aspectRatioLabel: '1:1 Square (400×400 px prep canvas)',
-    strictNotice: 'UPSC also captures your photo live on the portal — this tool prepares the JPG you upload; keep the same photo ready for the live-capture step. Keep 75%+ face coverage with both ears visible against a plain white/light backdrop. Upload specs (20–200 KB JPG) based on UPSC 2026 cycle, pending final notification verification on 2 Dec 2026.',
+    ink: 'Plain White Background (Colour)',
+    aspectRatioLabel: '1:1 Square (400×400 px tool canvas)',
+    strictNotice: 'UPSC requires exact file names: photo.jpg (20–200 KB JPG, white background, ≥75% face coverage + live capture on portal), signature.jpg (20–100 KB JPG, 350–500 px), and id_card.jpg (Photo ID scan, 20–200 KB JPG).',
     relatedTools: ['nda-signature-resize', 'cds-photo-resize', 'upsc-photo-resize', 'photo-resizer'],
     tips: [
-      'Ensure your face covers ~75% (3/4th) of the square frame with eyes open, looking straight ahead, and both ears clearly visible.',
-      'Use a plain white or light background without caps, hats, dark glasses, or military uniform.',
-      'Complete the separate Live Photo Capture step (webcam or mobile QR) inside upsconline.nic.in — uploaded files do not bypass live capture.',
-      'If the 2 Dec 2026 NDA-I PDF asks for Name & Date on the uploaded photo, enable the optional Name & Date strip toggle in the editor above.'
+      'Name your uploaded files exactly as UPSC requires: photo.jpg for photograph, signature.jpg for signature, and id_card.jpg for Photo ID (also 20–200 KB JPG).',
+      'Ensure your face covers at least three-quarters (≥75%) of the frame against a plain white background with eyes open and both ears visible.',
+      'Complete the separate Live Photo Capture step on upsconline.nic.in — the portal photographs you live and matches it against your uploaded photo.jpg.',
+      'If your form prompt asks for Name & Date on the uploaded photo, enable the optional Name & Date strip toggle in the editor above.'
     ],
     faqs: [
       {
-        q: 'What is the photo size for UPSC NDA I 2027?',
-        a: 'Per UPSC’s 2027 Calendar, NDA I 2027 applications run from 2 Dec to 22 Dec 2026 (exam 11 Apr 2027). Recent upsconline.nic.in defence uploads specify JPG/JPEG between 20 KB and 200 KB in a 1:1 square (350–1000 px), plus live webcam/QR photo capture. We will verify exact figures against the 2 Dec PDF.'
+        q: 'What is the photo size and exact file name for UPSC NDA I 2027?',
+        a: 'UPSC requires a colour JPG/JPEG between 20 KB and 200 KB on a plain white background with your face covering at least three-quarters (75%) of the frame (no pixel size is mandated for the photo; SignResize uses 400×400 px). Name the file photo.jpg.'
       },
       {
-        q: 'Does NDA 2027 require Live Photo Capture or Name & Date on photo?',
-        a: 'UPSC also captures your photo live on the portal — this tool prepares the JPG you upload; keep the same photo ready for the live-capture step. Recent upsconline.nic.in CAF cycles require a colour JPG between 20 KB and 200 KB with 75%+ face coverage alongside live webcam/QR capture. Enable the optional Name & Date imprint only if your 2 Dec 2026 NDA-I notice explicitly requests it.'
+        q: 'Does UPSC NDA also require a Photo ID upload (id_card.jpg)?',
+        a: 'Yes. In addition to photo.jpg (20–200 KB) and signature.jpg (20–100 KB), the NDA form requires a JPG scan of your Photo ID between 20 KB and 200 KB named id_card.jpg.'
       },
       {
-        q: 'Are spectacles or beards allowed in NDA passport photo?',
-        a: 'Avoid tinted glasses, glare across the eyes, caps, or uniforms. Appearance in the uploaded photo, live capture, and exam-hall attendance must match closely.'
+        q: 'Does NDA 2027 require Live Photo Capture on the portal?',
+        a: 'Yes. UPSC photographs the candidate live in the form and matches it against photo.jpg. Keep the same clean appearance and lighting for both.'
       }
     ]
   },
@@ -1861,16 +1865,16 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     metaDescription: 'Prepare your UPSC CDS (I) 2027 signature JPG (20–100 KB, 400×400 px square prep preset) for IMA, INA, AFA & OTA on upsconline.nic.in. Notification opens 2 Dec 2026.',
     keywords: 'cds signature resize, cds 2027 signature size, upsc cds signature resize 20 to 100 kb, cds triple signature upload, upsc cds 1 2027 signature format, ima ina afa ota signature size',
     h1: 'UPSC CDS I 2027 Signature Resizer (20–100 KB)',
-    datesStrip: 'CDS (I) 2027 · Notification 2 Dec 2026 · Apply by 22 Dec 2026 · Exam 11 Apr 2027',
-    subheading: 'Pre-Dec 2 preparation preset (400×400 px square, 20–100 KB JPG/JPEG) for IMA, INA, AFA & OTA applicants following updated upsconline.nic.in CAF signature rules. Confirm final instructions in the 2 Dec 2026 CDS-I PDF.',
-    guidanceLabel: 'Pre-Dec 2 Preparation Guide',
-    verifiedOn: '2026-11-25',
+    datesStrip: 'CDS (I) 2027 · Notification 2 Dec 2026 (Notif-CDSE-I-27-Engl) · Apply by 22 Dec 2026, 6:00 PM · Exam 11 Apr 2027',
+    subheading: 'Verified against CDS (I) 2027 Notification (Notif-CDSE-I-27-Engl, NOTE 3 & NOTE 4) and upsconline.nic.in "Photos and Signature" rules: 3 stacked black-ink signatures, 350–500 px (400×400 px canvas), 20–100 KB JPG named signature.jpg.',
+    guidanceLabel: 'Notif-CDSE-I-27-Engl + Portal Spec',
+    verifiedOn: '2026-12-02',
     hidePhysicalSize: true,
-    pixelNote: '400×400 px is an editable square preparation canvas sitting inside both 350–500 px (updated CAF) and 350–1000 px (OTR) boundaries.',
-    fileSizeNote: 'Preset bounds 20–100 KB (~45 KB target) match UPSC 2026-cycle upload rules (width 350–500 px). Re-verify when the 2 Dec 2026 CDS-I PDF releases.',
+    pixelNote: 'Notif-CDSE-I-27-Engl NOTE 4 defers pixel & KB bounds to upsconline.nic.in "Photos and Signature" rules (350–500 px square for signature; 400×400 px sits inside this band).',
+    fileSizeNote: 'Notif-CDSE-I-27-Engl states no KB cap directly (NOTE 4 points to upsconline portal instructions: 20–100 KB JPG, ~45 KB target). Name the file signature.jpg.',
     sources: [
-      { label: 'UPSC Annual Calendar 2027 (CDS I Notification 2 Dec 2026, Exam 11 Apr 2027)', url: 'https://upsc.gov.in/content/annual-calendar-2027-0' },
-      { label: 'UPSC Online Application Portal (upsconline.nic.in)', url: 'https://upsconline.nic.in/' }
+      { label: 'UPSC CDS (I) 2027 Notification (Notif-CDSE-I-27-Engl · NOTE 2, 3, 4)', url: 'https://upsc.gov.in/' },
+      { label: 'UPSC Online Application Portal "Photos and Signature" Instructions (upsconline.nic.in)', url: 'https://upsconline.nic.in/' }
     ],
     authority: 'Union Public Service Commission (UPSC)',
     targetExams: 'UPSC CDS (I) & (II) 2027 — IMA Dehradun, INA Ezhimala, AFA Dundigal, OTA Chennai',
@@ -1883,27 +1887,27 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     recommendedKb: 45,
     dpi: 200,
     ink: 'Black Ink Pen on Plain White Unruled Paper',
-    aspectRatioLabel: '1:1 Square (400×400 px prep canvas)',
-    strictNotice: 'UPSC 2026 cycle CAF instructions require candidates to sign in black ink on clean white unruled paper (running cursive or 3 vertical stacked signatures on CAF) and upload as one JPG between 20 KB and 100 KB (width 350–500 px). Final specifications subject to verification on 2 Dec 2026 notification release.',
+    aspectRatioLabel: '1:1 Square (400×400 px · within 350–500 px)',
+    strictNotice: 'UPSC upsconline.nic.in requires: (1) Triple signature in black ink on clean white unruled paper, 350–500 px, 20–100 KB JPG named signature.jpg; (2) Passport photo 20–200 KB JPG named photo.jpg (+ live capture); (3) Photo ID 20–200 KB JPG named id_card.jpg.',
     relatedTools: ['cds-photo-resize', 'nda-signature-resize', 'upsc-signature-resize'],
     tips: [
-      'Review the 2 Dec 2026 CDS-I notice and upsconline.nic.in upload prompt to confirm whether the 3-signature vertical strip layout is required.',
-      'Sign smoothly with dark black ink on plain unruled white paper (avoid block capital letters or blue/faint ink).',
-      'Crop neatly into the 1:1 square frame (400×400 px default keeps stacked strokes legible inside 350–500 px and 350–1000 px limits).',
-      'Export JPG/JPEG between 20 KB and 100 KB (~45 KB target) and prepare your separate 20–200 KB CDS passport photo.'
+      'Name your uploaded files exactly as UPSC requires: signature.jpg for signature, photo.jpg for photograph, and id_card.jpg for Photo ID.',
+      'Sign three times vertically (one below the other) in dark black ink on plain unruled white paper (avoid block capital letters or blue/faint ink).',
+      'Crop neatly into the 1:1 square frame (350–500 px; default 400×400 px keeps stacked strokes legible).',
+      'Export JPG/JPEG between 20 KB and 100 KB (~45 KB target) and prepare your separate 20–200 KB CDS photo (photo.jpg) and Photo ID (id_card.jpg).'
     ],
     faqs: [
       {
-        q: 'What is the signature size for UPSC CDS I 2027?',
-        a: 'Per UPSC’s 2027 Calendar, CDS (I) 2027 notification releases on 2 Dec 2026 (apply by 22 Dec 2026, exam 11 Apr 2027). Updated 2026 UPSC CAF guidance uses JPG/JPEG between 20 KB and 100 KB (350–500 px square). SignResize presets 400×400 px (~45 KB) and will verify against the 2 Dec PDF.'
+        q: 'What is the signature size and exact file name for UPSC CDS I 2027?',
+        a: 'UPSC’s portal instructions specify 20 KB to 100 KB JPG/JPEG with height and width between 350 and 500 pixels (SignResize outputs 400×400 px, ~45 KB). Name the uploaded file signature.jpg (and photo.jpg / id_card.jpg for the other two uploads).'
       },
       {
         q: 'Does UPSC CDS require 3 vertical signatures on one sheet?',
-        a: 'Recent upsconline.nic.in Common Application Form cycles instructed applicants to sign three times vertically on plain white paper and upload one combined JPG image. Verify the exact upload instruction shown inside your active CDS I 2027 form.'
+        a: 'Yes, upsconline.nic.in Common Application Form instructions require candidates to sign three times vertically on plain white paper and upload one combined JPG image named signature.jpg.'
       },
       {
-        q: 'Is black ink mandatory for CDS IMA/INA/AFA/OTA signature?',
-        a: 'Yes, black ink on clean white unruled paper is the standard UPSC instruction so high-contrast strokes match during exam-hall and SSB verification.'
+        q: 'Does UPSC CDS also require a Photo ID upload (id_card.jpg)?',
+        a: 'Yes. Along with photo.jpg and signature.jpg, the form requires a JPG scan of your valid Photo ID between 20 KB and 200 KB named id_card.jpg.'
       }
     ]
   },
@@ -1915,16 +1919,16 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     metaDescription: 'Prepare your UPSC CDS (I) 2027 passport photo (20–200 KB, 400×400 px JPG) for IMA, INA, AFA & OTA on upsconline.nic.in with live webcam capture notes.',
     keywords: 'cds photo resize, upsc cds photo size 20 to 200 kb, cds 2027 passport photo dimensions, upsc cds 1 2027 photo upload, ima ina afa ota photo resize',
     h1: 'UPSC CDS I 2027 Photo Resizer (20–200 KB)',
-    datesStrip: 'CDS (I) 2027 · Notification 2 Dec 2026 · Apply by 22 Dec 2026 · Exam 11 Apr 2027',
-    subheading: 'Pre-Dec 2 preparation preset (400×400 px square, 20–200 KB JPG/JPEG) for IMA, INA, AFA & OTA applicants on upsconline.nic.in alongside mandatory live webcam/QR capture. Re-confirm final rules in the 2 Dec 2026 CDS-I PDF.',
-    guidanceLabel: 'Pre-Dec 2 Preparation Guide',
-    verifiedOn: '2026-11-25',
+    datesStrip: 'CDS (I) 2027 · Notification 2 Dec 2026 (Notif-CDSE-I-27-Engl) · Apply by 22 Dec 2026, 6:00 PM · Exam 11 Apr 2027',
+    subheading: 'Verified against CDS (I) 2027 Notification (Notif-CDSE-I-27-Engl, NOTE 2 & NOTE 4) and upsconline.nic.in "Photos and Signature" rules: 20–200 KB JPG, white background, ≥75% face, plus mandatory live photo capture on CAF. Save as photo.jpg.',
+    guidanceLabel: 'Notif-CDSE-I-27-Engl + Portal Spec',
+    verifiedOn: '2026-12-02',
     hidePhysicalSize: true,
-    pixelNote: '400×400 px is an editable 1:1 square preparation canvas sitting within 350×350 px to 1000×1000 px.',
-    fileSizeNote: 'Preset bounds 20–200 KB (~60 KB target) match UPSC 2026-cycle upload rules (draft spec pending 2 Dec 2026 notification verification).',
+    pixelNote: 'Notif-CDSE-I-27-Engl NOTE 4 points to upsconline.nic.in "Photos and Signature" instructions (no pixel size mandated for photo; 400×400 px is a clean tool canvas).',
+    fileSizeNote: 'Notif-CDSE-I-27-Engl states no KB cap directly (NOTE 4 points to upsconline portal instructions: 20–200 KB JPG, ~60 KB target). Name photo.jpg (and Photo ID id_card.jpg, 20–200 KB).',
     sources: [
-      { label: 'UPSC Annual Calendar 2027 (CDS I Notification 2 Dec 2026, Exam 11 Apr 2027)', url: 'https://upsc.gov.in/content/annual-calendar-2027-0' },
-      { label: 'UPSC Online Application Portal (upsconline.nic.in)', url: 'https://upsconline.nic.in/' }
+      { label: 'UPSC CDS (I) 2027 Notification (Notif-CDSE-I-27-Engl · NOTE 2, 3, 4)', url: 'https://upsc.gov.in/' },
+      { label: 'UPSC Online Application Portal "Photos and Signature" Instructions (upsconline.nic.in)', url: 'https://upsconline.nic.in/' }
     ],
     authority: 'Union Public Service Commission (UPSC)',
     targetExams: 'UPSC CDS (I) & (II) 2027 — IMA Dehradun, INA Ezhimala, AFA Dundigal, OTA Chennai',
@@ -1936,24 +1940,24 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     maxKb: 200,
     recommendedKb: 60,
     dpi: 200,
-    ink: 'Plain White or Light Background (Colour)',
-    aspectRatioLabel: '1:1 Square (400×400 px prep canvas)',
-    strictNotice: 'UPSC also captures your photo live on the portal — this tool prepares the JPG you upload; keep the same photo ready for the live-capture step. Keep ~75% face coverage with both ears visible against a plain white/light background. Upload specs (20–200 KB JPG) based on UPSC 2026 cycle, pending final notification verification on 2 Dec 2026.',
+    ink: 'Plain White Background (Colour)',
+    aspectRatioLabel: '1:1 Square (400×400 px tool canvas)',
+    strictNotice: 'UPSC requires exact file names: photo.jpg (20–200 KB JPG, white background, ≥75% face coverage + live capture on portal), signature.jpg (20–100 KB JPG, 350–500 px), and id_card.jpg (Photo ID scan, 20–200 KB JPG).',
     relatedTools: ['cds-signature-resize', 'nda-photo-resize', 'upsc-photo-resize', 'photo-resizer'],
     tips: [
-      'Frame your face to occupy ~75% (3/4th) of the square photo with both ears visible against a clean white or light backdrop.',
-      'Complete the separate Live Photo Capture step via webcam or mobile QR on upsconline.nic.in under bright even lighting.',
-      'Avoid caps, sunglasses, glare on spectacles, or shadows; keep your appearance consistent for written exam and 5-day SSB checks.',
-      'Toggle the optional Name & Date strip only if the 2 Dec 2026 CDS-I notification specifies printing it below the photo.'
+      'Name your uploaded files exactly as UPSC requires: photo.jpg for photograph, signature.jpg for signature, and id_card.jpg for Photo ID (also 20–200 KB JPG).',
+      'Frame your face to cover at least three-quarters (≥75%) of the photo against a plain white background with both ears visible.',
+      'Complete the separate Live Photo Capture step on upsconline.nic.in — the portal photographs you live and matches it against your uploaded photo.jpg.',
+      'Toggle the optional Name & Date strip only if your form prompt requests it below the photo.'
     ],
     faqs: [
       {
-        q: 'What is the photo size for UPSC CDS I 2027?',
-        a: 'Per UPSC’s 2027 Calendar, CDS (I) 2027 notification releases on 2 Dec 2026 (apply by 22 Dec 2026, exam 11 Apr 2027). Recent upsconline.nic.in rules specify a colour JPG/JPEG between 20 KB and 200 KB in 1:1 square pixels (350–1000 px). UPSC also captures your photo live on the portal — this tool prepares the JPG you upload; keep the same photo ready for the live-capture step.'
+        q: 'What is the photo size and exact file name for UPSC CDS I 2027?',
+        a: 'UPSC requires a colour JPG/JPEG between 20 KB and 200 KB on a plain white background with your face covering at least three-quarters (75%) of the frame (no pixel size is mandated for the photo; SignResize uses 400×400 px). Name the file photo.jpg.'
       },
       {
-        q: 'Is Name & Date mandatory on the CDS 2027 passport photo?',
-        a: 'Older UPSC OTR notices mandated Name & Date within 10 days, while newer upsconline.nic.in CAF cycles paired uploaded JPGs (20–200 KB) with live webcam capture. Check the 2 Dec 2026 CDS-I notice instruction; SignResize includes an optional Name & Date toggle if needed.'
+        q: 'Does UPSC CDS also require a Photo ID upload (id_card.jpg)?',
+        a: 'Yes. Along with photo.jpg (20–200 KB) and signature.jpg (20–100 KB), the CDS form requires a JPG scan of your valid Photo ID between 20 KB and 200 KB named id_card.jpg.'
       },
       {
         q: 'Can I reuse the same resized photo for CDS IMA, INA, AFA, and OTA?',

@@ -1,29 +1,68 @@
 # SignResize
 
-> Fast, 100% private in-browser document, photograph, and signature resizer for Indian and international competitive examinations, government recruitment portals, and standardized tests. All image resizing, canvas padding, and compression run strictly client-side on HTML5 Canvas without server uploads.
+> Fast, 100% private in-browser document, photograph, signature, and thumb-impression resizer for Indian and international competitive examinations, government recruitment portals, passport/visa portals, and standardized tests. All image resizing, canvas padding, background cleaning, and dual-boundary JPEG compression run strictly client-side on HTML5 Canvas without server uploads.
 
-## Railway Recruitment Board (RRB) Cluster
+## Core Tools & Utilities
 
-- [RRB Station Master Signature Resizer (CEN 08/2026)](https://signresize.in/rrb-station-master-signature-resize/): Official specification: 30–49 KB JPG/JPEG, min 140×60 px, ≥100 DPI, black ballpoint ink on unruled white paper, centered inside a 50×20 mm box (5:2 ratio) in natural running handwriting. Capital/block letters are strictly prohibited per para 16.6(b). Note: Photograph is captured live via webcam on rrbapply.gov.in; no photograph file upload exists.
-- [RRB NTPC Signature Resizer (CEN 06/2025 Graduate & CEN 07/2025 Undergraduate)](https://signresize.in/rrb-ntpc-signature-resize/): Official specification: 30–49 KB JPG/JPEG, min 140×60 px, ≥100 DPI, black ink, centered in a 35×20 mm box.
-- [RRB NTPC & Station Master Master Guide](https://signresize.in/blog/rrb-ntpc-2026-master-document-rules-preparation-strategy/): Comprehensive upload compliance, the 30–70 KB resizer rejection trap warning, Station Master 50×20 mm vs NTPC 35×20 mm box comparison, and SC/ST travel pass certificate rules.
+- [Signature Resizer Home](https://signresize.in/): Main interactive signature, photo, and document resizer with 250+ exam & portal presets.
+- [Photo Resizer](https://signresize.in/photo-resizer/): Passport and exam application photograph resizer with aspect-ratio cropper and KB targeting.
+- [10–20 KB Signature Resizer](https://signresize.in/resize-signature-to-10kb-20kb/): Calibrated dual-boundary signature compressor for SSC, IBPS, SBI, and state PSC portals.
+- [Document Resizer](https://signresize.in/document-resizer/): Resize certificates, mark sheets, thumb impressions, and handwritten declarations.
+- [Compress Image to Exact KB](https://signresize.in/compress-image-to-kb/): Binary-search JPEG compressor with lossless floor padding.
+- [Background Remover](https://signresize.in/background-remover/): Client-side Clean White Paper & portrait background remover.
+- [Passport Photo Resizer](https://signresize.in/passport-photo-resizer/): Standard passport and visa photo formatter.
+- [Admit Card Photo Print Sheet](https://signresize.in/admit-card-photo-print-sheet/): Printable 4×6 and A4 multi-photo sheet generator.
 
-## Banking (IBPS & SBI) Cluster
+## Indian Exam Clusters
 
-- [IBPS Photo & Signature Resizer](https://signresize.in/ibps-photo-signature-resize/): Combined 4-in-1 upload suite verified against IBPS CRP PO/MT-XVI Detailed Notification (Annexure III). Photo: 200×230 px, 20–50 KB JPG. Signature: 140×60 px, 10–20 KB JPG (black ink, running handwriting, capital letters disqualified). Left Thumb Impression: 240×240 px, 20–50 KB JPG. Handwritten Declaration: 800×400 px, 50–100 KB JPG.
-- [IBPS Signature Resizer](https://signresize.in/ibps-signature-resize/): Dedicated signature resizer for 140×60 px, 10–20 KB JPG.
+### Railway Recruitment Board (RRB)
+- [RRB Station Master Signature Resizer (CEN 08/2026)](https://signresize.in/rrb-station-master-signature-resize/): 30–49 KB JPG/JPEG, min 140×60 px, ≥100 DPI, black ballpoint ink on unruled white paper in a 50×20 mm box (5:2 ratio), running handwriting only (capital/block letters prohibited per para 16.6(b)).
+- [RRB NTPC Signature Resizer](https://signresize.in/rrb-ntpc-signature-resize/): 30–49 KB JPG/JPEG, min 140×60 px, ≥100 DPI, black ink in a 35×20 mm box.
+- [RRB Photo & Signature Resizer](https://signresize.in/rrb-photo-resize/): Combined RRB ALP, Group D, JE, and NTPC presets.
 
-## Staff Selection Commission (SSC) Cluster
+### Banking (IBPS & SBI)
+- [IBPS Photo & Signature Resizer](https://signresize.in/ibps-photo-signature-resize/): Verified against IBPS CRP PO/MT-XVI Detailed Notification (Annexure III) — Photo 200×230 px (20–50 KB), Signature 140×60 px (10–20 KB), Left Thumb 240×240 px (20–50 KB), Handwritten Declaration 800×400 px (50–100 KB).
+- [IBPS Signature Resizer](https://signresize.in/ibps-signature-resize/): 140×60 px, 10–20 KB JPG.
+- [SBI PO Photo & Signature Resizer](https://signresize.in/sbi-po-signature-resize/) & [SBI Clerk Photo & Signature](https://signresize.in/sbi-clerk-photo-resize/).
 
-- [SSC CGL Signature Resizer](https://signresize.in/ssc-cgl-signature-resize/): 140×60 px, 10–20 KB JPG, black ink on white paper.
-- [SSC Photo Resizer](https://signresize.in/ssc-photo-resize/): 240×320 px, 20–50 KB JPG live capture and upload guidance.
+### Staff Selection Commission (SSC) & UPSC
+- [SSC CGL Signature Resizer](https://signresize.in/ssc-cgl-signature-resize/) & [SSC Photo Resizer](https://signresize.in/ssc-photo-resize/): 140×60 px (10–20 KB) signature and 240×320 px (20–50 KB) photo.
+- [UPSC Civil Services Photo & Signature Resizer](https://signresize.in/upsc-photo-resize/) & [UPSC Signature Resizer](https://signresize.in/upsc-signature-resize/): 350×350 px to 1000×1000 px, 20–300 KB JPG.
 
-## UPSC Cluster
+### Defense, Teaching, Medical & State PSCs
+- [AFCAT Photo & Signature Resizer](https://signresize.in/afcat-photo-signature-resize/), [UPTET Photo & Signature Resizer](https://signresize.in/uptet-photo-signature-resize/) ([Photo](https://signresize.in/uptet-photo-resize/) · [Signature](https://signresize.in/uptet-signature-resize/)), [NEET Photo Resizer](https://signresize.in/neet-photo-resize/), [JEE Main Signature Resizer](https://signresize.in/jee-main-signature-resize/), [GATE Signature Resizer](https://signresize.in/gate-signature-resize/), [CTET Photo Resizer](https://signresize.in/ctet-photo-resize/).
+- State PSCs & Police: [UPPSC](https://signresize.in/uppsc-signature-resize/), [BPSC](https://signresize.in/bpsc-signature-resize/), [WBPSC](https://signresize.in/wbpsc-signature-resize/), [TNPSC](https://signresize.in/tnpsc-signature-resize/), [MPPSC](https://signresize.in/mppsc-signature-resize/), [RPSC](https://signresize.in/rpsc-signature-resize/), [Maharashtra Police](https://signresize.in/maharashtra-police-signature-resize/), [UP Police](https://signresize.in/up-police-signature-resize/).
 
-- [UPSC Civil Services Photo & Signature Resizer](https://signresize.in/upsc-photo-resize/): 350×350 px (min) to 1000×1000 px (max), 20–300 KB JPG, 3:4 or 1:1 aspect ratio with candidate name and date stamp where required.
+## International Country Hubs & Visa/Passport Portals
 
-## Key Technical & Accuracy Differentiators
+- [United States (`/us/`)](https://signresize.in/us/): [DS-160 Visa Photo](https://signresize.in/us/ds160-visa-photo-resizer/) (600×600 px, ≤240 KB), [US Passport](https://signresize.in/us/passport-photo-resizer/), [DV Lottery](https://signresize.in/us/dv-lottery-photo-resizer/), [USCIS](https://signresize.in/us/uscis-immigration-photo-resizer/), and [US Exams Hub](https://signresize.in/us/exams/).
+- [United Kingdom (`/uk/`)](https://signresize.in/uk/): [HMPO UK Passport](https://signresize.in/uk/uk-passport-photo-resizer/) (600×750 px, 50 KB–10 MB).
+- [Canada (`/ca/`)](https://signresize.in/ca/): [IRCC Canada Visa & Passport](https://signresize.in/ca/ircc-visa-photo-resizer/).
+- [Australia (`/au/`)](https://signresize.in/au/): [Australian Passport](https://signresize.in/au/australian-passport-photo-resizer/) & [ImmiAccount Visa](https://signresize.in/au/immiaccount-visa-photo-resizer/).
+- [Bangladesh (`/bd/`)](https://signresize.in/bd/): [Teletalk (300×300 & 300×80 px)](https://signresize.in/teletalk-photo-signature-resize/), [BCS](https://signresize.in/bd/bcs-photo-signature-resizer/), [NTRCA](https://signresize.in/bd/ntrca-photo-signature-resizer/), [Bangladesh Bank](https://signresize.in/bd/bangladesh-bank-photo-signature-resizer/).
+- [Pakistan (`/pk/`)](https://signresize.in/pk/): [FPSC/CSS & PPSC/KPPSC/SPSC/BPSC (≤25–30 KB)](https://signresize.in/pk/ppsc-signature-resize/) & [NADRA Pak-Identity (10 KB–1 MB)](https://signresize.in/pk/nadra-passport-cnic-photo-resizer/).
+- [Nepal (`/np/`)](https://signresize.in/np/) & [Philippines (`/ph/`)](https://signresize.in/ph/) & [Indonesia (`/id/`)](https://signresize.in/id/): Lok Sewa Aayog, PRC/CSC, and CPNS/SSCASN presets.
+- [Saudi Arabia (`/sa/`)](https://signresize.in/sa/): [Saudi eVisa (`visa.visitsaudi.com`, 200×200 px, 5–100 KB)](https://signresize.in/sa/saudi-evisa-photo-resizer/).
+- [South Korea (`/kr/`)](https://signresize.in/kr/): [Korea Passport (MOFA 413×531 px, ≤500 KB)](https://signresize.in/kr/korea-passport-photo-resizer/).
+- [Singapore (`/sg/`)](https://signresize.in/sg/): [Singapore ICA Passport, IC, PR & Visa (400×514 px)](https://signresize.in/sg/ica-photo-resizer/).
+- [Vietnam (`/vn/`)](https://signresize.in/vn/): [Vietnam e-Visa (4×6 cm, <2 MB JPG)](https://signresize.in/vn/vietnam-evisa-photo-resizer/).
+- [Ghana (`/gh/`)](https://signresize.in/gh/): [Ghana Passport (140×170 px, ≤250 KB)](https://signresize.in/gh/ghana-passport-photo-resizer/).
+- [New Zealand (`/nz/`)](https://signresize.in/nz/): [NZ Passport (3:4, 250 KB–5 MB)](https://signresize.in/nz/nz-passport-photo-resizer/).
+- [Qatar (`/qa/`)](https://signresize.in/qa/): [Qatar Hayya (30×40 mm, min 720 px, ≤2 MB)](https://signresize.in/qa/qatar-hayya-photo-resizer/).
+- [Brazil (`/br/`)](https://signresize.in/br/): [Brazil e-Visa VFS (413×531 px, ≤2 MB)](https://signresize.in/br/brazil-evisa-photo-resizer/).
+- [Thailand (`/th/`)](https://signresize.in/th/): [Thailand e-Visa (35×45 mm & 2×2 in, <3 MB)](https://signresize.in/th/thailand-evisa-photo-resizer/).
+- [Kenya (`/ke/`)](https://signresize.in/ke/): [Kenya eCitizen (207×207 px square)](https://signresize.in/ke/kenya-ecitizen-photo-resizer/).
 
-1. **Dual-Corridor Compression:** Enforces both the upper ceiling (e.g. 49 KB for RRB, 20 KB for IBPS) and the lower floor (e.g. 30 KB for RRB, 10 KB for IBPS/SSC) using lossless JPEG structure padding so files never fail portal file size checks.
-2. **Official Notice Verification:** Every preset is audited against active Centralized Employment Notices (CENs) and official recruitment notifications with explicitly cited paragraph numbers and verification dates.
-3. **No-Upload Privacy:** 100% zero-server architecture. All operations take place in candidate's local browser memory.
+## Guides, Exam Calendar, Mock Tests & Trust Pages
+
+- [Exam & Portal Guides Blog](https://signresize.in/blog/): 65+ detailed exam guides, official upload rules, and syllabus breakdowns.
+- [Government Jobs & Exam Deadlines Calendar](https://signresize.in/government-jobs/): Live recruitment dates, vacancies, and official portal links.
+- [Free Mock Tests](https://signresize.in/mock-tests/): No-login practice tests for SSC, RRB, MPSC, and UPSC.
+- [About SignResize & Lead Architect](https://signresize.in/about/): Engineering methodology, zero-upload privacy architecture, and author details (Amol Kamble).
+- [Privacy Policy](https://signresize.in/privacy/): Client-side processing guarantee.
+
+## Key Technical Differentiators
+
+1. **Dual-Corridor Compression:** Enforces both the upper ceiling (e.g. 49 KB for RRB, 20 KB for IBPS) and the lower floor (e.g. 30 KB for RRB, 10 KB for IBPS/SSC) using lossless JPEG structure padding so files never fail portal file-size checks.
+2. **Official Notice Verification:** Every preset is audited against official recruitment notifications and government portal specifications with explicit verification dates.
+3. **No-Upload Privacy:** 100% zero-server architecture. All operations run locally in the user's browser memory.

@@ -1,0 +1,96 @@
+---
+// src/pages/uptet-photo-resize.astro
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import GoogleAnalytics from '../components/GoogleAnalytics.astro';
+import GoogleFonts from '../components/GoogleFonts.astro';
+import ThemeScript from '../components/ThemeScript.astro';
+import { SignatureTool } from '../components/SignatureTool';
+import FaqSection from '../components/FaqSection.astro';
+
+const pageTitle = "UPTET Photo Resize 20 to 50 KB (3.5×4.5 cm / 413×531 px JPG) | SignResize";
+const metaDescription = "Free in-browser UPTET 2026 photo resizer. Crop and compress your UPTET photograph to 3.5×4.5 cm (413×531 px) and strictly 20–50 KB JPG/JPEG. Application window 24 Nov – 23 Dec 2026.";
+const canonicalUrl = "https://signresize.in/uptet-photo-resize/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+
+const faqs = [
+  {
+    q: "What is the exact UPTET 2026 photograph size and KB limit?",
+    a: "UPTET requires a recent colour passport photograph measuring 3.5 × 4.5 cm (413 × 531 px at 300 DPI) in JPG/JPEG format, strictly between 20 KB and 50 KB."
+  },
+  {
+    q: "What happens if my UPTET photo is under 20 KB?",
+    a: "The UPTET portal rejects photographs under 20 KB as well as over 50 KB. SignResize targets ~35 KB and pads small files up into the 20–50 KB corridor automatically."
+  },
+  {
+    q: "Where can I resize my UPTET signature (10–20 KB) too?",
+    a: "Use our dedicated UPTET Signature Resizer (/uptet-signature-resize/) or the combined UPTET Photo & Signature hub (/uptet-photo-signature-resize/)."
+  }
+];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": faqs.map(f => ({
+    "@type": "Question",
+    "name": f.q,
+    "acceptedAnswer": { "@type": "Answer", "text": f.a }
+  }))
+};
+---
+
+<!doctype html>
+<html lang="en-IN" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={metaDescription} />
+    <meta name="keywords" content="uptet photo resize, uptet photo resize 20 to 50 kb, uptet 2026 photo size 3.5x4.5 cm, uptet passport photo resizer" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={metaDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:image" content={ogImageUrl} />
+    <GoogleFonts />
+    <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+  </head>
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased">
+    <Header />
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-10 space-y-8">
+      <section class="space-y-4">
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span class="px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20 font-semibold">
+            Live Window · 24 Nov – 23 Dec 2026
+          </span>
+          <span class="px-2.5 py-1 rounded-full bg-primary/10 text-primary border border-primary/20 font-semibold">
+            Checked 2026-11-28
+          </span>
+        </div>
+
+        <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground">
+          UPTET Photo Resizer <span class="text-primary">(3.5×4.5 cm · 20–50 KB JPG)</span>
+        </h1>
+        <p class="text-sm sm:text-base text-muted-foreground max-w-3xl leading-relaxed">
+          Format your UPTET 2026 photograph to <strong>3.5×4.5 cm (413×531 px)</strong> and strictly <strong>20–50 KB JPG/JPEG</strong> on a plain light/white background. Also need signature? <a href="/uptet-signature-resize/" class="text-primary font-semibold hover:underline">UPTET Signature Resizer (10–20 KB) &rarr;</a>
+        </p>
+      </section>
+
+      <section id="tool-workspace" class="scroll-mt-20">
+        <SignatureTool client:idle initialPresetId="uptet-photo" initialTargetType="photo" />
+      </section>
+
+      <section class="space-y-6">
+        <FaqSection faqs={faqs} title="UPTET Photo Resizer FAQs" />
+      </section>
+    </main>
+    <Footer />
+  </body>
+</html>

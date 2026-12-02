@@ -4,6 +4,7 @@ import type { ExamPreset, ToolTargetMode } from '../../types';
 
 interface Props {
   presets: ExamPreset[];
+  allPresets?: ExamPreset[];
   selected: ExamPreset | null;
   mode: ToolTargetMode;
   width: number;
@@ -13,7 +14,7 @@ interface Props {
   onSelect: (preset: ExamPreset) => void;
 }
 
-export function WorkspacePresetPicker({ presets, selected, mode, width, height, minKb, maxKb, onSelect }: Props) {
+export function WorkspacePresetPicker({ presets, allPresets, selected, mode, width, height, minKb, maxKb, onSelect }: Props) {
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState('');
   const trigger = useRef<HTMLButtonElement>(null);
@@ -38,19 +39,26 @@ export function WorkspacePresetPicker({ presets, selected, mode, width, height, 
   const duplicateAliasIds = new Set(['teletalk-photo-bd', 'bpsc-photo-bd', 'dpe-primary-teacher-photo-bd', 'ntrca-teacher-photo-bd']);
 
   // Scope available presets: when in US context, only surface US presets
-  const scopedPresets = (isUS
-    ? presets.filter(p => p.country === 'US' || p.id.startsWith('us-'))
-    : presets).filter(p => !duplicateAliasIds.has(p.id));
+  const scopeList = (list: ExamPreset[]) =>
+    (isUS ? list.filter(p => p.country === 'US' || p.id.startsWith('us-')) : list).filter(p => !duplicateAliasIds.has(p.id));
+  const scopedPresets = scopeList(presets);
 
-  // Robust search splitting on spaces and hyphens
+  // Robust search splitting on spaces and hyphens; fall back across all modes if current tab has 0 matches
   const terms = query.trim().toLowerCase().split(/[\s-]+/).filter(Boolean);
-  const matches = scopedPresets.filter(p =>
+  const matchesQuery = (p: ExamPreset) =>
     terms.every(term =>
-      `${p.country === 'BD' ? 'bangladesh bd ' : ''}${p.id} ${p.name} ${p.shortCode} ${p.authority} ${p.category} ${p.searchTerms || ''} ${p.notes || ''}`
+      `${p.country === 'BD' ? 'bangladesh bd ' : ''}${p.id} ${p.name} ${p.shortCode} ${p.authority} ${p.category} ${p.searchTerms || ''} ${p.notes || ''} ${p.minKb} to ${p.maxKb} kb resize resizer`
         .toLowerCase()
         .includes(term)
-    )
-  );
+    );
+  const scopedMatches = scopedPresets.filter(matchesQuery);
+  const fallbackMatches =
+    terms.length > 0 && scopedMatches.length === 0 && allPresets
+      ? scopeList(allPresets)
+          .filter((p, idx, arr) => arr.findIndex(x => x.id === p.id) === idx)
+          .filter(matchesQuery)
+      : [];
+  const matches = scopedMatches.length > 0 ? scopedMatches : fallbackMatches;
 
   const choose = (preset: ExamPreset) => {
     onSelect(preset);
@@ -63,72 +71,6 @@ export function WorkspacePresetPicker({ presets, selected, mode, width, height, 
     setOpen(false);
     trigger.current?.focus({ preventScroll: true });
   };
-
-  // Popular quick chips for the active tool mode
-  const quickPresetIds = isUS
-    ? (mode === 'photo'
-        ? ['us-ds160', 'us-passport', 'us-opt-ead', 'us-sat-photo', 'us-usmle-ecfmg', 'us-nclex-photo', 'us-bar-exam-photo']
-        : mode === 'document'
-        ? ['us-usajobs', 'us-realid-document']
-        : ['us-digital-signature', 'us-passport-signature'])
-    : mode === 'photo'
-    ? [
-        'ssc-cgl-photo',
-        'ssc-photo',
-        'upsc-photo',
-        'ibps-photo',
-        'wbpsc-photo',
-        'pan-card-photo-nsdl',
-        'uti-photo-crop',
-        'sarathi-photo',
-        'ib-acio-photo',
-        'india-post-gds-photo',
-        'cuet-ug-photo',
-        'upsssc-pet-photo',
-        'bssc-photo',
-        'dsssb-photo',
-        'kerala-psc-photo',
-        'neet-photo',
-        'gate-photo',
-        'iit-jam-photo'
-      ]
-    : mode === 'document'
-    ? [
-        'marksheet-10th',
-        'marksheet-12th',
-        'wbpsc-document',
-        'caste-certificate',
-        'domicile-certificate',
-        'id-proof-card',
-        'degree-certificate',
-        'handwritten-declaration',
-        'thumb-impression-doc'
-      ]
-    : [
-        'ssc-cgl',
-        'ssc-mts',
-        'ssc-general',
-        'wbpsc-west-bengal',
-        'pan-card-nsdl',
-        'uti-signature-crop',
-        'sarathi-dl',
-        'ib-acio',
-        'india-post-gds-signature',
-        'cuet-ug',
-        'upsssc-pet',
-        'bssc-inter-level',
-        'dsssb-preset',
-        'kerala-psc-signature',
-        'rrb-railway',
-        'ibps-sbi',
-        'upsc-civil-services',
-        'gate-jam',
-        'iit-jam'
-      ];
-
-  const quickPresets = quickPresetIds
-    .map(id => scopedPresets.find(p => p.id === id) || presets.find(p => p.id === id))
-    .filter((p): p is ExamPreset => Boolean(p));
 
   return (
     <div
@@ -192,36 +134,6 @@ export function WorkspacePresetPicker({ presets, selected, mode, width, height, 
         </span>
         {mode === 'signature' && selected && <span>{selected.inkRequirement}</span>}
       </div>
-
-      {/* Quick Pinned Preset Pills */}
-      {quickPresets.length > 0 && (
-        <div
-          className="flex flex-wrap items-center gap-1.5 pt-1"
-          aria-label={isUS ? 'US official presets' : 'Popular exam presets'}
-        >
-          <span className="text-[10px] font-bold text-muted-foreground uppercase tracking-wider shrink-0 mr-1">
-            {isUS ? 'US Portals:' : 'Popular:'}
-          </span>
-          {quickPresets.map(p => {
-            const isSelected = selected?.id === p.id;
-            return (
-              <button
-                key={p.id}
-                type="button"
-                onClick={() => onSelect(p)}
-                aria-pressed={isSelected}
-                className={`px-2.5 py-1 rounded-lg text-xs font-semibold transition border cursor-pointer shrink-0 ${
-                  isSelected
-                    ? 'bg-primary text-primary-foreground border-primary font-bold shadow-2xs'
-                    : 'bg-muted/60 hover:bg-muted text-foreground border-border hover:border-primary/40'
-                }`}
-              >
-                <span>{p.shortCode || p.name}</span>
-              </button>
-            );
-          })}
-        </div>
-      )}
 
       {open && (
         <section

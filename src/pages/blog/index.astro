@@ -53,13 +53,15 @@ const categoryCounts: Record<string, number> = {
 // Dynamic upcoming deadlines from live governmentJobsData
 const todayIso = new Date().toISOString().slice(0, 10);
 const activeDeadlines = PAN_INDIA_GOV_JOBS
-  .filter(j => j.lastDate >= todayIso)
+  .filter(j => /^\d{4}-\d{2}-\d{2}$/.test(j.lastDate) && j.lastDate >= todayIso)
   .sort((a, b) => a.lastDate.localeCompare(b.lastDate))
   .slice(0, 3)
   .map(j => {
     const dateObj = new Date(j.lastDate + 'T00:00:00Z');
-    const formattedDate = dateObj.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
-    const diffDays = Math.ceil((new Date(j.lastDate).getTime() - new Date(todayIso).getTime()) / (1000 * 60 * 60 * 24));
+    const formattedDate = Number.isNaN(dateObj.getTime())
+      ? j.lastDate
+      : dateObj.toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+    const diffDays = Math.ceil((dateObj.getTime() - new Date(todayIso + 'T00:00:00Z').getTime()) / (1000 * 60 * 60 * 24));
     return {
       label: j.shortCode || j.title,
       date: formattedDate,

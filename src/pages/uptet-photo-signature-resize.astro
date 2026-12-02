@@ -1,0 +1,146 @@
+---
+// src/pages/uptet-photo-signature-resize.astro
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import GoogleAnalytics from '../components/GoogleAnalytics.astro';
+import GoogleFonts from '../components/GoogleFonts.astro';
+import ThemeScript from '../components/ThemeScript.astro';
+import { SignatureTool } from '../components/SignatureTool';
+import FaqSection from '../components/FaqSection.astro';
+
+const pageTitle = "UPTET Photo & Signature Resize — 20–50 KB Photo (3.5×4.5 cm) & 10–20 KB Signature | SignResize";
+const metaDescription = "Free in-browser UPTET 2026 photo and signature resizer. Format UPTET photo to 3.5×4.5 cm (20–50 KB JPG) and signature to 10–20 KB JPG. Application window open 24 Nov – 23 Dec 2026.";
+const canonicalUrl = "https://signresize.in/uptet-photo-signature-resize/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+
+const uptetFaqs = [
+  {
+    q: "What is the official UPTET 2026 photo and signature size?",
+    a: "UPTET requires a 3.5×4.5 cm color photograph between 20 KB and 50 KB in JPG/JPEG format, and a black-ink signature on white paper between 10 KB and 20 KB in JPG/JPEG format."
+  },
+  {
+    q: "What happens if my UPTET photo is under 20 KB or signature is under 10 KB?",
+    a: "The UPTET portal rejects files outside the strict KB corridor (below 20 KB or above 50 KB for photo; below 10 KB or above 20 KB for signature). SignResize targets the safe middle of each range automatically."
+  },
+  {
+    q: "When does the UPTET 2026 application window close?",
+    a: "The UPTET 2026 application window opened on 24 Nov 2026 and closes on 23 Dec 2026."
+  },
+  {
+    q: "Are my UPTET photo and signature uploaded to any server?",
+    a: "No. All cropping, background cleaning, and KB compression run 100% locally in your browser."
+  }
+];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": uptetFaqs.map(f => ({
+    "@type": "Question",
+    "name": f.q,
+    "acceptedAnswer": { "@type": "Answer", "text": f.a }
+  }))
+};
+---
+
+<!doctype html>
+<html lang="en-IN" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={metaDescription} />
+    <meta name="keywords" content="uptet photo resize 20 to 50 kb, uptet signature resize 10 to 20 kb, uptet 2026 photo size 3.5x4.5 cm, uptet form photo signature resizer" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={metaDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:image" content={ogImageUrl} />
+    <GoogleFonts />
+    <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+  </head>
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased">
+    <Header />
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-10 space-y-8">
+      <section class="space-y-4">
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span class="px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20 font-semibold">
+            Live Window · 24 Nov – 23 Dec 2026
+          </span>
+          <span class="px-2.5 py-1 rounded-full bg-primary/10 text-primary border border-primary/20 font-semibold">
+            Checked 2026-11-28
+          </span>
+        </div>
+
+        <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground">
+          UPTET Photo &amp; Signature Resize <span class="text-primary">(20–50 KB &amp; 10–20 KB)</span>
+        </h1>
+        <p class="text-sm sm:text-base text-muted-foreground max-w-3xl leading-relaxed">
+          Resize your UPTET 2026 photograph to <strong>3.5×4.5 cm (20–50 KB JPG)</strong> and signature to <strong>10–20 KB JPG</strong> in seconds. Switch between Photo and Signature presets below.
+        </p>
+
+        <div class="flex flex-wrap gap-2">
+          <button type="button" onclick="window.dispatchEvent(new CustomEvent('select-exam-preset', { detail: 'uptet-photo' }))" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-primary text-primary-foreground cursor-pointer">
+            UPTET Photo (3.5×4.5 cm · 20–50 KB)
+          </button>
+          <button type="button" onclick="window.dispatchEvent(new CustomEvent('select-exam-preset', { detail: 'uptet-signature' }))" class="px-3.5 py-2 rounded-xl text-xs font-bold bg-card border border-border text-foreground hover:border-primary/50 cursor-pointer">
+            UPTET Signature (10–20 KB)
+          </button>
+          <a href="/uptet-photo-resize/" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-muted text-foreground hover:border-primary/50 border border-border">
+            Dedicated Photo Page &rarr;
+          </a>
+          <a href="/uptet-signature-resize/" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-muted text-foreground hover:border-primary/50 border border-border">
+            Dedicated Signature Page &rarr;
+          </a>
+        </div>
+
+        <div class="rounded-xl border border-amber-500/40 bg-amber-500/10 p-3.5 text-xs text-amber-900 dark:text-amber-200 max-w-3xl">
+          <strong>⚠️ UPTET Signature Trap — No Capital Letters:</strong> Sign in <strong>natural running handwriting</strong> with black ink on unruled white paper. <strong>Do NOT sign in ALL CAPITAL / block letters</strong> — capital-letter signatures trigger rejection.
+        </div>
+
+        <div class="overflow-x-auto rounded-2xl border border-border bg-card">
+          <table class="w-full text-left text-xs">
+            <thead class="bg-muted/50 text-muted-foreground uppercase">
+              <tr>
+                <th class="px-4 py-2.5 font-bold">Document</th>
+                <th class="px-4 py-2.5 font-bold">Dimensions</th>
+                <th class="px-4 py-2.5 font-bold">File Size</th>
+                <th class="px-4 py-2.5 font-bold">Format &amp; Notes</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border">
+              <tr>
+                <td class="px-4 py-2.5 font-semibold text-foreground">UPTET Photograph</td>
+                <td class="px-4 py-2.5 font-mono">3.5 × 4.5 cm (413×531 px)</td>
+                <td class="px-4 py-2.5 font-mono font-bold text-primary">20–50 KB</td>
+                <td class="px-4 py-2.5 text-muted-foreground">JPG/JPEG, recent color photo, plain light/white background</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-2.5 font-semibold text-foreground">UPTET Signature</td>
+                <td class="px-4 py-2.5 font-mono">3.5 × 1.5 cm (140×60 px)</td>
+                <td class="px-4 py-2.5 font-mono font-bold text-primary">10–20 KB</td>
+                <td class="px-4 py-2.5 text-muted-foreground">JPG/JPEG, black ink on unruled white paper, running handwriting (no ALL CAPITAL / block letters)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="tool-workspace" class="scroll-mt-20">
+        <SignatureTool client:idle initialPresetId="uptet-photo" initialTargetType="photo" />
+      </section>
+
+      <section class="space-y-6">
+        <FaqSection faqs={uptetFaqs} title="UPTET 2026 Photo & Signature Resize FAQs" />
+      </section>
+    </main>
+    <Footer />
+  </body>
+</html>

@@ -241,7 +241,6 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
       </a>
 
       <!-- 4. Exams & Jobs Mega Menu -->
-      {!isUS && (
       <div class="relative group py-2" id="exams-nav-group" data-nav-group="exams">
         <button
           type="button"
@@ -504,7 +503,6 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
           </div>
         </div>
       </div>
-      )}
 
       <!-- 5. International Tab Dropdown -->
       <div class="relative group py-2" id="international-nav-group" data-nav-group="intl">
@@ -1849,7 +1847,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
         </button>
         <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="upsc" data-slug="upsc-signature-resize">
           <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">UPSC (IAS, NDA)</span>
-          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">350×350 • 20–300 KB</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Sign 20–100 KB</span>
         </button>
         <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="ibps" data-slug="ibps-signature-resize">
           <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">IBPS Bank</span>
@@ -2000,12 +1998,20 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
           <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">140×60 • 5–20 KB</span>
         </button>
         <a href="/nda-signature-resize/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
-          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">NDA I 2027</span>
-          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Sign 20–100K • Photo 20–200K</span>
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">NDA I 2027 Sign</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">400×400 • 20–100 KB</span>
+        </a>
+        <a href="/nda-photo-resize/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">NDA I 2027 Photo</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">400×400 • 20–200 KB</span>
         </a>
         <a href="/cds-signature-resize/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
-          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">CDS I 2027</span>
-          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Sign 20–100K • Photo 20–200K</span>
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">CDS I 2027 Sign</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">400×400 • 20–100 KB</span>
+        </a>
+        <a href="/cds-photo-resize/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">CDS I 2027 Photo</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">400×400 • 20–200 KB</span>
         </a>
         <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="afcat" data-slug="afcat-signature-resize">
           <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">AFCAT (IAF)</span>
