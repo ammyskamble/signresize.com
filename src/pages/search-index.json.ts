@@ -230,6 +230,8 @@ const presetSlugMap = new Map([
   ['wbpsc-signature-138x59', 'wbpsc-signature-resize'],
   ['wbpsc-photo', 'wbpsc-photo-resize'],
   ['appsc-preset', 'appsc-signature-resize'],
+  ['appsc-photo', 'appsc-photo-signature-resize'],
+  ['appsc-photo-signature', 'appsc-photo-signature-resize'],
   ['tspsc-preset', 'tspsc-signature-resize'],
   ['apsc-preset', 'apsc-signature-resize'],
   ['dsssb-preset', 'dsssb-signature-resize'],

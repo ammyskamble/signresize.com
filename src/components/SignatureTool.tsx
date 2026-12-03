@@ -5788,6 +5788,10 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                             Teletalk All Jobs, BPSC (BCS Exam) and Bangladesh Bank strictly reject photos containing candidate names or dates printed at the bottom. Upload only clean portrait photographs without text banners.
                           </p>
                         </div>
+                      ) : selectedPreset?.id === 'appsc-photo' ? (
+                        <div className="p-3 rounded-xl border border-primary/20 bg-primary/5 text-[11px] text-muted-foreground leading-relaxed">
+                          <span className="font-bold text-foreground">APPSC:</span> your name and the date the photo was taken must already be printed on the photo by the studio. This tool resizes and compresses it; it does not add them.
+                        </div>
                       ) : (
                         <div className="p-3.5 rounded-xl border border-primary/20 bg-primary/5 space-y-3">
                         <label className="flex items-center justify-between cursor-pointer">
@@ -6307,6 +6311,24 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                     </div>
                   </div>
                 </div>
+
+                {/* APPSC OTPR: state the result against the official ceiling (photo 50 KB, signature 30 KB) */}
+                {processedResult && processedResult.format === 'JPG' && (selectedPreset?.id === 'appsc-photo' || selectedPreset?.id === 'appsc-preset') && (() => {
+                  const appscLimitKb = selectedPreset?.id === 'appsc-photo' ? 50 : 30;
+                  const withinAppscLimit = processedResult.sizeBytes <= appscLimitKb * 1024;
+                  return (
+                    <div
+                      role="status"
+                      data-appsc-result-chip
+                      className={`flex items-center gap-1.5 px-3 py-2 rounded-xl border text-xs font-semibold ${withinAppscLimit ? 'bg-emerald-500/10 border-emerald-500/30 text-emerald-800 dark:text-emerald-300' : 'bg-rose-500/10 border-rose-500/30 text-rose-800 dark:text-rose-300'}`}
+                    >
+                      {withinAppscLimit ? <CheckCircle2 className="w-4 h-4 shrink-0" /> : <AlertCircle className="w-4 h-4 shrink-0" />}
+                      <span>
+                        JPG · {processedResult.width} × {processedResult.height} px · {Math.ceil(processedResult.sizeKb)} KB — {withinAppscLimit ? `within the APPSC ${appscLimitKb} KB limit` : `over the APPSC ${appscLimitKb} KB limit, reduce it before uploading`}
+                      </span>
+                    </div>
+                  );
+                })()}
 
                 {/* Warning Alert if out of bounds */}
                 {processedResult && !processedResult.withinTargetBounds && (

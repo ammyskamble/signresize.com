@@ -277,6 +277,18 @@
     "verification": "AFCAT 01/2027 Notification Para 7.3 & 7.9 (exam 31 Jan 2027)"
   },
   {
+    "id": "appsc-group-2-37-2026",
+    "title": "APPSC Group-II Services (Notification No. 37/2026)",
+    "label": "APPSC Group 2",
+    "opensOn": "2026-11-10",
+    "closesOn": "2026-12-11",
+    "closingTime": "23:59",
+    "toolUrl": "/appsc-photo-signature-resize/",
+    "sourceUrl": "https://psc.ap.gov.in/",
+    "verifiedOn": "2026-12-03",
+    "verification": "APPSC Notification No. 37/2026, 720 posts (screening test 21 Feb 2027)"
+  },
+  {
     "id": "dsssb-06-2026",
     "title": "DSSSB Advt 06/2026 (JE & MTS · 1,260 posts)",
     "label": "DSSSB 06/2026",

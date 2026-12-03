@@ -1,0 +1,237 @@
+---
+// src/pages/appsc-photo-signature-resize.astro
+// APPSC Group-II 2026 (Notification No. 37/2026) / OTPR — photo + signature on one page.
+// Official spec: APPSC OTPR form (otpr-psc.ap.gov.in), checked 2026-12-03.
+// Photo 3.5 × 4.5 cm, max 50 KB · Signature 3.5 × 1.5 cm, max 30 KB · JPG/JPEG only.
+// No official minimum KB and no official pixel size — both canvases below are tool choices.
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import GoogleAnalytics from '../components/GoogleAnalytics.astro';
+import GoogleFonts from '../components/GoogleFonts.astro';
+import ThemeScript from '../components/ThemeScript.astro';
+import { SignatureTool } from '../components/SignatureTool';
+
+const pageTitle = "APPSC Photo & Signature Resize — Group 2 OTPR, Photo Under 50 KB, Signature Under 30 KB | SignResize";
+const metaDescription = "APPSC Group 2 (Notification 37/2026, 720 posts) closes 11 Dec 2026. Resize your OTPR photo (3.5×4.5 cm, under 50 KB) and signature (3.5×1.5 cm, under 30 KB) free, in your browser — JPG only, exactly as the APPSC portal asks.";
+const canonicalUrl = "https://signresize.in/appsc-photo-signature-resize/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const checkedOn = "2026-12-03";
+
+const faqs = [
+  {
+    q: "What is the APPSC photo and signature size for Group 2?",
+    a: "Photo 3.5 × 4.5 cm, max 50 KB; signature 3.5 × 1.5 cm, max 30 KB; both JPG/JPEG only, uploaded in OTPR. Maximums only — no minimum, no pixel dimensions published."
+  },
+  {
+    q: "What is the last date for APPSC Group 2 2026?",
+    a: "11 December 2026, 11:59 PM, for application and fee. 720 posts; screening test 21 February 2027."
+  },
+  {
+    q: "Is OTPR compulsory?",
+    a: "Yes — register once, upload photo + signature, confirm with the mobile/email codes, then apply on psc.ap.gov.in with your OTPR ID."
+  },
+  {
+    q: "Why was my photo rejected?",
+    a: "Over 50 KB, not JPG/JPEG, no name/date printed on it, cap/goggles, or polaroid. Signatures fail over 30 KB or when uploaded in the photo slot — the files are uploaded separately."
+  },
+  {
+    q: "I have an OTPR from Group 1. Register again?",
+    a: "No — OTPR is one-time; use Modify OTPR only if files are outdated, then apply with the same ID."
+  },
+  {
+    q: "Studio gave me a photo over 50 KB — just compress it?",
+    a: "Yes, that's what the tool does; keep the 3.5 × 4.5 cm shape, output JPG, confirm ≤50 KB before uploading."
+  }
+];
+
+const mistakes = [
+  {
+    title: "Photo over 50 KB or signature over 30 KB",
+    body: "These are hard OTPR ceilings. Beware sites quoting “20–50 KB signature” or “50–100 KB photo” for APPSC; files made to those bands exceed the official limits."
+  },
+  {
+    title: "PNG or any format other than JPG/JPEG",
+    body: "OTPR accepts JPG/JPEG only."
+  },
+  {
+    title: "Photograph without your name and date printed on it",
+    body: "Get this done at the studio when the photo is taken."
+  },
+  {
+    title: "Cap, goggles or a polaroid photo",
+    body: "All named as not acceptable; spectacles are allowed."
+  },
+  {
+    title: "Leaving OTPR to the last night",
+    body: "No application without a completed OTPR, and the window closes 11 Dec, 11:59 PM."
+  }
+];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": faqs.map(f => ({
+    "@type": "Question",
+    "name": f.q,
+    "acceptedAnswer": { "@type": "Answer", "text": f.a }
+  }))
+};
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://signresize.in/" },
+    { "@type": "ListItem", "position": 2, "name": "APPSC Signature Resize", "item": "https://signresize.in/appsc-signature-resize/" },
+    { "@type": "ListItem", "position": 3, "name": "APPSC Photo & Signature Resize — Group 2 OTPR", "item": canonicalUrl }
+  ]
+};
+---
+
+<!doctype html>
+<html lang="en-IN" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={metaDescription} />
+    <meta name="keywords" content="appsc photo and signature resize, appsc group 2 photo size, appsc group 2 signature size, appsc otpr photo upload, appsc photo under 50 kb, appsc signature under 30 kb, appsc notification 37/2026" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={metaDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:image" content={ogImageUrl} />
+    <GoogleFonts />
+    <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+  </head>
+  <body class="min-h-screen bg-background text-foreground antialiased selection:bg-primary/20">
+    <Header />
+
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-10 space-y-8">
+      <!-- Header + status + answer block -->
+      <section class="space-y-4">
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span class="px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20 font-semibold">
+            Applications open · closes 11 Dec 2026, 11:59 PM · psc.ap.gov.in
+          </span>
+        </div>
+
+        <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground">
+          APPSC Photo &amp; Signature Resize — Group 2 / OTPR
+        </h1>
+
+        <div id="appsc-answer" class="rounded-2xl border border-primary/25 bg-card p-4 sm:p-5 space-y-3 text-sm sm:text-base leading-relaxed">
+          <p class="text-foreground">
+            <strong>APPSC Group-II Services 2026, Notification No. 37/2026 — 720 posts.</strong> Apply online from 10 November to 11 December 2026 (11:59 PM) on psc.ap.gov.in; the screening test is on 21 February 2027.
+          </p>
+          <p class="text-foreground">
+            Before you can apply, your OTPR (One Time Profile Registration) must carry two files, both JPG/JPEG only: a <strong>photograph, 3.5 × 4.5 cm, at most 50 KB</strong>, with your name and the date the photo was taken printed on it; and your <strong>signature, 3.5 × 1.5 cm, at most 30 KB</strong>, scanned separately. The limits are maximums — APPSC publishes no minimum and no pixel size.
+          </p>
+          <p class="text-muted-foreground text-sm">
+            Prepare both files with the tool below, then complete or update your OTPR at otpr-psc.ap.gov.in and submit the Group-II application.
+          </p>
+        </div>
+
+        <p class="text-sm text-muted-foreground">
+          Need only the signature? <a href="/appsc-signature-resize/" class="text-primary font-semibold hover:underline">APPSC Signature Resize →</a>
+        </p>
+      </section>
+
+      <!-- Module 1: one tool for both files (Photo tab + Signature tab) -->
+      <section id="appsc-photo-module" class="space-y-3 scroll-mt-20">
+        <h2 class="text-lg sm:text-xl font-bold text-foreground">Module 1: APPSC Photo &amp; Signature tool</h2>
+        <p class="text-xs text-muted-foreground">
+          The tool opens on the <strong class="text-foreground">Photo</strong> tab: <strong class="text-foreground">413 × 531 px</strong> canvas (3.5 × 4.5 cm at 300 DPI), compressed to about 40 KB. Switch to the <strong class="text-foreground">Signature</strong> tab for the <strong class="text-foreground">140 × 60 px</strong> canvas, kept under 30 KB. Both canvases are tool choices, not APPSC pixel sizes — APPSC publishes none.
+        </p>
+        <SignatureTool client:load initialPresetId="appsc-photo" initialMode="photo" />
+      </section>
+
+      <!-- Spec table -->
+      <section id="appsc-spec-table" class="rounded-2xl border border-border bg-card p-4 sm:p-6 space-y-3">
+        <h2 class="text-lg sm:text-xl font-bold text-foreground">APPSC OTPR photo and signature specification</h2>
+        <div class="overflow-x-auto rounded-xl border border-border">
+          <table class="w-full text-left text-xs sm:text-sm min-w-[640px]">
+            <thead class="bg-muted/40 text-muted-foreground">
+              <tr>
+                <th class="p-3">File</th>
+                <th class="p-3">Size</th>
+                <th class="p-3">File limit</th>
+                <th class="p-3">Format</th>
+                <th class="p-3">Other rules</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="border-t border-border align-top">
+                <td class="p-3 font-semibold text-foreground">Photograph</td>
+                <td class="p-3 whitespace-nowrap">3.5 × 4.5 cm</td>
+                <td class="p-3">Max 50 KB (no minimum published)</td>
+                <td class="p-3">JPG/JPEG only</td>
+                <td class="p-3 text-muted-foreground">Name + date of photo printed on it; colour or B/W, clear contrast; no cap/goggles; spectacles allowed; no polaroid</td>
+              </tr>
+              <tr class="border-t border-border align-top">
+                <td class="p-3 font-semibold text-foreground">Signature</td>
+                <td class="p-3 whitespace-nowrap">3.5 × 1.5 cm</td>
+                <td class="p-3">Max 30 KB (no minimum published)</td>
+                <td class="p-3">JPG/JPEG only</td>
+                <td class="p-3 text-muted-foreground">Scanned separately from the photograph</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Mistakes -->
+      <section class="rounded-2xl border border-border bg-card p-4 sm:p-6 space-y-3">
+        <h2 class="text-lg sm:text-xl font-bold text-foreground">Mistakes that get APPSC uploads rejected</h2>
+        <ul class="space-y-2.5 text-sm">
+          {mistakes.map((m) => (
+            <li class="rounded-xl border border-border bg-muted/20 p-3">
+              <strong class="text-foreground">{m.title}</strong>
+              <span class="text-muted-foreground"> — {m.body}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <!-- How to apply -->
+      <section class="rounded-2xl border border-border bg-card p-4 sm:p-6 space-y-3">
+        <h2 class="text-lg sm:text-xl font-bold text-foreground">How to apply</h2>
+        <ol class="list-decimal pl-5 space-y-2 text-sm text-foreground">
+          <li>Prepare both files with the tool (Photo tab, then Signature tab) — photo (≤50 KB) and signature (≤30 KB), both JPG.</li>
+          <li>Complete OTPR at otpr-psc.ap.gov.in (or Modify OTPR if replacing files). Note the OTPR Reference ID and confirm registration with the codes sent to your mobile/email — an unconfirmed OTPR is not accepted.</li>
+          <li>On psc.ap.gov.in, open Notification 37/2026 → Apply Online, log in with your OTPR ID, fill and pay by 11 Dec 2026, 11:59 PM.</li>
+          <li>Save the submitted application; the same OTPR profile is reused for every APPSC notification.</li>
+        </ol>
+      </section>
+
+      <!-- FAQs -->
+      <section class="rounded-2xl border border-border bg-card p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-border pb-3">
+          <h2 class="text-base sm:text-lg font-bold text-foreground">Frequently Asked Questions (APPSC Group 2 / OTPR)</h2>
+        </div>
+        <div class="space-y-3">
+          {faqs.map((faq) => (
+            <details class="rounded-xl border border-border bg-muted/20 p-4 open:bg-card">
+              <summary class="font-semibold text-xs sm:text-sm text-foreground cursor-pointer">{faq.q}</summary>
+              <p class="mt-2 pt-2 border-t border-border/50 text-xs sm:text-sm text-muted-foreground leading-relaxed">{faq.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+
+      <p class="text-xs text-muted-foreground">
+        Checked {checkedOn} · Source: APPSC OTPR form (<a href="https://otpr-psc.ap.gov.in/" target="_blank" rel="noopener noreferrer" class="underline">otpr-psc.ap.gov.in</a>) + Notification No. 37/2026 (<a href="https://psc.ap.gov.in/" target="_blank" rel="noopener noreferrer" class="underline">psc.ap.gov.in</a>)
+      </p>
+    </main>
+
+    <Footer />
+  </body>
+</html>

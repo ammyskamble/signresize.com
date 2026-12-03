@@ -2435,7 +2435,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
       },
       {
         q: 'What is the APPSC photo size for OTPR and Group 1 (Notif. 07/2026)?',
-        a: 'The cited Andhra Pradesh APPSC OTPR form specifies a separate passport photograph measuring 3.5 × 4.5 cm in JPG/JPEG format under 50 KB (with candidate name and photo date where prompted). Use the linked APPSC Photo Resizer (which sets 3.5 × 4.5 cm, 1–49 KB cap under 50 KB, and includes an optional Name & Date strip toggle) and confirm your notification instructions.'
+        a: 'The cited Andhra Pradesh APPSC OTPR form specifies a separate passport photograph measuring 3.5 × 4.5 cm in JPG/JPEG format under 50 KB (with candidate name and photo date where prompted). Your name and the date the photo was taken should be printed on the photo by the studio. To prepare the photo and signature together, use the APPSC Photo & Signature Resize page (/appsc-photo-signature-resize/).'
       },
       {
         q: 'Is Andhra Pradesh APPSC the same as Arunachal Pradesh APPSC or Telangana TGPSC?',

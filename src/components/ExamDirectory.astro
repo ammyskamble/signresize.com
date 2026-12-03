@@ -14,7 +14,7 @@ const links = new Map([
     "uppsc-ro-aro-thumb",
     "/thumb-impression-resize/?preset=uppsc-ro-aro-thumb#tool-workspace",
   ],
-  ["appsc-photo", "/photo-resizer/?preset=appsc-photo#tool-workspace"],
+  ["appsc-photo", "/appsc-photo-signature-resize/"],
 ]);
 const featured = [
   "ssc-cgl",
@@ -115,6 +115,12 @@ const directoryPresets = presets.map((p) => ({
             ? "/document-resizer/"
             : "/resize-signature-to-10kb-20kb/"),
 }));
+// The APPSC photo row doubles as the entry for the combined Group 2 photo + signature page.
+const appscPhotoRow = directoryPresets.find((p) => p.id === "appsc-photo");
+if (appscPhotoRow) {
+  appscPhotoRow.name = "APPSC Group 2 Photo & Signature (OTPR)";
+  appscPhotoRow.search += " appsc group 2 group-ii 37/2026 photo signature otpr";
+}
 const initialPresets = directoryPresets.slice(0, 10);
 ---
 
