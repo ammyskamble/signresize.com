@@ -24,6 +24,7 @@
   ],
   "interfaceStyle": "neutral",
   "brandShort": "MPSC",
+  "preferHarder": true,
   "sections": [
     {
       "id": "history",

@@ -13,6 +13,7 @@ const BANK_LOADERS: Record<string, () => Promise<Question[]>> = {
       import('../data/mock-tests/banks/mpsc-combined-polity-economy.json'),
       import('../data/mock-tests/banks/mpsc-combined-science-current.json'),
       import('../data/mock-tests/banks/mpsc-combined-aptitude.json'),
+      import('../data/mock-tests/banks/mpsc-combined-hard.json'),
     ]);
     return parts.flatMap((p) => p.default as unknown as Question[]);
   },

@@ -81,6 +81,8 @@ export interface TestManifest {
   interfaceStyle?: 'tcs-ion' | 'neutral';
   /** Short badge shown in the exam header when interfaceStyle is 'neutral', e.g. 'MPSC'. */
   brandShort?: string;
+  /** Among questions seen equally recently (e.g. all unseen), draw hard ones first, then moderate, then easy. */
+  preferHarder?: boolean;
   /** Pass-only paper (e.g. CSAT): minimum percentage of max marks needed to qualify. */
   qualifyingPct?: number;
   /** Per-exam reservation categories with benchmark cut-offs. Overrides categoryCutoffs. */

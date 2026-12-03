@@ -10,6 +10,8 @@ import type { PaperOrder, Question, TestManifest } from '../types/mockTest';
 const ORDER_DEPENDENT =
   /\b(above|below|both|neither|none|all three|all four|all of|only one|only two|only three|pairs?)\b|^\d\s*[-–,]\s*\w|\d\s+and\s+\d/i;
 
+const DIFFICULTY_RANK: Record<Question['difficulty'], number> = { easy: 0, moderate: 1, hard: 2 };
+
 function shuffle<T>(items: T[]): T[] {
   const arr = [...items];
   for (let i = arr.length - 1; i > 0; i--) {
@@ -27,6 +29,7 @@ function canShuffleOptions(q: Question): boolean {
  * Draws a new paper for one attempt from `pool` (authored paper + question bank).
  * Each section gets its `questionCount` questions: never-seen questions first,
  * then the ones seen longest ago (`lastSeen` maps question id -> attempt number).
+ * With `manifest.preferHarder`, ties in recency go to harder questions first.
  * Question order within a section and option order are randomised.
  */
 export function createPaperOrder(
@@ -67,7 +70,9 @@ export function createPaperOrder(
 
     // Shuffle first so ties (e.g. all unseen) are broken randomly, then stable-sort by
     // recency and take whole units until the section is full.
-    const ranked = shuffle(units).sort((a, b) => recency(a) - recency(b));
+    const hardness = (unit: Question[]) =>
+      manifest.preferHarder ? Math.max(...unit.map((q) => DIFFICULTY_RANK[q.difficulty] ?? 0)) : 0;
+    const ranked = shuffle(units).sort((a, b) => recency(a) - recency(b) || hardness(b) - hardness(a));
     const isGroup = (unit: Question[]) => !!unit[0].group;
     const picked: Question[][] = [];
     let taken = 0;
