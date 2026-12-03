@@ -19,6 +19,7 @@ import ThemeScript from '../components/ThemeScript.astro';
 import { BLOG_POSTS } from '../data/blogPostsData';
 import ExamDayToolkit from '../components/ExamDayToolkit.astro';
 import { ClosingSoon } from '../components/ClosingSoon';
+import { SITE_LAST_UPDATED_ISO, SITE_LAST_UPDATED_LABEL } from '../utils/siteLastUpdated';
 
 import ApplicationPreparationCards from '../components/ApplicationPreparationCards.astro';
 
@@ -104,7 +105,7 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
       "@type": ["WebApplication", "SoftwareApplication"],
       "name": "SignResize - Online Signature & Photo Resizer Studio",
       "datePublished": "2024-01-01T09:00:00+05:30",
-      "dateModified": "2026-11-16T18:00:00+05:30",
+      "dateModified": SITE_LAST_UPDATED_ISO,
       "url": "https://signresize.in/",
       "applicationCategory": "UtilityApplication",
       "applicationSubCategory": "Document & Image Processing Utility",
@@ -272,12 +273,12 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
               2026 Portal Standards Verified
             </span>
             <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-mono text-slate-300 bg-white/10 border border-white/15">
-              <span>🗓️</span> Last updated: 16 Nov 2026
+              <span>🗓️</span> Last updated: <time datetime={SITE_LAST_UPDATED_ISO}>{SITE_LAST_UPDATED_LABEL}</time>
             </span>
           </div>
           <p class="hero-eyebrow"><span aria-hidden="true"></span> FREE SIGNATURE &amp; PHOTO RESIZER STUDIO</p>
           <h1 class="font-bold tracking-tight">Resize Signature Online<br /><span class="hero-headline-accent">To Exact KB &amp; Pixels.</span></h1>
-          <p class="hero-description">Crop, resize, and compress signatures and photos for SSC, UPSC, IBPS, and RRB. Set dimensions in cm/pixels, whiten paper shadows, and download portal-ready JPGs.</p>
+          <p class="hero-description">We do our best to get it right from the source. Our exam presets are built from the official notification or portal: size, file limit, background and face rules. Wherever we've checked a notice, we link the source and show the date we checked it, so you can verify it yourself before you apply.</p>
           <div class="hero-actions">
             <a class="hero-start" href="#crop-workspace">Open signature canvas <span aria-hidden="true">↗</span></a>
             <a class="hero-presets" href="#exam-specs">Browse exam presets <span aria-hidden="true">→</span></a>
