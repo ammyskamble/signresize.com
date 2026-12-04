@@ -1,0 +1,59 @@
+---
+// Feedback dialog body, rendered inline by VisitorFeedback.astro or served lazily as /fragments/feedback-panel/.
+---
+  <div class="vf-panel">
+    <div class="vf-topline">
+      <span class="vf-brand"><span class="vf-brand-mark" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m5 17 9-9 3 3-9 9H5v-3Z" /><path d="m14 8 2-2a2.1 2.1 0 0 1 3 3l-2 2M4 22h16" /></svg></span>SignResize<span class="vf-optional">/ Feedback</span></span>
+      <button type="button" class="vf-close" data-feedback-close aria-label="Close feedback"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg></button>
+    </div>
+
+    <div id="vf-form-content">
+      <span class="vf-eyebrow">BETTER WITH YOUR FEEDBACK</span>
+      <h2 id="vf-title" class="vf-title">A better SignResize<br />starts with you.</h2>
+      <p id="vf-subtitle" class="vf-subtitle">Something not working? Have an idea?<br />Tell us in a few words. It takes about 30 seconds.</p>
+      <form id="visitor-feedback-form">
+        <fieldset class="vf-kind-grid" aria-label="Feedback type">
+          <button type="button" class="vf-kind" data-feedback-kind="experience" aria-pressed="true"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M8 14s1.5 2 4 2 4-2 4-2M8.5 9h.01M15.5 9h.01" stroke-linecap="round" /></svg>My experience</button>
+          <button type="button" class="vf-kind" data-feedback-kind="problem" aria-pressed="false"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m10.3 4-8 14a2 2 0 0 0 1.7 3h16a2 2 0 0 0 1.7-3l-8-14a2 2 0 0 0-3.4 0Z" /><path d="M12 9v4m0 4h.01" stroke-linecap="round" /></svg>Report a problem</button>
+          <button type="button" class="vf-kind" data-feedback-kind="suggestion" aria-pressed="false"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M9 18h6m-5 3h4M8 14a6 6 0 1 1 8 0c-1 1-1 2-1 2H9s0-1-1-2Z" /></svg>Suggest an idea</button>
+        </fieldset>
+
+        <fieldset class="vf-experience" id="vf-experience-field">
+          <legend class="vf-label">How was your experience?</legend>
+          <div class="vf-ratings">
+            {([{ value: 'good', label: 'Good', mouth: 'M8 14s1.5 2 4 2 4-2 4-2' }, { value: 'okay', label: 'Okay', mouth: 'M8 15h8' }, { value: 'difficult', label: 'Difficult', mouth: 'M8 16s1.5-2 4-2 4 2 4 2' }]).map(({ value, label, mouth }) => <button type="button" data-feedback-rating={value} aria-pressed="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d={`M8.5 9h.01M15.5 9h.01 ${mouth}`} stroke-linecap="round" /></svg>{label}</button>)}
+          </div>
+        </fieldset>
+
+        <p id="vf-rating-save-status" class="vf-save-status" role="status" hidden></p>
+
+        <label class="vf-field" id="vf-problem-field" hidden>
+          <span class="vf-label">Where did you get stuck?</span>
+          <select class="vf-input" name="problem" id="vf-problem"><option value="">Choose a problem</option><option>Uploading a file</option><option>Cropping or resizing</option><option>Wrong file size or dimensions</option><option>Downloading the result</option><option>Page layout or buttons</option><option>Something else</option></select>
+        </label>
+
+        <label class="vf-field">
+          <span class="vf-label"><span id="vf-message-label">Anything you'd like us to know?</span><span class="vf-optional" id="vf-message-optional">Optional</span></span>
+          <textarea class="vf-input" id="vf-message" name="message" rows="3" maxlength="1000" placeholder="What worked well? What could be easier?"></textarea>
+          <span class="vf-character-count" id="vf-character-count">0 / 1000</span>
+        </label>
+
+        <label class="vf-field">
+          <span class="vf-label">Email for a reply<span class="vf-optional">Optional</span></span>
+          <input class="vf-input" id="vf-email" name="email" type="email" maxlength="254" autocomplete="email" placeholder="you@example.com" />
+        </label>
+
+        <div class="vf-context"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z" /><path d="m8 12 3 3 5-6" /></svg><span>Your feedback, page and device details help us improve.<br />Your photos and signatures stay on your device.</span></div>
+        <p id="vf-error" class="vf-error" role="alert" hidden></p>
+        <button type="submit" class="vf-submit">Send feedback<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5" /></svg></button>
+        <p class="vf-preview-note">Ratings save when selected. Comments and email save when you send.<br />Please leave out personal document details. <a href="/privacy/#visitor-feedback" class="underline">Privacy</a></p>
+      </form>
+    </div>
+
+    <div id="vf-success" class="vf-success" role="status" hidden>
+      <span class="vf-success-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg></span>
+      <h3>Thanks for sharing.</h3>
+      <p>Your feedback has reached the SignResize team.<br />Thanks for helping us improve the tools.</p>
+      <button type="button" class="vf-submit" data-feedback-close>Back to the tool</button>
+    </div>
+  </div>

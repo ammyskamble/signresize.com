@@ -240,7 +240,7 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
 
   <body class="home-workspace minimal-borders bg-background text-foreground selection:bg-primary/20 selection:text-primary min-h-screen flex flex-col antialiased">
     {/* Navigation Header */}
-    <Header focused />
+    <Header focused lazyPanels />
 
     {/* Main Container (Command Center & Assistant Architecture) */}
     <main class="flex-1 w-full max-w-[1480px] mx-auto px-3 sm:px-6 lg:px-8 py-4 sm:py-5 space-y-5">
@@ -472,7 +472,7 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
     </main>
 
     {/* Global Footer */}
-    <Footer focused />
+    <Footer focused lazyExtras />
 
     <script>
       const motionControl = document.getElementById('hero-motion');

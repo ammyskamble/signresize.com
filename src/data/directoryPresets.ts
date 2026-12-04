@@ -107,6 +107,3 @@ if (appscPhotoRow) {
 }
 
 export type DirectoryPreset = (typeof directoryPresets)[number];
-
-/** Presets inlined in the homepage HTML; the rest load from /directory-presets.json on interaction. */
-export const INLINE_PRESET_COUNT = 12;

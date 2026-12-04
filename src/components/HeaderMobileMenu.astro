@@ -1,0 +1,378 @@
+---
+// Extracted from Header.astro so it can be rendered inline or served as a lazy fragment.
+interface Props { isHome?: boolean; isUS?: boolean; }
+const { isHome = false, isUS = false } = Astro.props;
+---
+    {/* Top Row: Home + Lang Pills + Blog + Jobs + Search (All Accessible Hit Areas) */}
+    <div class="flex items-center gap-1.5 pb-2 border-b border-slate-100 dark:border-slate-800/80 flex-wrap sm:flex-nowrap">
+      <a
+        href="/"
+        class:list={[
+          "inline-flex items-center gap-1 px-2.5 py-1.5 min-h-[32px] rounded-lg text-xs font-bold transition shrink-0",
+          isHome
+            ? "bg-primary/10 text-primary border border-primary/25"
+            : "text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 border border-transparent"
+        ]}
+      >
+        <span class="text-xs">🏠</span>
+        <span>Signature Resize Tool</span>
+      </a>
+
+      {/* Language Switcher Touch-Optimized Pills */}
+      <div class="flex items-center gap-0.5 bg-slate-100 dark:bg-slate-800/80 p-0.5 rounded-lg border border-slate-200/80 dark:border-slate-700/80 shrink-0">
+        <a href="/" data-lang="en" class="mobile-lang-pill px-2.5 py-1 min-h-[30px] min-w-[32px] flex items-center justify-center rounded-md font-bold text-xs transition bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-2xs leading-none">EN</a>
+        <a href="/hi/" data-lang="hi" class="mobile-lang-pill px-2.5 py-1 min-h-[30px] min-w-[32px] flex items-center justify-center rounded-md font-medium text-xs text-muted-foreground hover:text-foreground transition leading-none">हि</a>
+        <a href="/mr/" data-lang="mr" class="mobile-lang-pill px-2.5 py-1 min-h-[30px] min-w-[32px] flex items-center justify-center rounded-md font-medium text-xs text-muted-foreground hover:text-foreground transition leading-none">मर</a>
+      </div>
+
+      {/* Mock Tests Quick Link */}
+      <a
+        href="/mock-test/"
+        class="inline-flex items-center gap-1 px-2.5 py-1.5 min-h-[32px] rounded-lg text-xs font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 hover:bg-emerald-500/20 transition shrink-0"
+      >
+        <span>📝</span>
+        <span>Mock Tests</span>
+      </a>
+
+      {/* Govt Jobs Quick Link */}
+      <a
+        href="/government-jobs/"
+        class="inline-flex items-center gap-1 px-2 py-1.5 min-h-[32px] rounded-lg text-xs font-semibold bg-rose-500/10 text-rose-600 dark:text-rose-400 hover:bg-rose-500/20 transition shrink-0"
+      >
+        <span>🏛️</span>
+        <span>Jobs</span>
+        <span class="text-[8px] px-1 py-0.2 rounded bg-rose-600 text-white font-bold uppercase leading-none">Live</span>
+      </a>
+
+      {/* Blog Quick Link */}
+      <a
+        href="/blog/"
+        class="inline-flex items-center gap-1 px-2.5 py-1.5 min-h-[32px] rounded-lg text-xs font-semibold bg-amber-500/10 text-amber-700 dark:text-amber-400 hover:bg-amber-500/20 transition shrink-0"
+      >
+        <span>📢</span>
+        <span>Blog</span>
+      </a>
+
+      {/* Search Button pushed to far right */}
+      <button
+        type="button"
+        id="mobile-search-exam-btn"
+        class="ml-auto inline-flex items-center gap-1 px-2.5 py-1.5 min-h-[32px] rounded-lg bg-primary/10 hover:bg-primary/20 text-primary text-xs font-bold transition cursor-pointer shrink-0"
+        aria-label="Search all tools and exams"
+      >
+        <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+        </svg>
+        <span>Search</span>
+      </button>
+    </div>
+
+    {/* Quick Tools: Balanced 2-Column Grid (10 Distinct Studio Tools) */}
+    <div class="pt-2 pb-1">
+      <div class="flex items-center justify-between text-[10px] font-bold uppercase tracking-wider text-primary px-1 mb-1.5">
+        <span>🛠️ All Online Tools</span>
+        <span class="font-mono text-[9px] text-muted-foreground">10 Tools</span>
+      </div>
+      <div class="grid grid-cols-2 gap-1.5">
+        <a href="/resize-signature-to-10kb-20kb/" class="flex items-center gap-2 p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 hover:bg-primary/10 dark:hover:bg-primary/15 border border-slate-200/70 dark:border-slate-700/70 transition group min-h-[46px]">
+          <span class="text-base shrink-0">✍️</span>
+          <div class="min-w-0">
+            <div class="text-[11px] font-bold text-slate-800 dark:text-slate-200 group-hover:text-primary leading-tight truncate">Sign Resizer</div>
+            <div class="text-[9px] font-mono text-muted-foreground leading-none">10–20 KB</div>
+          </div>
+        </a>
+
+        <a href="/photo-resizer/" class="flex items-center gap-2 p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 hover:bg-primary/10 dark:hover:bg-primary/15 border border-slate-200/70 dark:border-slate-700/70 transition group min-h-[46px]">
+          <span class="text-base shrink-0">📷</span>
+          <div class="min-w-0">
+            <div class="text-[11px] font-bold text-slate-800 dark:text-slate-200 group-hover:text-primary leading-tight truncate">Photo Resizer</div>
+            <div class="text-[9px] font-mono text-muted-foreground leading-none">20–50 KB</div>
+          </div>
+        </a>
+
+        <a href="/document-resizer/" class="flex items-center gap-2 p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 hover:bg-primary/10 dark:hover:bg-primary/15 border border-slate-200/70 dark:border-slate-700/70 transition group min-h-[46px]">
+          <span class="text-base shrink-0">📄</span>
+          <div class="min-w-0">
+            <div class="text-[11px] font-bold text-slate-800 dark:text-slate-200 group-hover:text-primary leading-tight truncate">Doc Resizer</div>
+            <div class="text-[9px] font-mono text-muted-foreground leading-none">100–300 KB</div>
+          </div>
+        </a>
+
+        <a href="/compress-image-to-kb/" class="flex items-center gap-2 p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 hover:bg-primary/10 dark:hover:bg-primary/15 border border-slate-200/70 dark:border-slate-700/70 transition group min-h-[46px]">
+          <span class="text-base shrink-0">⚡</span>
+          <div class="min-w-0">
+            <div class="text-[11px] font-bold text-slate-800 dark:text-slate-200 group-hover:text-primary leading-tight truncate">Compress Image</div>
+            <div class="text-[9px] font-mono text-muted-foreground leading-none">Custom Target</div>
+          </div>
+        </a>
+
+        <a href="/signature-generator/" class="flex items-center gap-2 p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 hover:bg-primary/10 dark:hover:bg-primary/15 border border-slate-200/70 dark:border-slate-700/70 transition group min-h-[46px]">
+          <span class="text-base shrink-0">✨</span>
+          <div class="min-w-0">
+            <div class="text-[11px] font-bold text-slate-800 dark:text-slate-200 group-hover:text-primary leading-tight truncate">Sign Generator</div>
+            <div class="text-[9px] font-mono text-muted-foreground leading-none">Cursive Fonts</div>
+          </div>
+        </a>
+
+        <a href="/electronic-signature/" class="flex items-center gap-2 p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 hover:bg-primary/10 dark:hover:bg-primary/15 border border-slate-200/70 dark:border-slate-700/70 transition group min-h-[46px]">
+          <span class="text-base shrink-0">🖋️</span>
+          <div class="min-w-0">
+            <div class="text-[11px] font-bold text-slate-800 dark:text-slate-200 group-hover:text-primary leading-tight truncate">eSign Pad</div>
+            <div class="text-[9px] font-mono text-muted-foreground leading-none">Draw Digital</div>
+          </div>
+        </a>
+
+        <a href="/background-remover/" class="flex items-center gap-2 p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 hover:bg-primary/10 dark:hover:bg-primary/15 border border-slate-200/70 dark:border-slate-700/70 transition group min-h-[46px]">
+          <span class="text-base shrink-0">🪄</span>
+          <div class="min-w-0">
+            <div class="text-[11px] font-bold text-slate-800 dark:text-slate-200 group-hover:text-primary leading-tight truncate">Sign BG</div>
+            <div class="text-[9px] font-mono text-muted-foreground leading-none">Paper Clean</div>
+          </div>
+        </a>
+
+        <a href="/photo-background-remover/" class="flex items-center gap-2 p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 hover:bg-primary/10 dark:hover:bg-primary/15 border border-slate-200/70 dark:border-slate-700/70 transition group min-h-[46px]">
+          <span class="text-base shrink-0">👤</span>
+          <div class="min-w-0">
+            <div class="text-[11px] font-bold text-slate-800 dark:text-slate-200 group-hover:text-primary leading-tight truncate">Photo BG</div>
+            <div class="text-[9px] font-mono text-muted-foreground leading-none">Portrait Cutout</div>
+          </div>
+        </a>
+
+        <a href="/make-signature-background-white/" class="flex items-center gap-2 p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 hover:bg-primary/10 dark:hover:bg-primary/15 border border-slate-200/70 dark:border-slate-700/70 transition group min-h-[46px]">
+          <span class="text-base shrink-0">🧹</span>
+          <div class="min-w-0">
+            <div class="text-[11px] font-bold text-slate-800 dark:text-slate-200 group-hover:text-primary leading-tight truncate">100% White</div>
+            <div class="text-[9px] font-mono text-muted-foreground leading-none">Remove Shadows</div>
+          </div>
+        </a>
+
+        {isUS ? (
+          <a href="/us/passport-photo-print-sheet/" class="flex items-center gap-2 p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 hover:bg-primary/10 dark:hover:bg-primary/15 border border-slate-200/70 dark:border-slate-700/70 transition group min-h-[46px]">
+            <span class="text-base shrink-0">🖨️</span>
+            <div class="min-w-0">
+              <div class="text-[11px] font-bold text-slate-800 dark:text-slate-200 group-hover:text-primary leading-tight truncate">4×6 Print Sheet</div>
+              <div class="text-[9px] font-mono text-muted-foreground leading-none">$0.35 Kiosk</div>
+            </div>
+          </a>
+        ) : (
+          <a href="/ssc-cgl-signature-resize/" class="flex items-center gap-2 p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 hover:bg-primary/10 dark:hover:bg-primary/15 border border-slate-200/70 dark:border-slate-700/70 transition group min-h-[46px]">
+            <span class="text-base shrink-0">🎨</span>
+            <div class="min-w-0">
+              <div class="text-[11px] font-bold text-slate-800 dark:text-slate-200 group-hover:text-primary leading-tight truncate">SSC CGL Preset</div>
+              <div class="text-[9px] font-mono text-muted-foreground leading-none">140×60 px</div>
+            </div>
+          </a>
+        )}
+      </div>
+    </div>
+    
+    {/* International Portals Strip */}
+    <div class="pt-1.5 border-t border-slate-100 dark:border-slate-800/80">
+      <div class="text-[9px] font-bold uppercase tracking-wider text-primary px-1 mb-1 flex items-center justify-between">
+        <span>🌐 International Country Tools</span>
+        <a href="/us/" class="hover:underline font-mono text-[8px] text-muted-foreground">US Hub →</a>
+      </div>
+      <div class="space-y-1">
+        {/* 🇺🇸 US Mobile Accordion Dropdown */}
+        <details class="group/usm rounded-lg border border-indigo-500/30 bg-indigo-500/5 dark:bg-indigo-950/20 p-1.5 transition text-[10px]">
+          <summary class="flex items-center justify-between font-bold text-foreground cursor-pointer select-none">
+            <div class="flex items-center gap-1.5">
+              <span>🇺🇸</span>
+              <span>United States (16 Tools)</span>
+            </div>
+            <svg class="w-3 h-3 text-indigo-500 transition-transform group-open/usm:rotate-180" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+          </summary>
+          <div class="pt-1.5 space-y-1 pl-1 font-medium border-t border-indigo-500/15 mt-1">
+            <a href="/us/passport-photo-print-sheet/" class="block py-0.5 hover:text-primary font-semibold text-emerald-600 dark:text-emerald-400">🖨️ 4×6 Passport Sheet ($0.35 Hack)</a>
+            <a href="/us/opt-stem-opt-photo-resizer/" class="block py-0.5 hover:text-primary">🎓 USCIS OPT / STEM EAD Photo</a>
+            <a href="/us/ds-160-photo-resizer/" class="block py-0.5 hover:text-primary">📄 Form DS-160 Visa (600×600 px)</a>
+            <a href="/us/passport-photo-resizer/" class="block py-0.5 hover:text-primary">🛂 US Passport 2×2 Inch</a>
+            <a href="/us/green-card-photo-resizer/" class="block py-0.5 hover:text-primary">🗽 USCIS Green Card &amp; DV Lottery</a>
+            <a href="/us/usajobs-document-resizer/" class="block py-0.5 hover:text-primary">🏛️ USAJOBS 5MB Document</a>
+            <a href="/us/sat-photo-resizer/" class="block py-0.5 hover:text-primary">✏️ College Board SAT &amp; AP</a>
+            <a href="/us/act-photo-resizer/" class="block py-0.5 hover:text-primary">🎯 ACT Test Photo Resizer</a>
+            <a href="/us/lsat-photo-resizer/" class="block py-0.5 hover:text-primary">⚖️ LSAT Candidate Photo</a>
+            <a href="/us/usmle-photo-resizer/" class="block py-0.5 hover:text-primary">🩺 USMLE &amp; ECFMG Form 186</a>
+            <a href="/us/common-app-photo-resizer/" class="block py-0.5 hover:text-primary">🎓 Common App Photo Upload</a>
+            <a href="/us/real-id-document-resizer/" class="block py-0.5 hover:text-primary">🪪 REAL ID DMV Document (&lt;5 MB)</a>
+            <a href="/us/electronic-signature/" class="block py-0.5 hover:text-primary">✍️ US Electronic Signature (Transparent PNG)</a>
+            <a href="/us/nclex-photo-resizer/" class="block py-0.5 hover:text-primary">🩺 NCLEX Nursing Candidate Photo</a>
+            <a href="/us/bar-exam-photo-resizer/" class="block py-0.5 hover:text-primary">⚖️ State Bar Exam Candidate Photo</a>
+            <a href="/us/cpa-exam-photo-resizer/" class="block py-0.5 hover:text-primary">📊 NASBA CPA Exam Photo (&lt;200 KB)</a>
+            <a href="/us/exams/" class="block py-0.5 hover:text-primary">🎓 All US Exams Hub</a>
+            <a href="/us/" class="block py-0.5 text-indigo-600 dark:text-indigo-400 font-bold">🇺🇸 US Main Hub Page →</a>
+          </div>
+        </details>
+
+        {/* 🇬🇧 UK Mobile Accordion Dropdown */}
+        <details class="group/ukm rounded-lg border border-blue-500/30 bg-blue-500/5 dark:bg-blue-950/20 p-1.5 transition text-[10px]">
+          <summary class="flex items-center justify-between font-bold text-foreground cursor-pointer select-none">
+            <div class="flex items-center gap-1.5">
+              <span>🇬🇧</span>
+              <span>United Kingdom (3 Tools)</span>
+            </div>
+            <svg class="w-3 h-3 text-blue-500 transition-transform group-open/ukm:rotate-180" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+          </summary>
+          <div class="pt-1.5 space-y-1 pl-1 font-medium border-t border-blue-500/15 mt-1">
+            <a href="/uk/ukvi-visa-photo-resizer/" class="block py-0.5 hover:text-primary">🇬🇧 UKVI Digital Visa (600×750 px)</a>
+            <a href="/uk/hm-passport-photo-resizer/" class="block py-0.5 hover:text-primary">🛂 HM Passport Digital Renewal</a>
+            <a href="/uk/ucas-photo-resizer/" class="block py-0.5 hover:text-primary">🎓 UCAS Photo &amp; Document Scan</a>
+            <a href="/uk/" class="block py-0.5 text-blue-600 dark:text-blue-400 font-bold">🇬🇧 UK Main Hub Page →</a>
+          </div>
+        </details>
+
+        {/* 🇨🇦 CA Mobile Accordion Dropdown */}
+        <details class="group/cam rounded-lg border border-red-500/30 bg-red-500/5 dark:bg-red-950/20 p-1.5 transition text-[10px]">
+          <summary class="flex items-center justify-between font-bold text-foreground cursor-pointer select-none">
+            <div class="flex items-center gap-1.5">
+              <span>🇨🇦</span>
+              <span>Canada (3 Tools)</span>
+            </div>
+            <svg class="w-3 h-3 text-red-500 transition-transform group-open/cam:rotate-180" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+          </summary>
+          <div class="pt-1.5 space-y-1 pl-1 font-medium border-t border-red-500/15 mt-1">
+            <a href="/ca/ircc-pr-photo-resizer/" class="block py-0.5 hover:text-primary">🍁 IRCC Express Entry &amp; PR (715×1000 px)</a>
+            <a href="/ca/study-work-permit-photo-resizer/" class="block py-0.5 hover:text-primary">🎓 Study &amp; Work Permit Photo (60–240 KB)</a>
+            <a href="/ca/canadian-passport-photo-resizer/" class="block py-0.5 hover:text-primary">🛂 Canadian Passport (50×70 mm)</a>
+            <a href="/ca/" class="block py-0.5 text-red-600 dark:text-red-400 font-bold">🇨🇦 CA Main Hub Page →</a>
+          </div>
+        </details>
+
+        {/* 🇦🇺 AU Mobile Accordion Dropdown */}
+        <details class="group/aum rounded-lg border border-amber-500/30 bg-amber-500/5 dark:bg-amber-950/20 p-1.5 transition text-[10px]">
+          <summary class="flex items-center justify-between font-bold text-foreground cursor-pointer select-none">
+            <div class="flex items-center gap-1.5">
+              <span>🇦🇺</span>
+              <span>Australia (2 Tools)</span>
+            </div>
+            <svg class="w-3 h-3 text-amber-500 transition-transform group-open/aum:rotate-180" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+          </summary>
+          <div class="pt-1.5 space-y-1 pl-1 font-medium border-t border-amber-500/15 mt-1">
+            <a href="/au/immiaccount-visa-photo-resizer/" class="block py-0.5 hover:text-primary">🦘 ImmiAccount Visa Photo (600×750 px)</a>
+            <a href="/au/australian-passport-photo-resizer/" class="block py-0.5 hover:text-primary">🛂 Australian Passport (35×45 mm)</a>
+            <a href="/au/" class="block py-0.5 text-amber-600 dark:text-amber-400 font-bold">🇦🇺 AU Main Hub Page →</a>
+          </div>
+        </details>
+
+        {/* 🇮🇩 ID Mobile Accordion Dropdown */}
+        <details class="group/idm rounded-lg border border-red-500/30 bg-red-500/5 dark:bg-red-950/20 p-1.5 transition text-[10px]">
+          <summary class="flex items-center justify-between font-bold text-foreground cursor-pointer select-none">
+            <div class="flex items-center gap-1.5">
+              <span>🇮🇩</span>
+              <span>Indonesia (3 Tools)</span>
+            </div>
+            <svg class="w-3 h-3 text-red-500 transition-transform group-open/idm:rotate-180" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+          </summary>
+          <div class="pt-1.5 space-y-1 pl-1 font-medium border-t border-red-500/15 mt-1">
+            <a href="/id/cpns-sscasn-photo-resizer/" class="block py-0.5 hover:text-primary">🇮🇩 CPNS / SSCASN Pasfoto (3:4, 120–200 KB)</a>
+            <a href="/id/utbk-snbt-photo-resizer/" class="block py-0.5 hover:text-primary">🎓 UTBK-SNBT Pasfoto (4×6 cm, 40–100 KB)</a>
+            <a href="/id/indonesia-passport-visa-photo-resizer/" class="block py-0.5 hover:text-primary">🛂 Indonesia Passport &amp; eVisa Photo</a>
+            <a href="/id/" class="block py-0.5 text-red-600 dark:text-red-400 font-bold">🇮🇩 ID Main Hub Page →</a>
+          </div>
+        </details>
+
+        {/* 🇧🇩 BD Mobile Accordion Dropdown */}
+        <details class="group/bdm rounded-lg border border-emerald-500/30 bg-emerald-500/5 dark:bg-emerald-950/20 p-1.5 transition text-[10px]">
+          <summary class="flex items-center justify-between font-bold text-foreground cursor-pointer select-none">
+            <div class="flex items-center gap-1.5">
+              <span>🇧🇩</span>
+              <span>Bangladesh (12 Tools · 24 Presets)</span>
+            </div>
+            <svg class="w-3 h-3 text-emerald-500 transition-transform group-open/bdm:rotate-180" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+          </summary>
+          <div class="pt-1.5 space-y-1 pl-1 font-medium border-t border-emerald-500/15 mt-1">
+            <a href="/teletalk-photo-signature-resize/" class="block py-0.5 hover:text-primary">🌐 Teletalk All Jobs (Master 300×300 / 300×80)</a>
+            <a href="/bd/bcs-photo-signature-resizer/" class="block py-0.5 hover:text-primary">🏛️ BCS &amp; BPSC (300×300 / 300×80)</a>
+            <a href="/bd/bangladesh-bank-photo-signature-resizer/" class="block py-0.5 hover:text-primary">🏦 Bangladesh Bank (600×600 px)</a>
+            <a href="/bd/primary-teacher-dpe-photo-resizer/" class="block py-0.5 hover:text-primary">📚 DPE Primary Teacher Resizer</a>
+            <a href="/bd/ntrca-photo-signature-resizer/" class="block py-0.5 hover:text-primary">🎓 NTRCA Teacher Registration</a>
+            <a href="/bd/medical-admission-photo-resizer/" class="block py-0.5 hover:text-primary">🩺 Medical MBBS/BDS Admission</a>
+            <a href="/bd/" class="block py-0.5 text-emerald-600 dark:text-emerald-400 font-bold">🇧🇩 BD Main Hub &amp; Directory (24 Presets) →</a>
+          </div>
+        </details>
+
+        {/* 🇳🇵 NP Mobile Accordion Dropdown */}
+        <details class="group/npm rounded-lg border border-red-500/30 bg-red-500/5 dark:bg-red-950/20 p-1.5 transition text-[10px]">
+          <summary class="flex items-center justify-between font-bold text-foreground cursor-pointer select-none">
+            <div class="flex items-center gap-1.5">
+              <span>🇳🇵</span>
+              <span>Nepal (6 Tools - PSC, NTC, NEA)</span>
+            </div>
+            <svg class="w-3 h-3 text-red-500 transition-transform group-open/npm:rotate-180" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+          </summary>
+          <div class="pt-1.5 space-y-1 pl-1 font-medium border-t border-red-500/15 mt-1">
+            <a href="/np/pradesh-lok-sewa-photo-resize/" class="block py-0.5 hover:text-primary">🏛️ Pradesh Lok Sewa (Gandaki/Karnali)</a>
+            <a href="/np/nepal-telecom-photo-signature-resize/" class="block py-0.5 hover:text-primary">📡 Nepal Telecom (NTC ≤200 KB)</a>
+            <a href="/np/nea-photo-signature-resize/" class="block py-0.5 hover:text-primary">⚡ NEA (Both Ears Visible)</a>
+            <a href="/np/lok-sewa-photo-resize-nepal/" class="block py-0.5 hover:text-primary">🇳🇵 Federal Lok Sewa Photo &amp; Sign</a>
+            <a href="/np/university-entrance-photo-resize/" class="block py-0.5 hover:text-primary">🎓 University Entrance (KU &amp; PU)</a>
+            <a href="/np/driving-license-photo-resize/" class="block py-0.5 hover:text-primary">🚗 Driving License (eDLVRS)</a>
+            <a href="/np/" class="block py-0.5 text-red-600 dark:text-red-400 font-bold">🇳🇵 NP Main Hub Page →</a>
+          </div>
+        </details>
+
+        {/* 🇵🇭 PH Mobile Accordion Dropdown */}
+        <details class="group/phm rounded-lg border border-blue-500/30 bg-blue-500/5 dark:bg-blue-950/20 p-1.5 transition text-[10px]">
+          <summary class="flex items-center justify-between font-bold text-foreground cursor-pointer select-none">
+            <div class="flex items-center gap-1.5">
+              <span>🇵🇭</span>
+              <span>Philippines (1 Tool - PRC LERIS)</span>
+            </div>
+            <svg class="w-3 h-3 text-blue-500 transition-transform group-open/phm:rotate-180" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+          </summary>
+          <div class="pt-1.5 space-y-1 pl-1 font-medium border-t border-blue-500/15 mt-1">
+            <a href="/ph/prc-photo-signature-resize-philippines/" class="block py-0.5 hover:text-primary">🇵🇭 PRC 2×2 Passport Photo</a>
+            <a href="/ph/" class="block py-0.5 text-blue-600 dark:text-blue-400 font-bold">🇵🇭 PH Main Hub Page →</a>
+          </div>
+        </details>
+
+        {/* 🇵🇰 PK Mobile Accordion Dropdown */}
+        <details class="group/pkm rounded-lg border border-emerald-500/30 bg-emerald-500/5 dark:bg-emerald-950/20 p-1.5 transition text-[10px]">
+          <summary class="flex items-center justify-between font-bold text-foreground cursor-pointer select-none">
+            <div class="flex items-center gap-1.5">
+              <span>🇵🇰</span>
+              <span>Pakistan (4 Tools - FPSC &amp; PPSC)</span>
+            </div>
+            <svg class="w-3 h-3 text-emerald-500 transition-transform group-open/pkm:rotate-180" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+          </summary>
+          <div class="pt-1.5 space-y-1 pl-1 font-medium border-t border-emerald-500/15 mt-1">
+            <a href="/pk/fpsc-photo-resizer/" class="block py-0.5 hover:text-primary">📷 FPSC Photo (&le; 30 KB)</a>
+            <a href="/pk/css-exam-photo-resizer/" class="block py-0.5 hover:text-primary">⭐ CSS Exam Photo Resizer</a>
+            <a href="/pk/ppsc-kppsc-spsc-bpsc-photo-resizer/" class="block py-0.5 hover:text-primary">📌 Provincial PSCs (PPSC/KPPSC)</a>
+            <a href="/pk/nadra-passport-cnic-photo-resizer/" class="block py-0.5 hover:text-primary">🪪 NADRA CNIC &amp; Passport</a>
+            <a href="/pk/" class="block py-0.5 text-emerald-600 dark:text-emerald-400 font-bold">🇵🇰 PK Main Hub Page →</a>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    {/* Exam Specs footer link */}
+    <button type="button" data-feedback-open="experience" class="flex items-center justify-center gap-2 w-full rounded-lg border border-border p-3 text-xs font-semibold text-primary">Give feedback or report a problem</button>
+    <div class="pt-1 mt-1 border-t border-slate-100 dark:border-slate-800/80">
+      <a
+        href="/#exam-specs"
+        class="flex items-center justify-center gap-1 py-1 px-2 rounded-md bg-blue-500/8 hover:bg-blue-500/15 text-blue-600 dark:text-blue-400 text-[10px] font-semibold transition w-full"
+      >
+        <span>📋</span>
+        <span>65+ Exam Specifications Matrix</span>
+        <span class="text-muted-foreground">→</span>
+      </a>
+    </div>

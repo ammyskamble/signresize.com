@@ -1,5 +1,5 @@
 ---
-import { directoryPresets, INLINE_PRESET_COUNT } from "../data/directoryPresets";
+import { directoryPresets } from "../data/directoryPresets";
 
 const tabs = [
   ["all", "All"],
@@ -19,20 +19,13 @@ const tabIcons: Record<string, string> = {
     "M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM3 12h18M12 3c5 5 5 13 0 18c-5-5-13 0-18 0Z",
 };
 const initialPresets = directoryPresets.slice(0, 10);
-const inlinePresets = directoryPresets.slice(0, INLINE_PRESET_COUNT);
 ---
 
 <section
   id="exam-specs"
   class="home-directory rounded-xl border border-border bg-card p-4 space-y-3"
+  data-presets-src="/directory-presets.json"
 >
-  <script
-    type="application/json"
-    id="directory-presets-data"
-    data-total={directoryPresets.length}
-    data-src="/directory-presets.json"
-    set:html={JSON.stringify(inlinePresets)}
-  />
   <div
     id="exam-directory"
     class="flex flex-wrap items-center justify-between gap-3"
@@ -185,29 +178,28 @@ const inlinePresets = directoryPresets.slice(0, INLINE_PRESET_COUNT);
     href: string;
   };
   const directory = document.getElementById("exam-specs") as HTMLElement | null;
-  const presetsDataEl = document.getElementById("directory-presets-data");
-  // Only the top presets are inlined; the full list is one cacheable JSON file
-  // fetched on the first search, tab or "view all" interaction.
-  let presets: DirectoryPreset[] = presetsDataEl
-    ? JSON.parse(presetsDataEl.textContent || "[]")
-    : [];
+  // The top 10 rows are server-rendered. The full list is one cacheable JSON file,
+  // prefetched on hover/focus and required before any search, tab or "view all" re-render.
+  let presets: DirectoryPreset[] = [];
   let fullList: Promise<void> | null = null;
-  const loadAll = () => {
-    const src = presetsDataEl?.dataset.src;
-    if (!src || fullList) return fullList;
-    fullList = fetch(src)
+  const loadAll = (): Promise<void> => {
+    const src = directory?.dataset.presetsSrc;
+    if (!src) return Promise.resolve();
+    fullList ??= fetch(src)
       .then((response) => (response.ok ? response.json() : Promise.reject(response.status)))
       .then((all: DirectoryPreset[]) => {
-        if (Array.isArray(all) && all.length) {
-          presets = all;
-          filterRows();
-        }
+        if (Array.isArray(all)) presets = all;
       })
       .catch(() => {
         fullList = null;
       });
     return fullList;
   };
+  // Re-render only once the full list is available; until then the server-rendered rows stay.
+  const refresh = () =>
+    loadAll().then(() => {
+      if (presets.length) filterRows();
+    });
   const search = document.getElementById(
     "exam-directory-search",
   ) as HTMLInputElement | null;
@@ -304,26 +296,21 @@ const inlinePresets = directoryPresets.slice(0, INLINE_PRESET_COUNT);
       expand.setAttribute("aria-expanded", String(showAll));
     }
   }
-  search?.addEventListener("input", () => {
-    loadAll();
-    filterRows();
-  });
+  search?.addEventListener("input", refresh);
   search?.addEventListener("focus", () => loadAll(), { once: true });
   directory?.addEventListener("pointerenter", () => loadAll(), { once: true });
   expand?.addEventListener("click", () => {
     showAll = !showAll;
-    loadAll();
-    filterRows();
+    refresh();
   });
   tabs.forEach((tab) =>
     tab.addEventListener("click", () => {
       category = tab.dataset.directoryTab || "all";
       showAll = false;
-      loadAll();
       tabs.forEach((button) =>
         button.setAttribute("aria-pressed", String(button === tab)),
       );
-      filterRows();
+      refresh();
     }),
   );
   body?.addEventListener("click", (event) => {

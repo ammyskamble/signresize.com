@@ -10,9 +10,11 @@ import VisitorFeedback from './VisitorFeedback.astro';
 interface Props {
   topic?: 'exams' | 'standards' | 'tech';
   focused?: boolean;
+  /** Homepage weight: share buttons load when the footer nears the viewport; the feedback dialog body loads on first open. */
+  lazyExtras?: boolean;
 }
 
-const { topic = 'exams', focused = false } = Astro.props;
+const { topic = 'exams', focused = false, lazyExtras = false } = Astro.props;
 const isTechOrStandards = topic === 'standards' || topic === 'tech';
 const currentYear = new Date().getFullYear();
 const currentPath = Astro.url.pathname;
@@ -212,12 +214,12 @@ if (currentPath.includes('osssc')) {
         {/* Integrated Study Circle Share */}
         <div class="pt-1.5 space-y-1.5">
           <div class="text-[10px] font-mono uppercase tracking-wider text-slate-400 font-bold">Share With Study Groups:</div>
-          <SocialShare
+          {lazyExtras ? <div data-lazy-fragment="/fragments/home-share/" class="min-h-[36px]"></div> : <SocialShare
             url={isUS ? "https://signresize.in/us/" : "https://signresize.in/"}
             title={isUS ? "SignResize US: Free 4x6 Passport Print Sheet & Visa Photo Resizer" : "SignResize: Free Online Photo & Signature Resizer for Govt Exams"}
             description={isUS ? "Tile 2x2 passport photos on 4x6 sheets for Walgreens/CVS and format DS-160 & USCIS photos 100% free with in-browser privacy." : "Fast, free, 100% in-browser photo and signature resizer for SSC, RRB, IBPS, UPSC, and State PSC exams."}
             variant="inline"
-          />
+          />}
         </div>
       </div>
 
@@ -830,4 +832,35 @@ if (currentPath.includes('osssc')) {
 
 {/* Client-Side AI Assistant Chatbot (Rendered outside footer so position:fixed binds to viewport window) */}
 <ChatLauncher />
-<VisitorFeedback />
+<VisitorFeedback lazy={lazyExtras} />
+
+{lazyExtras && <script>
+  // Fetch [data-lazy-fragment] partials when they approach the viewport, then run their scripts.
+  const slots = document.querySelectorAll<HTMLElement>('[data-lazy-fragment]');
+  const load = async (slot: HTMLElement) => {
+    const src = slot.dataset.lazyFragment;
+    if (!src) return;
+    delete slot.dataset.lazyFragment;
+    try {
+      const response = await fetch(src);
+      if (!response.ok) return;
+      slot.innerHTML = await response.text();
+      slot.querySelectorAll('script').forEach((old) => {
+        const script = document.createElement('script');
+        for (const attr of Array.from(old.attributes)) script.setAttribute(attr.name, attr.value);
+        script.textContent = old.textContent;
+        old.replaceWith(script);
+      });
+    } catch {
+      slot.dataset.lazyFragment = src;
+    }
+  };
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      observer.unobserve(entry.target);
+      load(entry.target as HTMLElement);
+    });
+  }, { rootMargin: '600px 0px' });
+  slots.forEach((slot) => observer.observe(slot));
+</script>}

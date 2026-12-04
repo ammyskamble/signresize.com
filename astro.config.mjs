@@ -177,6 +177,8 @@ export default defineConfig({
     sitemap({
       filter(page) {
         const pathname = new URL(page).pathname.replace(/\/$/, '') || '/';
+        // Lazy header partials are not pages.
+        if (pathname.startsWith('/fragments/')) return false;
         // Exclude redirects, error pages, preview/admin pages, and legal/utility boilerplate from sitemap crawl budget
         if (
           redirectedPaths.has(pathname) ||

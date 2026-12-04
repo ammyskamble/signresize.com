@@ -1,0 +1,352 @@
+---
+// Extracted from Header.astro so it can be rendered inline or served as a lazy fragment.
+interface Props { isUS?: boolean; }
+const { isUS = false } = Astro.props;
+---
+    {isUS ? (
+      <>
+        {/* Quick Search Suggestions for US */}
+        <div class="p-2.5 rounded-xl bg-slate-100/70 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700/80 space-y-1.5">
+          <div class="text-[10px] font-bold text-muted-foreground uppercase tracking-wider flex items-center gap-1">
+            <span>⚡</span> Quick Popular US Searches
+          </div>
+          <div class="flex flex-wrap gap-1.5">
+            <button type="button" class="quick-suggest-btn text-xs px-2 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-200 hover:border-primary/50 hover:text-primary transition font-medium cursor-pointer shadow-2xs" data-query="Passport">🛂 Passport 2×2</button>
+            <button type="button" class="quick-suggest-btn text-xs px-2 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-200 hover:border-primary/50 hover:text-primary transition font-medium cursor-pointer shadow-2xs" data-query="Print Sheet">🖨️ 4×6 Print Sheet ($0.35)</button>
+            <button type="button" class="quick-suggest-btn text-xs px-2 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-200 hover:border-primary/50 hover:text-primary transition font-medium cursor-pointer shadow-2xs" data-query="DS-160">📄 Form DS-160 Visa</button>
+            <button type="button" class="quick-suggest-btn text-xs px-2 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-200 hover:border-primary/50 hover:text-primary transition font-medium cursor-pointer shadow-2xs" data-query="OPT">🎓 USCIS OPT / STEM OPT</button>
+            <button type="button" class="quick-suggest-btn text-xs px-2 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-200 hover:border-primary/50 hover:text-primary transition font-medium cursor-pointer shadow-2xs" data-query="Green Card">🗽 Green Card / DV</button>
+            <button type="button" class="quick-suggest-btn text-xs px-2 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-200 hover:border-primary/50 hover:text-primary transition font-medium cursor-pointer shadow-2xs" data-query="White Background">🪄 Pure White Background</button>
+          </div>
+        </div>
+
+        {/* US Category 1: Passports & Printing */}
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-bold text-[11px] text-emerald-600 dark:text-emerald-400 uppercase tracking-wider flex items-center gap-1.5">
+              <span>🛂</span> US Passports &amp; Pharmacy Print Sheets
+            </span>
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-700">Dept of State</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <a href="/us/passport-photo-print-sheet/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+              <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">★ 4×6 Passport Print Sheet</span>
+              <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">1800×1200 px @ 300 DPI • $0.35 at CVS/Walgreens</span>
+            </a>
+            <a href="/us/passport-photo-resizer/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+              <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">US Passport Photo Resizer</span>
+              <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">2×2 in • 600×600 px • &lt;240 KB</span>
+            </a>
+          </div>
+        </div>
+
+        {/* US Category 2: Visas & Immigration */}
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-bold text-[11px] text-primary uppercase tracking-wider flex items-center gap-1.5">
+              <span>🗽</span> US Visas &amp; USCIS Immigration
+            </span>
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-700">USCIS Norms</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+            <a href="/us/ds-160-photo-resizer/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+              <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">Form DS-160 US Visa</span>
+              <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">600×600 px • &lt;240 KB</span>
+            </a>
+            <a href="/us/opt-stem-opt-photo-resizer/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+              <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">USCIS OPT / STEM OPT</span>
+              <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Form I-765 Online Filing</span>
+            </a>
+            <a href="/us/green-card-photo-resizer/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+              <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">Green Card &amp; DV Lottery</span>
+              <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">USCIS Diversity Immigrant</span>
+            </a>
+          </div>
+        </div>
+
+        {/* US Category 3: College Admissions & Utilities */}
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-bold text-[11px] text-purple-600 dark:text-purple-400 uppercase tracking-wider flex items-center gap-1.5">
+              <span>🎓</span> College Admissions &amp; AI Utilities
+            </span>
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-700">Instant</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+            <a href="/us/usajobs-document-resizer/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+              <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">USAJOBS 5MB Document</span>
+              <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">OPM Resume &amp; SF-50</span>
+            </a>
+            <a href="/us/sat-photo-resizer/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+              <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">College Board SAT &amp; AP</span>
+              <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Digital SAT Ticket</span>
+            </a>
+            <a href="/us/usmle-photo-resizer/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+              <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">USMLE &amp; ECFMG Form 186</span>
+              <span class="text-[10px] text-rose-500 font-mono font-bold">Strictly &lt;150 KB</span>
+            </a>
+            <a href="/us/lsat-photo-resizer/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+              <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">LSAC / LSAT Candidate</span>
+              <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Prometric / ProctorU</span>
+            </a>
+            <a href="/us/act-photo-resizer/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+              <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">ACT Student Ticket</span>
+              <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">myACT Candidate</span>
+            </a>
+            <a href="/us/exams/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+              <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">All US Exams Hub</span>
+              <span class="text-[10px] text-indigo-500 font-mono font-bold">Directory &amp; Specs</span>
+            </a>
+          </div>
+        </div>
+      </>
+    ) : (
+      <>
+{/* Quick Search Suggestions */}
+    <div class="p-2.5 rounded-xl bg-slate-100/70 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700/80 space-y-1.5">
+      <div class="text-[10px] font-bold text-muted-foreground uppercase tracking-wider flex items-center gap-1">
+        <span>⚡</span> Quick Popular Searches
+      </div>
+      <div class="flex flex-wrap gap-1.5">
+        <button type="button" class="quick-suggest-btn text-xs px-2 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-200 hover:border-primary/50 hover:text-primary transition font-medium cursor-pointer shadow-2xs" data-query="UP Police">👮 UP Police</button>
+        <button type="button" class="quick-suggest-btn text-xs px-2 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-200 hover:border-primary/50 hover:text-primary transition font-medium cursor-pointer shadow-2xs" data-query="UP Police Syllabus">📚 UP Police Syllabus</button>
+        <button type="button" class="quick-suggest-btn text-xs px-2 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-200 hover:border-primary/50 hover:text-primary transition font-medium cursor-pointer shadow-2xs" data-query="Maharashtra Police">🚩 Maha Police Bharti</button>
+        <button type="button" class="quick-suggest-btn text-xs px-2 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-200 hover:border-primary/50 hover:text-primary transition font-medium cursor-pointer shadow-2xs" data-query="Photo Resizer">📷 Photo Resizer</button>
+        <button type="button" class="quick-suggest-btn text-xs px-2 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-200 hover:border-primary/50 hover:text-primary transition font-medium cursor-pointer shadow-2xs" data-query="SSC CGL">🏛️ SSC CGL</button>
+        <button type="button" class="quick-suggest-btn text-xs px-2 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-200 hover:border-primary/50 hover:text-primary transition font-medium cursor-pointer shadow-2xs" data-query="RRB NTPC">🚆 RRB NTPC</button>
+        <button type="button" class="quick-suggest-btn text-xs px-2 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-200 hover:border-primary/50 hover:text-primary transition font-medium cursor-pointer shadow-2xs" data-query="Outlook">📧 Outlook Sign</button>
+        <button type="button" class="quick-suggest-btn text-xs px-2 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-200 hover:border-primary/50 hover:text-primary transition font-medium cursor-pointer shadow-2xs" data-query="Govt Jobs">💼 Govt Jobs</button>
+      </div>
+    </div>
+    
+    {/* Category 1: Trending / Common */}
+    <div>
+      <div class="flex items-center justify-between mb-2">
+        <span class="font-bold text-[11px] text-amber-600 dark:text-amber-400 uppercase tracking-wider flex items-center gap-1.5">
+          <span>🔥</span> Trending / Common
+        </span>
+        <span class="text-[10px] font-mono px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-700">Top Applied</span>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
+        <button type="button" class="preset-btn hs-card group" data-exam="ssc-cgl" data-slug="ssc-cgl-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">★ SSC CGL 2026</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">140×60 • 10–20 KB</span>
+        </button>
+        <button type="button" class="preset-btn hs-card group" data-exam="ssc" data-slug="ssc-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">SSC (CHSL, MTS)</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">140×60 • 10–20 KB</span>
+        </button>
+        <button type="button" class="preset-btn hs-card group" data-exam="upsc" data-slug="upsc-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">UPSC (IAS, NDA)</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Sign 20–100 KB</span>
+        </button>
+        <button type="button" class="preset-btn hs-card group" data-exam="ibps" data-slug="ibps-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">IBPS Bank</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">140×60 • 10–20 KB</span>
+        </button>
+        <button type="button" class="preset-btn hs-card group" data-exam="gate" data-slug="gate-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">GATE 2027</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">480×160 • 3–300 KB</span>
+        </button>
+        <button type="button" class="preset-btn hs-card group" data-exam="jam" data-slug="iit-jam-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">IIT JAM 2027</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">560×160 • 50–150 KB</span>
+        </button>
+        <button type="button" class="preset-btn hs-card group" data-exam="rrb" data-slug="rrb-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">RRB Railway</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">140×60 • 10–20 KB</span>
+        </button>
+        <button type="button" class="preset-btn hs-card group" data-exam="neet" data-slug="nta-neet-jee-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">NEET UG</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">NTA • 4–30 KB</span>
+        </button>
+        <a href="/jee-main-signature-resize/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">JEE Main 2027</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">NTA • 10–100 KB</span>
+        </a>
+      </div>
+    </div>
+
+    {/* Category 2: State PSCs */}
+    <div>
+      <div class="flex items-center justify-between mb-2">
+        <span class="font-bold text-[11px] text-primary uppercase tracking-wider flex items-center gap-1.5">
+          <span>🏛️</span> State PSCs
+        </span>
+        <span class="text-[10px] font-mono px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-700">Commissions</span>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+        <button type="button" class="preset-btn hs-card group" data-exam="mpsc" data-slug="mpsc-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">MPSC</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Maharashtra</span>
+        </button>
+        <button type="button" class="preset-btn hs-card group" data-exam="uppsc-ro-aro-signature" data-slug="uppsc-ro-aro-photo-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">UPPSC</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Uttar Pradesh</span>
+        </button>
+        <button type="button" class="preset-btn hs-card group" data-exam="bpsc" data-slug="bpsc-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">BPSC</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Bihar</span>
+        </button>
+        <button type="button" class="preset-btn hs-card group" data-exam="tnpsc" data-slug="tnpsc-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">TNPSC</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Tamil Nadu</span>
+        </button>
+        <button type="button" class="preset-btn hs-card group" data-exam="kpsc-karnataka">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">KPSC</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Karnataka</span>
+        </button>
+        <button type="button" class="preset-btn hs-card group" data-exam="wbpsc-west-bengal" data-slug="wbpsc-photo-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">WBPSC</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">West Bengal</span>
+        </button>
+        <button type="button" class="preset-btn hs-card group" data-exam="appsc-photo" data-slug="appsc-photo-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">APPSC Group 2</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Photo &amp; Sign (OTPR)</span>
+        </button>
+        <button type="button" class="preset-btn hs-card group" data-exam="rpsc-ras">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">RPSC (RAS)</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Rajasthan</span>
+        </button>
+        <button type="button" class="preset-btn hs-card group" data-exam="gpsc-ojas">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">GPSC (OJAS)</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Gujarat</span>
+        </button>
+      </div>
+    </div>
+
+    {/* Category 3: Management & Law */}
+    <div>
+      <div class="flex items-center justify-between mb-2">
+        <span class="font-bold text-[11px] text-emerald-600 dark:text-emerald-400 uppercase tracking-wider flex items-center gap-1.5">
+          <span>⚖️</span> Management &amp; Law
+        </span>
+        <span class="text-[10px] font-mono px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-700">Entrances</span>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+        <button type="button" class="preset-btn hs-card group" data-exam="cat" data-slug="cat-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">CAT (IIMs)</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">10–80 KB</span>
+        </button>
+        <button type="button" class="preset-btn hs-card group" data-exam="clat" data-slug="clat-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">CLAT Law</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">10–50 KB</span>
+        </button>
+        <button type="button" class="preset-btn hs-card group" data-exam="xat-mba" data-slug="xat-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">XAT (XLRI)</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">10–50 KB</span>
+        </button>
+        <button type="button" class="preset-btn hs-card group" data-exam="ailet-law" data-slug="ailet-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">AILET</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Law NLU</span>
+        </button>
+      </div>
+    </div>
+
+    {/* Category 4: Identity & Driving */}
+    <div>
+      <div class="flex items-center justify-between mb-2">
+        <span class="font-bold text-[11px] text-indigo-600 dark:text-indigo-400 uppercase tracking-wider flex items-center gap-1.5">
+          <span>🪪</span> Identity &amp; Driving
+        </span>
+        <span class="text-[10px] font-mono px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-700">Official</span>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-5 gap-2">
+        <button type="button" class="preset-btn hs-card group" data-exam="pan" data-slug="pan-card-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">PAN Card Sign</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">400×200 • 10–50KB</span>
+        </button>
+        <button type="button" class="preset-btn hs-card group" data-exam="uti" data-slug="uti-photo-crop-tool">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">UTI Photo Crop</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">213×213 • 300 DPI</span>
+        </button>
+        <button type="button" class="preset-btn hs-card group" data-exam="sarathi-dl" data-slug="sarathi-dl-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">Parivahan DL</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">200×230 • Sarathi</span>
+        </button>
+        <button type="button" class="preset-btn hs-card group" data-exam="thumb" data-slug="thumb-impression-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">Thumb Sign</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">1:1 • 10–50 KB</span>
+        </button>
+        <button type="button" class="preset-btn hs-card group" data-exam="passport-seva" data-slug="passport-seva-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">Passport Seva</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">4.5×3.5 cm</span>
+        </button>
+      </div>
+    </div>
+
+    {/* Category 5: Defense & Armed Forces */}
+    <div>
+      <div class="flex items-center justify-between mb-2">
+        <span class="font-bold text-[11px] text-red-600 dark:text-red-400 uppercase tracking-wider flex items-center gap-1.5">
+          <span>🎖️</span> Defense &amp; Forces
+        </span>
+        <span class="text-[10px] font-mono px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-700">Armed Forces</span>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-5 gap-2">
+        <button type="button" class="preset-btn hs-card group" data-exam="maharashtra-police" data-slug="maharashtra-police-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">Maha Police</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">256×64 • 5–20 KB</span>
+        </button>
+        <button type="button" class="preset-btn hs-card group" data-exam="up-police" data-slug="up-police-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">UP Police</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">140×60 • 5–20 KB</span>
+        </button>
+        <a href="/nda-signature-resize/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">NDA I 2027 Sign</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">400×400 • 20–100 KB</span>
+        </a>
+        <a href="/nda-photo-resize/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">NDA I 2027 Photo</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">400×400 • 20–200 KB</span>
+        </a>
+        <a href="/cds-signature-resize/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">CDS I 2027 Sign</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">400×400 • 20–100 KB</span>
+        </a>
+        <a href="/cds-photo-resize/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">CDS I 2027 Photo</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">400×400 • 20–200 KB</span>
+        </a>
+        <button type="button" class="preset-btn hs-card group" data-exam="afcat" data-slug="afcat-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">AFCAT (IAF)</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">80–150 KB</span>
+        </button>
+        <button type="button" class="preset-btn hs-card group" data-exam="agniveer" data-slug="agniveer-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">Agniveer</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">10–20 KB</span>
+        </button>
+        <button type="button" class="preset-btn hs-card group" data-exam="coastguard" data-slug="indian-coast-guard-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">Coast Guard</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">10–20 KB</span>
+        </button>
+        <button type="button" class="preset-btn hs-card group" data-exam="capf-ac" data-slug="capf-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">CAPF AC</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">UPSC • 20–300 KB</span>
+        </button>
+      </div>
+    </div>
+      </>
+    )}
+  </div>
+
+  {/* Dropdown Footer */}
+  <div class="pt-3 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between text-xs text-muted-foreground shrink-0">
+    {isUS ? (
+      <a href="/us/" id="header-search-view-all" class="text-primary font-bold hover:underline flex items-center gap-1">
+        <span>Explore All US Hub Tools</span>
+        <span>→</span>
+      </a>
+    ) : (
+      <a href="/#exam-specs" id="header-search-view-all" class="text-primary font-bold hover:underline flex items-center gap-1">
+        <span>View Full 230+ Exam Table</span>
+        <span>↓</span>
+      </a>
+    )}
+    <button
+      type="button"
+      id="header-search-footer-close"
+      class="sm:hidden px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-semibold text-xs transition cursor-pointer"
+    >
+      Close ✕
+    </button>
