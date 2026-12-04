@@ -3360,9 +3360,9 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
     ? [
         { id: 'teletalk-bd', short: 'Teletalk Photo', label: 'Teletalk Photo 300×300', specs: '300×300 • ≤100 KB' },
         { id: 'teletalk-sign-bd', short: 'Teletalk Sign', label: 'Teletalk Signature 300×80', specs: '300×80 • ≤60 KB' },
-        { id: 'agri-cluster-photo-bd', short: 'Agri Cluster', label: 'Agri Universities Photo 300×300', specs: '300×300 • ≤100 KB' },
+        { id: 'agri-cluster-photo-bd', short: 'Agri Cluster', label: 'Agri Universities Photo 300×300', specs: '300×300 • ≤50 KB' },
         { id: 'buet-admission-photo-bd', short: 'BUET Admission', label: 'BUET Admission Photo 350×450', specs: '350×450 • ≤100 KB' },
-        { id: 'du-admission-photo-bd', short: 'DU Admission', label: 'DU Admission Photo 450×550', specs: '450×550 • ≤20 KB' },
+        { id: 'du-admission-photo-bd', short: 'DU Admission', label: 'DU Admission Photo 450×550', specs: '450×550 • 30–200 KB' },
         { id: 'ru-admission-photo-bd', short: 'RU Admission', label: 'RU Admission Photo 300×400', specs: '300×400 • 50–100 KB' }
       ]
     : isPakistan
@@ -3952,7 +3952,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
               </p>
               <p className="text-xs text-muted-foreground">
                 {selectedPreset?.id === 'du-admission-photo-bd'
-                  ? 'Locked to strictly 450×550 px (max 20 KB) on plain white background · Verified for DU admission.eis.du.ac.bd'
+                  ? 'Locked to 450×550 px (30–200 KB, above the 20 KB minimum) on plain white background · Verified for DU admission.eis.du.ac.bd'
                   : selectedPreset?.id === 'ru-admission-photo-bd'
                   ? 'Locked to strictly 300×400 px (50–100 KB) on white background · Verified for RU admission.ru.ac.bd'
                   : selectedPreset?.id === 'buet-admission-photo-bd'

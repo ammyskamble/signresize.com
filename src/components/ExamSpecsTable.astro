@@ -261,7 +261,7 @@ const subtitleText = countrySubtitles[country] || countrySubtitles['IN'];
           else if (pId.includes('nsi') || pId.includes('btrc')) bdCategory = 'Specialized';
 
           const rowDataName = preset.id === 'du-admission-photo-bd'
-            ? 'dhaka university du admission (photo 450x550 px, 20 kb)'
+            ? 'dhaka university du admission (photo 450x550 px, 30-200 kb)'
             : preset.id === 'ru-admission-photo-bd'
             ? 'rajshahi university ru admission (photo 300x400 px)'
             : preset.id === 'agri-cluster-photo-bd'
@@ -320,12 +320,12 @@ const subtitleText = countrySubtitles[country] || countrySubtitles['IN'];
               </td>
               <td class="py-3 px-4">
                 <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-mono font-bold bg-primary/10 text-primary border border-primary/20">
-                  {preset.id === 'du-admission-photo-bd' ? 'Max 20 KB' : `${preset.minKb} KB – ${preset.maxKb} KB`}
+                  {`${preset.minKb} KB – ${preset.maxKb} KB`}
                 </span>
               </td>
               <td class="py-3 px-4 text-xs text-muted-foreground max-w-xs">
                 {preset.id === 'du-admission-photo-bd' ? (
-                  <><span class="font-medium text-foreground">Plain white background only</span>: minimum 450×550 px JPG at 20 KB, as instructed on the DU admission website (admission.eis.du.ac.bd) for 2026-27.</>
+                  <><span class="font-medium text-foreground">Plain white background only</span>: at least 450×550 px and at least 20 KB, JPG, per the DU admission website (admission.eis.du.ac.bd) for 2026-27. Preset outputs 450×550 px at 30–200 KB.</>
                 ) : preset.id === 'ru-admission-photo-bd' ? (
                   <><span class="font-medium text-foreground">White background</span>, face covering 60–70% of the photo, no filters. JPG. The RU portal also takes a selfie live during application — that step happens on the portal itself.</>
                 ) : preset.targetType === 'photo' || preset.heightPx === preset.widthPx ? (
