@@ -61,7 +61,7 @@ Checked on https://signresize.in/ after the round 1 deploy (eafd8dbc.signresize.
 - [x] FAQPage JSON-LD has 4 questions; every question and answer matches the visible text exactly.
 - [x] HowTo JSON-LD "How to resize a signature online": 4 steps, each matching the visible list.
 - [x] Chart `#signature-sizes` sits directly after `#tool-workspace`.
-- [x] Meta description and hero paragraph match the brief verbatim.
+- [x] Meta description matches the brief verbatim. Hero paragraph: original text kept (B1 reverted by the user).
 - [x] End to end: SSC GD hero preset applied (`?preset=ssc-gd-constable`); test signature upload →
       140×60 px JPG, 10,240 bytes, bounds 10–20 KB, status Ready, download enabled.
 - [x] Directory: search "kerala" (not in the inlined top 12) fetched `/directory-presets.json` and
@@ -90,6 +90,9 @@ required meta description ("30–50 KB", "140×60 px") were shipped verbatim as 
 directly below shows RRB NTPC as 30–49 KB and does not treat 140×60 px as an SSC rule.
 
 ## Other notes
+
+- B1 reverted at the user's request: the hero description is back to its original source-first
+  text. The B1 lead sentence ("Use this free signature resize tool…") is not on the page.
 
 - FAQ C2: the brief routes the fourth question to "the existing 450×200 portal-diagnostics
   answer". No 450×200 answer exists anywhere in the repo or its git history. The answer
