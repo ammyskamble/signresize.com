@@ -604,3 +604,9 @@ body:not(.home-workspace) main > aside[aria-label*="Notice"] p {
     padding: 0.875rem 1rem !important;
   }
 }
+
+/* Header search popover cards: one rule instead of 57 repeated utility strings (homepage weight). */
+@layer components {
+  .hs-card { @apply text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between cursor-pointer; }
+  .hs-item { @apply text-left text-slate-800 dark:text-slate-200 hover:text-primary hover:bg-slate-100 dark:hover:bg-slate-800 px-2 py-1.5 rounded-lg w-full transition flex items-center justify-between gap-1.5 cursor-pointer text-[11px]; }
+}
