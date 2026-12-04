@@ -20,7 +20,7 @@ const isDevanagariNeeded =
 const isGujaratiNeeded = currentPath.includes('gujarat-police');
 ---
 
-<!-- Self-hosted Inter Variable: preloaded, render-non-blocking (font-display:optional in global.css) -->
+{/* Self-hosted Inter Variable: preloaded, render-non-blocking (font-display:optional in global.css) */}
 <link
   rel="preload"
   href="/fonts/inter-latin-wght-normal.woff2"
@@ -31,11 +31,11 @@ const isGujaratiNeeded = currentPath.includes('gujarat-police');
 
 {isDevanagariNeeded && (
   <>
-    <!-- Preconnect to Google Fonts (DNS + TLS warm-up for regional scripts) -->
+    {/* Preconnect to Google Fonts (DNS + TLS warm-up for regional scripts) */}
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 
-    <!-- Noto Sans Devanagari async stylesheet for Hindi & Marathi -->
+    {/* Noto Sans Devanagari async stylesheet for Hindi & Marathi */}
     <link
       rel="preload"
       href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap"

@@ -37,7 +37,7 @@ const canonical = new URL(Astro.url.pathname, 'https://signresize.in').href;
   <body class:list={["bg-background text-foreground min-h-screen flex flex-col antialiased", bodyClass]}>
     <Header />
     <main class="w-full max-w-[1480px] mx-auto px-4 sm:px-6 py-6 space-y-6 flex-1">
-      <nav aria-label="Breadcrumb" class="text-xs text-muted-foreground"><a href="/">Home</a> / <a href="/#exam-day-toolkit">Exam day toolkit</a></nav>
+      <nav aria-label="Breadcrumb" class="text-xs text-muted-foreground"><a href="/">SignResize</a> / <a href="/#exam-day-toolkit">Exam day toolkit</a></nav>
       <section class:list={["rounded-3xl border border-primary/20 bg-gradient-to-br from-primary/10 via-card to-card", compactIntro ? 'p-4 sm:p-6 space-y-2' : 'p-6 sm:p-9 space-y-3']}>
         <p class="text-xs font-bold tracking-[0.18em] text-primary">{eyebrow}</p>
         <h1 class:list={["font-extrabold tracking-tight", compactIntro ? 'text-2xl sm:text-3xl' : 'text-3xl sm:text-4xl']}>{heading}</h1>

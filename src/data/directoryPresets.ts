@@ -1,0 +1,112 @@
+// Shared data for the homepage exam directory (ExamDirectory.astro) and the
+// cacheable /directory-presets.json endpoint, so the full list is not inlined in the HTML.
+import { ALL_COMBINED_PRESETS } from "./examPresets";
+import { EXAM_PAGES_DATA } from "./examPagesData";
+import { presetMode } from "../utils/presetMode";
+
+const links = new Map([
+  ...EXAM_PAGES_DATA.map((page) => [page.presetId, `/${page.slug}/`] as const),
+  ["uppsc-ro-aro-signature", "/uppsc-signature-resize/"],
+  [
+    "uppsc-ro-aro-photo",
+    "/photo-resizer/?preset=uppsc-ro-aro-photo#tool-workspace",
+  ],
+  [
+    "uppsc-ro-aro-thumb",
+    "/thumb-impression-resize/?preset=uppsc-ro-aro-thumb#tool-workspace",
+  ],
+  ["appsc-photo", "/appsc-photo-signature-resize/"],
+]);
+const featured = [
+  "ssc-cgl",
+  "ssc-general",
+  "ssc-cgl-photo",
+  "ssc-photo",
+  "rrb-station-master",
+  "rrb-ntpc",
+  "rrb-railway",
+  "upsc-civil-services",
+  "ibps-sbi",
+  "iit-jam",
+  "gate-jam",
+  "iit-jam-photo",
+  "gate-photo",
+  "pan-card-nsdl",
+  "neet-photo",
+  "pan-card-photo-nsdl",
+  "uti-photo-crop",
+  "handwritten-declaration",
+];
+const duplicateAliasIds = new Set(['teletalk-photo-bd', 'bpsc-photo-bd', 'dpe-primary-teacher-photo-bd', 'ntrca-teacher-photo-bd']);
+const presets = [
+  ...new Map(
+    ALL_COMBINED_PRESETS.filter((p) => !duplicateAliasIds.has(p.id)).map((p) => [
+      p.id,
+      { ...p, targetType: presetMode(p) },
+    ]),
+  ).values(),
+].sort((a, b) => {
+  const rank = (p: typeof a) => {
+    const index = featured.indexOf(p.id);
+    return index >= 0
+      ? index
+      : 100 +
+          (p.country && p.country !== "IN" ? 100 : 0) +
+          (p.isPopular ? 0 : 10);
+  };
+  return rank(a) - rank(b);
+});
+const groupFor = (p: (typeof presets)[number]) =>
+  p.country && p.country !== "IN"
+    ? "international"
+    : ["SSC", "UPSC", "Railways"].includes(p.category)
+      ? "central"
+      : p.category === "Banking" || /\b(IBPS|SBI)\b/.test(p.name)
+        ? "banking"
+        : p.category === "State PSC"
+          ? "state"
+          : ["Engineering", "Law", "Management"].includes(p.category) ||
+              /NEET|GATE|CAT|JEE/.test(p.shortCode)
+            ? "entrance"
+            : "other";
+export const directoryPresets = presets.map((p) => ({
+  id: p.id,
+  name: p.name,
+  authority: p.authority,
+  category: groupFor(p),
+  targetType: p.targetType || "signature",
+  widthPx: p.widthPx,
+  heightPx: p.heightPx,
+  minKb: p.minKb,
+  maxKb: p.maxKb,
+  format: p.format,
+  dimensions:
+    p.widthCm && p.heightCm
+      ? `${p.widthCm} × ${p.heightCm} cm`
+      : `${((p.widthPx / p.dpi) * 2.54).toFixed(2)} × ${((p.heightPx / p.dpi) * 2.54).toFixed(2)} cm at ${p.dpi} DPI`,
+  search:
+    `${p.country === 'BD' ? 'bangladesh bd ' : ''}${p.name} ${p.shortCode || ""} ${p.id} ${p.authority} ${p.category} ${p.targetType || "signature"} ${p.searchTerms || ""}`.toLowerCase(),
+  href: ["wbpsc-west-bengal", "wbpsc-signature-138x59", "wbpsc-photo"].includes(p.id)
+    ? "/wbpsc-photo-signature-resize/"
+    : ["teletalk-bd", "teletalk-photo-bd", "teletalk-sign-bd"].includes(p.id)
+      ? "/teletalk-photo-signature-resize/"
+      : links.get(p.id) ||
+      (p.country && !["IN", "GLOBAL"].includes(p.country)
+        ? `/${p.country.toLowerCase()}/`
+        : p.targetType === "photo"
+          ? "/photo-resizer/"
+          : p.targetType === "document"
+            ? "/document-resizer/"
+            : "/resize-signature-to-10kb-20kb/"),
+}));
+// The APPSC photo row doubles as the entry for the combined Group 2 photo + signature page.
+const appscPhotoRow = directoryPresets.find((p) => p.id === "appsc-photo");
+if (appscPhotoRow) {
+  appscPhotoRow.name = "APPSC Group 2 Photo & Signature (OTPR)";
+  appscPhotoRow.search += " appsc group 2 group-ii 37/2026 photo signature otpr";
+}
+
+export type DirectoryPreset = (typeof directoryPresets)[number];
+
+/** Presets inlined in the homepage HTML; the rest load from /directory-presets.json on interaction. */
+export const INLINE_PRESET_COUNT = 12;

@@ -82,7 +82,7 @@ const shareLinks = [
       </span>
     </div>
 
-    <!-- Uniform Grid: Exact 6 Columns on desktop, 3 on tablet, 2 on mobile -->
+    {/* Uniform Grid: Exact 6 Columns on desktop, 3 on tablet, 2 on mobile */}
     <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-2 sm:gap-2.5 pt-1">
       {shareLinks.map(link => (
         <a
@@ -99,7 +99,7 @@ const shareLinks = [
         </a>
       ))}
 
-      <!-- Copy Link Button (High Contrast on Both Light & Dark Theme) -->
+      {/* Copy Link Button (High Contrast on Both Light & Dark Theme) */}
       <button
         type="button"
         data-copy-url={url}
@@ -139,7 +139,7 @@ const shareLinks = [
       </a>
     ))}
 
-    <!-- Copy Link Button (High Contrast Solid Pill on Black Theme) -->
+    {/* Copy Link Button (High Contrast Solid Pill on Black Theme) */}
     <button
       type="button"
       data-copy-url={url}
@@ -154,7 +154,7 @@ const shareLinks = [
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7" />
       </svg>
 
-      <!-- Floating Tooltip -->
+      {/* Floating Tooltip */}
       <span class="copy-tooltip hidden opacity-0 absolute -top-8 left-1/2 -translate-x-1/2 px-2 py-0.5 rounded-md bg-zinc-900 dark:bg-zinc-100 text-white dark:text-zinc-900 text-[10px] font-bold pointer-events-none transition-opacity whitespace-nowrap shadow-lg border border-zinc-700 dark:border-zinc-300">
         Copied!
       </span>

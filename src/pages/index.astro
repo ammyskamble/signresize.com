@@ -22,10 +22,11 @@ import { ClosingSoon } from '../components/ClosingSoon';
 import { SITE_LAST_UPDATED_ISO, SITE_LAST_UPDATED_LABEL } from '../utils/siteLastUpdated';
 
 import ApplicationPreparationCards from '../components/ApplicationPreparationCards.astro';
+import { SIGNATURE_SIZE_ROWS, SIGNATURE_SIZE_NOT_LISTED, HOME_HOWTO_TITLE, HOME_HOWTO_STEPS, HOME_FAQS } from '../data/homeSignatureSizes';
 
 
 const pageTitle = "Resize Signature Online - Free Signature & Photo Resizer Studio";
-const pageDescription = "Resize signatures online with custom pixel dimensions and KB limits. Crop, clean paper backgrounds and download JPG files privately in your browser.";
+const pageDescription = "Free signature resize tool: resize your signature to 10–20 KB, 30–50 KB or any exact KB and pixels (140×60 px) for SSC, RRB, IBPS and UPSC forms. No upload, works in your browser.";
 const canonicalUrl = "https://signresize.in/";
 const ogImageUrl = "https://signresize.in/og-image.png";
 const keywordsContent = "resize signature, signature resize, signature resizer, signature compressor, resize signature online, crop signature online, signature resize online, online signature resizer, photo and signature resizer, make signature background white, signature resize in cm, pan card signature resize";
@@ -38,10 +39,10 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
 <!doctype html>
 <html lang="en-IN" class="scroll-smooth">
   <head>
-    <!-- Instant Theme Detection Script (Prevents FOUT/FOUC) -->
+    {/* Instant Theme Detection Script (Prevents FOUT/FOUC) */}
     <ThemeScript />
 
-    <!-- Google tag (gtag.js) -->
+    {/* Google tag (gtag.js) */}
     <GoogleAnalytics />
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -53,7 +54,7 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
     <link rel="canonical" href={canonicalUrl} />
     <link rel="sitemap" href="/sitemap-index.xml" />
 
-    <!-- Multilingual Alternate Language Tags for SEO (hreflang) -->
+    {/* Multilingual Alternate Language Tags for SEO (hreflang) */}
     <link rel="alternate" hreflang="en" href="https://signresize.in/" />
     <link rel="alternate" hreflang="en-IN" href="https://signresize.in/" />
     <link rel="alternate" hreflang="hi" href="https://signresize.in/hi/" />
@@ -63,7 +64,7 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
     <link rel="alternate" hreflang="x-default" href="https://signresize.in/" />
 
 
-    <!-- Open Graph (OG) Meta Tags -->
+    {/* Open Graph (OG) Meta Tags */}
     <meta property="og:type" content="website" />
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={pageDescription} />
@@ -77,17 +78,17 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="SignResize - Online Signature Resize and Compressor Tool" />
 
-    <!-- Twitter Card Meta Tags -->
+    {/* Twitter Card Meta Tags */}
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={pageTitle} />
     <meta name="twitter:description" content={pageDescription} />
     <meta name="twitter:image" content={ogImageUrl} />
     <meta name="twitter:image:alt" content="SignResize - Online Signature Resize and Compressor Tool" />
 
-    <!-- Async Google Fonts (Inter & JetBrains Mono) -->
+    {/* Async Google Fonts (Inter & JetBrains Mono) */}
     <GoogleFonts />
 
-    <!-- Favicon & PWA Icons / Capabilities -->
+    {/* Favicon & PWA Icons / Capabilities */}
     <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="shortcut icon" href="/favicon.ico" />
@@ -99,7 +100,7 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
     <meta name="mobile-web-app-capable" content="yes" />
     <link rel="manifest" href="/site.webmanifest" />
 
-    <!-- SoftwareApplication & WebApplication Schema.org JSON-LD -->
+    {/* SoftwareApplication & WebApplication Schema.org JSON-LD */}
     <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",
       "@type": ["WebApplication", "SoftwareApplication"],
@@ -151,41 +152,20 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
       ]
     })} />
 
-    <!-- HowTo Schema.org JSON-LD -->
+    {/* HowTo Schema.org JSON-LD (mirrors the visible list in SignaturePreparationGuide) */}
     <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",
       "@type": "HowTo",
-      "name": "How to Crop and Resize Signature Online to Exact Dimensions",
-      "description": "Step-by-step guide to crop, whiten background, and compress signature and photo files to exact dimension and kilobyte specifications.",
-      "step": [
-        {
-          "@type": "HowToStep",
-          "name": "Sign on Clean White Paper",
-          "text": "Sign using a black ballpoint pen on plain, unruled white paper in your natural running handwriting.",
-          "position": 1
-        },
-        {
-          "@type": "HowToStep",
-          "name": "Upload Image to SignResize",
-          "text": "Upload the photograph or scan to the SignResize online workspace.",
-          "position": 2
-        },
-        {
-          "@type": "HowToStep",
-          "name": "Select Exam Preset or Target KB",
-          "text": "Choose a preset after checking your exam notice, or enter the required pixel dimensions and KB bounds.",
-          "position": 3
-        },
-        {
-          "@type": "HowToStep",
-          "name": "Clean White Paper & Download",
-          "text": "Enable the Clean White Paper filter to remove shadows, preview the output file size, and download your portal-ready JPG.",
-          "position": 4
-        }
-      ]
+      "name": HOME_HOWTO_TITLE,
+      "step": HOME_HOWTO_STEPS.map((step, index) => ({
+        "@type": "HowToStep",
+        "position": index + 1,
+        "name": step.name,
+        "text": step.text
+      }))
     })} />
 
-    <!-- BreadcrumbList Schema.org JSON-LD -->
+    {/* BreadcrumbList Schema.org JSON-LD */}
     <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
@@ -193,7 +173,7 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
         {
           "@type": "ListItem",
           "position": 1,
-          "name": "Home",
+          "name": "SignResize",
           "item": "https://signresize.in/"
         },
         {
@@ -211,7 +191,7 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
       ]
     })} />
 
-    <!-- Organization Schema (E-E-A-T) -->
+    {/* Organization Schema (E-E-A-T) */}
     <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",
       "@type": "Organization",
@@ -233,7 +213,7 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
     })} />
 
 
-    <!-- Person / Editorial Specialist Schema (E-E-A-T) -->
+    {/* Person / Editorial Specialist Schema (E-E-A-T) */}
     <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",
       "@type": "Person",
@@ -259,10 +239,10 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
   </head>
 
   <body class="home-workspace minimal-borders bg-background text-foreground selection:bg-primary/20 selection:text-primary min-h-screen flex flex-col antialiased">
-    <!-- Navigation Header -->
-    <Header />
+    {/* Navigation Header */}
+    <Header focused />
 
-    <!-- Main Container (Command Center & Assistant Architecture) -->
+    {/* Main Container (Command Center & Assistant Architecture) */}
     <main class="flex-1 w-full max-w-[1480px] mx-auto px-3 sm:px-6 lg:px-8 py-4 sm:py-5 space-y-5">
 
       <section class="workspace-intro creative-hero" aria-label="Signature resizer introduction">
@@ -278,7 +258,7 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
           </div>
           <p class="hero-eyebrow"><span aria-hidden="true"></span> FREE SIGNATURE &amp; PHOTO RESIZER STUDIO</p>
           <h1 class="font-bold tracking-tight">Resize Signature Online<br /><span class="hero-headline-accent">To Exact KB &amp; Pixels.</span></h1>
-          <p class="hero-description">We do our best to get it right from the source. Our exam presets are built from the official notification or portal: size, file limit, background and face rules. Wherever we've checked a notice, we link the source and show the date we checked it, so you can verify it yourself before you apply.</p>
+          <p class="hero-description">Use this free signature resize tool to crop, resize and compress your signature to the exact KB and pixels any portal asks for. Our exam presets are built from the official notification or portal, and wherever we've checked a notice we link the source and the date we checked it.</p>
           <div class="hero-actions">
             <a class="hero-start" href="#crop-workspace">Open signature canvas <span aria-hidden="true">↗</span></a>
             <a class="hero-presets" href="#exam-specs">Browse exam presets <span aria-hidden="true">→</span></a>
@@ -379,9 +359,32 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
         </div>
       </section>
       <ClosingSoon planner client:idle />
-      <!-- Main Interactive Resizer Studio (Full-Width Studio Command Center) -->
+      {/* Main Interactive Resizer Studio (Full-Width Studio Command Center) */}
       <section id="tool-workspace" class="scroll-mt-20 bg-card border border-border rounded-2xl p-3 sm:p-5 shadow-sm min-h-[920px] sm:min-h-[820px] lg:min-h-[680px]">
         <SignatureTool focusedWorkspace client:idle />
+      </section>
+
+      {/* Signature size chart: every figure comes from a cited official source (src/data/homeSignatureSizes.ts) */}
+      <section id="signature-sizes" class="rounded-xl border border-border bg-card p-4 space-y-3" aria-labelledby="signature-sizes-heading">
+        <h2 id="signature-sizes-heading" class="text-lg font-bold">Signature Resize — Standard Sizes for Every Portal</h2>
+        <p class="text-sm font-semibold">Most Indian exam portals want 10–20 KB or 30–50 KB at 140×60 px; adjust per the chart below.</p>
+        <div class="overflow-x-auto rounded-lg border border-border">
+          <table class="w-full text-left text-xs min-w-[560px]">
+            <caption class="sr-only">Official signature upload sizes by exam</caption>
+            <thead class="bg-muted text-muted-foreground"><tr><th scope="col" class="p-2.5">Exam (source)</th><th scope="col" class="p-2.5">Pixels</th><th scope="col" class="p-2.5">KB range</th><th scope="col" class="p-2.5">cm / mm</th></tr></thead>
+            <tbody>
+              {SIGNATURE_SIZE_ROWS.map((row) => (
+                <tr class="border-t border-border">
+                  <th scope="row" class="p-2.5 font-normal"><a class="font-semibold text-primary hover:underline" href={row.href}>{row.exam}</a><div class="text-muted-foreground">{row.source}</div></th>
+                  <td class="p-2.5">{row.pixels ?? '—'}</td>
+                  <td class="p-2.5 whitespace-nowrap">{row.kb ?? '—'}</td>
+                  <td class="p-2.5">{row.physical ?? '—'}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="text-xs text-muted-foreground">“—” means the official source gives no single figure or two official figures disagree, so we do not print one. {SIGNATURE_SIZE_NOT_LISTED}</p>
       </section>
 
       <VisitorExperienceSummary />
@@ -389,9 +392,9 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
       <ExamDayToolkit />
       <ExamDirectory />
       <PortalDiagnostics />
-      <FaqSection title="Questions about resizing and downloads" description="Find help with image sizes, file limits and preparing your upload. Check your current exam notice for its requirements." />
+      <FaqSection faqs={HOME_FAQS} title="Questions about resizing and downloads" description="Find help with image sizes, file limits and preparing your upload. Check your current exam notice for its requirements." />
 
-      <!-- 2026 Examination Master Guides & Document Guidelines (SEO & Authority Hub) -->
+      {/* 2026 Examination Master Guides & Document Guidelines (SEO & Authority Hub) */}
       <section id="home-resources" class="bg-card border border-border rounded-2xl p-5 sm:p-6 shadow-sm space-y-5">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-border pb-4">
           <div class="space-y-1">
@@ -468,7 +471,7 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
       </section>
     </main>
 
-    <!-- Global Footer -->
+    {/* Global Footer */}
     <Footer focused />
 
     <script>

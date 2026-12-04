@@ -22,6 +22,11 @@
 /sw.js
   Cache-Control: no-cache, no-store, must-revalidate
 
+# Homepage exam directory list (lazy-loaded by ExamDirectory.astro)
+/directory-presets.json
+  Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800
+  X-Robots-Tag: noindex
+
 # Search index JSON: cache at Cloudflare edge and in browser
 /search-index.json
   Cache-Control: public, max-age=3600, s-maxage=86400, stale-while-revalidate=604800

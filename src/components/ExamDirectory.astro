@@ -1,73 +1,6 @@
 ---
-import { ALL_COMBINED_PRESETS } from "../data/examPresets";
-import { EXAM_PAGES_DATA } from "../data/examPagesData";
-import { presetMode } from "../utils/presetMode";
+import { directoryPresets, INLINE_PRESET_COUNT } from "../data/directoryPresets";
 
-const links = new Map([
-  ...EXAM_PAGES_DATA.map((page) => [page.presetId, `/${page.slug}/`] as const),
-  ["uppsc-ro-aro-signature", "/uppsc-signature-resize/"],
-  [
-    "uppsc-ro-aro-photo",
-    "/photo-resizer/?preset=uppsc-ro-aro-photo#tool-workspace",
-  ],
-  [
-    "uppsc-ro-aro-thumb",
-    "/thumb-impression-resize/?preset=uppsc-ro-aro-thumb#tool-workspace",
-  ],
-  ["appsc-photo", "/appsc-photo-signature-resize/"],
-]);
-const featured = [
-  "ssc-cgl",
-  "ssc-general",
-  "ssc-cgl-photo",
-  "ssc-photo",
-  "rrb-station-master",
-  "rrb-ntpc",
-  "rrb-railway",
-  "upsc-civil-services",
-  "ibps-sbi",
-  "iit-jam",
-  "gate-jam",
-  "iit-jam-photo",
-  "gate-photo",
-  "pan-card-nsdl",
-  "neet-photo",
-  "pan-card-photo-nsdl",
-  "uti-photo-crop",
-  "handwritten-declaration",
-];
-const duplicateAliasIds = new Set(['teletalk-photo-bd', 'bpsc-photo-bd', 'dpe-primary-teacher-photo-bd', 'ntrca-teacher-photo-bd']);
-const presets = [
-  ...new Map(
-    ALL_COMBINED_PRESETS.filter((p) => !duplicateAliasIds.has(p.id)).map((p) => [
-      p.id,
-      { ...p, targetType: presetMode(p) },
-    ]),
-  ).values(),
-].sort((a, b) => {
-  const rank = (p: typeof a) => {
-    const index = featured.indexOf(p.id);
-    return index >= 0
-      ? index
-      : 100 +
-          (p.country && p.country !== "IN" ? 100 : 0) +
-          (p.isPopular ? 0 : 10);
-  };
-  return rank(a) - rank(b);
-});
-const groupFor = (p: (typeof presets)[number]) =>
-  p.country && p.country !== "IN"
-    ? "international"
-    : ["SSC", "UPSC", "Railways"].includes(p.category)
-      ? "central"
-      : p.category === "Banking" || /\b(IBPS|SBI)\b/.test(p.name)
-        ? "banking"
-        : p.category === "State PSC"
-          ? "state"
-          : ["Engineering", "Law", "Management"].includes(p.category) ||
-              /NEET|GATE|CAT|JEE/.test(p.shortCode)
-            ? "entrance"
-            : "other";
 const tabs = [
   ["all", "All"],
   ["central", "Central"],
@@ -85,43 +18,8 @@ const tabIcons: Record<string, string> = {
   international:
     "M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0ZM3 12h18M12 3c5 5 5 13 0 18c-5-5-13 0-18 0Z",
 };
-const directoryPresets = presets.map((p) => ({
-  id: p.id,
-  name: p.name,
-  authority: p.authority,
-  category: groupFor(p),
-  targetType: p.targetType || "signature",
-  widthPx: p.widthPx,
-  heightPx: p.heightPx,
-  minKb: p.minKb,
-  maxKb: p.maxKb,
-  format: p.format,
-  dimensions:
-    p.widthCm && p.heightCm
-      ? `${p.widthCm} × ${p.heightCm} cm`
-      : `${((p.widthPx / p.dpi) * 2.54).toFixed(2)} × ${((p.heightPx / p.dpi) * 2.54).toFixed(2)} cm at ${p.dpi} DPI`,
-  search:
-    `${p.country === 'BD' ? 'bangladesh bd ' : ''}${p.name} ${p.shortCode || ""} ${p.id} ${p.authority} ${p.category} ${p.targetType || "signature"} ${p.searchTerms || ""}`.toLowerCase(),
-  href: ["wbpsc-west-bengal", "wbpsc-signature-138x59", "wbpsc-photo"].includes(p.id)
-    ? "/wbpsc-photo-signature-resize/"
-    : ["teletalk-bd", "teletalk-photo-bd", "teletalk-sign-bd"].includes(p.id)
-      ? "/teletalk-photo-signature-resize/"
-      : links.get(p.id) ||
-      (p.country && !["IN", "GLOBAL"].includes(p.country)
-        ? `/${p.country.toLowerCase()}/`
-        : p.targetType === "photo"
-          ? "/photo-resizer/"
-          : p.targetType === "document"
-            ? "/document-resizer/"
-            : "/resize-signature-to-10kb-20kb/"),
-}));
-// The APPSC photo row doubles as the entry for the combined Group 2 photo + signature page.
-const appscPhotoRow = directoryPresets.find((p) => p.id === "appsc-photo");
-if (appscPhotoRow) {
-  appscPhotoRow.name = "APPSC Group 2 Photo & Signature (OTPR)";
-  appscPhotoRow.search += " appsc group 2 group-ii 37/2026 photo signature otpr";
-}
 const initialPresets = directoryPresets.slice(0, 10);
+const inlinePresets = directoryPresets.slice(0, INLINE_PRESET_COUNT);
 ---
 
 <section
@@ -131,7 +29,9 @@ const initialPresets = directoryPresets.slice(0, 10);
   <script
     type="application/json"
     id="directory-presets-data"
-    set:html={JSON.stringify(directoryPresets)}
+    data-total={directoryPresets.length}
+    data-src="/directory-presets.json"
+    set:html={JSON.stringify(inlinePresets)}
   />
   <div
     id="exam-directory"
@@ -217,7 +117,6 @@ const initialPresets = directoryPresets.slice(0, 10);
             <tr
               data-directory-row
               data-category={p.category}
-              data-search={p.search}
               class="border-t border-border"
             >
               <>
@@ -287,9 +186,28 @@ const initialPresets = directoryPresets.slice(0, 10);
   };
   const directory = document.getElementById("exam-specs") as HTMLElement | null;
   const presetsDataEl = document.getElementById("directory-presets-data");
-  const presets: DirectoryPreset[] = presetsDataEl
+  // Only the top presets are inlined; the full list is one cacheable JSON file
+  // fetched on the first search, tab or "view all" interaction.
+  let presets: DirectoryPreset[] = presetsDataEl
     ? JSON.parse(presetsDataEl.textContent || "[]")
     : [];
+  let fullList: Promise<void> | null = null;
+  const loadAll = () => {
+    const src = presetsDataEl?.dataset.src;
+    if (!src || fullList) return fullList;
+    fullList = fetch(src)
+      .then((response) => (response.ok ? response.json() : Promise.reject(response.status)))
+      .then((all: DirectoryPreset[]) => {
+        if (Array.isArray(all) && all.length) {
+          presets = all;
+          filterRows();
+        }
+      })
+      .catch(() => {
+        fullList = null;
+      });
+    return fullList;
+  };
   const search = document.getElementById(
     "exam-directory-search",
   ) as HTMLInputElement | null;
@@ -311,7 +229,6 @@ const initialPresets = directoryPresets.slice(0, 10);
     row.className = "border-t border-border";
     row.dataset.directoryRow = "";
     row.dataset.category = preset.category;
-    row.dataset.search = preset.search;
     const exam = document.createElement("td");
     exam.className = "p-3";
     const link = document.createElement("a");
@@ -387,15 +304,22 @@ const initialPresets = directoryPresets.slice(0, 10);
       expand.setAttribute("aria-expanded", String(showAll));
     }
   }
-  search?.addEventListener("input", filterRows);
+  search?.addEventListener("input", () => {
+    loadAll();
+    filterRows();
+  });
+  search?.addEventListener("focus", () => loadAll(), { once: true });
+  directory?.addEventListener("pointerenter", () => loadAll(), { once: true });
   expand?.addEventListener("click", () => {
     showAll = !showAll;
+    loadAll();
     filterRows();
   });
   tabs.forEach((tab) =>
     tab.addEventListener("click", () => {
       category = tab.dataset.directoryTab || "all";
       showAll = false;
+      loadAll();
       tabs.forEach((button) =>
         button.setAttribute("aria-pressed", String(button === tab)),
       );
