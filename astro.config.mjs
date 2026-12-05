@@ -209,6 +209,7 @@ export default defineConfig({
         const modified = post && new Date((post.lastUpdated || post.publishDate).replace(/Sept\b/i, 'Sep'));
 
         if ([
+          '/',
           '/sbi-sco-photo-signature-resize/',
           '/appsc-photo-signature-resize/',
           '/bd/',
@@ -216,13 +217,11 @@ export default defineConfig({
           '/pk/fpsc-photo-resizer/',
           '/pk/css-exam-photo-resizer/',
           '/pk/ppsc-kppsc-spsc-bpsc-photo-resizer/',
-          '/pk/ppsc-signature-resize/',
           '/np/',
           '/np/lok-sewa-photo-resize-nepal/'
         ].includes(pathname)) {
           item.lastmod = '2026-12-05';
         } else if ([
-          '/',
           '/about/'
         ].includes(pathname)) {
           item.lastmod = '2026-12-03';
