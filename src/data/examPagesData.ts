@@ -5288,13 +5288,13 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
   {
     slug: 'sbi-sco-photo-signature-resize',
     presetId: 'sbi-po-photo',
-    pageTitle: 'SBI SCO Photo & Signature Resize 2026 — Advt 28, 31 & 32 (20–50 KB) | SignResize',
-    metaDescription: 'Resize photo (200×230 px, 20–50 KB), signature (140×60 px, 10–20 KB), left thumb (240×240 px) and handwritten declaration for SBI Specialist Cadre Officer Advt CRPD/SCO/2026-27/28 (Security, ext. 12 Dec), /31 & /32 (Rajbhasha, 20 Dec).',
-    keywords: 'sbi sco photo signature resize, sbi specialist cadre officer photo size, sbi so photo signature size 2026, sbi security officer photo size, sbi rajbhasha adhikari photo signature, crpd/sco/2026-27/28, crpd/sco/2026-27/31, crpd/sco/2026-27/32',
+    pageTitle: 'SBI SCO Photo & Signature Resize 2026 — Advt 31 & 32 (20–50 KB) | SignResize',
+    metaDescription: 'Resize photo (200×230 px, 20–50 KB), signature (140×60 px, 10–20 KB), left thumb (240×240 px) and handwritten declaration for SBI Specialist Cadre Officer Advt CRPD/SCO/2026-27/31 & 32.',
+    keywords: 'sbi sco photo signature resize, sbi specialist cadre officer photo size, sbi so photo signature size 2026, sbi data scientist apply photo size, sbi rajbhasha adhikari photo signature, crpd/sco/2026-27/31, crpd/sco/2026-27/32',
     h1: 'SBI SCO Photo & Signature Resizer (Specialist Cadre Officer 2026)',
-    subheading: 'Official upload sizes from SBI Advt CRPD/SCO/2026-27/28 (Security, 60 posts, extended to 12 Dec), /31 (Data Scientist, closes 10 Dec), and /32 (Rajbhasha Adhikari, closes 20 Dec): photo 200×230 px at 20–50 KB and signature 140×60 px at 10–20 KB, JPG.',
+    subheading: 'Official upload sizes from SBI Advt CRPD/SCO/2026-27/31 (Data Scientist, closes 10 Dec) and /32 (Rajbhasha Adhikari, closes 20 Dec): photo 200×230 px at 20–50 KB and signature 140×60 px at 10–20 KB, JPG.',
     authority: 'State Bank of India (SBI) — CRPD',
-    targetExams: 'SBI Specialist Cadre Officers: Advt CRPD/SCO/2026-27/28 (Security, 60 posts), CRPD/SCO/2026-27/31 (Chief Manager, Manager & Deputy Manager — Data Scientist), and CRPD/SCO/2026-27/32 (Rajbhasha Adhikari, 21 posts)',
+    targetExams: 'SBI Specialist Cadre Officers: Advt CRPD/SCO/2026-27/31 (Chief Manager, Manager & Deputy Manager — Data Scientist) and CRPD/SCO/2026-27/32 (Rajbhasha Adhikari, 21 posts)',
     widthPx: 200,
     heightPx: 230,
     widthCm: 3.5,
@@ -5334,8 +5334,8 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
         a: 'Left-hand thumb impression: 240 × 240 px at 200 DPI (3 × 3 cm), JPG 20–50 KB, black or blue ink on white paper. Hand-written declaration (Advt 31, Section H): 800 × 400 px at 200 DPI (10 × 5 cm), JPG 50–100 KB, written in English with black ink. Use the thumb and declaration tools linked on this page.'
       },
       {
-        q: 'When do the SBI SCO Advt 28, 31 and 32 applications close?',
-        a: 'Advt CRPD/SCO/2026-27/28 (Security, 60 posts) is extended to 12 Dec 2026; Advt /31 (Data Scientist) closes 10 Dec 2026; Advt /32 (Rajbhasha Adhikari, 21 posts) is open 30 Nov – 20 Dec 2026. All three use the same photo (200×230 px, 20–50 KB), signature (140×60 px, 10–20 KB) and hand-written declaration (800×400 px, 50–100 KB) rules. All three also ask for a left-hand thumb impression; Advt 31 and 32 specify 240×240 px at 20–50 KB, while Advt 28 gives no size for it. Check sbi.bank.in/web/careers for any updates.'
+        q: 'When do the SBI SCO Advt 31 and 32 applications close?',
+        a: 'Advt CRPD/SCO/2026-27/31 (Data Scientist posts) is open 20 Nov – 10 Dec 2026. Advt CRPD/SCO/2026-27/32 (Rajbhasha Adhikari, 21 posts) is open 30 Nov – 20 Dec 2026. Check sbi.bank.in/web/careers for any extension or active dates on other SCO notices.'
       },
       {
         q: 'Do I need to upload a live photo as well?',
