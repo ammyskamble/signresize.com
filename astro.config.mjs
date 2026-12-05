@@ -220,6 +220,8 @@ export default defineConfig({
           '/bd/'
         ].includes(pathname)) {
           item.lastmod = '2026-12-02';
+        } else if (pathname === '/sbi-sco-photo-signature-resize/') {
+          item.lastmod = '2026-12-05';
         } else if (pathname === '/appsc-photo-signature-resize/') {
           item.lastmod = '2026-12-03';
         } else if ([

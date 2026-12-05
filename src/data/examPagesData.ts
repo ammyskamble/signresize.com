@@ -5282,6 +5282,68 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     ]
   },
   {
+    slug: 'sbi-sco-photo-signature-resize',
+    presetId: 'sbi-po-photo',
+    pageTitle: 'SBI SCO Photo & Signature Resize 2026 — Advt 31 & 32 (20–50 KB) | SignResize',
+    metaDescription: 'Resize photo (200×230 px, 20–50 KB), signature (140×60 px, 10–20 KB), left thumb (240×240 px) and handwritten declaration for SBI Specialist Cadre Officer Advt CRPD/SCO/2026-27/31 & 32.',
+    keywords: 'sbi sco photo signature resize, sbi specialist cadre officer photo size, sbi so photo signature size 2026, sbi data scientist apply photo size, sbi rajbhasha adhikari photo signature, crpd/sco/2026-27/31, crpd/sco/2026-27/32',
+    h1: 'SBI SCO Photo & Signature Resizer (Specialist Cadre Officer 2026)',
+    subheading: 'Official upload sizes from SBI Advt CRPD/SCO/2026-27/31 (Data Scientist, closes 10 Dec) and /32 (Rajbhasha Adhikari, closes 20 Dec): photo 200×230 px at 20–50 KB and signature 140×60 px at 10–20 KB, JPG.',
+    authority: 'State Bank of India (SBI) — CRPD',
+    targetExams: 'SBI Specialist Cadre Officers: Advt CRPD/SCO/2026-27/31 (Chief Manager, Manager & Deputy Manager — Data Scientist) and CRPD/SCO/2026-27/32 (Rajbhasha Adhikari, 21 posts)',
+    widthPx: 200,
+    heightPx: 230,
+    widthCm: 3.5,
+    heightCm: 4.5,
+    minKb: 20,
+    maxKb: 50,
+    recommendedKb: 35,
+    dpi: 200,
+    ink: 'Photo: light/white background · Signature: black ink on white paper',
+    aspectRatioLabel: 'Photo 200×230 px / Sign 140×60 px',
+    strictNotice: 'The SBI SCO form will not register your application until the photo, signature, left-hand thumb impression and hand-written declaration are all uploaded as specified. Signatures in CAPITAL LETTERS are not accepted. A live photo is also captured by webcam or phone during registration.',
+    verifiedOn: '2026-12-05',
+    sources: [
+      { label: 'SBI Advt CRPD/SCO/2026-27/31 (Section H, How to Upload Documents)', url: 'https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708' },
+      { label: 'SBI Advt CRPD/SCO/2026-27/32 (Rajbhasha Adhikari)', url: 'https://sbi.bank.in/documents/77530/57941334/30112026_Detail_+ADV_CRPD_SCO_2026_27_32.pdf/d805baf5-13d7-3374-429c-f72596f259b1?t=1796019459598' },
+      { label: 'SBI Careers — Current Openings', url: 'https://sbi.bank.in/web/careers/current-openings' }
+    ],
+    relatedTools: ['sbi-clerk-thumb-impression-resize', 'sbi-clerk-handwritten-declaration-resize', 'sbi-po-photo-resize', 'sbi-signature-resize'],
+    tips: [
+      'Photo: recent colour passport-style picture, 200 × 230 px (preferred), JPG between 20 KB and 50 KB, light or white background.',
+      'Signature: sign on white paper with a black ink pen, 140 × 60 px (preferred), JPG between 10 KB and 20 KB. Do not sign in CAPITAL LETTERS.',
+      'Left-hand thumb impression: black or blue ink on white paper, 240 × 240 px at 200 DPI (3 × 3 cm), JPG 20–50 KB.',
+      'Hand-written declaration: in English, black ink on white paper, 800 × 400 px at 200 DPI (10 × 5 cm), JPG 50–100 KB. No CAPITAL LETTERS.',
+      'Other documents (resume, ID, certificates) must be A4 PDFs no larger than 500 KB each.'
+    ],
+    faqs: [
+      {
+        q: 'What is the photo size for SBI SCO 2026 (Advt 31 and 32)?',
+        a: 'A recent colour passport-style photo in JPG/JPEG, 200 × 230 pixels (preferred), with a file size between 20 KB and 50 KB, taken against a light-coloured, preferably white, background. Both CRPD/SCO/2026-27/31 and /32 give the same photo rule.'
+      },
+      {
+        q: 'What is the signature size for SBI Specialist Cadre Officer applications?',
+        a: 'JPG/JPEG, 140 × 60 pixels (preferred), between 10 KB and 20 KB. Sign on white paper with a black ink pen. Signatures in CAPITAL LETTERS are not accepted.'
+      },
+      {
+        q: 'What are the thumb impression and declaration sizes for SBI SCO?',
+        a: 'Left-hand thumb impression: 240 × 240 px at 200 DPI (3 × 3 cm), JPG 20–50 KB, black or blue ink on white paper. Hand-written declaration (Advt 31, Section H): 800 × 400 px at 200 DPI (10 × 5 cm), JPG 50–100 KB, written in English with black ink. Use the thumb and declaration tools linked on this page.'
+      },
+      {
+        q: 'When do the SBI SCO Advt 31 and 32 applications close?',
+        a: 'Advt CRPD/SCO/2026-27/31 (Data Scientist posts) is open 20 Nov – 10 Dec 2026. Advt CRPD/SCO/2026-27/32 (Rajbhasha Adhikari, 21 posts) is open 30 Nov – 20 Dec 2026. Check sbi.bank.in/web/careers for any extension.'
+      },
+      {
+        q: 'Do I need to upload a live photo as well?',
+        a: 'Yes. In addition to the scanned photograph, SBI SCO registration captures a live photo through your webcam or mobile phone. Use the same light background and look straight at the camera.'
+      },
+      {
+        q: 'What size should my resume and certificates be?',
+        a: 'All documents other than the photograph and signature must be PDFs on A4 pages, each no larger than 500 KB. If a scan is bigger, lower the scanner DPI or colour depth.'
+      }
+    ]
+  },
+  {
     slug: 'sbi-po-photo-resize',
     presetId: 'sbi-po-photo',
     pageTitle: 'SBI PO Photo Resize: 20–50 KB (200×230 px) | SignResize',
