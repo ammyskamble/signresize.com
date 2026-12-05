@@ -209,6 +209,19 @@ export default defineConfig({
         const modified = post && new Date((post.lastUpdated || post.publishDate).replace(/Sept\b/i, 'Sep'));
 
         if ([
+          '/sbi-sco-photo-signature-resize/',
+          '/appsc-photo-signature-resize/',
+          '/bd/',
+          '/pk/',
+          '/pk/fpsc-photo-resizer/',
+          '/pk/css-exam-photo-resizer/',
+          '/pk/ppsc-kppsc-spsc-bpsc-photo-resizer/',
+          '/pk/ppsc-signature-resize/',
+          '/np/',
+          '/np/lok-sewa-photo-resize-nepal/'
+        ].includes(pathname)) {
+          item.lastmod = '2026-12-05';
+        } else if ([
           '/uptet-photo-signature-resize/',
           '/uptet-photo-resize/',
           '/uptet-signature-resize/',
@@ -216,14 +229,9 @@ export default defineConfig({
           '/nda-photo-resize/',
           '/cds-signature-resize/',
           '/cds-photo-resize/',
-          '/np/',
-          '/bd/'
+          '/np/'
         ].includes(pathname)) {
           item.lastmod = '2026-12-02';
-        } else if (pathname === '/sbi-sco-photo-signature-resize/') {
-          item.lastmod = '2026-12-05';
-        } else if (pathname === '/appsc-photo-signature-resize/') {
-          item.lastmod = '2026-12-03';
         } else if ([
           '/rrb-station-master-signature-resize/',
           '/sa/',

@@ -3513,13 +3513,13 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
   {
     slug: 'ppsc-signature-resize',
     presetId: 'ppsc-pk',
-    pageTitle: 'PPSC Photo & Signature Resize 25 KB (200x230 px) Online - SignResize',
-    metaDescription: 'Official PPSC Pakistan signature & photo resize tool. Format photo & signature to 200x230 px (140x60 px) and max 25 KB for Punjab Public Service Commission (PPSC), FPSC, and NTS portals.',
-    keywords: 'ppsc photo resizer 25kb, ppsc signature resizer 25kb, ppsc image resizer 200x230, ppsc pakistan photo size, fpsc signature resizer online',
-    h1: 'PPSC Pakistan Photo & Signature Resizer (≤ 25 KB)',
-    subheading: 'Official 200×230 px photograph and 140×60 px signature presets calibrated for PPSC Punjab Public Service Commission, FPSC, and NTS online recruitment portals.',
+    pageTitle: 'PPSC Photo Resize 25 KB (200×230 px) Online - SignResize',
+    metaDescription: 'Free PPSC Pakistan photo resizer tool. Format your photo to 200×230 px and strictly under 25 KB JPG for Punjab Public Service Commission (PPSC), SPSC, KPPSC & BPSC photo-only portals.',
+    keywords: 'ppsc photo resizer 25kb, ppsc image resizer 200x230, ppsc pakistan photo size, ppsc online application photo crop',
+    h1: 'PPSC Pakistan Photo Resizer (≤ 25 KB)',
+    subheading: 'Calibrated 200×230 px photograph preset (≤25 KB JPG) for PPSC Punjab Public Service Commission, SPSC, KPPSC & BPSC online recruitment portals (photo upload only).',
     authority: 'Punjab Public Service Commission (PPSC Pakistan)',
-    targetExams: 'PPSC Lecturer, PPSC Educator, FPSC CSS Exam, NTS Punjab, SPSC, BPSC Pakistan Job Portals',
+    targetExams: 'PPSC Lecturer, PPSC Educator, SPSC, KPPSC, BPSC Pakistan Photo-Only Portals',
     widthPx: 200,
     heightPx: 230,
     widthCm: 3.5,
@@ -3528,33 +3528,37 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     maxKb: 25,
     recommendedKb: 18,
     dpi: 200,
-    ink: 'Black / Blue Ink',
+    ink: 'Plain Light Blue or White Background',
     aspectRatioLabel: '200×230 px (≤ 25 KB)',
-    strictNotice: 'PPSC Pakistan online application system automatically rejects any photo or signature file exceeding 25 KB.',
+    strictNotice: 'PPSC and Pakistan provincial PSC portals are photo-only uploads (no signature image upload) and automatically reject any photograph exceeding 25 KB.',
     tips: [
-      'Ensure the resulting JPG file is 24.9 KB or less before uploading to ppsc.gop.pk.',
+      'Ensure the resulting JPG photo is 24.9 KB or less before uploading to ppsc.gop.pk.',
       'Photograph must feature a light blue or plain white background.',
-      'Sign with a black or blue ballpoint pen on unruled white paper.'
+      'PPSC online recruitment forms require your photograph only — no signature scan is uploaded.'
     ],
     faqs: [
       {
         q: 'What is the maximum file size for PPSC Pakistan photo upload?',
-        a: 'PPSC Pakistan strictly enforces a maximum file size of 25 KB for both photograph and signature uploads.'
+        a: 'PPSC Pakistan strictly enforces a maximum file size of 25 KB in JPG format for candidate photograph uploads.'
+      },
+      {
+        q: 'Does PPSC require a signature image upload too?',
+        a: 'No — PPSC and Pakistani provincial/federal PSC portals (FPSC, KPPSC, SPSC, BPSC) require a photograph upload only.'
       },
       {
         q: 'What are the required dimensions for PPSC photo?',
-        a: 'The recommended dimensions for PPSC photograph are 200 pixels width by 230 pixels height.'
+        a: 'The standard dimensions for PPSC photograph are 200 pixels width by 230 pixels height.'
       }
     ]
   },
   {
     slug: 'fpsc-photo-resize',
     presetId: 'fpsc-pk',
-    pageTitle: 'FPSC Photo & Signature Resize 30 KB (200x230 px) Online - SignResize',
-    metaDescription: 'FPSC Pakistan photo & signature resizer tool. Compress photo to 30 KB (200x230 px) and signature to 25 KB for Federal Public Service Commission (FPSC) CSS and General Recruitment portals.',
-    keywords: 'fpsc photo resizer 30kb, fpsc signature resizer 25kb, fpsc css photo size editor, fpsc online application photo resizer, federal public service commission photo size',
-    h1: 'FPSC Pakistan Photo & Signature Resizer (≤ 30 KB)',
-    subheading: 'Exact 200×230 px passport photo preset with 30 KB file size limit for FPSC CSS Competitive Exam and Federal General Recruitment portals.',
+    pageTitle: 'FPSC Photo Resize 30 KB (200×230 px) Online - SignResize',
+    metaDescription: 'FPSC Pakistan photo resizer tool. Compress photo to under 30 KB (200×230 px JPG) for Federal Public Service Commission (FPSC) CSS and General Recruitment photo-only portals.',
+    keywords: 'fpsc photo resizer 30kb, fpsc css photo size editor, fpsc online application photo resizer, federal public service commission photo size',
+    h1: 'FPSC Pakistan Photo Resizer (≤ 30 KB)',
+    subheading: 'Exact 200×230 px passport photo preset with 30 KB JPG cap for FPSC CSS Competitive Exam and Federal General Recruitment portals (photo upload only).',
     authority: 'Federal Public Service Commission (FPSC Pakistan)',
     targetExams: 'FPSC CSS Competitive Exam, FPSC General Recruitment, Federal Ministry Jobs, NTS Federal',
     widthPx: 200,
@@ -3614,11 +3618,11 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
   {
     slug: 'lok-sewa-photo-resize-nepal',
     presetId: 'loksewa-np',
-    pageTitle: 'Lok Sewa Aayog Photo Resizer Nepal (50 KB) Online - SignResize',
-    metaDescription: 'Free Lok Sewa Aayog photo & signature resizer Nepal. Resize passport photo to 35x45 mm (50 KB) and signature for Public Service Commission Nepal and e-Passport portals.',
-    keywords: 'lok sewa aayog photo resizer nepal, nepal passport photo size resizer 50kb, tsc nepal signature resizer, public service commission nepal photo size, e-passport nepal photo editor',
-    h1: 'Lok Sewa Aayog Nepal Photo & Signature Resizer (≤ 50 KB)',
-    subheading: 'Calibrated passport photo (35×45 mm) and signature presets for Public Service Commission Nepal (Lok Sewa Aayog), TSC Teacher Exam, and e-Passport online portal.',
+    pageTitle: 'Lok Sewa Aayog Photo Resizer Nepal (Tool Default ≤50 KB) - SignResize',
+    metaDescription: 'Free Lok Sewa Aayog photo resizer for Nepal PSC & TSC forms. Tool default 35×45 mm (350×450 px, ≤50 KB JPG) where PSC notices publish no single official pixel/KB spec.',
+    keywords: 'lok sewa aayog photo resizer nepal, nepal passport photo size resizer 50kb, public service commission nepal photo size, e-passport nepal photo editor',
+    h1: 'Lok Sewa Aayog Nepal Photo & Signature Resizer (Tool Default ≤ 50 KB)',
+    subheading: 'Tool default preset (35×45 mm / 350×450 px, ≤50 KB JPG) for Public Service Commission Nepal (Lok Sewa Aayog), TSC Teacher Exam, and e-Passport forms. Note: Nepal PSC notices state no single official pixel/KB spec.',
     authority: 'Lok Sewa Aayog (Public Service Commission Nepal)',
     targetExams: 'Lok Sewa Kharidar, NaSu, Section Officer, TSC Teacher Service Commission, Nepal e-Passport Pre-Enrollment',
     relatedTools: ['pradesh-lok-sewa-photo-resize', 'nepal-telecom-photo-signature-resize', 'nea-photo-signature-resize'],
@@ -3631,16 +3635,16 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     recommendedKb: 35,
     dpi: 200,
     ink: 'Black Ink',
-    aspectRatioLabel: '3.5×4.5 cm (≤ 50 KB)',
-    strictNotice: 'Lok Sewa Aayog Nepal online portal enforces a 50 KB maximum limit for photograph and signature files.',
+    aspectRatioLabel: '3.5×4.5 cm (Tool Default ≤ 50 KB)',
+    strictNotice: 'Tool Default Notice: Nepal PSC notices publish NO single official pixel or KB spec (guides commonly cite ~300×350 px / ≤200 KB, while conservative defaults target ≤50 KB JPG). Always follow any size shown on your live psc.gov.np upload box.',
     tips: [
-      'Ensure photo file size is under 50 KB before uploading to psc.gov.np.',
+      'Use this 350×450 px / ≤50 KB JPG tool default when your PSC notice does not specify an exact KB cap — it satisfies both strict ≤50 KB portals and ≤200 KB / ≤500 KB provincial portals.',
       'Plain light background required.'
     ],
     faqs: [
       {
-        q: 'What is the photo size limit for Lok Sewa Aayog Nepal?',
-        a: 'Lok Sewa Aayog requires a passport-sized photograph with a file size strictly under 50 KB in JPG format.'
+        q: 'Does Lok Sewa Aayog Nepal publish a single official pixel or KB size?',
+        a: 'No — Nepal PSC notices generally do not state a single universal pixel/KB rule (~300×350 px / ≤200 KB values circulating online are guide conventions, and provincial PPSC portals allow up to 500 KB). SignResize labels 350×450 px / ≤50 KB JPG as a safe tool default.'
       }
     ]
   },
@@ -5284,13 +5288,13 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
   {
     slug: 'sbi-sco-photo-signature-resize',
     presetId: 'sbi-po-photo',
-    pageTitle: 'SBI SCO Photo & Signature Resize 2026 — Advt 31 & 32 (20–50 KB) | SignResize',
-    metaDescription: 'Resize photo (200×230 px, 20–50 KB), signature (140×60 px, 10–20 KB), left thumb (240×240 px) and handwritten declaration for SBI Specialist Cadre Officer Advt CRPD/SCO/2026-27/31 & 32.',
-    keywords: 'sbi sco photo signature resize, sbi specialist cadre officer photo size, sbi so photo signature size 2026, sbi data scientist apply photo size, sbi rajbhasha adhikari photo signature, crpd/sco/2026-27/31, crpd/sco/2026-27/32',
+    pageTitle: 'SBI SCO Photo & Signature Resize 2026 — Advt 28, 31 & 32 (20–50 KB) | SignResize',
+    metaDescription: 'Resize photo (200×230 px, 20–50 KB), signature (140×60 px, 10–20 KB), left thumb (240×240 px) and handwritten declaration for SBI Specialist Cadre Officer Advt CRPD/SCO/2026-27/28 (Security, ext. 12 Dec), /31 & /32 (Rajbhasha, 20 Dec).',
+    keywords: 'sbi sco photo signature resize, sbi specialist cadre officer photo size, sbi so photo signature size 2026, sbi security officer photo size, sbi rajbhasha adhikari photo signature, crpd/sco/2026-27/28, crpd/sco/2026-27/31, crpd/sco/2026-27/32',
     h1: 'SBI SCO Photo & Signature Resizer (Specialist Cadre Officer 2026)',
-    subheading: 'Official upload sizes from SBI Advt CRPD/SCO/2026-27/31 (Data Scientist, closes 10 Dec) and /32 (Rajbhasha Adhikari, closes 20 Dec): photo 200×230 px at 20–50 KB and signature 140×60 px at 10–20 KB, JPG.',
+    subheading: 'Official upload sizes from SBI Advt CRPD/SCO/2026-27/28 (Security, 60 posts, extended to 12 Dec), /31 (Data Scientist, closes 10 Dec), and /32 (Rajbhasha Adhikari, closes 20 Dec): photo 200×230 px at 20–50 KB and signature 140×60 px at 10–20 KB, JPG.',
     authority: 'State Bank of India (SBI) — CRPD',
-    targetExams: 'SBI Specialist Cadre Officers: Advt CRPD/SCO/2026-27/31 (Chief Manager, Manager & Deputy Manager — Data Scientist) and CRPD/SCO/2026-27/32 (Rajbhasha Adhikari, 21 posts)',
+    targetExams: 'SBI Specialist Cadre Officers: Advt CRPD/SCO/2026-27/28 (Security, 60 posts), CRPD/SCO/2026-27/31 (Chief Manager, Manager & Deputy Manager — Data Scientist), and CRPD/SCO/2026-27/32 (Rajbhasha Adhikari, 21 posts)',
     widthPx: 200,
     heightPx: 230,
     widthCm: 3.5,
@@ -5330,8 +5334,8 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
         a: 'Left-hand thumb impression: 240 × 240 px at 200 DPI (3 × 3 cm), JPG 20–50 KB, black or blue ink on white paper. Hand-written declaration (Advt 31, Section H): 800 × 400 px at 200 DPI (10 × 5 cm), JPG 50–100 KB, written in English with black ink. Use the thumb and declaration tools linked on this page.'
       },
       {
-        q: 'When do the SBI SCO Advt 31 and 32 applications close?',
-        a: 'Advt CRPD/SCO/2026-27/31 (Data Scientist posts) is open 20 Nov – 10 Dec 2026. Advt CRPD/SCO/2026-27/32 (Rajbhasha Adhikari, 21 posts) is open 30 Nov – 20 Dec 2026. Check sbi.bank.in/web/careers for any extension.'
+        q: 'When do the SBI SCO Advt 28, 31 and 32 applications close?',
+        a: 'Advt CRPD/SCO/2026-27/28 (Security, 60 posts) is extended to 12 Dec 2026; Advt /31 (Data Scientist) closes 10 Dec 2026; Advt /32 (Rajbhasha Adhikari, 21 posts) is open 30 Nov – 20 Dec 2026. All three use the same photo (200×230 px, 20–50 KB), signature (140×60 px, 10–20 KB) and hand-written declaration (800×400 px, 50–100 KB) rules. All three also ask for a left-hand thumb impression; Advt 31 and 32 specify 240×240 px at 20–50 KB, while Advt 28 gives no size for it. Check sbi.bank.in/web/careers for any updates.'
       },
       {
         q: 'Do I need to upload a live photo as well?',
