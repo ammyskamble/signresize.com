@@ -1603,7 +1603,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
   {
     slug: 'afcat-signature-resize',
     presetId: 'afcat-iaf',
-    relatedTools: ['afcat-photo-resize', 'nda-signature-resize', 'cds-signature-resize', 'photo-resizer'],
+    relatedTools: ['afcat-photo-signature-resize', 'afcat-photo-resize', 'nda-signature-resize', 'cds-signature-resize', 'photo-resizer'],
     pageTitle: 'AFCAT Signature Resize 80 to 150 KB — AFCAT 01/2027 | SignResize',
     metaDescription: 'Resize signature for AFCAT 01/2027 online. Strictly 80 KB to 150 KB JPG in black ink on white paper per Para 7.3 (save as Signature.jpg). 100% private.',
     keywords: 'afcat signature resize, afcat signature size 80 to 150 kb, afcat 01/2027 signature format, iaf afcat edcil signature resizer, afcat signature.jpg',
@@ -5415,7 +5415,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     verifiedOn: '2026-11-27',
     sources: [{ label: 'AFCAT 01/2027 Notification (Para 7.3 & Para 7.9 — afcat.edcil.co.in)', url: 'https://afcat.edcil.co.in/' }],
     strictNotice: 'AFCAT (afcat.edcil.co.in) enforces a strict 100 KB minimum floor and 200 KB maximum ceiling (files under 100 KB are refused). Para 7.9 §10.4 also captures a live candidate image via your device camera inside the portal. Need all three uploads? Use /afcat-photo-signature-resize/.',
-    relatedTools: ['afcat-signature-resize', 'nda-photo-resize', 'cds-photo-resize', 'live-webcam-photo-checker'],
+    relatedTools: ['afcat-photo-signature-resize', 'afcat-signature-resize', 'nda-photo-resize', 'cds-photo-resize', 'live-webcam-photo-checker'],
     tips: [
       'Ensure your photo file size is strictly between 100 KB and 200 KB JPG — files under 100 KB are rejected.',
       'Use a recent passport-size colour photo looking straight at the camera against a light background.',

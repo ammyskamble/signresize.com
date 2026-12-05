@@ -89,6 +89,14 @@ const relatedTools = (examData.relatedTools || [])
     if (slug === 'uppsc-pcs-j-photo-signature-resize') {
       return { slug, label: 'UPPSC PCS-J 2026 photo & signature (OTR)' };
     }
+    if (slug === 'afcat-photo-signature-resize') {
+      return {
+        slug,
+        label: examData.slug === 'afcat-photo-resize'
+          ? 'AFCAT photo, signature & thumb impression — all three in one tool'
+          : 'Resize AFCAT photo, signature & thumb together'
+      };
+    }
     const target = EXAM_PAGES_DATA.find(page => page.slug === slug);
     let label = target?.h1 || slug;
     label = label.replace(/\s*\(.*?\)\s*/g, ' ').replace(/\s*Online\s*-\s*SignResize\s*/gi, '').replace(/–\s*GOAPS Resizer.*$/i, '').trim();
