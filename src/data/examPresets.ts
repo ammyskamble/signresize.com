@@ -5660,7 +5660,7 @@ const BASE_PHOTO_PRESETS: ExamPreset[] = [
     dpi: 200,
     format: 'JPG',
     aspectRatio: 350 / 450,
-    notes: 'Passport photo strictly ≤ 50 KB for Nepal Lok Sewa Aayog portal.',
+    notes: 'Tool default (350×450 px / ≤50 KB JPG): Nepal PSC notices publish no single official pixel/KB spec (~300×350 px / ≤200 KB figures circulate in guides). Verify active vacancy portal limits.',
     inkRequirement: 'Black Ink',
     isPopular: true,
     targetType: 'photo',

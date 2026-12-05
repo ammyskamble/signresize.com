@@ -9,24 +9,24 @@ import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
 import GoogleFonts from '../../components/GoogleFonts.astro';
 import ThemeScript from '../../components/ThemeScript.astro';
 
-const pageTitle = "Provincial PSC Photo Resizer (PPSC, KPPSC, SPSC, BPSC 25 KB) - SignResize";
-const pageDescription = "Free online Provincial Public Service Commission photo resizer. Crop and compress photos to 200x230 px, under 25 KB JPG for PPSC Punjab, KPPSC, SPSC Sindh & BPSC Balochistan.";
+const pageTitle = "Provincial PSC Photo Resizer (PPSC, KPPSC, SPSC, BPSC ≤25 KB) - SignResize";
+const pageDescription = "Free online Provincial Public Service Commission photo resizer. Crop and compress photos to 200×230 px, under 25 KB JPG for PPSC Punjab, KPPSC, SPSC Sindh & BPSC Balochistan (photo-only portals).";
 const canonicalUrl = "https://signresize.in/pk/ppsc-kppsc-spsc-bpsc-photo-resizer/";
 const ogImageUrl = "https://signresize.in/og-image.png";
-const keywordsContent = "ppsc photo resizer 25kb, kppsc photo resizer online, spsc photo crop 25kb, bpsc balochistan photo size 200x230, provincial psc signature crop pakistan";
+const keywordsContent = "ppsc photo resizer 25kb, kppsc photo resizer online, spsc photo crop 25kb, bpsc balochistan photo size 200x230, provincial psc photo pakistan";
 
 const pscFaqs = [
   {
     q: "What is the file size limit for PPSC Punjab Public Service Commission online applications?",
-    a: "PPSC Punjab strictly limits candidate photograph (200x230 pixels) and signature (140x60 pixels) uploads to under 25 KB in JPG format."
+    a: "PPSC Punjab strictly limits candidate photograph (200×230 pixels) uploads to under 25 KB in JPG format. PPSC online applications require a photograph only — no signature image upload is needed."
   },
   {
     q: "What are the photograph specifications for KPPSC, SPSC, and BPSC?",
-    a: "KPPSC (Khyber Pakhtunkhwa), SPSC (Sindh), and BPSC (Balochistan) accept passport photos between 15 KB and 25 KB in size, formatted to 200x230 pixels with a white or light blue background."
+    a: "KPPSC (Khyber Pakhtunkhwa), SPSC (Sindh), and BPSC (Balochistan) accept passport photos between 15 KB and 25 KB in size, formatted to 200×230 pixels with a white or light blue background."
   },
   {
-    q: "Why is my signature upload rejected on the PPSC online portal?",
-    a: "Signatures are rejected if the scanned file exceeds 25 KB, is signed with light blue ink instead of dark black/blue ballpoint, or has dark mobile phone shadows around the text."
+    q: "Why is my photograph upload rejected on the PPSC online portal?",
+    a: "Photographs are rejected if the file exceeds 25 KB, is cropped improperly, has a dark or patterned background, or is uploaded in PNG instead of JPG format."
   }
 ];
 ---
@@ -72,13 +72,13 @@ const pscFaqs = [
     <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",
       "@type": "WebApplication",
-      "name": "Provincial PSC Photo & Signature Resizer",
+      "name": "Provincial PSC Photo Resizer",
       "url": canonicalUrl,
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "All",
       "description": pageDescription,
       "featureList": [
-        "200x230 px Photo & Signature Crop",
+        "200x230 px Photo Crop",
         "Under 25 KB File Compression",
         "PPSC, KPPSC, SPSC, BPSC Portal Ready"
       ]
@@ -94,13 +94,13 @@ const pscFaqs = [
         <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div class="space-y-2">
             <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
-              <span>🇵🇰 Provincial PSC Suite (PPSC, KPPSC, SPSC, BPSC)</span>
+              <span>🇵🇰 Provincial PSC Suite (PPSC, KPPSC, SPSC, BPSC · Photo Only)</span>
             </div>
             <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-foreground">
-              Provincial PSC Photo &amp; Signature Resizer
+              Provincial PSC Photo Resizer
             </h1>
             <p class="text-muted-foreground text-sm sm:text-base max-w-3xl">
-              Crop and compress photo &amp; signature scans to 200x230 px (under 25 KB) for PPSC Punjab, KPPSC, SPSC Sindh, and BPSC Balochistan recruitment applications.
+              Crop and compress candidate photographs to 200×230 px (under 25 KB JPG) for photo-only PPSC Punjab, KPPSC, SPSC Sindh, and BPSC Balochistan recruitment portals.
             </p>
           </div>
 
@@ -133,10 +133,10 @@ const pscFaqs = [
       <section class="space-y-6 pt-6 border-t border-border">
         <div class="bg-card rounded-2xl p-6 sm:p-8 border border-border space-y-6">
           <h2 class="text-2xl font-bold text-foreground">
-            Provincial Public Service Commission (PPSC, KPPSC, SPSC, BPSC) Guidelines
+            Provincial Public Service Commission (PPSC, KPPSC, SPSC, BPSC) Photo Guidelines
           </h2>
           <p class="text-muted-foreground leading-relaxed">
-            All four provincial commissions of Pakistan—<strong>PPSC (Punjab)</strong>, <strong>KPPSC (Khyber Pakhtunkhwa)</strong>, <strong>SPSC (Sindh)</strong>, and <strong>BPSC (Balochistan)</strong>—require applicants to submit digital photographs and signatures within a strict <strong>15 KB to 25 KB</strong> window. SignResize processes your files safely in-browser with pixel-perfect ratio compliance.
+            All four provincial commissions of Pakistan—<strong>PPSC (Punjab)</strong>, <strong>KPPSC (Khyber Pakhtunkhwa)</strong>, <strong>SPSC (Sindh)</strong>, and <strong>BPSC (Balochistan)</strong>—require applicants to submit a digital photograph only (no signature upload) within a strict <strong>15 KB to 25 KB</strong> window in JPG format. SignResize processes your photo safely in-browser with exact 200×230 px aspect ratio compliance.
           </p>
         </div>
       </section>
