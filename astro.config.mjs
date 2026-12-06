@@ -209,7 +209,9 @@ export default defineConfig({
         const modified = post && new Date((post.lastUpdated || post.publishDate).replace(/Sept\b/i, 'Sep'));
 
         if ([
-          '/afcat-photo-signature-resize/'
+          '/afcat-photo-signature-resize/',
+          '/nda-signature-resize/',
+          '/nda-photo-resize/'
         ].includes(pathname)) {
           item.lastmod = '2026-12-06';
         } else if ([
@@ -233,8 +235,6 @@ export default defineConfig({
           '/uptet-photo-signature-resize/',
           '/uptet-photo-resize/',
           '/uptet-signature-resize/',
-          '/nda-signature-resize/',
-          '/nda-photo-resize/',
           '/cds-signature-resize/',
           '/cds-photo-resize/'
         ].includes(pathname)) {
