@@ -5287,7 +5287,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
   },
   {
     slug: 'sbi-sco-photo-signature-resize',
-    presetId: 'sbi-po-photo',
+    presetId: 'sbi-sco-photo',
     pageTitle: 'SBI SCO Photo & Signature Resize 2026 — Advt 31 & 32 (20–50 KB) | SignResize',
     metaDescription: 'Resize photo (200×230 px, 20–50 KB), signature (140×60 px, 10–20 KB), left thumb (240×240 px) and handwritten declaration for SBI Specialist Cadre Officer Advt CRPD/SCO/2026-27/31 & 32.',
     keywords: 'sbi sco photo signature resize, sbi specialist cadre officer photo size, sbi so photo signature size 2026, sbi data scientist apply photo size, sbi rajbhasha adhikari photo signature, crpd/sco/2026-27/31, crpd/sco/2026-27/32',
