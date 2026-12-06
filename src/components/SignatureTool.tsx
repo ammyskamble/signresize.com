@@ -5788,10 +5788,6 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                             Teletalk All Jobs, BPSC (BCS Exam) and Bangladesh Bank strictly reject photos containing candidate names or dates printed at the bottom. Upload only clean portrait photographs without text banners.
                           </p>
                         </div>
-                      ) : selectedPreset?.id === 'appsc-photo' ? (
-                        <div className="p-3 rounded-xl border border-primary/20 bg-primary/5 text-[11px] text-muted-foreground leading-relaxed">
-                          <span className="font-bold text-foreground">APPSC:</span> your name and the date the photo was taken must already be printed on the photo by the studio. This tool resizes and compresses it; it does not add them.
-                        </div>
                       ) : (
                         <div className="p-3.5 rounded-xl border border-primary/20 bg-primary/5 space-y-3">
                         <label className="flex items-center justify-between cursor-pointer">
