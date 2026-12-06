@@ -2,12 +2,8 @@
 // Header.astro
 import Logo from './Logo.astro';
 import ExamNewsTicker from './ExamNewsTicker.astro';
-import HeaderMobileMenu from './HeaderMobileMenu.astro';
-import HeaderSearchCategories from './HeaderSearchCategories.astro';
-// lazyPanels: render the mobile drawer and search exam list as empty shells that fetch
-// prebuilt /fragments/home-*/ partials on first open (homepage weight budget).
-interface Props { focused?: boolean; lazyPanels?: boolean; }
-const { focused = false, lazyPanels = false } = Astro.props;
+interface Props { focused?: boolean; }
+const { focused = false } = Astro.props;
 
 const currentPath = Astro.url.pathname.replace(/\/$/, '') || '/';
 const isHome = currentPath === '/';
@@ -39,8 +35,8 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
 <header data-focused={focused ? 'true' : undefined} data-development={import.meta.env.DEV ? 'true' : undefined} class="sticky top-0 z-40 w-full max-w-full border-b border-border/80 bg-card/95 backdrop-blur-md transition-colors">
   {focused && !isHome && !isUS && <ExamNewsTicker />}
   <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2 sm:gap-3">
-    {/* Brand Logo */}
-    <a href="/" class="flex items-center gap-2 sm:gap-2.5 group shrink-0" aria-label="SignResize – online signature resize tool">
+    <!-- Brand Logo -->
+    <a href="/" class="flex items-center gap-2 sm:gap-2.5 group shrink-0" aria-label="SignResize Home">
       <Logo class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl shadow-md shadow-indigo-500/20 group-hover:scale-105 transition" />
       <div class="flex items-center gap-1 sm:gap-1.5">
         <span class="font-bold text-base sm:text-lg tracking-tight text-foreground">SignResize</span>
@@ -50,14 +46,14 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
       </div>
     </a>
 
-    {/* Nav Links (Desktop & Large Screens) */}
+    <!-- Nav Links (Desktop & Large Screens) -->
     {focused && <nav aria-label="Primary tools" class="hidden lg:flex items-center gap-4 text-sm">
       <details class="relative"><summary class="cursor-pointer font-semibold">Tools</summary><div class="absolute top-full mt-2 left-0 rounded-lg border border-border bg-card p-3 min-w-52 shadow-lg space-y-2"><a class="block" href="/">Signature resize tool</a><a class="block" href="/resize-signature-to-10kb-20kb/">10–20 KB signature resizer</a><a class="block" href="/photo-resizer/">Photo resizer</a><a class="block" href="/document-resizer/">Document resizer</a><a class="block" href="/compress-image-to-kb/">Compress image</a></div></details>
       <a href="#exam-specs">Exam presets</a>
       <details class="relative"><summary class="cursor-pointer">Explore</summary><div class="absolute top-full mt-2 left-0 rounded-lg border border-border bg-card p-3 min-w-44 shadow-lg space-y-2"><a class="block" href="/blog/">Guides &amp; blog</a><a class="block" href="/government-jobs/">Job calendar</a><a class="block" href="#portal-standards">Standards &amp; FAQ</a></div></details>
     </nav>}
     {!focused && <nav class="hidden lg:flex items-center gap-1 lg:gap-1.5 text-xs">
-      {/* 1. Home */}
+      <!-- 1. Home -->
       <a
         href="/"
         class:list={[
@@ -67,10 +63,10 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
             : "text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"
         ]}
       >
-        <span>SignResize</span>
+        <span>Home</span>
       </a>
 
-      {/* 2. Tools Dropdown Suite (All Online Tools & Generators) */}
+      <!-- 2. Tools Dropdown Suite (All Online Tools & Generators) -->
       <div class="relative group py-2" id="tools-nav-group" data-nav-group="tools">
         <button
           type="button"
@@ -91,7 +87,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
           </svg>
         </button>
 
-        {/* Dropdown: All Resizing, Generator & Background Tools (Organized 2-Column Suite) */}
+        <!-- Dropdown: All Resizing, Generator & Background Tools (Organized 2-Column Suite) -->
         <div
           id="tools-dropdown-panel"
           class="nav-dropdown-panel invisible group-hover:visible opacity-0 group-hover:opacity-100 transition-all duration-150 absolute left-0 top-full pt-1.5 z-50 pointer-events-none group-hover:pointer-events-auto before:content-[''] before:absolute before:-top-3 before:inset-x-0 before:h-3"
@@ -104,7 +100,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
             </div>
 
             <div class="grid grid-cols-2 gap-2.5">
-              {/* Column 1: Core Resizers (Photo, Document, Signature, Compress) */}
+              <!-- Column 1: Core Resizers (Photo, Document, Signature, Compress) -->
               <div class="space-y-1">
                 <div class="text-[9px] font-bold text-muted-foreground uppercase px-2 py-0.5">Photo &amp; Document Resizers</div>
 
@@ -164,7 +160,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
                 </a>
               </div>
 
-              {/* Column 2: Background Cleaners & Generators */}
+              <!-- Column 2: Background Cleaners & Generators -->
               <div class="space-y-1">
                 <div class="text-[9px] font-bold text-muted-foreground uppercase px-2 py-0.5">Background &amp; Creation</div>
 
@@ -228,7 +224,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
         </div>
       </div>
 
-      {/* 3. Mock Tests */}
+      <!-- 3. Mock Tests -->
       <a
         href="/mock-test/"
         class:list={[
@@ -244,7 +240,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
         <span class="rounded-full bg-emerald-100 dark:bg-emerald-950 px-1.5 py-0.2 text-[9px] font-black text-emerald-800 dark:text-emerald-300">FREE</span>
       </a>
 
-      {/* 4. Exams & Jobs Mega Menu */}
+      <!-- 4. Exams & Jobs Mega Menu -->
       <div class="relative group py-2" id="exams-nav-group" data-nav-group="exams">
         <button
           type="button"
@@ -259,14 +255,14 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
           </svg>
         </button>
 
-        {/* Dropdown Panel (High-Density Mega Menu) */}
+        <!-- Dropdown Panel (High-Density Mega Menu) -->
         <div
           id="exams-dropdown-panel"
           class="nav-dropdown-panel invisible group-hover:visible opacity-0 group-hover:opacity-100 transition-all duration-150 absolute left-1/2 -translate-x-1/2 top-full pt-1.5 w-[820px] max-w-[96vw] bg-white dark:bg-slate-900 rounded-2xl shadow-[0_20px_45px_rgba(0,0,0,0.2)] dark:shadow-[0_25px_50px_rgba(0,0,0,0.8)] border border-slate-200 dark:border-slate-800 p-3 sm:p-3.5 z-50 ring-1 ring-black/5 dark:ring-white/10 pointer-events-none group-hover:pointer-events-auto before:content-[''] before:absolute before:-top-3 before:inset-x-0 before:h-3"
         >
           <div class="grid grid-cols-2 md:grid-cols-4 gap-2.5 sm:gap-3 text-xs">
             
-            {/* Column 1: Central & Banking */}
+            <!-- Column 1: Central & Banking -->
             <div class="space-y-1">
               <div class="font-bold text-[10px] text-primary uppercase tracking-wider px-1 pb-1 border-b border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
                 <span>Central &amp; Banking</span>
@@ -274,37 +270,37 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
               </div>
               <ul class="space-y-0.5">
                 <li>
-                  <button type="button" class="preset-btn hs-item group/item" data-exam="ssc-cgl" data-slug="ssc-cgl-signature-resize">
+                  <button type="button" class="preset-btn text-left text-slate-800 dark:text-slate-200 hover:text-primary hover:bg-slate-100 dark:hover:bg-slate-800 px-2 py-1.5 rounded-lg w-full transition flex items-center justify-between gap-1.5 group/item cursor-pointer text-[11px]" data-exam="ssc-cgl" data-slug="ssc-cgl-signature-resize">
                     <span class="font-bold text-primary leading-snug">★ SSC CGL (140×60)</span>
                     <span class="text-[9px] font-mono px-1 py-0.5 rounded bg-primary/10 text-primary font-bold shrink-0">10–20K</span>
                   </button>
                 </li>
                 <li>
-                  <button type="button" class="preset-btn hs-item group/item" data-exam="ssc" data-slug="ssc-signature-resize">
+                  <button type="button" class="preset-btn text-left text-slate-800 dark:text-slate-200 hover:text-primary hover:bg-slate-100 dark:hover:bg-slate-800 px-2 py-1.5 rounded-lg w-full transition flex items-center justify-between gap-1.5 group/item cursor-pointer text-[11px]" data-exam="ssc" data-slug="ssc-signature-resize">
                     <span class="font-medium leading-snug">SSC (CHSL, MTS, GD)</span>
                     <span class="text-[9px] font-mono px-1 py-0.5 rounded bg-muted/60 text-muted-foreground group-hover/item:text-primary group-hover/item:bg-primary/10 shrink-0">140×60</span>
                   </button>
                 </li>
                 <li>
-                  <button type="button" class="preset-btn hs-item group/item" data-exam="ibps" data-slug="ibps-signature-resize">
+                  <button type="button" class="preset-btn text-left text-slate-800 dark:text-slate-200 hover:text-primary hover:bg-slate-100 dark:hover:bg-slate-800 px-2 py-1.5 rounded-lg w-full transition flex items-center justify-between gap-1.5 group/item cursor-pointer text-[11px]" data-exam="ibps" data-slug="ibps-signature-resize">
                     <span class="font-medium leading-snug">IBPS PO &amp; Clerk</span>
                     <span class="text-[9px] font-mono px-1 py-0.5 rounded bg-muted/60 text-muted-foreground group-hover/item:text-primary group-hover/item:bg-primary/10 shrink-0">10–20K</span>
                   </button>
                 </li>
                 <li>
-                  <button type="button" class="preset-btn hs-item group/item" data-exam="sbi-signature" data-slug="sbi-signature-resize">
+                  <button type="button" class="preset-btn text-left text-slate-800 dark:text-slate-200 hover:text-primary hover:bg-slate-100 dark:hover:bg-slate-800 px-2 py-1.5 rounded-lg w-full transition flex items-center justify-between gap-1.5 group/item cursor-pointer text-[11px]" data-exam="sbi-signature" data-slug="sbi-signature-resize">
                     <span class="font-medium leading-snug">SBI PO &amp; Clerk</span>
                     <span class="text-[9px] font-mono px-1 py-0.5 rounded bg-muted/60 text-muted-foreground group-hover/item:text-primary group-hover/item:bg-primary/10 shrink-0">10–20K</span>
                   </button>
                 </li>
                 <li>
-                  <button type="button" class="preset-btn hs-item group/item" data-exam="upsc" data-slug="upsc-signature-resize">
+                  <button type="button" class="preset-btn text-left text-slate-800 dark:text-slate-200 hover:text-primary hover:bg-slate-100 dark:hover:bg-slate-800 px-2 py-1.5 rounded-lg w-full transition flex items-center justify-between gap-1.5 group/item cursor-pointer text-[11px]" data-exam="upsc" data-slug="upsc-signature-resize">
                     <span class="font-medium leading-snug">UPSC CSE &amp; IFoS</span>
                     <span class="text-[9px] font-mono px-1 py-0.5 rounded bg-muted/60 text-muted-foreground group-hover/item:text-primary group-hover/item:bg-primary/10 shrink-0">350×350</span>
                   </button>
                 </li>
                 <li>
-                  <button type="button" class="preset-btn hs-item group/item" data-exam="rbi" data-slug="rbi-signature-resize">
+                  <button type="button" class="preset-btn text-left text-slate-800 dark:text-slate-200 hover:text-primary hover:bg-slate-100 dark:hover:bg-slate-800 px-2 py-1.5 rounded-lg w-full transition flex items-center justify-between gap-1.5 group/item cursor-pointer text-[11px]" data-exam="rbi" data-slug="rbi-signature-resize">
                     <span class="font-medium leading-snug">RBI Grade B &amp; Asst</span>
                     <span class="text-[9px] font-mono px-1 py-0.5 rounded bg-muted/60 text-muted-foreground group-hover/item:text-primary group-hover/item:bg-primary/10 shrink-0">10–20K</span>
                   </button>
@@ -312,7 +308,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
               </ul>
             </div>
 
-            {/* Column 2: Railways & Defense */}
+            <!-- Column 2: Railways & Defense -->
             <div class="space-y-1">
               <div class="font-bold text-[10px] text-primary uppercase tracking-wider px-1 pb-1 border-b border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
                 <span>Railways &amp; Defense</span>
@@ -344,37 +340,37 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
                   </a>
                 </li>
                 <li>
-                  <button type="button" class="preset-btn hs-item group/item" data-exam="rrb" data-slug="rrb-signature-resize">
+                  <button type="button" class="preset-btn text-left text-slate-800 dark:text-slate-200 hover:text-primary hover:bg-slate-100 dark:hover:bg-slate-800 px-2 py-1.5 rounded-lg w-full transition flex items-center justify-between gap-1.5 group/item cursor-pointer text-[11px]" data-exam="rrb" data-slug="rrb-signature-resize">
                     <span class="font-medium leading-snug">RRB (NTPC, ALP, Tech)</span>
                     <span class="text-[9px] font-mono px-1 py-0.5 rounded bg-muted/60 text-muted-foreground group-hover/item:text-primary group-hover/item:bg-primary/10 shrink-0">140×60</span>
                   </button>
                 </li>
                 <li>
-                  <button type="button" class="preset-btn hs-item group/item" data-exam="afcat" data-slug="afcat-signature-resize">
+                  <button type="button" class="preset-btn text-left text-slate-800 dark:text-slate-200 hover:text-primary hover:bg-slate-100 dark:hover:bg-slate-800 px-2 py-1.5 rounded-lg w-full transition flex items-center justify-between gap-1.5 group/item cursor-pointer text-[11px]" data-exam="afcat" data-slug="afcat-signature-resize">
                     <span class="font-medium leading-snug">AFCAT (Air Force)</span>
                     <span class="text-[9px] font-mono px-1 py-0.5 rounded bg-muted/60 text-muted-foreground group-hover/item:text-primary group-hover/item:bg-primary/10 shrink-0">80–150K</span>
                   </button>
                 </li>
                 <li>
-                  <button type="button" class="preset-btn hs-item group/item" data-exam="agniveer" data-slug="agniveer-signature-resize">
+                  <button type="button" class="preset-btn text-left text-slate-800 dark:text-slate-200 hover:text-primary hover:bg-slate-100 dark:hover:bg-slate-800 px-2 py-1.5 rounded-lg w-full transition flex items-center justify-between gap-1.5 group/item cursor-pointer text-[11px]" data-exam="agniveer" data-slug="agniveer-signature-resize">
                     <span class="font-medium leading-snug">Agniveer Army Rally</span>
                     <span class="text-[9px] font-mono px-1 py-0.5 rounded bg-muted/60 text-muted-foreground group-hover/item:text-primary group-hover/item:bg-primary/10 shrink-0">10–20K</span>
                   </button>
                 </li>
                 <li>
-                  <button type="button" class="preset-btn hs-item group/item" data-exam="coastguard" data-slug="indian-coast-guard-signature-resize">
+                  <button type="button" class="preset-btn text-left text-slate-800 dark:text-slate-200 hover:text-primary hover:bg-slate-100 dark:hover:bg-slate-800 px-2 py-1.5 rounded-lg w-full transition flex items-center justify-between gap-1.5 group/item cursor-pointer text-[11px]" data-exam="coastguard" data-slug="indian-coast-guard-signature-resize">
                     <span class="font-medium leading-snug">Coast Guard (Navik &amp; Yantrik)</span>
                     <span class="text-[9px] font-mono px-1 py-0.5 rounded bg-muted/60 text-muted-foreground group-hover/item:text-primary group-hover/item:bg-primary/10 shrink-0">10–50K</span>
                   </button>
                 </li>
                 <li>
-                  <button type="button" class="preset-btn hs-item group/item" data-exam="capf-ac" data-slug="capf-signature-resize">
+                  <button type="button" class="preset-btn text-left text-slate-800 dark:text-slate-200 hover:text-primary hover:bg-slate-100 dark:hover:bg-slate-800 px-2 py-1.5 rounded-lg w-full transition flex items-center justify-between gap-1.5 group/item cursor-pointer text-[11px]" data-exam="capf-ac" data-slug="capf-signature-resize">
                     <span class="font-medium leading-snug">CAPF (BSF, CISF, CRPF)</span>
                     <span class="text-[9px] font-mono px-1 py-0.5 rounded bg-muted/60 text-muted-foreground group-hover/item:text-primary group-hover/item:bg-primary/10 shrink-0">10–20K</span>
                   </button>
                 </li>
                 <li>
-                  <button type="button" class="preset-btn hs-item group/item" data-exam="ctet-exam" data-slug="ctet-signature-resize">
+                  <button type="button" class="preset-btn text-left text-slate-800 dark:text-slate-200 hover:text-primary hover:bg-slate-100 dark:hover:bg-slate-800 px-2 py-1.5 rounded-lg w-full transition flex items-center justify-between gap-1.5 group/item cursor-pointer text-[11px]" data-exam="ctet-exam" data-slug="ctet-signature-resize">
                     <span class="font-medium leading-snug">CTET &amp; State TET</span>
                     <span class="text-[9px] font-mono px-1 py-0.5 rounded bg-muted/60 text-muted-foreground group-hover/item:text-primary group-hover/item:bg-primary/10 shrink-0">10–30K</span>
                   </button>
@@ -382,7 +378,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
               </ul>
             </div>
 
-            {/* Column 3: Entrance & Law */}
+            <!-- Column 3: Entrance & Law -->
             <div class="space-y-1">
               <div class="font-bold text-[10px] text-primary uppercase tracking-wider px-1 pb-1 border-b border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
                 <span>Entrance &amp; Law</span>
@@ -390,7 +386,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
               </div>
               <ul class="space-y-0.5">
                 <li>
-                  <button type="button" class="preset-btn hs-item group/item" data-exam="neet" data-slug="nta-neet-jee-signature-resize">
+                  <button type="button" class="preset-btn text-left text-slate-800 dark:text-slate-200 hover:text-primary hover:bg-slate-100 dark:hover:bg-slate-800 px-2 py-1.5 rounded-lg w-full transition flex items-center justify-between gap-1.5 group/item cursor-pointer text-[11px]" data-exam="neet" data-slug="nta-neet-jee-signature-resize">
                     <span class="font-medium leading-snug">NEET UG</span>
                     <span class="text-[9px] font-mono px-1 py-0.5 rounded bg-muted/60 text-muted-foreground group-hover/item:text-primary group-hover/item:bg-primary/10 shrink-0">4–30K</span>
                   </button>
@@ -414,19 +410,19 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
                   </a>
                 </li>
                 <li>
-                  <button type="button" class="preset-btn hs-item group/item" data-exam="cat" data-slug="cat-signature-resize">
+                  <button type="button" class="preset-btn text-left text-slate-800 dark:text-slate-200 hover:text-primary hover:bg-slate-100 dark:hover:bg-slate-800 px-2 py-1.5 rounded-lg w-full transition flex items-center justify-between gap-1.5 group/item cursor-pointer text-[11px]" data-exam="cat" data-slug="cat-signature-resize">
                     <span class="font-medium leading-snug">CAT (IIMs)</span>
                     <span class="text-[9px] font-mono px-1 py-0.5 rounded bg-muted/60 text-muted-foreground group-hover/item:text-primary group-hover/item:bg-primary/10 shrink-0">10–80K</span>
                   </button>
                 </li>
                 <li>
-                  <button type="button" class="preset-btn hs-item group/item" data-exam="clat" data-slug="clat-signature-resize">
+                  <button type="button" class="preset-btn text-left text-slate-800 dark:text-slate-200 hover:text-primary hover:bg-slate-100 dark:hover:bg-slate-800 px-2 py-1.5 rounded-lg w-full transition flex items-center justify-between gap-1.5 group/item cursor-pointer text-[11px]" data-exam="clat" data-slug="clat-signature-resize">
                     <span class="font-medium leading-snug">CLAT &amp; AILET Law</span>
                     <span class="text-[9px] font-mono px-1 py-0.5 rounded bg-muted/60 text-muted-foreground group-hover/item:text-primary group-hover/item:bg-primary/10 shrink-0">10–50K</span>
                   </button>
                 </li>
                 <li>
-                  <button type="button" class="preset-btn hs-item group/item" data-exam="cuet-ug" data-slug="cuet-signature-resize">
+                  <button type="button" class="preset-btn text-left text-slate-800 dark:text-slate-200 hover:text-primary hover:bg-slate-100 dark:hover:bg-slate-800 px-2 py-1.5 rounded-lg w-full transition flex items-center justify-between gap-1.5 group/item cursor-pointer text-[11px]" data-exam="cuet-ug" data-slug="cuet-signature-resize">
                     <span class="font-medium leading-snug">CUET UG Entrance</span>
                     <span class="text-[9px] font-mono px-1 py-0.5 rounded bg-muted/60 text-muted-foreground group-hover/item:text-primary group-hover/item:bg-primary/10 shrink-0">10–50K</span>
                   </button>
@@ -434,7 +430,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
               </ul>
             </div>
 
-            {/* Column 4: Police & State PSC */}
+            <!-- Column 4: Police & State PSC -->
             <div class="space-y-1">
               <div class="font-bold text-[10px] text-primary uppercase tracking-wider px-1 pb-1 border-b border-slate-100 dark:border-slate-800/80 flex items-center justify-between">
                 <span>Police &amp; State PSC</span>
@@ -442,55 +438,55 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
               </div>
               <ul class="space-y-0.5">
                 <li>
-                  <button type="button" class="preset-btn hs-item group/item" data-exam="up-police" data-slug="up-police-signature-resize">
+                  <button type="button" class="preset-btn text-left text-slate-800 dark:text-slate-200 hover:text-primary hover:bg-slate-100 dark:hover:bg-slate-800 px-2 py-1.5 rounded-lg w-full transition flex items-center justify-between gap-1.5 group/item cursor-pointer text-[11px]" data-exam="up-police" data-slug="up-police-signature-resize">
                     <span class="font-medium leading-snug">UP Police Constable &amp; SI</span>
                     <span class="text-[9px] font-mono px-1 py-0.5 rounded bg-muted/60 text-muted-foreground group-hover/item:text-primary group-hover/item:bg-primary/10 shrink-0">10–20K</span>
                   </button>
                 </li>
                 <li>
-                  <button type="button" class="preset-btn hs-item group/item" data-exam="maharashtra-police" data-slug="maharashtra-police-signature-resize">
+                  <button type="button" class="preset-btn text-left text-slate-800 dark:text-slate-200 hover:text-primary hover:bg-slate-100 dark:hover:bg-slate-800 px-2 py-1.5 rounded-lg w-full transition flex items-center justify-between gap-1.5 group/item cursor-pointer text-[11px]" data-exam="maharashtra-police" data-slug="maharashtra-police-signature-resize">
                     <span class="font-medium leading-snug">Maharashtra Police Bharti</span>
                     <span class="text-[9px] font-mono px-1 py-0.5 rounded bg-muted/60 text-muted-foreground group-hover/item:text-primary group-hover/item:bg-primary/10 shrink-0">5–20K</span>
                   </button>
                 </li>
                 <li>
-                  <button type="button" class="preset-btn hs-item group/item" data-exam="bpsc" data-slug="bpsc-signature-resize">
+                  <button type="button" class="preset-btn text-left text-slate-800 dark:text-slate-200 hover:text-primary hover:bg-slate-100 dark:hover:bg-slate-800 px-2 py-1.5 rounded-lg w-full transition flex items-center justify-between gap-1.5 group/item cursor-pointer text-[11px]" data-exam="bpsc" data-slug="bpsc-signature-resize">
                     <span class="font-medium leading-snug">BPSC (Bihar PSC)</span>
                     <span class="text-[9px] font-mono px-1 py-0.5 rounded bg-muted/60 text-muted-foreground group-hover/item:text-primary group-hover/item:bg-primary/10 shrink-0">10–20K</span>
                   </button>
                 </li>
                 <li>
-                  <button type="button" class="preset-btn hs-item group/item" data-exam="tnpsc" data-slug="tnpsc-signature-resize">
+                  <button type="button" class="preset-btn text-left text-slate-800 dark:text-slate-200 hover:text-primary hover:bg-slate-100 dark:hover:bg-slate-800 px-2 py-1.5 rounded-lg w-full transition flex items-center justify-between gap-1.5 group/item cursor-pointer text-[11px]" data-exam="tnpsc" data-slug="tnpsc-signature-resize">
                     <span class="font-medium leading-snug">TNPSC (Group 4, 2, VAO)</span>
                     <span class="text-[9px] font-mono px-1 py-0.5 rounded bg-muted/60 text-muted-foreground group-hover/item:text-primary group-hover/item:bg-primary/10 shrink-0">10–20K</span>
                   </button>
                 </li>
                 <li>
-                  <button type="button" class="preset-btn hs-item group/item" data-exam="mppsc-preset" data-slug="mppsc-signature-resize">
+                  <button type="button" class="preset-btn text-left text-slate-800 dark:text-slate-200 hover:text-primary hover:bg-slate-100 dark:hover:bg-slate-800 px-2 py-1.5 rounded-lg w-full transition flex items-center justify-between gap-1.5 group/item cursor-pointer text-[11px]" data-exam="mppsc-preset" data-slug="mppsc-signature-resize">
                     <span class="font-medium leading-snug">MPPSC &amp; MP Police</span>
                     <span class="text-[9px] font-mono px-1 py-0.5 rounded bg-muted/60 text-muted-foreground group-hover/item:text-primary group-hover/item:bg-primary/10 shrink-0">10–50K</span>
                   </button>
                 </li>
                 <li>
-                  <button type="button" class="preset-btn hs-item group/item" data-exam="uppsc-ro-aro-signature" data-slug="uppsc-ro-aro-photo-signature-resize">
+                  <button type="button" class="preset-btn text-left text-slate-800 dark:text-slate-200 hover:text-primary hover:bg-slate-100 dark:hover:bg-slate-800 px-2 py-1.5 rounded-lg w-full transition flex items-center justify-between gap-1.5 group/item cursor-pointer text-[11px]" data-exam="uppsc-ro-aro-signature" data-slug="uppsc-ro-aro-photo-signature-resize">
                     <span class="font-medium leading-snug">UPPSC RO/ARO 3-in-1</span>
                     <span class="text-[9px] font-mono px-1 py-0.5 rounded bg-amber-500/15 text-amber-600 dark:text-amber-400 font-bold shrink-0">10–20K</span>
                   </button>
                 </li>
                 <li>
-                  <button type="button" class="preset-btn hs-item group/item" data-exam="wbpsc-west-bengal" data-slug="wbpsc-photo-signature-resize">
+                  <button type="button" class="preset-btn text-left text-slate-800 dark:text-slate-200 hover:text-primary hover:bg-slate-100 dark:hover:bg-slate-800 px-2 py-1.5 rounded-lg w-full transition flex items-center justify-between gap-1.5 group/item cursor-pointer text-[11px]" data-exam="wbpsc-west-bengal" data-slug="wbpsc-photo-signature-resize">
                     <span class="font-medium leading-snug">WBPSC Photo &amp; Sign</span>
                     <span class="text-[9px] font-mono px-1 py-0.5 rounded bg-muted/60 text-muted-foreground group-hover/item:text-primary group-hover/item:bg-primary/10 shrink-0">140×60</span>
                   </button>
                 </li>
                 <li>
-                  <button type="button" class="preset-btn hs-item group/item" data-exam="appsc-photo" data-slug="appsc-photo-signature-resize">
+                  <button type="button" class="preset-btn text-left text-slate-800 dark:text-slate-200 hover:text-primary hover:bg-slate-100 dark:hover:bg-slate-800 px-2 py-1.5 rounded-lg w-full transition flex items-center justify-between gap-1.5 group/item cursor-pointer text-[11px]" data-exam="appsc-photo" data-slug="appsc-photo-signature-resize">
                     <span class="font-medium leading-snug">APPSC Group 2 Photo &amp; Signature (OTPR)</span>
                     <span class="text-[9px] font-mono px-1 py-0.5 rounded bg-muted/60 text-muted-foreground group-hover/item:text-primary group-hover/item:bg-primary/10 shrink-0">≤50/30K</span>
                   </button>
                 </li>
                 <li>
-                  <button type="button" class="preset-btn hs-item group/item" data-exam="rpsc-ras" data-slug="rpsc-signature-resize">
+                  <button type="button" class="preset-btn text-left text-slate-800 dark:text-slate-200 hover:text-primary hover:bg-slate-100 dark:hover:bg-slate-800 px-2 py-1.5 rounded-lg w-full transition flex items-center justify-between gap-1.5 group/item cursor-pointer text-[11px]" data-exam="rpsc-ras" data-slug="rpsc-signature-resize">
                     <span class="font-medium leading-snug">RPSC &amp; Rajasthan Police</span>
                     <span class="text-[9px] font-mono px-1 py-0.5 rounded bg-muted/60 text-muted-foreground group-hover/item:text-primary group-hover/item:bg-primary/10 shrink-0">20–50K</span>
                   </button>
@@ -500,7 +496,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
 
           </div>
 
-          {/* Mega Menu Footer */}
+          <!-- Mega Menu Footer -->
           <div class="mt-2.5 pt-2 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between text-[11px] text-muted-foreground px-1">
             <a href="/government-jobs/" class:list={["text-primary font-bold hover:underline flex items-center gap-1", isJobs ? "text-primary" : ""]}>
               <span>🏛️ Govt Jobs Calendar 2026</span>
@@ -514,7 +510,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
         </div>
       </div>
 
-      {/* 5. International Tab Dropdown */}
+      <!-- 5. International Tab Dropdown -->
       <div class="relative group py-2" id="international-nav-group" data-nav-group="intl">
         <button
           type="button"
@@ -534,7 +530,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
           </svg>
         </button>
 
-        {/* Dropdown: International Country Hubs & Tools (Compressed & Fast) */}
+        <!-- Dropdown: International Country Hubs & Tools (Compressed & Fast) -->
         <div
           id="international-dropdown-panel"
           class="nav-dropdown-panel invisible group-hover:visible opacity-0 group-hover:opacity-100 transition-all duration-150 absolute left-0 top-full pt-1.5 z-50 pointer-events-none group-hover:pointer-events-auto before:content-[''] before:absolute before:-top-3 before:inset-x-0 before:h-3"
@@ -547,7 +543,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
               <span class="font-mono text-[9px] text-muted-foreground font-semibold">19 Countries • 55 Tools</span>
             </div>
 
-            {/* 1-Click Country Flag Jump Strip */}
+            <!-- 1-Click Country Flag Jump Strip -->
             <div class="grid grid-cols-8 gap-1 p-1 rounded-lg bg-slate-50 dark:bg-slate-800/60 border border-slate-200/60 dark:border-slate-700/60 text-center">
               <a href="/us/" title="United States" class="py-0.5 rounded hover:bg-white dark:hover:bg-slate-700 hover:scale-110 transition text-sm">🇺🇸</a>
               <a href="/uk/" title="United Kingdom" class="py-0.5 rounded hover:bg-white dark:hover:bg-slate-700 hover:scale-110 transition text-sm">🇬🇧</a>
@@ -570,9 +566,9 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
               <a href="/ke/" title="Kenya" class="py-0.5 rounded hover:bg-white dark:hover:bg-slate-700 hover:scale-110 transition text-sm">🇰🇪</a>
             </div>
 
-            {/* Compact Accordion List (Single Active via name="intl-country") */}
+            <!-- Compact Accordion List (Single Active via name="intl-country") -->
             <div class="space-y-1">
-              {/* 1. 🇺🇸 United States */}
+              <!-- 1. 🇺🇸 United States -->
               <details name="intl-country" class="group/us rounded-lg border border-indigo-500/25 bg-indigo-500/5 dark:bg-indigo-950/20 transition">
                 <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-indigo-500/10 rounded-lg">
                   <span class="flex items-center gap-1.5"><span>🇺🇸</span><span>United States</span></span>
@@ -659,7 +655,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
                 </div>
               </details>
 
-              {/* 2. 🇬🇧 United Kingdom */}
+              <!-- 2. 🇬🇧 United Kingdom -->
               <details name="intl-country" class="group/uk rounded-lg border border-blue-500/25 bg-blue-500/5 dark:bg-blue-950/20 transition">
                 <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-blue-500/10 rounded-lg">
                   <span class="flex items-center gap-1.5"><span>🇬🇧</span><span>United Kingdom</span></span>
@@ -690,7 +686,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
                 </div>
               </details>
 
-              {/* 3. 🇨🇦 Canada */}
+              <!-- 3. 🇨🇦 Canada -->
               <details name="intl-country" class="group/ca rounded-lg border border-red-500/25 bg-red-500/5 dark:bg-red-950/20 transition">
                 <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-red-500/10 rounded-lg">
                   <span class="flex items-center gap-1.5"><span>🇨🇦</span><span>Canada</span></span>
@@ -721,7 +717,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
                 </div>
               </details>
 
-              {/* 4. 🇦🇺 Australia */}
+              <!-- 4. 🇦🇺 Australia -->
               <details name="intl-country" class="group/au rounded-lg border border-amber-500/25 bg-amber-500/5 dark:bg-amber-950/20 transition">
                 <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-amber-500/10 rounded-lg">
                   <span class="flex items-center gap-1.5"><span>🇦🇺</span><span>Australia</span></span>
@@ -748,7 +744,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
                 </div>
               </details>
 
-              {/* 5. 🇮🇩 Indonesia */}
+              <!-- 5. 🇮🇩 Indonesia -->
               <details name="intl-country" class="group/id rounded-lg border border-red-500/25 bg-red-500/5 dark:bg-red-950/20 transition">
                 <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-red-500/10 rounded-lg">
                   <span class="flex items-center gap-1.5"><span>🇮🇩</span><span>Indonesia</span></span>
@@ -779,7 +775,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
                 </div>
               </details>
 
-              {/* 6. 🇵🇰 Pakistan */}
+              <!-- 6. 🇵🇰 Pakistan -->
               <details name="intl-country" class="group/pk rounded-lg border border-emerald-500/25 bg-emerald-500/5 dark:bg-emerald-950/20 transition">
                 <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-emerald-500/10 rounded-lg">
                   <span class="flex items-center gap-1.5"><span>🇵🇰</span><span>Pakistan</span></span>
@@ -814,7 +810,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
                 </div>
               </details>
 
-              {/* 7. 🇧🇩 Bangladesh */}
+              <!-- 7. 🇧🇩 Bangladesh -->
               <details name="intl-country" class="group/bd rounded-lg border border-emerald-500/25 bg-emerald-500/5 dark:bg-emerald-950/20 transition">
                 <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-emerald-500/10 rounded-lg">
                   <span class="flex items-center gap-1.5"><span>🇧🇩</span><span>Bangladesh</span></span>
@@ -857,7 +853,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
                 </div>
               </details>
 
-              {/* 8. 🇳🇵 Nepal */}
+              <!-- 8. 🇳🇵 Nepal -->
               <details name="intl-country" class="group/np rounded-lg border border-red-500/25 bg-red-500/5 dark:bg-red-950/20 transition">
                 <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-red-500/10 rounded-lg">
                   <span class="flex items-center gap-1.5"><span>🇳🇵</span><span>Nepal</span></span>
@@ -900,7 +896,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
                 </div>
               </details>
 
-              {/* 9. 🇵🇭 Philippines */}
+              <!-- 9. 🇵🇭 Philippines -->
               <details name="intl-country" class="group/ph rounded-lg border border-blue-500/25 bg-blue-500/5 dark:bg-blue-950/20 transition">
                 <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-blue-500/10 rounded-lg">
                   <span class="flex items-center gap-1.5"><span>🇵🇭</span><span>Philippines</span></span>
@@ -923,7 +919,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
                 </div>
               </details>
 
-              {/* 10. 🇸🇦 Saudi Arabia */}
+              <!-- 10. 🇸🇦 Saudi Arabia -->
               <details name="intl-country" class="group/sa rounded-lg border border-emerald-500/25 bg-emerald-500/5 dark:bg-emerald-950/20 transition">
                 <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-emerald-500/10 rounded-lg">
                   <span class="flex items-center gap-1.5"><span>🇸🇦</span><span>Saudi Arabia</span></span>
@@ -946,7 +942,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
                 </div>
               </details>
 
-              {/* 11. 🇰🇷 South Korea */}
+              <!-- 11. 🇰🇷 South Korea -->
               <details name="intl-country" class="group/kr rounded-lg border border-blue-500/25 bg-blue-500/5 dark:bg-blue-950/20 transition">
                 <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-blue-500/10 rounded-lg">
                   <span class="flex items-center gap-1.5"><span>🇰🇷</span><span>South Korea</span></span>
@@ -969,7 +965,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
                 </div>
               </details>
 
-              {/* 12. 🇸🇬 Singapore */}
+              <!-- 12. 🇸🇬 Singapore -->
               <details name="intl-country" class="group/sg rounded-lg border border-rose-500/25 bg-rose-500/5 dark:bg-rose-950/20 transition">
                 <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-rose-500/10 rounded-lg">
                   <span class="flex items-center gap-1.5"><span>🇸🇬</span><span>Singapore</span></span>
@@ -989,7 +985,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
                 </div>
               </details>
 
-              {/* 13. 🇻🇳 Vietnam */}
+              <!-- 13. 🇻🇳 Vietnam -->
               <details name="intl-country" class="group/vn rounded-lg border border-amber-500/25 bg-amber-500/5 dark:bg-amber-950/20 transition">
                 <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-amber-500/10 rounded-lg">
                   <span class="flex items-center gap-1.5"><span>🇻🇳</span><span>Vietnam</span></span>
@@ -1009,7 +1005,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
                 </div>
               </details>
 
-              {/* 14. 🇬🇭 Ghana */}
+              <!-- 14. 🇬🇭 Ghana -->
               <details name="intl-country" class="group/gh rounded-lg border border-emerald-500/25 bg-emerald-500/5 dark:bg-emerald-950/20 transition">
                 <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-emerald-500/10 rounded-lg">
                   <span class="flex items-center gap-1.5"><span>🇬🇭</span><span>Ghana</span></span>
@@ -1029,7 +1025,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
                 </div>
               </details>
 
-              {/* 15. 🇳🇿 New Zealand */}
+              <!-- 15. 🇳🇿 New Zealand -->
               <details name="intl-country" class="group/nz rounded-lg border border-indigo-500/25 bg-indigo-500/5 dark:bg-indigo-950/20 transition">
                 <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-indigo-500/10 rounded-lg">
                   <span class="flex items-center gap-1.5"><span>🇳🇿</span><span>New Zealand</span></span>
@@ -1049,7 +1045,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
                 </div>
               </details>
 
-              {/* 16. 🇶🇦 Qatar */}
+              <!-- 16. 🇶🇦 Qatar -->
               <details name="intl-country" class="group/qa rounded-lg border border-purple-500/25 bg-purple-500/5 dark:bg-purple-950/20 transition">
                 <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-purple-500/10 rounded-lg">
                   <span class="flex items-center gap-1.5"><span>🇶🇦</span><span>Qatar</span></span>
@@ -1069,7 +1065,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
                 </div>
               </details>
 
-              {/* 17. 🇧🇷 Brazil */}
+              <!-- 17. 🇧🇷 Brazil -->
               <details name="intl-country" class="group/br rounded-lg border border-emerald-500/25 bg-emerald-500/5 dark:bg-emerald-950/20 transition">
                 <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-emerald-500/10 rounded-lg">
                   <span class="flex items-center gap-1.5"><span>🇧🇷</span><span>Brazil</span></span>
@@ -1089,7 +1085,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
                 </div>
               </details>
 
-              {/* 18. 🇹🇭 Thailand */}
+              <!-- 18. 🇹🇭 Thailand -->
               <details name="intl-country" class="group/th rounded-lg border border-sky-500/25 bg-sky-500/5 dark:bg-sky-950/20 transition">
                 <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-sky-500/10 rounded-lg">
                   <span class="flex items-center gap-1.5"><span>🇹🇭</span><span>Thailand</span></span>
@@ -1109,7 +1105,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
                 </div>
               </details>
 
-              {/* 19. 🇰🇪 Kenya */}
+              <!-- 19. 🇰🇪 Kenya -->
               <details name="intl-country" class="group/ke rounded-lg border border-amber-500/25 bg-amber-500/5 dark:bg-amber-950/20 transition">
                 <summary class="flex items-center justify-between font-semibold text-xs text-foreground cursor-pointer select-none py-1 px-2 hover:bg-amber-500/10 rounded-lg">
                   <span class="flex items-center gap-1.5"><span>🇰🇪</span><span>Kenya</span></span>
@@ -1133,7 +1129,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
           </div>
         </div>
       </div>
-      {/* 6. Blog */}
+      <!-- 6. Blog -->
       <a
         href="/blog/"
         class:list={[
@@ -1149,9 +1145,9 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
       </a>
     </nav>}
 
-    {/* Right Controls: Language Selector, Dark Mode Toggle, Search Bar & Mobile Hamburger */}
+    <!-- Right Controls: Language Selector, Dark Mode Toggle, Search Bar & Mobile Hamburger -->
     <div class="flex items-center gap-1 sm:gap-2 shrink-0">
-      {/* 🌐 Language Selector Dropdown (English | हिंदी | मराठी) - desktop/tablet */}
+      <!-- 🌐 Language Selector Dropdown (English | हिंदी | मराठी) - desktop/tablet -->
       {!isUS && (
         <div id="language-selector-container" class="relative hidden sm:block">
         <button
@@ -1169,7 +1165,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
           </svg>
         </button>
 
-        {/* Dropdown Menu */}
+        <!-- Dropdown Menu -->
         <div
           id="language-dropdown-menu"
           class="hidden absolute right-0 top-full mt-2 w-44 bg-white dark:bg-slate-900 rounded-2xl shadow-[0_15px_40px_rgba(0,0,0,0.2)] dark:shadow-[0_20px_50px_rgba(0,0,0,0.8)] border border-slate-200 dark:border-slate-700 p-1.5 z-50 flex flex-col space-y-1"
@@ -1211,25 +1207,25 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
         </div>
       </div>
       )}
-      {/* Theme Toggle Button */}
+      <!-- Theme Toggle Button -->
       <button
         id="theme-toggle"
         type="button"
         class="p-2 w-9 h-9 sm:w-10 sm:h-10 min-w-[36px] min-h-[36px] flex items-center justify-center rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-foreground hover:bg-slate-100 dark:hover:bg-slate-700 transition cursor-pointer shrink-0 shadow-2xs"
         aria-label="Toggle theme"
       >
-        {/* Sun Icon */}
+        <!-- Sun Icon -->
         <svg id="theme-icon-sun" class="w-4 h-4 hidden text-amber-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
           <circle cx="12" cy="12" r="4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
           <path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32l1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41m14.14-14.14l-1.41 1.41" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
-        {/* Moon Icon */}
+        <!-- Moon Icon -->
         <svg id="theme-icon-moon" class="w-4 h-4 hidden text-indigo-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
           <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
       </button>
 
-      {/* 🔍 Search Bar Container & Trigger Button */}
+      <!-- 🔍 Search Bar Container & Trigger Button -->
       <div id="header-search-container" class="relative">
         <button
           type="button"
@@ -1251,7 +1247,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
         </button>
       </div>
 
-      {/* Mobile Menu Hamburger Button */}
+      <!-- Mobile Menu Hamburger Button -->
       <button
         id="mobile-menu-toggle"
         type="button"
@@ -1269,32 +1265,402 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
     </div>
   </div>
 
-  {/* Live Scrolling Exam News Headline Ticker */}
+  <!-- Live Scrolling Exam News Headline Ticker -->
   {!focused && !isHome && !isUS && <ExamNewsTicker />}
 
-  {/* Mobile Navigation Ultra-Compact Squeezed Dropdown Menu (Floating cleanly beneath sticky header) */}
+  <!-- Mobile Navigation Ultra-Compact Squeezed Dropdown Menu (Floating cleanly beneath sticky header) -->
   <div
     id="mobile-menu-drawer"
     class="hidden lg:hidden absolute left-0 right-0 top-full z-50 border-b border-slate-200/90 dark:border-slate-800 bg-white/98 dark:bg-slate-900/98 backdrop-blur-xl px-2.5 py-2.5 shadow-xl rounded-b-2xl transition-all max-h-[calc(100dvh-4.25rem)] overflow-y-auto overscroll-contain"
-  
-    data-fragment={lazyPanels ? '/fragments/home-mobile-menu/' : undefined}
   >
-    {lazyPanels ? <p class="p-3 text-xs text-muted-foreground">Loading menu…</p> : <HeaderMobileMenu isHome={isHome} isUS={isUS} />}
+    <!-- Top Row: Home + Lang Pills + Blog + Jobs + Search (All Accessible Hit Areas) -->
+    <div class="flex items-center gap-1.5 pb-2 border-b border-slate-100 dark:border-slate-800/80 flex-wrap sm:flex-nowrap">
+      <a
+        href="/"
+        class:list={[
+          "inline-flex items-center gap-1 px-2.5 py-1.5 min-h-[32px] rounded-lg text-xs font-bold transition shrink-0",
+          isHome
+            ? "bg-primary/10 text-primary border border-primary/25"
+            : "text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 border border-transparent"
+        ]}
+      >
+        <span class="text-xs">🏠</span>
+        <span>Home</span>
+      </a>
+
+      <!-- Language Switcher Touch-Optimized Pills -->
+      <div class="flex items-center gap-0.5 bg-slate-100 dark:bg-slate-800/80 p-0.5 rounded-lg border border-slate-200/80 dark:border-slate-700/80 shrink-0">
+        <a href="/" data-lang="en" class="mobile-lang-pill px-2.5 py-1 min-h-[30px] min-w-[32px] flex items-center justify-center rounded-md font-bold text-xs transition bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-2xs leading-none">EN</a>
+        <a href="/hi/" data-lang="hi" class="mobile-lang-pill px-2.5 py-1 min-h-[30px] min-w-[32px] flex items-center justify-center rounded-md font-medium text-xs text-muted-foreground hover:text-foreground transition leading-none">हि</a>
+        <a href="/mr/" data-lang="mr" class="mobile-lang-pill px-2.5 py-1 min-h-[30px] min-w-[32px] flex items-center justify-center rounded-md font-medium text-xs text-muted-foreground hover:text-foreground transition leading-none">मर</a>
+      </div>
+
+      <!-- Mock Tests Quick Link -->
+      <a
+        href="/mock-test/"
+        class="inline-flex items-center gap-1 px-2.5 py-1.5 min-h-[32px] rounded-lg text-xs font-semibold bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 hover:bg-emerald-500/20 transition shrink-0"
+      >
+        <span>📝</span>
+        <span>Mock Tests</span>
+      </a>
+
+      <!-- Govt Jobs Quick Link -->
+      <a
+        href="/government-jobs/"
+        class="inline-flex items-center gap-1 px-2 py-1.5 min-h-[32px] rounded-lg text-xs font-semibold bg-rose-500/10 text-rose-600 dark:text-rose-400 hover:bg-rose-500/20 transition shrink-0"
+      >
+        <span>🏛️</span>
+        <span>Jobs</span>
+        <span class="text-[8px] px-1 py-0.2 rounded bg-rose-600 text-white font-bold uppercase leading-none">Live</span>
+      </a>
+
+      <!-- Blog Quick Link -->
+      <a
+        href="/blog/"
+        class="inline-flex items-center gap-1 px-2.5 py-1.5 min-h-[32px] rounded-lg text-xs font-semibold bg-amber-500/10 text-amber-700 dark:text-amber-400 hover:bg-amber-500/20 transition shrink-0"
+      >
+        <span>📢</span>
+        <span>Blog</span>
+      </a>
+
+      <!-- Search Button pushed to far right -->
+      <button
+        type="button"
+        id="mobile-search-exam-btn"
+        class="ml-auto inline-flex items-center gap-1 px-2.5 py-1.5 min-h-[32px] rounded-lg bg-primary/10 hover:bg-primary/20 text-primary text-xs font-bold transition cursor-pointer shrink-0"
+        aria-label="Search all tools and exams"
+      >
+        <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+        </svg>
+        <span>Search</span>
+      </button>
+    </div>
+
+    <!-- Quick Tools: Balanced 2-Column Grid (10 Distinct Studio Tools) -->
+    <div class="pt-2 pb-1">
+      <div class="flex items-center justify-between text-[10px] font-bold uppercase tracking-wider text-primary px-1 mb-1.5">
+        <span>🛠️ All Online Tools</span>
+        <span class="font-mono text-[9px] text-muted-foreground">10 Tools</span>
+      </div>
+      <div class="grid grid-cols-2 gap-1.5">
+        <a href="/resize-signature-to-10kb-20kb/" class="flex items-center gap-2 p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 hover:bg-primary/10 dark:hover:bg-primary/15 border border-slate-200/70 dark:border-slate-700/70 transition group min-h-[46px]">
+          <span class="text-base shrink-0">✍️</span>
+          <div class="min-w-0">
+            <div class="text-[11px] font-bold text-slate-800 dark:text-slate-200 group-hover:text-primary leading-tight truncate">Sign Resizer</div>
+            <div class="text-[9px] font-mono text-muted-foreground leading-none">10–20 KB</div>
+          </div>
+        </a>
+
+        <a href="/photo-resizer/" class="flex items-center gap-2 p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 hover:bg-primary/10 dark:hover:bg-primary/15 border border-slate-200/70 dark:border-slate-700/70 transition group min-h-[46px]">
+          <span class="text-base shrink-0">📷</span>
+          <div class="min-w-0">
+            <div class="text-[11px] font-bold text-slate-800 dark:text-slate-200 group-hover:text-primary leading-tight truncate">Photo Resizer</div>
+            <div class="text-[9px] font-mono text-muted-foreground leading-none">20–50 KB</div>
+          </div>
+        </a>
+
+        <a href="/document-resizer/" class="flex items-center gap-2 p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 hover:bg-primary/10 dark:hover:bg-primary/15 border border-slate-200/70 dark:border-slate-700/70 transition group min-h-[46px]">
+          <span class="text-base shrink-0">📄</span>
+          <div class="min-w-0">
+            <div class="text-[11px] font-bold text-slate-800 dark:text-slate-200 group-hover:text-primary leading-tight truncate">Doc Resizer</div>
+            <div class="text-[9px] font-mono text-muted-foreground leading-none">100–300 KB</div>
+          </div>
+        </a>
+
+        <a href="/compress-image-to-kb/" class="flex items-center gap-2 p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 hover:bg-primary/10 dark:hover:bg-primary/15 border border-slate-200/70 dark:border-slate-700/70 transition group min-h-[46px]">
+          <span class="text-base shrink-0">⚡</span>
+          <div class="min-w-0">
+            <div class="text-[11px] font-bold text-slate-800 dark:text-slate-200 group-hover:text-primary leading-tight truncate">Compress Image</div>
+            <div class="text-[9px] font-mono text-muted-foreground leading-none">Custom Target</div>
+          </div>
+        </a>
+
+        <a href="/signature-generator/" class="flex items-center gap-2 p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 hover:bg-primary/10 dark:hover:bg-primary/15 border border-slate-200/70 dark:border-slate-700/70 transition group min-h-[46px]">
+          <span class="text-base shrink-0">✨</span>
+          <div class="min-w-0">
+            <div class="text-[11px] font-bold text-slate-800 dark:text-slate-200 group-hover:text-primary leading-tight truncate">Sign Generator</div>
+            <div class="text-[9px] font-mono text-muted-foreground leading-none">Cursive Fonts</div>
+          </div>
+        </a>
+
+        <a href="/electronic-signature/" class="flex items-center gap-2 p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 hover:bg-primary/10 dark:hover:bg-primary/15 border border-slate-200/70 dark:border-slate-700/70 transition group min-h-[46px]">
+          <span class="text-base shrink-0">🖋️</span>
+          <div class="min-w-0">
+            <div class="text-[11px] font-bold text-slate-800 dark:text-slate-200 group-hover:text-primary leading-tight truncate">eSign Pad</div>
+            <div class="text-[9px] font-mono text-muted-foreground leading-none">Draw Digital</div>
+          </div>
+        </a>
+
+        <a href="/background-remover/" class="flex items-center gap-2 p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 hover:bg-primary/10 dark:hover:bg-primary/15 border border-slate-200/70 dark:border-slate-700/70 transition group min-h-[46px]">
+          <span class="text-base shrink-0">🪄</span>
+          <div class="min-w-0">
+            <div class="text-[11px] font-bold text-slate-800 dark:text-slate-200 group-hover:text-primary leading-tight truncate">Sign BG</div>
+            <div class="text-[9px] font-mono text-muted-foreground leading-none">Paper Clean</div>
+          </div>
+        </a>
+
+        <a href="/photo-background-remover/" class="flex items-center gap-2 p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 hover:bg-primary/10 dark:hover:bg-primary/15 border border-slate-200/70 dark:border-slate-700/70 transition group min-h-[46px]">
+          <span class="text-base shrink-0">👤</span>
+          <div class="min-w-0">
+            <div class="text-[11px] font-bold text-slate-800 dark:text-slate-200 group-hover:text-primary leading-tight truncate">Photo BG</div>
+            <div class="text-[9px] font-mono text-muted-foreground leading-none">Portrait Cutout</div>
+          </div>
+        </a>
+
+        <a href="/make-signature-background-white/" class="flex items-center gap-2 p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 hover:bg-primary/10 dark:hover:bg-primary/15 border border-slate-200/70 dark:border-slate-700/70 transition group min-h-[46px]">
+          <span class="text-base shrink-0">🧹</span>
+          <div class="min-w-0">
+            <div class="text-[11px] font-bold text-slate-800 dark:text-slate-200 group-hover:text-primary leading-tight truncate">100% White</div>
+            <div class="text-[9px] font-mono text-muted-foreground leading-none">Remove Shadows</div>
+          </div>
+        </a>
+
+        {isUS ? (
+          <a href="/us/passport-photo-print-sheet/" class="flex items-center gap-2 p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 hover:bg-primary/10 dark:hover:bg-primary/15 border border-slate-200/70 dark:border-slate-700/70 transition group min-h-[46px]">
+            <span class="text-base shrink-0">🖨️</span>
+            <div class="min-w-0">
+              <div class="text-[11px] font-bold text-slate-800 dark:text-slate-200 group-hover:text-primary leading-tight truncate">4×6 Print Sheet</div>
+              <div class="text-[9px] font-mono text-muted-foreground leading-none">$0.35 Kiosk</div>
+            </div>
+          </a>
+        ) : (
+          <a href="/ssc-cgl-signature-resize/" class="flex items-center gap-2 p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 hover:bg-primary/10 dark:hover:bg-primary/15 border border-slate-200/70 dark:border-slate-700/70 transition group min-h-[46px]">
+            <span class="text-base shrink-0">🎨</span>
+            <div class="min-w-0">
+              <div class="text-[11px] font-bold text-slate-800 dark:text-slate-200 group-hover:text-primary leading-tight truncate">SSC CGL Preset</div>
+              <div class="text-[9px] font-mono text-muted-foreground leading-none">140×60 px</div>
+            </div>
+          </a>
+        )}
+      </div>
+    </div>
+    
+    <!-- International Portals Strip -->
+    <div class="pt-1.5 border-t border-slate-100 dark:border-slate-800/80">
+      <div class="text-[9px] font-bold uppercase tracking-wider text-primary px-1 mb-1 flex items-center justify-between">
+        <span>🌐 International Country Tools</span>
+        <a href="/us/" class="hover:underline font-mono text-[8px] text-muted-foreground">US Hub →</a>
+      </div>
+      <div class="space-y-1">
+        <!-- 🇺🇸 US Mobile Accordion Dropdown -->
+        <details class="group/usm rounded-lg border border-indigo-500/30 bg-indigo-500/5 dark:bg-indigo-950/20 p-1.5 transition text-[10px]">
+          <summary class="flex items-center justify-between font-bold text-foreground cursor-pointer select-none">
+            <div class="flex items-center gap-1.5">
+              <span>🇺🇸</span>
+              <span>United States (16 Tools)</span>
+            </div>
+            <svg class="w-3 h-3 text-indigo-500 transition-transform group-open/usm:rotate-180" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+          </summary>
+          <div class="pt-1.5 space-y-1 pl-1 font-medium border-t border-indigo-500/15 mt-1">
+            <a href="/us/passport-photo-print-sheet/" class="block py-0.5 hover:text-primary font-semibold text-emerald-600 dark:text-emerald-400">🖨️ 4×6 Passport Sheet ($0.35 Hack)</a>
+            <a href="/us/opt-stem-opt-photo-resizer/" class="block py-0.5 hover:text-primary">🎓 USCIS OPT / STEM EAD Photo</a>
+            <a href="/us/ds-160-photo-resizer/" class="block py-0.5 hover:text-primary">📄 Form DS-160 Visa (600×600 px)</a>
+            <a href="/us/passport-photo-resizer/" class="block py-0.5 hover:text-primary">🛂 US Passport 2×2 Inch</a>
+            <a href="/us/green-card-photo-resizer/" class="block py-0.5 hover:text-primary">🗽 USCIS Green Card &amp; DV Lottery</a>
+            <a href="/us/usajobs-document-resizer/" class="block py-0.5 hover:text-primary">🏛️ USAJOBS 5MB Document</a>
+            <a href="/us/sat-photo-resizer/" class="block py-0.5 hover:text-primary">✏️ College Board SAT &amp; AP</a>
+            <a href="/us/act-photo-resizer/" class="block py-0.5 hover:text-primary">🎯 ACT Test Photo Resizer</a>
+            <a href="/us/lsat-photo-resizer/" class="block py-0.5 hover:text-primary">⚖️ LSAT Candidate Photo</a>
+            <a href="/us/usmle-photo-resizer/" class="block py-0.5 hover:text-primary">🩺 USMLE &amp; ECFMG Form 186</a>
+            <a href="/us/common-app-photo-resizer/" class="block py-0.5 hover:text-primary">🎓 Common App Photo Upload</a>
+            <a href="/us/real-id-document-resizer/" class="block py-0.5 hover:text-primary">🪪 REAL ID DMV Document (&lt;5 MB)</a>
+            <a href="/us/electronic-signature/" class="block py-0.5 hover:text-primary">✍️ US Electronic Signature (Transparent PNG)</a>
+            <a href="/us/nclex-photo-resizer/" class="block py-0.5 hover:text-primary">🩺 NCLEX Nursing Candidate Photo</a>
+            <a href="/us/bar-exam-photo-resizer/" class="block py-0.5 hover:text-primary">⚖️ State Bar Exam Candidate Photo</a>
+            <a href="/us/cpa-exam-photo-resizer/" class="block py-0.5 hover:text-primary">📊 NASBA CPA Exam Photo (&lt;200 KB)</a>
+            <a href="/us/exams/" class="block py-0.5 hover:text-primary">🎓 All US Exams Hub</a>
+            <a href="/us/" class="block py-0.5 text-indigo-600 dark:text-indigo-400 font-bold">🇺🇸 US Main Hub Page →</a>
+          </div>
+        </details>
+
+        <!-- 🇬🇧 UK Mobile Accordion Dropdown -->
+        <details class="group/ukm rounded-lg border border-blue-500/30 bg-blue-500/5 dark:bg-blue-950/20 p-1.5 transition text-[10px]">
+          <summary class="flex items-center justify-between font-bold text-foreground cursor-pointer select-none">
+            <div class="flex items-center gap-1.5">
+              <span>🇬🇧</span>
+              <span>United Kingdom (3 Tools)</span>
+            </div>
+            <svg class="w-3 h-3 text-blue-500 transition-transform group-open/ukm:rotate-180" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+          </summary>
+          <div class="pt-1.5 space-y-1 pl-1 font-medium border-t border-blue-500/15 mt-1">
+            <a href="/uk/ukvi-visa-photo-resizer/" class="block py-0.5 hover:text-primary">🇬🇧 UKVI Digital Visa (600×750 px)</a>
+            <a href="/uk/hm-passport-photo-resizer/" class="block py-0.5 hover:text-primary">🛂 HM Passport Digital Renewal</a>
+            <a href="/uk/ucas-photo-resizer/" class="block py-0.5 hover:text-primary">🎓 UCAS Photo &amp; Document Scan</a>
+            <a href="/uk/" class="block py-0.5 text-blue-600 dark:text-blue-400 font-bold">🇬🇧 UK Main Hub Page →</a>
+          </div>
+        </details>
+
+        <!-- 🇨🇦 CA Mobile Accordion Dropdown -->
+        <details class="group/cam rounded-lg border border-red-500/30 bg-red-500/5 dark:bg-red-950/20 p-1.5 transition text-[10px]">
+          <summary class="flex items-center justify-between font-bold text-foreground cursor-pointer select-none">
+            <div class="flex items-center gap-1.5">
+              <span>🇨🇦</span>
+              <span>Canada (3 Tools)</span>
+            </div>
+            <svg class="w-3 h-3 text-red-500 transition-transform group-open/cam:rotate-180" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+          </summary>
+          <div class="pt-1.5 space-y-1 pl-1 font-medium border-t border-red-500/15 mt-1">
+            <a href="/ca/ircc-pr-photo-resizer/" class="block py-0.5 hover:text-primary">🍁 IRCC Express Entry &amp; PR (715×1000 px)</a>
+            <a href="/ca/study-work-permit-photo-resizer/" class="block py-0.5 hover:text-primary">🎓 Study &amp; Work Permit Photo (60–240 KB)</a>
+            <a href="/ca/canadian-passport-photo-resizer/" class="block py-0.5 hover:text-primary">🛂 Canadian Passport (50×70 mm)</a>
+            <a href="/ca/" class="block py-0.5 text-red-600 dark:text-red-400 font-bold">🇨🇦 CA Main Hub Page →</a>
+          </div>
+        </details>
+
+        <!-- 🇦🇺 AU Mobile Accordion Dropdown -->
+        <details class="group/aum rounded-lg border border-amber-500/30 bg-amber-500/5 dark:bg-amber-950/20 p-1.5 transition text-[10px]">
+          <summary class="flex items-center justify-between font-bold text-foreground cursor-pointer select-none">
+            <div class="flex items-center gap-1.5">
+              <span>🇦🇺</span>
+              <span>Australia (2 Tools)</span>
+            </div>
+            <svg class="w-3 h-3 text-amber-500 transition-transform group-open/aum:rotate-180" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+          </summary>
+          <div class="pt-1.5 space-y-1 pl-1 font-medium border-t border-amber-500/15 mt-1">
+            <a href="/au/immiaccount-visa-photo-resizer/" class="block py-0.5 hover:text-primary">🦘 ImmiAccount Visa Photo (600×750 px)</a>
+            <a href="/au/australian-passport-photo-resizer/" class="block py-0.5 hover:text-primary">🛂 Australian Passport (35×45 mm)</a>
+            <a href="/au/" class="block py-0.5 text-amber-600 dark:text-amber-400 font-bold">🇦🇺 AU Main Hub Page →</a>
+          </div>
+        </details>
+
+        <!-- 🇮🇩 ID Mobile Accordion Dropdown -->
+        <details class="group/idm rounded-lg border border-red-500/30 bg-red-500/5 dark:bg-red-950/20 p-1.5 transition text-[10px]">
+          <summary class="flex items-center justify-between font-bold text-foreground cursor-pointer select-none">
+            <div class="flex items-center gap-1.5">
+              <span>🇮🇩</span>
+              <span>Indonesia (3 Tools)</span>
+            </div>
+            <svg class="w-3 h-3 text-red-500 transition-transform group-open/idm:rotate-180" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+          </summary>
+          <div class="pt-1.5 space-y-1 pl-1 font-medium border-t border-red-500/15 mt-1">
+            <a href="/id/cpns-sscasn-photo-resizer/" class="block py-0.5 hover:text-primary">🇮🇩 CPNS / SSCASN Pasfoto (3:4, 120–200 KB)</a>
+            <a href="/id/utbk-snbt-photo-resizer/" class="block py-0.5 hover:text-primary">🎓 UTBK-SNBT Pasfoto (4×6 cm, 40–100 KB)</a>
+            <a href="/id/indonesia-passport-visa-photo-resizer/" class="block py-0.5 hover:text-primary">🛂 Indonesia Passport &amp; eVisa Photo</a>
+            <a href="/id/" class="block py-0.5 text-red-600 dark:text-red-400 font-bold">🇮🇩 ID Main Hub Page →</a>
+          </div>
+        </details>
+
+        <!-- 🇧🇩 BD Mobile Accordion Dropdown -->
+        <details class="group/bdm rounded-lg border border-emerald-500/30 bg-emerald-500/5 dark:bg-emerald-950/20 p-1.5 transition text-[10px]">
+          <summary class="flex items-center justify-between font-bold text-foreground cursor-pointer select-none">
+            <div class="flex items-center gap-1.5">
+              <span>🇧🇩</span>
+              <span>Bangladesh (12 Tools · 24 Presets)</span>
+            </div>
+            <svg class="w-3 h-3 text-emerald-500 transition-transform group-open/bdm:rotate-180" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+          </summary>
+          <div class="pt-1.5 space-y-1 pl-1 font-medium border-t border-emerald-500/15 mt-1">
+            <a href="/teletalk-photo-signature-resize/" class="block py-0.5 hover:text-primary">🌐 Teletalk All Jobs (Master 300×300 / 300×80)</a>
+            <a href="/bd/bcs-photo-signature-resizer/" class="block py-0.5 hover:text-primary">🏛️ BCS &amp; BPSC (300×300 / 300×80)</a>
+            <a href="/bd/bangladesh-bank-photo-signature-resizer/" class="block py-0.5 hover:text-primary">🏦 Bangladesh Bank (600×600 px)</a>
+            <a href="/bd/primary-teacher-dpe-photo-resizer/" class="block py-0.5 hover:text-primary">📚 DPE Primary Teacher Resizer</a>
+            <a href="/bd/ntrca-photo-signature-resizer/" class="block py-0.5 hover:text-primary">🎓 NTRCA Teacher Registration</a>
+            <a href="/bd/medical-admission-photo-resizer/" class="block py-0.5 hover:text-primary">🩺 Medical MBBS/BDS Admission</a>
+            <a href="/bd/" class="block py-0.5 text-emerald-600 dark:text-emerald-400 font-bold">🇧🇩 BD Main Hub &amp; Directory (24 Presets) →</a>
+          </div>
+        </details>
+
+        <!-- 🇳🇵 NP Mobile Accordion Dropdown -->
+        <details class="group/npm rounded-lg border border-red-500/30 bg-red-500/5 dark:bg-red-950/20 p-1.5 transition text-[10px]">
+          <summary class="flex items-center justify-between font-bold text-foreground cursor-pointer select-none">
+            <div class="flex items-center gap-1.5">
+              <span>🇳🇵</span>
+              <span>Nepal (6 Tools - PSC, NTC, NEA)</span>
+            </div>
+            <svg class="w-3 h-3 text-red-500 transition-transform group-open/npm:rotate-180" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+          </summary>
+          <div class="pt-1.5 space-y-1 pl-1 font-medium border-t border-red-500/15 mt-1">
+            <a href="/np/pradesh-lok-sewa-photo-resize/" class="block py-0.5 hover:text-primary">🏛️ Pradesh Lok Sewa (Gandaki/Karnali)</a>
+            <a href="/np/nepal-telecom-photo-signature-resize/" class="block py-0.5 hover:text-primary">📡 Nepal Telecom (NTC ≤200 KB)</a>
+            <a href="/np/nea-photo-signature-resize/" class="block py-0.5 hover:text-primary">⚡ NEA (Both Ears Visible)</a>
+            <a href="/np/lok-sewa-photo-resize-nepal/" class="block py-0.5 hover:text-primary">🇳🇵 Federal Lok Sewa Photo &amp; Sign</a>
+            <a href="/np/university-entrance-photo-resize/" class="block py-0.5 hover:text-primary">🎓 University Entrance (KU &amp; PU)</a>
+            <a href="/np/driving-license-photo-resize/" class="block py-0.5 hover:text-primary">🚗 Driving License (eDLVRS)</a>
+            <a href="/np/" class="block py-0.5 text-red-600 dark:text-red-400 font-bold">🇳🇵 NP Main Hub Page →</a>
+          </div>
+        </details>
+
+        <!-- 🇵🇭 PH Mobile Accordion Dropdown -->
+        <details class="group/phm rounded-lg border border-blue-500/30 bg-blue-500/5 dark:bg-blue-950/20 p-1.5 transition text-[10px]">
+          <summary class="flex items-center justify-between font-bold text-foreground cursor-pointer select-none">
+            <div class="flex items-center gap-1.5">
+              <span>🇵🇭</span>
+              <span>Philippines (1 Tool - PRC LERIS)</span>
+            </div>
+            <svg class="w-3 h-3 text-blue-500 transition-transform group-open/phm:rotate-180" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+          </summary>
+          <div class="pt-1.5 space-y-1 pl-1 font-medium border-t border-blue-500/15 mt-1">
+            <a href="/ph/prc-photo-signature-resize-philippines/" class="block py-0.5 hover:text-primary">🇵🇭 PRC 2×2 Passport Photo</a>
+            <a href="/ph/" class="block py-0.5 text-blue-600 dark:text-blue-400 font-bold">🇵🇭 PH Main Hub Page →</a>
+          </div>
+        </details>
+
+        <!-- 🇵🇰 PK Mobile Accordion Dropdown -->
+        <details class="group/pkm rounded-lg border border-emerald-500/30 bg-emerald-500/5 dark:bg-emerald-950/20 p-1.5 transition text-[10px]">
+          <summary class="flex items-center justify-between font-bold text-foreground cursor-pointer select-none">
+            <div class="flex items-center gap-1.5">
+              <span>🇵🇰</span>
+              <span>Pakistan (4 Tools - FPSC &amp; PPSC)</span>
+            </div>
+            <svg class="w-3 h-3 text-emerald-500 transition-transform group-open/pkm:rotate-180" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+          </summary>
+          <div class="pt-1.5 space-y-1 pl-1 font-medium border-t border-emerald-500/15 mt-1">
+            <a href="/pk/fpsc-photo-resizer/" class="block py-0.5 hover:text-primary">📷 FPSC Photo (&le; 30 KB)</a>
+            <a href="/pk/css-exam-photo-resizer/" class="block py-0.5 hover:text-primary">⭐ CSS Exam Photo Resizer</a>
+            <a href="/pk/ppsc-kppsc-spsc-bpsc-photo-resizer/" class="block py-0.5 hover:text-primary">📌 Provincial PSCs (PPSC/KPPSC)</a>
+            <a href="/pk/nadra-passport-cnic-photo-resizer/" class="block py-0.5 hover:text-primary">🪪 NADRA CNIC &amp; Passport</a>
+            <a href="/pk/" class="block py-0.5 text-emerald-600 dark:text-emerald-400 font-bold">🇵🇰 PK Main Hub Page →</a>
+          </div>
+        </details>
+      </div>
+    </div>
+
+    <!-- Exam Specs footer link -->
+    <button type="button" data-feedback-open="experience" class="flex items-center justify-center gap-2 w-full rounded-lg border border-border p-3 text-xs font-semibold text-primary">Give feedback or report a problem</button>
+    <div class="pt-1 mt-1 border-t border-slate-100 dark:border-slate-800/80">
+      <a
+        href="/#exam-specs"
+        class="flex items-center justify-center gap-1 py-1 px-2 rounded-md bg-blue-500/8 hover:bg-blue-500/15 text-blue-600 dark:text-blue-400 text-[10px] font-semibold transition w-full"
+      >
+        <span>📋</span>
+        <span>65+ Exam Specifications Matrix</span>
+        <span class="text-muted-foreground">→</span>
+      </a>
+    </div>
   </div>
 </header>
 
-{/* Full-viewport Backdrop for Mobile Navigation Drawer */}
+<!-- Full-viewport Backdrop for Mobile Navigation Drawer -->
 <div id="mobile-menu-backdrop" class="hidden lg:hidden fixed inset-0 bg-slate-950/40 backdrop-blur-xs z-30 transition-opacity touch-none" aria-hidden="true"></div>
 
-{/* Full-viewport Backdrop for Header Search Dropdown */}
+<!-- Full-viewport Backdrop for Header Search Dropdown -->
 <div id="header-search-backdrop" class="hidden fixed inset-0 bg-slate-950/70 backdrop-blur-sm z-50 transition-opacity" aria-hidden="true"></div>
 
-{/* Search Combobox Popover Dropdown Panel (Positioned Cleanly Below Header) */}
+<!-- Search Combobox Popover Dropdown Panel (Positioned Cleanly Below Header) -->
 <div
   id="header-search-popover"
   class="hidden fixed inset-x-2 sm:inset-x-4 lg:inset-x-auto top-16 sm:top-20 lg:right-8 sm:w-[600px] lg:w-[660px] max-h-[calc(100dvh-5rem)] bg-white dark:bg-slate-900 rounded-2xl shadow-[0_25px_60px_rgba(0,0,0,0.35)] dark:shadow-[0_25px_60px_rgba(0,0,0,0.9)] border-2 border-slate-300 dark:border-slate-700 p-3.5 sm:p-5 z-50 flex-col space-y-3 sm:space-y-3.5 ring-1 ring-black/5 dark:ring-white/10"
 >
-  {/* Search Input Toolbar inside Popover */}
+  <!-- Search Input Toolbar inside Popover -->
   <div class="relative flex items-center shrink-0">
     <svg class="w-4 h-4 text-primary absolute left-3.5 pointer-events-none" fill="none" viewBox="0 0 24 24" stroke="currentColor">
       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
@@ -1329,7 +1695,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
     </div>
   </div>
 
-  {/* Top Filter Tabs: All Results, Exams & Tools, Syllabus & Blogs, Govt Jobs */}
+  <!-- Top Filter Tabs: All Results, Exams & Tools, Syllabus & Blogs, Govt Jobs -->
   <div id="header-search-tabs" class="flex items-center gap-1.5 overflow-x-auto pb-1 text-xs shrink-0 no-scrollbar">
     <button type="button" class="search-tab-btn active px-2.5 py-1 rounded-lg font-bold bg-primary text-white text-[11px] transition shrink-0 cursor-pointer shadow-2xs" data-filter="all">
       All Results <span id="tab-count-all" class="ml-1 opacity-80 font-mono text-[10px]"></span>
@@ -1345,14 +1711,360 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
     </button>
   </div>
 
-  {/* Dynamic Real-Time Filter Results (shown when searching) */}
+  <!-- Dynamic Real-Time Filter Results (shown when searching) -->
   <div id="header-search-results" class="hidden overflow-y-auto max-h-[60vh] sm:max-h-[55vh] pr-1 space-y-1.5 text-xs">
-    {/* Dynamically populated via JS */}
+    <!-- Dynamically populated via JS -->
   </div>
 
-  {/* All Available Exams Dropdown View (Shown by default on click) */}
-  <div id="header-search-categories" class="overflow-y-auto max-h-[55vh] pr-1 space-y-4 text-xs" data-fragment={lazyPanels ? '/fragments/home-search-list/' : undefined}>
-    {lazyPanels ? <p class="p-3 text-xs text-muted-foreground">Loading exams…</p> : <HeaderSearchCategories isUS={isUS} />}
+  <!-- All Available Exams Dropdown View (Shown by default on click) -->
+  <div id="header-search-categories" class="overflow-y-auto max-h-[55vh] pr-1 space-y-4 text-xs">
+    {isUS ? (
+      <>
+        <!-- Quick Search Suggestions for US -->
+        <div class="p-2.5 rounded-xl bg-slate-100/70 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700/80 space-y-1.5">
+          <div class="text-[10px] font-bold text-muted-foreground uppercase tracking-wider flex items-center gap-1">
+            <span>⚡</span> Quick Popular US Searches
+          </div>
+          <div class="flex flex-wrap gap-1.5">
+            <button type="button" class="quick-suggest-btn text-xs px-2 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-200 hover:border-primary/50 hover:text-primary transition font-medium cursor-pointer shadow-2xs" data-query="Passport">🛂 Passport 2×2</button>
+            <button type="button" class="quick-suggest-btn text-xs px-2 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-200 hover:border-primary/50 hover:text-primary transition font-medium cursor-pointer shadow-2xs" data-query="Print Sheet">🖨️ 4×6 Print Sheet ($0.35)</button>
+            <button type="button" class="quick-suggest-btn text-xs px-2 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-200 hover:border-primary/50 hover:text-primary transition font-medium cursor-pointer shadow-2xs" data-query="DS-160">📄 Form DS-160 Visa</button>
+            <button type="button" class="quick-suggest-btn text-xs px-2 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-200 hover:border-primary/50 hover:text-primary transition font-medium cursor-pointer shadow-2xs" data-query="OPT">🎓 USCIS OPT / STEM OPT</button>
+            <button type="button" class="quick-suggest-btn text-xs px-2 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-200 hover:border-primary/50 hover:text-primary transition font-medium cursor-pointer shadow-2xs" data-query="Green Card">🗽 Green Card / DV</button>
+            <button type="button" class="quick-suggest-btn text-xs px-2 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-200 hover:border-primary/50 hover:text-primary transition font-medium cursor-pointer shadow-2xs" data-query="White Background">🪄 Pure White Background</button>
+          </div>
+        </div>
+
+        <!-- US Category 1: Passports & Printing -->
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-bold text-[11px] text-emerald-600 dark:text-emerald-400 uppercase tracking-wider flex items-center gap-1.5">
+              <span>🛂</span> US Passports &amp; Pharmacy Print Sheets
+            </span>
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-700">Dept of State</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <a href="/us/passport-photo-print-sheet/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+              <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">★ 4×6 Passport Print Sheet</span>
+              <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">1800×1200 px @ 300 DPI • $0.35 at CVS/Walgreens</span>
+            </a>
+            <a href="/us/passport-photo-resizer/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+              <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">US Passport Photo Resizer</span>
+              <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">2×2 in • 600×600 px • &lt;240 KB</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- US Category 2: Visas & Immigration -->
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-bold text-[11px] text-primary uppercase tracking-wider flex items-center gap-1.5">
+              <span>🗽</span> US Visas &amp; USCIS Immigration
+            </span>
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-700">USCIS Norms</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+            <a href="/us/ds-160-photo-resizer/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+              <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">Form DS-160 US Visa</span>
+              <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">600×600 px • &lt;240 KB</span>
+            </a>
+            <a href="/us/opt-stem-opt-photo-resizer/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+              <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">USCIS OPT / STEM OPT</span>
+              <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Form I-765 Online Filing</span>
+            </a>
+            <a href="/us/green-card-photo-resizer/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+              <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">Green Card &amp; DV Lottery</span>
+              <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">USCIS Diversity Immigrant</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- US Category 3: College Admissions & Utilities -->
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <span class="font-bold text-[11px] text-purple-600 dark:text-purple-400 uppercase tracking-wider flex items-center gap-1.5">
+              <span>🎓</span> College Admissions &amp; AI Utilities
+            </span>
+            <span class="text-[10px] font-mono px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-700">Instant</span>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-2">
+            <a href="/us/usajobs-document-resizer/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+              <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">USAJOBS 5MB Document</span>
+              <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">OPM Resume &amp; SF-50</span>
+            </a>
+            <a href="/us/sat-photo-resizer/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+              <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">College Board SAT &amp; AP</span>
+              <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Digital SAT Ticket</span>
+            </a>
+            <a href="/us/usmle-photo-resizer/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+              <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">USMLE &amp; ECFMG Form 186</span>
+              <span class="text-[10px] text-rose-500 font-mono font-bold">Strictly &lt;150 KB</span>
+            </a>
+            <a href="/us/lsat-photo-resizer/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+              <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">LSAC / LSAT Candidate</span>
+              <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Prometric / ProctorU</span>
+            </a>
+            <a href="/us/act-photo-resizer/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+              <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">ACT Student Ticket</span>
+              <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">myACT Candidate</span>
+            </a>
+            <a href="/us/exams/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+              <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">All US Exams Hub</span>
+              <span class="text-[10px] text-indigo-500 font-mono font-bold">Directory &amp; Specs</span>
+            </a>
+          </div>
+        </div>
+      </>
+    ) : (
+      <>
+<!-- Quick Search Suggestions -->
+    <div class="p-2.5 rounded-xl bg-slate-100/70 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700/80 space-y-1.5">
+      <div class="text-[10px] font-bold text-muted-foreground uppercase tracking-wider flex items-center gap-1">
+        <span>⚡</span> Quick Popular Searches
+      </div>
+      <div class="flex flex-wrap gap-1.5">
+        <button type="button" class="quick-suggest-btn text-xs px-2 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-200 hover:border-primary/50 hover:text-primary transition font-medium cursor-pointer shadow-2xs" data-query="UP Police">👮 UP Police</button>
+        <button type="button" class="quick-suggest-btn text-xs px-2 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-200 hover:border-primary/50 hover:text-primary transition font-medium cursor-pointer shadow-2xs" data-query="UP Police Syllabus">📚 UP Police Syllabus</button>
+        <button type="button" class="quick-suggest-btn text-xs px-2 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-200 hover:border-primary/50 hover:text-primary transition font-medium cursor-pointer shadow-2xs" data-query="Maharashtra Police">🚩 Maha Police Bharti</button>
+        <button type="button" class="quick-suggest-btn text-xs px-2 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-200 hover:border-primary/50 hover:text-primary transition font-medium cursor-pointer shadow-2xs" data-query="Photo Resizer">📷 Photo Resizer</button>
+        <button type="button" class="quick-suggest-btn text-xs px-2 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-200 hover:border-primary/50 hover:text-primary transition font-medium cursor-pointer shadow-2xs" data-query="SSC CGL">🏛️ SSC CGL</button>
+        <button type="button" class="quick-suggest-btn text-xs px-2 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-200 hover:border-primary/50 hover:text-primary transition font-medium cursor-pointer shadow-2xs" data-query="RRB NTPC">🚆 RRB NTPC</button>
+        <button type="button" class="quick-suggest-btn text-xs px-2 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-200 hover:border-primary/50 hover:text-primary transition font-medium cursor-pointer shadow-2xs" data-query="Outlook">📧 Outlook Sign</button>
+        <button type="button" class="quick-suggest-btn text-xs px-2 py-1 rounded-lg bg-white dark:bg-slate-700 border border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-200 hover:border-primary/50 hover:text-primary transition font-medium cursor-pointer shadow-2xs" data-query="Govt Jobs">💼 Govt Jobs</button>
+      </div>
+    </div>
+    
+    <!-- Category 1: Trending / Common -->
+    <div>
+      <div class="flex items-center justify-between mb-2">
+        <span class="font-bold text-[11px] text-amber-600 dark:text-amber-400 uppercase tracking-wider flex items-center gap-1.5">
+          <span>🔥</span> Trending / Common
+        </span>
+        <span class="text-[10px] font-mono px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-700">Top Applied</span>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="ssc-cgl" data-slug="ssc-cgl-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">★ SSC CGL 2026</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">140×60 • 10–20 KB</span>
+        </button>
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="ssc" data-slug="ssc-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">SSC (CHSL, MTS)</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">140×60 • 10–20 KB</span>
+        </button>
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="upsc" data-slug="upsc-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">UPSC (IAS, NDA)</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Sign 20–100 KB</span>
+        </button>
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="ibps" data-slug="ibps-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">IBPS Bank</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">140×60 • 10–20 KB</span>
+        </button>
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="gate" data-slug="gate-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">GATE 2027</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">480×160 • 3–300 KB</span>
+        </button>
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="jam" data-slug="iit-jam-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">IIT JAM 2027</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">560×160 • 50–150 KB</span>
+        </button>
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="rrb" data-slug="rrb-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">RRB Railway</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">140×60 • 10–20 KB</span>
+        </button>
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="neet" data-slug="nta-neet-jee-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">NEET UG</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">NTA • 4–30 KB</span>
+        </button>
+        <a href="/jee-main-signature-resize/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">JEE Main 2027</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">NTA • 10–100 KB</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Category 2: State PSCs -->
+    <div>
+      <div class="flex items-center justify-between mb-2">
+        <span class="font-bold text-[11px] text-primary uppercase tracking-wider flex items-center gap-1.5">
+          <span>🏛️</span> State PSCs
+        </span>
+        <span class="text-[10px] font-mono px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-700">Commissions</span>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="mpsc" data-slug="mpsc-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">MPSC</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Maharashtra</span>
+        </button>
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="uppsc-ro-aro-signature" data-slug="uppsc-ro-aro-photo-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">UPPSC</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Uttar Pradesh</span>
+        </button>
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="bpsc" data-slug="bpsc-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">BPSC</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Bihar</span>
+        </button>
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="tnpsc" data-slug="tnpsc-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">TNPSC</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Tamil Nadu</span>
+        </button>
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="kpsc-karnataka">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">KPSC</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Karnataka</span>
+        </button>
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="wbpsc-west-bengal" data-slug="wbpsc-photo-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">WBPSC</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">West Bengal</span>
+        </button>
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="appsc-photo" data-slug="appsc-photo-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">APPSC Group 2</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Photo &amp; Sign (OTPR)</span>
+        </button>
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="rpsc-ras">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">RPSC (RAS)</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Rajasthan</span>
+        </button>
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="gpsc-ojas">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">GPSC (OJAS)</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Gujarat</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Category 3: Management & Law -->
+    <div>
+      <div class="flex items-center justify-between mb-2">
+        <span class="font-bold text-[11px] text-emerald-600 dark:text-emerald-400 uppercase tracking-wider flex items-center gap-1.5">
+          <span>⚖️</span> Management &amp; Law
+        </span>
+        <span class="text-[10px] font-mono px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-700">Entrances</span>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="cat" data-slug="cat-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">CAT (IIMs)</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">10–80 KB</span>
+        </button>
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="clat" data-slug="clat-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">CLAT Law</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">10–50 KB</span>
+        </button>
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="xat-mba" data-slug="xat-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">XAT (XLRI)</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">10–50 KB</span>
+        </button>
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="ailet-law" data-slug="ailet-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">AILET</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">Law NLU</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Category 4: Identity & Driving -->
+    <div>
+      <div class="flex items-center justify-between mb-2">
+        <span class="font-bold text-[11px] text-indigo-600 dark:text-indigo-400 uppercase tracking-wider flex items-center gap-1.5">
+          <span>🪪</span> Identity &amp; Driving
+        </span>
+        <span class="text-[10px] font-mono px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-700">Official</span>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-5 gap-2">
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="pan" data-slug="pan-card-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">PAN Card Sign</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">400×200 • 10–50KB</span>
+        </button>
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="uti" data-slug="uti-photo-crop-tool">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">UTI Photo Crop</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">213×213 • 300 DPI</span>
+        </button>
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="sarathi-dl" data-slug="sarathi-dl-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">Parivahan DL</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">200×230 • Sarathi</span>
+        </button>
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="thumb" data-slug="thumb-impression-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">Thumb Sign</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">1:1 • 10–50 KB</span>
+        </button>
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="passport-seva" data-slug="passport-seva-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">Passport Seva</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">4.5×3.5 cm</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Category 5: Defense & Armed Forces -->
+    <div>
+      <div class="flex items-center justify-between mb-2">
+        <span class="font-bold text-[11px] text-red-600 dark:text-red-400 uppercase tracking-wider flex items-center gap-1.5">
+          <span>🎖️</span> Defense &amp; Forces
+        </span>
+        <span class="text-[10px] font-mono px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 border border-slate-200 dark:border-slate-700">Armed Forces</span>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-5 gap-2">
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="maharashtra-police" data-slug="maharashtra-police-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">Maha Police</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">256×64 • 5–20 KB</span>
+        </button>
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="up-police" data-slug="up-police-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">UP Police</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">140×60 • 5–20 KB</span>
+        </button>
+        <a href="/nda-signature-resize/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">NDA I 2027 Sign</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">400×400 • 20–100 KB</span>
+        </a>
+        <a href="/nda-photo-resize/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">NDA I 2027 Photo</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">400×400 • 20–200 KB</span>
+        </a>
+        <a href="/cds-signature-resize/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">CDS I 2027 Sign</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">400×400 • 20–100 KB</span>
+        </a>
+        <a href="/cds-photo-resize/" class="text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">CDS I 2027 Photo</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">400×400 • 20–200 KB</span>
+        </a>
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="afcat" data-slug="afcat-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">AFCAT (IAF)</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">80–150 KB</span>
+        </button>
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="agniveer" data-slug="agniveer-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">Agniveer</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">10–20 KB</span>
+        </button>
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="coastguard" data-slug="indian-coast-guard-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">Coast Guard</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">10–20 KB</span>
+        </button>
+        <button type="button" class="preset-btn text-left p-3 min-h-[48px] rounded-xl bg-slate-100/90 hover:bg-white dark:bg-slate-800/90 dark:hover:bg-slate-750 border border-slate-200/90 dark:border-slate-700 hover:border-primary/50 dark:hover:border-primary/50 hover:shadow-xs transition flex flex-col justify-between group cursor-pointer" data-exam="capf-ac" data-slug="capf-signature-resize">
+          <span class="font-bold text-slate-900 dark:text-slate-100 group-hover:text-primary">CAPF AC</span>
+          <span class="text-[10px] text-slate-500 dark:text-slate-400 font-mono">UPSC • 20–300 KB</span>
+        </button>
+      </div>
+    </div>
+      </>
+    )}
+  </div>
+
+  <!-- Dropdown Footer -->
+  <div class="pt-3 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between text-xs text-muted-foreground shrink-0">
+    {isUS ? (
+      <a href="/us/" id="header-search-view-all" class="text-primary font-bold hover:underline flex items-center gap-1">
+        <span>Explore All US Hub Tools</span>
+        <span>→</span>
+      </a>
+    ) : (
+      <a href="/#exam-specs" id="header-search-view-all" class="text-primary font-bold hover:underline flex items-center gap-1">
+        <span>View Full 230+ Exam Table</span>
+        <span>↓</span>
+      </a>
+    )}
+    <button
+      type="button"
+      id="header-search-footer-close"
+      class="sm:hidden px-3 py-1.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-semibold text-xs transition cursor-pointer"
+    >
+      Close ✕
+    </button>
   </div>
 </div>
 
@@ -1445,8 +2157,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
   });
 
   // Track clicks on language choices to persist in localStorage and route dynamically across blog pages
-  function bindLangChoices(elements) {
-  elements.forEach((el) => {
+  document.querySelectorAll('.lang-option, .mobile-lang-pill').forEach((el) => {
     el.addEventListener('click', (e) => {
       const selected = el.getAttribute('data-lang');
       if (selected) {
@@ -1477,8 +2188,6 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
       }
     });
   });
-  }
-  bindLangChoices(document.querySelectorAll('.lang-option, .mobile-lang-pill'));
 
   // Register Service Worker for PWA & Offline Support
   if ('serviceWorker' in navigator) {
@@ -1526,27 +2235,6 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
   }
   attachPresetListeners(document);
 
-  // Lazy header panels (Header lazyPanels): fetch the prebuilt partial once, then bind it.
-  const fragmentLoads = new Map();
-  function loadFragment(el, onLoaded) {
-    const src = el?.dataset.fragment;
-    if (!el || !src) return Promise.resolve();
-    if (!fragmentLoads.has(el)) {
-      const load = fetch(src)
-        .then((res) => (res.ok ? res.text() : Promise.reject(res.status)))
-        .then((markup) => {
-          el.innerHTML = markup;
-          delete el.dataset.fragment;
-          onLoaded(el, true);
-        })
-        .catch(() => {
-          fragmentLoads.delete(el);
-        });
-      fragmentLoads.set(el, load);
-    }
-    return fragmentLoads.get(el);
-  }
-
   // -------------------------------------------------------------------------
   // 🔍 Top Search Tab & Whole Website Search Engine
   // -------------------------------------------------------------------------
@@ -1557,6 +2245,7 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
   const headerSearchInput = document.getElementById('header-exam-search');
   const searchClear = document.getElementById('header-search-clear');
   const searchClose = document.getElementById('header-search-close');
+  const searchFooterClose = document.getElementById('header-search-footer-close');
   const searchResults = document.getElementById('header-search-results');
   const searchCategories = document.getElementById('header-search-categories');
   const searchTabs = document.getElementById('header-search-tabs');
@@ -1611,23 +2300,19 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
   });
 
   // Quick Popular Searches click listeners
-  function bindQuickSuggest(root) {
-    root.querySelectorAll('.quick-suggest-btn').forEach((btn) => {
-      btn.addEventListener('click', async () => {
-        const query = btn.getAttribute('data-query') || '';
-        if (headerSearchInput) {
-          headerSearchInput.value = query;
-          headerSearchInput.focus();
-          await ensureSearchData();
-          renderFilteredResults(query);
-        }
-      });
+  document.querySelectorAll('.quick-suggest-btn').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const query = btn.getAttribute('data-query') || '';
+      if (headerSearchInput) {
+        headerSearchInput.value = query;
+        headerSearchInput.focus();
+        await ensureSearchData();
+        renderFilteredResults(query);
+      }
     });
-  }
-  bindQuickSuggest(document);
+  });
 
   function openSearchPopover() {
-    loadFragment(searchCategories, bindSearchCategories);
     searchBackdrop?.classList.remove('hidden');
     searchPopover?.classList.remove('hidden');
     searchPopover?.classList.add('flex');
@@ -1661,7 +2346,6 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
 
   searchTrigger?.addEventListener('mouseenter', () => {
     ensureSearchData();
-    loadFragment(searchCategories, bindSearchCategories);
   }, { once: true });
 
   searchTrigger?.addEventListener('click', (e) => {
@@ -1678,22 +2362,14 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
     closeSearchPopover();
   });
 
-  // Controls inside the exam list (inline, or injected later by loadFragment)
-  function bindCategoryControls(root) {
-    root.querySelector('#header-search-footer-close')?.addEventListener('click', (e) => {
-      e.stopPropagation();
-      closeSearchPopover();
-    });
-    root.querySelector('#header-search-view-all')?.addEventListener('click', () => {
-      closeSearchPopover();
-    });
-  }
-  function bindSearchCategories(root) {
-    attachPresetListeners(root);
-    bindQuickSuggest(root);
-    bindCategoryControls(root);
-  }
-  bindCategoryControls(document);
+  searchFooterClose?.addEventListener('click', (e) => {
+    e.stopPropagation();
+    closeSearchPopover();
+  });
+
+  document.getElementById('header-search-view-all')?.addEventListener('click', () => {
+    closeSearchPopover();
+  });
 
   // Close when clicking outside
   document.addEventListener('click', (e) => {
@@ -1987,7 +2663,6 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
   const closeIcon = document.getElementById('close-icon');
 
   function openMobileMenu() {
-    loadFragment(mobileDrawer, bindMobileDrawer);
     mobileDrawer?.classList.remove('hidden');
     mobileBackdrop?.classList.remove('hidden');
     mobileToggle?.setAttribute('aria-expanded', 'true');
@@ -2020,29 +2695,19 @@ const isInternational = currentPath.startsWith('/us') || currentPath.startsWith(
     closeMobileMenu();
   });
 
-  function bindMobileDrawer(root, injected = false) {
-    // Close mobile drawer when tapping any link inside it
-    root.querySelectorAll('a').forEach((link) => {
-      link.addEventListener('click', () => {
-        closeMobileMenu();
-      });
-    });
-
-    // Mobile "Search 40+ Exams" button opens the search popover
-    root.querySelector('#mobile-search-exam-btn')?.addEventListener('click', (e) => {
-      e.stopPropagation();
+  // Close mobile drawer when tapping any link inside it
+  mobileDrawer?.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => {
       closeMobileMenu();
-      openSearchPopover();
     });
+  });
 
-    if (injected) {
-      bindLangChoices(root.querySelectorAll('.mobile-lang-pill'));
-      updateLangUI(activeLang);
-    }
-  }
-  if (mobileDrawer) bindMobileDrawer(mobileDrawer);
-  mobileToggle?.addEventListener('pointerenter', () => loadFragment(mobileDrawer, bindMobileDrawer), { once: true });
-  mobileToggle?.addEventListener('focus', () => loadFragment(mobileDrawer, bindMobileDrawer), { once: true });
+  // Mobile "Search 40+ Exams" button opens the search popover
+  document.getElementById('mobile-search-exam-btn')?.addEventListener('click', (e) => {
+    e.stopPropagation();
+    closeMobileMenu();
+    openSearchPopover();
+  });
 
   // -------------------------------------------------------------------------
   // 🌐 Desktop Navigation Dropdowns (International, Tools, Exams & Jobs)
