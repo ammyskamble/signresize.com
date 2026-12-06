@@ -7,11 +7,15 @@ import GoogleAnalytics from '../components/GoogleAnalytics.astro';
 import GoogleFonts from '../components/GoogleFonts.astro';
 import ThemeScript from '../components/ThemeScript.astro';
 import { SignatureTool } from '../components/SignatureTool';
+import applicationWindows from '../data/applicationWindows.json';
+
+const afcatWindow = applicationWindows.find((w) => w.id === 'afcat-01-2027');
+const afcatClosesAt = afcatWindow ? `${afcatWindow.closesOn}T${afcatWindow.closingTime ?? '23:59'}:00+05:30` : '';
 
 const pageTitle = "AFCAT Photo, Signature & Thumb Resize — 100–200 / 80–150 / 50–100 KB | SignResize";
 const metaDescription = "Prepare AFCAT 01/2027 Photo (100–200 KB, Passport Photograph.jpg), Signature (80–150 KB, Signature.jpg) & Thumb Impression (50–100 KB, Thumb Impression.jpg) per Para 7.3 & 7.9.";
 const canonicalUrl = "https://signresize.in/afcat-photo-signature-resize/";
-const ogImageUrl = "https://signresize.in/og-image.png";
+const ogImageUrl = "https://signresize.in/images/og-afcat-photo-signature-thumb.png";
 
 const faqs = [
   {
@@ -33,6 +37,10 @@ const faqs = [
   {
     q: "Does AFCAT 01/2027 also require Live Image Capture?",
     a: "Yes. Para 7.9 §10.4 states 'Capturing Candidate Live image via device camera.' That step happens directly inside the afcat.edcil.co.in portal using your webcam or phone camera—no separate file upload is needed for it."
+  },
+  {
+    q: "Why do some sites still say the AFCAT photo size is 10–50 KB?",
+    a: "Earlier AFCAT cycles used a 10–50 KB limit for every upload (the AFCAT 01/2025 notification states each JPG/JPEG file must be between 10 and 50 KB). That limit no longer applies. The AFCAT 01/2027 Notification (Para 7.3 & Para 7.9) requires Photo 100–200 KB, Signature 80–150 KB and Thumb Impression 50–100 KB, so a 10–50 KB file is now below the minimum and is refused."
   },
   {
     q: "Why does SignResize not list an official pixel or cm size for AFCAT?",
@@ -80,9 +88,22 @@ const faqSchema = {
       <!-- Header + Status + Trap Box -->
       <section class="space-y-4">
         <div class="flex flex-wrap items-center gap-2 text-xs">
-          <span class="px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20 font-semibold">
+          <span data-afcat-window="open" class="px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20 font-semibold">
             Notification out · Applications 12 Nov – 11 Dec 2026 (11:30 PM) · Exam 31 Jan 2027 · afcat.edcil.co.in
           </span>
+          <span data-afcat-window="closed" hidden class="px-2.5 py-1 rounded-full bg-slate-500/10 text-slate-700 dark:text-slate-300 border border-slate-500/20 font-semibold">
+            Applications closed 11 Dec 2026 (11:30 PM) · Exam 31 Jan 2027 · Upload rules below are the AFCAT 01/2027 rules
+          </span>
+          <script is:inline define:vars={{ afcatClosesAt }}>
+            (function () {
+              var closesAt = Date.parse(afcatClosesAt);
+              if (!closesAt || Date.now() < closesAt) return;
+              var open = document.querySelector('[data-afcat-window="open"]');
+              var closed = document.querySelector('[data-afcat-window="closed"]');
+              if (open) open.hidden = true;
+              if (closed) closed.hidden = false;
+            })();
+          </script>
           <span class="px-2.5 py-1 rounded-full bg-primary/10 text-primary border border-primary/20 font-semibold">
             Checked 2026-11-27 · Para 7.3 &amp; Para 7.9
           </span>
@@ -92,7 +113,7 @@ const faqSchema = {
           AFCAT 01/2027 Photo, Signature &amp; Thumb Impression Resize
         </h1>
         <p class="text-sm sm:text-base text-muted-foreground max-w-3xl leading-relaxed">
-          Prepare all three AFCAT 01/2027 uploads in your browser with exact KB targeting and official filenames (<code class="font-mono text-foreground">Passport Photograph.jpg</code>, <code class="font-mono text-foreground">Signature.jpg</code>, <code class="font-mono text-foreground">Thumb Impression.jpg</code>). Looking for signature-only? <a href="/afcat-signature-resize/" class="text-primary font-semibold hover:underline">AFCAT Signature Resizer →</a>
+          Prepare all three AFCAT 01/2027 uploads in your browser with exact KB targeting and official filenames (<code class="font-mono text-foreground">Passport Photograph.jpg</code>, <code class="font-mono text-foreground">Signature.jpg</code>, <code class="font-mono text-foreground">Thumb Impression.jpg</code>). Need just one file? <a href="/afcat-photo-resize/" class="text-primary font-semibold hover:underline">AFCAT Photo Resizer →</a> · <a href="/afcat-signature-resize/" class="text-primary font-semibold hover:underline">AFCAT Signature Resizer →</a>
         </p>
 
         <!-- Minimum KB Trap Box -->
@@ -129,6 +150,12 @@ const faqSchema = {
           <a href="#afcat-thumb-module" class="inline-block text-primary font-semibold hover:underline">Open Thumb Editor ↓</a>
         </div>
       </section>
+
+      <!-- Upload layout graphic -->
+      <figure class="rounded-2xl border border-border bg-card p-3 sm:p-4 space-y-2">
+        <img src="/images/afcat-01-2027-upload-layout.svg" width="840" height="420" alt="AFCAT 01/2027 upload layout: Passport Photograph.jpg 100–200 KB, Signature.jpg 80–150 KB, Thumb Impression.jpg 50–100 KB, all JPG/JPEG, per Para 7.3 and Para 7.9" class="w-full h-auto" loading="lazy" decoding="async" />
+        <figcaption class="text-xs text-muted-foreground">The three AFCAT 01/2027 uploads with their KB bands and exact filenames (Para 7.3 &amp; Para 7.9). Files below the minimum are refused.</figcaption>
+      </figure>
 
       <!-- Module 1: Photo -->
       <section id="afcat-photo-module" class="space-y-3 scroll-mt-20">

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 420" width="840" height="420" role="img" aria-labelledby="t d" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;">
+  <title id="t">AFCAT 01/2027 upload layout</title>
+  <desc id="d">Three uploads: Passport Photograph.jpg 100 to 200 KB, Signature.jpg 80 to 150 KB, Thumb Impression.jpg 50 to 100 KB. JPG or JPEG. Files under the minimum are refused. Source: AFCAT 01/2027 Notification Para 7.3 and Para 7.9.</desc>
+  <rect width="840" height="420" rx="14" fill="#0F172A"/>
+
+  <!-- Header -->
+  <rect width="840" height="52" rx="14" fill="#1E293B"/>
+  <rect y="38" width="840" height="14" fill="#1E293B"/>
+  <text x="24" y="33" fill="#F8FAFC" font-size="17" font-weight="700">AFCAT 01/2027 — the three uploads</text>
+  <rect x="604" y="14" width="214" height="24" rx="12" fill="#10B981" fill-opacity="0.15"/>
+  <text x="711" y="31" fill="#34D399" font-size="12" font-weight="700" text-anchor="middle">Para 7.3 &amp; Para 7.9 · JPG/JPEG</text>
+
+  <!-- Card 1: Photo -->
+  <g transform="translate(20,70)">
+    <rect width="252" height="270" rx="12" fill="#1E293B" stroke="#3B82F6" stroke-width="1.5"/>
+    <text x="16" y="30" fill="#60A5FA" font-size="13" font-weight="700">1 · PHOTOGRAPH</text>
+    <rect x="86" y="46" width="80" height="100" rx="6" fill="#F1F5F9"/>
+    <circle cx="126" cy="84" r="20" fill="#94A3B8"/>
+    <path d="M94 146 C 100 118, 152 118, 158 146 Z" fill="#94A3B8"/>
+    <text x="126" y="186" fill="#F8FAFC" font-size="26" font-weight="800" text-anchor="middle">100–200 KB</text>
+    <text x="126" y="210" fill="#94A3B8" font-size="12" text-anchor="middle">Colour · light background</text>
+    <rect x="16" y="226" width="220" height="28" rx="6" fill="#0F172A"/>
+    <text x="126" y="245" fill="#E2E8F0" font-size="12" font-family="Consolas,Menlo,monospace" text-anchor="middle">Passport Photograph.jpg</text>
+  </g>
+
+  <!-- Card 2: Signature -->
+  <g transform="translate(294,70)">
+    <rect width="252" height="270" rx="12" fill="#1E293B" stroke="#A855F7" stroke-width="1.5"/>
+    <text x="16" y="30" fill="#C084FC" font-size="13" font-weight="700">2 · SIGNATURE</text>
+    <rect x="46" y="66" width="160" height="60" rx="6" fill="#FFFFFF"/>
+    <path d="M60 106 C 72 80, 84 118, 96 96 S 116 84, 124 104 S 150 92, 162 98 S 184 100, 192 92" fill="none" stroke="#0F172A" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="126" y="186" fill="#F8FAFC" font-size="26" font-weight="800" text-anchor="middle">80–150 KB</text>
+    <text x="126" y="210" fill="#94A3B8" font-size="12" text-anchor="middle">Black ink · white paper</text>
+    <rect x="16" y="226" width="220" height="28" rx="6" fill="#0F172A"/>
+    <text x="126" y="245" fill="#E2E8F0" font-size="12" font-family="Consolas,Menlo,monospace" text-anchor="middle">Signature.jpg</text>
+  </g>
+
+  <!-- Card 3: Thumb -->
+  <g transform="translate(568,70)">
+    <rect width="252" height="270" rx="12" fill="#1E293B" stroke="#F59E0B" stroke-width="1.5"/>
+    <text x="16" y="30" fill="#FBBF24" font-size="13" font-weight="700">3 · THUMB IMPRESSION</text>
+    <rect x="86" y="46" width="80" height="100" rx="6" fill="#FFFFFF"/>
+    <g fill="none" stroke="#1E3A8A" stroke-width="1.6">
+      <ellipse cx="126" cy="96" rx="24" ry="32"/>
+      <ellipse cx="126" cy="98" rx="18" ry="25"/>
+      <ellipse cx="126" cy="100" rx="12" ry="18"/>
+      <ellipse cx="126" cy="102" rx="6" ry="10"/>
+    </g>
+    <text x="126" y="186" fill="#F8FAFC" font-size="26" font-weight="800" text-anchor="middle">50–100 KB</text>
+    <text x="126" y="210" fill="#94A3B8" font-size="12" text-anchor="middle">Men: LEFT · Women: RIGHT</text>
+    <rect x="16" y="226" width="220" height="28" rx="6" fill="#0F172A"/>
+    <text x="126" y="245" fill="#E2E8F0" font-size="12" font-family="Consolas,Menlo,monospace" text-anchor="middle">Thumb Impression.jpg</text>
+  </g>
+
+  <!-- Footer warning -->
+  <rect x="20" y="356" width="800" height="44" rx="10" fill="#F59E0B" fill-opacity="0.12" stroke="#F59E0B" stroke-opacity="0.5"/>
+  <text x="420" y="383" fill="#FCD34D" font-size="14" font-weight="700" text-anchor="middle">Minimum size is enforced — files under 100 / 80 / 50 KB are refused</text>
+</svg>

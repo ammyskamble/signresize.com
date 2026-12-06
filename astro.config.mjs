@@ -209,6 +209,10 @@ export default defineConfig({
         const modified = post && new Date((post.lastUpdated || post.publishDate).replace(/Sept\b/i, 'Sep'));
 
         if ([
+          '/afcat-photo-signature-resize/'
+        ].includes(pathname)) {
+          item.lastmod = '2026-12-06';
+        } else if ([
           '/',
           '/sbi-sco-photo-signature-resize/',
           '/appsc-photo-signature-resize/',
@@ -272,7 +276,6 @@ export default defineConfig({
           '/sbi-clerk-thumb-impression-resize/',
           '/sbi-clerk-handwritten-declaration-resize/',
           '/afcat-photo-resize/',
-          '/afcat-photo-signature-resize/',
           '/afcat-signature-resize/'
         ].includes(pathname)) {
           item.lastmod = '2026-11-27';
