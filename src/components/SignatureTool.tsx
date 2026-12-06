@@ -2253,6 +2253,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
             crop, targetWidth: targetWidthPx, targetHeight: targetHeightPx, rotation, flipH, flipV, filters,
             format: targetFormat, minKb, maxKb, targetKb: selectedPreset?.recommendedKb || (minKb + maxKb) / 2,
             targetType, candidateName, dateOfPhoto, addNameDateStamp, documentHighContrast, presetNotes: selectedPreset?.notes,
+            dpi: selectedPreset?.dpi || 200,
           });
           if (sequence < latestCompletedSequenceRef.current) { URL.revokeObjectURL(offThread.result.dataUrl); return; }
           latestCompletedSequenceRef.current = sequence;

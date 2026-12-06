@@ -5,6 +5,7 @@ export interface ImageWorkerOptions {
   crop: CropArea; targetWidth: number; targetHeight: number; rotation: number; flipH: boolean; flipV: boolean;
   filters: FilterOptions; format: OutputFormat; minKb: number; maxKb: number; targetKb: number; targetType: ToolTargetMode;
   candidateName: string; dateOfPhoto: string; addNameDateStamp: boolean; documentHighContrast: boolean; presetNotes?: string;
+  dpi?: number;
 }
 
 export function canProcessImagesOffThread() {

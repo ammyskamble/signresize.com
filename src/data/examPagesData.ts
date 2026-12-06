@@ -2519,13 +2519,15 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
   {
     slug: 'dsssb-signature-resize',
     presetId: 'dsssb-preset',
-    pageTitle: 'DSSSB Signature Resize 10 to 40 KB (140x110 px, 3.5x2.75 cm) - SignResize',
-    metaDescription: 'Official DSSSB signature resize & crop tool. Resize signature to 140x110 px (3.5x2.75 cm), 10 to 40 KB for Delhi Subordinate Services Selection Board (OARS portal).',
+    pageTitle: 'DSSSB Signature Resize 10 to 40 KB (140x110 px) - SignResize',
+    metaDescription: 'DSSSB signature resize & crop tool for Advt 06/2026 (JE & MTS). Resize your black-ink signature to 140x110 px, 10 to 40 KB JPG for the DSSSB OARS portal.',
     keywords: 'dsssb signature resize, dsssb signature size 140x110, dsssb oars signature upload, delhi subordinate signature compressor 40 kb',
     h1: 'DSSSB Signature Resize (140×110 px, 10 KB – 40 KB)',
+    datesStrip: 'DSSSB Advt 06/2026 · JE (Electrical, post code 809/26) & MTS (810/26) · Apply by 11 Dec 2026',
+    hidePhysicalSize: true,
     subheading: 'Official 140×110 px dimensions and 10–40 KB file size limits for Delhi Subordinate Services Selection Board (DSSSB OARS).',
     authority: 'Delhi Subordinate Services Selection Board (DSSSB)',
-    targetExams: 'DSSSB PRT, TGT, PGT, Junior Assistant, Nursing Officer, DASS Grade-IV, DSSSB OARS Portal',
+    targetExams: 'DSSSB Advt 06/2026 Junior Engineer (Electrical) & MTS, plus PRT, TGT, PGT, Junior Assistant, Nursing Officer and DASS Grade-IV',
     widthPx: 140,
     heightPx: 110,
     widthCm: 3.5,
@@ -2539,14 +2541,14 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     strictNotice: 'DSSSB OARS portal requires a specific 140×110 pixel resolution in dark black ink. File size must not exceed 40 KB.',
     relatedTools: ['dsssb-photo-resize', 'photo-resizer', 'resize-signature-to-10kb-20kb'],
     tips: [
-      'Draw a 3.5 cm × 2.75 cm box on plain white paper and sign inside with a black pen.',
+      'Sign on plain white paper with a black pen, leaving a little space around the signature.',
       'Crop neatly to the edges of the box.',
       'Ensure the final file size is between 10 KB and 40 KB.'
     ],
     faqs: [
       {
         q: 'What is the official DSSSB signature resolution and size?',
-        a: 'DSSSB OARS specifies dimensions of 140 pixels width by 110 pixels height (approx 3.5 cm × 2.75 cm) and a file size between 10 KB and 40 KB in JPG format.'
+        a: 'DSSSB OARS specifies 140 pixels wide by 110 pixels high and a file size between 10 KB and 40 KB in JPG format.'
       }
     ]
   },
@@ -4387,34 +4389,35 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
   {
     slug: 'dsssb-photo-resize',
     presetId: 'dsssb-photo',
-    pageTitle: 'DSSSB Postcard Photo Resize 50 to 300 KB (4x6 Inch, 480x672 px) - SignResize',
-    metaDescription: 'Free DSSSB OARS postcard photo resizer. Format postcard photo to 4x6 inches (480x672 px) and 50 to 300 KB JPG with clean white background showing both ears clearly.',
-    keywords: 'dsssb photo resize, dsssb postcard photo size 50 to 300 kb, dsssb 4x6 photo resize, dsssb photo dimensions, dsssb oars photo upload 2026',
+    pageTitle: 'DSSSB Postcard Photo Resize 50 to 300 KB (480x672 px, 5x7 Inch) - SignResize',
+    metaDescription: 'Free DSSSB OARS postcard photo resizer for Advt 06/2026 (JE & MTS): 480x672 px (5x7 inch at 96 dpi), 50 to 300 KB JPG, white background with both ears visible.',
+    keywords: 'dsssb photo resize, dsssb postcard photo size 50 to 300 kb, dsssb 480x672 photo resize, dsssb 5x7 postcard photo, dsssb je mts photo size, dsssb photo dimensions, dsssb oars photo upload 2026',
     h1: 'DSSSB Postcard Photo Resizer (50 KB – 300 KB)',
-    subheading: 'Official DSSSB OARS format: 4×6 inch postcard size (480×672 px) strictly compressed between 50 KB and 300 KB showing face and both ears.',
+    datesStrip: 'DSSSB Advt 06/2026 · JE (Electrical, post code 809/26) & MTS (810/26) · Apply by 11 Dec 2026',
+    subheading: 'DSSSB OARS postcard photo: 480×672 px (5×7 inch at 96 dpi), JPG between 50 KB and 300 KB, white background showing face and both ears.',
     authority: 'Delhi Subordinate Services Selection Board (DSSSB)',
-    targetExams: 'DSSSB PRT, TGT, PGT, Non-Teaching, Nursing Officer, MTS Recruitment',
+    targetExams: 'DSSSB Advt 06/2026 Junior Engineer (Electrical) & MTS, plus PRT, TGT, PGT, Non-Teaching and Nursing Officer recruitment',
     widthPx: 480,
     heightPx: 672,
-    widthCm: 10.16,
-    heightCm: 15.24,
+    widthCm: 12.7,
+    heightCm: 17.78,
     minKb: 50,
     maxKb: 300,
     recommendedKb: 150,
-    dpi: 200,
+    dpi: 96,
     ink: 'Color Postcard Photograph',
-    aspectRatioLabel: '4:6 Postcard (~480×672 px)',
-    strictNotice: 'DSSSB strictly mandates a large 4×6 inch postcard photograph showing the candidate\'s upper body with both ears completely visible against a white background.',
+    aspectRatioLabel: '5:7 Postcard (480×672 px)',
+    strictNotice: 'DSSSB requires a postcard-size photograph (480×672 px, 5×7 inch at 96 dpi) showing the candidate\'s upper body with both ears completely visible against a white background.',
     relatedTools: ['dsssb-signature-resize', 'photo-resizer', 'resize-signature-to-10kb-20kb'],
     tips: [
-      'DSSSB mandates a 4×6 inch postcard format (not regular passport size).',
+      'DSSSB asks for a postcard-size photo (480×672 px, 5×7 inch at 96 dpi), not regular passport size.',
       'Both ears, neck and upper shoulders must be clearly visible against a white background.',
       'Output size must be between 50 KB and 300 KB in JPG format.'
     ],
     faqs: [
       {
-        q: 'Why does DSSSB require a postcard size photo instead of passport size?',
-        a: 'The Delhi Subordinate Services Selection Board (DSSSB) OARS system specifically requires a 4×6 inch postcard photo (480 × 672 pixels) for digital identity verification at examination centres to prevent impersonation.'
+        q: 'What size is the DSSSB postcard photo?',
+        a: 'DSSSB OARS asks for a coloured postcard-size photograph of 480 × 672 pixels at 96 dpi, which is 5 × 7 inches. It is larger than a passport photo, so crop to show your face, both ears and upper shoulders on a white background.'
       },
       {
         q: 'What is the required file size for DSSSB postcard photo?',

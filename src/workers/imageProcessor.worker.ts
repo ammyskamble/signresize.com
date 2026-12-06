@@ -1,5 +1,6 @@
 import { inspectBackground, inspectRuledPaper, type UploadIssue } from '../utils/uploadValidation';
 import type { CropArea, FilterOptions, OutputFormat, ProcessedImageResult, ToolTargetMode } from '../types';
+import { setJpegDpi } from '../utils/imageProcessor';
 
 interface ProcessRequest {
   bitmap: ImageBitmap;
@@ -22,6 +23,8 @@ interface ProcessRequest {
   addNameDateStamp: boolean;
   documentHighContrast: boolean;
   presetNotes?: string;
+  /** DPI written into the JPEG JFIF header, matching the main-thread encoder. */
+  dpi?: number;
 }
 
 function applyFilters(ctx: OffscreenCanvasRenderingContext2D, width: number, height: number, filters: FilterOptions) {
@@ -162,7 +165,8 @@ self.onmessage = async (event: MessageEvent<ProcessRequest>) => {
     const pixels = ctx.getImageData(0, 0, request.targetWidth, request.targetHeight).data;
     const issues: UploadIssue[] = request.presetNotes ? inspectBackground(pixels, request.targetWidth, request.targetHeight, request.presetNotes) : [];
     if (request.targetType === 'signature') issues.push(...inspectRuledPaper(pixels, request.targetWidth, request.targetHeight));
-    const blob = await compress(canvas, request.format, request.minKb, request.maxKb, request.targetKb);
+    let blob = await compress(canvas, request.format, request.minKb, request.maxKb, request.targetKb);
+    if (request.format === 'image/jpeg' && request.dpi && request.dpi > 0) blob = await setJpegDpi(blob, request.dpi);
     const result: ProcessedImageResult = {
       blob, dataUrl: '', width: request.targetWidth, height: request.targetHeight, sizeBytes: blob.size,
       sizeKb: Number((blob.size / 1024).toFixed(2)), format: request.format === 'image/jpeg' ? 'JPG' : request.format === 'image/png' ? 'PNG' : 'WebP',
