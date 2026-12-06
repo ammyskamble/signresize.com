@@ -3948,7 +3948,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                 </span>
                 <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border border-emerald-500/30">
                   <CheckCircle2 className="w-3 h-3 text-emerald-600" />
-                  Exact Validation Pass
+                  {selectedPreset?.portalExactSpecsVerified === false ? 'Check the circular' : 'Exact Validation Pass'}
                 </span>
               </p>
               <p className="text-xs text-muted-foreground">
@@ -3967,9 +3967,9 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                   : selectedPreset?.id === 'ruet-admission-photo-bd'
                   ? 'Locked to strictly 300×350 px (≤ 75 KB) on light background · Verified for RUET ruet.ac.bd'
                   : selectedPreset?.id === 'agri-cluster-photo-bd'
-                  ? 'Locked to strictly 300×300 px (≤ 100 KB) on plain white background · Verified for ACAS acas.edu.bd'
+                  ? '300×300 px (≤ 50 KB) on plain white background · Tool setting: confirm pixels in the ACAS circular (acas.edu.bd)'
                   : selectedPreset?.id === 'agri-cluster-sign-bd'
-                  ? 'Locked to strictly 300×80 px (≤ 60 KB) on plain white paper · Verified for Agricultural Cluster'
+                  ? '300×80 px (≤ 60 KB) on plain white paper · Tool setting: check the ACAS circular for a signature upload'
                   : selectedPreset?.id?.includes('bank')
                   ? targetType === 'signature'
                     ? 'Locked to strictly 300×80 px (≤ 60 KB) · Guaranteed to pass Bangladesh Bank'
