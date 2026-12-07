@@ -1620,7 +1620,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     pixelNote: 'Tool canvas (IAF specifies no pixel/cm dimensions — file size and format only)',
     ink: 'Black Ink Pen on White Paper',
     aspectRatioLabel: 'Not specified by IAF — file size (80–150 KB) and JPG format only',
-    verifiedOn: '2026-11-27',
+    verifiedOn: '2026-12-07',
     sources: [{ label: 'AFCAT 01/2027 Official Notification (Para 7.3 & Para 7.9 — afcat.edcil.co.in)', url: 'https://afcat.edcil.co.in/' }],
     strictNotice: 'A signature under 80 KB is rejected by the AFCAT portal. Do not over-compress. Sign only by the applicant in black ink on white paper, scan the signature area only, and save as Signature.jpg. Need the photo and thumb impression too? Use our AFCAT 3-in-1 page (/afcat-photo-signature-resize/).',
     tips: [
@@ -2404,7 +2404,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     ink: 'Check your application instructions (black/dark pen on white paper)',
     aspectRatioLabel: '7:3 (~140×60 px)',
     guidanceLabel: 'Andhra Pradesh APPSC · Notif. 07/2026 & OTPR',
-    verifiedOn: '2026-11-11',
+    verifiedOn: '2026-12-07',
     physicalSizeNote: '3.5 × 1.5 cm is from the official Andhra Pradesh APPSC OTPR form; the pixel canvas and DPI are editable tool defaults.',
     pixelNote: 'No official pixel dimension is published by APPSC; 140 × 60 px is an editable preparation canvas.',
     fileSizeNote: 'Official ceiling is under 30 KB max only (no official minimum KB). Preset sets a 29 KB cap (~20 KB recommended, 1–29 KB range) so exports stay safely below 30 KB.',
@@ -3435,7 +3435,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     h1: 'Teletalk Bangladesh Photo & Signature Resizer (300×300 / 300×80)',
     subheading: 'Official 300×300 px (100 KB max) photo and 300×80 px (60 KB max) signature presets compliant with Teletalk All Jobs, BPSC (BCS), and NTRCA recruitment portals in Bangladesh. রঙিন ছবি ৩০০×৩০০ পিক্সেল (সর্বোচ্চ ১০০ KB) ও স্বাক্ষর ৩০০×৮০ পিক্সেল (সর্বোচ্চ ৬০ KB)।',
     authority: 'Teletalk Bangladesh & BPSC (alljobs.teletalk.com.bd)',
-    targetExams: 'Teletalk All Jobs Portal, DGME Medical MBBS/BDS Admission, Jagannath University (JnU), BCS (Bangladesh Public Service Commission), NTRCA, Primary School Assistant Teacher, Railway Bangladesh',
+    targetExams: 'Teletalk All Jobs Portal, DGME Medical MBBS/BDS Admission, Jahangirnagar University (JU), Jagannath University (JnU), BCS (Bangladesh Public Service Commission), NTRCA, Primary School Assistant Teacher, Railway Bangladesh',
     widthPx: 300,
     heightPx: 300,
     widthCm: 3.5,
@@ -3459,6 +3459,20 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
           specNote: 'dgme.teletalk.com.bd — Teletalk standard 300×300 px photo (10–100 KB) & 300×80 px signature (5–60 KB). Verify once 2026-27 DGME circular publishes.',
           href: '/bd/medical-admission-photo-resizer/',
           ctaLabel: 'Open Medical Admission Resizer'
+        },
+        {
+          name: 'Jahangirnagar University (JU 2026–27)',
+          window: 'Applications 22 November (10 AM) – 15 December 2026 (11:59 PM) · 1,848 seats',
+          specNote: 'admission.juniv.edu — 300×300 px colour photo (≤100 KB JPG) & 300×80 px signature (≤60 KB JPG). Admit card from 25 December 2026.',
+          href: '/bd/ju-admission-photo-signature-resizer/',
+          ctaLabel: 'Open JU Admission Resizer'
+        },
+        {
+          name: 'Agricultural Cluster (ACAS 2026–27)',
+          window: 'Applications 25 November – 15 December 2026 · 3,795 seats · Test 2 January 2027',
+          specNote: 'acas.edu.bd — passport colour JPG photo up to 50 KB (face & ears visible; 300×300 px tool default).',
+          href: '/bd/agri-cluster-photo-resizer/',
+          ctaLabel: 'Open Agri Cluster Resizer'
         },
         {
           name: 'Jagannath University (JnU 2026–27)',
@@ -3500,7 +3514,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
       },
       {
         q: 'Which November 2026 Bangladesh admissions use Teletalk 300×300 and 300×80 upload rules?',
-        a: 'DGME Medical MBBS/BDS Admission (circular delayed beyond initial 15–18 Nov estimate, test tentatively 18 December 2026 on dgme.teletalk.com.bd) and Jagannath University (15 November–10 December 2026) follow Teletalk 300×300 px photo and 300×80 px signature specs. Dhaka University (11–25 November 2026 on admission.eis.du.ac.bd) and Rajshahi University (15–30 November 2026 on admission.ru.ac.bd, 300×400 px + selfie app) use separate university portals.'
+        a: 'DGME Medical MBBS/BDS Admission (test 18 December 2026 on dgme.teletalk.com.bd), Jahangirnagar University (JU, 22 November–15 December 2026 on admission.juniv.edu), and Jagannath University (JnU, through 10 December 2026) follow the 300×300 px photo (≤100 KB) and 300×80 px signature (≤60 KB) JPG format. Dhaka University (admission.eis.du.ac.bd) and Rajshahi University (admission.ru.ac.bd, 300×400 px) use separate university portals.'
       },
       {
         q: 'টেলিটক অনলাইন আবেদনে ছবি ও স্বাক্ষরের মাপ কত? (What are Teletalk photo and signature sizes in Bangla?)',
@@ -3871,9 +3885,9 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
   {
     slug: 'gujarat-police-photo-signature-resize',
     presetId: 'gujarat-police-photo',
-    pageTitle: 'Gujarat Police Constable Photo & Signature Resize — OJAS 15 KB JPG (2026)',
-    metaDescription: 'Resize your photo and signature for Gujarat Police Constable (LRD), PSI & Jail Sepoy 2026 OJAS form (13,152 posts). Photo 3.6×5 cm & Signature 7.5×2.5 cm under 15 KB JPG.',
-    keywords: 'gujarat police photo resize, gujarat police constable photo signature resize, gujarat police psi photo signature size, ojas photo signature size 15 kb, gprb 202627/4 psi, gujarat police recruitment 2026 ojas upload',
+    pageTitle: 'Gujarat Police Constable & PSI Photo Signature Resize (13,152 Posts) — OJAS 15 KB',
+    metaDescription: 'Resize your photo and signature for Gujarat Police Constable (LRD), PSI & Jail Sepoy 2026 OJAS form (13,152 posts, closes 16 Dec 2026). Photo 3.6×5 cm & Signature 7.5×2.5 cm under 15 KB JPG.',
+    keywords: 'gujarat police photo resize, gujarat police constable photo signature resize, gujarat police psi photo signature size, ojas photo signature size 15 kb, ojas photo 142x197 425x591, gprb 202627/1-4 13152 posts, ગુજરાત પોલીસ ભરતી ફોટો સાઇઝ',
     h1: 'Gujarat Police Photo & Signature Resizer (LRD & PSI 2026)',
     subheading: 'Official Gujarat Police Recruitment Board (GPRB) & OJAS upload standards for 13,152 posts (Lokrakshak, PSI & Jail Sepoy): Photo (3.6×5.0 cm, 425×591 px) & Signature (7.5×2.5 cm, 886×295 px) each strictly under 15 KB (≤14.5 KB target).',
     authority: 'Gujarat Police Recruitment Board (GPRB / OJAS)',
@@ -3890,7 +3904,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     ink: 'Dark Blue or Black Ink on Plain White Paper',
     aspectRatioLabel: 'Photo 3.6×5.0 cm (425×591 px) / Sign 7.5×2.5 cm (886×295 px)',
     strictNotice: 'OJAS accepts only JPG files strictly under 15 KB. Many generic resizers output 200×250 px at 30–100 KB, which OJAS rejects immediately. Our compressor targets ≤14,500 bytes at 300 DPI for 100% acceptance.',
-    verifiedOn: '2026-11-27',
+    verifiedOn: '2026-12-07',
     sources: [
       { label: 'GPRB Advertisements 202627/1–4 & police.gujarat.gov.in', url: 'https://police.gujarat.gov.in' },
       { label: 'OJAS Gujarat Upload Instructions (ojas.gujarat.gov.in)', url: 'https://ojas.gujarat.gov.in' }
@@ -3942,17 +3956,29 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
       {
         q: 'What should I do if OJAS still rejects my resized file?',
         a: 'Re-download with our 1–14.5 KB preset (which caps at ≤14,500 bytes), ensure the filename has no special characters or spaces, and upload from Chrome on mobile or desktop.'
+      },
+      {
+        q: 'Do 142×197 px / 283×394 px photo sizes or 425×591 px work on OJAS?',
+        a: 'Yes — both match the same 3.6 × 5.0 cm portrait aspect ratio. 142×197 px (100 DPI), 283×394 px (200 DPI), and SignResize’s 425×591 px (300 DPI) all match OJAS’s physical 3.6 × 5.0 cm ratio, while 886×295 px matches 295×98 px for the 7.5 × 2.5 cm signature. OJAS validates JPG format and strictly under 15 KB size.'
+      },
+      {
+        q: 'ગુજરાત પોલીસ ભરતી ૨૦૨૬ (OJAS) માટે ફોટો અને સહીની સાઇઝ કેટલી છે?',
+        a: 'ગુજરાત પોલીસ (LRD, PSI, SRPF અને જેલ સિપાઈ — ૧૩,૧૫૨ જગ્યાઓ) માટે OJAS પર ફોટો 3.6 × 5.0 સેમી (425×591 px @ 300 DPI) અને સહી 7.5 × 2.5 સેમી (886×295 px @ 300 DPI) JPG ફોર્મેટમાં ૧૫ KB થી ઓછી (≤14.5 KB) હોવી જરૂરી છે.'
+      },
+      {
+        q: 'OJAS પર ફોટો ૧૫ KB થી ઓછો (15 KB under) કેવી રીતે કરવો?',
+        a: 'SignResize માં ફોટો અથવા સહી અપલોડ કરો — અમારું ટૂલ આપમેળે ઇમેજને 3.6×5.0 સેમી અથવા 7.5×2.5 સેમીમાં ક્રોપ કરીને ૧૪.૫ KB થી ઓછી (OJAS 15 KB લિમિટમાં) JPG ફાઇલ બનાવે છે.'
       }
     ]
   },
   {
     slug: 'rssb-je-photo-signature-resize',
     presetId: 'rssb-je-signature',
-    pageTitle: 'RSSB JE Signature & Thumb Resize 2026 — 560×160 px, 20–50 KB | SignResize',
-    metaDescription: 'RSSB JE (JEN) 2026: the photo is captured live in OTR — what you prepare is your signature (Hindi & English) and left thumb impression, 560×160 px JPEG, 20–50 KB. Free, in your browser.',
-    keywords: 'rssb je signature resize, rssb jen thumb impression, rssb jen signature size 20 to 50 kb, rsmssb je photo signature, sso rajasthan otr signature format, rssb junior engineer 2026 document size',
-    h1: 'RSSB JE (JEN) 2026 — Signature & Thumb Resizer',
-    subheading: 'Official Rajasthan Staff Selection Board (RSSB / RSMSSB) JEN 2026 standards: 560×160 px (7×2 cm box), strictly 20–50 KB JPG for Signature (Hindi & English) and Left Thumb Impression.',
+    pageTitle: 'RSSB JE Photo, Signature & Thumb Resize 2026 (1,909 Posts) — 20–50 KB',
+    metaDescription: 'RSSB JE (JEN) Advt 10/2026 (1,909 posts, closes 17 Dec 2026): OTR captures photo live, while you resize dual Hindi+English Signature & Left Thumb to 560×160 px (280×80–560×160), 20–50 KB JPG.',
+    keywords: 'rssb je photo signature resize, rssb je signature resize, rssb jen thumb impression, rssb jen signature size 20 to 50 kb, rsmssb je photo signature 240x320 480x640, rssb signature 280x80 560x160, rssb junior engineer 1909 posts, sso rajasthan otr signature format',
+    h1: 'RSSB JE (JEN) 2026 — Signature, Thumb & OTR Photo Guide',
+    subheading: 'Official Rajasthan Staff Selection Board (RSSB / RSMSSB) JEN Advt 10/2026 (1,909 posts): 560×160 px (280×80–560×160 px, 7×2 cm box), strictly 20–50 KB JPG for dual Hindi/English Signature & Left Thumb, plus Live OTR webcam photo rules.',
     authority: 'Rajasthan Staff Selection Board (RSSB / RSMSSB)',
     targetExams: 'RSSB Junior Engineer (JEN) 2026 Advt 10/2026 (Civil 1,320, Electrical 340, Mechanical 249 — Total 1,909 posts)',
     widthPx: 560,
@@ -3966,8 +3992,8 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     pixelNote: 'Range 280×80 to 560×160 px',
     ink: 'Dark Blue or Black Ink (Hindi & English stacked)',
     aspectRatioLabel: '7:2 (560×160 px)',
-    strictNotice: 'RSSB requires BOTH Hindi and English signatures in ONE single image inside a 7×2 cm box. Files under 20 KB or over 50 KB are rejected by the SSO portal. Photo is captured LIVE in OTR (no photo upload).',
-    verifiedOn: '2026-11-24',
+    strictNotice: 'RSSB requires BOTH Hindi and English signatures in ONE single image inside a 7×2 cm box. Files under 20 KB or over 50 KB are rejected by the SSO portal. Photo is captured LIVE in OTR (no static photo upload for Advt 10/2026).',
+    verifiedOn: '2026-12-07',
     sources: [
       { label: 'RSSB Advt 10/2026 & OTR Upload Instructions', url: 'https://rssb.rajasthan.gov.in' }
     ],
@@ -3975,33 +4001,41 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     tips: [
       'Sign in BOTH Hindi and English inside a 7 × 2 cm box on white paper in one single image file.',
       'Ensure file size stays within 20 KB to 50 KB JPG. Files below 20 KB are auto-padded by our tool to pass portal validation.',
-      'Left thumb impression must also be inside a 7 × 2 cm box, 560 × 160 px, 20–50 KB JPG.',
-      'Photograph is NOT uploaded as a file — it is captured live inside the Rajasthan SSO OTR portal.'
+      'Left thumb impression must also be inside a 7 × 2 cm box, 560 × 160 px (range 280×80–560×160 px), 20–50 KB JPG.',
+      'Photograph is NOT uploaded as a file for Advt 10/2026 — it is captured live inside the Rajasthan SSO OTR portal (only legacy OTR KYC fallbacks use 240×320–480×640 px JPG).'
     ],
     faqs: [
       {
-        q: 'What is the photo size for RSSB JE 2026?',
-        a: 'There is no photo file to upload — RSSB captures your photograph live inside the One Time Registration (OTR) on the SSO portal and fetches it into the application.'
+        q: 'What is the photo size for RSSB JE 2026 (and why do some sites list 240×320–480×640 px / 50–100 KB)?',
+        a: 'Under Advt 10/2026, RSSB captures your photograph live inside the One Time Registration (OTR) webcam step on the SSO portal and fetches it into the form automatically. Older RSSB static-photo forms used 3.5×4.5 cm (240×320 to 480×640 px, 50–100 KB or 20–50 KB JPG), which you only need if your SSO OTR KYC fallback asks for a static upload.'
       },
       {
         q: 'What is the signature size for RSSB JE 2026?',
-        a: 'Sign in Hindi and English inside a 7 × 2 cm box on white paper and upload one JPG of 560 × 160 px (accepted range 280×80 to 560×160 px), 20–50 KB.'
+        a: 'Sign in Hindi and English (stacked in one image) inside a 7 × 2 cm box on white paper and upload one JPG of 560 × 160 px (accepted range 280×80 to 560×160 px), strictly 20–50 KB.'
       },
       {
         q: 'What is the thumb impression size for RSSB JE 2026?',
-        a: 'Left thumb impression (right thumb if the left is unavailable) in a 7 × 2 cm box, JPG, 560 × 160 px, 20–50 KB — the same specification as the signature.'
+        a: 'Left thumb impression (right thumb only if left is unavailable) stamped inside a 7 × 2 cm box, JPG format, 560 × 160 px (280×80–560×160 px), strictly 20–50 KB — matching the signature dimensions.'
       },
       {
-        q: 'I applied for RSSB JEN in August 2026. Should I apply again?',
-        a: 'No. The window reopened because vacancies rose from 874 to 1,909; applications already submitted remain valid.'
+        q: 'I am one of the 47,476 candidates who applied in the August window (874 posts). Should I apply again?',
+        a: 'No. The window reopened from 18 November to 17 December 2026 only because vacancies increased from 874 to 1,909 posts (adding UDH, LSG, RSAMB, and revised PWD/PHED posts). Earlier applications remain valid; use the free Department Preference modification window from 22–31 December 2026 instead.'
       },
       {
-        q: 'Can I change my photo or signature after submitting?',
-        a: 'No — photo, signature and thumb impression cannot be changed after submission. Other corrections cost ₹300 and close 3 days after the last date (20 December 2026).'
+        q: 'Can I change my photo, signature, or department preference after submitting?',
+        a: 'Photo, signature, and left thumb impression are permanently locked on submission. Standard form corrections (₹300) close 3 days after the deadline (20 December 2026), while the free Department Preference update window runs 22–31 December 2026.'
       },
       {
         q: 'What is the last date for RSSB JE 2026?',
-        a: '17 December 2026, 11:59 PM, on sso.rajasthan.gov.in. The exam is proposed for 3–5 February 2027.'
+        a: '17 December 2026, 11:59 PM, on sso.rajasthan.gov.in. The combined examination for all 1,909 posts is proposed for 3–5 February 2027.'
+      },
+      {
+        q: 'आरएसएसबी जेईएन (RSSB JE 2026) में फोटो, हस्ताक्षर और अंगूठे का साइज कितना होना चाहिए?',
+        a: 'Advt 10/2026 में फोटो SSO OTR के वेबकैम से लाइव कैप्चर होती है। हस्ताक्षर (हिंदी और अंग्रेजी दोनों एक ही 7×2 सेमी बॉक्स में) और बाएं अंगूठे का निशान दोनों JPG फॉर्मेट में 560×160 पिक्सल (न्यूनतम 280×80 से 560×160 px) और 20 KB से 50 KB के बीच होने चाहिए।'
+      },
+      {
+        q: 'मैंने पहले 874 पदों वाले चरण में आवेदन कर दिया था, क्या 1,909 पदों के लिए दोबारा फॉर्म भरना होगा?',
+        a: 'नहीं। पहले चरण के 47,476 आवेदकों का फॉर्म मान्य है। नए जुड़े विभागों के लिए आप 22 से 31 दिसंबर 2026 के बीच निःशुल्क Department Preference संशोधन विंडो में अपनी प्राथमिकताएं अपडेट कर सकते हैं।'
       }
     ]
   },
@@ -5227,7 +5261,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     dpi: 200,
     ink: 'Plain White / Light Background',
     aspectRatioLabel: '160×212 px (5–20 KB)',
-    verifiedOn: '2026-11-27',
+    verifiedOn: '2026-12-07',
     sources: [{ label: 'Maharashtra Police Recruitment Portal (MahaIT)', url: 'https://policerecruitment2025.mahait.org/' }],
     strictNotice: 'MahaIT portal strictly rejects photos outside 5 KB to 20 KB or with dark/patterned backgrounds, sunglasses, or caps. Use a recent color passport photo with 75–80% face visibility.',
     relatedTools: ['maharashtra-police-signature-resize', 'mpsc-signature-resize', 'photo-resizer', 'admit-card-photo-print-sheet'],
@@ -5268,7 +5302,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     dpi: 200,
     ink: 'Plain White / Light Background',
     aspectRatioLabel: '7:9 (~3.5×4.5 cm)',
-    verifiedOn: '2026-11-27',
+    verifiedOn: '2026-12-07',
     sources: [{ label: 'Staff Selection Commission Official Portal (ssc.gov.in)', url: 'https://ssc.gov.in/' }],
     strictNotice: 'Recent SSC GD cycles on ssc.gov.in capture your photograph live via webcam or the MySSC app (no spectacles, no caps, plain light wall). For uploaded photo slots or OTR/admit card prep, keep 20–50 KB JPG (3.5×4.5 cm) and ensure your signature is 10–20 KB.',
     relatedTools: ['ssc-gd-signature-resize', 'live-webcam-photo-checker', 'ssc-photo-resize', 'ssc-signature-resize'],
@@ -5370,7 +5404,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     dpi: 200,
     ink: 'Plain White / Light Background',
     aspectRatioLabel: '3.5:4.5 (~200×230 px)',
-    verifiedOn: '2026-11-27',
+    verifiedOn: '2026-12-07',
     sources: [{ label: 'SBI Careers Portal', url: 'https://sbi.co.in/web/careers/' }],
     strictNotice: 'SBI PO requires a recent color passport photo (200×230 px preferred, 20–50 KB JPG) against a light or pure white background. Caps, hats, and dark spectacles are strictly prohibited.',
     relatedTools: ['sbi-po-signature-resize', 'sbi-clerk-thumb-impression-resize', 'sbi-clerk-handwritten-declaration-resize', 'sbi-clerk-photo-resize'],
@@ -5410,7 +5444,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     dpi: 200,
     ink: 'Black or Blue Stamp Pad Ink',
     aspectRatioLabel: '1:1 (240×240 px)',
-    verifiedOn: '2026-11-27',
+    verifiedOn: '2026-12-07',
     sources: [{ label: 'SBI Junior Associate Upload Guidelines', url: 'https://sbi.co.in/web/careers/junior-associate' }],
     strictNotice: 'SBI strictly rejects Left Thumb Impressions below 20 KB or above 50 KB. Stamp your left thumb cleanly on white unruled paper with black or blue ink so ridges are clearly visible.',
     relatedTools: ['sbi-clerk-photo-resize', 'sbi-clerk-signature-resize', 'sbi-clerk-handwritten-declaration-resize', 'ibps-thumb-impression-resize'],
@@ -5446,7 +5480,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     dpi: 200,
     ink: 'Black Ink Only (English Running Hand)',
     aspectRatioLabel: '2:1 (800×400 px)',
-    verifiedOn: '2026-11-27',
+    verifiedOn: '2026-12-07',
     sources: [{ label: 'SBI Junior Associate Upload Guidelines', url: 'https://sbi.co.in/web/careers/junior-associate' }],
     strictNotice: 'SBI rejects Handwritten Declarations written in CAPITAL / BLOCK letters, typed text, or written by another person. Must be written in your own natural running English handwriting in black ink.',
     relatedTools: ['sbi-clerk-photo-resize', 'sbi-clerk-signature-resize', 'sbi-clerk-thumb-impression-resize', 'ibps-handwritten-declaration-resize'],
@@ -5481,7 +5515,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     pixelNote: 'Tool canvas (IAF specifies no pixel/cm dimensions — file size and format only)',
     ink: 'Plain Light Background',
     aspectRatioLabel: 'Not specified by IAF — file size (100–200 KB) and JPG format only',
-    verifiedOn: '2026-11-27',
+    verifiedOn: '2026-12-07',
     sources: [{ label: 'AFCAT 01/2027 Notification (Para 7.3 & Para 7.9 — afcat.edcil.co.in)', url: 'https://afcat.edcil.co.in/' }],
     strictNotice: 'AFCAT (afcat.edcil.co.in) enforces a strict 100 KB minimum floor and 200 KB maximum ceiling (files under 100 KB are refused). Para 7.9 §10.4 also captures a live candidate image via your device camera inside the portal. Need all three uploads? Use /afcat-photo-signature-resize/.',
     relatedTools: ['afcat-photo-signature-resize', 'afcat-signature-resize', 'nda-photo-resize', 'cds-photo-resize', 'live-webcam-photo-checker'],

@@ -31,6 +31,14 @@ const bdCustomUrls: Record<string, string> = {
   'ntrca-sign-bd': '/bd/ntrca-photo-signature-resizer/',
   'dgme-medical-photo-bd': '/bd/medical-admission-photo-resizer/',
   'dgme-medical-sign-bd': '/bd/medical-admission-photo-resizer/',
+  'buet-admission-photo-bd': '/bd/buet-admission-photo-signature-resizer/',
+  'buet-admission-sign-bd': '/bd/buet-admission-photo-signature-resizer/',
+  'kuet-admission-photo-bd': '/bd/kuet-admission-photo-signature-resizer/',
+  'kuet-admission-sign-bd': '/bd/kuet-admission-photo-signature-resizer/',
+  'ju-admission-photo-bd': '/bd/ju-admission-photo-signature-resizer/',
+  'ju-admission-sign-bd': '/bd/ju-admission-photo-signature-resizer/',
+  'agri-cluster-photo-bd': '/bd/agri-cluster-photo-resizer/',
+  'agri-cluster-sign-bd': '/bd/agri-cluster-photo-resizer/',
 };
 
 const countryPresetsMap = {
@@ -61,7 +69,7 @@ if (country === 'BD') {
   displayPresets.forEach((p) => {
     const pId = p.id.toLowerCase();
     if (pId.includes('bank')) bdCategoryCounts.Banks++;
-    else if (pId.includes('du') || pId.includes('ru') || pId.includes('buet') || pId.includes('kuet') || pId.includes('ruet') || pId.includes('medical') || pId.includes('gst') || pId.includes('agri')) bdCategoryCounts.Admission++;
+    else if (pId.includes('du') || pId.includes('ru') || pId.includes('buet') || pId.includes('kuet') || pId.includes('ruet') || pId.includes('ju-') || pId.includes('jnu-') || pId.includes('medical') || pId.includes('gst') || pId.includes('agri')) bdCategoryCounts.Admission++;
     else if (pId.includes('nsi') || pId.includes('btrc')) bdCategoryCounts.Specialized++;
     else bdCategoryCounts.Teletalk++;
   });

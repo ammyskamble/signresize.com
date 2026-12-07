@@ -450,6 +450,10 @@ const PRESET_ALIASES: Record<string, string> = {
   'kuet-admission': 'kuet-admission-photo-bd',
   'kuet-photo': 'kuet-admission-photo-bd',
   'kuet-sign': 'kuet-admission-sign-bd',
+  ju: 'ju-admission-photo-bd',
+  'ju-admission': 'ju-admission-photo-bd',
+  'ju-photo': 'ju-admission-photo-bd',
+  'ju-sign': 'ju-admission-sign-bd',
   ruet: 'ruet-admission-photo-bd',
   'ruet-admission': 'ruet-admission-photo-bd',
   'ruet-photo': 'ruet-admission-photo-bd',
@@ -1061,6 +1065,10 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
         else if (examAnchor.includes('dpe') || examAnchor.includes('primary')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'dpe-primary-sign-bd');
         else if (examAnchor.includes('ntrca')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'ntrca-sign-bd');
         else if (examAnchor.includes('police')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'police-bd-sign');
+        else if (examAnchor.includes('buet')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'buet-admission-sign-bd');
+        else if (examAnchor.includes('kuet')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'kuet-admission-sign-bd');
+        else if (examAnchor.includes('agri-cluster')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'agri-cluster-sign-bd');
+        else if (examAnchor.includes('ju-admission')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'ju-admission-sign-bd');
         else if (examAnchor.includes('medical') || examAnchor.includes('dgme')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'dgme-medical-sign-bd');
         else if (examAnchor.includes('bpsc') || examAnchor.includes('bcs')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'bpsc-sign-bd');
         else targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'teletalk-sign-bd');
@@ -1071,6 +1079,10 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
         else if (examAnchor.includes('police')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'police-bd-photo');
         else if (examAnchor.includes('du') || examAnchor.includes('dhaka')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'du-admission-photo-bd');
         else if (examAnchor.includes('ru') || examAnchor.includes('rajshahi')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'ru-admission-photo-bd');
+        else if (examAnchor.includes('buet')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'buet-admission-photo-bd');
+        else if (examAnchor.includes('kuet')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'kuet-admission-photo-bd');
+        else if (examAnchor.includes('agri-cluster')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'agri-cluster-photo-bd');
+        else if (examAnchor.includes('ju-admission')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'ju-admission-photo-bd');
         else if (examAnchor.includes('medical') || examAnchor.includes('dgme')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'dgme-medical-photo-bd');
         else if (examAnchor.includes('bpsc') || examAnchor.includes('bcs')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'bpsc-bd' || p.id === 'bpsc-photo-bd');
         else targetPreset = PHOTO_PRESETS.find(p => p.id === 'teletalk-bd' || p.id === 'teletalk-photo-bd');

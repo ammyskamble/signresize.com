@@ -1,0 +1,365 @@
+---
+// src/pages/bd/ju-admission-photo-signature-resizer.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import { SignatureTool } from '../../components/SignatureTool';
+import FaqSection from '../../components/FaqSection.astro';
+import ExamSpecsTable from '../../components/ExamSpecsTable.astro';
+import CountryBlogSection from '../../components/CountryBlogSection.astro';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "Jahangirnagar University (JU) Admission Photo & Signature Resizer (300×300 / 300×80) | SignResize";
+const pageDescription = "Resize photo to 300x300 px (≤100 KB) and signature to 300x80 px (≤60 KB) in JPG for Jahangirnagar University (JU) Admission 2026-27 on admission.juniv.edu. Applications open 22 Nov – 15 Dec 2026 (1,848 seats).";
+const canonicalUrl = "https://signresize.in/bd/ju-admission-photo-signature-resizer/";
+const ogImageUrl = "https://signresize.in/ju-admission-resizer-preview.jpg";
+const keywordsContent = "ju admission photo resize, jahangirnagar university admission photo size 300x300, ju admission signature size 300x80, admission.juniv.edu photo resizer, ju-admission.org photo crop, জাহাঙ্গীরনগর বিশ্ববিদ্যালয় ভর্তি ছবির মাপ";
+
+const juFaqs = [
+  {
+    q: "What is the official photo size for Jahangirnagar University (JU) admission 2026-27?",
+    summary: "Jahangirnagar University (admission.juniv.edu) uses a 300 × 300 pixel colour photograph up to 100 KB in JPG/JPEG format.",
+    details: "Use a recent passport-style colour photo taken against a plain light or white background with your face centered and uncovered (no caps or dark glasses)."
+  },
+  {
+    q: "What is the signature size and file limit for JU online admission?",
+    summary: "The specimen signature must be 300 × 80 pixels in JPG/JPEG format, kept up to 60 KB (max 60 KB).",
+    details: "Write your signature cleanly on unruled white paper using dark black or blue ink, then crop tightly before resizing to 300×80 px."
+  },
+  {
+    q: "When is the last date to apply and upload photo/signature for JU Admission 2026-27?",
+    summary: "Online applications for JU 2026-27 (1,848 seats) run from 22 November 2026 (10:00 AM) to 15 December 2026 (11:59 PM) on admission.juniv.edu.",
+    details: "Unit fees must be settled before 11:59 PM on 15 December 2026. Admit cards are scheduled to open for download from 25 December 2026."
+  },
+  {
+    q: "How do I resize both my JU photo (300×300) and signature (300×80) on one page?",
+    summary: "Use the preset tool on this page: it loads the 300×300 px JU Photo preset first, and switching the mode toggle to Signature loads the 300×80 px JU Signature preset.",
+    details: "All cropping and compression run locally inside your browser, so your personal admission photograph and signature never leave your device."
+  },
+  {
+    q: "Why does the JU admission portal reject a 300×300 photo or 300×80 signature?",
+    summary: "Common rejection causes are PNG/HEIC uploads instead of JPG, greyscale/black-and-white photo scans, or files slightly larger than the 100 KB / 60 KB ceiling.",
+    details: "Always check that your downloaded file ends in .jpg, stays under 100 KB (photo) or 60 KB (signature), and verify the live upload prompt inside admission.juniv.edu before submitting."
+  },
+  {
+    q: "জাহাঙ্গীরনগর বিশ্ববিদ্যালয় (JU) ভর্তি আবেদনে ছবি ও স্বাক্ষরের মাপ কত?",
+    summary: "জাহাঙ্গীরনগর বিশ্ববিদ্যালয় (admission.juniv.edu) ভর্তি আবেদনে রঙিন ছবির সাইজ ৩০০ × ৩০০ পিক্সেল (সর্বোচ্চ ১০০ KB) এবং স্বাক্ষরের সাইজ ৩০০ × ৮০ পিক্সেল (সর্বোচ্চ ৬০ KB) হতে হবে।",
+    details: "উভয় ফাইল অবশ্যই JPG/JPEG ফরম্যাটে হতে হবে এবং সাদা বা হালকা ব্যাকগ্রাউন্ড রাখতে হবে। সাদাকালো ছবি বা ঝাপসা স্ক্যান আপলোড করবেন না।"
+  }
+];
+---
+
+<!doctype html>
+<html lang="en-BD" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <meta name="author" content="SignResize.in" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+
+    <!-- Hreflang Tags -->
+    <link rel="alternate" hreflang="en-BD" href={canonicalUrl} />
+    <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
+
+    <!-- Open Graph (OG) Meta Tags -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:locale" content="en_BD" />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="675" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <!-- Web Fonts & Favicons -->
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#4f46e5" />
+
+    <!-- Schema.org WebApplication JSON-LD -->
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Jahangirnagar University (JU) Admission Photo & Signature Resizer",
+      "url": canonicalUrl,
+      "image": ogImageUrl,
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "description": pageDescription,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "BDT"
+      },
+      "featureList": [
+        "300x300 px JU Admission Photo Resizer (≤100 KB JPG)",
+        "300x80 px JU Admission Signature Resizer (≤60 KB JPG)",
+        "Zero Server Upload - 100% Browser-Based Privacy",
+        "Compatible with admission.juniv.edu & ju-admission.org"
+      ]
+    })} />
+
+    <!-- Schema.org HowTo JSON-LD (FAQPage JSON-LD is rendered cleanly by FaqSection) -->
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "How to Resize Photo & Signature for Jahangirnagar University (JU) Admission",
+      "description": "Step-by-step workflow to crop, resize, and compress photo and signature JPG files for admission.juniv.edu.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "Upload Photo on the Pre-Locked JU 300×300 px Preset",
+          "text": "Upload your recent colour passport photo. The canvas locks to 300×300 px and targets under 100 KB JPG automatically.",
+          "url": canonicalUrl
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Switch Mode to Signature for 300×80 px",
+          "text": "Switch the tool mode to Signature to load the 300×80 px JU signature preset (≤60 KB JPG) and upload your black-ink white-paper scan.",
+          "url": canonicalUrl
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Download JPG & Upload to admission.juniv.edu",
+          "text": "Save both compressed JPG files to your phone or PC and upload them in your Jahangirnagar University admission profile.",
+          "url": canonicalUrl
+        }
+      ]
+    })} />
+  </head>
+
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased selection:bg-primary/20 selection:text-primary">
+    <Header />
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <!-- Tool Page Header with Selector Dropdown -->
+      <section class="space-y-4">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="space-y-2">
+            <div class="flex flex-wrap items-center gap-2">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-500/20">
+                <svg class="w-4 h-2.5 rounded-xs shadow-2xs shrink-0 inline-block" viewBox="0 0 20 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="20" height="12" fill="#006a4e" rx="1" />
+                  <circle cx="9" cy="6" r="4" fill="#f42a41" />
+                </svg>
+                <span>JU Admission Portal (admission.juniv.edu)</span>
+              </div>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/25">
+                Applications 22 Nov – 15 Dec 2026 (23:59) · 1,848 Seats
+              </span>
+            </div>
+            <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-foreground">
+              Jahangirnagar University (JU) Photo &amp; Signature Resizer <span class="text-primary">(300×300 / 300×80)</span>
+            </h1>
+            <div class="text-xs font-semibold text-amber-700 dark:text-amber-400">
+              জাহাঙ্গীরনগর বিশ্ববিদ্যালয় (JU) ভর্তি পরীক্ষা রঙিন ছবি ৩০০×৩০০ পিক্সেল (সর্বোচ্চ ১০০ KB) ও স্বাক্ষর ৩০০×৮০ পিক্সেল (সর্বোচ্চ ৬০ KB)
+            </div>
+            <p class="text-muted-foreground text-sm sm:text-base max-w-3xl">
+              JU Admission 2026-27: calibrated cropping and KB compression for <span class="font-medium text-foreground">admission.juniv.edu</span> — photo <span class="font-medium text-foreground">300×300 px (≤100 KB)</span> and signature <span class="font-medium text-foreground">300×80 px (≤60 KB)</span> in JPG format. Runs 100% inside your browser with zero server upload.
+            </p>
+          </div>
+
+          <!-- Quick Dropdown Hub Selector -->
+          <div class="w-full md:w-auto min-w-[280px] bg-card p-3 rounded-xl border border-border shadow-sm">
+            <label for="bd-tool-select" class="block text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-1.5">
+              Select Bangladesh Portal Tool:
+            </label>
+            <select
+              id="bd-tool-select"
+              class="w-full bg-background border border-input text-foreground rounded-lg px-3 py-2 text-sm font-medium focus:ring-2 focus:ring-primary focus:outline-none cursor-pointer"
+              onchange="if(this.value) window.location.href=this.value;"
+            >
+              <option value="/bd/">Bangladesh Main Hub</option>
+              <option value="/teletalk-photo-signature-resize/">Teletalk Photo &amp; Signature</option>
+              <option value="/bd/agri-cluster-photo-resizer/">Agri Cluster ACAS (≤50 KB JPG)</option>
+              <option value="/bd/buet-admission-photo-signature-resizer/">BUET Admission (350×450 / 300×80)</option>
+              <option value="/bd/kuet-admission-photo-signature-resizer/">KUET Admission (300×300 / 300×80)</option>
+              <option value="/bd/ju-admission-photo-signature-resizer/" selected>Jahangirnagar University (JU 300×300 / 300×80)</option>
+              <option value="/bd/medical-admission-photo-resizer/">DGME Medical MBBS/BDS Admission</option>
+              <option value="/bd/bcs-photo-signature-resizer/">BCS &amp; BPSC (300×300 / 300×80 px)</option>
+              <option value="/bd/bangladesh-bank-photo-signature-resizer/">Bangladesh Bank (600×600 / 300×80 px)</option>
+              <option value="/bd/primary-teacher-dpe-photo-resizer/">DPE Primary Assistant Teacher</option>
+              <option value="/bd/ntrca-photo-signature-resizer/">NTRCA Teacher Registration</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <!-- Admission 2026-27 Schedule & Upload Spec Block -->
+      <section aria-labelledby="ju-admission-2026-27-heading" class="rounded-2xl border border-primary/25 bg-card p-4 sm:p-6 shadow-sm space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="space-y-1">
+            <p class="text-xs font-bold uppercase tracking-wider text-primary">Admission 2026-27 · Jahangirnagar University (JU)</p>
+            <h2 id="ju-admission-2026-27-heading" class="text-lg sm:text-xl font-bold text-foreground">
+              JU 2026-27 Schedule &amp; Photo / Signature Specifications
+            </h2>
+          </div>
+          <a href="#tool-workspace" class="inline-flex min-h-11 items-center justify-center rounded-xl bg-primary px-4 py-2 text-xs sm:text-sm font-bold text-primary-foreground hover:opacity-90 transition shrink-0">
+            Resize Photo &amp; Signature ↓
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs sm:text-sm">
+          <div class="rounded-xl border border-indigo-500/30 bg-indigo-500/10 p-3 space-y-0.5">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-indigo-800 dark:text-indigo-200">Online Applications</div>
+            <div class="font-bold text-indigo-700 dark:text-indigo-300">22 Nov – 15 Dec 2026</div>
+            <div class="text-xs text-muted-foreground">Closes 15 Dec 2026 (11:59 PM) · <span class="font-mono text-foreground">admission.juniv.edu</span></div>
+          </div>
+          <div class="rounded-xl border border-border bg-muted/40 p-3 space-y-0.5">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">Seats &amp; Demand</div>
+            <div class="font-bold text-foreground">1,848 Seats (Units A–I / IBA)</div>
+            <div class="text-xs text-muted-foreground">~219,399 applicants in the previous admission cycle</div>
+          </div>
+          <div class="rounded-xl border border-border bg-muted/40 p-3 space-y-0.5">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">Admit Card Window</div>
+            <div class="font-bold text-foreground">From 25 December 2026</div>
+            <div class="text-xs text-muted-foreground">Confirm unit test dates &amp; live instructions on <span class="font-mono text-foreground">admission.juniv.edu</span></div>
+          </div>
+        </div>
+
+        <div class="overflow-x-auto rounded-xl border border-border">
+          <table class="w-full text-left text-xs sm:text-sm">
+            <caption class="sr-only">Jahangirnagar University Admission 2026-27 Photo and Signature Upload Specifications</caption>
+            <thead class="bg-muted text-foreground font-semibold">
+              <tr>
+                <th scope="col" class="p-3">Upload File</th>
+                <th scope="col" class="p-3">Dimensions</th>
+                <th scope="col" class="p-3">File Size</th>
+                <th scope="col" class="p-3">Format &amp; Portal Rules</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border">
+              <tr>
+                <th scope="row" class="p-3 font-bold text-foreground">Applicant Photograph</th>
+                <td class="p-3 font-mono font-bold text-primary">300 × 300 px</td>
+                <td class="p-3 font-mono font-semibold text-emerald-700 dark:text-emerald-400">Up to 100 KB (10–100 KB)</td>
+                <td class="p-3 text-muted-foreground">JPG/JPEG, recent colour passport photo on plain/white background, no caps or sunglasses.</td>
+              </tr>
+              <tr>
+                <th scope="row" class="p-3 font-bold text-foreground">Specimen Signature</th>
+                <td class="p-3 font-mono font-bold text-primary">300 × 80 px</td>
+                <td class="p-3 font-mono font-semibold text-emerald-700 dark:text-emerald-400">Up to 60 KB (≤ 60 KB)</td>
+                <td class="p-3 text-muted-foreground">JPG/JPEG, black/dark ink signature on clean unruled white paper; verify on portal prompt.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Signature Tool Canvas Widget loaded with JU Photo preset (toggleable to JU Signature) -->
+      <section id="tool-workspace" class="scroll-mt-20 bg-card rounded-2xl p-4 sm:p-6 border border-border shadow-sm">
+        <SignatureTool client:idle initialPresetId="ju-admission-photo-bd" initialMode="photo" />
+      </section>
+
+      <!-- Educational & Troubleshooting Guide Section -->
+      <section class="space-y-6 pt-6 border-t border-border">
+        <div class="bg-card rounded-2xl p-6 sm:p-8 border border-border space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-border/80 pb-3">
+            <div>
+              <span class="text-xs font-bold text-amber-600 dark:text-amber-400 uppercase tracking-wider">জাহাঙ্গীরনগর বিশ্ববিদ্যালয় ভর্তি নির্দেশিকা</span>
+              <h2 class="text-2xl font-bold text-foreground">
+                JU Admission Photo &amp; Signature Upload Rules &amp; Troubleshooting
+              </h2>
+            </div>
+            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
+              Updated 7 Dec 2026
+            </span>
+          </div>
+
+          <p class="text-muted-foreground leading-relaxed">
+            Jahangirnagar University processes online undergraduate applications across its academic units through <em>admission.juniv.edu</em> (<span class="font-mono">ju-admission.org</span>). After entering your SSC and HSC board details and selecting eligible units, you must upload a square <strong class="text-foreground">300×300 px JPG photo</strong> and a rectangular <strong class="text-foreground">300×80 px JPG signature</strong> before paying the unit fee.
+          </p>
+
+          <figure class="rounded-xl border border-border overflow-hidden bg-muted/20">
+            <img
+              src="/ju-admission-resizer-preview.jpg"
+              alt="Jahangirnagar University JU Admission 2026-27 Photo 300x300 px Max 100 KB and Signature 300x80 px Max 60 KB Visual Guide"
+              width="1200"
+              height="675"
+              loading="lazy"
+              class="w-full h-auto max-w-4xl mx-auto block"
+            />
+            <figcaption class="px-4 py-2 text-xs text-muted-foreground text-center border-t border-border/60">
+              Visual summary of Jahangirnagar University (admission.juniv.edu) photo (300×300 px, ≤100 KB JPG) and signature (300×80 px, ≤60 KB JPG) targets. Check the live upload prompt in your unit application form before final submission.
+            </figcaption>
+          </figure>
+
+          <div class="p-4 rounded-xl border border-rose-500/25 bg-rose-500/10 text-xs sm:text-sm space-y-1.5">
+            <strong class="text-rose-950 dark:text-rose-100">Why JU Applications Reject Photos &amp; Signatures (Quick Fixes):</strong>
+            <ul class="list-disc pl-5 space-y-1 text-xs text-muted-foreground">
+              <li><strong class="text-foreground">Wrong Pixel Dimensions (e.g. 301×300 or Screenshot Ratio):</strong> Phone screenshots keep your screen's tall ratio. Always crop inside the 1:1 photo box (<code>300×300</code>) and 3.75:1 signature box (<code>300×80</code>) above.</li>
+              <li><strong class="text-foreground">PNG or HEIC File Extension:</strong> iPhones save <code>.heic</code> and Android editors often export <code>.png</code>. SignResize always exports <code>.jpg</code> compliant with Bangladesh admission portals.</li>
+              <li><strong class="text-foreground">Greyscale or Shadowed Background:</strong> Colour passport photos with clear face lighting are required; dark shadows behind the ears or greyscale scans fail verification.</li>
+              <li><strong class="text-foreground">Signature Cropped Too Loosely:</strong> If you photograph the whole A4 sheet, shrinking to <code>300×80 px</code> makes the ink tiny and unreadable. Zoom in tightly around the signature first.</li>
+            </ul>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-4">
+            <div class="space-y-1.5">
+              <span class="text-xs font-bold text-muted-foreground">JU Photo Layout Diagram (রঙিন ছবি ৩০০×৩০০):</span>
+              <img 
+                src="/images/teletalk-photo-spec-300x300.svg" 
+                alt="JU Admission 300x300 Photo Specification Diagram" 
+                width="760" 
+                height="360" 
+                loading="lazy" 
+                class="w-full rounded-xl border border-border shadow-xs"
+              />
+            </div>
+            <div class="space-y-1.5">
+              <span class="text-xs font-bold text-muted-foreground">JU Signature Layout Diagram (স্বাক্ষর ৩০০×৮০):</span>
+              <img 
+                src="/images/teletalk-signature-spec-300x80.svg" 
+                alt="JU Admission 300x80 Signature Specification Diagram" 
+                width="760" 
+                height="360" 
+                loading="lazy" 
+                class="w-full rounded-xl border border-border shadow-xs"
+              />
+            </div>
+          </div>
+
+          <!-- Related Bangladesh Tools Links -->
+          <div class="p-4 rounded-xl border border-primary/20 bg-primary/5 text-xs sm:text-sm space-y-1.5">
+            <h3 class="font-bold text-foreground">Applying to Other Bangladesh Universities or Teletalk Portals?</h3>
+            <p class="text-muted-foreground leading-relaxed">
+              Compare BUET (350×450 px), KUET, RUET, Dhaka University (450×550 px), and Jagannath University presets in the
+              <a href="/bd/" class="text-primary underline font-bold">Bangladesh Tools Directory</a>,
+              <a href="/teletalk-photo-signature-resize/" class="text-primary underline font-bold">Teletalk Master Resizer</a>, or
+              <a href="/bd/medical-admission-photo-resizer/" class="text-primary underline font-bold">DGME Medical Admission Resizer</a>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Specifications Table, Country Blog Section & FAQ Section -->
+      <section class="space-y-6">
+        <ExamSpecsTable country="BD" />
+        <CountryBlogSection country="BD" />
+        <FaqSection faqs={juFaqs} title="Frequently Asked Questions (JU Admission 2026-27)" />
+      </section>
+    </main>
+
+    <Footer />
+  </body>
+</html>

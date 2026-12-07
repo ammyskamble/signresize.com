@@ -1011,6 +1011,78 @@ export const PAN_INDIA_GOV_JOBS: GovernmentJob[] = [
     toolLabel: 'Resize for Gujarat OJAS'
   },
   {
+    id: 'gujarat-police-gprb-2026',
+    title: 'Gujarat Police Recruitment (GPRB) Constable LRD, PSI & Jail Sepoy 2026',
+    shortCode: 'Gujarat Police',
+    organization: 'Gujarat Police Recruitment Board (GPRB / OJAS)',
+    category: 'Police',
+    state: 'Gujarat',
+    region: 'West',
+    vacancies: '13,152 Posts (12,752 LRD, 241 PSI, 159 Tech)',
+    qualification: '12th Pass (LRD) / Graduate (PSI)',
+    qualificationDetail: 'Higher Secondary (12th) for Lokrakshak Constable & Jail Sepoy; Bachelor Degree for PSI',
+    ageLimit: '18 to 33 Years (LRD); 21 to 35 Years (PSI)',
+    lastDate: '2026-12-16',
+    examDate: '2027 (PET/PST & Written)',
+    status: 'Ongoing',
+    badge: '13,152 Posts Live',
+    officialUrl: 'https://ojas.gujarat.gov.in',
+    applicationFee: '₹100 per cadre (Exempted for SC/ST/SEBC/EWS/Ex-Servicemen)',
+    notificationSummary: 'Revised GPRB Advt. Nos. 202627/1–4 filling 13,152 Gujarat Police vacancies via OJAS (10+ lakh applicants last cycle).',
+    keyPosts: ['Lokrakshak Constable (Unarmed & Armed)', 'SRPF Constable & Jail Sepoy', 'Police Sub-Inspector (PSI)'],
+    selectionSteps: ['Physical Efficiency & Standard Test (PET/PST)', 'Written Examination', 'Document Verification'],
+    photoSpecs: {
+      dimensions: '3.6 cm × 5.0 cm (425 × 591 px @ 300 DPI)',
+      fileSize: 'Strictly under 15 KB (target ≤14.5 KB)',
+      format: 'JPG / JPEG',
+      note: 'White background recent colour photograph; OJAS rejects ≥15 KB.'
+    },
+    signatureSpecs: {
+      dimensions: '7.5 cm × 2.5 cm (886 × 295 px @ 300 DPI)',
+      fileSize: 'Strictly under 15 KB (target ≤14.5 KB)',
+      format: 'JPG / JPEG',
+      note: 'Dark blue or black ink on unruled white paper; no red/green ink.'
+    },
+    toolPresetSlug: 'gujarat-police-photo-signature-resize',
+    toolLabel: 'Resize for Gujarat Police OJAS'
+  },
+  {
+    id: 'rssb-je-10-2026',
+    title: 'RSSB Junior Engineer (JEN) Advt 10/2026 — 1,909 Posts',
+    shortCode: 'RSSB JE (JEN)',
+    organization: 'Rajasthan Staff Selection Board (RSSB / RSMSSB)',
+    category: 'State',
+    state: 'Rajasthan',
+    region: 'North',
+    vacancies: '1,909 Posts (Civil 1,320, Elec 340, Mech 249)',
+    qualification: 'Engineering / ITI',
+    qualificationDetail: 'Degree or Diploma in Civil, Electrical, or Mechanical Engineering + Devanagari Hindi working knowledge',
+    ageLimit: '18 to 40 Years (Rajasthan Govt relaxation rules apply)',
+    lastDate: '2026-12-17',
+    examDate: '3–5 February 2027',
+    status: 'Ongoing',
+    badge: '1,909 Posts Reopened',
+    officialUrl: 'https://sso.rajasthan.gov.in',
+    applicationFee: 'OTR One-Time Fee: ₹600 (General/OBC Creamy) / ₹400 (SC/ST/OBC-NCL/EWS)',
+    notificationSummary: 'Reopened Advt 10/2026 drive expanded from 874 to 1,909 posts across PWD, PHED, WRD, UDH, LSG, and RSAMB (47,476 applied in round 1; free Dept Preference edit 22–31 Dec 2026).',
+    keyPosts: ['JEN Civil (Degree & Diploma)', 'JEN Electrical (Degree & Diploma)', 'JEN Mechanical (Degree & Diploma)'],
+    selectionSteps: ['Written Examination (3–5 Feb 2027)', 'Merit-cum-Department Preference Allotment', 'Document Verification'],
+    photoSpecs: {
+      dimensions: 'Live OTR Webcam Capture (legacy fallback 240×320–480×640 px)',
+      fileSize: 'Auto-fetched from SSO OTR (no static upload in Advt 10/2026)',
+      format: 'Live Webcam (OTR)',
+      note: 'Captured via 5-second SSO OTR webcam; generic 50–100 KB static spec does not apply.'
+    },
+    signatureSpecs: {
+      dimensions: '560 × 160 px (accepted 280×80–560×160 px; 7×2 cm box)',
+      fileSize: '20 KB – 50 KB (Left Thumb also 20–50 KB)',
+      format: 'JPG / JPEG',
+      note: 'Both Hindi & English stacked inside ONE 7×2 cm box; black/blue pen.'
+    },
+    toolPresetSlug: 'rssb-je-photo-signature-resize',
+    toolLabel: 'Resize RSSB JE Sign & Thumb'
+  },
+  {
     id: 'mppsc-mpesb-vyapam-2026',
     title: 'MPPSC State Service Exam & MPESB (Vyapam) Group 1-5 2026',
     shortCode: 'Madhya Pradesh Govt',
@@ -1156,6 +1228,42 @@ export const PAN_INDIA_GOV_JOBS: GovernmentJob[] = [
     },
     toolPresetSlug: 'tspsc-signature-resize',
     toolLabel: 'Resize for Telangana TGPSC'
+  },
+  {
+    id: 'appsc-group-2-37-2026',
+    title: 'APPSC Group-II Services 2026 (Notification No. 37/2026)',
+    shortCode: 'APPSC Group 2',
+    organization: 'Andhra Pradesh Public Service Commission (APPSC)',
+    category: 'State',
+    state: 'Andhra Pradesh',
+    region: 'South',
+    vacancies: '720 Posts (471 Executive + 249 Non-Executive)',
+    qualification: 'Graduate',
+    qualificationDetail: 'Bachelor Degree from a recognized University (post-specific specialization where applicable)',
+    ageLimit: '18 to 44 Years as of 1 July 2026 (AP category relaxations apply)',
+    lastDate: '2026-12-11',
+    examDate: '21 February 2027 (OMR Screening Test)',
+    status: 'Ongoing',
+    badge: '720 Posts · Closes 11 Dec',
+    officialUrl: 'https://psc.ap.gov.in',
+    applicationFee: '₹250 Application Processing + ₹120 Exam Fee (Exempted for AP SC/ST/BC/PwD)',
+    notificationSummary: 'Notification No. 37/2026 filling 720 Executive & Non-Executive Group-II posts via OTPR on psc.ap.gov.in / applications-psc.ap.gov.in (last 2023 cycle saw 4,83,525 applications and 4,04,037 appeared).',
+    keyPosts: ['Deputy Tahsildar & Municipal Commissioner Gr-III', 'Sub-Registrar Gr-II & ACTO', 'ASO (Secretariat) & Senior Accountant'],
+    selectionSteps: ['Screening Test (OMR - 21 Feb 2027)', 'Main Examination (Written/Objective)', 'Certificate Verification & CBT'],
+    photoSpecs: {
+      dimensions: '3.5 cm × 4.5 cm (276×354 or 413×531 px prep)',
+      fileSize: 'Max 50 KB (no minimum published)',
+      format: 'JPG / JPEG',
+      note: 'Name and Date of Photo printed on photo strip; no cap, goggles, or polaroid.'
+    },
+    signatureSpecs: {
+      dimensions: '3.5 cm × 1.5 cm (140×60 or 276×118 px prep)',
+      fileSize: 'Max 30 KB (no minimum published)',
+      format: 'JPG / JPEG',
+      note: 'Separate scan in running handwriting on plain white paper (no ALL CAPS).'
+    },
+    toolPresetSlug: 'appsc-photo-signature-resize',
+    toolLabel: 'Resize APPSC Group 2 Photo & Sign'
   },
   {
     id: 'appsc-group-1-2-andhra-2026',
@@ -1342,10 +1450,10 @@ export const ALL_INDIAN_STATES_PORTALS: StateRecruitmentPortal[] = [
     pscName: 'RPSC (Rajasthan Public Service Commission)',
     pscUrl: 'https://rpsc.rajasthan.gov.in',
     subordinateBoardName: 'RSMSSB / RSSB (Rajasthan Staff Selection Board)',
-    subordinateBoardUrl: 'https://rsmssb.rajasthan.gov.in',
+    subordinateBoardUrl: 'https://rssb.rajasthan.gov.in',
     policeBoardName: 'Rajasthan Police Recruitment Cell',
     policeBoardUrl: 'https://police.rajasthan.gov.in',
-    popularExams: ['RPSC RAS/RTS', 'Rajasthan CET', 'Patwari', 'VDO (Gram Sevak)', 'Rajasthan Police Constable', 'Grade 1/2/3 Teacher'],
+    popularExams: ['RSSB Junior Engineer (JEN 10/2026)', 'RPSC RAS/RTS', 'Rajasthan CET', 'Patwari', 'VDO (Gram Sevak)', 'Rajasthan Police Constable'],
     description: 'Premier recruitment board for administrative officers, panchayat samitis, teachers (REET), and state police.'
   },
   {
@@ -1449,8 +1557,8 @@ export const ALL_INDIAN_STATES_PORTALS: StateRecruitmentPortal[] = [
     pscUrl: 'https://gpsc.gujarat.gov.in',
     subordinateBoardName: 'GSSSB (Gujarat Subordinate Service Selection Board)',
     subordinateBoardUrl: 'https://gsssb.gujarat.gov.in',
-    policeBoardName: 'LRB (Lokrakshak Recruitment Board Gujarat)',
-    policeBoardUrl: 'https://lrbgujarat2021.in',
+    policeBoardName: 'GPRB (Gujarat Police Recruitment Board)',
+    policeBoardUrl: 'https://police.gujarat.gov.in',
     popularExams: ['GPSC Class 1 & 2', 'GSSSB CCE (Head Clerk, Senior Clerk)', 'Gujarat Police Lokrakshak & PSI', 'Talati Mantri'],
     description: 'State recruitment through the unified Gujarat OJAS portal for gazetted officers, secretariat staff, and law enforcement.'
   },

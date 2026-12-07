@@ -90,7 +90,15 @@ export const directoryPresets = presets.map((p) => ({
     ? "/wbpsc-photo-signature-resize/"
     : ["teletalk-bd", "teletalk-photo-bd", "teletalk-sign-bd"].includes(p.id)
       ? "/teletalk-photo-signature-resize/"
-      : links.get(p.id) ||
+      : ["ju-admission-photo-bd", "ju-admission-sign-bd"].includes(p.id)
+        ? "/bd/ju-admission-photo-signature-resizer/"
+        : ["buet-admission-photo-bd", "buet-admission-sign-bd"].includes(p.id)
+          ? "/bd/buet-admission-photo-signature-resizer/"
+          : ["kuet-admission-photo-bd", "kuet-admission-sign-bd"].includes(p.id)
+            ? "/bd/kuet-admission-photo-signature-resizer/"
+            : ["agri-cluster-photo-bd", "agri-cluster-sign-bd"].includes(p.id)
+              ? "/bd/agri-cluster-photo-resizer/"
+              : links.get(p.id) ||
       (p.country && !["IN", "GLOBAL"].includes(p.country)
         ? `/${p.country.toLowerCase()}/`
         : p.targetType === "photo"

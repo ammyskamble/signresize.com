@@ -1,0 +1,346 @@
+---
+// src/pages/bd/agri-cluster-photo-resizer.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import { SignatureTool } from '../../components/SignatureTool';
+import FaqSection from '../../components/FaqSection.astro';
+import ExamSpecsTable from '../../components/ExamSpecsTable.astro';
+import CountryBlogSection from '../../components/CountryBlogSection.astro';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "Agri Cluster (ACAS) Admission 2026-27 Photo Resizer (≤50 KB JPG) | SignResize";
+const pageDescription = "Resize photo under 50 KB JPG (300x300 px preset) for Bangladesh Agricultural Universities Cluster Admission 2026-27 (acas.edu.bd). 9 universities, 3,795 seats; apply 25 Nov – 15 Dec 2026; test 2 Jan 2027.";
+const canonicalUrl = "https://signresize.in/bd/agri-cluster-photo-resizer/";
+const ogImageUrl = "https://signresize.in/agri-cluster-resizer-preview.jpg";
+const keywordsContent = "agri cluster admission photo resize, acas.edu.bd photo 50kb, agricultural university admission photo size bangladesh, krishi guccho photo size, কৃষি গুচ্ছ ভর্তি ছবির মাপ, কৃষি গুচ্ছ ছবি ৫০ কেবি";
+
+const acasFaqs = [
+  {
+    q: "What photo size does the Bangladesh Agricultural Cluster (acas.edu.bd) require for 2026-27?",
+    summary: "The 2026-27 ACAS guideline requires a recent passport-size colour JPG/JPEG photo up to 50 KB (max 50 KB) on a plain light or white background with face and both ears clearly visible.",
+    details: "ACAS does not publish strict mandatory pixel dimensions; 300×300 px (default here) is a safe, standard portal preset compressed strictly under 50 KB."
+  },
+  {
+    q: "Does ACAS require a 300×80 signature upload too?",
+    summary: "The 300×80 px (max 60 KB) signature option here is a preventive tool preset matching standard Bangladesh portals.",
+    details: "Always check the live applicant form on acas.edu.bd after logging in to see whether your session prompts for a signature image alongside your photograph."
+  },
+  {
+    q: "When do Agricultural Cluster 2026-27 applications close and when is the admission test?",
+    summary: "Online applications run from 25 November to 15 December 2026 on acas.edu.bd (fee Tk 1,600), and the 100-mark MCQ admission test is on Saturday, 2 January 2027 (11:00 AM – 12:00 PM).",
+    details: "The combined admission system covers 3,795 seats across nine public agricultural universities in Bangladesh (~1 lakh applicants annually)."
+  },
+  {
+    q: "How do I keep a sharp face portrait under 50 KB without blurring?",
+    summary: "Crop closer to a standard head-and-shoulders passport framing before exporting at 300×300 px JPG.",
+    details: "SignResize runs targeted client-side JPEG byte-compression so your facial features and both ears remain sharp while staying safely below the 50 KB ceiling."
+  },
+  {
+    q: "What file limit applies to quota documents on acas.edu.bd?",
+    summary: "Freedom fighter, district residence, and disability quota certificates (if applicable) must be uploaded as PDFs up to 2 MB each.",
+    details: "Convert those supporting certificates into PDFs below 2 MB beforehand, separate from your ≤50 KB JPG passport photograph."
+  },
+  {
+    q: "কৃষি গুচ্ছ (ACAS) ২০২৬–২৭ ভর্তি আবেদনে ছবির সাইজ ও মাপ কত?",
+    summary: "কৃষি গুচ্ছ ভর্তি নির্দেশিকা (acas.edu.bd) অনুযায়ী সদ্য তোলা রঙিন পাসপোর্ট সাইজের ছবি অবশ্যই JPG/JPEG ফরম্যাটে এবং সর্বোচ্চ ৫০ KB (50 KB)-এর মধ্যে হতে হবে।",
+    details: "স্বচ্ছ বা সাদা ব্যাকগ্রাউন্ডে মুখমণ্ডল ও উভয় কান স্পষ্ট দেখা যেতে হবে। পিক্সেল নির্দিষ্ট করা না থাকলেও ৩০০ × ৩০০ পিক্সেল স্ট্যান্ডার্ড সাইজ হিসেবে পোর্টালে নির্বিঘ্নে আপলোড করা যায়।"
+  }
+];
+---
+
+<!doctype html>
+<html lang="en-BD" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <meta name="author" content="SignResize.in" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+
+    <!-- Hreflang Tags -->
+    <link rel="alternate" hreflang="en-BD" href={canonicalUrl} />
+    <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
+
+    <!-- Open Graph (OG) Meta Tags -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:locale" content="en_BD" />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="675" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <!-- Web Fonts & Favicons -->
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#059669" />
+
+    <!-- Schema.org WebApplication JSON-LD -->
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Bangladesh Agricultural Cluster (ACAS) Photo Resizer",
+      "url": canonicalUrl,
+      "image": ogImageUrl,
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "description": pageDescription,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "BDT"
+      },
+      "featureList": [
+        "Strictly ≤50 KB JPG Photo Compression for acas.edu.bd",
+        "300x300 px Passport Tool Default + Face & Ears Guide",
+        "Optional 300x80 px Signature Preset (≤60 KB JPG)",
+        "Zero Server Upload - 100% Browser-Based Privacy"
+      ]
+    })} />
+
+    <!-- Schema.org HowTo JSON-LD (FAQPage JSON-LD is rendered cleanly by FaqSection) -->
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "How to Resize Photo Under 50 KB for Agricultural Cluster (ACAS) Admission",
+      "description": "Crop and compress passport photo under 50 KB JPG with clear ears and face directly in your browser for acas.edu.bd.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "Upload Colour Passport Photo on ACAS 50 KB Preset",
+          "text": "Upload your recent colour photo with a plain white or light background. The tool sets a 300×300 px canvas capped strictly under 50 KB JPG.",
+          "url": canonicalUrl
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Frame Face and Both Ears Clearly",
+          "text": "Adjust crop and zoom so your face and both ears are centered inside the passport outline without blur or shadows.",
+          "url": canonicalUrl
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Download JPG and Upload to acas.edu.bd",
+          "text": "Download your ≤50 KB JPG file and upload it alongside any 2 MB quota PDFs before the 15 December 2026 application deadline.",
+          "url": canonicalUrl
+        }
+      ]
+    })} />
+  </head>
+
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased selection:bg-primary/20 selection:text-primary">
+    <Header />
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <!-- Tool Page Header with Selector Dropdown -->
+      <section class="space-y-4">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="space-y-2">
+            <div class="flex flex-wrap items-center gap-2">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20">
+                <svg class="w-4 h-2.5 rounded-xs shadow-2xs shrink-0 inline-block" viewBox="0 0 20 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="20" height="12" fill="#006a4e" rx="1" />
+                  <circle cx="9" cy="6" r="4" fill="#f42a41" />
+                </svg>
+                <span>Bangladesh Agricultural Cluster (acas.edu.bd)</span>
+              </div>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/25">
+                Applications 25 Nov – 15 Dec 2026 · 3,795 Seats · Test 2 Jan 2027
+              </span>
+            </div>
+            <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-foreground">
+              Agri Cluster (ACAS) Photo Resizer <span class="text-primary">(≤50 KB JPG)</span>
+            </h1>
+            <div class="text-xs font-semibold text-amber-700 dark:text-amber-400">
+              কৃষি গুচ্ছ (ACAS) ভর্তি পরীক্ষা ২০২৬–২৭ রঙিন ছবি সর্বোচ্চ ৫০ KB (JPG) · ৩,৭৯৫ আসন (৯টি বিশ্ববিদ্যালয়)
+            </div>
+            <p class="text-muted-foreground text-sm sm:text-base max-w-3xl">
+              Bangladesh Agricultural Universities Combined Admission 2026-27: strict <span class="font-medium text-foreground">max 50 KB JPG</span> compression on <span class="font-medium text-foreground">acas.edu.bd</span> (with a safe <span class="font-medium text-foreground">300×300 px</span> tool canvas and optional <span class="font-medium text-foreground">300×80 px</span> signature preset). Client-side &amp; 100% private.
+            </p>
+          </div>
+
+          <!-- Quick Dropdown Hub Selector -->
+          <div class="w-full md:w-auto min-w-[280px] bg-card p-3 rounded-xl border border-border shadow-sm">
+            <label for="bd-tool-select" class="block text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-1.5">
+              Select Bangladesh Portal Tool:
+            </label>
+            <select
+              id="bd-tool-select"
+              class="w-full bg-background border border-input text-foreground rounded-lg px-3 py-2 text-sm font-medium focus:ring-2 focus:ring-primary focus:outline-none cursor-pointer"
+              onchange="if(this.value) window.location.href=this.value;"
+            >
+              <option value="/bd/">Bangladesh Main Hub</option>
+              <option value="/teletalk-photo-signature-resize/">Teletalk Photo &amp; Signature</option>
+              <option value="/bd/agri-cluster-photo-resizer/" selected>Agri Cluster ACAS (≤50 KB JPG)</option>
+              <option value="/bd/buet-admission-photo-signature-resizer/">BUET Admission (350×450 / 300×80)</option>
+              <option value="/bd/kuet-admission-photo-signature-resizer/">KUET Admission (300×300 / 300×80)</option>
+              <option value="/bd/ju-admission-photo-signature-resizer/">Jahangirnagar University (JU 300×300 / 300×80)</option>
+              <option value="/bd/medical-admission-photo-resizer/">DGME Medical MBBS/BDS Admission</option>
+              <option value="/bd/bcs-photo-signature-resizer/">BCS &amp; BPSC (300×300 / 300×80 px)</option>
+              <option value="/bd/bangladesh-bank-photo-signature-resizer/">Bangladesh Bank (600×600 / 300×80 px)</option>
+              <option value="/bd/primary-teacher-dpe-photo-resizer/">DPE Primary Assistant Teacher</option>
+              <option value="/bd/ntrca-photo-signature-resizer/">NTRCA Teacher Registration</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <!-- Admission 2026-27 Schedule & Upload Spec Block -->
+      <section aria-labelledby="acas-admission-2026-27-heading" class="rounded-2xl border border-emerald-500/25 bg-card p-4 sm:p-6 shadow-sm space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="space-y-1">
+            <p class="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Admission 2026-27 · 9 Public Agricultural Universities (Bangladesh)</p>
+            <h2 id="acas-admission-2026-27-heading" class="text-lg sm:text-xl font-bold text-foreground">
+              ACAS 2026-27 Timeline &amp; Upload Rules (<span class="font-mono">acas.edu.bd</span>)
+            </h2>
+          </div>
+          <a href="#tool-workspace" class="inline-flex min-h-11 items-center justify-center rounded-xl bg-primary px-4 py-2 text-xs sm:text-sm font-bold text-primary-foreground hover:opacity-90 transition shrink-0">
+            Resize Photo Under 50 KB ↓
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs sm:text-sm">
+          <div class="rounded-xl border border-emerald-500/30 bg-emerald-500/10 p-3 space-y-0.5">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-emerald-800 dark:text-emerald-200">Online Applications</div>
+            <div class="font-bold text-emerald-700 dark:text-emerald-300">25 Nov – 15 Dec 2026</div>
+            <div class="text-xs text-muted-foreground">Fee: Tk 1,600 (non-refundable) · Portal: <span class="font-mono text-foreground">acas.edu.bd</span></div>
+          </div>
+          <div class="rounded-xl border border-border bg-muted/40 p-3 space-y-0.5">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">Seats &amp; Annual Turnout</div>
+            <div class="font-bold text-foreground">3,795 Seats (9 Universities)</div>
+            <div class="text-xs text-muted-foreground">~1 lakh (100,000) students sit the cluster test each year</div>
+          </div>
+          <div class="rounded-xl border border-border bg-muted/40 p-3 space-y-0.5">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">Admission Test Date</div>
+            <div class="font-bold text-foreground">Saturday, 2 January 2027</div>
+            <div class="text-xs text-muted-foreground">11:00 AM – 12:00 PM · 100-mark MCQ exam</div>
+          </div>
+        </div>
+
+        <div class="overflow-x-auto rounded-xl border border-border">
+          <table class="w-full text-left text-xs sm:text-sm">
+            <caption class="sr-only">ACAS Agricultural Cluster Admission 2026-27 Photo and Supporting Document Upload Specifications</caption>
+            <thead class="bg-muted text-foreground font-semibold">
+              <tr>
+                <th scope="col" class="p-3">Upload File</th>
+                <th scope="col" class="p-3">Dimensions / Format</th>
+                <th scope="col" class="p-3">Max File Size</th>
+                <th scope="col" class="p-3">Portal Requirement &amp; Notes</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border">
+              <tr>
+                <th scope="row" class="p-3 font-bold text-foreground">Applicant Photograph (Confirmed)</th>
+                <td class="p-3 font-mono font-bold text-primary">JPG / JPEG <span class="text-xs font-normal text-muted-foreground">(300×300 tool preset)</span></td>
+                <td class="p-3 font-mono font-semibold text-emerald-700 dark:text-emerald-400">Max 50 KB (10–50 KB)</td>
+                <td class="p-3 text-muted-foreground">Recent passport colour photo, plain light/white background, face &amp; both ears clear. Pixel size is a tool default (check live form on <span class="font-mono">acas.edu.bd</span>).</td>
+              </tr>
+              <tr>
+                <th scope="row" class="p-3 font-bold text-foreground">Signature (Tool Default Only)</th>
+                <td class="p-3 font-mono font-bold text-primary">300 × 80 px · JPG</td>
+                <td class="p-3 font-mono font-semibold text-muted-foreground">Tool preset: ≤ 60 KB</td>
+                <td class="p-3 text-muted-foreground">Preventive Teletalk-standard tool setting; confirm during <span class="font-mono">acas.edu.bd</span> form fill-up whether signature upload is prompted.</td>
+              </tr>
+              <tr>
+                <th scope="row" class="p-3 font-bold text-foreground">Quota Certificates (If Applicable)</th>
+                <td class="p-3 font-mono font-bold text-foreground">PDF document</td>
+                <td class="p-3 font-mono font-semibold text-muted-foreground">Up to 2 MB each</td>
+                <td class="p-3 text-muted-foreground">Required only for freedom fighter, district residence, or disability quota applicants.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Signature Tool Canvas Widget loaded with Agri Cluster 50 KB Photo preset -->
+      <section id="tool-workspace" class="scroll-mt-20 bg-card rounded-2xl p-4 sm:p-6 border border-border shadow-sm">
+        <SignatureTool client:idle initialPresetId="agri-cluster-photo-bd" initialMode="photo" />
+      </section>
+
+      <!-- Educational & Troubleshooting Guide Section -->
+      <section class="space-y-6 pt-6 border-t border-border">
+        <div class="bg-card rounded-2xl p-6 sm:p-8 border border-border space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-border/80 pb-3">
+            <div>
+              <span class="text-xs font-bold text-amber-600 dark:text-amber-400 uppercase tracking-wider">কৃষি গুচ্ছ ভর্তি নির্দেশিকা ২০২৬–২৭</span>
+              <h2 class="text-2xl font-bold text-foreground">
+                Agricultural Cluster (ACAS) ≤50 KB Photo Rules &amp; Common Rejections
+              </h2>
+            </div>
+            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
+              Updated 7 Dec 2026
+            </span>
+          </div>
+
+          <p class="text-muted-foreground leading-relaxed">
+            The <strong class="text-foreground">Bangladesh Agricultural Universities Combined Cluster Admission System (ACAS)</strong> handles admissions for all nine public agricultural universities (3,795 seats) through <span class="font-mono">acas.edu.bd</span>. Unlike standard Teletalk jobs that allow 100 KB, ACAS specifies a tighter <strong class="text-foreground">maximum 50 KB</strong> JPG ceiling for passport photos, with face and both ears cleanly visible on a plain light background.
+          </p>
+
+          <figure class="rounded-xl border border-border overflow-hidden bg-muted/20">
+            <img
+              src="/agri-cluster-resizer-preview.jpg"
+              alt="Bangladesh Agricultural Cluster ACAS Admission 2026-27 Photo Max 50 KB JPG Visual Spec Guide"
+              width="1200"
+              height="675"
+              loading="lazy"
+              class="w-full h-auto max-w-4xl mx-auto block"
+            />
+            <figcaption class="px-4 py-2 text-xs text-muted-foreground text-center border-t border-border/60">
+              ACAS 2026-27 upload checklist: ≤50 KB colour JPG photo (face &amp; ears visible) on a plain background; 300×300 px is used as a safe tool preset because the guideline sets no rigid pixel constraint.
+            </figcaption>
+          </figure>
+
+          <div class="p-4 rounded-xl border border-rose-500/25 bg-rose-500/10 text-xs sm:text-sm space-y-1.5">
+            <strong class="text-rose-950 dark:text-rose-100">Why Photos Fail on acas.edu.bd (And How to Fix Them):</strong>
+            <ul class="list-disc pl-5 space-y-1 text-xs text-muted-foreground">
+              <li><strong class="text-foreground">File Between 51 KB and 100 KB:</strong> Standard Teletalk/BCS resizers target 60–90 KB, which fails the stricter <code>50 KB</code> ACAS cap. Our preset caps export strictly below <code>50 KB</code>.</li>
+              <li><strong class="text-foreground">Ears Hidden or Dark Shadows:</strong> Both ears and full facial contour must be clearly visible against a plain/light background with no caps or sunglasses.</li>
+              <li><strong class="text-foreground">Wrong Format (PNG/HEIC/WEBP):</strong> Always download and upload the final <code>.jpg</code> file rather than a raw phone screenshot.</li>
+            </ul>
+          </div>
+
+          <!-- Related Bangladesh Admission Links -->
+          <div class="p-4 rounded-xl border border-primary/20 bg-primary/5 text-xs sm:text-sm space-y-1.5">
+            <h3 class="font-bold text-foreground">Applying to Other Bangladesh Public &amp; Engineering Universities?</h3>
+            <p class="text-muted-foreground leading-relaxed">
+              Check specs across all active Bangladesh portals in the
+              <a href="/bd/" class="text-primary underline font-bold">Bangladesh Tools Directory</a>,
+              <a href="/bd/ju-admission-photo-signature-resizer/" class="text-primary underline font-bold">Jahangirnagar University (JU) Resizer</a>,
+              <a href="/bd/buet-admission-photo-signature-resizer/" class="text-primary underline font-bold">BUET Admission Resizer</a>, or
+              <a href="/bd/kuet-admission-photo-signature-resizer/" class="text-primary underline font-bold">KUET Admission Resizer</a>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Specifications Table, Country Blog Section & FAQ Section -->
+      <section class="space-y-6">
+        <ExamSpecsTable country="BD" />
+        <CountryBlogSection country="BD" />
+        <FaqSection faqs={acasFaqs} title="Frequently Asked Questions (ACAS Agri Cluster 2026-27)" />
+      </section>
+    </main>
+
+    <Footer />
+  </body>
+</html>

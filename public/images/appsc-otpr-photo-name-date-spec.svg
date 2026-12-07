@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="APPSC Group 2 OTPR Photograph Specification: 3.5 x 4.5 cm, Name and Photo Date Strip, under 50 KB JPG">
+  <rect width="640" height="360" rx="18" fill="#f8fafc"/>
+  <rect x="16" y="16" width="608" height="328" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="16" y="16" width="608" height="48" rx="14" fill="#0f172a"/>
+  <text x="36" y="46" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#ffffff">APPSC OTPR Photo Spec (Group 2 · Notif. 37/2026)</text>
+  <rect x="46" y="88" width="166" height="222" rx="10" fill="#f1f5f9" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <circle cx="129" cy="152" r="32" fill="#cbd5e1"/>
+  <path d="M81 244c6-30 24-44 48-44s42 14 48 44" fill="#cbd5e1"/>
+  <rect x="52" y="256" width="154" height="46" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+  <text x="129" y="275" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#0f172a">CANDIDATE NAME</text>
+  <text x="129" y="293" text-anchor="middle" font-family="monospace" font-size="10.5" font-weight="700" fill="#1d4ed8">DOP: 07-12-2026</text>
+  <text x="129" y="328" text-anchor="middle" font-family="monospace" font-size="11.5" font-weight="700" fill="#1e40af">3.5 × 4.5 cm (Name + Date)</text>
+  <text x="236" y="108" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0f172a">Mandatory OTPR Photo Rules</text>
+  <rect x="236" y="124" width="356" height="36" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="250" y="147" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#1e3a8a">1. Size: 3.5 × 4.5 cm (276×354 or 413×531 px)</text>
+  <rect x="236" y="170" width="356" height="36" rx="8" fill="#ecfdf5" stroke="#a7f3d0"/>
+  <text x="250" y="193" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#065f46">2. File Limit: Strictly Max 50 KB · JPG/JPEG only</text>
+  <rect x="236" y="216" width="356" height="36" rx="8" fill="#fef3c7" stroke="#fcd34d"/>
+  <text x="250" y="239" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#92400e">3. Required Strip: Print Name + Date Taken</text>
+  <rect x="236" y="262" width="356" height="36" rx="8" fill="#fef2f2" stroke="#fecaca"/>
+  <text x="250" y="285" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#991b1b">4. Rejections: Polaroid, cap, goggles, or &gt;50 KB</text>
+</svg>

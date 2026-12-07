@@ -117,15 +117,15 @@ const keywordsContent = "teletalk photo resizer 300x300, teletalk signature resi
               </optgroup>
               <optgroup label="University & Medical Admission Tools">
                 <option value="/bd/medical-admission-photo-resizer/">DGME Medical MBBS/BDS Admission</option>
-                <option value="/?preset=agri-cluster-photo-bd#tool-workspace">Agricultural Universities (ACAS Cluster)</option>
-                <option value="/?preset=buet-admission-photo-bd#tool-workspace">BUET Admission (350×450 / 300×80 px)</option>
-                <option value="/?preset=kuet-admission-photo-bd#tool-workspace">KUET Admission (300×300 / 300×80 px)</option>
+                <option value="/bd/agri-cluster-photo-resizer/">Agricultural Universities (ACAS Cluster)</option>
+                <option value="/bd/buet-admission-photo-signature-resizer/">BUET Admission (350×450 / 300×80 px)</option>
+                <option value="/bd/kuet-admission-photo-signature-resizer/">KUET Admission (300×300 / 300×80 px)</option>
                 <option value="/?preset=ruet-admission-photo-bd#tool-workspace">RUET Admission (300×350 px)</option>
                 <option value="/?preset=du-admission-photo-bd#tool-workspace">Dhaka University (DU EIS 450×550 px)</option>
                 <option value="/?preset=ru-admission-photo-bd#tool-workspace">Rajshahi University (RU 300×400 px)</option>
                 <option value="/?preset=jnu-admission-photo-bd#tool-workspace">Jagannath University (JnU Photo 300×300 px)</option>
                 <option value="/?preset=jnu-admission-sign-bd#tool-workspace">Jagannath University (JnU Sign 300×80 px)</option>
-                <option value="/?preset=ju-admission-photo-bd#tool-workspace">Jahangirnagar University (JU 300×300 px)</option>
+                <option value="/bd/ju-admission-photo-signature-resizer/">Jahangirnagar University (JU 300×300 / 300×80)</option>
               </optgroup>
             </select>
           </div>
@@ -219,10 +219,10 @@ const keywordsContent = "teletalk photo resizer 300x300, teletalk signature resi
           </div>
           <ul class="list-disc pl-5 space-y-1 text-muted-foreground">
             <li>
-              <strong>BUET Admission 2026-27 (applications 1 Dec 2026 &ndash; 7 Jan 2027):</strong> 1,309 seats; admission test 1 Feb 2027 (fee payment by 8 Jan). Photo 350&times;450 px, max 100 KB; signature 300&times;80 px, max 20 KB; both JPG/JPEG on a white background &mdash; the photo size is new this cycle. See the <a class="font-semibold text-primary underline" href="#buet-admission-2026-27">BUET preset block</a> below.
+              <strong>BUET Admission 2026-27 (applications 1 Dec 2026 &ndash; 7 Jan 2027):</strong> 1,309 seats; admission test 1 Feb 2027 (fee payment by 8 Jan). Photo 350&times;450 px, max 100 KB; signature 300&times;80 px, max 20 KB; both JPG/JPEG on a white background &mdash; the photo size is new this cycle. Open the dedicated <a class="font-semibold text-primary underline" href="/bd/buet-admission-photo-signature-resizer/">BUET Admission Resizer</a> or see the <a class="font-semibold text-primary underline" href="#buet-admission-2026-27">BUET preset block</a> below.
             </li>
             <li>
-              <strong>KUET, RUET &amp; CUET Admission 2026-27:</strong> The three engineering universities outside BUET run their own admission portals. KUET: application and fee deadline 10 Dec 2026 (5:00 PM), admission test 8 Jan 2027; RUET: applications open 12 Dec 2026 &ndash; 7 Jan 2027, admission test 28 Jan 2027; CUET (Chittagong): application window unconfirmed at drafting &mdash; preset will publish once its circular releases (distinct from Indian NTA CUET). Photo upload required on each portal: KUET photo approx. 300&times;300 px, max 200 KB, signature approx. 300&times;80 px, max 100 KB, .jpg/.png (<span class="font-mono">admission.kuet.ac.bd</span>, see the <a class="font-semibold text-primary underline" href="#kuet-admission-2026-27">KUET preset block</a> below); RUET photo 300&times;350 px, max 75 KB, signature 300&times;80 px, max 20 KB (<span class="font-mono">ruet.ac.bd</span>); CUET verification pending circular &mdash; source: official university admission circulars, checked 22 Nov 2026. Use the KUET and RUET presets below.
+              <strong>KUET, RUET &amp; CUET Admission 2026-27:</strong> The three engineering universities outside BUET run their own admission portals. KUET: application and fee deadline 10 Dec 2026 (5:00 PM), admission test 8 Jan 2027; RUET: applications open 12 Dec 2026 &ndash; 7 Jan 2027, admission test 28 Jan 2027; CUET (Chittagong): application window unconfirmed at drafting &mdash; preset will publish once its circular releases (distinct from Indian NTA CUET). Photo upload required on each portal: KUET photo approx. 300&times;300 px, max 200 KB, signature approx. 300&times;80 px, max 100 KB, .jpg/.png (<span class="font-mono">admission.kuet.ac.bd</span>, use our dedicated <a class="font-semibold text-primary underline" href="/bd/kuet-admission-photo-signature-resizer/">KUET Admission Resizer</a> or see the <a class="font-semibold text-primary underline" href="#kuet-admission-2026-27">KUET preset block</a> below); RUET photo 300&times;350 px, max 75 KB, signature 300&times;80 px, max 20 KB (<span class="font-mono">ruet.ac.bd</span>); CUET verification pending circular &mdash; source: official university admission circulars, checked 22 Nov 2026. Use the KUET and RUET presets below.
             </li>
             <li>
               <strong>Dhaka University (DU EIS &mdash; applications 11–25 Nov 2026):</strong> independent portal rule for 2026-27 &mdash; photo at least 450×550 px and at least 20 KB, JPG, plain white background, at <span class="font-mono">admission.eis.du.ac.bd</span> (not the Teletalk 300×300 standard). Use the Dhaka University preset below.
@@ -231,13 +231,16 @@ const keywordsContent = "teletalk photo resizer 300x300, teletalk signature resi
               <strong>Rajshahi University (RU &mdash; closed 30 Nov 2026):</strong> applications ran 15–30 Nov 2026; photo 300×400 px, JPG up to 100 KB, white background, at <span class="font-mono">admission.ru.ac.bd</span>.
             </li>
             <li>
-              <strong>Agricultural Universities Admission 2026-27 (9 universities, combined cluster &mdash; applications open 25 Nov 2026):</strong> Combined admission test covers nine public agricultural universities. Photo upload required on the cluster portal: JPG, plain white background, max 50 KB (the limit reported for the 2026-27 circular). The 300&times;300 px photo canvas and the 300&times;80 px, max 60 KB signature preset are tool settings, not figures confirmed from the 2026-27 guideline &mdash; check the circular on <span class="font-mono">acas.edu.bd</span> before you upload. Use the BD Agricultural Universities presets below.
+              <strong>Agricultural Universities Admission 2026-27 (9 universities, combined cluster &mdash; open 25 Nov – 15 Dec 2026):</strong> 3,795 seats across nine public agricultural universities; test 2 Jan 2027 (11 AM–12 PM). Photo upload required on <span class="font-mono">acas.edu.bd</span>: JPG, plain white background, max 50 KB (face &amp; ears clear). The 300&times;300 px photo canvas and optional 300&times;80 px (&le;60 KB) signature preset are tool settings &mdash; check the circular before uploading. Open our dedicated <a class="font-semibold text-primary underline" href="/bd/agri-cluster-photo-resizer/">Agri Cluster (ACAS) Photo Resizer</a>.
             </li>
             <li>
               <strong>Bangladesh Police (SI &amp; TRC Recruitments):</strong> Follows standard Teletalk 300×300 px (≤100 KB) and 300×80 px (≤60 KB) on <span class="font-mono">police.teletalk.com.bd</span>. Candidates can resize directly using the <a class="font-semibold text-primary underline" href="/teletalk-photo-signature-resize/">Teletalk Tool</a>.
             </li>
             <li>
               <strong>Medical (DGME MBBS &amp; BDS 2026–27):</strong> Circular delayed beyond initial 15–18 Nov estimate; applications awaited on <span class="font-mono">dgme.teletalk.com.bd</span> (strictly requires color photos with both ears visible; monochrome scans are rejected). Use the dedicated <a class="font-semibold text-primary underline" href="/bd/medical-admission-photo-resizer/">Medical Admission Resizer</a>.
+            </li>
+            <li>
+              <strong>Jahangirnagar University (JU Admission 2026–27 &mdash; open 22 Nov – 15 Dec 2026):</strong> 1,848 seats (~219,399 applicants last cycle); applications close 15 Dec (11:59 PM) on <span class="font-mono">admission.juniv.edu</span>; admit card from 25 Dec. Photo 300&times;300 px (&le;100 KB JPG) &amp; signature 300&times;80 px (&le;60 KB JPG). Use the dedicated <a class="font-semibold text-primary underline" href="/bd/ju-admission-photo-signature-resizer/">JU Admission Photo &amp; Signature Resizer</a>.
             </li>
           </ul>
         </div>
@@ -312,45 +315,37 @@ const keywordsContent = "teletalk photo resizer 300x300, teletalk signature resi
           </a>
 
           <!-- 7. Agricultural Universities Cluster (ACAS) -->
-          <a href="/?preset=agri-cluster-photo-bd#tool-workspace" class="group p-5 bg-card hover:bg-muted/50 rounded-2xl border border-border hover:border-emerald-500/40 transition space-y-3 shadow-sm flex flex-col justify-between">
+          <a href="/bd/agri-cluster-photo-resizer/" class="group p-5 bg-card hover:bg-muted/50 rounded-2xl border border-border hover:border-emerald-500/40 transition space-y-3 shadow-sm flex flex-col justify-between">
             <div class="space-y-2">
               <div class="w-10 h-10 rounded-xl bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 flex items-center justify-center font-bold text-lg">🌾</div>
               <h3 class="font-bold text-foreground group-hover:text-primary transition text-base">Agricultural Universities (ACAS)</h3>
-              <p class="text-xs text-muted-foreground leading-relaxed">Photo JPG ≤50 KB (300×300 px tool setting) &amp; optional 300×80 px (≤60 KB) signature | acas.edu.bd 9-university combined cluster.</p>
-              <p class="text-xs font-medium text-emerald-700 dark:text-emerald-300 leading-snug">Applications open 25 November 2026.</p>
+              <p class="text-xs text-muted-foreground leading-relaxed">Photo JPG ≤50 KB (300×300 px tool setting) &amp; optional 300×80 px (≤60 KB) signature | acas.edu.bd · 3,795 seats (9 universities).</p>
+              <p class="text-xs font-medium text-emerald-700 dark:text-emerald-300 leading-snug">Applications 25 Nov – 15 Dec 2026 · Test 2 Jan 2027.</p>
             </div>
             <span class="inline-flex items-center text-xs font-semibold text-primary">Open Agri Cluster Tool &rarr;</span>
           </a>
 
           <!-- 8. BUET Undergraduate Admission -->
-          <div class="p-5 bg-card rounded-2xl border border-border space-y-3 shadow-sm flex flex-col justify-between">
+          <a href="/bd/buet-admission-photo-signature-resizer/" class="group p-5 bg-card hover:bg-muted/50 rounded-2xl border border-border hover:border-blue-500/40 transition space-y-3 shadow-sm flex flex-col justify-between">
             <div class="space-y-2">
               <div class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-600 dark:text-blue-400 flex items-center justify-center font-bold text-lg">🏛️</div>
-              <h3 class="font-bold text-foreground text-base">BUET Undergraduate Admission</h3>
+              <h3 class="font-bold text-foreground group-hover:text-primary transition text-base">BUET Undergraduate Admission</h3>
               <p class="text-xs text-muted-foreground leading-relaxed">350×450 px (≤100 KB) photo &amp; 300×80 px (≤20 KB) signature | buet.ac.bd · 1,309 engineering seats.</p>
               <p class="text-xs font-medium text-blue-700 dark:text-blue-300 leading-snug">Applications 1 Dec 2026 – 7 Jan 2027 (15:00) · Test 1 Feb 2027.</p>
             </div>
-            <div class="flex flex-wrap gap-2 text-xs font-semibold">
-              <a href="/?preset=buet-admission-photo-bd#tool-workspace" class="text-primary hover:underline">Photo Tool &rarr;</a>
-              <span class="text-muted-foreground">·</span>
-              <a href="/?preset=buet-admission-sign-bd#tool-workspace" class="text-primary hover:underline">Signature Tool &rarr;</a>
-            </div>
-          </div>
+            <span class="inline-flex items-center text-xs font-semibold text-primary">Open BUET Photo &amp; Sign Tool &rarr;</span>
+          </a>
 
           <!-- 9. KUET Admission -->
-          <div class="p-5 bg-card rounded-2xl border border-border space-y-3 shadow-sm flex flex-col justify-between">
+          <a href="/bd/kuet-admission-photo-signature-resizer/" class="group p-5 bg-card hover:bg-muted/50 rounded-2xl border border-border hover:border-indigo-500/40 transition space-y-3 shadow-sm flex flex-col justify-between">
             <div class="space-y-2">
               <div class="w-10 h-10 rounded-xl bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 flex items-center justify-center font-bold text-lg">⚙️</div>
-              <h3 class="font-bold text-foreground text-base">KUET Admission 2026-27 &mdash; Photo 300×300 (max 200 KB) · Signature 300×80 (max 100 KB)</h3>
+              <h3 class="font-bold text-foreground group-hover:text-primary transition text-base">KUET Admission 2026-27 &mdash; Photo 300×300 (max 200 KB) · Signature 300×80 (max 100 KB)</h3>
               <p class="text-xs text-muted-foreground leading-relaxed">Khulna University of Engineering &amp; Technology | admission.kuet.ac.bd · 1,105 seats.</p>
               <p class="text-xs font-medium text-indigo-700 dark:text-indigo-300 leading-snug">Applications 10 Nov – 10 Dec 2026 (5:00 PM) · Test 8 Jan 2027.</p>
             </div>
-            <div class="flex flex-wrap gap-2 text-xs font-semibold">
-              <a href="/?preset=kuet-admission-photo-bd#tool-workspace" class="text-primary hover:underline">Photo Tool &rarr;</a>
-              <span class="text-muted-foreground">·</span>
-              <a href="/?preset=kuet-admission-sign-bd#tool-workspace" class="text-primary hover:underline">Signature Tool &rarr;</a>
-            </div>
-          </div>
+            <span class="inline-flex items-center text-xs font-semibold text-primary">Open KUET Photo &amp; Sign Tool &rarr;</span>
+          </a>
 
           <!-- 9b. RUET Admission -->
           <div class="p-5 bg-card rounded-2xl border border-border space-y-3 shadow-sm flex flex-col justify-between">
@@ -416,19 +411,15 @@ const keywordsContent = "teletalk photo resizer 300x300, teletalk signature resi
           </div>
 
           <!-- 14. Jahangirnagar University (JU) -->
-          <div class="p-5 bg-card rounded-2xl border border-border space-y-3 shadow-sm flex flex-col justify-between">
+          <a href="/bd/ju-admission-photo-signature-resizer/" class="group p-5 bg-card hover:bg-muted/50 rounded-2xl border border-border hover:border-indigo-500/40 transition space-y-3 shadow-sm flex flex-col justify-between">
             <div class="space-y-2">
               <div class="w-10 h-10 rounded-xl bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 flex items-center justify-center font-bold text-lg">🎓</div>
-              <h3 class="font-bold text-foreground text-base">Jahangirnagar University (JU)</h3>
+              <h3 class="font-bold text-foreground group-hover:text-primary transition text-base">Jahangirnagar University (JU)</h3>
               <p class="text-xs text-muted-foreground leading-relaxed">300×300 px photo (≤100 KB JPG) &amp; 300×80 px signature (≤60 KB JPG) | admission.juniv.edu portal (Teletalk standard).</p>
               <p class="text-xs font-medium text-indigo-700 dark:text-indigo-300 leading-snug">Applications 22 Nov – 15 Dec 2026 (23:59) · 1,848 seats.</p>
             </div>
-            <div class="flex flex-wrap gap-2 text-xs font-semibold">
-              <a href="/?preset=ju-admission-photo-bd#tool-workspace" class="text-primary hover:underline">Photo Tool &rarr;</a>
-              <span class="text-muted-foreground">·</span>
-              <a href="/?preset=ju-admission-sign-bd#tool-workspace" class="text-primary hover:underline">Signature Tool &rarr;</a>
-            </div>
-          </div>
+            <span class="inline-flex items-center text-xs font-semibold text-primary">Open JU Photo &amp; Sign Tool &rarr;</span>
+          </a>
         </div>
       </section>
 
@@ -453,13 +444,13 @@ const keywordsContent = "teletalk photo resizer 300x300, teletalk signature resi
             <span class="text-xs font-bold uppercase tracking-wider text-blue-700 dark:text-blue-300">Photo</span>
             <p class="text-sm text-foreground font-semibold">350 × 450 px · JPG/JPEG · max 100 KB</p>
             <p class="text-xs text-muted-foreground">Recent colour passport-size photo, white background. No writing or attestation on the photo; no blur or distortion.</p>
-            <a href="/?preset=buet-admission-photo-bd#tool-workspace" class="inline-flex text-xs font-bold text-primary hover:underline">Open BUET Photo Preset &rarr;</a>
+            <a href="/bd/buet-admission-photo-signature-resizer/" class="inline-flex text-xs font-bold text-primary hover:underline">Open BUET Photo Resizer &rarr;</a>
           </div>
           <div class="p-4 rounded-xl border border-blue-500/20 bg-blue-500/5 space-y-1.5">
             <span class="text-xs font-bold uppercase tracking-wider text-blue-700 dark:text-blue-300">Signature</span>
             <p class="text-sm text-foreground font-semibold">300 × 80 px · JPG/JPEG · max 20 KB</p>
             <p class="text-xs text-muted-foreground">Scanned or photographed, white background, no blur or distortion. Photo and signature are matched against you in the exam hall.</p>
-            <a href="/?preset=buet-admission-sign-bd#tool-workspace" class="inline-flex text-xs font-bold text-primary hover:underline">Open BUET Signature Preset &rarr;</a>
+            <a href="/bd/buet-admission-photo-signature-resizer/#tool-workspace" class="inline-flex text-xs font-bold text-primary hover:underline">Open BUET Signature Resizer &rarr;</a>
           </div>
         </div>
 
@@ -521,13 +512,13 @@ const keywordsContent = "teletalk photo resizer 300x300, teletalk signature resi
             <span class="text-xs font-bold uppercase tracking-wider text-indigo-700 dark:text-indigo-300">Photo</span>
             <p class="text-sm text-foreground font-semibold">≈300 × 300 px · .jpg/.png · max 200 KB</p>
             <p class="text-xs text-muted-foreground">Recent colour photograph, no blur or distortion. KUET states no background colour &mdash; a plain background is our guidance, not a KUET rule.</p>
-            <a href="/?preset=kuet-admission-photo-bd#tool-workspace" class="inline-flex text-xs font-bold text-primary hover:underline">Open KUET Photo Preset &rarr;</a>
+            <a href="/bd/kuet-admission-photo-signature-resizer/" class="inline-flex text-xs font-bold text-primary hover:underline">Open KUET Photo Resizer &rarr;</a>
           </div>
           <div class="p-4 rounded-xl border border-indigo-500/20 bg-indigo-500/5 space-y-1.5">
             <span class="text-xs font-bold uppercase tracking-wider text-indigo-700 dark:text-indigo-300">Signature</span>
             <p class="text-sm text-foreground font-semibold">≈300 × 80 px · .jpg/.png · max 100 KB</p>
             <p class="text-xs text-muted-foreground">No blur or distortion. Photo and signature are matched at the examination hall.</p>
-            <a href="/?preset=kuet-admission-sign-bd#tool-workspace" class="inline-flex text-xs font-bold text-primary hover:underline">Open KUET Signature Preset &rarr;</a>
+            <a href="/bd/kuet-admission-photo-signature-resizer/#tool-workspace" class="inline-flex text-xs font-bold text-primary hover:underline">Open KUET Signature Resizer &rarr;</a>
           </div>
         </div>
 

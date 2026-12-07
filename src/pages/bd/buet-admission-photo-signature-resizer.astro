@@ -1,0 +1,340 @@
+---
+// src/pages/bd/buet-admission-photo-signature-resizer.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import { SignatureTool } from '../../components/SignatureTool';
+import FaqSection from '../../components/FaqSection.astro';
+import ExamSpecsTable from '../../components/ExamSpecsTable.astro';
+import CountryBlogSection from '../../components/CountryBlogSection.astro';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "BUET Admission 2026-27 Photo & Signature Resizer (350×450 / 300×80) | SignResize";
+const pageDescription = "Resize photo to 350x450 px (max 100 KB) and signature to 300x80 px (max 20 KB) in JPG for BUET Undergraduate Admission 2026-27 (www.buet.ac.bd). Applications open 1 Dec 2026 – 7 Jan 2027 (1,309 seats); test 1 Feb 2027.";
+const canonicalUrl = "https://signresize.in/bd/buet-admission-photo-signature-resizer/";
+const ogImageUrl = "https://signresize.in/buet-admission-resizer-preview.jpg";
+const keywordsContent = "buet admission photo resizer, buet photo size 350x450, buet signature resize 300x80 20kb, buet admission 2026-27 photo size, buet.ac.bd photo crop, বুয়েট ভর্তি ছবির মাপ";
+
+const buetFaqs = [
+  {
+    q: "What photo size does BUET require for 2026-27 admission?",
+    summary: "BUET mandates a recently taken colour passport-size portrait photo measuring 350 × 450 pixels, maximum 100 KB, in JPG/JPEG format with a plain white background.",
+    details: "BUET specifies a maximum file size only (100 KB) with no minimum KB floor. Do not include any writing or attestation stamp on the photo."
+  },
+  {
+    q: "What signature size does BUET require for 2026-27?",
+    summary: "The applicant signature must be 300 × 80 pixels, maximum 20 KB, in JPG/JPEG format on a white background.",
+    details: "BUET allows the signature to be either scanned or photographed cleanly, as long as there is no blur or distortion because both files are checked in the exam hall."
+  },
+  {
+    q: "Is the old 300×350 pixel / 75 KB BUET photo size still valid?",
+    summary: "No — 300 × 350 px (max 75 KB) was BUET's 2025-26 specification and is still repeated on older blogs.",
+    details: "Per the 2026-27 BUET Undergraduate Admission Guidelines (Part 1, Section 5 STEP 1 & Section 6), BUET updated the photograph dimension to 350 × 450 pixels and raised the file cap to 100 KB."
+  },
+  {
+    q: "When do BUET 2026-27 applications and fee payments close?",
+    summary: "Online applications run from 1 December 2026 to 7 January 2027 (3:00 PM) for 1,309 seats on www.buet.ac.bd, with the admission test on 1 February 2027.",
+    details: "Application fee payment closes 8 January 2027 at 3:00 PM (Group ক ৳1,500 · Group খ ৳2,000)."
+  },
+  {
+    q: "How do I resize a BUET signature under 20 KB without making it blurry?",
+    summary: "Crop tightly around the inked signature first before switching the tool toggle on this page to Signature (300×80 px, ≤20 KB).",
+    details: "Because 20 KB is tighter than the 60 KB Teletalk signature ceiling, cropping out excess white paper margin lets SignResize preserve crisp black ink strokes below 20 KB."
+  },
+  {
+    q: "বুয়েট (BUET) ২০২৬–২৭ ভর্তি পরীক্ষায় ছবি ও স্বাক্ষরের মাপ কত?",
+    summary: "বুয়েট ২০২৬–২৭ ভর্তি আবেদনে রঙিন ছবির সাইজ ৩৫০ × ৪৫০ পিক্সেল (সর্বোচ্চ ১০০ KB) এবং স্বাক্ষরের সাইজ ৩০০ × ৮০ পিক্সেল (সর্বোচ্চ ২০ KB) হতে হবে।",
+    details: "উভয় ফাইল JPG/JPEG ফরম্যাটে এবং সাদা ব্যাকগ্রাউন্ডে হতে হবে। ছবিতে কোনো লেখা বা সত্যায়ন সিল থাকা যাবে না এবং ছবি বা স্বাক্ষর ঝাপসা হলে চলবে না।"
+  }
+];
+---
+
+<!doctype html>
+<html lang="en-BD" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <meta name="author" content="SignResize.in" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+
+    <!-- Hreflang Tags -->
+    <link rel="alternate" hreflang="en-BD" href={canonicalUrl} />
+    <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
+
+    <!-- Open Graph (OG) Meta Tags -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:locale" content="en_BD" />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="675" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <!-- Web Fonts & Favicons -->
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#1d4ed8" />
+
+    <!-- Schema.org WebApplication JSON-LD -->
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "BUET Undergraduate Admission Photo & Signature Resizer",
+      "url": canonicalUrl,
+      "image": ogImageUrl,
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "description": pageDescription,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "BDT"
+      },
+      "featureList": [
+        "350x450 px BUET 2026-27 Photo Resizer (≤100 KB JPG)",
+        "300x80 px BUET 2026-27 Signature Resizer (≤20 KB JPG)",
+        "Zero Server Upload - 100% Browser-Based Privacy",
+        "Verified against BUET UG Guidelines Part 1 §5 & §6"
+      ]
+    })} />
+
+    <!-- Schema.org HowTo JSON-LD (FAQPage JSON-LD is rendered cleanly by FaqSection) -->
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "How to Resize Photo & Signature for BUET Admission 2026-27",
+      "description": "Crop and compress BUET undergraduate admission photo (350×450 px, max 100 KB) and signature (300×80 px, max 20 KB) to JPG in your browser.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "Upload Photo on BUET 350×450 px Portrait Preset",
+          "text": "Select or drop your recent colour passport photo. The canvas locks to 350×450 px and stays at or below 100 KB JPG.",
+          "url": canonicalUrl
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Switch Mode to Signature for 300×80 px (≤20 KB)",
+          "text": "Toggle the tool mode to Signature to switch directly to the BUET 300×80 px preset capped at 20 KB JPG.",
+          "url": canonicalUrl
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Upload to BUET Admission Portal before 7 Jan 2027",
+          "text": "Download both JPG files and submit them on www.buet.ac.bd before the 7 January 2027 (3:00 PM) application deadline.",
+          "url": canonicalUrl
+        }
+      ]
+    })} />
+  </head>
+
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased selection:bg-primary/20 selection:text-primary">
+    <Header />
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <!-- Tool Page Header with Selector Dropdown -->
+      <section class="space-y-4">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="space-y-2">
+            <div class="flex flex-wrap items-center gap-2">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-blue-500/10 text-blue-700 dark:text-blue-300 border border-blue-500/20">
+                <svg class="w-4 h-2.5 rounded-xs shadow-2xs shrink-0 inline-block" viewBox="0 0 20 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="20" height="12" fill="#006a4e" rx="1" />
+                  <circle cx="9" cy="6" r="4" fill="#f42a41" />
+                </svg>
+                <span>BUET Admission Portal (www.buet.ac.bd)</span>
+              </div>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25">
+                Applications Live 1 Dec 2026 – 7 Jan 2027 · 1,309 Seats
+              </span>
+            </div>
+            <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-foreground">
+              BUET Admission Photo &amp; Signature Resizer <span class="text-primary">(350×450 / 300×80)</span>
+            </h1>
+            <div class="text-xs font-semibold text-amber-700 dark:text-amber-400">
+              বুয়েট (BUET) ভর্তি পরীক্ষা ২০২৬–২৭ রঙিন ছবি ৩৫০×৪৫০ পিক্সেল (সর্বোচ্চ ১০০ KB) ও স্বাক্ষর ৩০০×৮০ পিক্সেল (সর্বোচ্চ ২০ KB)
+            </div>
+            <p class="text-muted-foreground text-sm sm:text-base max-w-3xl">
+              BUET Undergraduate Admission 2026-27: calibrated portrait cropping and JPG compression for <span class="font-medium text-foreground">www.buet.ac.bd</span> — new <span class="font-medium text-foreground">350×450 px (max 100 KB)</span> photo and tight <span class="font-medium text-foreground">300×80 px (max 20 KB)</span> signature. Runs 100% locally in your browser.
+            </p>
+          </div>
+
+          <!-- Quick Dropdown Hub Selector -->
+          <div class="w-full md:w-auto min-w-[280px] bg-card p-3 rounded-xl border border-border shadow-sm">
+            <label for="bd-tool-select" class="block text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-1.5">
+              Select Bangladesh Portal Tool:
+            </label>
+            <select
+              id="bd-tool-select"
+              class="w-full bg-background border border-input text-foreground rounded-lg px-3 py-2 text-sm font-medium focus:ring-2 focus:ring-primary focus:outline-none cursor-pointer"
+              onchange="if(this.value) window.location.href=this.value;"
+            >
+              <option value="/bd/">Bangladesh Main Hub</option>
+              <option value="/teletalk-photo-signature-resize/">Teletalk Photo &amp; Signature</option>
+              <option value="/bd/agri-cluster-photo-resizer/">Agri Cluster ACAS (≤50 KB JPG)</option>
+              <option value="/bd/buet-admission-photo-signature-resizer/" selected>BUET Admission (350×450 / 300×80)</option>
+              <option value="/bd/kuet-admission-photo-signature-resizer/">KUET Admission (300×300 / 300×80)</option>
+              <option value="/bd/ju-admission-photo-signature-resizer/">Jahangirnagar University (JU 300×300 / 300×80)</option>
+              <option value="/bd/medical-admission-photo-resizer/">DGME Medical MBBS/BDS Admission</option>
+              <option value="/bd/bcs-photo-signature-resizer/">BCS &amp; BPSC (300×300 / 300×80 px)</option>
+              <option value="/bd/bangladesh-bank-photo-signature-resizer/">Bangladesh Bank (600×600 / 300×80 px)</option>
+              <option value="/bd/primary-teacher-dpe-photo-resizer/">DPE Primary Assistant Teacher</option>
+              <option value="/bd/ntrca-photo-signature-resizer/">NTRCA Teacher Registration</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <!-- Admission 2026-27 Schedule & Upload Spec Block -->
+      <section aria-labelledby="buet-admission-2026-27-heading" class="rounded-2xl border border-blue-500/25 bg-card p-4 sm:p-6 shadow-sm space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="space-y-1">
+            <p class="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-blue-400">Admission 2026-27 · Bangladesh University of Engineering and Technology</p>
+            <h2 id="buet-admission-2026-27-heading" class="text-lg sm:text-xl font-bold text-foreground">
+              BUET 2026-27 Timeline &amp; Photo / Signature Specifications (Updated from 300×350)
+            </h2>
+          </div>
+          <a href="#tool-workspace" class="inline-flex min-h-11 items-center justify-center rounded-xl bg-primary px-4 py-2 text-xs sm:text-sm font-bold text-primary-foreground hover:opacity-90 transition shrink-0">
+            Resize Photo &amp; Signature ↓
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs sm:text-sm">
+          <div class="rounded-xl border border-blue-500/30 bg-blue-500/10 p-3 space-y-0.5">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-blue-800 dark:text-blue-200">Online Applications &amp; Fee</div>
+            <div class="font-bold text-blue-700 dark:text-blue-300">1 Dec 2026 – 7 Jan 2027</div>
+            <div class="text-xs text-muted-foreground">Apply by 7 Jan (3:00 PM) · Fee by 8 Jan (3:00 PM) · ক ৳1,500 / খ ৳2,000</div>
+          </div>
+          <div class="rounded-xl border border-border bg-muted/40 p-3 space-y-0.5">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">Seats &amp; Applicants</div>
+            <div class="font-bold text-foreground">1,309 Engineering &amp; Arch Seats</div>
+            <div class="text-xs text-muted-foreground">~47,000–52,000 applicants across recent cycles</div>
+          </div>
+          <div class="rounded-xl border border-border bg-muted/40 p-3 space-y-0.5">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">Admission Test Date</div>
+            <div class="font-bold text-foreground">1 February 2027</div>
+            <div class="text-xs text-muted-foreground">Source: BUET UG Guidelines 2026-27 §5 + §6 (<span class="font-mono text-foreground">buet.ac.bd</span>)</div>
+          </div>
+        </div>
+
+        <div class="overflow-x-auto rounded-xl border border-border">
+          <table class="w-full text-left text-xs sm:text-sm">
+            <caption class="sr-only">BUET Undergraduate Admission 2026-27 Photo and Signature Upload Specifications</caption>
+            <thead class="bg-muted text-foreground font-semibold">
+              <tr>
+                <th scope="col" class="p-3">Upload File</th>
+                <th scope="col" class="p-3">2026-27 Dimensions</th>
+                <th scope="col" class="p-3">Max File Size</th>
+                <th scope="col" class="p-3">Format &amp; Portal Rules</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border">
+              <tr>
+                <th scope="row" class="p-3 font-bold text-foreground">Passport Photograph</th>
+                <td class="p-3 font-mono font-bold text-primary">350 × 450 px <span class="text-xs font-normal text-muted-foreground">(raised from 300×350)</span></td>
+                <td class="p-3 font-mono font-semibold text-emerald-700 dark:text-emerald-400">Max 100 KB (no min)</td>
+                <td class="p-3 text-muted-foreground">JPG/JPEG, recent colour passport photo, white background, no writing or attestation, no blur or distortion.</td>
+              </tr>
+              <tr>
+                <th scope="row" class="p-3 font-bold text-foreground">Applicant Signature</th>
+                <td class="p-3 font-mono font-bold text-primary">300 × 80 px</td>
+                <td class="p-3 font-mono font-semibold text-emerald-700 dark:text-emerald-400">Max 20 KB (no min)</td>
+                <td class="p-3 text-muted-foreground">JPG/JPEG, white background, scanned or photographed cleanly without blur; matched at exam hall.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Signature Tool Canvas Widget loaded with BUET Photo preset (toggleable to BUET Signature) -->
+      <section id="tool-workspace" class="scroll-mt-20 bg-card rounded-2xl p-4 sm:p-6 border border-border shadow-sm">
+        <SignatureTool client:idle initialPresetId="buet-admission-photo-bd" initialMode="photo" />
+      </section>
+
+      <!-- Educational & Troubleshooting Guide Section -->
+      <section class="space-y-6 pt-6 border-t border-border">
+        <div class="bg-card rounded-2xl p-6 sm:p-8 border border-border space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-border/80 pb-3">
+            <div>
+              <span class="text-xs font-bold text-amber-600 dark:text-amber-400 uppercase tracking-wider">বুয়েট ভর্তি নির্দেশিকা ২০২৬–২৭</span>
+              <h2 class="text-2xl font-bold text-foreground">
+                BUET 2026-27 Photo (350×450) &amp; Signature (≤20 KB) Upload Rules
+              </h2>
+            </div>
+            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
+              Spec Checked · 2026-27 Circular
+            </span>
+          </div>
+
+          <p class="text-muted-foreground leading-relaxed">
+            Unlike Bangladesh's Teletalk universities (which mostly use 300×300 px photos and 60 KB signatures), <strong class="text-foreground">BUET (buet.ac.bd)</strong> runs its own strict image validation for 2026-27: <strong class="text-foreground">350×450 pixels (max 100 KB)</strong> for the photograph and <strong class="text-foreground">300×80 pixels (max 20 KB)</strong> for the signature. Uploaded photos and signatures are verified in person in the admission exam hall.
+          </p>
+
+          <figure class="rounded-xl border border-border overflow-hidden bg-muted/20">
+            <img
+              src="/buet-admission-resizer-preview.jpg"
+              alt="BUET Admission 2026-27 Photo 350x450 px Max 100 KB and Signature 300x80 px Max 20 KB Visual Spec Guide"
+              width="1200"
+              height="675"
+              loading="lazy"
+              class="w-full h-auto max-w-4xl mx-auto block"
+            />
+            <figcaption class="px-4 py-2 text-xs text-muted-foreground text-center border-t border-border/60">
+              BUET Undergraduate Admission 2026-27 upload specification: 350×450 px portrait photo (≤100 KB JPG, no attestation) and 300×80 px signature (≤20 KB JPG, white background).
+            </figcaption>
+          </figure>
+
+          <div class="p-4 rounded-xl border border-rose-500/25 bg-rose-500/10 text-xs sm:text-sm space-y-1.5">
+            <strong class="text-rose-950 dark:text-rose-100">Top Mistakes That Cause BUET Upload Failures:</strong>
+            <ul class="list-disc pl-5 space-y-1 text-xs text-muted-foreground">
+              <li><strong class="text-foreground">Using Last Year's 300×350 Size:</strong> Many blogs still list 300×350 px / 75 KB from 2025-26. BUET raised the 2026-27 photo frame to <code>350×450 px</code> (7:9 portrait aspect ratio) and 100 KB max.</li>
+              <li><strong class="text-foreground">Signature Exceeding 20 KB:</strong> Teletalk signature presets stop at 60 KB, which BUET rejects. Always use the BUET Signature mode (≤20 KB) and crop tightly around your black-ink strokes.</li>
+              <li><strong class="text-foreground">Attestation Stamps or Name/Date Text:</strong> BUET explicitly forbids writing or attestation stamps anywhere on the photo.</li>
+              <li><strong class="text-foreground">Low-Light Blurry Phone Scans:</strong> Photographs and signatures are matched visually inside the exam hall; avoid flash glare or soft-focus shadows.</li>
+            </ul>
+          </div>
+
+          <!-- Related Bangladesh Engineering & Admission Links -->
+          <div class="p-4 rounded-xl border border-primary/20 bg-primary/5 text-xs sm:text-sm space-y-1.5">
+            <h3 class="font-bold text-foreground">Applying to Other Bangladesh Engineering &amp; Public Universities?</h3>
+            <p class="text-muted-foreground leading-relaxed">
+              KUET (<code>300×300</code>), RUET (<code>300×350</code>), and JU (<code>300×300</code>) each have different portal limits — compare presets on the
+              <a href="/bd/" class="text-primary underline font-bold">Bangladesh Tools Directory</a>,
+              <a href="/bd/ju-admission-photo-signature-resizer/" class="text-primary underline font-bold">Jahangirnagar University (JU) Resizer</a>, or
+              <a href="/bd/medical-admission-photo-resizer/" class="text-primary underline font-bold">DGME Medical Admission Resizer</a>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Specifications Table, Country Blog Section & FAQ Section -->
+      <section class="space-y-6">
+        <ExamSpecsTable country="BD" />
+        <CountryBlogSection country="BD" />
+        <FaqSection faqs={buetFaqs} title="Frequently Asked Questions (BUET Admission 2026-27)" />
+      </section>
+    </main>
+
+    <Footer />
+  </body>
+</html>

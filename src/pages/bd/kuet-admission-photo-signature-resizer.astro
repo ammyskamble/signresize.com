@@ -1,0 +1,339 @@
+---
+// src/pages/bd/kuet-admission-photo-signature-resizer.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import { SignatureTool } from '../../components/SignatureTool';
+import FaqSection from '../../components/FaqSection.astro';
+import ExamSpecsTable from '../../components/ExamSpecsTable.astro';
+import CountryBlogSection from '../../components/CountryBlogSection.astro';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "KUET Admission 2026-27 Photo & Signature Resizer (300×300 / 300×80) | SignResize";
+const pageDescription = "Resize photo to 300x300 px (max 200 KB) and signature to 300x80 px (max 100 KB) in JPG for KUET Undergraduate Admission 2026-27 (admission.kuet.ac.bd). Applications 10 Nov – 10 Dec 2026 (1,105 seats); test 8 Jan 2027.";
+const canonicalUrl = "https://signresize.in/bd/kuet-admission-photo-signature-resizer/";
+const ogImageUrl = "https://signresize.in/kuet-admission-resizer-preview.jpg";
+const keywordsContent = "kuet admission photo resizer, kuet photo size 300x300 200kb, kuet signature size 300x80 100kb, admission.kuet.ac.bd photo resize, kuet admission 2026-27 photo rules, কুয়েট ভর্তি ছবির মাপ";
+
+const kuetFaqs = [
+  {
+    q: "What photo size does KUET require for the 2026-27 application?",
+    summary: "KUET Admission Guidelines (§3 + §15) require a recent colour photograph measuring approximately 300 × 300 pixels, .jpg/.png format, maximum 200 KB.",
+    details: "SignResize outputs JPG at 300×300 px cleanly within the 200 KB cap (no minimum KB floor is published by KUET)."
+  },
+  {
+    q: "What signature size and file limit does KUET require?",
+    summary: "KUET specifies a specimen signature measuring approximately 300 × 80 pixels, .jpg/.png format, maximum 100 KB.",
+    details: "Unlike generic Teletalk portals (100 KB / 60 KB) or BUET (100 KB / 20 KB), KUET allows up to 200 KB for the photo and 100 KB for the signature, so you do not need to over-compress."
+  },
+  {
+    q: "Does KUET specify a background colour for the admission photo?",
+    summary: "No — the official KUET 2026-27 Admission Guidelines state dimensions, format (.jpg/.png), and max KB caps only, without naming a required background colour.",
+    details: "A plain neutral/light background with no writing, stamps, blur, or distortion is recommended so your face matches clearly when verified in the exam hall."
+  },
+  {
+    q: "Can I upload a PNG or must I convert to JPG for admission.kuet.ac.bd?",
+    summary: "Both .jpg and .png are accepted per KUET's Guidelines, and SignResize outputs standard JPG files accepted smoothly by the portal.",
+    details: "Using JPG also keeps file sizes well under KUET's 200 KB / 100 KB caps without losing facial or signature clarity."
+  },
+  {
+    q: "When do KUET 2026-27 applications close and when is the admission test?",
+    summary: "Online applications and fee payment close on 10 December 2026 at 5:00 PM on admission.kuet.ac.bd for 1,105 seats.",
+    details: "The KUET Undergraduate Admission Test is scheduled for Friday, 8 January 2027 (9:30 AM – 12:30 PM). Recent admission cycles recorded ~24,527 applicants."
+  },
+  {
+    q: "কুয়েট (KUET) ২০২৬–২৭ ভর্তি আবেদনে ছবি ও স্বাক্ষরের মাপ কত?",
+    summary: "কুয়েট (admission.kuet.ac.bd) ভর্তি নির্দেশিকা অনুযায়ী রঙিন ছবির সাইজ প্রায় ৩০০ × ৩০০ পিক্সেল (সর্বোচ্চ ২০০ KB) এবং স্বাক্ষরের সাইজ প্রায় ৩০০ × ৮০ পিক্সেল (সর্বোচ্চ ১০০ KB) হতে হবে।",
+    details: "ছবি ও স্বাক্ষর .jpg বা .png ফরম্যাটে হতে পারে এবং কোনো ঝাপসা বা বিকৃত ফাইল গ্রহণ করা হবে না — পরীক্ষার হলে এগুলো মিলিয়ে দেখা হয়।"
+  }
+];
+---
+
+<!doctype html>
+<html lang="en-BD" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <meta name="author" content="SignResize.in" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+
+    <!-- Hreflang Tags -->
+    <link rel="alternate" hreflang="en-BD" href={canonicalUrl} />
+    <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
+
+    <!-- Open Graph (OG) Meta Tags -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:locale" content="en_BD" />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="675" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <!-- Web Fonts & Favicons -->
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#4338ca" />
+
+    <!-- Schema.org WebApplication JSON-LD -->
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "KUET Undergraduate Admission Photo & Signature Resizer",
+      "url": canonicalUrl,
+      "image": ogImageUrl,
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "description": pageDescription,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "BDT"
+      },
+      "featureList": [
+        "300x300 px KUET 2026-27 Photo Resizer (≤200 KB JPG)",
+        "300x80 px KUET 2026-27 Signature Resizer (≤100 KB JPG)",
+        "Zero Server Upload - 100% Browser-Based Privacy",
+        "Checked against KUET Admission Guidelines 2026-27 §3 & §15"
+      ]
+    })} />
+
+    <!-- Schema.org HowTo JSON-LD (FAQPage JSON-LD is rendered cleanly by FaqSection) -->
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "How to Resize Photo & Signature for KUET Admission 2026-27",
+      "description": "Resize KUET admission photo (300×300 px, max 200 KB) and signature (300×80 px, max 100 KB) directly in your browser for admission.kuet.ac.bd.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "Upload Photo on the Pre-Locked KUET 300×300 px Preset",
+          "text": "Upload your recent colour photograph. The canvas locks to 300×300 px (1:1) within KUET's 200 KB limit.",
+          "url": canonicalUrl
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Switch Mode to Signature for 300×80 px (≤100 KB)",
+          "text": "Toggle the tool mode to Signature to load the KUET 300×80 px preset capped at 100 KB JPG.",
+          "url": canonicalUrl
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Upload Clean JPG Files to admission.kuet.ac.bd",
+          "text": "Download both unblurred JPG files and upload them in your KUET 2026-27 application profile.",
+          "url": canonicalUrl
+        }
+      ]
+    })} />
+  </head>
+
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased selection:bg-primary/20 selection:text-primary">
+    <Header />
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <!-- Tool Page Header with Selector Dropdown -->
+      <section class="space-y-4">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="space-y-2">
+            <div class="flex flex-wrap items-center gap-2">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/20">
+                <svg class="w-4 h-2.5 rounded-xs shadow-2xs shrink-0 inline-block" viewBox="0 0 20 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="20" height="12" fill="#006a4e" rx="1" />
+                  <circle cx="9" cy="6" r="4" fill="#f42a41" />
+                </svg>
+                <span>KUET Admission Portal (admission.kuet.ac.bd)</span>
+              </div>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25">
+                Applications 10 Nov – 10 Dec 2026 (5:00 PM) · 1,105 Seats
+              </span>
+            </div>
+            <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-foreground">
+              KUET Admission Photo &amp; Signature Resizer <span class="text-primary">(300×300 / 300×80)</span>
+            </h1>
+            <div class="text-xs font-semibold text-amber-700 dark:text-amber-400">
+              কুয়েট (KUET) ভর্তি পরীক্ষা ২০২৬–২৭ রঙিন ছবি ৩০০×৩০০ পিক্সেল (সর্বোচ্চ ২০০ KB) ও স্বাক্ষর ৩০০×৮০ পিক্সেল (সর্বোচ্চ ১০০ KB)
+            </div>
+            <p class="text-muted-foreground text-sm sm:text-base max-w-3xl">
+              KUET Undergraduate Admission 2026-27: calibrated photo &amp; signature cropping for <span class="font-medium text-foreground">admission.kuet.ac.bd</span> — photo <span class="font-medium text-foreground">≈300×300 px (max 200 KB)</span> and signature <span class="font-medium text-foreground">≈300×80 px (max 100 KB)</span> in JPG format. Client-side processing with zero server upload.
+            </p>
+          </div>
+
+          <!-- Quick Dropdown Hub Selector -->
+          <div class="w-full md:w-auto min-w-[280px] bg-card p-3 rounded-xl border border-border shadow-sm">
+            <label for="bd-tool-select" class="block text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-1.5">
+              Select Bangladesh Portal Tool:
+            </label>
+            <select
+              id="bd-tool-select"
+              class="w-full bg-background border border-input text-foreground rounded-lg px-3 py-2 text-sm font-medium focus:ring-2 focus:ring-primary focus:outline-none cursor-pointer"
+              onchange="if(this.value) window.location.href=this.value;"
+            >
+              <option value="/bd/">Bangladesh Main Hub</option>
+              <option value="/teletalk-photo-signature-resize/">Teletalk Photo &amp; Signature</option>
+              <option value="/bd/agri-cluster-photo-resizer/">Agri Cluster ACAS (≤50 KB JPG)</option>
+              <option value="/bd/buet-admission-photo-signature-resizer/">BUET Admission (350×450 / 300×80)</option>
+              <option value="/bd/kuet-admission-photo-signature-resizer/" selected>KUET Admission (300×300 / 300×80)</option>
+              <option value="/bd/ju-admission-photo-signature-resizer/">Jahangirnagar University (JU 300×300 / 300×80)</option>
+              <option value="/bd/medical-admission-photo-resizer/">DGME Medical MBBS/BDS Admission</option>
+              <option value="/bd/bcs-photo-signature-resizer/">BCS &amp; BPSC (300×300 / 300×80 px)</option>
+              <option value="/bd/bangladesh-bank-photo-signature-resizer/">Bangladesh Bank (600×600 / 300×80 px)</option>
+              <option value="/bd/primary-teacher-dpe-photo-resizer/">DPE Primary Assistant Teacher</option>
+              <option value="/bd/ntrca-photo-signature-resizer/">NTRCA Teacher Registration</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <!-- Admission 2026-27 Schedule & Upload Spec Block -->
+      <section aria-labelledby="kuet-admission-2026-27-heading" class="rounded-2xl border border-indigo-500/25 bg-card p-4 sm:p-6 shadow-sm space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="space-y-1">
+            <p class="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Admission 2026-27 · Khulna University of Engineering &amp; Technology</p>
+            <h2 id="kuet-admission-2026-27-heading" class="text-lg sm:text-xl font-bold text-foreground">
+              KUET 2026-27 Schedule &amp; Photo / Signature Specifications
+            </h2>
+          </div>
+          <a href="#tool-workspace" class="inline-flex min-h-11 items-center justify-center rounded-xl bg-primary px-4 py-2 text-xs sm:text-sm font-bold text-primary-foreground hover:opacity-90 transition shrink-0">
+            Resize Photo &amp; Signature ↓
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs sm:text-sm">
+          <div class="rounded-xl border border-indigo-500/30 bg-indigo-500/10 p-3 space-y-0.5">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-indigo-800 dark:text-indigo-200">Application Deadline</div>
+            <div class="font-bold text-indigo-700 dark:text-indigo-300">10 Nov – 10 Dec 2026</div>
+            <div class="text-xs text-muted-foreground">Application &amp; fee close 10 Dec (5:00 PM) · <span class="font-mono text-foreground">admission.kuet.ac.bd</span></div>
+          </div>
+          <div class="rounded-xl border border-border bg-muted/40 p-3 space-y-0.5">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">Seats &amp; Applicants</div>
+            <div class="font-bold text-foreground">1,105 Engineering Seats</div>
+            <div class="text-xs text-muted-foreground">~24,527 applicants in the previous admission cycle</div>
+          </div>
+          <div class="rounded-xl border border-border bg-muted/40 p-3 space-y-0.5">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">Admission Test Date</div>
+            <div class="font-bold text-foreground">8 January 2027 (Friday)</div>
+            <div class="text-xs text-muted-foreground">9:30 AM – 12:30 PM · Source: KUET Admission Guidelines §3 + §15</div>
+          </div>
+        </div>
+
+        <div class="overflow-x-auto rounded-xl border border-border">
+          <table class="w-full text-left text-xs sm:text-sm">
+            <caption class="sr-only">KUET Undergraduate Admission 2026-27 Photo and Signature Upload Specifications</caption>
+            <thead class="bg-muted text-foreground font-semibold">
+              <tr>
+                <th scope="col" class="p-3">Upload File</th>
+                <th scope="col" class="p-3">Dimensions</th>
+                <th scope="col" class="p-3">Max File Size</th>
+                <th scope="col" class="p-3">Format &amp; Portal Rules</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border">
+              <tr>
+                <th scope="row" class="p-3 font-bold text-foreground">Recent Colour Photo</th>
+                <td class="p-3 font-mono font-bold text-primary">≈ 300 × 300 px</td>
+                <td class="p-3 font-mono font-semibold text-emerald-700 dark:text-emerald-400">Max 200 KB (no min)</td>
+                <td class="p-3 text-muted-foreground">.jpg / .png accepted (JPG exported); no blur or distortion. No mandatory background colour specified (plain advised).</td>
+              </tr>
+              <tr>
+                <th scope="row" class="p-3 font-bold text-foreground">Specimen Signature</th>
+                <td class="p-3 font-mono font-bold text-primary">≈ 300 × 80 px</td>
+                <td class="p-3 font-mono font-semibold text-emerald-700 dark:text-emerald-400">Max 100 KB (no min)</td>
+                <td class="p-3 text-muted-foreground">.jpg / .png accepted (JPG exported); clean dark ink scan with no blur; matched at exam hall.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Signature Tool Canvas Widget loaded with KUET Photo preset (toggleable to KUET Signature) -->
+      <section id="tool-workspace" class="scroll-mt-20 bg-card rounded-2xl p-4 sm:p-6 border border-border shadow-sm">
+        <SignatureTool client:idle initialPresetId="kuet-admission-photo-bd" initialMode="photo" />
+      </section>
+
+      <!-- Educational & Troubleshooting Guide Section -->
+      <section class="space-y-6 pt-6 border-t border-border">
+        <div class="bg-card rounded-2xl p-6 sm:p-8 border border-border space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-2 border-b border-border/80 pb-3">
+            <div>
+              <span class="text-xs font-bold text-amber-600 dark:text-amber-400 uppercase tracking-wider">কুয়েট ভর্তি নির্দেশিকা ২০২৬–২৭</span>
+              <h2 class="text-2xl font-bold text-foreground">
+                KUET 2026-27 Photo (≤200 KB) &amp; Signature (≤100 KB) Upload Rules
+              </h2>
+            </div>
+            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
+              Spec Checked · Guidelines §3 &amp; §15
+            </span>
+          </div>
+
+          <p class="text-muted-foreground leading-relaxed">
+            Unlike BUET (<code>350×450 px</code>, <code>≤20 KB</code> signature) or Teletalk recruitment portals (<code>100 KB / 60 KB</code>), <strong class="text-foreground">KUET (admission.kuet.ac.bd)</strong> gives applicants slightly wider file budgets: <strong class="text-foreground">≈300×300 px (max 200 KB)</strong> for your recent colour photo and <strong class="text-foreground">≈300×80 px (max 100 KB)</strong> for your signature. KUET explicitly notes that both files are matched in the examination hall, so blurred or heavily filtered images must be avoided.
+          </p>
+
+          <figure class="rounded-xl border border-border overflow-hidden bg-muted/20">
+            <img
+              src="/kuet-admission-resizer-preview.jpg"
+              alt="KUET Admission 2026-27 Photo 300x300 px Max 200 KB and Signature 300x80 px Max 100 KB Visual Spec Guide"
+              width="1200"
+              height="675"
+              loading="lazy"
+              class="w-full h-auto max-w-4xl mx-auto block"
+            />
+            <figcaption class="px-4 py-2 text-xs text-muted-foreground text-center border-t border-border/60">
+              KUET Undergraduate Admission 2026-27 upload specification: ≈300×300 px colour photo (≤200 KB) and ≈300×80 px signature (≤100 KB), unblurred for exam-hall verification.
+            </figcaption>
+          </figure>
+
+          <div class="p-4 rounded-xl border border-rose-500/25 bg-rose-500/10 text-xs sm:text-sm space-y-1.5">
+            <strong class="text-rose-950 dark:text-rose-100">What Causes KUET Photo &amp; Signature Problems:</strong>
+            <ul class="list-disc pl-5 space-y-1 text-xs text-muted-foreground">
+              <li><strong class="text-foreground">Over-Compressing with Generic Teletalk Presets:</strong> Standard Teletalk tools crush signatures down to 20–40 KB; KUET allows up to <code>100 KB</code> (signature) and <code>200 KB</code> (photo), preserving crisp sharpness.</li>
+              <li><strong class="text-foreground">Blurry or Cropped-Too-Wide Signatures:</strong> Phone photos of an entire sheet look fuzzy at <code>300×80 px</code>. Crop tightly around your dark-ink signature first.</li>
+              <li><strong class="text-foreground">Edited or Writing-Stamped Photos:</strong> Keep photos clean and unaltered so exam invigilators can verify your face against the admit card.</li>
+            </ul>
+          </div>
+
+          <!-- Related Bangladesh Engineering & Admission Links -->
+          <div class="p-4 rounded-xl border border-primary/20 bg-primary/5 text-xs sm:text-sm space-y-1.5">
+            <h3 class="font-bold text-foreground">Also Applying to BUET, RUET, or Public Universities?</h3>
+            <p class="text-muted-foreground leading-relaxed">
+              BUET (<code>350×450</code>, <code>≤20 KB</code> signature), RUET (<code>300×350</code>), and JU (<code>300×300</code>) each enforce different limits — jump directly to our
+              <a href="/bd/buet-admission-photo-signature-resizer/" class="text-primary underline font-bold">BUET Admission Resizer</a>,
+              <a href="/bd/ju-admission-photo-signature-resizer/" class="text-primary underline font-bold">Jahangirnagar University (JU) Resizer</a>, or the
+              <a href="/bd/" class="text-primary underline font-bold">Bangladesh Tools Directory</a>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Specifications Table, Country Blog Section & FAQ Section -->
+      <section class="space-y-6">
+        <ExamSpecsTable country="BD" />
+        <CountryBlogSection country="BD" />
+        <FaqSection faqs={kuetFaqs} title="Frequently Asked Questions (KUET Admission 2026-27)" />
+      </section>
+    </main>
+
+    <Footer />
+  </body>
+</html>

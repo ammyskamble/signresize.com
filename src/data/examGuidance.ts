@@ -705,9 +705,9 @@ EXAM_GUIDANCE['gujarat-police-photo-signature-resize'] = {
   cycle: 'GPRB Advt Nos. 202627/1–4 · 13,152 Posts (Lokrakshak, PSI & Technical) · OJAS Portal',
   summary: 'Gujarat Police Recruitment 2026 (GPRB, Advertisement Nos. 202627/1–4) — revised 13,152 posts: 12,752 Lokrakshak Constable (incl. SRPF 3,107 & Jail Sepoy 280), 241 PSI (Advt 202627/4), and 159 Technical Cadre. Applications run on OJAS (ojas.gujarat.gov.in) from 26 November 2026 to 16 December 2026. OJAS accepts only two image files, and both share the same strict ceiling: Photograph — JPG, under 15 KB, 3.6 × 5.0 cm, white background. Signature — JPG, under 15 KB, 7.5 × 2.5 cm, dark blue or black ink on white paper.',
   rows: [
-    { label: 'Photograph upload', value: '3.6 × 5.0 cm (425 × 591 px at 300 DPI)', evidence: 'Recent colour photo on white background, face clearly visible, both ears uncovered (police.gujarat.gov.in / OJAS).' },
+    { label: 'Photograph upload', value: '3.6 × 5.0 cm (425 × 591 px @ 300 DPI; same ratio as 142×197 / 283×394 px)', evidence: 'Recent colour photo on white background, face clearly visible, both ears uncovered (police.gujarat.gov.in / OJAS).' },
     { label: 'Photo file size', value: 'JPG format · strictly under 15 KB (target ≤ 14.5 KB / 14,500 bytes)', evidence: 'OJAS portal rejects any file ≥ 15 KB (including generic 30–100 KB presets).' },
-    { label: 'Signature upload', value: '7.5 × 2.5 cm (886 × 295 px at 300 DPI)', evidence: 'Dark blue or black ink on plain white paper. Red and green ink signatures are prohibited.' },
+    { label: 'Signature upload', value: '7.5 × 2.5 cm (886 × 295 px @ 300 DPI; same ratio as 295×98 px)', evidence: 'Dark blue or black ink on plain white paper. Red and green ink signatures are prohibited.' },
     { label: 'Signature file size', value: 'JPG format · strictly under 15 KB (target ≤ 14.5 KB)', evidence: 'Portal rejects files exceeding 15 KB. Same rule applies for Constable (LRD), PSI, and Jail Sepoy.' },
     { label: 'Supported formats', value: 'JPG / JPEG only (no PNG/WebP/HEIC)', evidence: 'OJAS only accepts JPG format. Our tool automatically converts iPhone HEIC and PNG to compliant JPG.' },
     { label: 'Application window', value: '26 November 2026 – 16 December 2026 (11:59 PM)', evidence: 'Official online application dates on ojas.gujarat.gov.in for GPRB Advertisements 202627/1–4 (13,152 posts).' },
@@ -721,24 +721,25 @@ EXAM_GUIDANCE['gujarat-police-photo-signature-resize'] = {
 };
 
 EXAM_GUIDANCE['rssb-je-photo-signature-resize'] = {
-  reviewedOn: '2026-11-24',
+  reviewedOn: '2026-12-07',
   title: 'RSSB Junior Engineer (JEN) 2026 Signature & Thumb Impression Specifications',
   cycle: 'RSSB Advt 10/2026 (1,909 Posts) · Rajasthan SSO Portal (sso.rajasthan.gov.in)',
-  summary: 'RSSB Junior Engineer (JEN) 2026, Advertisement No. 10/2026 — 1,909 posts (Civil 1,320 · Electrical 340 · Mechanical 249). Applications reopened 18 November – 17 December 2026 (11:59 PM) on the SSO portal (sso.rajasthan.gov.in). Candidates who applied in the August window do not apply again. Your photograph is NOT uploaded — RSSB captures it live inside your One Time Registration (OTR) and fetches it into the form. The two files you must prepare are Signature (Hindi AND English inside a 7 × 2 cm box, JPG, 560 × 160 px, 20–50 KB) and Left thumb impression (same 7 × 2 cm box, JPG, 560 × 160 px, 20–50 KB).',
+  summary: 'RSSB Junior Engineer (JEN) 2026, Advertisement No. 10/2026 — expanded from 874 to 1,909 posts (Civil 1,320 · Electrical 340 · Mechanical 249). The reopened window runs 18 November – 17 December 2026 (11:59 PM) on sso.rajasthan.gov.in; the 47,476 candidates who applied in the initial window do NOT re-apply and get a free Department Preference modification window (22–31 Dec 2026). Photograph is captured live inside SSO OTR (generic 240×320–480×640 px / 50–100 KB specs only apply to legacy OTR fallbacks). You prepare Signature (Hindi + English, 7 × 2 cm box, 560 × 160 px, 20–50 KB JPG) and Left Thumb Impression (same 7 × 2 cm box, 560 × 160 px, 20–50 KB JPG).',
   rows: [
-    { label: 'Photograph upload', value: 'Captured LIVE in OTR (no file upload)', evidence: 'RSSB Advt 04/2026 paras 7–8 & Advt 10/2026 standard. Live webcam capture inside Rajasthan SSO OTR.' },
-    { label: 'Signature upload', value: 'Scan of a 7 × 2 cm box on white paper (560 × 160 px)', evidence: 'Sign in BOTH Hindi and English inside the same 7 × 2 cm box, one above the other, in a single image.' },
+    { label: 'Photograph upload', value: 'Captured LIVE in OTR (legacy fallback 240×320–480×640 px)', evidence: 'RSSB Advt 10/2026 live webcam capture inside SSO OTR; older static forms cited 50–100 KB / 20–50 KB JPG.' },
+    { label: 'Signature upload', value: 'Scan of a 7 × 2 cm box on white paper (280×80–560×160 px)', evidence: 'Sign in BOTH Hindi and English inside the same 7 × 2 cm box, stacked vertically in a single JPG image.' },
     { label: 'Signature file size', value: 'JPG format · strictly 20 KB to 50 KB (target ~35 KB)', evidence: 'Files below 20 KB or above 50 KB fail portal upload. Tool automatically pads files into the 20–50 KB band.' },
     { label: 'Left thumb impression', value: 'Scan of a 7 × 2 cm box · 560 × 160 px · 20–50 KB JPG', evidence: 'Clear ridges in blue or black ink. Right thumb allowed only if left thumb is unavailable.' },
-    { label: 'Locked fields notice', value: 'Photo, signature & thumb impression CANNOT be changed', evidence: 'Permanent lock upon final submission. Non-critical corrections cost ₹300 until 20 December 2026.' },
-    { label: 'Window & exam dates', value: '18 Nov – 17 Dec 2026 (11:59 PM) · Exam: 3–5 Feb 2027', evidence: 'Vacancies increased from 874 to 1,909. August-window applications remain valid.' },
+    { label: 'Locked fields & corrections', value: 'Photo, sign & LTI locked; Dept Pref edit 22–31 Dec (Free)', evidence: 'Standard ₹300 correction window closes 20 Dec 2026; Department Preference window opens free 22–31 Dec 2026.' },
+    { label: 'Window & exam dates', value: '18 Nov – 17 Dec 2026 (11:59 PM) · Exam: 3–5 Feb 2027', evidence: 'Vacancies rose 874 → 1,909; 47,476 first-window applications remain valid without re-applying.' },
   ],
-  caution: 'Photo, signature and thumb impression cannot be changed after submission. Ensure both Hindi and English signatures are inside the 7×2 cm box, and verify file size is within 20–50 KB before submitting on sso.rajasthan.gov.in.',
+  caution: 'Photo, signature and thumb impression cannot be changed after submission. Verify Degree vs Diploma department eligibility (PWD, PHED, WRD, UDH, LSG, RSAMB), ensure Hindi + English signatures share the 7×2 cm box, and stay strictly inside 20–50 KB.',
   links: [
     { href: '/rajasthan-police-signature-resize/', label: 'Rajasthan Police signature resizer (separate exam — live photo in OTR does not apply)' },
     { href: '/rajasthan-police-photo-resize/', label: 'Rajasthan Police photo resizer (separate exam)' },
+    { href: '/photo-resizer/', label: 'Passport Photo Resizer (if an older OTR KYC fallback asks for 240×320–480×640 px)' },
   ],
-  changes: 'Authoritative guidance for JEN Advt 10/2026 clarifying live OTR photo capture, dual Hindi/English signature box, and 20–50 KB floor/ceiling bounds.',
+  changes: 'Checked 7 Dec 2026: added 47,476 first-window applicant continuity rule, free 22–31 Dec Department Preference window, 280×80–560×160 px bounds, and OTR live-photo vs legacy 50–100 KB clarity.',
 };
 
 export const GUIDANCE_PRESET_UPDATES: Record<string, Partial<ExamPreset>> = {

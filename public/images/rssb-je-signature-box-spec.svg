@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="RSSB JEN Signature Specification: Dual Hindi and English signature inside a 7 x 2 cm box, 560 x 160 px, 20 to 50 KB JPG">
+  <rect width="640" height="360" rx="18" fill="#f8fafc"/>
+  <rect x="16" y="16" width="608" height="328" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="16" y="16" width="608" height="48" rx="14" fill="#0f172a"/>
+  <text x="36" y="46" font-family="system-ui, sans-serif" font-size="16" font-weight="700" fill="#ffffff">RSSB / RSMSSB Signature Spec (Hindi + English Dual Box)</text>
+  <rect x="44" y="88" width="224" height="106" rx="10" fill="#f8fafc" stroke="#2563eb" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <text x="156" y="132" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-style="italic" font-weight="600" fill="#1e293b">हिन्दी हस्ताक्षर</text>
+  <text x="156" y="162" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-style="italic" font-weight="600" fill="#1e293b">English Signature</text>
+  <text x="156" y="218" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#1e40af">7.0 × 2.0 cm (ONE image)</text>
+  <text x="156" y="244" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#475569">Black / dark blue ballpoint pen</text>
+  <text x="156" y="264" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" fill="#475569">Plain white A4 sheet · No shadow</text>
+  <rect x="44" y="282" width="224" height="36" rx="8" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="156" y="305" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#991b1b">✕ Avoid English-only or ALL CAPS</text>
+  <text x="296" y="106" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#0f172a">SSO Portal Signature Rules</text>
+  <rect x="296" y="122" width="300" height="38" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="310" y="146" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#1e3a8a">1. Pixels: 280×80 to 560×160 px (560×160)</text>
+  <rect x="296" y="170" width="300" height="38" rx="8" fill="#ecfdf5" stroke="#a7f3d0"/>
+  <text x="310" y="194" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#065f46">2. File Size: 20 KB – 50 KB JPG (35 KB target)</text>
+  <rect x="296" y="218" width="300" height="38" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="310" y="242" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#334155">3. Box: Sign Hindi + English stacked (7×2 cm)</text>
+  <rect x="296" y="266" width="300" height="52" rx="8" fill="#fef3c7" stroke="#fcd34d"/>
+  <text x="310" y="288" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#92400e">4. Permanent Lock Warning</text>
+  <text x="310" y="306" font-family="system-ui, sans-serif" font-size="11.5" fill="#92400e">Signature cannot be edited after final submit.</text>
+</svg>

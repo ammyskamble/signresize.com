@@ -2326,7 +2326,7 @@ const BASE_EXAM_PRESETS: ExamPreset[] = [
     isPopular: true,
     targetType: 'signature',
     sourceUrl: 'https://ojas.gujarat.gov.in',
-    sourceLabel: 'GPRB Advertisements 202627/1–3 & OJAS Upload Instructions',
+    sourceLabel: 'GPRB Advertisements 202627/1–4 & OJAS Upload Instructions',
   },
   {
     id: 'rssb-je-signature',
@@ -5188,7 +5188,7 @@ const BASE_PHOTO_PRESETS: ExamPreset[] = [
     requiresNameDate: false,
     faceGuide: true,
     sourceUrl: 'https://ojas.gujarat.gov.in',
-    sourceLabel: 'GPRB Advertisements 202627/1–3 & OJAS Upload Instructions',
+    sourceLabel: 'GPRB Advertisements 202627/1–4 & OJAS Upload Instructions',
   },
   {
     id: 'wbpsc-photo',

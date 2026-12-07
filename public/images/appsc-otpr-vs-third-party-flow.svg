@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="APPSC Strict Max-Only Ceilings vs Incorrect Third-Party Ranges">
+  <rect width="640" height="360" rx="18" fill="#f8fafc"/>
+  <rect x="16" y="16" width="608" height="328" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="36" y="48" font-family="system-ui, sans-serif" font-size="15.5" font-weight="700" fill="#0f172a">Why Wrong Presets Fail OTPR: APPSC Ceilings vs Third-Party Ranges</text>
+  <rect x="36" y="72" width="272" height="248" rx="12" fill="#fef2f2" stroke="#fca5a5" stroke-width="2"/>
+  <text x="54" y="100" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#991b1b">✕ Generic Presets (50–100 KB)</text>
+  <text x="54" y="130" font-family="system-ui, sans-serif" font-size="12" fill="#7f1d1d">• Photo 50–100 KB exceeds 50 KB cap</text>
+  <text x="54" y="154" font-family="system-ui, sans-serif" font-size="12" fill="#7f1d1d">• Sign 20–50 KB exceeds 30 KB cap</text>
+  <text x="54" y="178" font-family="system-ui, sans-serif" font-size="12" fill="#7f1d1d">• Photo missing Name + Date strip</text>
+  <text x="54" y="202" font-family="system-ui, sans-serif" font-size="12" fill="#7f1d1d">• Fails otpr-psc.ap.gov.in upload check</text>
+  <rect x="54" y="256" width="236" height="44" rx="8" fill="#fee2e2" stroke="#ef4444"/>
+  <text x="172" y="283" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#991b1b">REJECTED (&gt; 50 / 30 KB)</text>
+  <rect x="332" y="72" width="272" height="248" rx="12" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="2"/>
+  <text x="350" y="100" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700" fill="#065f46">✓ SignResize APPSC OTPR Tool</text>
+  <text x="350" y="130" font-family="system-ui, sans-serif" font-size="12" fill="#064e3b">• Photo: 3.5×4.5 cm, strictly ≤50 KB</text>
+  <text x="350" y="154" font-family="system-ui, sans-serif" font-size="12" fill="#064e3b">• Built-in Name + DOP text stamp</text>
+  <text x="350" y="178" font-family="system-ui, sans-serif" font-size="12" fill="#064e3b">• Sign: 3.5×1.5 cm, strictly ≤30 KB</text>
+  <text x="350" y="202" font-family="system-ui, sans-serif" font-size="12" fill="#064e3b">• Matches 276×354 &amp; 413×531 ratios</text>
+  <rect x="350" y="256" width="236" height="44" rx="8" fill="#d1fae5" stroke="#10b981"/>
+  <text x="468" y="283" text-anchor="middle" font-family="monospace" font-size="12" font-weight="700" fill="#065f46">ACCEPTED BY APPSC OTPR</text>
+</svg>

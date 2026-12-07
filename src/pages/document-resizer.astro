@@ -9,11 +9,11 @@ import { SignatureTool } from '../components/SignatureTool';
 import { DOCUMENT_PRESETS } from '../data/examPresets';
 import { DeclarationGuide } from '../components/DeclarationGuide';
 
-const pageTitle = "Document Resizer Online (100KB to 300KB) | Marksheet, Caste Certificate & ID Resizer - SignResize";
-const pageDescription = "Free online document and certificate resizer to 100 to 300 kb, A4 proportions for 10th marksheets, caste certificates, domicile, and photo ID cards for SSC, UPSC, and State PSC portals. 100% client-side private.";
+const pageTitle = "Marksheet, Caste Certificate & Exam Document Resizer (100KB to 300KB) | SignResize";
+const pageDescription = "Free online certificate, marksheet, and exam document resizer to 100 to 300 kb in A4 portrait proportions or card ratio for 10th marksheets, caste certificates, domicile proofs, and photo ID cards for SSC, UPSC, and State PSC portals. 100% client-side private.";
 const canonicalUrl = "https://signresize.in/document-resizer/";
-const ogImageUrl = "https://signresize.in/og-image.png";
-const keywordsContent = "document resizer, marksheet resize 100 to 300 kb, caste certificate resize, 10th marksheet compressor, domicile certificate resize, aadhaar card photo resize, certificate scanner online, compress document to 200 kb";
+const ogImageUrl = "https://signresize.in/document-resizer-preview.jpg";
+const keywordsContent = "marksheet resize 100 to 300 kb, caste certificate resize online, aadhaar card resize, 10th marksheet compressor, domicile certificate resize, exam document resizer, compress document to 200 kb";
 
 const docFaqs = [
   {
@@ -58,7 +58,7 @@ const docFaqs = [
     <meta property="og:locale" content="en_IN" />
     <meta property="og:image" content={ogImageUrl} />
     <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    <meta property="og:image:height" content="675" />
 
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -85,7 +85,8 @@ const docFaqs = [
       "@type": "WebApplication",
       "name": "Document & Certificate Resizer for Govt Exams",
       "datePublished": "2026-01-15T09:00:00+05:30",
-      "dateModified": "2026-11-16T18:00:00+05:30",
+      "dateModified": "2026-12-07T10:00:00+05:30",
+      "image": ogImageUrl,
       "offers": {
         "@type": "Offer",
         "price": "0",
@@ -103,6 +104,20 @@ const docFaqs = [
         "Single-Page PDF export under 300 KB for UPSC OTR & GATE",
         "Left Thumb Impression 240x240 px 1:1 ratio resizer"
       ]
+    })} />
+
+    <!-- FAQPage JSON-LD Schema -->
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": docFaqs.map((faq) => ({
+        "@type": "Question",
+        "name": faq.q,
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": faq.a
+        }
+      }))
     })} />
   </head>
 
@@ -127,11 +142,11 @@ const docFaqs = [
                 📄 PDF Export &lt; 300 KB
               </span>
               <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-mono text-muted-foreground bg-muted/60 border border-border">
-                <span>🗓️</span> Last updated: 16 Nov 2026
+                <span>🗓️</span> Last updated: 7 Dec 2026
               </span>
             </div>
             <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground">
-              Online <span class="text-primary">Document &amp; Marksheet Resizer</span> (100KB to 300KB)
+              Marksheet, Caste Certificate &amp; <span class="text-primary">Exam Document Resizer</span> (100KB to 300KB)
             </h1>
             <p class="text-xs sm:text-sm text-muted-foreground max-w-3xl leading-relaxed">
               Compress, resize, and export <strong>10th / 12th Marksheets</strong>, <strong>Caste Certificates (SC/ST/OBC/EWS)</strong>, <strong>Domicile Proofs</strong>, and <strong>Photo ID Cards</strong> to exact <strong>100 KB – 300 KB</strong> limits in <strong>JPG or single-page PDF</strong> format for <strong>SSC, UPSC OTR, GATE &amp; State PSC</strong> portals.
@@ -178,6 +193,18 @@ const docFaqs = [
             </p>
           </div>
         </div>
+
+        <figure class="rounded-xl overflow-hidden border border-border bg-muted/20">
+          <img
+            src="/document-resizer-preview.jpg"
+            width="1200"
+            height="675"
+            loading="lazy"
+            decoding="async"
+            alt="SignResize Document and Marksheet Resizer visual guide showing 10th/12th Marksheet (A4 Portrait, 100–300 KB), Caste/Domicile Certificate (JPG or under 300 KB PDF), and Photo ID Card (50–200 KB JPG)"
+            class="w-full h-auto max-w-4xl mx-auto block"
+          />
+        </figure>
 
         <div class="overflow-x-auto">
           <table class="w-full text-xs text-left">

@@ -12,36 +12,48 @@ import GoogleFonts from '../components/GoogleFonts.astro';
 import ThemeScript from '../components/ThemeScript.astro';
 import { SignatureTool } from '../components/SignatureTool';
 
-const pageTitle = "APPSC Photo & Signature Resize — Group 2 OTPR, Photo Under 50 KB, Signature Under 30 KB | SignResize";
-const metaDescription = "APPSC Group 2 (Notification 37/2026, 720 posts) closes 11 Dec 2026. Resize your OTPR photo (3.5×4.5 cm, under 50 KB) and signature (3.5×1.5 cm, under 30 KB) free, in your browser — JPG only, exactly as the APPSC portal asks.";
+const pageTitle = "APPSC Group 2 Photo & Signature Resize 2026 (720 Posts) — OTPR <50 KB & <30 KB | SignResize";
+const metaDescription = "APPSC Group-II Services 2026 (Notif. 37/2026: 720 posts — 471 Executive + 249 Non-Executive) closes 11 Dec 2026. Resize OTPR photo (3.5×4.5 cm, 276×354/413×531 px, max 50 KB + Name & Date) & signature (3.5×1.5 cm, 140×60/276×118 px, max 30 KB) JPG.";
 const canonicalUrl = "https://signresize.in/appsc-photo-signature-resize/";
-const ogImageUrl = "https://signresize.in/og-image.png";
-const checkedOn = "2026-12-03";
+const ogImageUrl = "https://signresize.in/appsc-group-2-resizer-preview.jpg";
+const checkedOn = "2026-12-07";
 
 const faqs = [
   {
     q: "What is the APPSC photo and signature size for Group 2?",
-    a: "Photo 3.5 × 4.5 cm, max 50 KB; signature 3.5 × 1.5 cm, max 30 KB; both JPG/JPEG only, uploaded in OTPR. Maximums only — no minimum, no pixel dimensions published."
+    a: "Photo: 3.5 × 4.5 cm, max 50 KB with candidate Name and Date of Photo printed on it; Signature: 3.5 × 1.5 cm, max 30 KB in running handwriting (no CAPITAL/BLOCK letters). Both are JPG/JPEG only, uploaded separately in OTPR. APPSC publishes no minimum KB or official pixel size."
   },
   {
-    q: "What is the last date for APPSC Group 2 2026?",
-    a: "11 December 2026, 11:59 PM, for application and fee. 720 posts; screening test 21 February 2027."
+    q: "Why do some websites say 276×354 px photo and 276×118 px signature while SignResize uses 413×531 px and 140×60 px?",
+    a: "Because APPSC publishes physical cm dimensions (3.5×4.5 cm and 3.5×1.5 cm) without official pixels. At 200 DPI, 3.5×4.5 cm equals 276×354 px and 3.5×1.5 cm equals 276×118 px; at 300 DPI, 3.5×4.5 cm equals 413×531 px (ratio 7:9), while 140×60 px matches the 7:3 signature ratio. Both pass OTPR as long as format is JPG and size is ≤50 KB (photo) / ≤30 KB (signature)."
+  },
+  {
+    q: "What is the last date and vacancy breakup for APPSC Group 2 2026?",
+    a: "Online applications and fee payment under Notification No. 37/2026 close on 11 December 2026, 11:59 PM on psc.ap.gov.in / applications-psc.ap.gov.in for 720 posts (471 Executive + 249 Non-Executive; last 2023 cycle saw 4,83,525 applications and 4,04,037 appeared). Screening test is scheduled for 21 February 2027 (OMR)."
   },
   {
     q: "Is OTPR compulsory?",
-    a: "Yes — register once, upload photo + signature, confirm with the mobile/email codes, then apply on psc.ap.gov.in with your OTPR ID."
+    a: "Yes — register once at otpr-psc.ap.gov.in, upload photo + signature, confirm with your mobile/email OTP codes, then apply on psc.ap.gov.in or applications-psc.ap.gov.in with your OTPR ID."
   },
   {
-    q: "Why was my photo rejected?",
-    a: "Over 50 KB, not JPG/JPEG, no name/date printed on it, cap/goggles, or polaroid. Signatures fail over 30 KB or when uploaded in the photo slot — the files are uploaded separately."
+    q: "Why was my photo or signature rejected on OTPR?",
+    a: "Common errors: photo over 50 KB, signature over 30 KB (third-party 20–50 KB / 50–100 KB presets fail), non-JPG format, missing Name/Date strip on photo, cap/goggles/polaroid photo, or signature written in ALL CAPITAL letters."
   },
   {
-    q: "I have an OTPR from Group 1. Register again?",
-    a: "No — OTPR is one-time; use Modify OTPR only if files are outdated, then apply with the same ID."
+    q: "I have an OTPR from Group 1 or earlier cycles. Register again?",
+    a: "No — OTPR is one-time; use Modify OTPR only if your photo or signature needs updating, then submit Notification 37/2026 with the same OTPR ID."
   },
   {
     q: "Studio gave me a photo over 50 KB — just compress it?",
-    a: "Yes, that's what the tool does; keep the 3.5 × 4.5 cm shape, output JPG, confirm ≤50 KB before uploading."
+    a: "Yes, use the Photo tab below; keep the 3.5 × 4.5 cm shape, add or verify your Name + Date taken strip, export JPG, and confirm ≤50 KB before uploading."
+  },
+  {
+    q: "ఏపీపీఎస్సీ గ్రూప్ 2 (APPSC Group-II 2026) OTPR ఫోటో మరియు సంతకం సైజ్ ఎంత?",
+    a: "OTPR లో ఫోటో 3.5 × 4.5 సెం.మీ (276×354 లేదా 413×531 px), గరిష్టంగా 50 KB లోపు JPG ఉండాలి మరియు ఫోటో పై పేరు & ఫోటో తీసిన తేదీ తప్పనిసరిగా ముద్రించబడి ఉండాలి. సంతకం 3.5 × 1.5 సెం.మీ, గరిష్టంగా 30 KB లోపు JPG (రన్నింగ్ హ్యాండ్‌రైటింగ్, క్యాపిటల్ అక్షరాలలో ఉండకూడదు) అప్‌లోడ్ చేయాలి."
+  },
+  {
+    q: "APPSC Group 2 నోటిఫికేషన్ 37/2026 చివరి తేదీ మరియు పోస్టుల వివరాలు ఏమిటి?",
+    a: "మొత్తం 720 పోస్టులకు (471 ఎగ్జిక్యూటివ్ + 249 నాన్-ఎగ్జిక్యూటివ్) దరఖాస్తులు 11 డిసెంబర్ 2026 రాత్రి 11:59 వరకు psc.ap.gov.in / applications-psc.ap.gov.in లో స్వీకరిస్తారు. ప్రిలిమ్స్ (OMR) పరీక్ష 21 ఫిబ్రవరి 2027 న జరుగుతుంది."
   }
 ];
 
@@ -49,6 +61,10 @@ const mistakes = [
   {
     title: "Photo over 50 KB or signature over 30 KB",
     body: "These are hard OTPR ceilings. Beware sites quoting “20–50 KB signature” or “50–100 KB photo” for APPSC; files made to those bands exceed the official limits."
+  },
+  {
+    title: "Signature in ALL CAPITAL / BLOCK letters",
+    body: "Sign on plain unruled white paper with a black or dark blue pen using normal running handwriting; block-letter signatures risk scrutiny rejection."
   },
   {
     title: "PNG or any format other than JPG/JPEG",
@@ -64,9 +80,35 @@ const mistakes = [
   },
   {
     title: "Leaving OTPR to the last night",
-    body: "No application without a completed OTPR, and the window closes 11 Dec, 11:59 PM."
+    body: "No application without a completed OTPR, and with 4.8+ lakh candidate demand seen in the 2023 cycle, portals slow down close to 11 Dec, 11:59 PM."
   }
 ];
+
+const webAppSchema = {
+  "@context": "https://schema.org",
+  "@type": ["WebApplication", "SoftwareApplication"],
+  "name": "APPSC Photo & Signature Resize — Group 2 / OTPR (720 Posts)",
+  "datePublished": "2026-12-03T09:00:00+05:30",
+  "dateModified": "2026-12-07T17:00:00+05:30",
+  "url": canonicalUrl,
+  "applicationCategory": "UtilityApplication",
+  "operatingSystem": "All (Android, iOS, Windows, macOS, Linux)",
+  "browserRequirements": "Requires JavaScript. Requires HTML5 Canvas support.",
+  "description": metaDescription,
+  "image": ogImageUrl,
+  "screenshot": ogImageUrl,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR"
+  },
+  "featureList": [
+    "APPSC OTPR Photo 3.5×4.5 cm (max 50 KB JPG) with Name + Date Taken strip",
+    "APPSC Signature 3.5×1.5 cm (max 30 KB JPG)",
+    "Compatible with 276×354 / 413×531 px photo & 140×60 / 276×118 px signature ratios",
+    "100% private in-browser client-side execution"
+  ]
+};
 
 const faqSchema = {
   "@context": "https://schema.org",
@@ -98,7 +140,7 @@ const breadcrumbSchema = {
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{pageTitle}</title>
     <meta name="description" content={metaDescription} />
-    <meta name="keywords" content="appsc photo and signature resize, appsc group 2 photo size, appsc group 2 signature size, appsc otpr photo upload, appsc photo under 50 kb, appsc signature under 30 kb, appsc notification 37/2026" />
+    <meta name="keywords" content="appsc photo and signature resize, appsc group 2 photo size, appsc group 2 signature size, appsc otpr photo upload, appsc photo 276x354 under 50 kb, appsc signature 276x118 under 30 kb, appsc notification 37/2026" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <link rel="canonical" href={canonicalUrl} />
     <link rel="sitemap" href="/sitemap-index.xml" />
@@ -107,8 +149,17 @@ const breadcrumbSchema = {
     <meta property="og:description" content={metaDescription} />
     <meta property="og:url" content={canonicalUrl} />
     <meta property="og:site_name" content="SignResize" />
+    <meta property="og:locale" content="en_IN" />
     <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="675" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={metaDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
     <GoogleFonts />
+    <script type="application/ld+json" set:html={JSON.stringify(webAppSchema)} />
     <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
     <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
   </head>
@@ -130,13 +181,37 @@ const breadcrumbSchema = {
 
         <div id="appsc-answer" class="rounded-2xl border border-primary/25 bg-card p-4 sm:p-5 space-y-3 text-sm sm:text-base leading-relaxed">
           <p class="text-foreground">
-            <strong>APPSC Group-II Services 2026, Notification No. 37/2026 — 720 posts.</strong> Apply online from 10 November to 11 December 2026 (11:59 PM) on psc.ap.gov.in; the screening test is on 21 February 2027.
+            <strong>APPSC Group-II Services 2026, Notification No. 37/2026 — 720 posts (471 Executive + 249 Non-Executive).</strong> Apply online from 10 November to 11 December 2026 (11:59 PM) on <a href="https://psc.ap.gov.in/" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">psc.ap.gov.in</a> / <a href="https://applications-psc.ap.gov.in/" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">applications-psc.ap.gov.in</a>; the screening test (OMR) is on 21 February 2027 (the previous 2023 Group-II cycle recorded 4,83,525 applications and 4,04,037 appeared candidates).
           </p>
           <p class="text-foreground">
-            Before you can apply, your OTPR (One Time Profile Registration) must carry two files, both JPG/JPEG only: a <strong>photograph, 3.5 × 4.5 cm, at most 50 KB</strong>, with your name and the date the photo was taken printed on it; and your <strong>signature, 3.5 × 1.5 cm, at most 30 KB</strong>, scanned separately. The limits are maximums — APPSC publishes no minimum and no pixel size.
+            Before you can apply, your OTPR (One Time Profile Registration) must carry two files, both JPG/JPEG only: a <strong>photograph, 3.5 × 4.5 cm, at most 50 KB</strong>, with your name and the date the photo was taken printed on it; and your <strong>signature, 3.5 × 1.5 cm, at most 30 KB</strong> in running handwriting, scanned separately. The limits are maximums — APPSC publishes no minimum KB and no official pixel dimensions.
           </p>
           <p class="text-muted-foreground text-sm">
-            Prepare both files with the tool below, then complete or update your OTPR at otpr-psc.ap.gov.in and submit your application. The same OTPR photo and signature rules apply across other active APPSC notifications — including <strong>Assistant Director (Forensic)</strong> closing <strong>13 December 2026</strong> and <strong>Deputy Commissioner (Endowments)</strong> closing <strong>28 December 2026</strong>.
+            <strong>CM-to-Pixel Clarity:</strong> Some guides quote <strong>276×354 px</strong> (photo) and <strong>276×118 px</strong> (signature) at 200 DPI; SignResize exports <strong>413×531 px</strong> (3.5×4.5 cm at 300 DPI) and <strong>140×60 px</strong> (7:3 ratio) safely within the hard <strong>50 KB / 30 KB</strong> caps. The same OTPR photo and signature rules apply across other active APPSC notifications — including <strong>Assistant Director (Forensic)</strong> closing <strong>13 December 2026</strong> and <strong>Deputy Commissioner (Endowments)</strong> closing <strong>28 December 2026</strong>.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
+          <figure class="rounded-xl border border-border bg-card p-2 space-y-1.5">
+            <img src="/images/appsc-otpr-photo-name-date-spec.svg" alt="APPSC Group 2 OTPR Photo Spec: 3.5 x 4.5 cm with Name and Date Taken strip under 50 KB JPG" class="w-full h-auto rounded-lg" loading="lazy" />
+            <figcaption class="text-[11px] text-muted-foreground text-center">Photo: 3.5×4.5 cm (276×354 / 413×531 px) · ≤50 KB JPG</figcaption>
+          </figure>
+          <figure class="rounded-xl border border-border bg-card p-2 space-y-1.5">
+            <img src="/images/appsc-signature-spec.svg" alt="APPSC Group 2 OTPR Signature Spec: 3.5 x 1.5 cm running handwriting under 30 KB JPG" class="w-full h-auto rounded-lg" loading="lazy" />
+            <figcaption class="text-[11px] text-muted-foreground text-center">Signature: 3.5×1.5 cm (140×60 / 276×118 px) · ≤30 KB JPG</figcaption>
+          </figure>
+          <figure class="rounded-xl border border-border bg-card p-2 space-y-1.5">
+            <img src="/images/appsc-otpr-vs-third-party-flow.svg" alt="Why Generic 50-100 KB Presets Fail APPSC OTPR Max-Only Limits" class="w-full h-auto rounded-lg" loading="lazy" />
+            <figcaption class="text-[11px] text-muted-foreground text-center">OTPR ≤50 KB / ≤30 KB vs Generic Presets</figcaption>
+          </figure>
+        </div>
+
+        <div class="rounded-xl border border-border bg-muted/30 p-3 text-xs space-y-1.5" lang="te">
+          <div class="font-bold text-foreground">ఏపీపీఎస్సీ గ్రూప్-2 (APPSC Notif. 37/2026 · 720 పోస్టులు) — OTPR ఫోటో &amp; సంతకం నియమాలు</div>
+          <p class="text-muted-foreground leading-relaxed">
+            దరఖాస్తు చివరి తేదీ: <strong>11 డిసెంబర్ 2026 (రాత్రి 11:59)</strong>.
+            <strong>ఫోటో:</strong> 3.5 × 4.5 సెం.మీ (JPG, గరిష్టంగా 50 KB లోపు; పేరు &amp; ఫోటో తీసిన తేదీ తప్పనిసరి).
+            <strong>సంతకం:</strong> 3.5 × 1.5 సెం.మీ (JPG, గరిష్టంగా 30 KB లోపు; సాధారణ రన్నింగ్ హ్యాండ్‌రైటింగ్, క్యాపిటల్ లెటర్స్ వద్దు).
           </p>
         </div>
 
@@ -207,7 +282,7 @@ const breadcrumbSchema = {
         <ol class="list-decimal pl-5 space-y-2 text-sm text-foreground">
           <li>Prepare both files with the tool (Photo tab, then Signature tab) — photo (≤50 KB) and signature (≤30 KB), both JPG.</li>
           <li>Complete OTPR at otpr-psc.ap.gov.in (or Modify OTPR if replacing files). Note the OTPR Reference ID and confirm registration with the codes sent to your mobile/email — an unconfirmed OTPR is not accepted.</li>
-          <li>On psc.ap.gov.in, open Notification 37/2026 → Apply Online, log in with your OTPR ID, fill and pay by 11 Dec 2026, 11:59 PM.</li>
+          <li>On psc.ap.gov.in or applications-psc.ap.gov.in, open Notification 37/2026 → Apply Online, log in with your OTPR ID, fill details (Executive / Non-Executive post preferences), and pay by 11 Dec 2026, 11:59 PM.</li>
           <li>Save the submitted application; the same OTPR profile is reused for every APPSC notification.</li>
         </ol>
       </section>

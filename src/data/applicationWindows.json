@@ -206,27 +206,27 @@
   },
   {
     "id": "bd-acas-agri-2026",
-    "title": "Bangladesh Agricultural Universities Cluster (ACAS) 2026–27",
+    "title": "Bangladesh Agricultural Universities Cluster (ACAS) 2026–27 · 3,795 seats",
     "label": "BD Agri Cluster (ACAS)",
     "opensOn": "2026-11-25",
     "closesOn": "2026-12-15",
     "closingTime": null,
-    "toolUrl": "/bd/",
+    "toolUrl": "/bd/agri-cluster-photo-resizer/",
     "sourceUrl": "https://acas.edu.bd/",
-    "verifiedOn": "2026-11-26",
-    "verification": "ACAS combined cluster admission portal (opened 25 Nov 2026)"
+    "verifiedOn": "2026-12-07",
+    "verification": "ACAS 9-university cluster (3,795 seats, closes 15 Dec 2026, test 2 Jan 2027, photo ≤50 KB JPG)"
   },
   {
     "id": "gujarat-police-gprb-2026",
-    "title": "Gujarat Police (GPRB) Constable & SI · Advt. 202627/1–3 (3,000 posts)",
+    "title": "Gujarat Police (GPRB) Constable, PSI & Tech · Advt. 202627/1–4 (13,152 posts)",
     "label": "Gujarat Police GPRB",
     "opensOn": "2026-11-26",
     "closesOn": "2026-12-16",
     "closingTime": null,
     "toolUrl": "/gujarat-police-photo-signature-resize/",
     "sourceUrl": "https://ojas.gujarat.gov.in/",
-    "verifiedOn": "2026-11-25",
-    "verification": "GPRB OJAS Advt. 202627/1–3 (photo & sign ≤15 KB JPG)"
+    "verifiedOn": "2026-12-07",
+    "verification": "GPRB OJAS Advt. 202627/1–4 (13,152 posts: 12,752 LRD, 241 PSI, 159 Tech; photo & sign <15 KB JPG)"
   },
   {
     "id": "bd-buet-admission-2027",
@@ -235,7 +235,7 @@
     "opensOn": "2026-12-01",
     "closesOn": "2027-01-07",
     "closingTime": "15:00:00",
-    "toolUrl": "/bd/#buet-admission-2026-27",
+    "toolUrl": "/bd/buet-admission-photo-signature-resizer/",
     "sourceUrl": "https://www.buet.ac.bd/",
     "verifiedOn": "2026-12-02",
     "verification": "BUET UG Admission Guidelines 2026-27, Sections 5–6 (apply by 7 Jan 2027 3:00 PM; test 1 Feb 2027)"
@@ -285,8 +285,8 @@
     "closingTime": "23:59",
     "toolUrl": "/appsc-photo-signature-resize/",
     "sourceUrl": "https://psc.ap.gov.in/",
-    "verifiedOn": "2026-12-03",
-    "verification": "APPSC Notification No. 37/2026, 720 posts (screening test 21 Feb 2027)"
+    "verifiedOn": "2026-12-07",
+    "verification": "APPSC Notification No. 37/2026, 720 posts (471 Executive + 249 Non-Executive; screening test 21 Feb 2027)"
   },
   {
     "id": "sbi-sco-31-2026",
@@ -333,8 +333,8 @@
     "closingTime": "23:59",
     "toolUrl": "/rssb-je-photo-signature-resize/",
     "sourceUrl": "https://sso.rajasthan.gov.in/",
-    "verifiedOn": "2026-11-27",
-    "verification": "RSSB JEN Advt 10/2026 reopened window (exam 3–5 Feb 2027)"
+    "verifiedOn": "2026-12-07",
+    "verification": "RSSB JEN Advt 10/2026 reopened 18 Nov – 17 Dec 2026 (1,909 posts; 47,476 applied in round 1; Dept Pref 22–31 Dec; exam 3–5 Feb 2027)"
   },
   {
     "id": "bd-jnu-admission-2026",
@@ -355,9 +355,21 @@
     "opensOn": "2026-11-22",
     "closesOn": "2026-12-15",
     "closingTime": null,
-    "toolUrl": "/bd/",
+    "toolUrl": "/bd/ju-admission-photo-signature-resizer/",
     "sourceUrl": "https://admission.juniv.edu/",
     "verifiedOn": "2026-11-27",
     "verification": "Jahangirnagar University 2026–27 admission window (22 Nov – 15 Dec 2026)"
+  },
+  {
+    "id": "bd-kuet-admission-2026",
+    "title": "KUET Undergraduate Admission 2026–27 · 1,105 seats",
+    "label": "KUET Admission (BD)",
+    "opensOn": "2026-11-10",
+    "closesOn": "2026-12-10",
+    "closingTime": "17:00:00",
+    "toolUrl": "/bd/kuet-admission-photo-signature-resizer/",
+    "sourceUrl": "https://admission.kuet.ac.bd/",
+    "verifiedOn": "2026-12-02",
+    "verification": "KUET Admission Guidelines 2026–27 §3 + §15 (closes 10 Dec 2026, 5:00 PM; test 8 Jan 2027)"
   }
 ]

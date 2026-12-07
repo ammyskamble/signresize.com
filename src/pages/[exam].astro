@@ -39,7 +39,15 @@ const { examData, canonicalUrl: propCanonicalUrl } = Astro.props as { examData: 
 const examGuidance = EXAM_GUIDANCE[examData.slug];
 
 const canonicalUrl = propCanonicalUrl || `https://signresize.in/${examData.slug}/`;
-const ogImageUrl = 'https://signresize.in/og-image.png';
+const isGujaratPoliceOg = examData.slug === 'gujarat-police-photo-signature-resize';
+const isRssbJeOg = examData.slug === 'rssb-je-photo-signature-resize';
+const ogImageUrl = isGujaratPoliceOg
+  ? 'https://signresize.in/gujarat-police-resizer-preview.jpg'
+  : isRssbJeOg
+    ? 'https://signresize.in/rssb-je-resizer-preview.jpg'
+    : 'https://signresize.in/og-image.png';
+const ogImageHeight = (isGujaratPoliceOg || isRssbJeOg) ? '675' : '630';
+const ogImageType = (isGujaratPoliceOg || isRssbJeOg) ? 'image/jpeg' : 'image/png';
 
 const pageTitle = examData.pageTitle;
 const pageDescription = examData.metaDescription;
@@ -165,8 +173,9 @@ const bottomBlogPosts = (!isCoastGuard && !isTnpsc) ? relevantBlogPosts.slice(1)
     <meta property="og:site_name" content="SignResize" />
     <meta property="og:locale" content="en_IN" />
     <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:type" content={ogImageType} />
     <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    <meta property="og:image:height" content={ogImageHeight} />
 
     <!-- Twitter Card Meta Tags -->
     <meta name="twitter:card" content="summary_large_image" />
@@ -932,11 +941,11 @@ const bottomBlogPosts = (!isCoastGuard && !isTnpsc) ? relevantBlogPosts.slice(1)
             </span>
           </div>
 
-          <!-- Why 30–100 KB fails + Visual Spec Graphics -->
-          <div class="rounded-xl border border-amber-500/30 bg-amber-500/5 p-3 text-xs space-y-1">
-            <div class="font-bold text-amber-800 dark:text-amber-300">⚠️ Why 30–100 KB files fail on OJAS</div>
+          <!-- Why 30–100 KB fails + Pixel DPI Clarity + Visual Spec Graphics -->
+          <div class="rounded-xl border border-amber-500/30 bg-amber-500/5 p-3 text-xs space-y-1.5">
+            <div class="font-bold text-amber-800 dark:text-amber-300">⚠️ Why 30–100 KB files fail on OJAS &amp; How CM Converts to Pixels (142×197 vs 425×591)</div>
             <p class="text-muted-foreground leading-relaxed">
-              Generic resizers output 200×250 px at 30–100 KB, which OJAS rejects immediately. OJAS enforces a strict <strong>under-15 KB</strong> JPG check for both photo (3.6×5.0 cm) and signature (7.5×2.5 cm) across Constable (LRD), PSI, and Jail Sepoy.
+              Generic resizers output 200×250 px at 30–100 KB, which OJAS rejects immediately. OJAS enforces a strict <strong>under-15 KB</strong> JPG check for both photo (3.6×5.0 cm) and signature (7.5×2.5 cm) across Lokrakshak Constable (LRD), PSI, and Jail Sepoy. Note: some sites list <strong>142×197 / 283×394 px</strong> (photo) or <strong>295×98 px</strong> (signature) at 100–200 DPI; SignResize uses <strong>425×591 px</strong> and <strong>886×295 px</strong> at 300 DPI — the exact same 3.6×5.0 cm and 7.5×2.5 cm aspect ratios compressed strictly under 15 KB.
             </p>
           </div>
 
@@ -1002,11 +1011,42 @@ const bottomBlogPosts = (!isCoastGuard && !isTnpsc) ? relevantBlogPosts.slice(1)
           <div class="pt-2 border-t border-border/50 flex flex-wrap items-center justify-between gap-2 text-xs text-muted-foreground">
             <span class="flex items-center gap-1.5">
               <span>⚠️</span>
-              <span><strong>No Photo Upload:</strong> Photo is captured via live webcam in Rajasthan OTR. Do NOT prepare a separate photo upload file.</span>
+              <span><strong>Vacancies &amp; Reopened Drive:</strong> 1,909 posts (Civil 1,320, Electrical 340, Mech 249 — expanded from 874 posts; 47,476 applied in round 1). Photo is captured via live OTR webcam.</span>
             </span>
             <span class="text-[11px] font-semibold text-primary">
-              Window: 18 Nov – 17 Dec 2026 · Exam: 3–5 Feb 2027
+              Reopened: 18 Nov – 17 Dec 2026 · Dept Pref: 22–31 Dec · Exam: 3–5 Feb 2027
             </span>
+          </div>
+
+          <div class="rounded-xl border border-amber-500/30 bg-amber-500/5 p-3 text-xs space-y-1.5">
+            <div class="font-bold text-amber-800 dark:text-amber-300">ℹ️ Live OTR Webcam Photo vs Generic 50–100 KB / 240×320–480×640 px Search Specs</div>
+            <p class="text-muted-foreground leading-relaxed">
+              Many portals quote <strong>240×320 to 480×640 px (3.5×4.5 cm, 50–100 KB)</strong> for RSSB photos, which applied to older static-upload forms. Under <strong>Advt 10/2026</strong>, SSO OTR captures your photo <strong>live via webcam</strong>, so you only upload <strong>Signature (Hindi &amp; English, 280×80–560×160 px, 20–50 KB)</strong> and <strong>Left Thumb Impression (560×160 px, 20–50 KB)</strong>. If an older OTR/KYC prompt asks for a static passport photo, use our <a href="/photo-resizer/" class="text-primary font-semibold hover:underline">Passport Photo Resizer</a>.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3 pt-1">
+            <figure class="rounded-xl border border-border bg-card p-2 space-y-1.5">
+              <img src="/images/rssb-je-signature-box-spec.svg" alt="RSSB JEN Dual Signature Specification: Hindi and English stacked inside 7 x 2 cm box, 560 x 160 px, 20 to 50 KB JPG" class="w-full h-auto rounded-lg" loading="lazy" />
+              <figcaption class="text-[11px] text-muted-foreground text-center">Signature (Hindi + English): 7×2 cm · 560×160 px · 20–50 KB JPG</figcaption>
+            </figure>
+            <figure class="rounded-xl border border-border bg-card p-2 space-y-1.5">
+              <img src="/images/rssb-je-thumb-impression-spec.svg" alt="RSSB JEN Left Thumb Impression Specification: 7 x 2 cm box, 560 x 160 px, 20 to 50 KB JPG" class="w-full h-auto rounded-lg" loading="lazy" />
+              <figcaption class="text-[11px] text-muted-foreground text-center">Left Thumb: 7×2 cm · 560×160 px · 20–50 KB JPG</figcaption>
+            </figure>
+            <figure class="rounded-xl border border-border bg-card p-2 space-y-1.5">
+              <img src="/images/rssb-je-otr-live-photo-flow.svg" alt="RSSB JEN Advt 10/2026 Live OTR Webcam Photo vs Legacy Static Photo Sizes" class="w-full h-auto rounded-lg" loading="lazy" />
+              <figcaption class="text-[11px] text-muted-foreground text-center">Live OTR Photo vs Generic 50–100 KB Photo Rule</figcaption>
+            </figure>
+          </div>
+
+          <div class="rounded-xl border border-border bg-muted/30 p-3 text-xs space-y-1.5" lang="hi">
+            <div class="font-bold text-foreground">राजस्थान कर्मचारी चयन बोर्ड (RSSB JE / JEN 2026) — 1,909 पद (अंतिम तिथि: 17 दिसंबर)</div>
+            <p class="text-muted-foreground leading-relaxed">
+              <strong>फोटो:</strong> SSO OTR में लाइव वेबकैम से कैप्चर होगी (अलग फाइल अपलोड नहीं)।
+              <strong>हस्ताक्षर:</strong> एक ही सफेद कागज पर 7×2 सेमी बॉक्स में <strong>हिंदी और अंग्रेजी दोनों</strong> हस्ताक्षर (560×160 px, 20–50 KB JPG)।
+              <strong>बायां अंगूठा:</strong> 7×2 सेमी बॉक्स, 560×160 px, 20–50 KB JPG। पहले चरण के 47,476 आवेदकों को दोबारा फॉर्म नहीं भरना है — विभाग प्राथमिकता (Department Preference) बदलाव 22–31 दिसंबर 2026 को निःशुल्क खुलेगा।
+            </p>
           </div>
         </aside>
       )}
@@ -1451,7 +1491,7 @@ const bottomBlogPosts = (!isCoastGuard && !isTnpsc) ? relevantBlogPosts.slice(1)
                     <strong class="text-foreground">Open OJAS portal:</strong> Go to <a href="https://ojas.gujarat.gov.in" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">ojas.gujarat.gov.in</a> &rarr; Online Application &rarr; Apply &rarr; select <strong>GPRB</strong> (Gujarat Police Recruitment Board).
                   </li>
                   <li class="p-2.5 rounded-xl bg-muted/30 border border-border">
-                    <strong class="text-foreground">Choose your cadre:</strong> Select Lokrakshak Constable or Technical Cadre (per Advertisement Nos. 202627/1, 2 and 3). Fill in your details carefully — category, date of birth, and educational qualification cannot be changed later.
+                    <strong class="text-foreground">Choose your cadre:</strong> Select Lokrakshak Constable (LRD / SRPF / Jail Sepoy), Technical Cadre, or PSI (per Advertisement Nos. 202627/1–4, 13,152 posts). Fill in your details carefully — category, date of birth, and educational qualification cannot be changed later.
                   </li>
                   <li class="p-2.5 rounded-xl bg-muted/30 border border-border">
                     <strong class="text-foreground">Upload Photograph &amp; Signature:</strong> Upload your prepared JPG files. The OJAS validator will accept both files instantly when under 14.5 KB.
@@ -1528,7 +1568,7 @@ const bottomBlogPosts = (!isCoastGuard && !isTnpsc) ? relevantBlogPosts.slice(1)
                     <strong class="text-foreground">Select Junior Engineer Recruitment:</strong> Open "Direct Recruitment of Junior Engineer (JEN) 2026", confirm your OTR profile details are populated, and upload the signature and thumb files where prompted.
                   </li>
                   <li class="p-2.5 rounded-xl bg-muted/30 border border-border">
-                    <strong class="text-foreground">Final Submit before 17 Dec:</strong> Submit before <strong>17 December 2026, 11:59 PM</strong> and save your application number. (Candidates who applied during the August window: your application stands — do not apply again).
+                    <strong class="text-foreground">Final Submit before 17 Dec &amp; Dept Preference (22–31 Dec):</strong> Submit before <strong>17 December 2026, 11:59 PM</strong> and save your application number. The 47,476 candidates who applied in the first 874-post window must NOT re-apply — use the free <strong>Department Preference modification window (22–31 Dec 2026)</strong> for PWD, PHED, WRD, UDH, LSG, and RSAMB choices (verifying Degree vs Diploma eligibility).
                   </li>
                 </ol>
               </section>
