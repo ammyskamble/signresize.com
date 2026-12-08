@@ -39,12 +39,31 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
   // `manifest` below is the paper as shown in this attempt (answers remapped).
   const [pool, setPool] = useState<Question[]>(authoredManifest.questions);
   const [paperOrder, setPaperOrder] = useState<PaperOrder | null>(null);
+  const [customSubset, setCustomSubset] = useState<Question[] | null>(null);
   const [isPreparing, setIsPreparing] = useState<boolean>(false);
   const [unseenCount, setUnseenCount] = useState<number | null>(null);
+  const effectiveManifest = useMemo<TestManifest>(() => {
+    if (!customSubset) return authoredManifest;
+    const sections = authoredManifest.sections
+      .map((sec) => ({
+        ...sec,
+        questionCount: customSubset.filter((q) => q.section === sec.id).length,
+      }))
+      .filter((sec) => sec.questionCount > 0);
+    return {
+      ...authoredManifest,
+      sections,
+      questions: customSubset,
+      durationMin: Math.max(
+        5,
+        Math.round((customSubset.length / Math.max(1, authoredManifest.questions.length)) * authoredManifest.durationMin)
+      ),
+    };
+  }, [authoredManifest, customSubset]);
   const manifest = useMemo(
     () =>
-      (paperOrder && applyPaperOrder(authoredManifest, paperOrder, pool)) || authoredManifest,
-    [authoredManifest, paperOrder, pool]
+      (paperOrder && !customSubset && applyPaperOrder(authoredManifest, paperOrder, pool)) || effectiveManifest,
+    [authoredManifest, effectiveManifest, customSubset, paperOrder, pool]
   );
   const languages = getLanguages(manifest);
   const isNeutral = manifest.interfaceStyle === 'neutral';
@@ -70,6 +89,38 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
   const [showQuestionPaper, setShowQuestionPaper] = useState<boolean>(false);
   const [showSubmitConfirm, setShowSubmitConfirm] = useState<boolean>(false);
   const [isPaletteOpenMobile, setIsPaletteOpenMobile] = useState<boolean>(false);
+  const [isPaused, setIsPaused] = useState<boolean>(false);
+  const [isFullscreen, setIsFullscreen] = useState<boolean>(false);
+  const [bookmarkedIds, setBookmarkedIds] = useState<string[]>(() => {
+    try {
+      const raw = localStorage.getItem(`signresize_mock_bookmarks_${authoredManifest.exam}`);
+      return raw ? JSON.parse(raw) : [];
+    } catch {
+      return [];
+    }
+  });
+
+  const toggleBookmark = (qId: string) => {
+    setBookmarkedIds((prev) => {
+      const next = prev.includes(qId) ? prev.filter((id) => id !== qId) : [...prev, qId];
+      try {
+        localStorage.setItem(`signresize_mock_bookmarks_${authoredManifest.exam}`, JSON.stringify(next));
+      } catch {}
+      return next;
+    });
+  };
+
+  const toggleFullscreen = () => {
+    try {
+      if (!document.fullscreenElement) {
+        document.documentElement.requestFullscreen?.();
+        setIsFullscreen(true);
+      } else {
+        document.exitFullscreen?.();
+        setIsFullscreen(false);
+      }
+    } catch {}
+  };
 
   // Result state
   const [finalResult, setFinalResult] = useState<any>(null);
@@ -129,14 +180,46 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
       initialResponses[firstQId].state = 'NOT_ANSWERED';
     }
 
+    setCustomSubset(null);
     setPool(questions);
     setPaperOrder(order);
     setFinalResult(null);
+    setIsPaused(false);
     setResponses(initialResponses);
     setCurrentSectionId(paper.questions[0]?.section || manifest.sections[0]?.id || 'maths');
     setCurrentQuestionIndex(0);
-    setRemainingSec(manifest.durationMin * 60);
+    setRemainingSec(
+      authoredManifest.sectionalTiming && authoredManifest.sections[0]?.timeLimitMin
+        ? authoredManifest.sections[0].timeLimitMin * 60
+        : authoredManifest.durationMin * 60
+    );
     setActiveLang(defaultLanguage);
+    setPhase('running');
+  };
+
+  const startWrongOnlyPractice = () => {
+    const missed = manifest.questions.filter((q) => responses[q.id]?.chosenOption !== q.answer);
+    if (!missed.length) return startFreshTest();
+    const init: Record<string, CandidateResponse> = {};
+    missed.forEach((q, idx) => {
+      init[q.id] = {
+        chosenOption: null,
+        state: idx === 0 ? 'NOT_ANSWERED' : 'NOT_VISITED',
+        timeSpentSec: 0,
+      };
+    });
+    const drillMins = Math.max(
+      5,
+      Math.round((missed.length / Math.max(1, authoredManifest.questions.length)) * authoredManifest.durationMin)
+    );
+    setCustomSubset(missed);
+    setPaperOrder(null);
+    setFinalResult(null);
+    setIsPaused(false);
+    setResponses(init);
+    setCurrentSectionId(missed[0].section);
+    setCurrentQuestionIndex(0);
+    setRemainingSec(drillMins * 60);
     setPhase('running');
   };
 
@@ -167,11 +250,21 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
 
   // Timer countdown loop
   useEffect(() => {
-    if (phase !== 'running') return;
+    if (phase !== 'running' || isPaused) return;
 
     const timer = setInterval(() => {
       setRemainingSec((prev) => {
         if (prev <= 1) {
+          if (manifest.sectionalTiming && !customSubset) {
+            const curSecIdx = manifest.sections.findIndex((s) => s.id === currentSectionId);
+            const nextSec = manifest.sections[curSecIdx + 1];
+            if (nextSec) {
+              const firstQIdx = manifest.questions.findIndex((q) => q.section === nextSec.id);
+              setCurrentSectionId(nextSec.id);
+              if (firstQIdx !== -1) setCurrentQuestionIndex(firstQIdx);
+              return (nextSec.timeLimitMin || Math.ceil(manifest.durationMin / manifest.sections.length)) * 60;
+            }
+          }
           clearInterval(timer);
           handleFinalSubmit();
           return 0;
@@ -197,7 +290,7 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
     }, 1000);
 
     return () => clearInterval(timer);
-  }, [phase, currentQuestionIndex]);
+  }, [phase, isPaused, currentQuestionIndex, currentSectionId]);
 
   // Auto-save to LocalStorage on changes
   useEffect(() => {
@@ -223,6 +316,7 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
     if (index < 0 || index >= manifest.questions.length) return;
     const targetQ = manifest.questions[index];
     if (!targetQ) return;
+    if (manifest.sectionalTiming && !customSubset && targetQ.section !== currentSectionId) return;
 
     // Update state of the target question to NOT_ANSWERED if it was NOT_VISITED
     setResponses((prev) => {
@@ -647,6 +741,9 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
         result={finalResult}
         responses={responses}
         onReattempt={startFreshTest}
+        onReattemptWrong={startWrongOnlyPractice}
+        bookmarkedIds={bookmarkedIds}
+        onToggleBookmark={toggleBookmark}
         lang={activeLang}
       />
     );
@@ -730,6 +827,28 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
             {tr(activeLang, 'Instructions', 'निर्देश', 'सूचना')}
           </button>
 
+          {/* Pause / Resume Toggle */}
+          <button
+            type="button"
+            onClick={() => setIsPaused((p) => !p)}
+            className={`rounded px-2.5 py-1 text-xs font-bold transition ${
+              isPaused ? 'bg-emerald-600 text-white hover:bg-emerald-700' : 'bg-slate-700 text-slate-200 hover:bg-slate-600'
+            }`}
+            title={tr(activeLang, 'Pause or resume timer', 'टाइमर रोकें / शुरू करें', 'वेळ थांबवा / पुढे सुरू करा')}
+          >
+            {isPaused ? tr(activeLang, '▶ Resume', '▶ शुरू करें', '▶ सुरू') : tr(activeLang, '⏸ Pause', '⏸ रोकें', '⏸ थांबा')}
+          </button>
+
+          {/* Fullscreen Focus Toggle */}
+          <button
+            type="button"
+            onClick={toggleFullscreen}
+            className="hidden rounded bg-slate-700 px-2.5 py-1 text-xs font-medium text-slate-200 hover:bg-slate-600 sm:block"
+            title={tr(activeLang, 'Toggle fullscreen focus mode', 'फुलस्क्रीन मोड', 'फुलस्क्रीन मोड')}
+          >
+            {isFullscreen ? '⛶ Exit' : '⛶ Fullscreen'}
+          </button>
+
           {/* Mobile Palette Toggle */}
           <button
             onClick={() => setIsPaletteOpenMobile(!isPaletteOpenMobile)}
@@ -749,22 +868,30 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
             <span className="mr-2 text-xs font-bold uppercase tracking-wider text-slate-400">
               {tr(activeLang, 'Sections:', 'खंड:', 'विभाग:')}
             </span>
-            {manifest.sections.map((sec) => (
-              <button
-                key={sec.id}
-                onClick={() => {
-                  const firstQIdx = manifest.questions.findIndex((q) => q.section === sec.id);
-                  if (firstQIdx !== -1) goToQuestion(firstQIdx);
-                }}
-                className={`rounded-t-lg px-3 py-1.5 text-xs font-bold transition ${
-                  currentSectionId === sec.id
-                    ? 'border-b-2 border-sky-600 bg-sky-50 text-sky-800 dark:bg-sky-950/60 dark:text-sky-300'
-                    : 'text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800'
-                }`}
-              >
-                {loc(sec.name, activeLang)} ({sec.questionCount})
-              </button>
-            ))}
+            {manifest.sections.map((sec) => {
+              const isLocked = Boolean(manifest.sectionalTiming && !customSubset && sec.id !== currentSectionId);
+              return (
+                <button
+                  key={sec.id}
+                  disabled={isLocked}
+                  onClick={() => {
+                    if (isLocked) return;
+                    const firstQIdx = manifest.questions.findIndex((q) => q.section === sec.id);
+                    if (firstQIdx !== -1) goToQuestion(firstQIdx);
+                  }}
+                  title={isLocked ? tr(activeLang, 'Locked until current section timer ends', 'वर्तमान अनुभाग का समय समाप्त होने तक लॉक', 'सध्याचा विभाग संपेपर्यंत लॉक') : undefined}
+                  className={`rounded-t-lg px-3 py-1.5 text-xs font-bold transition ${
+                    currentSectionId === sec.id
+                      ? 'border-b-2 border-sky-600 bg-sky-50 text-sky-800 dark:bg-sky-950/60 dark:text-sky-300'
+                      : isLocked
+                        ? 'cursor-not-allowed text-slate-400 opacity-60 dark:text-slate-600'
+                        : 'text-slate-600 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800'
+                  }`}
+                >
+                  {isLocked ? '🔒 ' : ''}{loc(sec.name, activeLang)} ({sec.questionCount})
+                </button>
+              );
+            })}
           </div>
 
           {/* Question Meta Header */}
@@ -779,6 +906,21 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
             </div>
 
             <div className="flex items-center gap-3">
+              {currentQ && (
+                <button
+                  type="button"
+                  onClick={() => toggleBookmark(currentQ.id)}
+                  className={`rounded border px-2 py-0.5 text-[11px] font-bold transition ${
+                    bookmarkedIds.includes(currentQ.id)
+                      ? 'border-amber-400 bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300'
+                      : 'border-slate-200 text-slate-500 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-400 dark:hover:bg-slate-800'
+                  }`}
+                >
+                  {bookmarkedIds.includes(currentQ.id)
+                    ? tr(activeLang, '★ Saved', '★ सहेजा', '★ जतन')
+                    : tr(activeLang, '☆ Save', '☆ सहेजें', '☆ जतन करा')}
+                </button>
+              )}
               <span className="font-semibold text-emerald-600">{tr(activeLang, 'Marks', 'अंक', 'गुण')}: +{fmtMark(manifest.marksPerCorrect)}</span>
               <span className="font-semibold text-rose-600">
                 {tr(activeLang, 'Negative', 'नकारात्मक', 'नकारात्मक')}: -{fmtMark(manifest.negativeMark)}
@@ -936,6 +1078,32 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
         responses={responses}
         lang={activeLang}
       />
+      {/* Pause Overlay */}
+      {isPaused && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/85 p-4 backdrop-blur-sm">
+          <div className="max-w-md rounded-2xl border border-slate-700 bg-slate-900 p-6 text-center text-white shadow-2xl">
+            <div className="text-3xl">⏸️</div>
+            <h2 className="mt-2 text-lg font-extrabold">
+              {tr(activeLang, 'Test Paused', 'टेस्ट रुका हुआ है', 'चाचणी थांबवली आहे')}
+            </h2>
+            <p className="mt-1 text-xs text-slate-400">
+              {tr(
+                activeLang,
+                `Timer stopped at ${timeFormatted}. Questions stay hidden until you resume.`,
+                `टाइमर ${timeFormatted} पर रुका है। आगे बढ़ने के लिए नीचे क्लिक करें।`,
+                `वेळ ${timeFormatted} वर थांबवली आहे. पुढे जाण्यासाठी क्लिक करा.`
+              )}
+            </p>
+            <button
+              type="button"
+              onClick={() => setIsPaused(false)}
+              className="mt-5 w-full rounded-xl bg-emerald-600 py-3 text-sm font-bold text-white hover:bg-emerald-700"
+            >
+              {tr(activeLang, '▶ Resume Test Now', '▶ टेस्ट फिर से शुरू करें', '▶ चाचणी पुन्हा सुरू करा')}
+            </button>
+          </div>
+        </div>
+      )}
     </div>
   );
 };

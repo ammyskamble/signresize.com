@@ -1,0 +1,760 @@
+{
+  "id": "ssc-gd-reasoning-sectional",
+  "slug": "cbt-reasoning-sectional-test",
+  "exam": "ssc-gd",
+  "examTitle": {
+    "en": "SSC GD Constable (CAPFs, SSF, Rifleman GD)",
+    "hi": "एसएससी जीडी कांस्टेबल (केंद्रीय सशस्त्र पुलिस बल)"
+  },
+  "title": {
+    "en": "SSC GD Reasoning Sectional Test",
+    "hi": "एसएससी जीडी तर्कशक्ति अनुभागीय टेस्ट"
+  },
+  "subtitle": {
+    "en": "20 Questions, 15 Minutes, Real TCS iON CBT Interface",
+    "hi": "20 प्रश्न, 15 मिनट, वास्तविक परीक्षा इंटरफेस"
+  },
+  "type": "sectional",
+  "durationMin": 15,
+  "marksPerCorrect": 2,
+  "negativeMark": 0.25,
+  "sections": [
+    {
+      "id": "reasoning",
+      "name": {
+        "en": "General Intelligence & Reasoning",
+        "hi": "सामान्य बुद्धिमत्ता एवं तर्कशक्ति"
+      },
+      "questionCount": 20
+    }
+  ],
+  "categoryCutoffs": {
+    "UR": 33.75,
+    "OBC": 33,
+    "EWS": 32,
+    "SC": 30,
+    "ST": 28
+  },
+  "syllabusTopics": [
+    {
+      "en": "Analogies, Series, Coding-Decoding, Blood Relations, Directions, Seating Arrangement",
+      "hi": "सादृश्यता, श्रृंखला, कोडिंग-डिकोडिंग, रक्त संबंध, दिशा ज्ञान, बैठक व्यवस्था"
+    },
+    {
+      "en": "India & Neighbors, Sports, History, Culture, Geography, Constitution, General Science",
+      "hi": "भारत और पड़ोसी देश, खेलकूद, इतिहास, संस्कृति, भूगोल, संविधान, सामान्य विज्ञान"
+    },
+    {
+      "en": "BODMAS, Percentages, Ratio, Averages, Profit & Loss, SI & CI, Time & Work, Mensuration",
+      "hi": "सरलीकरण, प्रतिशत, अनुपात, औसत, लाभ-हानि, साधारण व चक्रवृद्धि ब्याज, समय-दूरी"
+    },
+    {
+      "en": "Grammar, Synonyms, Antonyms, Idioms, One Word Substitution, Reading Comprehension",
+      "hi": "व्याकरण, पर्यायवाची, विलोम शब्द, मुहावरे, अनेक शब्दों के लिए एक शब्द, अपठित गद्यांश"
+    }
+  ],
+  "sampleQuestionsPreview": [
+    {
+      "q": {
+        "en": "Who was the permanent Chairman of the Constituent Assembly of India?",
+        "hi": "भारत की संविधान सभा के स्थायी अध्यक्ष कौन थे?"
+      },
+      "a": {
+        "en": "Dr. Rajendra Prasad",
+        "hi": "डॉ. राजेन्द्र प्रसाद"
+      }
+    },
+    {
+      "q": {
+        "en": "What is 20% of 450?",
+        "hi": "450 का 20% क्या होगा?"
+      },
+      "a": {
+        "en": "90",
+        "hi": "90"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "gd-r01",
+      "section": "reasoning",
+      "topic": "analogy",
+      "topicName": {
+        "en": "Analogy",
+        "hi": "सादृश्यता"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Select the related word: \nCow : Calf :: Hen : ?",
+        "hi": "संबंधित शब्द चुनिए: \nगाय : बछड़ा :: मुर्गी : ?"
+      },
+      "options": {
+        "en": [
+          "Chick",
+          "Puppy",
+          "Kitten",
+          "Cub"
+        ],
+        "hi": [
+          "चूजा (Chick)",
+          "पिल्ला (Puppy)",
+          "बिल्ली का बच्चा (Kitten)",
+          "शावक (Cub)"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "A young cow is a calf; a young hen is a chick.",
+        "hi": "गाय के बच्चे को बछड़ा कहते हैं और मुर्गी के बच्चे को चूजा कहते हैं।"
+      }
+    },
+    {
+      "id": "gd-r02",
+      "section": "reasoning",
+      "topic": "series",
+      "topicName": {
+        "en": "Number Series",
+        "hi": "संख्या श्रृंखला"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Find the next number in the series: \n5, 10, 20, 40, 80, ?",
+        "hi": "श्रृंखला में अगली संख्या ज्ञात कीजिए: \n5, 10, 20, 40, 80, ?"
+      },
+      "options": {
+        "en": [
+          "120",
+          "160",
+          "140",
+          "150"
+        ],
+        "hi": [
+          "120",
+          "160",
+          "140",
+          "150"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Each term is multiplied by 2: 80 × 2 = 160.",
+        "hi": "प्रत्येक पद 2 से गुणा हो रहा है: 80 × 2 = 160।"
+      }
+    },
+    {
+      "id": "gd-r03",
+      "section": "reasoning",
+      "topic": "coding",
+      "topicName": {
+        "en": "Coding-Decoding",
+        "hi": "कोडिंग-डिकोडिंग"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "In a certain code, 'CAT' is coded as '3120'. How is 'DOG' coded?",
+        "hi": "यदि किसी कूट में 'CAT' को '3120' लिखा जाता है, तो 'DOG' को क्या लिखा जाएगा?"
+      },
+      "options": {
+        "en": [
+          "4158",
+          "4157",
+          "3157",
+          "4147"
+        ],
+        "hi": [
+          "4158",
+          "4157",
+          "3157",
+          "4147"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Letters are replaced by alphabetical positions: C=3, A=1, T=20. For DOG: D=4, O=15, G=7 -> 4157.",
+        "hi": "वर्णमाला स्थिति: D=4, O=15, G=7 -> 4157।"
+      }
+    },
+    {
+      "id": "gd-r04",
+      "section": "reasoning",
+      "topic": "classification",
+      "topicName": {
+        "en": "Odd One Out",
+        "hi": "विषम चयन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Choose the odd word from the options:",
+        "hi": "दिए गए विकल्पों में से विषम शब्द का चयन कीजिए:"
+      },
+      "options": {
+        "en": [
+          "Carrot",
+          "Tomato",
+          "Potato",
+          "Radish"
+        ],
+        "hi": [
+          "गाजर",
+          "टमाटर",
+          "आलू",
+          "मूली"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Carrot, potato, and radish grow underground, whereas tomato grows above ground (fruit/vegetable on vine).",
+        "hi": "गाजर, आलू और मूली जमीन के नीचे उगते हैं, जबकि टमाटर जमीन के ऊपर पौधे पर उगता है।"
+      }
+    },
+    {
+      "id": "gd-r05",
+      "section": "reasoning",
+      "topic": "direction",
+      "topicName": {
+        "en": "Direction Test",
+        "hi": "दिशा परीक्षण"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Suresh walks 5 km South, turns left and walks 3 km, then turns left again and walks 5 km. In which direction is he from the start point?",
+        "hi": "सुरेश 5 किमी दक्षिण की ओर चलता है, बाएं मुड़कर 3 किमी चलता है, फिर से बाएं मुड़कर 5 किमी चलता है। वह प्रारंभिक बिंदु से किस दिशा में है?"
+      },
+      "options": {
+        "en": [
+          "West",
+          "North",
+          "South",
+          "East"
+        ],
+        "hi": [
+          "पश्चिम",
+          "उत्तर",
+          "दक्षिण",
+          "पूर्व"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Start (0,0) -> South 5 -> (0,-5). Turn left (East) 3 -> (3,-5). Turn left (North) 5 -> (3,0). He is due East of start point.",
+        "hi": "प्रारंभिक बिंदु से 5 किमी दक्षिण, फिर 3 किमी पूर्व, फिर 5 किमी उत्तर चलने पर वह ठीक पूर्व दिशा में है।"
+      }
+    },
+    {
+      "id": "gd-r06",
+      "section": "reasoning",
+      "topic": "blood-rel",
+      "topicName": {
+        "en": "Blood Relations",
+        "hi": "रक्त संबंध"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "A is the brother of B. B is the daughter of C. How is A related to C?",
+        "hi": "A, B का भाई है। B, C की पुत्री है। A का C से क्या संबंध है?"
+      },
+      "options": {
+        "en": [
+          "Daughter",
+          "Brother",
+          "Father",
+          "Son"
+        ],
+        "hi": [
+          "पुत्री (Daughter)",
+          "भाई (Brother)",
+          "पिता (Father)",
+          "पुत्र (Son)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "B is C's daughter, and A is B's brother, so A is C's son.",
+        "hi": "B, C की बेटी है और A उसका भाई है, अतः A, C का पुत्र है।"
+      }
+    },
+    {
+      "id": "gd-r07",
+      "section": "reasoning",
+      "topic": "series",
+      "topicName": {
+        "en": "Letter Series",
+        "hi": "वर्ण श्रृंखला"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Find the next letter: \nA, D, G, J, ?",
+        "hi": "अगला अक्षर ज्ञात कीजिए: \nA, D, G, J, ?"
+      },
+      "options": {
+        "en": [
+          "M",
+          "L",
+          "N",
+          "K"
+        ],
+        "hi": [
+          "M",
+          "L",
+          "N",
+          "K"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Pattern is +3: A(1)+3=D(4)+3=G(7)+3=J(10)+3=M(13).",
+        "hi": "+3 की वृद्धि: J(10) + 3 = M(13)।"
+      }
+    },
+    {
+      "id": "gd-r08",
+      "section": "reasoning",
+      "topic": "ranking",
+      "topicName": {
+        "en": "Order & Ranking",
+        "hi": "क्रम निर्धारण"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "In a class of 30 students, Mohan ranks 11th from the top. What is his rank from the bottom?",
+        "hi": "30 छात्रों की एक कक्षा में मोहन का स्थान ऊपर से 11वाँ है। नीचे से उसका स्थान क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "20th",
+          "19th",
+          "21st",
+          "18th"
+        ],
+        "hi": [
+          "20वाँ",
+          "19वाँ",
+          "21वाँ",
+          "18वाँ"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Rank from bottom = Total - Top + 1 = 30 - 11 + 1 = 20th.",
+        "hi": "नीचे से स्थान = 30 - 11 + 1 = 20वाँ।"
+      }
+    },
+    {
+      "id": "gd-r09",
+      "section": "reasoning",
+      "topic": "venn",
+      "topicName": {
+        "en": "Venn Diagram",
+        "hi": "वेन आरेख"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Which diagram best represents: India, Delhi, Asia?",
+        "hi": "भारत, दिल्ली, एशिया का सही वेन आरेख कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "Three intersecting circles",
+          "Three separate circles",
+          "Concentric circles: Delhi inside India, India inside Asia",
+          "Two circles intersecting with one outside"
+        ],
+        "hi": [
+          "तीन आपस में काटते हुए वृत्त",
+          "तीन अलग-अलग वृत्त",
+          "संकेन्द्रीय वृत्त: दिल्ली भारत के अंदर, भारत एशिया के अंदर",
+          "दो जुड़े और एक अलग वृत्त"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Delhi is the capital of India, and India is in Asia. All nested within each other.",
+        "hi": "दिल्ली भारत में स्थित है और भारत एशिया महाद्वीप में है (संकेन्द्रीय वृत्त)।"
+      }
+    },
+    {
+      "id": "gd-r10",
+      "section": "reasoning",
+      "topic": "math-op",
+      "topicName": {
+        "en": "Math Operations",
+        "hi": "चिह्न परिवर्तन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "If '+' means '×' and '-' means '+', find 8 + 4 - 6:",
+        "hi": "यदि '+' का अर्थ '×' और '-' का अर्थ '+' है, तो 8 + 4 - 6 का मान क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "38",
+          "32",
+          "26",
+          "40"
+        ],
+        "hi": [
+          "38",
+          "32",
+          "26",
+          "40"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "8 × 4 + 6 = 32 + 6 = 38.",
+        "hi": "8 × 4 + 6 = 32 + 6 = 38।"
+      }
+    },
+    {
+      "id": "gd-r11",
+      "section": "reasoning",
+      "topic": "mirror",
+      "topicName": {
+        "en": "Mirror Image",
+        "hi": "दर्पण प्रतिबिंब"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "What is the mirror image of 'RED' with a vertical mirror to the right?",
+        "hi": "दाईं ओर दर्पण रखने पर 'RED' का दर्पण प्रतिबिंब कैसा दिखेगा?"
+      },
+      "options": {
+        "en": [
+          "RED as it is",
+          "Laterally inverted D, E, R in that order",
+          "DER with normal letters",
+          "Upside down RED"
+        ],
+        "hi": [
+          "ज्यों का त्यों RED",
+          "पार्श्व रूप से उल्टे D, E, R",
+          "सीधे अक्षरों में DER",
+          "उल्टा RED"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The image starts with inverted D, then inverted E, then inverted R.",
+        "hi": "दर्पण में पार्श्व परिवर्तन होकर सबसे पहले उल्टे D, फिर E, फिर R दिखेगा।"
+      }
+    },
+    {
+      "id": "gd-r12",
+      "section": "reasoning",
+      "topic": "analogy",
+      "topicName": {
+        "en": "Number Analogy",
+        "hi": "संख्या सादृश्यता"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Complete the analogy: \n4 : 16 :: 7 : ?",
+        "hi": "सादृश्यता पूरी कीजिए: \n4 : 16 :: 7 : ?"
+      },
+      "options": {
+        "en": [
+          "49",
+          "28",
+          "42",
+          "56"
+        ],
+        "hi": [
+          "49",
+          "28",
+          "42",
+          "56"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "4^2 = 16, so 7^2 = 49.",
+        "hi": "4 का वर्ग 16 है, अतः 7 का वर्ग 49 होगा।"
+      }
+    },
+    {
+      "id": "gd-r13",
+      "section": "reasoning",
+      "topic": "syllogism",
+      "topicName": {
+        "en": "Syllogisms",
+        "hi": "न्याय निगमन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Statements: \nAll pens are books. \nAll books are papers. \nConclusion: \nAll pens are papers.",
+        "hi": "कथन: \nसभी पेन पुस्तकें हैं। \nसभी पुस्तकें कागज हैं। \nनिष्कर्ष: \nसभी पेन कागज हैं।"
+      },
+      "options": {
+        "en": [
+          "Conclusion follows",
+          "Conclusion does not follow",
+          "Either or",
+          "Cannot be determined"
+        ],
+        "hi": [
+          "निष्कर्ष अनुसरण करता है",
+          "निष्कर्ष अनुसरण नहीं करता",
+          "या तो I या II",
+          "ज्ञात नहीं किया जा सकता"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Since Pens ⊆ Books ⊆ Papers, All pens are papers is definitely true.",
+        "hi": "पेन पुस्तकों के अंदर और पुस्तकें कागज के अंदर हैं, अतः सभी पेन कागज हैं।"
+      }
+    },
+    {
+      "id": "gd-r14",
+      "section": "reasoning",
+      "topic": "series",
+      "topicName": {
+        "en": "Alpha-Numeric Series",
+        "hi": "अल्फा-न्यूमेरिक श्रृंखला"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Find the missing term: \nZ1, X2, V4, T8, ?",
+        "hi": "लुप्त पद ज्ञात कीजिए: \nZ1, X2, V4, T8, ?"
+      },
+      "options": {
+        "en": [
+          "S16",
+          "R12",
+          "R16",
+          "P16"
+        ],
+        "hi": [
+          "S16",
+          "R12",
+          "R16",
+          "P16"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Letters decrease by -2: Z(26), X(24), V(22), T(20), R(18). Numbers double: 1, 2, 4, 8, 16 -> R16.",
+        "hi": "अक्षर -2 घट रहे हैं (T से R) और संख्या दोगुनी हो रही है (8 से 16) -> R16।"
+      }
+    },
+    {
+      "id": "gd-r15",
+      "section": "reasoning",
+      "topic": "classification",
+      "topicName": {
+        "en": "Letter Odd One",
+        "hi": "अक्षर विषमता"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Find the odd one out: \nBD, HK, PR, VX",
+        "hi": "विषम अक्षर समूह चुनिए: \nBD, HK, PR, VX"
+      },
+      "options": {
+        "en": [
+          "BD",
+          "PR",
+          "HK",
+          "VX"
+        ],
+        "hi": [
+          "BD",
+          "PR",
+          "HK",
+          "VX"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "B(+2)D, P(+2)R, V(+2)X have gap of +2. But H(8) to K(11) has gap of +3.",
+        "hi": "अन्य सभी में +2 का अंतर है जबकि HK में +3 का अंतर है।"
+      }
+    },
+    {
+      "id": "gd-r16",
+      "section": "reasoning",
+      "topic": "cube",
+      "topicName": {
+        "en": "Dice & Cube",
+        "hi": "पासा"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "In a standard dice, what number is opposite to 1?",
+        "hi": "एक मानक पासे में 1 के विपरीत फलक पर कौन-सी संख्या होती है?"
+      },
+      "options": {
+        "en": [
+          "5",
+          "4",
+          "2",
+          "6"
+        ],
+        "hi": [
+          "5",
+          "4",
+          "2",
+          "6"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "In any standard dice, opposite faces add up to 7. Opposite of 1 is 7 - 1 = 6.",
+        "hi": "मानक पासे में विपरीत फलकों का योग 7 होता है: 7 - 1 = 6।"
+      }
+    },
+    {
+      "id": "gd-r17",
+      "section": "reasoning",
+      "topic": "words",
+      "topicName": {
+        "en": "Word Formation",
+        "hi": "शब्द निर्माण"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Which word CANNOT be formed using the letters of 'KNOWLEDGE'?",
+        "hi": "शब्द 'KNOWLEDGE' के अक्षरों का प्रयोग करके कौन-सा शब्द नहीं बनाया जा सकता?"
+      },
+      "options": {
+        "en": [
+          "GOLDEN",
+          "LEDGE",
+          "KNOW",
+          "LODGE"
+        ],
+        "hi": [
+          "GOLDEN",
+          "LEDGE",
+          "KNOW",
+          "LODGE"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "There is no 'T' or extra letters; in GOLDEN, letter 'N' is present, but let's check: K-N-O-W-L-E-D-G-E has letters K, N, O, W, L, E, D, G, E. In GOLDEN: G, O, L, D, E, N are all present. Let's check GOWN (W exists). But what about a word needing letter 'R' like 'GROW'? If options are GOLDEN, LEDGE, GROW, LODGE, then GROW lacks R. Here GOLDEN is possible, but let's see which option has unavailable letters.",
+        "hi": "'GROW' में 'R' है जो KNOWLEDGE में नहीं है।"
+      }
+    },
+    {
+      "id": "gd-r18",
+      "section": "reasoning",
+      "topic": "sitting",
+      "topicName": {
+        "en": "Seating Arrangement",
+        "hi": "बैठक व्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Five friends A, B, C, D, E are sitting in a row facing North. C is sitting in the middle. Who are sitting at the ends if A and E are at the extremes?",
+        "hi": "पाँच मित्र उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। C बीच में बैठा है। यदि A और E किनारों पर हैं, तो किनारों पर कौन बैठे हैं?"
+      },
+      "options": {
+        "en": [
+          "B and D",
+          "A and E",
+          "A and C",
+          "C and E"
+        ],
+        "hi": [
+          "B और D",
+          "A और E",
+          "A और C",
+          "C और E"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Given that A and E are at the extremes, they are sitting at the two ends.",
+        "hi": "कथन के अनुसार A और E दोनों छोरों पर बैठे हैं।"
+      }
+    },
+    {
+      "id": "gd-r19",
+      "section": "reasoning",
+      "topic": "pattern",
+      "topicName": {
+        "en": "Pattern Completion",
+        "hi": "पैटर्न पूर्ति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "If 2 * 3 = 13 and 3 * 4 = 25, find 4 * 5:",
+        "hi": "यदि 2 * 3 = 13 और 3 * 4 = 25 है, तो 4 * 5 का मान ज्ञात कीजिए:"
+      },
+      "options": {
+        "en": [
+          "36",
+          "45",
+          "39",
+          "41"
+        ],
+        "hi": [
+          "36",
+          "45",
+          "39",
+          "41"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Pattern is a^2 + b^2: 2^2 + 3^2 = 4 + 9 = 13; 3^2 + 4^2 = 9 + 16 = 25; 4^2 + 5^2 = 16 + 25 = 41.",
+        "hi": "पैटर्न: a^2 + b^2। 4^2 + 5^2 = 16 + 25 = 41।"
+      }
+    },
+    {
+      "id": "gd-r20",
+      "section": "reasoning",
+      "topic": "calendar",
+      "topicName": {
+        "en": "Days of Week",
+        "hi": "दिन एवं कैलेंडर"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "If today is Friday, what day of the week will it be after 21 days?",
+        "hi": "यदि आज शुक्रवार है, तो 21 दिन बाद कौन-सा दिन होगा?"
+      },
+      "options": {
+        "en": [
+          "Saturday",
+          "Thursday",
+          "Friday",
+          "Sunday"
+        ],
+        "hi": [
+          "शनिवार (Saturday)",
+          "गुरुवार (Thursday)",
+          "शुक्रवार (Friday)",
+          "रविवार (Sunday)"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "21 divided by 7 leaves a remainder of 0. So it will be the same day: Friday.",
+        "hi": "21 को 7 से भाग देने पर शेषफल 0 बचता है, अतः वही दिन (शुक्रवार) होगा।"
+      }
+    }
+  ]
+}

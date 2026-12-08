@@ -1,0 +1,75 @@
+---
+// src/pages/mock-test/upsc-nda-cds/[testId].astro
+import '../../../styles/global.css';
+import '../../../styles/minimal-borders.css';
+import GoogleAnalytics from '../../../components/GoogleAnalytics.astro';
+import ThemeScript from '../../../components/ThemeScript.astro';
+import { getTestsByExam } from '../../../data/mock-tests';
+import { MockTestEngine } from '../../../components/mock-test/MockTestEngine';
+
+export function getStaticPaths() {
+  const tests = getTestsByExam('upsc-nda-cds');
+  return tests.map((test) => ({
+    params: { testId: test.slug },
+    props: { manifest: test },
+  }));
+}
+
+const { manifest } = Astro.props;
+
+if (!manifest) {
+  return Astro.redirect('/mock-test/upsc-nda-cds/');
+}
+
+const pageTitle = `${manifest.title.en} — Free, No Login (EN & HI) | SignResize`;
+const pageDescription = `Take ${manifest.title.en} online free without registration. ${manifest.questions.length} questions, ${manifest.durationMin} minutes, -1/3 negative marking, topic weakness report & bilingual solutions.`;
+const canonicalUrl = `https://signresize.in/mock-test/upsc-nda-cds/${manifest.slug}/`;
+---
+
+<!doctype html>
+<html lang="en-IN" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:image" content="https://signresize.in/nda-resizer-preview.jpg" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content="https://signresize.in/nda-resizer-preview.jpg" />
+
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'SignResize', item: 'https://signresize.in/' },
+        { '@type': 'ListItem', position: 2, name: 'Mock Tests', item: 'https://signresize.in/mock-test/' },
+        { '@type': 'ListItem', position: 3, name: 'UPSC NDA & CDS', item: 'https://signresize.in/mock-test/upsc-nda-cds/' },
+        { '@type': 'ListItem', position: 4, name: manifest.title.en, item: canonicalUrl },
+      ],
+    })} />
+  </head>
+  <body class="min-h-screen bg-slate-100 text-slate-800 antialiased dark:bg-slate-950 dark:text-slate-100">
+    <div id="mock-test-root">
+      <MockTestEngine client:load manifest={manifest} />
+    </div>
+  </body>
+</html>

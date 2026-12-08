@@ -1,0 +1,930 @@
+{
+  "id": "ssc-cgl-tier1-reasoning-sectional",
+  "slug": "tier-1-reasoning-sectional-test",
+  "exam": "ssc-cgl",
+  "examTitle": {
+    "en": "SSC Combined Graduate Level (CGL Tier-1)",
+    "hi": "एसएससी संयुक्त स्नातक स्तरीय परीक्षा (CGL टियर-1)"
+  },
+  "title": {
+    "en": "SSC CGL Tier-1 Reasoning Sectional Test",
+    "hi": "एसएससी सीजीएल टियर-1 तर्कशक्ति (Reasoning) अनुभागीय टेस्ट"
+  },
+  "subtitle": {
+    "en": "25 Questions, 15 Minutes, Real TCS iON CBT Interface",
+    "hi": "25 प्रश्न, 15 मिनट, वास्तविक परीक्षा इंटरफेस"
+  },
+  "type": "sectional",
+  "durationMin": 15,
+  "marksPerCorrect": 2,
+  "negativeMark": 0.5,
+  "sections": [
+    {
+      "id": "reasoning",
+      "name": {
+        "en": "General Intelligence & Reasoning",
+        "hi": "सामान्य बुद्धिमत्ता एवं तर्कशक्ति"
+      },
+      "questionCount": 25
+    }
+  ],
+  "categoryCutoffs": {
+    "UR": 37.5,
+    "OBC": 36.25,
+    "EWS": 35,
+    "SC": 31.5,
+    "ST": 29.5
+  },
+  "syllabusTopics": [
+    {
+      "en": "Analogy, Series, Coding-Decoding, Syllogisms, Blood Relations, Venn Diagrams, Non-verbal",
+      "hi": "सादृश्यता, श्रृंखला, कोडिंग-डिकोडिंग, न्याय निगमन, रक्त संबंध, वेन आरेख"
+    },
+    {
+      "en": "Indian History, Polity & Constitution, Geography, Economy, General Science, Current Affairs",
+      "hi": "भारतीय इतिहास, राजव्यवस्था एवं संविधान, भूगोल, अर्थव्यवस्था, सामान्य विज्ञान, समसामयिकी"
+    },
+    {
+      "en": "Number System, Percentage, Profit & Loss, Ratio, Time & Work, Algebra, Geometry, Trigonometry",
+      "hi": "संख्या पद्धति, प्रतिशत, लाभ और हानि, अनुपात, समय और कार्य, बीजगणित, ज्यामिति, त्रिकोणमिति"
+    },
+    {
+      "en": "Error Spotting, Synonyms & Antonyms, Idioms, One Word Substitution, Cloze Test",
+      "hi": "त्रुटि पहचान, पर्यायवाची एवं विलोम, मुहावरे, अनेक शब्दों के लिए एक शब्द, क्लोज टेस्ट"
+    }
+  ],
+  "sampleQuestionsPreview": [
+    {
+      "q": {
+        "en": "Which Article of the Indian Constitution provides for the 'Abolition of Untouchability'?",
+        "hi": "भारतीय संविधान का कौन-सा अनुच्छेद 'अस्पृश्यता के उन्मूलन' का प्रावधान करता है?"
+      },
+      "a": {
+        "en": "Article 17",
+        "hi": "अनुच्छेद 17"
+      }
+    },
+    {
+      "q": {
+        "en": "If x + 1/x = 4, find the value of x^2 + 1/x^2.",
+        "hi": "यदि x + 1/x = 4 है, तो x^2 + 1/x^2 का मान ज्ञात कीजिए।"
+      },
+      "a": {
+        "en": "14 ((x+1/x)^2 - 2 = 16 - 2 = 14)",
+        "hi": "14 (16 - 2 = 14)"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "cgl-r01",
+      "section": "reasoning",
+      "topic": "analogy",
+      "topicName": {
+        "en": "Analogy",
+        "hi": "सादृश्यता"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Select the related word from the given alternatives: \nMedicine : Sickness :: Book : ?",
+        "hi": "दिए गए विकल्पों में से संबंधित शब्द चुनिए: \nदवा : बीमारी :: पुस्तक : ?"
+      },
+      "options": {
+        "en": [
+          "Knowledge",
+          "Author",
+          "Library",
+          "Ignorance"
+        ],
+        "hi": [
+          "ज्ञान",
+          "लेखक",
+          "पुस्तकालय",
+          "अज्ञानता"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "As medicine cures sickness, a book cures or removes ignorance.",
+        "hi": "जिस प्रकार दवा बीमारी को दूर करती है, उसी प्रकार पुस्तक अज्ञानता को दूर करती है।"
+      }
+    },
+    {
+      "id": "cgl-r02",
+      "section": "reasoning",
+      "topic": "analogy",
+      "topicName": {
+        "en": "Analogy",
+        "hi": "सादृश्यता"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Select the related number: \n12 : 144 :: 15 : ?",
+        "hi": "संबंधित संख्या चुनिए: \n12 : 144 :: 15 : ?"
+      },
+      "options": {
+        "en": [
+          "225",
+          "210",
+          "195",
+          "240"
+        ],
+        "hi": [
+          "225",
+          "210",
+          "195",
+          "240"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Pattern is n : n^2. Here 12^2 = 144, so 15^2 = 225.",
+        "hi": "पैटर्न n : n^2 है। यहाँ 12^2 = 144, इसलिए 15^2 = 225।"
+      }
+    },
+    {
+      "id": "cgl-r03",
+      "section": "reasoning",
+      "topic": "classification",
+      "topicName": {
+        "en": "Odd One Out",
+        "hi": "विषम चयन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Find the odd one out from the given options:",
+        "hi": "दिए गए विकल्पों में से विषम को चुनिए:"
+      },
+      "options": {
+        "en": [
+          "Copper",
+          "Silver",
+          "Brass",
+          "Gold"
+        ],
+        "hi": [
+          "तांबा",
+          "चांदी",
+          "पीतल",
+          "सोना"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Brass is an alloy (Copper + Zinc), whereas Copper, Silver, and Gold are pure elements/metals.",
+        "hi": "पीतल एक मिश्र धातु (तांबा + जस्ता) है, जबकि तांबा, चांदी और सोना शुद्ध धातुएं हैं।"
+      }
+    },
+    {
+      "id": "cgl-r04",
+      "section": "reasoning",
+      "topic": "series",
+      "topicName": {
+        "en": "Number Series",
+        "hi": "संख्या श्रृंखला"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Identify the next number in the series: \n7, 11, 19, 31, 47, ?",
+        "hi": "श्रृंखला में अगली संख्या पहचानिए: \n7, 11, 19, 31, 47, ?"
+      },
+      "options": {
+        "en": [
+          "65",
+          "67",
+          "63",
+          "69"
+        ],
+        "hi": [
+          "65",
+          "67",
+          "63",
+          "69"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Differences are +4, +8, +12, +16. Next difference is +20: 47 + 20 = 67.",
+        "hi": "अंतर +4, +8, +12, +16 हैं। अगला अंतर +20 होगा: 47 + 20 = 67।"
+      }
+    },
+    {
+      "id": "cgl-r05",
+      "section": "reasoning",
+      "topic": "coding",
+      "topicName": {
+        "en": "Coding-Decoding",
+        "hi": "कोडिंग-डिकोडिंग"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "In a code language, 'ROSE' is written as 'ILHV'. How will 'HAND' be written?",
+        "hi": "एक कूट भाषा में 'ROSE' को 'ILHV' लिखा जाता है। उसी भाषा में 'HAND' को क्या लिखा जाएगा?"
+      },
+      "options": {
+        "en": [
+          "SZMV",
+          "TZMW",
+          "SZMW",
+          "RYMV"
+        ],
+        "hi": [
+          "SZMV",
+          "TZMW",
+          "SZMW",
+          "RYMV"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Each letter is replaced by its opposite alphabet pair: H↔S, A↔Z, N↔M, D↔W.",
+        "hi": "प्रत्येक अक्षर को उसके विपरीत वर्णमाला जोड़े से बदला गया है: H↔S, A↔Z, N↔M, D↔W।"
+      }
+    },
+    {
+      "id": "cgl-r06",
+      "section": "reasoning",
+      "topic": "blood-rel",
+      "topicName": {
+        "en": "Blood Relations",
+        "hi": "रक्त संबंध"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Pointing to a photograph, a woman says, 'He is the only son of the wife of my husband's father.' How is the man related to the woman?",
+        "hi": "एक तस्वीर की ओर इशारा करते हुए एक महिला कहती है, 'वह मेरे पति के पिता की पत्नी का इकलौता पुत्र है।' वह पुरुष उस महिला से किस प्रकार संबंधित है?"
+      },
+      "options": {
+        "en": [
+          "Brother-in-law",
+          "Son",
+          "Husband",
+          "Father-in-law"
+        ],
+        "hi": [
+          "देवर/जेठ",
+          "पुत्र",
+          "पति",
+          "ससुर"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Husband's father's wife = Mother-in-law. Her only son = Husband.",
+        "hi": "महिला के पति के पिता की पत्नी = सास। सास का इकलौता पुत्र = पति।"
+      }
+    },
+    {
+      "id": "cgl-r07",
+      "section": "reasoning",
+      "topic": "direction",
+      "topicName": {
+        "en": "Direction Test",
+        "hi": "दिशा परीक्षण"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "A person walks 10 km North, turns right and walks 6 km, then turns right again and walks 10 km. How far and in which direction is he from the starting point?",
+        "hi": "एक व्यक्ति 10 किमी उत्तर चलता है, दाएं मुड़कर 6 किमी चलता है, फिर से दाएं मुड़कर 10 किमी चलता है। वह प्रारंभिक बिंदु से कितनी दूरी और किस दिशा में है?"
+      },
+      "options": {
+        "en": [
+          "6 km West",
+          "10 km East",
+          "6 km East",
+          "16 km North"
+        ],
+        "hi": [
+          "6 किमी पश्चिम",
+          "10 किमी पूर्व",
+          "6 किमी पूर्व",
+          "16 किमी उत्तर"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Starting at (0,0), North 10 -> (0,10). East 6 -> (6,10). South 10 -> (6,0). Position is 6 km East of origin.",
+        "hi": "प्रारंभिक बिंदु से 10 किमी उत्तर (0,10), 6 किमी पूर्व (6,10), 10 किमी दक्षिण (6,0)। अतः 6 किमी पूर्व में है।"
+      }
+    },
+    {
+      "id": "cgl-r08",
+      "section": "reasoning",
+      "topic": "syllogism",
+      "topicName": {
+        "en": "Syllogisms",
+        "hi": "न्याय निगमन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Statements: \n1. All cars are vehicles. \n2. All vehicles are machines. \nConclusions: \nI. All cars are machines. \nII. Some machines are cars.",
+        "hi": "कथन: \n1. सभी कारें वाहन हैं। \n2. सभी वाहन मशीनें हैं। \nनिष्कर्ष: \nI. सभी कारें मशीनें हैं। \nII. कुछ मशीनें कारें हैं।"
+      },
+      "options": {
+        "en": [
+          "Both I and II follow",
+          "Only I follows",
+          "Only II follows",
+          "Neither follows"
+        ],
+        "hi": [
+          "दोनों I और II अनुसरण करते हैं",
+          "केवल I अनुसरण करता है",
+          "केवल II अनुसरण करता है",
+          "कोई अनुसरण नहीं करता"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Since Cars ⊆ Vehicles ⊆ Machines, All cars are machines (I follows) and Some machines are cars (II follows).",
+        "hi": "चूँकि सभी कारें वाहनों के अंतर्गत हैं और सभी वाहन मशीनों के अंतर्गत हैं, अतः I और II दोनों सत्य हैं।"
+      }
+    },
+    {
+      "id": "cgl-r09",
+      "section": "reasoning",
+      "topic": "venn",
+      "topicName": {
+        "en": "Venn Diagram",
+        "hi": "वेन आरेख"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Which relationship is correctly represented by: Reptiles, Lizards, Birds?",
+        "hi": "सरीसृप, छिपकली, पक्षी के बीच सही संबंध कौन-सा वेन आरेख दर्शाता है?"
+      },
+      "options": {
+        "en": [
+          "All three overlap with each other.",
+          "Lizards are entirely inside Reptiles; Birds is a separate disjoint circle.",
+          "Reptiles and Birds are inside Lizards.",
+          "All three are completely disjoint."
+        ],
+        "hi": [
+          "तीनों एक दूसरे से जुड़े हैं।",
+          "छिपकली पूरी तरह से सरीसृप के अंदर है; पक्षी एक अलग वृत्त है।",
+          "सरीसृप और पक्षी छिपकली के अंदर हैं।",
+          "तीनों पूरी तरह अलग-अलग हैं।"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "All lizards are reptiles. Birds are avians and distinct from reptiles.",
+        "hi": "सभी छिपकलियां सरीसृप वर्ग में आती हैं, जबकि पक्षी अलग वर्ग हैं।"
+      }
+    },
+    {
+      "id": "cgl-r10",
+      "section": "reasoning",
+      "topic": "math-op",
+      "topicName": {
+        "en": "Mathematical Operations",
+        "hi": "गणितीय संक्रियाएं"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "If '+' means '÷', '-' means '×', '×' means '+', and '÷' means '-', find the value of: \n36 + 6 - 3 × 5 ÷ 4",
+        "hi": "यदि '+' का अर्थ '÷', '-' का अर्थ '×', '×' का अर्थ '+', और '÷' का अर्थ '-' है, तो मान ज्ञात कीजिए: \n36 + 6 - 3 × 5 ÷ 4"
+      },
+      "options": {
+        "en": [
+          "19",
+          "21",
+          "17",
+          "23"
+        ],
+        "hi": [
+          "19",
+          "21",
+          "17",
+          "23"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Substitute symbols: (36 ÷ 6) × 3 + 5 - 4 = 6 × 3 + 5 - 4 = 18 + 5 - 4 = 19.",
+        "hi": "चिह्नों को बदलने पर: (36 ÷ 6) × 3 + 5 - 4 = 6 × 3 + 5 - 4 = 18 + 5 - 4 = 19।"
+      }
+    },
+    {
+      "id": "cgl-r11",
+      "section": "reasoning",
+      "topic": "order-rank",
+      "topicName": {
+        "en": "Order and Ranking",
+        "hi": "क्रम एवं श्रेणी"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "In a row of 45 students, Rohit is 18th from the left end. What is his position from the right end?",
+        "hi": "45 छात्रों की एक पंक्ति में, रोहित बाएं सिरे से 18वें स्थान पर है। दाएं सिरे से उसका स्थान क्या है?"
+      },
+      "options": {
+        "en": [
+          "28th",
+          "27th",
+          "29th",
+          "30th"
+        ],
+        "hi": [
+          "28वाँ",
+          "27वाँ",
+          "29वाँ",
+          "30वाँ"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Position from right = Total - Left + 1 = 45 - 18 + 1 = 28th.",
+        "hi": "दाएं से स्थान = कुल - बाएं से स्थान + 1 = 45 - 18 + 1 = 28वाँ।"
+      }
+    },
+    {
+      "id": "cgl-r12",
+      "section": "reasoning",
+      "topic": "dice",
+      "topicName": {
+        "en": "Dice & Cubes",
+        "hi": "पासा एवं घन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Two positions of a standard dice are shown. If 3 is at the bottom, which number will be at the top if the sum of opposite faces of a standard dice is 7?",
+        "hi": "एक मानक पासे की दो स्थितियां हैं। यदि नीचे 3 है, तो मानक पासे में विपरीत फलकों का योग 7 होने पर शीर्ष पर कौन-सी संख्या होगी?"
+      },
+      "options": {
+        "en": [
+          "5",
+          "6",
+          "2",
+          "4"
+        ],
+        "hi": [
+          "5",
+          "6",
+          "2",
+          "4"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "In a standard dice, opposite faces always sum to 7. Opposite of 3 is 7 - 3 = 4.",
+        "hi": "मानक पासे में विपरीत फलकों का योग सदैव 7 होता है। 3 का विपरीत 7 - 3 = 4 होगा।"
+      }
+    },
+    {
+      "id": "cgl-r13",
+      "section": "reasoning",
+      "topic": "word-form",
+      "topicName": {
+        "en": "Dictionary Order",
+        "hi": "शब्दकोश क्रम"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Arrange the given words in the sequence in which they occur in the dictionary: \n1. Explicit \n2. Exploit \n3. Explore \n4. Explosion",
+        "hi": "दिए गए शब्दों को शब्दकोश के अनुसार क्रमबद्ध कीजिए: \n1. Explicit \n2. Exploit \n3. Explore \n4. Explosion"
+      },
+      "options": {
+        "en": [
+          "1, 3, 2, 4",
+          "2, 1, 3, 4",
+          "1, 2, 3, 4",
+          "4, 3, 2, 1"
+        ],
+        "hi": [
+          "1, 3, 2, 4",
+          "2, 1, 3, 4",
+          "1, 2, 3, 4",
+          "4, 3, 2, 1"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Alphabetical order: Expli... (1), Exploi... (2), Explor... (3), Explos... (4). Order is 1, 2, 3, 4.",
+        "hi": "वर्णमाला क्रम: Explicit (1) -> Exploit (2) -> Explore (3) -> Explosion (4)।"
+      }
+    },
+    {
+      "id": "cgl-r14",
+      "section": "reasoning",
+      "topic": "series",
+      "topicName": {
+        "en": "Letter Series",
+        "hi": "वर्ण श्रृंखला"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Complete the letter series: \nB, E, H, K, N, ?",
+        "hi": "वर्ण श्रृंखला को पूरा कीजिए: \nB, E, H, K, N, ?"
+      },
+      "options": {
+        "en": [
+          "P",
+          "R",
+          "Q",
+          "S"
+        ],
+        "hi": [
+          "P",
+          "R",
+          "Q",
+          "S"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Pattern is +3: B(2)+3=E(5), E+3=H(8), H+3=K(11), K+3=N(14), N+3=Q(17).",
+        "hi": "प्रत्येक पद में +3 की वृद्धि हो रही है: N(14) + 3 = Q(17)।"
+      }
+    },
+    {
+      "id": "cgl-r15",
+      "section": "reasoning",
+      "topic": "missing-num",
+      "topicName": {
+        "en": "Missing Number",
+        "hi": "लुप्त संख्या"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Find the missing number in the matrix: \n[ 3   4   25 ] \n[ 5   12  169 ] \n[ 6   8   ? ]",
+        "hi": "मैट्रिक्स में लुप्त संख्या ज्ञात कीजिए: \n[ 3   4   25 ] \n[ 5   12  169 ] \n[ 6   8   ? ]"
+      },
+      "options": {
+        "en": [
+          "96",
+          "100",
+          "120",
+          "84"
+        ],
+        "hi": [
+          "96",
+          "100",
+          "120",
+          "84"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Pattern: a^2 + b^2 = c. 3^2 + 4^2 = 9 + 16 = 25; 5^2 + 12^2 = 25 + 144 = 169; 6^2 + 8^2 = 36 + 64 = 100.",
+        "hi": "पैटर्न: पहली दो संख्याओं के वर्गों का योग = तीसरी संख्या। 6^2 + 8^2 = 36 + 64 = 100।"
+      }
+    },
+    {
+      "id": "cgl-r16",
+      "section": "reasoning",
+      "topic": "mirror",
+      "topicName": {
+        "en": "Mirror Image",
+        "hi": "दर्पण प्रतिबिंब"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Choose the correct mirror image of the word 'QUALITY' when a vertical mirror is placed to its right:",
+        "hi": "जब दर्पण को दाईं ओर रखा जाए तो शब्द 'QUALITY' का सही दर्पण प्रतिबिंब क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "Reversed letters starting with inverted Y, T, I, L, A, U, Q",
+          "Upside down QUALITY",
+          "Exact same word QUALITY",
+          "Letters rearranged randomly"
+        ],
+        "hi": [
+          "उल्टे Y से शुरू होकर क्रमबद्ध दर्पण प्रतिबिंब",
+          "उल्टा QUALITY",
+          "समान QUALITY",
+          "यादृच्छिक क्रम"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Mirror reflection inverts laterally and starts from the rightmost letter Y to Q.",
+        "hi": "दर्पण प्रतिबिंब में पार्श्व परिवर्तन होता है और शब्द दाएं से बाएं (Y से Q) दिखेगा।"
+      }
+    },
+    {
+      "id": "cgl-r17",
+      "section": "reasoning",
+      "topic": "paper-fold",
+      "topicName": {
+        "en": "Paper Folding",
+        "hi": "कागज मोड़ना"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "A square sheet of paper is folded in half twice and a triangle is punched at the center. When unfolded, how many triangles will appear?",
+        "hi": "एक चौकोर कागज को दो बार मोड़ा जाता है और बीच में एक त्रिकोण काटा जाता है। खोलने पर कितने त्रिकोण दिखाई देंगे?"
+      },
+      "options": {
+        "en": [
+          "2",
+          "4",
+          "8",
+          "6"
+        ],
+        "hi": [
+          "2",
+          "4",
+          "8",
+          "6"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Folding into 4 layers means 1 punch creates 4 identical symmetrical figures.",
+        "hi": "दो बार मोड़ने पर 4 परतें बनती हैं, अतः खोलने पर 4 समान त्रिकोण दिखेंगे।"
+      }
+    },
+    {
+      "id": "cgl-r18",
+      "section": "reasoning",
+      "topic": "analogy",
+      "topicName": {
+        "en": "Number Analogy",
+        "hi": "संख्या सादृश्यता"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Select the related pair: \n8 : 64 :: 11 : ?",
+        "hi": "संबंधित संख्या चुनिए: \n8 : 64 :: 11 : ?"
+      },
+      "options": {
+        "en": [
+          "132",
+          "110",
+          "144",
+          "121"
+        ],
+        "hi": [
+          "132",
+          "110",
+          "144",
+          "121"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "8^2 = 64, so 11^2 = 121.",
+        "hi": "8 का वर्ग = 64, अतः 11 का वर्ग = 121।"
+      }
+    },
+    {
+      "id": "cgl-r19",
+      "section": "reasoning",
+      "topic": "coding",
+      "topicName": {
+        "en": "Substitution Coding",
+        "hi": "प्रतिस्थापन कूट"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "If 'sky' is called 'sea', 'sea' is called 'water', 'water' is called 'air', where do birds fly?",
+        "hi": "यदि 'आकाश' को 'समुद्र' कहा जाए, 'समुद्र' को 'जल', 'जल' को 'हवा' कहा जाए, तो पक्षी कहाँ उड़ते हैं?"
+      },
+      "options": {
+        "en": [
+          "Sea",
+          "Sky",
+          "Water",
+          "Air"
+        ],
+        "hi": [
+          "समुद्र",
+          "आकाश",
+          "जल",
+          "हवा"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Birds fly in the sky, and 'sky' is called 'sea'.",
+        "hi": "पक्षी आकाश में उड़ते हैं, और आकाश को 'समुद्र' कहा गया है।"
+      }
+    },
+    {
+      "id": "cgl-r20",
+      "section": "reasoning",
+      "topic": "classification",
+      "topicName": {
+        "en": "Letter Classification",
+        "hi": "वर्ण वर्गीकरण"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Which letter cluster is the odd one out? \nACE, GIK, MOQ, UWZ",
+        "hi": "कौन-सा अक्षर समूह विषम है? \nACE, GIK, MOQ, UWZ"
+      },
+      "options": {
+        "en": [
+          "ACE",
+          "UWZ",
+          "GIK",
+          "MOQ"
+        ],
+        "hi": [
+          "ACE",
+          "UWZ",
+          "GIK",
+          "MOQ"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "ACE (+2, +2), GIK (+2, +2), MOQ (+2, +2), but UWZ has W(23)+3=Z(26) instead of +2 (UWY).",
+        "hi": "अन्य सभी में +2, +2 का अंतर है, जबकि UWZ में W से Z के बीच +3 का अंतर है।"
+      }
+    },
+    {
+      "id": "cgl-r21",
+      "section": "reasoning",
+      "topic": "clock",
+      "topicName": {
+        "en": "Clock & Calendar",
+        "hi": "घड़ी एवं कैलेंडर"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "What is the angle between the hour hand and minute hand at 3:30?",
+        "hi": "3:30 बजे घड़ी की घंटे और मिनट की सुइयों के बीच कितने अंश का कोण होगा?"
+      },
+      "options": {
+        "en": [
+          "75°",
+          "90°",
+          "80°",
+          "70°"
+        ],
+        "hi": [
+          "75°",
+          "90°",
+          "80°",
+          "70°"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Angle = |30H - (11/2)M| = |30(3) - 5.5(30)| = |90 - 165| = 75°.",
+        "hi": "कोण = |30H - (11/2)M| = |30(3) - 5.5(30)| = |90 - 165| = 75°।"
+      }
+    },
+    {
+      "id": "cgl-r22",
+      "section": "reasoning",
+      "topic": "series",
+      "topicName": {
+        "en": "Alpha-Numeric Series",
+        "hi": "वर्ण-संख्या श्रृंखला"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Find the next term: \nA2B, C4D, E8F, ?",
+        "hi": "अगला पद ज्ञात कीजिए: \nA2B, C4D, E8F, ?"
+      },
+      "options": {
+        "en": [
+          "G16H",
+          "G12H",
+          "F16G",
+          "H16I"
+        ],
+        "hi": [
+          "G16H",
+          "G12H",
+          "F16G",
+          "H16I"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Letters advance by +2 (A, C, E -> G; B, D, F -> H). Numbers double: 2, 4, 8 -> 16. Term is G16H.",
+        "hi": "अक्षर +2 बढ़ रहे हैं (A, C, E -> G एवं B, D, F -> H)। संख्या दोगुनी हो रही है (2, 4, 8 -> 16)।"
+      }
+    },
+    {
+      "id": "cgl-r23",
+      "section": "reasoning",
+      "topic": "embedded",
+      "topicName": {
+        "en": "Embedded Figures",
+        "hi": "सन्निहित आकृतियां"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "From the given options, identify the figure in which the question shape 'Z' is embedded:",
+        "hi": "दिए गए विकल्पों में से उस आकृति का चयन करें जिसमें 'Z' आकृति छिपी हुई है:"
+      },
+      "options": {
+        "en": [
+          "Option Figure with continuous zigzag Z-contour",
+          "Pure circle figure",
+          "Vertical straight lines only",
+          "Concentric rings"
+        ],
+        "hi": [
+          "ज़िगज़ैग Z-कंटूर वाली आकृति",
+          "वृत्ताकार आकृति",
+          "केवल सीधी रेखाएं",
+          "संकेन्द्रीय वृत्त"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The characteristic Z shape is clearly embedded within the diagonal zigzag structure.",
+        "hi": "Z आकृति स्पष्ट रूप से तिरछे ज़िगज़ैग विकल्प में सन्निहित है।"
+      }
+    },
+    {
+      "id": "cgl-r24",
+      "section": "reasoning",
+      "topic": "blood-rel",
+      "topicName": {
+        "en": "Coded Relations",
+        "hi": "कोडेड संबंध"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "If 'A + B' means A is the brother of B, 'A - B' means A is the sister of B, and 'A × B' means A is the father of B, what does 'P × Q + R' mean?",
+        "hi": "यदि 'A + B' का अर्थ A, B का भाई है, 'A - B' का अर्थ A, B की बहन है, और 'A × B' का अर्थ A, B का पिता है, तो 'P × Q + R' का क्या अर्थ है?"
+      },
+      "options": {
+        "en": [
+          "P is the father of R",
+          "P is the brother of R",
+          "P is the uncle of R",
+          "R is the father of P"
+        ],
+        "hi": [
+          "P, R का पिता है",
+          "P, R का भाई है",
+          "P, R का चाचा/ताऊ है",
+          "R, P का पिता है"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "P is father of Q. Q is brother of R. Therefore, P is also the father of R.",
+        "hi": "P, Q का पिता है और Q, R का भाई है। अतः P, R का भी पिता है।"
+      }
+    },
+    {
+      "id": "cgl-r25",
+      "section": "reasoning",
+      "topic": "statement-concl",
+      "topicName": {
+        "en": "Statements & Conclusions",
+        "hi": "कथन एवं निष्कर्ष"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Statement: 'Most creative people are open to new experiences.' \nConclusion I: Creative people are always successful. \nConclusion II: An open-minded person has higher potential for creativity.",
+        "hi": "कथन: 'अधिकांश रचनात्मक लोग नए अनुभवों के प्रति ग्रहणशील होते हैं।' \nनिष्कर्ष I: रचनात्मक लोग सदैव सफल होते हैं। \nनिष्कर्ष II: खुले विचारों वाले व्यक्ति में रचनात्मकता की अधिक संभावना होती है।"
+      },
+      "options": {
+        "en": [
+          "Only Conclusion II follows",
+          "Only Conclusion I follows",
+          "Both follow",
+          "Neither follows"
+        ],
+        "hi": [
+          "केवल निष्कर्ष II अनुसरण करता है",
+          "केवल निष्कर्ष I अनुसरण करता है",
+          "दोनों अनुसरण करते हैं",
+          "कोई अनुसरण नहीं करता"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The statement relates creativity to open experiences (supporting II). Success is nowhere mentioned (I is an invalid extreme conclusion).",
+        "hi": "कथन रचनात्मकता और खुलेपन के संबंध को दर्शाता है (II सत्य है)। सफलता का कोई उल्लेख नहीं है (I गलत है)।"
+      }
+    }
+  ]
+}

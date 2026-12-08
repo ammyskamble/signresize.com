@@ -1,0 +1,930 @@
+{
+  "id": "rrb-group-d-maths-sectional",
+  "slug": "cbt-maths-sectional-test",
+  "exam": "rrb-group-d",
+  "examTitle": {
+    "en": "RRB Group D (RRC Level-1)",
+    "hi": "आरआरबी ग्रुप डी (आरआरसी लेवल-1 भर्ती)"
+  },
+  "title": {
+    "en": "RRB Group D Mathematics Sectional Test",
+    "hi": "आरआरबी ग्रुप डी गणित अनुभागीय टेस्ट"
+  },
+  "subtitle": {
+    "en": "25 Questions, 25 Minutes, Real TCS iON CBT Interface",
+    "hi": "25 प्रश्न, 25 मिनट, वास्तविक परीक्षा इंटरफेस"
+  },
+  "type": "sectional",
+  "durationMin": 25,
+  "marksPerCorrect": 1,
+  "negativeMark": 0.3333333333333333,
+  "sections": [
+    {
+      "id": "maths",
+      "name": {
+        "en": "Mathematics",
+        "hi": "गणित"
+      },
+      "questionCount": 25
+    }
+  ],
+  "categoryCutoffs": {
+    "UR": 17,
+    "OBC": 15.75,
+    "EWS": 14.5,
+    "SC": 13.5,
+    "ST": 12.25
+  },
+  "syllabusTopics": [
+    {
+      "en": "Physics, Chemistry and Life Sciences (10th Standard CBSE/NCERT level)",
+      "hi": "भौतिक विज्ञान, रसायन विज्ञान एवं जीव विज्ञान (10वीं स्तर एनसीईआरटी)"
+    },
+    {
+      "en": "BODMAS, Decimals, Fractions, LCM, HCF, Ratio, Percentages, Mensuration, Time & Work",
+      "hi": "संख्या पद्धति, सरलीकरण, भिन्न, ल.स.-म.स., प्रतिशत, लाभ-हानि, क्षेत्रमिति, समय और कार्य"
+    },
+    {
+      "en": "Analogies, Series, Coding-Decoding, Relationships, Syllogisms, Venn Diagrams, Directions",
+      "hi": "सादृश्यता, श्रृंखला, कोडिंग-डिकोडिंग, रक्त संबंध, न्याय निगमन, वेन आरेख, दिशा परीक्षण"
+    },
+    {
+      "en": "Indian Railways GK, Science & Tech, Sports, Culture, Personalities, Economics, Politics",
+      "hi": "भारतीय रेलवे सामान्य ज्ञान, विज्ञान एवं प्रौद्योगिकी, खेलकूद, संस्कृति, राजनीति"
+    }
+  ],
+  "sampleQuestionsPreview": [
+    {
+      "q": {
+        "en": "What is the SI unit of force?",
+        "hi": "बल का SI मात्रक क्या है?"
+      },
+      "a": {
+        "en": "Newton",
+        "hi": "न्यूटन"
+      }
+    },
+    {
+      "q": {
+        "en": "In which year did the first passenger train run in India between Mumbai and Thane?",
+        "hi": "भारत में पहली यात्री रेलगाड़ी मुंबई और ठाणे के बीच किस वर्ष चली थी?"
+      },
+      "a": {
+        "en": "1853",
+        "hi": "1853"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "grpd-m01",
+      "section": "maths",
+      "topic": "bodmas",
+      "topicName": {
+        "en": "BODMAS Rule",
+        "hi": "बोडमास नियम"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Solve: 24 - 4 × (6 - 2) + 18 ÷ 3",
+        "hi": "हल कीजिए: 24 - 4 × (6 - 2) + 18 ÷ 3"
+      },
+      "options": {
+        "en": [
+          "14",
+          "16",
+          "12",
+          "18"
+        ],
+        "hi": [
+          "14",
+          "16",
+          "12",
+          "18"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "(6 - 2) = 4. 4 × 4 = 16. 18 ÷ 3 = 6. Result = 24 - 16 + 6 = 8 + 6 = 14.",
+        "hi": "(6 - 2) = 4। 4 × 4 = 16। 18 ÷ 3 = 6। अतः 24 - 16 + 6 = 14।"
+      }
+    },
+    {
+      "id": "grpd-m02",
+      "section": "maths",
+      "topic": "fractions",
+      "topicName": {
+        "en": "Fractions & Decimals",
+        "hi": "भिन्न एवं दशमलव"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Evaluate: 3/5 + 1/2 - 3/10",
+        "hi": "मान ज्ञात कीजिए: 3/5 + 1/2 - 3/10"
+      },
+      "options": {
+        "en": [
+          "7/10",
+          "1/2",
+          "4/5",
+          "3/5"
+        ],
+        "hi": [
+          "7/10",
+          "1/2",
+          "4/5",
+          "3/5"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "LCM(5, 2, 10) = 10. (6 + 5 - 3) / 10 = 8 / 10 = 4/5.",
+        "hi": "ल.स. 10 लेने पर: (6 + 5 - 3) / 10 = 8/10 = 4/5।"
+      }
+    },
+    {
+      "id": "grpd-m03",
+      "section": "maths",
+      "topic": "lcm-hcf",
+      "topicName": {
+        "en": "LCM and HCF",
+        "hi": "ल.स. और म.स."
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Find the HCF of 36 and 84:",
+        "hi": "36 और 84 का महत्तम समापवर्तक (HCF) ज्ञात कीजिए:"
+      },
+      "options": {
+        "en": [
+          "6",
+          "12",
+          "18",
+          "4"
+        ],
+        "hi": [
+          "6",
+          "12",
+          "18",
+          "4"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "36 = 12 × 3; 84 = 12 × 7. Greatest common divisor is 12.",
+        "hi": "36 और 84 दोनों 12 से पूर्णतः विभाज्य हैं। अतः HCF = 12।"
+      }
+    },
+    {
+      "id": "grpd-m04",
+      "section": "maths",
+      "topic": "percentages",
+      "topicName": {
+        "en": "Percentage",
+        "hi": "प्रतिशत"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "A candidate scored 420 marks out of 600 in an examination. What is his percentage?",
+        "hi": "एक छात्र ने 600 में से 420 अंक प्राप्त किए। उसका प्रतिशत क्या है?"
+      },
+      "options": {
+        "en": [
+          "70%",
+          "68%",
+          "72%",
+          "75%"
+        ],
+        "hi": [
+          "70%",
+          "68%",
+          "72%",
+          "75%"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "(420 / 600) × 100 = 420 / 6 = 70%.",
+        "hi": "(420 / 600) × 100 = 70%।"
+      }
+    },
+    {
+      "id": "grpd-m05",
+      "section": "maths",
+      "topic": "profit-loss",
+      "topicName": {
+        "en": "Profit & Loss",
+        "hi": "लाभ और हानि"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "A table bought for ₹1,500 was sold at a loss of 10%. Find its selling price:",
+        "hi": "₹1,500 में खरीदी गई एक मेज 10% की हानि पर बेची गई। उसका विक्रय मूल्य क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "₹1,350",
+          "₹1,400",
+          "₹1,300",
+          "₹1,380"
+        ],
+        "hi": [
+          "₹1,350",
+          "₹1,400",
+          "₹1,300",
+          "₹1,380"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Loss = 10% of 1500 = ₹150. SP = 1500 - 150 = ₹1,350.",
+        "hi": "हानि = ₹150। विक्रय मूल्य = 1500 - 150 = ₹1,350।"
+      }
+    },
+    {
+      "id": "grpd-m06",
+      "section": "maths",
+      "topic": "ratio",
+      "topicName": {
+        "en": "Ratio & Proportion",
+        "hi": "अनुपात"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "If 3 : 5 = x : 20, find the value of x:",
+        "hi": "यदि 3 : 5 = x : 20 है, तो x का मान ज्ञात कीजिए:"
+      },
+      "options": {
+        "en": [
+          "15",
+          "10",
+          "18",
+          "12"
+        ],
+        "hi": [
+          "15",
+          "10",
+          "18",
+          "12"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "3/5 = x/20 -> 5x = 60 -> x = 12.",
+        "hi": "3/5 = x/20 -> x = (3 × 20) / 5 = 12।"
+      }
+    },
+    {
+      "id": "grpd-m07",
+      "section": "maths",
+      "topic": "time-work",
+      "topicName": {
+        "en": "Time and Work",
+        "hi": "कार्य और समय"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "A can do a piece of work in 15 days and B can do it in 30 days. Working together, in how many days can they complete the work?",
+        "hi": "A किसी कार्य को 15 दिनों में और B उसे 30 दिनों में पूरा कर सकता है। दोनों मिलकर उस कार्य को कितने दिनों में समाप्त करेंगे?"
+      },
+      "options": {
+        "en": [
+          "10 days",
+          "12 days",
+          "8 days",
+          "15 days"
+        ],
+        "hi": [
+          "10 दिन",
+          "12 दिन",
+          "8 दिन",
+          "15 दिन"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Work done together in 1 day = 1/15 + 1/30 = 3/30 = 1/10. Days = 10 days.",
+        "hi": "1 दिन का कार्य = 1/15 + 1/30 = 3/30 = 1/10। अतः 10 दिन लगेंगे।"
+      }
+    },
+    {
+      "id": "grpd-m08",
+      "section": "maths",
+      "topic": "speed-dist",
+      "topicName": {
+        "en": "Speed Time Distance",
+        "hi": "चाल और समय"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "A car travels at 54 km/h. How many meters does it travel in 20 seconds?",
+        "hi": "एक कार 54 किमी/घंटा की गति से चल रही है। 20 सेकंड में वह कितनी दूरी (मीटर में) तय करेगी?"
+      },
+      "options": {
+        "en": [
+          "300 m",
+          "250 m",
+          "200 m",
+          "350 m"
+        ],
+        "hi": [
+          "300 मीटर",
+          "250 मीटर",
+          "200 मीटर",
+          "350 मीटर"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Speed in m/s = 54 × (5/18) = 15 m/s. Distance = 15 × 20 = 300 meters.",
+        "hi": "चाल = 54 × 5/18 = 15 मीटर/सेकंड। दूरी = 15 × 20 = 300 मीटर।"
+      }
+    },
+    {
+      "id": "grpd-m09",
+      "section": "maths",
+      "topic": "si",
+      "topicName": {
+        "en": "Simple Interest",
+        "hi": "साधारण ब्याज"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Find the simple interest on ₹5,000 for 2 years at 6% per annum:",
+        "hi": "₹5,000 पर 6% वार्षिक दर से 2 वर्ष का साधारण ब्याज क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "₹500",
+          "₹700",
+          "₹600",
+          "₹550"
+        ],
+        "hi": [
+          "₹500",
+          "₹700",
+          "₹600",
+          "₹550"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "SI = (5000 × 6 × 2) / 100 = ₹600.",
+        "hi": "साधारण ब्याज = (5000 × 6 × 2) / 100 = ₹600।"
+      }
+    },
+    {
+      "id": "grpd-m10",
+      "section": "maths",
+      "topic": "ci",
+      "topicName": {
+        "en": "Compound Interest",
+        "hi": "चक्रवृद्धि ब्याज"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "What is the compound interest on ₹8,000 at 5% per annum for 2 years compounded annually?",
+        "hi": "₹8,000 पर 5% वार्षिक दर से 2 वर्ष का चक्रवृद्धि ब्याज ज्ञात कीजिए:"
+      },
+      "options": {
+        "en": [
+          "₹800",
+          "₹820",
+          "₹850",
+          "₹780"
+        ],
+        "hi": [
+          "₹800",
+          "₹820",
+          "₹850",
+          "₹780"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Amount = 8000 × (1.05)^2 = 8000 × 1.1025 = ₹8,820. CI = 8820 - 8000 = ₹820.",
+        "hi": "मिश्रधन = 8000 × (21/20)^2 = ₹8,820। चक्रवृद्धि ब्याज = 8,820 - 8,000 = ₹820।"
+      }
+    },
+    {
+      "id": "grpd-m11",
+      "section": "maths",
+      "topic": "mensuration-2d",
+      "topicName": {
+        "en": "2D Mensuration",
+        "hi": "क्षेत्रमिति (2D)"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "The perimeter of a square is 64 cm. Find its area:",
+        "hi": "एक वर्ग का परिमाप 64 सेमी है। उसका क्षेत्रफल ज्ञात कीजिए:"
+      },
+      "options": {
+        "en": [
+          "128 cm²",
+          "64 cm²",
+          "512 cm²",
+          "256 cm²"
+        ],
+        "hi": [
+          "128 सेमी²",
+          "64 सेमी²",
+          "512 सेमी²",
+          "256 सेमी²"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Side = 64 / 4 = 16 cm. Area = 16^2 = 256 cm².",
+        "hi": "भुजा = 64 / 4 = 16 सेमी। क्षेत्रफल = 16 × 16 = 256 वर्ग सेमी।"
+      }
+    },
+    {
+      "id": "grpd-m12",
+      "section": "maths",
+      "topic": "mensuration-circle",
+      "topicName": {
+        "en": "Circle Area",
+        "hi": "वृत्त का क्षेत्रफल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Find the area of a circle whose radius is 7 cm (take π = 22/7):",
+        "hi": "7 सेमी त्रिज्या वाले वृत्त का क्षेत्रफल ज्ञात कीजिए (π = 22/7):"
+      },
+      "options": {
+        "en": [
+          "44 cm²",
+          "154 cm²",
+          "308 cm²",
+          "88 cm²"
+        ],
+        "hi": [
+          "44 सेमी²",
+          "154 सेमी²",
+          "308 सेमी²",
+          "88 सेमी²"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Area = π r² = (22/7) × 7 × 7 = 154 cm².",
+        "hi": "क्षेत्रफल = π r² = (22/7) × 49 = 154 वर्ग सेमी।"
+      }
+    },
+    {
+      "id": "grpd-m13",
+      "section": "maths",
+      "topic": "algebra",
+      "topicName": {
+        "en": "Algebraic Identity",
+        "hi": "बीजगणित"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "If a + b = 9 and a b = 20, find the value of a² + b²:",
+        "hi": "यदि a + b = 9 और a b = 20 है, तो a² + b² का मान ज्ञात कीजिए:"
+      },
+      "options": {
+        "en": [
+          "41",
+          "45",
+          "36",
+          "51"
+        ],
+        "hi": [
+          "41",
+          "45",
+          "36",
+          "51"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "a² + b² = (a + b)² - 2ab = 9² - 2(20) = 81 - 40 = 41.",
+        "hi": "a² + b² = (a + b)² - 2ab = 81 - 40 = 41।"
+      }
+    },
+    {
+      "id": "grpd-m14",
+      "section": "maths",
+      "topic": "trigonometry",
+      "topicName": {
+        "en": "Trigonometry Basics",
+        "hi": "त्रिकोणमिति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "What is the value of (sin² 30° + cos² 30°)?",
+        "hi": "(sin² 30° + cos² 30°) का मान क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "1/2",
+          "0",
+          "2",
+          "1"
+        ],
+        "hi": [
+          "1/2",
+          "0",
+          "2",
+          "1"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Fundamental identity: sin² θ + cos² θ = 1 for any angle θ.",
+        "hi": "सर्वसमिका sin² θ + cos² θ = 1 सदैव सत्य होती है।"
+      }
+    },
+    {
+      "id": "grpd-m15",
+      "section": "maths",
+      "topic": "statistics",
+      "topicName": {
+        "en": "Mean",
+        "hi": "माध्य"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Find the arithmetic mean of 12, 16, 20, 24, and 28:",
+        "hi": "12, 16, 20, 24 और 28 का समांतर माध्य ज्ञात कीजिए:"
+      },
+      "options": {
+        "en": [
+          "22",
+          "18",
+          "24",
+          "20"
+        ],
+        "hi": [
+          "22",
+          "18",
+          "24",
+          "20"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Sum = 100. Count = 5. Mean = 100 / 5 = 20.",
+        "hi": "योग = 100। कुल पद = 5। माध्य = 100 / 5 = 20।"
+      }
+    },
+    {
+      "id": "grpd-m16",
+      "section": "maths",
+      "topic": "pipes",
+      "topicName": {
+        "en": "Pipes & Cistern",
+        "hi": "पाइप एवं टंकी"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Pipe A fills a cistern in 6 hours and Pipe B fills it in 8 hours. If both run together, how long will they take?",
+        "hi": "नल A एक हौज को 6 घंटे में और नल B उसे 8 घंटे में भर सकता है। दोनों मिलकर उसे कितने समय में भरेंगे?"
+      },
+      "options": {
+        "en": [
+          "7 hours",
+          "24/7 hours (3 hours 25.7 mins)",
+          "14 hours",
+          "4 hours"
+        ],
+        "hi": [
+          "7 घंटे",
+          "24/7 घंटे (3 घंटे 25.7 मिनट)",
+          "14 घंटे",
+          "4 घंटे"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Combined rate = 1/6 + 1/8 = (4 + 3)/24 = 7/24 cistern/hour. Total time = 24/7 hours.",
+        "hi": "1 घंटे का कार्य = 1/6 + 1/8 = 7/24। कुल समय = 24/7 घंटे।"
+      }
+    },
+    {
+      "id": "grpd-m17",
+      "section": "maths",
+      "topic": "trains",
+      "topicName": {
+        "en": "Train & Platform",
+        "hi": "ट्रेन एवं प्लेटफार्म"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "A 150 m long train crosses a 250 m long platform in 20 seconds. What is the speed of the train in km/h?",
+        "hi": "150 मीटर लंबी एक रेलगाड़ी 250 मीटर लंबे प्लेटफार्म को 20 सेकंड में पार करती है। ट्रेन की चाल किमी/घंटा में क्या होगी?"
+      },
+      "options": {
+        "en": [
+          "54 km/h",
+          "90 km/h",
+          "72 km/h",
+          "60 km/h"
+        ],
+        "hi": [
+          "54 किमी/घंटा",
+          "90 किमी/घंटा",
+          "72 किमी/घंटा",
+          "60 किमी/घंटा"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Total distance = 150 + 250 = 400 m. Speed = 400 / 20 = 20 m/s = 20 × (18/5) = 72 km/h.",
+        "hi": "कुल दूरी = 400 मीटर। चाल = 400 / 20 = 20 मीटर/सेकंड = 20 × 18/5 = 72 किमी/घंटा।"
+      }
+    },
+    {
+      "id": "grpd-m18",
+      "section": "maths",
+      "topic": "square-root",
+      "topicName": {
+        "en": "Square Root",
+        "hi": "वर्गमूल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "What is the square root of 1024?",
+        "hi": "1024 का वर्गमूल क्या है?"
+      },
+      "options": {
+        "en": [
+          "28",
+          "32",
+          "34",
+          "36"
+        ],
+        "hi": [
+          "28",
+          "32",
+          "34",
+          "36"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "32 × 32 = 1024. Therefore √1024 = 32.",
+        "hi": "32 × 32 = 1024। अतः वर्गमूल 32 है।"
+      }
+    },
+    {
+      "id": "grpd-m19",
+      "section": "maths",
+      "topic": "averages",
+      "topicName": {
+        "en": "Average Age",
+        "hi": "औसत आयु"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "The average age of 3 brothers is 15 years. If their ages are in the ratio 3 : 5 : 7, what is the age of the youngest brother?",
+        "hi": "3 भाइयों की औसत आयु 15 वर्ष है। यदि उनकी आयु का अनुपात 3 : 5 : 7 है, तो सबसे छोटे भाई की आयु क्या होगी?"
+      },
+      "options": {
+        "en": [
+          "12 years",
+          "9 years",
+          "15 years",
+          "6 years"
+        ],
+        "hi": [
+          "12 वर्ष",
+          "9 वर्ष",
+          "15 वर्ष",
+          "6 वर्ष"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Total sum of ages = 3 × 15 = 45 years. Total ratio parts = 3 + 5 + 7 = 15 parts. 1 part = 3 years. Youngest = 3 × 3 = 9 years.",
+        "hi": "कुल आयु = 45 वर्ष। कुल अनुपात = 15। 1 भाग = 3 वर्ष। सबसे छोटे भाई की आयु = 3 × 3 = 9 वर्ष।"
+      }
+    },
+    {
+      "id": "grpd-m20",
+      "section": "maths",
+      "topic": "discount",
+      "topicName": {
+        "en": "Successive Discount",
+        "hi": "क्रमिक छूट"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "What single discount is equivalent to two successive discounts of 20% and 10%?",
+        "hi": "20% और 10% की दो क्रमिक छूटों के समतुल्य एकल छूट क्या होगी?"
+      },
+      "options": {
+        "en": [
+          "30%",
+          "25%",
+          "27%",
+          "28%"
+        ],
+        "hi": [
+          "30%",
+          "25%",
+          "27%",
+          "28%"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Equivalent discount = d1 + d2 - (d1 × d2)/100 = 20 + 10 - 2 = 28%.",
+        "hi": "समतुल्य छूट = d1 + d2 - (d1 × d2)/100 = 20 + 10 - 2 = 28%।"
+      }
+    },
+    {
+      "id": "grpd-m21",
+      "section": "maths",
+      "topic": "divisibility",
+      "topicName": {
+        "en": "Number System Divisibility",
+        "hi": "विभाज्यता नियम"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Which of the following numbers is divisible by 11? \n1331, 1421, 1251, 1532",
+        "hi": "इनमें से कौन-सी संख्या 11 से पूर्णतः विभाज्य है? \n1331, 1421, 1251, 1532"
+      },
+      "options": {
+        "en": [
+          "1331",
+          "1421",
+          "1251",
+          "1532"
+        ],
+        "hi": [
+          "1331",
+          "1421",
+          "1251",
+          "1532"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "For 1331: (1 + 3) - (3 + 1) = 4 - 4 = 0. Hence divisible by 11 (11^3 = 1331).",
+        "hi": "विषम और सम स्थानों के अंकों के योग का अंतर शून्य है: (1+3) - (3+1) = 0।"
+      }
+    },
+    {
+      "id": "grpd-m22",
+      "section": "maths",
+      "topic": "partnership",
+      "topicName": {
+        "en": "Partnership",
+        "hi": "साझेदारी"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "A and B invest ₹10,000 and ₹15,000 respectively in a business. At the end of the year, total profit is ₹5,000. What is A's share of profit?",
+        "hi": "A और B ने क्रमशः ₹10,000 और ₹15,000 का निवेश किया। वर्ष के अंत में कुल लाभ ₹5,000 हुआ। लाभ में A का हिस्सा क्या है?"
+      },
+      "options": {
+        "en": [
+          "₹2,000",
+          "₹3,000",
+          "₹2,500",
+          "₹1,800"
+        ],
+        "hi": [
+          "₹2,000",
+          "₹3,000",
+          "₹2,500",
+          "₹1,800"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Investment ratio = 10000 : 15000 = 2 : 3. A's share = (2/5) × 5000 = ₹2,000.",
+        "hi": "अनुपात = 2 : 3। A का हिस्सा = (2/5) × 5000 = ₹2,000।"
+      }
+    },
+    {
+      "id": "grpd-m23",
+      "section": "maths",
+      "topic": "mensuration-3d",
+      "topicName": {
+        "en": "Volume of Cylinder",
+        "hi": "बेलन का आयतन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Find the volume of a cylinder of base radius 7 cm and height 10 cm (take π = 22/7):",
+        "hi": "7 सेमी आधार त्रिज्या और 10 सेमी ऊंचाई वाले बेलन का आयतन ज्ञात कीजिए (π = 22/7 लें):"
+      },
+      "options": {
+        "en": [
+          "1450 cm³",
+          "770 cm³",
+          "3080 cm³",
+          "1540 cm³"
+        ],
+        "hi": [
+          "1450 सेमी³",
+          "770 सेमी³",
+          "3080 सेमी³",
+          "1540 सेमी³"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Volume = π r² h = (22/7) × 7 × 7 × 10 = 154 × 10 = 1540 cm³.",
+        "hi": "आयतन = π r² h = 22/7 × 49 × 10 = 1540 घन सेमी।"
+      }
+    },
+    {
+      "id": "grpd-m24",
+      "section": "maths",
+      "topic": "mode",
+      "topicName": {
+        "en": "Statistics Mode",
+        "hi": "बहुलक"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Find the mode of the following dataset: 4, 7, 5, 4, 8, 4, 9, 7",
+        "hi": "दिए गए आंकड़ों का बहुलक (Mode) ज्ञात कीजिए: 4, 7, 5, 4, 8, 4, 9, 7"
+      },
+      "options": {
+        "en": [
+          "7",
+          "5",
+          "8",
+          "4"
+        ],
+        "hi": [
+          "7",
+          "5",
+          "8",
+          "4"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Number 4 appears 3 times (highest frequency), so the mode is 4.",
+        "hi": "संख्या 4 सबसे अधिक बार (3 बार) आई है, अतः बहुलक 4 है।"
+      }
+    },
+    {
+      "id": "grpd-m25",
+      "section": "maths",
+      "topic": "boat-stream",
+      "topicName": {
+        "en": "Boats & Streams",
+        "hi": "नाव और धारा"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "If the speed of a boat in still water is 10 km/h and the speed of the stream is 3 km/h, what is the boat's downstream speed?",
+        "hi": "यदि शांत जल में नाव की चाल 10 किमी/घंटा और धारा की चाल 3 किमी/घंटा है, तो धारा के अनुकूल नाव की चाल क्या होगी?"
+      },
+      "options": {
+        "en": [
+          "13 km/h",
+          "7 km/h",
+          "10 km/h",
+          "15 km/h"
+        ],
+        "hi": [
+          "13 किमी/घंटा",
+          "7 किमी/घंटा",
+          "10 किमी/घंटा",
+          "15 किमी/घंटा"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Downstream speed = Speed of boat + Speed of stream = 10 + 3 = 13 km/h.",
+        "hi": "धारा के अनुकूल चाल = 10 + 3 = 13 किमी/घंटा।"
+      }
+    }
+  ]
+}

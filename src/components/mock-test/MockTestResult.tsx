@@ -12,6 +12,9 @@ interface MockTestResultProps {
   result: TestResultSummary;
   responses: Record<string, CandidateResponse>;
   onReattempt: () => void;
+  onReattemptWrong?: () => void;
+  bookmarkedIds?: string[];
+  onToggleBookmark?: (questionId: string) => void;
   lang: MockLang;
 }
 
@@ -20,11 +23,15 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
   result,
   responses,
   onReattempt,
+  onReattemptWrong,
+  bookmarkedIds = [],
+  onToggleBookmark,
   lang,
 }) => {
   const categories = getCategories(manifest);
   const [selectedCategory, setSelectedCategory] = useState<string>(categories[0]?.id ?? '');
-  const [reviewFilter, setReviewFilter] = useState<'all' | 'incorrect' | 'unattempted' | 'marked'>('all');
+  const [reviewFilter, setReviewFilter] = useState<'all' | 'incorrect' | 'unattempted' | 'marked' | 'saved'>('all');
+  const missedCount = manifest.questions.filter((q) => responses[q.id]?.chosenOption !== q.answer).length;
 
   const activeCategory = categories.find((c) => c.id === selectedCategory) || categories[0];
   const categoryName = activeCategory ? loc(activeCategory.label, lang) : '';
@@ -63,6 +70,9 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
         resp?.state === 'MARKED_FOR_REVIEW' ||
         resp?.state === 'ANSWERED_AND_MARKED_FOR_REVIEW'
       );
+    }
+    if (reviewFilter === 'saved') {
+      return bookmarkedIds.includes(q.id);
     }
     return true;
   });
@@ -105,12 +115,22 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
             </p>
           </div>
 
-          <button
-            onClick={onReattempt}
-            className="flex items-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-bold text-sky-900 shadow hover:bg-sky-50 active:scale-95"
-          >
-            ↻ {tr(lang, 'Re-attempt Test (Free)', 'पुनः प्रयास करें (Re-attempt)', 'पुन्हा सोडवा (मोफत)')}
-          </button>
+          <div className="flex flex-wrap gap-2">
+            {onReattemptWrong && missedCount > 0 && (
+              <button
+                onClick={onReattemptWrong}
+                className="flex items-center gap-2 rounded-xl bg-amber-500 px-4 py-3 text-xs font-bold text-slate-950 shadow hover:bg-amber-400 active:scale-95 sm:text-sm"
+              >
+                🎯 {tr(lang, `Re-attempt Wrong/Skipped (${missedCount})`, `गलत/छूटे पुनः हल करें (${missedCount})`, `चुकलेले पुन्हा सोडवा (${missedCount})`)}
+              </button>
+            )}
+            <button
+              onClick={onReattempt}
+              className="flex items-center gap-2 rounded-xl bg-white px-5 py-3 text-sm font-bold text-sky-900 shadow hover:bg-sky-50 active:scale-95"
+            >
+              ↻ {tr(lang, 'Re-attempt Test (Free)', 'पुनः प्रयास करें (Re-attempt)', 'पुन्हा सोडवा (मोफत)')}
+            </button>
+          </div>
         </div>
 
         {/* Primary Score KPI Grid */}
@@ -388,6 +408,7 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
               { id: 'incorrect', label: tr(lang, 'Incorrect Only', 'गलत उत्तर', 'फक्त चूक') },
               { id: 'unattempted', label: tr(lang, 'Unattempted', 'अनुत्तरित', 'न सोडवलेले') },
               { id: 'marked', label: tr(lang, 'Marked', 'चिह्नित', 'चिन्हांकित') },
+              { id: 'saved', label: tr(lang, `Saved (${bookmarkedIds.length})`, `सहेजे (${bookmarkedIds.length})`, `जतन (${bookmarkedIds.length})`) },
             ].map((f) => (
               <button
                 key={f.id}
@@ -428,26 +449,52 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
                         : 'border-rose-200 bg-rose-50/20 dark:border-rose-900/30 dark:bg-rose-950/10'
                   }`}
                 >
-                  <div className="flex items-center justify-between border-b pb-2 text-xs dark:border-slate-800">
+                  <div className="flex flex-wrap items-center justify-between gap-2 border-b pb-2 text-xs dark:border-slate-800">
                     <span className="font-bold text-slate-700 dark:text-slate-300">
                       Q.{globalIdx + 1} ({loc(manifest.sections.find((sec) => sec.id === q.section)?.name, lang) || q.section.toUpperCase()} · {loc(q.topicName, lang)})
                     </span>
 
-                    <span
-                      className={`font-bold ${
-                        isCorrect
-                          ? 'text-emerald-600'
+                    <div className="flex items-center gap-2">
+                      {resp?.timeSpentSec > 0 && (
+                        <span className={`rounded px-1.5 py-0.5 font-mono text-[10px] font-bold ${
+                          resp.timeSpentSec <= 35
+                            ? 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950/60 dark:text-emerald-300'
+                            : resp.timeSpentSec > 90
+                              ? 'bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300'
+                              : 'bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300'
+                        }`}>
+                          ⏱️ {resp.timeSpentSec}s {resp.timeSpentSec <= 35 ? '⚡' : resp.timeSpentSec > 90 ? '🐢' : ''}
+                        </span>
+                      )}
+                      {onToggleBookmark && (
+                        <button
+                          type="button"
+                          onClick={() => onToggleBookmark(q.id)}
+                          className={`rounded border px-1.5 py-0.5 text-[10px] font-bold ${
+                            bookmarkedIds.includes(q.id)
+                              ? 'border-amber-400 bg-amber-100 text-amber-800 dark:bg-amber-950/60 dark:text-amber-300'
+                              : 'border-slate-200 text-slate-500 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-400'
+                          }`}
+                        >
+                          {bookmarkedIds.includes(q.id) ? '★' : '☆'}
+                        </button>
+                      )}
+                      <span
+                        className={`font-bold ${
+                          isCorrect
+                            ? 'text-emerald-600'
+                            : isUnattempted
+                              ? 'text-slate-500'
+                              : 'text-rose-600'
+                        }`}
+                      >
+                        {isCorrect
+                          ? `${plusMark} ${tr(lang, 'Marks', 'अंक', 'गुण')}`
                           : isUnattempted
-                            ? 'text-slate-500'
-                            : 'text-rose-600'
-                      }`}
-                    >
-                      {isCorrect
-                        ? `${plusMark} ${tr(lang, 'Marks', 'अंक', 'गुण')}`
-                        : isUnattempted
-                          ? tr(lang, 'Skipped (0)', 'छोड़ा (0)', 'सोडला (0)')
-                          : `${minusMark} ${tr(lang, 'Negative', 'नकारात्मक', 'नकारात्मक')}`}
-                    </span>
+                            ? tr(lang, 'Skipped (0)', 'छोड़ा (0)', 'सोडला (0)')
+                            : `${minusMark} ${tr(lang, 'Negative', 'नकारात्मक', 'नकारात्मक')}`}
+                      </span>
+                    </div>
                   </div>
 
                   <p className="mt-3 whitespace-pre-line text-sm font-semibold text-slate-900 dark:text-white">
@@ -497,6 +544,23 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
             })
           )}
         </div>
+      </div>
+      {/* Document Prep Cross-Link */}
+      <div className="mt-8 flex flex-col items-start justify-between gap-4 rounded-2xl border border-indigo-200 bg-indigo-50/70 p-6 sm:flex-row sm:items-center dark:border-indigo-900/40 dark:bg-indigo-950/20">
+        <div>
+          <h3 className="text-sm font-extrabold text-slate-900 dark:text-white">
+            {tr(lang, `Ready to submit your ${examName} form?`, `${examName} आवेदन फॉर्म के लिए तैयार हैं?`, `${examName} अर्ज भरायला तयार आहात का?`)}
+          </h3>
+          <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">
+            {tr(lang, 'Resize your photograph & signature to exact portal KB and pixel bounds locally in your browser.', 'अपने ब्राउज़र में फोटो और हस्ताक्षर को परीक्षा पोर्टल के सटीक KB और पिक्सेल में बदलें।', 'ब्राउझरमध्येच फोटो आणि स्वाक्षरी अचूक KB व पिक्सेल आकारात तयार करा.')}
+          </p>
+        </div>
+        <a
+          href="/"
+          className="shrink-0 rounded-xl bg-indigo-600 px-4 py-2.5 text-xs font-bold text-white shadow hover:bg-indigo-700"
+        >
+          {tr(lang, 'Open Photo & Sign Resizer →', 'फोटो और साइन रिसाइज़र खोलें →', 'फोटो आणि स्वाक्षरी रिसायझर →')}
+        </a>
       </div>
     </div>
   );

@@ -1,0 +1,1262 @@
+{
+  "id": "mpsc-combined-polity-history-sectional",
+  "slug": "polity-history-sectional-test",
+  "exam": "mpsc-combined",
+  "examTitle": {
+    "en": "MPSC Combined Prelims (Group B & C)",
+    "mr": "एमपीएससी संयुक्त पूर्व परीक्षा (गट ब व क)"
+  },
+  "title": {
+    "en": "MPSC Combined Prelims Polity & History Sectional Test (MR/EN)",
+    "mr": "एमपीएससी संयुक्त पूर्व परीक्षा राज्यव्यवस्था व इतिहास घटक चाचणी"
+  },
+  "subtitle": {
+    "en": "30 Bilingual Questions, 18 Minutes, -0.25 Negative Marking",
+    "mr": "३० द्विभाषिक प्रश्न, १८ मिनिटे, -०.२५ नकारात्मक गुण"
+  },
+  "type": "sectional",
+  "durationMin": 18,
+  "marksPerCorrect": 1,
+  "negativeMark": 0.25,
+  "languages": [
+    "mr",
+    "en"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "MPSC",
+  "preferHarder": true,
+  "sections": [
+    {
+      "id": "history",
+      "name": {
+        "en": "History",
+        "mr": "इतिहास"
+      },
+      "questionCount": 15
+    },
+    {
+      "id": "polity",
+      "name": {
+        "en": "Polity",
+        "mr": "राज्यव्यवस्था"
+      },
+      "questionCount": 15
+    }
+  ],
+  "categories": [
+    {
+      "id": "OPEN",
+      "label": {
+        "en": "Open (General)",
+        "mr": "खुला (सर्वसाधारण)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "OPEN-F",
+      "label": {
+        "en": "Open (Female)",
+        "mr": "खुला (महिला)"
+      },
+      "cutoff": 14.47
+    },
+    {
+      "id": "OBC",
+      "label": {
+        "en": "OBC",
+        "mr": "इतर मागास वर्ग (OBC)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "SEBC",
+      "label": {
+        "en": "SEBC",
+        "mr": "सामाजिक व शैक्षणिक मागास (SEBC)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "VJ-A",
+      "label": {
+        "en": "VJ (A) / DT (A)",
+        "mr": "विमुक्त जाती (अ)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "NT-B",
+      "label": {
+        "en": "NT (B)",
+        "mr": "भटक्या जमाती (ब)"
+      },
+      "cutoff": 15.15
+    },
+    {
+      "id": "NT-C",
+      "label": {
+        "en": "NT (C)",
+        "mr": "भटक्या जमाती (क)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "NT-D",
+      "label": {
+        "en": "NT (D)",
+        "mr": "भटक्या जमाती (ड)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "SBC",
+      "label": {
+        "en": "SBC",
+        "mr": "विशेष मागास प्रवर्ग (SBC)"
+      },
+      "cutoff": 15
+    },
+    {
+      "id": "SC",
+      "label": {
+        "en": "SC",
+        "mr": "अनुसूचित जाती (SC)"
+      },
+      "cutoff": 14.32
+    },
+    {
+      "id": "ST",
+      "label": {
+        "en": "ST",
+        "mr": "अनुसूचित जमाती (ST)"
+      },
+      "cutoff": 13.57
+    },
+    {
+      "id": "EWS",
+      "label": {
+        "en": "EWS",
+        "mr": "आर्थिकदृष्ट्या दुर्बल घटक (EWS)"
+      },
+      "cutoff": 13.5
+    }
+  ],
+  "cutoffNote": {
+    "en": "Indicative benchmark: latest MPSC Group B Combined Prelims general cut-offs as reported by coaching sites (out of 100). Always check the official cut-off PDF on mpsc.gov.in.",
+    "mr": "अंदाजे तुलना: नुकत्याच झालेल्या एमपीएससी गट-ब संयुक्त पूर्व परीक्षेचे (१०० पैकी) सर्वसाधारण कट-ऑफ, कोचिंग संकेतस्थळांनी दिल्याप्रमाणे. अधिकृत कट-ऑफ PDF नेहमी mpsc.gov.in वर तपासा."
+  },
+  "syllabusTopics": [
+    {
+      "en": "History",
+      "mr": "इतिहास"
+    },
+    {
+      "en": "Geography",
+      "mr": "भूगोल"
+    },
+    {
+      "en": "Polity",
+      "mr": "राज्यव्यवस्था"
+    },
+    {
+      "en": "Economy",
+      "mr": "अर्थव्यवस्था"
+    },
+    {
+      "en": "General Science",
+      "mr": "सामान्य विज्ञान"
+    },
+    {
+      "en": "Current Affairs",
+      "mr": "चालू घडामोडी"
+    },
+    {
+      "en": "Arithmetic & Reasoning",
+      "mr": "अंकगणित व बुद्धिमत्ता"
+    }
+  ],
+  "sampleQuestionsPreview": [
+    {
+      "q": {
+        "en": "Who founded the Satyashodhak Samaj in 1873?",
+        "mr": "१८७३ मध्ये सत्यशोधक समाजाची स्थापना कोणी केली?"
+      },
+      "a": {
+        "en": "Mahatma Jyotiba Phule",
+        "mr": "महात्मा ज्योतिबा फुले"
+      }
+    },
+    {
+      "q": {
+        "en": "Which Constitutional Amendment gave constitutional status to Panchayati Raj institutions?",
+        "mr": "पंचायत राज संस्थांना कोणत्या घटनादुरुस्तीने घटनात्मक दर्जा मिळाला?"
+      },
+      "a": {
+        "en": "73rd Amendment, 1992",
+        "mr": "७३ वी घटनादुरुस्ती, १९९२"
+      }
+    },
+    {
+      "q": {
+        "en": "The Reserve Bank of India was established on:",
+        "mr": "भारतीय रिझर्व्ह बँकेची स्थापना केव्हा झाली?"
+      },
+      "a": {
+        "en": "1 April 1935",
+        "mr": "१ एप्रिल १९३५"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "mpsc-c1-q001",
+      "section": "history",
+      "topic": "social-reformers",
+      "topicName": {
+        "en": "Social Reformers of Maharashtra",
+        "mr": "महाराष्ट्रातील समाजसुधारक"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Who founded the Satyashodhak Samaj in 1873?",
+        "mr": "१८७३ मध्ये सत्यशोधक समाजाची स्थापना कोणी केली?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Gopal Ganesh Agarkar",
+          "Mahatma Jyotiba Phule",
+          "Mahadev Govind Ranade",
+          "Vitthal Ramji Shinde"
+        ],
+        "mr": [
+          "गोपाळ गणेश आगरकर",
+          "महात्मा ज्योतिबा फुले",
+          "महादेव गोविंद रानडे",
+          "विठ्ठल रामजी शिंदे"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Mahatma Jyotiba Phule founded the Satyashodhak Samaj in Pune on 24 September 1873 to fight caste discrimination and priestly dominance. Ranade was linked with the Prarthana Samaj, Agarkar with the Sudharak, and V. R. Shinde with the Depressed Classes Mission (1906).",
+        "mr": "महात्मा ज्योतिबा फुले यांनी २४ सप्टेंबर १८७३ रोजी पुणे येथे जातिभेद व पुरोहितशाहीविरुद्ध लढण्यासाठी सत्यशोधक समाजाची स्थापना केली. रानडे प्रार्थना समाजाशी, आगरकर ‘सुधारक’शी आणि वि. रा. शिंदे डिप्रेस्ड क्लासेस मिशनशी (१९०६) संबंधित होते."
+      }
+    },
+    {
+      "id": "mpsc-c1-q002",
+      "section": "history",
+      "topic": "social-reformers",
+      "topicName": {
+        "en": "Social Reformers of Maharashtra",
+        "mr": "महाराष्ट्रातील समाजसुधारक"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Savitribai and Jyotiba Phule started their first school for girls in 1848 at which place in Pune?",
+        "mr": "सावित्रीबाई व ज्योतिबा फुले यांनी १८४८ मध्ये मुलींची पहिली शाळा पुण्यातील कोणत्या ठिकाणी सुरू केली?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Shaniwar Wada",
+          "Vishrambaug Wada",
+          "Lal Mahal",
+          "Bhide Wada"
+        ],
+        "mr": [
+          "शनिवार वाडा",
+          "विश्रामबाग वाडा",
+          "लाल महाल",
+          "भिडे वाडा"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The first girls’ school run by the Phules opened in 1848 at Tatyasaheb Bhide’s wada (Bhide Wada) in Budhwar Peth, Pune. Shaniwar Wada was the Peshwa seat, Vishrambaug Wada was built by Bajirao II, and Lal Mahal is linked with Shivaji Maharaj’s childhood.",
+        "mr": "फुले दांपत्याने १८४८ मध्ये पुण्यातील बुधवार पेठेतील तात्यासाहेब भिडे यांच्या वाड्यात (भिडे वाडा) मुलींची पहिली शाळा सुरू केली. शनिवार वाडा हे पेशव्यांचे निवासस्थान, विश्रामबाग वाडा दुसऱ्या बाजीरावाने बांधला, तर लाल महाल शिवाजी महाराजांच्या बालपणाशी संबंधित आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q003",
+      "section": "history",
+      "topic": "social-reformers",
+      "topicName": {
+        "en": "Social Reformers of Maharashtra",
+        "mr": "महाराष्ट्रातील समाजसुधारक"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which of the following books was written by Mahatma Jyotiba Phule?",
+        "mr": "खालीलपैकी कोणता ग्रंथ महात्मा ज्योतिबा फुले यांनी लिहिला?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Gita Rahasya",
+          "Hindu Code Bill",
+          "Gulamgiri",
+          "Stree Purush Tulana"
+        ],
+        "mr": [
+          "गीतारहस्य",
+          "हिंदू कोड बिल",
+          "गुलामगिरी",
+          "स्त्री पुरुष तुलना"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Phule wrote “Gulamgiri” (1873), dedicated to the anti-slavery movement in the USA. “Gita Rahasya” is by Lokmanya Tilak, the Hindu Code Bill was piloted by Dr. Ambedkar, and “Stree Purush Tulana” (1882) was written by Tarabai Shinde.",
+        "mr": "फुले यांनी ‘गुलामगिरी’ (१८७३) हा ग्रंथ लिहिला व तो अमेरिकेतील गुलामगिरीविरोधी चळवळीला अर्पण केला. ‘गीतारहस्य’ लोकमान्य टिळकांचे, हिंदू कोड बिल डॉ. आंबेडकरांनी मांडले, तर ‘स्त्री पुरुष तुलना’ (१८८२) ताराबाई शिंदे यांनी लिहिले."
+      }
+    },
+    {
+      "id": "mpsc-c1-q004",
+      "section": "history",
+      "topic": "social-reformers",
+      "topicName": {
+        "en": "Social Reformers of Maharashtra",
+        "mr": "महाराष्ट्रातील समाजसुधारक"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "In 1902, which ruler reserved 50% of posts in his state’s administration for backward classes?",
+        "mr": "१९०२ मध्ये आपल्या संस्थानातील प्रशासनात मागास वर्गांसाठी ५०% जागा कोणत्या राज्यकर्त्याने राखीव ठेवल्या?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Sayajirao Gaekwad III of Baroda",
+          "Pratapsinh Bhosale of Satara",
+          "Yashwantrao Holkar of Indore",
+          "Rajarshi Shahu Maharaj of Kolhapur"
+        ],
+        "mr": [
+          "बडोद्याचे सयाजीराव गायकवाड (तिसरे)",
+          "साताऱ्याचे प्रतापसिंह भोसले",
+          "इंदूरचे यशवंतराव होळकर",
+          "कोल्हापूरचे राजर्षी शाहू महाराज"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "By an order of 26 July 1902, Rajarshi Shahu Maharaj reserved 50% of posts in Kolhapur state for backward classes, an early milestone of reservation in India. Sayajirao Gaekwad is known for compulsory primary education in Baroda.",
+        "mr": "२६ जुलै १९०२ च्या आदेशाने राजर्षी शाहू महाराजांनी कोल्हापूर संस्थानात मागास वर्गांसाठी ५०% जागा राखीव ठेवल्या; भारतातील आरक्षणाचा हा महत्त्वाचा प्रारंभ मानला जातो. सयाजीराव गायकवाड बडोद्यातील सक्तीच्या प्राथमिक शिक्षणासाठी ओळखले जातात."
+      }
+    },
+    {
+      "id": "mpsc-c1-q005",
+      "section": "history",
+      "topic": "social-reformers",
+      "topicName": {
+        "en": "Social Reformers of Maharashtra",
+        "mr": "महाराष्ट्रातील समाजसुधारक"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Mahad Satyagraha of 1927, led by Dr. B. R. Ambedkar, was associated with:",
+        "mr": "डॉ. बाबासाहेब आंबेडकरांच्या नेतृत्वाखालील १९२७ चा महाड सत्याग्रह कशाशी संबंधित होता?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "The right to draw water from the Chavdar Tale (public tank)",
+          "Entry into the Kalaram temple",
+          "Burning of foreign cloth",
+          "Protest against the salt tax"
+        ],
+        "mr": [
+          "चवदार तळ्याचे (सार्वजनिक तलाव) पाणी घेण्याचा हक्क",
+          "काळाराम मंदिर प्रवेश",
+          "विदेशी कापडाची होळी",
+          "मिठावरील कराचा निषेध"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "On 20 March 1927 Dr. Ambedkar led untouchables to drink water from the Chavdar Tale at Mahad (Raigad), asserting equal civic rights. The Kalaram temple entry satyagraha was a separate movement at Nashik beginning in 1930.",
+        "mr": "२० मार्च १९२७ रोजी डॉ. आंबेडकरांनी महाड (रायगड) येथील चवदार तळ्याचे पाणी अस्पृश्यांसह प्राशन करून समान नागरी हक्कांचा आग्रह धरला. काळाराम मंदिर प्रवेश सत्याग्रह हा नाशिक येथे १९३० पासून झालेला वेगळा लढा आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q006",
+      "section": "history",
+      "topic": "social-reformers",
+      "topicName": {
+        "en": "Social Reformers of Maharashtra",
+        "mr": "महाराष्ट्रातील समाजसुधारक"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Kalaram Temple Entry Satyagraha (1930) took place in which city?",
+        "mr": "काळाराम मंदिर प्रवेश सत्याग्रह (१९३०) कोणत्या शहरात झाला?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Pandharpur",
+          "Pune",
+          "Nashik",
+          "Nagpur"
+        ],
+        "mr": [
+          "पंढरपूर",
+          "पुणे",
+          "नाशिक",
+          "नागपूर"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The Kalaram temple is in Panchavati, Nashik. Dr. Ambedkar launched the entry satyagraha there on 2 March 1930. Nagpur is linked with the 1956 Dhamma Diksha, not this satyagraha.",
+        "mr": "काळाराम मंदिर नाशिकमधील पंचवटी येथे आहे. डॉ. आंबेडकरांनी २ मार्च १९३० रोजी तेथे मंदिर प्रवेश सत्याग्रह सुरू केला. नागपूर हे १९५६ च्या धम्मदीक्षेशी संबंधित आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q007",
+      "section": "history",
+      "topic": "social-reformers",
+      "topicName": {
+        "en": "Social Reformers of Maharashtra",
+        "mr": "महाराष्ट्रातील समाजसुधारक"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Match the reformer with the institution or publication:\n1. Pandita Ramabai — a. Darpan\n2. Maharshi Dhondo Keshav Karve — b. Sharada Sadan\n3. Balshastri Jambhekar — c. Women’s university (now SNDT)\n4. Vitthal Ramji Shinde — d. Depressed Classes Mission",
+        "mr": "समाजसुधारक व संस्था/प्रकाशन यांच्या योग्य जोड्या लावा:\n१. पंडिता रमाबाई — अ. दर्पण\n२. महर्षी धोंडो केशव कर्वे — ब. शारदा सदन\n३. बाळशास्त्री जांभेकर — क. महिला विद्यापीठ (आताचे SNDT)\n४. विठ्ठल रामजी शिंदे — ड. डिप्रेस्ड क्लासेस मिशन"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "1-c, 2-b, 3-a, 4-d",
+          "1-b, 2-c, 3-d, 4-a",
+          "1-a, 2-c, 3-b, 4-d",
+          "1-b, 2-c, 3-a, 4-d"
+        ],
+        "mr": [
+          "१-क, २-ब, ३-अ, ४-ड",
+          "१-ब, २-क, ३-ड, ४-अ",
+          "१-अ, २-क, ३-ब, ४-ड",
+          "१-ब, २-क, ३-अ, ४-ड"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Pandita Ramabai started Sharada Sadan (1889) for widows; Maharshi Karve founded the Indian Women’s University (1916, later SNDT); Balshastri Jambhekar started “Darpan” (1832), the first Marathi newspaper; V. R. Shinde founded the Depressed Classes Mission (1906).",
+        "mr": "पंडिता रमाबाई यांनी विधवांसाठी शारदा सदन (१८८९) सुरू केले; महर्षी कर्वे यांनी भारतीय महिला विद्यापीठ (१९१६, पुढे SNDT) स्थापन केले; बाळशास्त्री जांभेकरांनी पहिले मराठी वृत्तपत्र ‘दर्पण’ (१८३२) सुरू केले; वि. रा. शिंदे यांनी डिप्रेस्ड क्लासेस मिशन (१९०६) स्थापन केले."
+      }
+    },
+    {
+      "id": "mpsc-c1-q008",
+      "section": "history",
+      "topic": "national-movement",
+      "topicName": {
+        "en": "National Movement & Samyukta Maharashtra",
+        "mr": "राष्ट्रीय चळवळ व संयुक्त महाराष्ट्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which two newspapers were associated with Lokmanya Tilak?",
+        "mr": "लोकमान्य टिळकांशी कोणती दोन वृत्तपत्रे संबंधित होती?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Kesari and Mahratta",
+          "Sudharak and Dnyanprakash",
+          "Mooknayak and Bahishkrit Bharat",
+          "Darpan and Prabhakar"
+        ],
+        "mr": [
+          "केसरी व मराठा",
+          "सुधारक व ज्ञानप्रकाश",
+          "मूकनायक व बहिष्कृत भारत",
+          "दर्पण व प्रभाकर"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Kesari (Marathi) and Mahratta (English) were started in 1881 by Tilak, Agarkar and Vishnushastri Chiplunkar; Tilak later ran both. Sudharak was Agarkar’s own paper, Mooknayak and Bahishkrit Bharat were Dr. Ambedkar’s, and Darpan was Jambhekar’s.",
+        "mr": "‘केसरी’ (मराठी) व ‘मराठा’ (इंग्रजी) ही वृत्तपत्रे १८८१ मध्ये टिळक, आगरकर व विष्णुशास्त्री चिपळूणकर यांनी सुरू केली; पुढे टिळकांनी ती चालवली. ‘सुधारक’ आगरकरांचे, ‘मूकनायक’ व ‘बहिष्कृत भारत’ डॉ. आंबेडकरांचे, तर ‘दर्पण’ जांभेकरांचे होते."
+      }
+    },
+    {
+      "id": "mpsc-c1-q009",
+      "section": "history",
+      "topic": "national-movement",
+      "topicName": {
+        "en": "National Movement & Samyukta Maharashtra",
+        "mr": "राष्ट्रीय चळवळ व संयुक्त महाराष्ट्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The first session of the Indian National Congress (1885) was held in which city?",
+        "mr": "भारतीय राष्ट्रीय काँग्रेसचे पहिले अधिवेशन (१८८५) कोणत्या शहरात भरले?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Pune",
+          "Bombay (Mumbai)",
+          "Calcutta (Kolkata)",
+          "Madras (Chennai)"
+        ],
+        "mr": [
+          "पुणे",
+          "मुंबई",
+          "कलकत्ता (कोलकाता)",
+          "मद्रास (चेन्नई)"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The first session met at Gokuldas Tejpal Sanskrit College, Bombay, from 28 to 31 December 1885 under W. C. Bonnerjee. It was originally planned for Pune but was shifted because of a cholera outbreak.",
+        "mr": "पहिले अधिवेशन २८ ते ३१ डिसेंबर १८८५ दरम्यान मुंबईच्या गोकुळदास तेजपाल संस्कृत महाविद्यालयात व्योमेशचंद्र बॅनर्जी यांच्या अध्यक्षतेखाली भरले. ते मूळ पुण्यात होणार होते, पण कॉलराच्या साथीमुळे मुंबईत हलवण्यात आले."
+      }
+    },
+    {
+      "id": "mpsc-c1-q010",
+      "section": "history",
+      "topic": "national-movement",
+      "topicName": {
+        "en": "National Movement & Samyukta Maharashtra",
+        "mr": "राष्ट्रीय चळवळ व संयुक्त महाराष्ट्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The “Quit India” resolution was passed on 8 August 1942 at which place?",
+        "mr": "८ ऑगस्ट १९४२ रोजी ‘चले जाव’ ठराव कोणत्या ठिकाणी संमत झाला?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Shivaji Park, Bombay",
+          "Sabarmati Ashram, Ahmedabad",
+          "Gowalia Tank Maidan, Bombay",
+          "Sevagram, Wardha"
+        ],
+        "mr": [
+          "शिवाजी पार्क, मुंबई",
+          "साबरमती आश्रम, अहमदाबाद",
+          "गवालिया टँक मैदान, मुंबई",
+          "सेवाग्राम, वर्धा"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The All India Congress Committee passed the Quit India resolution at Gowalia Tank Maidan (now August Kranti Maidan), Bombay, on 8 August 1942. The Congress Working Committee had earlier drafted it at Wardha in July 1942.",
+        "mr": "अखिल भारतीय काँग्रेस समितीने ८ ऑगस्ट १९४२ रोजी मुंबईच्या गवालिया टँक मैदानावर (आताचे ऑगस्ट क्रांती मैदान) ‘चले जाव’ ठराव संमत केला. त्याचा मसुदा जुलै १९४२ मध्ये वर्धा येथे काँग्रेस कार्यकारिणीने तयार केला होता."
+      }
+    },
+    {
+      "id": "mpsc-c1-q011",
+      "section": "history",
+      "topic": "maratha-history",
+      "topicName": {
+        "en": "Maratha History",
+        "mr": "मराठ्यांचा इतिहास"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Chhatrapati Shivaji Maharaj’s coronation took place in 1674 at which fort?",
+        "mr": "छत्रपती शिवाजी महाराजांचा राज्याभिषेक १६७४ मध्ये कोणत्या किल्ल्यावर झाला?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Rajgad",
+          "Shivneri",
+          "Raigad",
+          "Pratapgad"
+        ],
+        "mr": [
+          "राजगड",
+          "शिवनेरी",
+          "रायगड",
+          "प्रतापगड"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Shivaji Maharaj was crowned at Raigad on 6 June 1674 by Gaga Bhatt. Shivneri is his birthplace, Rajgad was his earlier capital, and Pratapgad is linked with the Afzal Khan episode (1659).",
+        "mr": "शिवाजी महाराजांचा राज्याभिषेक ६ जून १६७४ रोजी गागाभट्टांच्या हस्ते रायगडावर झाला. शिवनेरी हे जन्मस्थान, राजगड ही पूर्वीची राजधानी, तर प्रतापगड अफजलखान प्रसंगाशी (१६५९) संबंधित आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q012",
+      "section": "history",
+      "topic": "maratha-history",
+      "topicName": {
+        "en": "Maratha History",
+        "mr": "मराठ्यांचा इतिहास"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Treaty of Purandar (1665) was signed between Shivaji Maharaj and:",
+        "mr": "पुरंदरचा तह (१६६५) शिवाजी महाराज व कोणामध्ये झाला?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Mirza Raja Jai Singh",
+          "Shaista Khan",
+          "Afzal Khan",
+          "Bahadur Khan"
+        ],
+        "mr": [
+          "मिर्झा राजे जयसिंग",
+          "शाहिस्तेखान",
+          "अफजलखान",
+          "बहादूरखान"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Aurangzeb sent Mirza Raja Jai Singh, who besieged Purandar; under the 1665 treaty Shivaji ceded 23 forts to the Mughals. Shaista Khan was attacked at Lal Mahal in 1663, and Afzal Khan was killed at Pratapgad in 1659.",
+        "mr": "औरंगजेबाने पाठवलेल्या मिर्झा राजे जयसिंगाने पुरंदरला वेढा दिला; १६६५ च्या तहानुसार शिवाजी महाराजांनी २३ किल्ले मोगलांना दिले. शाहिस्तेखानावर १६६३ मध्ये लाल महालात हल्ला झाला, तर अफजलखानाचा वध १६५९ मध्ये प्रतापगडावर झाला."
+      }
+    },
+    {
+      "id": "mpsc-c1-q013",
+      "section": "history",
+      "topic": "maratha-history",
+      "topicName": {
+        "en": "Maratha History",
+        "mr": "मराठ्यांचा इतिहास"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Third Battle of Panipat (1761) was fought between the Marathas and:",
+        "mr": "पानिपतचे तिसरे युद्ध (१७६१) मराठे व कोणामध्ये झाले?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Nadir Shah",
+          "Hyder Ali",
+          "Ahmad Shah Abdali",
+          "The East India Company"
+        ],
+        "mr": [
+          "नादिरशहा",
+          "हैदर अली",
+          "अहमदशहा अब्दाली",
+          "ईस्ट इंडिया कंपनी"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "On 14 January 1761 the Maratha army under Sadashivrao Bhau was defeated at Panipat by the Afghan ruler Ahmad Shah Abdali. Nadir Shah had invaded Delhi earlier, in 1739.",
+        "mr": "१४ जानेवारी १७६१ रोजी सदाशिवराव भाऊंच्या नेतृत्वाखालील मराठा सैन्याचा अफगाण शासक अहमदशहा अब्दालीने पानिपत येथे पराभव केला. नादिरशहाने त्यापूर्वी १७३९ मध्ये दिल्लीवर स्वारी केली होती."
+      }
+    },
+    {
+      "id": "mpsc-c1-q014",
+      "section": "history",
+      "topic": "national-movement",
+      "topicName": {
+        "en": "National Movement & Samyukta Maharashtra",
+        "mr": "राष्ट्रीय चळवळ व संयुक्त महाराष्ट्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Who was the first Chief Minister of the State of Maharashtra formed on 1 May 1960?",
+        "mr": "१ मे १९६० रोजी स्थापन झालेल्या महाराष्ट्र राज्याचे पहिले मुख्यमंत्री कोण होते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Vasantrao Naik",
+          "Marotrao Kannamwar",
+          "Shankarrao Chavan",
+          "Yashwantrao Chavan"
+        ],
+        "mr": [
+          "वसंतराव नाईक",
+          "मारोतराव कन्नमवार",
+          "शंकरराव चव्हाण",
+          "यशवंतराव चव्हाण"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Yashwantrao Chavan, already Chief Minister of bilingual Bombay State, became the first CM of Maharashtra on 1 May 1960. Marotrao Kannamwar succeeded him in 1962, and Vasantrao Naik had the longest tenure (1963–1975).",
+        "mr": "द्विभाषिक मुंबई राज्याचे मुख्यमंत्री असलेले यशवंतराव चव्हाण १ मे १९६० रोजी महाराष्ट्राचे पहिले मुख्यमंत्री झाले. १९६२ मध्ये मारोतराव कन्नमवार त्यांच्यानंतर आले, तर वसंतराव नाईक यांचा कार्यकाळ सर्वाधिक (१९६३–१९७५) होता."
+      }
+    },
+    {
+      "id": "mpsc-c1-q015",
+      "section": "history",
+      "topic": "social-reformers",
+      "topicName": {
+        "en": "Social Reformers of Maharashtra",
+        "mr": "महाराष्ट्रातील समाजसुधारक"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Arrange the following events in chronological order:\n1. Founding of the Prarthana Samaj\n2. Founding of the Satyashodhak Samaj\n3. First session of the Indian National Congress\n4. Mahad Satyagraha",
+        "mr": "खालील घटना कालानुक्रमे लावा:\n१. प्रार्थना समाजाची स्थापना\n२. सत्यशोधक समाजाची स्थापना\n३. भारतीय राष्ट्रीय काँग्रेसचे पहिले अधिवेशन\n४. महाड सत्याग्रह"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "2, 1, 3, 4",
+          "1, 3, 2, 4",
+          "2, 3, 1, 4",
+          "1, 2, 3, 4"
+        ],
+        "mr": [
+          "२, १, ३, ४",
+          "१, ३, २, ४",
+          "२, ३, १, ४",
+          "१, २, ३, ४"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Prarthana Samaj was founded in Bombay in 1867, the Satyashodhak Samaj in 1873, the first INC session met in 1885, and the Mahad Satyagraha took place in 1927. So the order is 1, 2, 3, 4.",
+        "mr": "प्रार्थना समाज १८६७ मध्ये मुंबईत, सत्यशोधक समाज १८७३ मध्ये, काँग्रेसचे पहिले अधिवेशन १८८५ मध्ये आणि महाड सत्याग्रह १९२७ मध्ये झाला. म्हणून क्रम १, २, ३, ४ आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q031",
+      "section": "polity",
+      "topic": "local-government",
+      "topicName": {
+        "en": "Panchayati Raj & Local Bodies",
+        "mr": "पंचायत राज व स्थानिक स्वराज्य संस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which Constitutional Amendment gave constitutional status to Panchayati Raj institutions?",
+        "mr": "पंचायत राज संस्थांना कोणत्या घटनादुरुस्तीने घटनात्मक दर्जा मिळाला?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "74th Amendment, 1992",
+          "42nd Amendment, 1976",
+          "73rd Amendment, 1992",
+          "86th Amendment, 2002"
+        ],
+        "mr": [
+          "७४ वी घटनादुरुस्ती, १९९२",
+          "४२ वी घटनादुरुस्ती, १९७६",
+          "७३ वी घटनादुरुस्ती, १९९२",
+          "८६ वी घटनादुरुस्ती, २००२"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The 73rd Amendment (1992, in force from 24 April 1993) added Part IX and the Eleventh Schedule for Panchayats. The 74th Amendment did the same for urban local bodies (Part IXA, Twelfth Schedule).",
+        "mr": "७३ व्या घटनादुरुस्तीने (१९९२, अंमल २४ एप्रिल १९९३ पासून) पंचायतींसाठी भाग IX व अकरावी अनुसूची जोडली. ७४ व्या घटनादुरुस्तीने नागरी स्थानिक संस्थांसाठी भाग IXA व बारावी अनुसूची जोडली."
+      }
+    },
+    {
+      "id": "mpsc-c1-q032",
+      "section": "polity",
+      "topic": "local-government",
+      "topicName": {
+        "en": "Panchayati Raj & Local Bodies",
+        "mr": "पंचायत राज व स्थानिक स्वराज्य संस्था"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "On whose committee’s recommendations were Zilla Parishads established in Maharashtra in 1962?",
+        "mr": "कोणाच्या समितीच्या शिफारशींनुसार महाराष्ट्रात १९६२ मध्ये जिल्हा परिषदा स्थापन झाल्या?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Vasantrao Naik",
+          "Balwantrai Mehta",
+          "Ashok Mehta",
+          "L. M. Singhvi"
+        ],
+        "mr": [
+          "वसंतराव नाईक",
+          "बलवंतराय मेहता",
+          "अशोक मेहता",
+          "एल. एम. सिंघवी"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The Vasantrao Naik Committee (1960) recommended a strong Zilla Parishad, and the Maharashtra Zilla Parishads and Panchayat Samitis Act, 1961 came into force on 1 May 1962. Balwantrai Mehta (1957) proposed the three-tier system at the national level.",
+        "mr": "वसंतराव नाईक समितीने (१९६०) सक्षम जिल्हा परिषदेची शिफारस केली आणि महाराष्ट्र जिल्हा परिषदा व पंचायत समित्या अधिनियम, १९६१ हा १ मे १९६२ पासून लागू झाला. बलवंतराय मेहता समितीने (१९५७) राष्ट्रीय पातळीवर त्रिस्तरीय पद्धत सुचवली."
+      }
+    },
+    {
+      "id": "mpsc-c1-q033",
+      "section": "polity",
+      "topic": "rights-duties-dpsp",
+      "topicName": {
+        "en": "Preamble, Rights, Duties & DPSP",
+        "mr": "सरनामा, हक्क, कर्तव्ये व मार्गदर्शक तत्त्वे"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which Article of the Constitution guarantees the protection of life and personal liberty?",
+        "mr": "राज्यघटनेतील कोणता अनुच्छेद जीवित व वैयक्तिक स्वातंत्र्याच्या संरक्षणाची हमी देतो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Article 14",
+          "Article 21",
+          "Article 19",
+          "Article 32"
+        ],
+        "mr": [
+          "अनुच्छेद १४",
+          "अनुच्छेद २१",
+          "अनुच्छेद १९",
+          "अनुच्छेद ३२"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Article 21 says no person shall be deprived of life or personal liberty except according to procedure established by law. Article 14 is equality before law, Article 19 covers six freedoms, and Article 32 is the right to constitutional remedies.",
+        "mr": "अनुच्छेद २१ नुसार कायद्याने प्रस्थापित प्रक्रियेशिवाय कोणालाही जीवित किंवा वैयक्तिक स्वातंत्र्यापासून वंचित करता येत नाही. अनुच्छेद १४ कायद्यापुढे समानता, अनुच्छेद १९ सहा स्वातंत्र्ये, तर अनुच्छेद ३२ घटनात्मक उपायांचा हक्क देतो."
+      }
+    },
+    {
+      "id": "mpsc-c1-q034",
+      "section": "polity",
+      "topic": "rights-duties-dpsp",
+      "topicName": {
+        "en": "Preamble, Rights, Duties & DPSP",
+        "mr": "सरनामा, हक्क, कर्तव्ये व मार्गदर्शक तत्त्वे"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Fundamental Duties were added to the Constitution by which amendment, and in which Article?",
+        "mr": "मूलभूत कर्तव्ये कोणत्या घटनादुरुस्तीने व कोणत्या अनुच्छेदात समाविष्ट करण्यात आली?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "42nd Amendment, Article 51A",
+          "44th Amendment, Article 51A",
+          "42nd Amendment, Article 32A",
+          "86th Amendment, Article 21A"
+        ],
+        "mr": [
+          "४२ वी घटनादुरुस्ती, अनुच्छेद ५१अ",
+          "४४ वी घटनादुरुस्ती, अनुच्छेद ५१अ",
+          "४२ वी घटनादुरुस्ती, अनुच्छेद ३२अ",
+          "८६ वी घटनादुरुस्ती, अनुच्छेद २१अ"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "On the Swaran Singh Committee’s advice, the 42nd Amendment (1976) added Part IVA with Article 51A listing ten duties. The 86th Amendment (2002) added the eleventh duty and also inserted Article 21A (right to education).",
+        "mr": "स्वर्णसिंह समितीच्या शिफारशीनुसार ४२ व्या घटनादुरुस्तीने (१९७६) भाग IVA व अनुच्छेद ५१अ जोडून दहा कर्तव्ये दिली. ८६ व्या घटनादुरुस्तीने (२००२) अकरावे कर्तव्य व अनुच्छेद २१अ (शिक्षणाचा हक्क) जोडला."
+      }
+    },
+    {
+      "id": "mpsc-c1-q035",
+      "section": "polity",
+      "topic": "legislature",
+      "topicName": {
+        "en": "Parliament & State Legislature",
+        "mr": "संसद व राज्य विधिमंडळ"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "How many members are elected to the Maharashtra Legislative Assembly (Vidhan Sabha)?",
+        "mr": "महाराष्ट्र विधानसभेत किती सदस्य निवडून येतात?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "250",
+          "243",
+          "288",
+          "403"
+        ],
+        "mr": [
+          "२५०",
+          "२४३",
+          "२८८",
+          "४०३"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The Maharashtra Vidhan Sabha has 288 elected seats. The Vidhan Parishad (Legislative Council) has 78 members. Uttar Pradesh has the largest Assembly with 403 seats.",
+        "mr": "महाराष्ट्र विधानसभेत २८८ निर्वाचित जागा आहेत. विधान परिषदेत ७८ सदस्य आहेत. सर्वात मोठी विधानसभा उत्तर प्रदेशची (४०३ जागा) आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q036",
+      "section": "polity",
+      "topic": "legislature",
+      "topicName": {
+        "en": "Parliament & State Legislature",
+        "mr": "संसद व राज्य विधिमंडळ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "How many Lok Sabha and Rajya Sabha seats does Maharashtra have, respectively?",
+        "mr": "महाराष्ट्राला लोकसभेच्या व राज्यसभेच्या अनुक्रमे किती जागा आहेत?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "80 and 31",
+          "48 and 19",
+          "48 and 12",
+          "42 and 19"
+        ],
+        "mr": [
+          "८० व ३१",
+          "४८ व १९",
+          "४८ व १२",
+          "४२ व १९"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Maharashtra elects 48 members to the Lok Sabha, the second highest after Uttar Pradesh (80), and has 19 seats in the Rajya Sabha. Uttar Pradesh has 31 Rajya Sabha seats.",
+        "mr": "महाराष्ट्रातून लोकसभेवर ४८ सदस्य निवडले जातात (उत्तर प्रदेशच्या ८० नंतर दुसऱ्या क्रमांकाच्या), तर राज्यसभेत महाराष्ट्राच्या १९ जागा आहेत. उत्तर प्रदेशच्या राज्यसभेत ३१ जागा आहेत."
+      }
+    },
+    {
+      "id": "mpsc-c1-q037",
+      "section": "polity",
+      "topic": "executive-emergency",
+      "topicName": {
+        "en": "Executive, Emergency & Lokayukta",
+        "mr": "कार्यकारी मंडळ, आणीबाणी व लोकायुक्त"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "President’s Rule in a State is imposed under which Article?",
+        "mr": "राज्यात राष्ट्रपती राजवट कोणत्या अनुच्छेदानुसार लागू केली जाते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Article 352",
+          "Article 356",
+          "Article 360",
+          "Article 370"
+        ],
+        "mr": [
+          "अनुच्छेद ३५२",
+          "अनुच्छेद ३५६",
+          "अनुच्छेद ३६०",
+          "अनुच्छेद ३७०"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Article 356 applies when the constitutional machinery in a State fails. Article 352 covers a national emergency and Article 360 a financial emergency.",
+        "mr": "राज्यातील घटनात्मक यंत्रणा कोलमडल्यास अनुच्छेद ३५६ लागू होतो. अनुच्छेद ३५२ राष्ट्रीय आणीबाणी, तर अनुच्छेद ३६० आर्थिक आणीबाणीशी संबंधित आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q038",
+      "section": "polity",
+      "topic": "executive-emergency",
+      "topicName": {
+        "en": "Executive, Emergency & Lokayukta",
+        "mr": "कार्यकारी मंडळ, आणीबाणी व लोकायुक्त"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Consider the following statements about the Governor of a State:\n1. The Governor is appointed by the President.\n2. A person must have completed 35 years of age to be appointed Governor.\n3. The Governor holds office during the pleasure of the President.\nWhich of the statements given above are correct?",
+        "mr": "राज्याच्या राज्यपालांविषयी खालील विधाने विचारात घ्या:\n१. राज्यपालांची नियुक्ती राष्ट्रपती करतात.\n२. राज्यपाल होण्यासाठी व्यक्तीचे वय ३५ वर्षे पूर्ण असावे.\n३. राज्यपाल राष्ट्रपतींच्या मर्जीपर्यंत पदावर राहतात.\nवरीलपैकी कोणती विधाने बरोबर आहेत?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "1, 2 and 3",
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only"
+        ],
+        "mr": [
+          "१, २ व ३",
+          "फक्त १ व २",
+          "फक्त २ व ३",
+          "फक्त १ व ३"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "All three are correct: Article 155 (appointment by the President), Article 157 (minimum age 35 years) and Article 156 (holds office during the pleasure of the President, with a normal term of five years).",
+        "mr": "तीनही विधाने बरोबर आहेत: अनुच्छेद १५५ (राष्ट्रपतींकडून नियुक्ती), अनुच्छेद १५७ (किमान वय ३५ वर्षे) आणि अनुच्छेद १५६ (राष्ट्रपतींच्या मर्जीपर्यंत पद, साधारण कार्यकाळ पाच वर्षे)."
+      }
+    },
+    {
+      "id": "mpsc-c1-q039",
+      "section": "polity",
+      "topic": "rights-duties-dpsp",
+      "topicName": {
+        "en": "Preamble, Rights, Duties & DPSP",
+        "mr": "सरनामा, हक्क, कर्तव्ये व मार्गदर्शक तत्त्वे"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The words “Socialist”, “Secular” and “Integrity” were added to the Preamble by which amendment?",
+        "mr": "‘समाजवादी’, ‘धर्मनिरपेक्ष’ व ‘एकात्मता’ हे शब्द सरनाम्यात कोणत्या घटनादुरुस्तीने जोडले गेले?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "44th Amendment, 1978",
+          "24th Amendment, 1971",
+          "52nd Amendment, 1985",
+          "42nd Amendment, 1976"
+        ],
+        "mr": [
+          "४४ वी घटनादुरुस्ती, १९७८",
+          "२४ वी घटनादुरुस्ती, १९७१",
+          "५२ वी घटनादुरुस्ती, १९८५",
+          "४२ वी घटनादुरुस्ती, १९७६"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The 42nd Amendment (1976), sometimes called the “mini-Constitution”, is the only amendment so far that changed the Preamble. The 52nd Amendment (1985) added the anti-defection law (Tenth Schedule).",
+        "mr": "‘लघु राज्यघटना’ म्हणून ओळखली जाणारी ४२ वी घटनादुरुस्ती (१९७६) ही आतापर्यंत सरनाम्यात बदल करणारी एकमेव दुरुस्ती आहे. ५२ व्या घटनादुरुस्तीने (१९८५) पक्षांतरबंदी कायदा (दहावी अनुसूची) आणला."
+      }
+    },
+    {
+      "id": "mpsc-c1-q040",
+      "section": "polity",
+      "topic": "rights-duties-dpsp",
+      "topicName": {
+        "en": "Preamble, Rights, Duties & DPSP",
+        "mr": "सरनामा, हक्क, कर्तव्ये व मार्गदर्शक तत्त्वे"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which Article in the Directive Principles directs the State to organise village panchayats?",
+        "mr": "मार्गदर्शक तत्त्वांमधील कोणता अनुच्छेद राज्याला ग्रामपंचायती संघटित करण्याचे निर्देश देतो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Article 39",
+          "Article 40",
+          "Article 44",
+          "Article 48"
+        ],
+        "mr": [
+          "अनुच्छेद ३९",
+          "अनुच्छेद ४०",
+          "अनुच्छेद ४४",
+          "अनुच्छेद ४८"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Article 40 asks the State to organise village panchayats as units of self-government. Article 44 is about a Uniform Civil Code, and Article 48 is about organising agriculture and animal husbandry.",
+        "mr": "अनुच्छेद ४० नुसार राज्याने ग्रामपंचायतींना स्वशासनाचे घटक म्हणून संघटित करावे. अनुच्छेद ४४ समान नागरी कायद्याविषयी, तर अनुच्छेद ४८ शेती व पशुपालनाविषयी आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q041",
+      "section": "polity",
+      "topic": "legislature",
+      "topicName": {
+        "en": "Parliament & State Legislature",
+        "mr": "संसद व राज्य विधिमंडळ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Who presides over a joint sitting of the two Houses of Parliament?",
+        "mr": "संसदेच्या दोन्ही सभागृहांच्या संयुक्त बैठकीचे अध्यक्षस्थान कोण भूषवतात?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Vice-President of India",
+          "Speaker of the Lok Sabha",
+          "President of India",
+          "Prime Minister"
+        ],
+        "mr": [
+          "भारताचे उपराष्ट्रपती",
+          "लोकसभेचे अध्यक्ष (सभापती)",
+          "भारताचे राष्ट्रपती",
+          "पंतप्रधान"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Under Article 108 the President summons a joint sitting, but it is presided over by the Speaker of the Lok Sabha (or, in their absence, the Deputy Speaker). The Vice-President chairs only the Rajya Sabha.",
+        "mr": "अनुच्छेद १०८ नुसार राष्ट्रपती संयुक्त बैठक बोलावतात, पण तिचे अध्यक्षस्थान लोकसभा अध्यक्ष (अनुपस्थितीत उपाध्यक्ष) भूषवतात. उपराष्ट्रपती फक्त राज्यसभेचे सभापती असतात."
+      }
+    },
+    {
+      "id": "mpsc-c1-q042",
+      "section": "polity",
+      "topic": "legislature",
+      "topicName": {
+        "en": "Parliament & State Legislature",
+        "mr": "संसद व राज्य विधिमंडळ"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which Article of the Constitution defines a “Money Bill”?",
+        "mr": "राज्यघटनेतील कोणता अनुच्छेद ‘धन विधेयक’ याची व्याख्या करतो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Article 110",
+          "Article 112",
+          "Article 117",
+          "Article 123"
+        ],
+        "mr": [
+          "अनुच्छेद ११०",
+          "अनुच्छेद ११२",
+          "अनुच्छेद ११७",
+          "अनुच्छेद १२३"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Article 110 defines a Money Bill, and the Lok Sabha Speaker’s decision on whether a bill is a Money Bill is final. Article 112 is the Annual Financial Statement (Budget) and Article 123 is the President’s ordinance power.",
+        "mr": "अनुच्छेद ११० धन विधेयकाची व्याख्या करतो आणि एखादे विधेयक धन विधेयक आहे की नाही याबाबत लोकसभा अध्यक्षांचा निर्णय अंतिम असतो. अनुच्छेद ११२ वार्षिक वित्तीय विवरण (अर्थसंकल्प), तर अनुच्छेद १२३ राष्ट्रपतींच्या अध्यादेश अधिकाराशी संबंधित आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q043",
+      "section": "polity",
+      "topic": "legislature",
+      "topicName": {
+        "en": "Parliament & State Legislature",
+        "mr": "संसद व राज्य विधिमंडळ"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "What is the minimum age to become a member of a State Legislative Assembly?",
+        "mr": "राज्य विधानसभेचा सदस्य होण्यासाठी किमान वय किती असावे लागते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "21 years",
+          "25 years",
+          "30 years",
+          "35 years"
+        ],
+        "mr": [
+          "२१ वर्षे",
+          "२५ वर्षे",
+          "३० वर्षे",
+          "३५ वर्षे"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Article 173 sets the minimum age at 25 years for the Legislative Assembly and 30 years for the Legislative Council. The same 25 and 30 limits apply to the Lok Sabha and Rajya Sabha respectively.",
+        "mr": "अनुच्छेद १७३ नुसार विधानसभेसाठी किमान वय २५ वर्षे व विधान परिषदेसाठी ३० वर्षे आहे. लोकसभा व राज्यसभेसाठीही अनुक्रमे हीच २५ व ३० वर्षांची मर्यादा आहे."
+      }
+    },
+    {
+      "id": "mpsc-c1-q044",
+      "section": "polity",
+      "topic": "local-government",
+      "topicName": {
+        "en": "Panchayati Raj & Local Bodies",
+        "mr": "पंचायत राज व स्थानिक स्वराज्य संस्था"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Elections to Panchayats and Municipalities are conducted by the State Election Commission under which Articles?",
+        "mr": "पंचायती व नगरपालिकांच्या निवडणुका राज्य निवडणूक आयोग कोणत्या अनुच्छेदांनुसार घेतो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Articles 324 and 325",
+          "Articles 243B and 243C",
+          "Articles 243K and 243ZA",
+          "Articles 280 and 281"
+        ],
+        "mr": [
+          "अनुच्छेद ३२४ व ३२५",
+          "अनुच्छेद २४३B व २४३C",
+          "अनुच्छेद २४३K व २४३ZA",
+          "अनुच्छेद २८० व २८१"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Article 243K (Panchayats) and Article 243ZA (Municipalities) give the State Election Commission power over local body elections. Article 324 is about the Election Commission of India, which conducts Parliament and Assembly elections.",
+        "mr": "अनुच्छेद २४३K (पंचायती) व अनुच्छेद २४३ZA (नगरपालिका) राज्य निवडणूक आयोगाला स्थानिक स्वराज्य संस्थांच्या निवडणुकांचे अधिकार देतात. अनुच्छेद ३२४ भारतीय निवडणूक आयोगाविषयी आहे, जो संसद व विधानसभांच्या निवडणुका घेतो."
+      }
+    },
+    {
+      "id": "mpsc-c1-q045",
+      "section": "polity",
+      "topic": "executive-emergency",
+      "topicName": {
+        "en": "Executive, Emergency & Lokayukta",
+        "mr": "कार्यकारी मंडळ, आणीबाणी व लोकायुक्त"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which was the first State in India to set up the institution of Lokayukta (1971)?",
+        "mr": "लोकायुक्त संस्था स्थापन करणारे भारतातील पहिले राज्य (१९७१) कोणते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Odisha",
+          "Karnataka",
+          "Maharashtra",
+          "Rajasthan"
+        ],
+        "mr": [
+          "ओडिशा",
+          "कर्नाटक",
+          "महाराष्ट्र",
+          "राजस्थान"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Maharashtra set up the Lokayukta under the Maharashtra Lokayukta and Upa-Lokayuktas Act, 1971, the first State to do so. Odisha had passed a law in 1970 but it took effect later. The central Lokpal came only with the Lokpal and Lokayuktas Act, 2013.",
+        "mr": "महाराष्ट्र लोकायुक्त व उप-लोकायुक्त अधिनियम, १९७१ अन्वये लोकायुक्त संस्था स्थापन करणारे महाराष्ट्र हे पहिले राज्य ठरले. ओडिशाने १९७० मध्ये कायदा केला होता, पण तो नंतर अंमलात आला. केंद्रीय लोकपाल लोकपाल व लोकायुक्त अधिनियम, २०१३ नंतर आला."
+      }
+    }
+  ]
+}

@@ -1,0 +1,414 @@
+{
+  "id": "upsc-nda-cds-gk-mock-1",
+  "slug": "gat-gs-mock-test-1",
+  "exam": "upsc-nda-cds",
+  "examTitle": {
+    "en": "UPSC NDA I & CDS I 2027 (Defence GS / GAT)",
+    "hi": "यूपीएससी एनडीए-I एवं सीडीएस-I 2027 (रक्षा सामान्य ज्ञान)"
+  },
+  "title": {
+    "en": "UPSC NDA & CDS I 2027 General Knowledge & Science Mock Test",
+    "hi": "यूपीएससी NDA एवं CDS I 2027 सामान्य ज्ञान एवं विज्ञान मॉक टेस्ट"
+  },
+  "subtitle": {
+    "en": "20 Exam-Pattern Questions, 25 Minutes, -1/3 Negative Marking (EN & HI)",
+    "hi": "20 परीक्षा-स्तरीय प्रश्न, 25 मिनट, -1/3 नकारात्मक अंकन (अंग्रेजी एवं हिंदी)"
+  },
+  "type": "full",
+  "interfaceStyle": "neutral",
+  "brandShort": "UPSC DEF",
+  "languages": ["en", "hi"],
+  "durationMin": 25,
+  "marksPerCorrect": 1,
+  "negativeMark": 0.3333333333333333,
+  "categories": [
+    { "id": "TARGET", "label": { "en": "Competitive Target (60%)", "hi": "प्रतिस्पर्धी लक्ष्य (60%)" }, "cutoff": 12 }
+  ],
+  "sections": [
+    { "id": "science", "name": { "en": "General Science & Defence", "hi": "सामान्य विज्ञान एवं रक्षा" }, "questionCount": 8 },
+    { "id": "polity", "name": { "en": "Indian Polity & Constitution", "hi": "भारतीय राजव्यवस्था" }, "questionCount": 6 },
+    { "id": "geography", "name": { "en": "Geography & History", "hi": "भूगोल एवं इतिहास" }, "questionCount": 6 }
+  ],
+  "questions": [
+    {
+      "id": "def-sci-1",
+      "section": "science",
+      "topic": "physics",
+      "topicName": { "en": "Physics & Mechanics", "hi": "भौतिकी एवं यांत्रिकी" },
+      "text": {
+        "en": "Escape velocity from the Earth's surface is approximately:",
+        "hi": "पृथ्वी की सतह से पलायन वेग (Escape Velocity) लगभग कितना होता है?"
+      },
+      "options": {
+        "en": ["7.9 km/s", "9.8 km/s", "11.2 km/s", "15.0 km/s"],
+        "hi": ["7.9 किमी/सेकंड", "9.8 किमी/सेकंड", "11.2 किमी/सेकंड", "15.0 किमी/सेकंड"]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Escape velocity v_e = sqrt(2gR) ≈ 11.2 km/s from Earth's surface (independent of the projectile mass).",
+        "hi": "पृथ्वी की सतह से पलायन वेग v_e = sqrt(2gR) ≈ 11.2 किमी/सेकंड होता है।"
+      }
+    },
+    {
+      "id": "def-sci-2",
+      "section": "science",
+      "topic": "optics",
+      "topicName": { "en": "Optics", "hi": "प्रकाशिकी" },
+      "text": {
+        "en": "Which phenomenon explains why optical fibres transmit light signals over long distances with minimal loss?",
+        "hi": "किस प्रकाशीय घटना के कारण ऑप्टिकल फाइबर बिना अधिक हानि के लंबी दूरी तक सिग्नल भेजते हैं?"
+      },
+      "options": {
+        "en": ["Total Internal Reflection (TIR)", "Diffraction", "Polarization", "Dispersion"],
+        "hi": ["पूर्ण आंतरिक परावर्तन (TIR)", "विवर्तन", "ध्रुवण", "वर्ण विक्षेपण"]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Optical fibres rely on Total Internal Reflection inside a higher-refractive-index core surrounded by lower-index cladding.",
+        "hi": "ऑप्टिकल फाइबर पूर्ण आंतरिक परावर्तन (Total Internal Reflection) के सिद्धांत पर कार्य करते हैं।"
+      }
+    },
+    {
+      "id": "def-sci-3",
+      "section": "science",
+      "topic": "chemistry",
+      "topicName": { "en": "Chemistry", "hi": "रसायन विज्ञान" },
+      "text": {
+        "en": "Aqua regia, used to dissolve noble metals like gold and platinum, is a freshly prepared mixture of:",
+        "hi": "सोना और प्लैटिनम जैसी उत्कृष्ट धातुओं को घोलने वाला 'एक्वा रेजिया' (अम्लराज) किसका मिश्रण है?"
+      },
+      "options": {
+        "en": ["Concentrated H2SO4 and HNO3 (3:1)", "Concentrated HCl and HNO3 in 3:1 ratio", "Concentrated HCl and H2SO4 (1:3)", "Dilute CH3COOH and HNO3 (3:1)"],
+        "hi": ["सांद्र H2SO4 और HNO3 (3:1)", "सांद्र HCl और HNO3 का 3:1 अनुपात", "सांद्र HCl और H2SO4 (1:3)", "तनु CH3COOH और HNO3"]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Aqua regia consists of 3 parts concentrated Hydrochloric acid (HCl) to 1 part concentrated Nitric acid (HNO3).",
+        "hi": "एक्वा रेजिया 3 भाग सांद्र HCl और 1 भाग सांद्र HNO3 का मिश्रण होता है।"
+      }
+    },
+    {
+      "id": "def-sci-4",
+      "section": "science",
+      "topic": "biology",
+      "topicName": { "en": "Human Biology", "hi": "मानव जीवविज्ञान" },
+      "text": {
+        "en": "Which cell organelle is known as the 'powerhouse of the cell' for generating ATP?",
+        "hi": "ATP उत्पन्न करने के कारण किस कोशिकांग को 'कोशिका का पावरहाउस' कहा जाता है?"
+      },
+      "options": {
+        "en": ["Ribosome", "Lysosome", "Golgi apparatus", "Mitochondria"],
+        "hi": ["राइबोसोम", "लाइसोसोम", "गॉल्जीकाय", "माइटोकॉन्ड्रिया"]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Mitochondria produce cellular energy in the form of ATP via aerobic respiration.",
+        "hi": "माइटोकॉन्ड्रिया ऑक्सी श्वसन द्वारा ATP के रूप में ऊर्जा उत्पन्न करते हैं।"
+      }
+    },
+    {
+      "id": "def-sci-5",
+      "section": "science",
+      "topic": "defence-tech",
+      "topicName": { "en": "Indian Defence", "hi": "भारतीय रक्षा" },
+      "text": {
+        "en": "Where is the National Defence Academy (NDA) located?",
+        "hi": "राष्ट्रीय रक्षा अकादमी (NDA) कहाँ स्थित है?"
+      },
+      "options": {
+        "en": ["Khadakwasla (Pune)", "Dehradun", "Dundigal (Hyderabad)", "Ezhimala (Kerala)"],
+        "hi": ["खड़कवासला (पुणे)", "देहरादून", "डुंडीगल (हैदराबाद)", "एझिमाला (केरल)"]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "NDA is at Khadakwasla (Pune); IMA is at Dehradun; AFA is at Dundigal; INA is at Ezhimala.",
+        "hi": "NDA खड़कवासला (पुणे) में है, IMA देहरादून में, AFA डुंडीगल में और INA एझिमाला में स्थित है।"
+      }
+    },
+    {
+      "id": "def-sci-6",
+      "section": "science",
+      "topic": "physics",
+      "topicName": { "en": "Electricity & Units", "hi": "विद्युत एवं मात्रक" },
+      "text": {
+        "en": "SI unit of electrical resistance is:",
+        "hi": "विद्युत प्रतिरोध का SI मात्रक क्या है?"
+      },
+      "options": {
+        "en": ["Volt", "Ohm", "Ampere", "Watt"],
+        "hi": ["वोल्ट", "ओम (Ohm)", "एम्पीयर", "वाट"]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Resistance R = V/I is measured in Ohms (Ω).",
+        "hi": "विद्युत प्रतिरोध का SI मात्रक ओम (Ω) होता है।"
+      }
+    },
+    {
+      "id": "def-sci-7",
+      "section": "science",
+      "topic": "chemistry",
+      "topicName": { "en": "Acids & Bases", "hi": "अम्ल एवं क्षार" },
+      "text": {
+        "en": "Baking soda used in fire extinguishers and cooking has the chemical formula:",
+        "hi": "अग्निशामक और रसोई में प्रयुक्त बेकिंग सोडा का रासायनिक सूत्र क्या है?"
+      },
+      "options": {
+        "en": ["Na2CO3", "CaOCl2", "NaHCO3", "CaSO4·2H2O"],
+        "hi": ["Na2CO3", "CaOCl2", "NaHCO3", "CaSO4·2H2O"]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Baking soda is Sodium Hydrogen Carbonate (NaHCO3).",
+        "hi": "बेकिंग सोडा सोडियम बाइकार्बोनेट (NaHCO3) होता है।"
+      }
+    },
+    {
+      "id": "def-sci-8",
+      "section": "science",
+      "topic": "physics",
+      "topicName": { "en": "Waves & Sound", "hi": "तरंग एवं ध्वनि" },
+      "text": {
+        "en": "SONAR used by naval submarines primarily employs which type of waves?",
+        "hi": "नौसेना की पनडुब्बियों द्वारा उपयोग किए जाने वाले SONAR में मुख्यतः किस प्रकार की तरंगें उपयोग होती हैं?"
+      },
+      "options": {
+        "en": ["Infrasonic waves", "Radio microwaves", "X-rays", "Ultrasonic waves"],
+        "hi": ["अवश्रव्य तरंगें", "रेडियो माइक्रोवेव", "एक्स-रे", "पराश्रव्य (Ultrasonic) तरंगें"]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "SONAR uses high-frequency ultrasonic sound waves (>20 kHz) to detect underwater objects.",
+        "hi": "SONAR जल के भीतर वस्तुओं का पता लगाने के लिए पराश्रव्य तरंगों (>20 kHz) का उपयोग करता है।"
+      }
+    },
+    {
+      "id": "def-pol-1",
+      "section": "polity",
+      "topic": "constitution",
+      "topicName": { "en": "Parliament & Constitution", "hi": "संसद एवं संविधान" },
+      "text": {
+        "en": "Under Article 108 of the Constitution, who summons a Joint Sitting of both Houses of Parliament?",
+        "hi": "संविधान के अनुच्छेद 108 के तहत संसद के दोनों सदनों की संयुक्त बैठक कौन बुलाता है?"
+      },
+      "options": {
+        "en": ["The President of India", "The Speaker of Lok Sabha", "The Prime Minister", "The Vice-President"],
+        "hi": ["भारत के राष्ट्रपति", "लोकसभा अध्यक्ष", "प्रधानमंत्री", "उपराष्ट्रपति"]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The President summons the Joint Sitting (Art. 108), while the Lok Sabha Speaker presides over it (Art. 118).",
+        "hi": "राष्ट्रपति संयुक्त बैठक आहूत करते हैं (अनु. 108), जबकि लोकसभा अध्यक्ष इसकी अध्यक्षता करते हैं।"
+      }
+    },
+    {
+      "id": "def-pol-2",
+      "section": "polity",
+      "topic": "fundamental-rights",
+      "topicName": { "en": "Writs & Judiciary", "hi": "रिट एवं न्यायपालिका" },
+      "text": {
+        "en": "Which writ literally means 'We Command' and is issued to a public official to perform an official duty?",
+        "hi": "किस रिट का शाब्दिक अर्थ 'हम आदेश देते हैं' होता है और यह किसी लोक सेवक को कर्तव्य पालन हेतु जारी की जाती है?"
+      },
+      "options": {
+        "en": ["Habeas Corpus", "Mandamus", "Certiorari", "Quo Warranto"],
+        "hi": ["बंदी प्रत्यक्षीकरण", "परमादेश (Mandamus)", "उत्प्रेषण", "अधिकार पृच्छा"]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Mandamus means 'We Command' and directs a public authority to perform its legal duty.",
+        "hi": "परमादेश (Mandamus) का अर्थ 'हम आदेश देते हैं' होता है।"
+      }
+    },
+    {
+      "id": "def-pol-3",
+      "section": "polity",
+      "topic": "emergency",
+      "topicName": { "en": "Emergency Provisions", "hi": "आपातकालीन उपबंध" },
+      "text": {
+        "en": "Which two Fundamental Rights cannot be suspended even during a National Emergency under Article 352?",
+        "hi": "अनुच्छेद 352 के अंतर्गत राष्ट्रीय आपातकाल के दौरान भी कौन-से दो मौलिक अधिकार निलंबित नहीं किए जा सकते?"
+      },
+      "options": {
+        "en": ["Articles 14 and 15", "Articles 19 and 22", "Articles 20 and 21", "Articles 25 and 29"],
+        "hi": ["अनुच्छेद 14 और 15", "अनुच्छेद 19 और 22", "अनुच्छेद 20 और 21", "अनुच्छेद 25 और 29"]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Per the 44th Constitutional Amendment (Article 359), Articles 20 and 21 cannot be suspended even during Emergency.",
+        "hi": "44वें संशोधन के अनुसार अनुच्छेद 20 और 21 आपातकाल में भी निलंबित नहीं होते।"
+      }
+    },
+    {
+      "id": "def-pol-4",
+      "section": "polity",
+      "topic": "schedules",
+      "topicName": { "en": "Constitutional Schedules", "hi": "संविधान की अनुसूचियाँ" },
+      "text": {
+        "en": "Anti-Defection Law (disqualification on grounds of defection) is contained in which Schedule?",
+        "hi": "दल-बदल विरोधी कानून (Anti-Defection Law) संविधान की किस अनुसूची में निहित है?"
+      },
+      "options": {
+        "en": ["Seventh Schedule", "Eighth Schedule", "Ninth Schedule", "Tenth Schedule"],
+        "hi": ["सातवीं अनुसूची", "आठवीं अनुसूची", "नौवीं अनुसूची", "दसवीं अनुसूची"]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The 52nd Amendment Act (1985) added the Tenth Schedule containing Anti-Defection provisions.",
+        "hi": "52वें संविधान संशोधन (1985) द्वारा दसवीं अनुसूची में दल-बदल विरोधी कानून जोड़ा गया।"
+      }
+    },
+    {
+      "id": "def-pol-5",
+      "section": "polity",
+      "topic": "executive",
+      "topicName": { "en": "Union Executive", "hi": "संघीय कार्यपालिका" },
+      "text": {
+        "en": "Who is the ex-officio Supreme Commander of the Indian Armed Forces?",
+        "hi": "भारतीय सशस्त्र बलों के पदेन सर्वोच्च कमांडर कौन होते हैं?"
+      },
+      "options": {
+        "en": ["President of India", "Prime Minister of India", "Chief of Defence Staff", "Defence Minister"],
+        "hi": ["भारत के राष्ट्रपति", "प्रधानमंत्री", "चीफ ऑफ डिफेंस स्टाफ", "रक्षा मंत्री"]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Article 53(2) vests supreme command of the Defence Forces of the Union in the President.",
+        "hi": "अनुच्छेद 53(2) के अनुसार सशस्त्र बलों की सर्वोच्च कमान भारत के राष्ट्रपति में निहित है।"
+      }
+    },
+    {
+      "id": "def-pol-6",
+      "section": "polity",
+      "topic": "dpsp",
+      "topicName": { "en": "DPSP", "hi": "नीति निदेशक तत्व" },
+      "text": {
+        "en": "Uniform Civil Code (UCC) is mentioned under which Article of the Indian Constitution?",
+        "hi": "समान नागरिक संहिता (UCC) का उल्लेख संविधान के किस अनुच्छेद में है?"
+      },
+      "options": {
+        "en": ["Article 40", "Article 44", "Article 48", "Article 50"],
+        "hi": ["अनुच्छेद 40", "अनुच्छेद 44", "अनुच्छेद 48", "अनुच्छेद 50"]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Article 44 (Part IV DPSP) directs the State to endeavour to secure a Uniform Civil Code throughout India.",
+        "hi": "अनुच्छेद 44 में समान नागरिक संहिता (Uniform Civil Code) का प्रावधान है।"
+      }
+    },
+    {
+      "id": "def-geo-1",
+      "section": "geography",
+      "topic": "indian-geography",
+      "topicName": { "en": "Indian Geography", "hi": "भारतीय भूगोल" },
+      "text": {
+        "en": "The 10 Degree Channel separates which two island groups of India?",
+        "hi": "10 डिग्री चैनल भारत के किन दो द्वीप समूहों को अलग करता है?"
+      },
+      "options": {
+        "en": ["Lakshadweep and Minicoy", "Minicoy and Maldives", "Andaman Islands and Nicobar Islands", "Pamban and Sri Lanka"],
+        "hi": ["लक्षद्वीप और मिनीकॉय", "मिनीकॉय और मालदीव", "अंडमान द्वीप समूह और निकोबार द्वीप समूह", "पंबन और श्रीलंका"]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The 10° N latitude line separates Little Andaman from Car Nicobar.",
+        "hi": "10 डिग्री चैनल अंडमान (लिटिल अंडमान) को निकोबार (कार निकोबार) से अलग करता है।"
+      }
+    },
+    {
+      "id": "def-geo-2",
+      "section": "geography",
+      "topic": "rivers",
+      "topicName": { "en": "Indian Rivers", "hi": "भारत की नदियाँ" },
+      "text": {
+        "en": "Which west-flowing Indian river flows through a rift valley between the Vindhya and Satpura ranges?",
+        "hi": "विंध्य और सतपुड़ा श्रेणियों के बीच भ्रंश घाटी से होकर पश्चिम की ओर बहने वाली नदी कौन-सी है?"
+      },
+      "options": {
+        "en": ["Godavari", "Kaveri", "Mahanadi", "Narmada"],
+        "hi": ["गोदावरी", "कावेरी", "महानदी", "नर्मदा"]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The Narmada flows westward through a structural rift valley between the Vindhya and Satpura ranges into the Arabian Sea.",
+        "hi": "नर्मदा नदी विंध्य और सतपुड़ा के बीच भ्रंश घाटी में पश्चिम की ओर बहती है।"
+      }
+    },
+    {
+      "id": "def-geo-3",
+      "section": "geography",
+      "topic": "modern-history",
+      "topicName": { "en": "Modern Indian History", "hi": "आधुनिक भारतीय इतिहास" },
+      "text": {
+        "en": "The 'Quit India' resolution was passed by the AICC in August 1942 at:",
+        "hi": "अगस्त 1942 में अखिल भारतीय कांग्रेस समिति द्वारा 'भारत छोड़ो' प्रस्ताव कहाँ पारित किया गया था?"
+      },
+      "options": {
+        "en": ["Gowalia Tank Maidan, Bombay", "Sabarmati Ashram, Ahmedabad", "Lahore Session Ground", "Tripuri"],
+        "hi": ["ग्वालिया टैंक मैदान, बंबई", "साबरमती आश्रम", "लाहौर", "त्रिपुरी"]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "On 8 August 1942, Mahatma Gandhi gave the 'Do or Die' call at Gowalia Tank Maidan (August Kranti Maidan) in Bombay.",
+        "hi": "8 अगस्त 1942 को बंबई के ग्वालिया टैंक मैदान में गांधीजी ने 'करो या मरो' का नारा दिया।"
+      }
+    },
+    {
+      "id": "def-geo-4",
+      "section": "geography",
+      "topic": "ancient-history",
+      "topicName": { "en": "Ancient History", "hi": "प्राचीन इतिहास" },
+      "text": {
+        "en": "Which Harappan site is famous for having a well-preserved brick tidal dockyard?",
+        "hi": "कौन-सा हड़प्पा स्थल पक्की ईंटों से निर्मित गोदीवाड़ा (Dockyard) के लिए प्रसिद्ध है?"
+      },
+      "options": {
+        "en": ["Kalibangan", "Lothal", "Banawali", "Rakhigarhi"],
+        "hi": ["कालीबंगा", "लोथल", "बनावली", "राखीगढ़ी"]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Lothal in Gujarat features the world's earliest known tidal brick dockyard connected to the Bhogava river.",
+        "hi": "गुजरात स्थित लोथल अपने पक्की ईंटों के गोदीवाड़ा (बंदरगाह) के लिए प्रसिद्ध है।"
+      }
+    },
+    {
+      "id": "def-geo-5",
+      "section": "geography",
+      "topic": "climatology",
+      "topicName": { "en": "World Geography", "hi": "विश्व भूगोल" },
+      "text": {
+        "en": "Which strait connects the Red Sea to the Gulf of Aden (Arabian Sea)?",
+        "hi": "कौन-सी जलसंधि लाल सागर को अदन की खाड़ी (अरब सागर) से जोड़ती है?"
+      },
+      "options": {
+        "en": ["Strait of Hormuz", "Strait of Malacca", "Bab-el-Mandeb Strait", "Bosphorus Strait"],
+        "hi": ["होर्मुज जलसंधि", "मलक्का जलसंधि", "बाब-अल-मंडेब जलसंधि", "बॉस्पोरस जलसंधि"]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Bab-el-Mandeb links the Red Sea and Gulf of Aden; Strait of Hormuz links the Persian Gulf and Gulf of Oman.",
+        "hi": "बाब-अल-मंडेब जलसंधि लाल सागर और अदन की खाड़ी को जोड़ती है।"
+      }
+    },
+    {
+      "id": "def-geo-6",
+      "section": "geography",
+      "topic": "modern-history",
+      "topicName": { "en": "Modern History", "hi": "आधुनिक इतिहास" },
+      "text": {
+        "en": "Who founded the Forward Bloc in 1939 after resigning from the Congress Presidentship?",
+        "hi": "कांग्रेस अध्यक्ष पद से इस्तीफा देने के बाद 1939 में फॉरवर्ड ब्लॉक की स्थापना किसने की?"
+      },
+      "options": {
+        "en": ["Jawaharlal Nehru", "Bhagat Singh", "C. R. Das", "Subhas Chandra Bose"],
+        "hi": ["जवाहरलाल नेहरू", "भगत सिंह", "सी. आर. दास", "सुभाष चंद्र बोस"]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Netaji Subhas Chandra Bose formed the All India Forward Bloc in May 1939 after Tripuri.",
+        "hi": "नेताजी सुभाष चंद्र बोस ने मई 1939 में ऑल इंडिया फॉरवर्ड ब्लॉक की स्थापना की।"
+      }
+    }
+  ]
+}

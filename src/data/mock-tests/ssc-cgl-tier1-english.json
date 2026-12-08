@@ -1,0 +1,935 @@
+{
+  "id": "ssc-cgl-tier1-english-sectional",
+  "slug": "tier-1-english-sectional-test",
+  "exam": "ssc-cgl",
+  "examTitle": {
+    "en": "SSC Combined Graduate Level (CGL Tier-1)",
+    "hi": "एसएससी संयुक्त स्नातक स्तरीय परीक्षा (CGL टियर-1)"
+  },
+  "title": {
+    "en": "SSC CGL Tier-1 English Comprehension Sectional Test",
+    "hi": "एसएससी सीजीएल टियर-1 अंग्रेजी (English) अनुभागीय टेस्ट"
+  },
+  "subtitle": {
+    "en": "25 Questions, 12 Minutes, Real TCS iON CBT Interface",
+    "hi": "25 प्रश्न, 12 मिनट, वास्तविक परीक्षा इंटरफेस"
+  },
+  "type": "sectional",
+  "durationMin": 12,
+  "marksPerCorrect": 2,
+  "negativeMark": 0.5,
+  "sections": [
+    {
+      "id": "english",
+      "name": {
+        "en": "English Comprehension",
+        "hi": "अंग्रेजी समझ"
+      },
+      "questionCount": 25
+    }
+  ],
+  "categoryCutoffs": {
+    "UR": 37.5,
+    "OBC": 36.25,
+    "EWS": 35,
+    "SC": 31.5,
+    "ST": 29.5
+  },
+  "syllabusTopics": [
+    {
+      "en": "Analogy, Series, Coding-Decoding, Syllogisms, Blood Relations, Venn Diagrams, Non-verbal",
+      "hi": "सादृश्यता, श्रृंखला, कोडिंग-डिकोडिंग, न्याय निगमन, रक्त संबंध, वेन आरेख"
+    },
+    {
+      "en": "Indian History, Polity & Constitution, Geography, Economy, General Science, Current Affairs",
+      "hi": "भारतीय इतिहास, राजव्यवस्था एवं संविधान, भूगोल, अर्थव्यवस्था, सामान्य विज्ञान, समसामयिकी"
+    },
+    {
+      "en": "Number System, Percentage, Profit & Loss, Ratio, Time & Work, Algebra, Geometry, Trigonometry",
+      "hi": "संख्या पद्धति, प्रतिशत, लाभ और हानि, अनुपात, समय और कार्य, बीजगणित, ज्यामिति, त्रिकोणमिति"
+    },
+    {
+      "en": "Error Spotting, Synonyms & Antonyms, Idioms, One Word Substitution, Cloze Test",
+      "hi": "त्रुटि पहचान, पर्यायवाची एवं विलोम, मुहावरे, अनेक शब्दों के लिए एक शब्द, क्लोज टेस्ट"
+    }
+  ],
+  "sampleQuestionsPreview": [
+    {
+      "q": {
+        "en": "Which Article of the Indian Constitution provides for the 'Abolition of Untouchability'?",
+        "hi": "भारतीय संविधान का कौन-सा अनुच्छेद 'अस्पृश्यता के उन्मूलन' का प्रावधान करता है?"
+      },
+      "a": {
+        "en": "Article 17",
+        "hi": "अनुच्छेद 17"
+      }
+    },
+    {
+      "q": {
+        "en": "If x + 1/x = 4, find the value of x^2 + 1/x^2.",
+        "hi": "यदि x + 1/x = 4 है, तो x^2 + 1/x^2 का मान ज्ञात कीजिए।"
+      },
+      "a": {
+        "en": "14 ((x+1/x)^2 - 2 = 16 - 2 = 14)",
+        "hi": "14 (16 - 2 = 14)"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "cgl-e01",
+      "section": "english",
+      "topic": "spot-error",
+      "topicName": {
+        "en": "Spotting Errors",
+        "hi": "त्रुटि पहचान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Identify the part of the sentence containing a grammatical error: \n'Neither the manager (A) / nor his assistants (B) / was present at the conference (C) / No error (D)'",
+        "hi": "वाक्य में व्याकरणिक त्रुटि वाला भाग पहचानिए: \n'Neither the manager (A) / nor his assistants (B) / was present at the conference (C) / No error (D)'"
+      },
+      "options": {
+        "en": [
+          "(C) was present at the conference",
+          "(A) Neither the manager",
+          "(B) nor his assistants",
+          "(D) No error"
+        ],
+        "hi": [
+          "(C) was present at the conference",
+          "(A) Neither the manager",
+          "(B) nor his assistants",
+          "(D) No error"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "In 'neither...nor', the verb agrees with the closer subject. 'His assistants' is plural, so it must be 'were present', not 'was present'.",
+        "hi": "'Neither...nor' में क्रिया समीपवर्ती कर्ता के अनुसार होती है। 'His assistants' बहुवचन है, अतः 'were' का प्रयोग होगा।"
+      }
+    },
+    {
+      "id": "cgl-e02",
+      "section": "english",
+      "topic": "synonyms",
+      "topicName": {
+        "en": "Synonyms",
+        "hi": "समानार्थी शब्द"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Select the most appropriate synonym of the given word: \nCANDID",
+        "hi": "दिए गए शब्द का सही समानार्थी शब्द चुनिए: \nCANDID"
+      },
+      "options": {
+        "en": [
+          "Deceptive",
+          "Shy",
+          "Arrogant",
+          "Frank"
+        ],
+        "hi": [
+          "Deceptive (धोखेबाज)",
+          "Shy (शर्मीला)",
+          "Arrogant (घमंडी)",
+          "Frank (स्पष्टवादी)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "'Candid' means truthful, outspoken, or straightforward. Its closest synonym is 'Frank'.",
+        "hi": "'Candid' का अर्थ स्पष्टवादी अथवा निष्कपट होता है, अतः 'Frank' सही उत्तर है।"
+      }
+    },
+    {
+      "id": "cgl-e03",
+      "section": "english",
+      "topic": "antonyms",
+      "topicName": {
+        "en": "Antonyms",
+        "hi": "विलोम शब्द"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Select the most appropriate antonym of the given word: \nOBSOLETE",
+        "hi": "दिए गए शब्द का सही विलोम शब्द चुनिए: \nOBSOLETE"
+      },
+      "options": {
+        "en": [
+          "Ancient",
+          "Contemporary",
+          "Outdated",
+          "Extinct"
+        ],
+        "hi": [
+          "Ancient (प्राचीन)",
+          "Contemporary (समकालीन/आधुनिक)",
+          "Outdated (पुराना)",
+          "Extinct (विलुप्त)"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "'Obsolete' means no longer produced or used (out of date). Its antonym is 'Contemporary' or 'Modern'.",
+        "hi": "'Obsolete' का अर्थ अप्रचलित या पुराना होता है। इसका विलोम 'Contemporary' (आधुनिक/समकालीन) है।"
+      }
+    },
+    {
+      "id": "cgl-e04",
+      "section": "english",
+      "topic": "idioms",
+      "topicName": {
+        "en": "Idioms & Phrases",
+        "hi": "मुहावरे"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Select the correct meaning of the idiom: \n'To burn the midnight oil'",
+        "hi": "मुहावरे का सही अर्थ चुनिए: \n'To burn the midnight oil'"
+      },
+      "options": {
+        "en": [
+          "To waste fuel unnecessarily",
+          "To work or study late into the night",
+          "To set something on fire intentionally",
+          "To sleep soundly throughout the night"
+        ],
+        "hi": [
+          "अनावश्यक तेल बर्बाद करना",
+          "देर रात तक कड़ी मेहनत या पढ़ाई करना",
+          "जानबूझकर आग लगाना",
+          "रात भर चैन से सोना"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "'To burn the midnight oil' means to work or read late into the night.",
+        "hi": "इस मुहावरे का अर्थ देर रात तक कठिन परिश्रम अथवा अध्ययन करना होता है।"
+      }
+    },
+    {
+      "id": "cgl-e05",
+      "section": "english",
+      "topic": "one-word",
+      "topicName": {
+        "en": "One Word Substitution",
+        "hi": "अनेक शब्दों के लिए एक शब्द"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Select the word which means: \n'A person who loves and collects books'",
+        "hi": "दिए गए वाक्यांश के लिए एक शब्द चुनिए: \n'A person who loves and collects books'"
+      },
+      "options": {
+        "en": [
+          "Bibliophile",
+          "Philatelist",
+          "Numismatist",
+          "Polyglot"
+        ],
+        "hi": [
+          "Bibliophile (पुस्तक प्रेमी)",
+          "Philatelist (डाक टिकट संग्रहकर्ता)",
+          "Numismatist (सिक्का संग्रहकर्ता)",
+          "Polyglot (बहुभाषाविद्)"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "A 'Bibliophile' is a lover and collector of books.",
+        "hi": "पुस्तकों से प्रेम करने वाले और उनका संग्रह करने वाले व्यक्ति को 'Bibliophile' कहते हैं।"
+      }
+    },
+    {
+      "id": "cgl-e06",
+      "section": "english",
+      "topic": "fill-blanks",
+      "topicName": {
+        "en": "Fill in the Blanks",
+        "hi": "रिक्त स्थान की पूर्ति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Select the most appropriate word to fill in the blank: \nThe committee reached a ______ decision after hours of deliberation.",
+        "hi": "रिक्त स्थान के लिए उपयुक्त शब्द चुनिए: \nThe committee reached a ______ decision after hours of deliberation."
+      },
+      "options": {
+        "en": [
+          "unanimous",
+          "discordant",
+          "hostile",
+          "reluctant"
+        ],
+        "hi": [
+          "unanimous (सर्वसम्मत)",
+          "discordant (असंगत)",
+          "hostile (शत्रुतापूर्ण)",
+          "reluctant (अनिच्छुक)"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "A decision reached collectively after long deliberation without dissent is 'unanimous'.",
+        "hi": "सर्वसम्मति से लिए गए निर्णय के लिए 'unanimous' शब्द उपयुक्त है।"
+      }
+    },
+    {
+      "id": "cgl-e07",
+      "section": "english",
+      "topic": "voice",
+      "topicName": {
+        "en": "Active and Passive Voice",
+        "hi": "वाच्य परिवर्तन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Convert into passive voice: \n'The chef prepared a delectable dessert.'",
+        "hi": "दिए गए वाक्य को कर्मवाच्य (Passive Voice) में बदलिए: \n'The chef prepared a delectable dessert.'"
+      },
+      "options": {
+        "en": [
+          "A delectable dessert was prepared by the chef.",
+          "A delectable dessert has been prepared by the chef.",
+          "A delectable dessert is prepared by the chef.",
+          "The chef was preparing a delectable dessert."
+        ],
+        "hi": [
+          "A delectable dessert was prepared by the chef.",
+          "A delectable dessert has been prepared by the chef.",
+          "A delectable dessert is prepared by the chef.",
+          "The chef was preparing a delectable dessert."
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Simple Past Active (Subject + V2 + Object) becomes Object + was/were + V3 + by + Subject.",
+        "hi": "सरल भूतकाल के Active Voice को Passive Voice में बदलते समय 'was + V3' का प्रयोग किया जाता है।"
+      }
+    },
+    {
+      "id": "cgl-e08",
+      "section": "english",
+      "topic": "narration",
+      "topicName": {
+        "en": "Direct and Indirect Speech",
+        "hi": "प्रत्यक्ष एवं अप्रत्यक्ष कथन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Convert into indirect speech: \nHe said to me, 'Where do you live?'",
+        "hi": "अप्रत्यक्ष कथन (Indirect Speech) में बदलिए: \nHe said to me, 'Where do you live?'"
+      },
+      "options": {
+        "en": [
+          "He asked me where did I live.",
+          "He asked me where I lived.",
+          "He told me where I live.",
+          "He asked me where I do live."
+        ],
+        "hi": [
+          "He asked me where did I live.",
+          "He asked me where I lived.",
+          "He told me where I live.",
+          "He asked me where I do live."
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Wh-interrogative changes into an assertive clause: 'said to' -> 'asked', question word retained without conjunction 'that', present simple -> past simple ('lived').",
+        "hi": "प्रश्नवाचक वाक्य को बदलते समय 'asked' का प्रयोग होता है और वर्तमान काल भूतकाल ('lived') में बदलता है।"
+      }
+    },
+    {
+      "id": "cgl-e09",
+      "section": "english",
+      "topic": "spelling",
+      "topicName": {
+        "en": "Spelling Correction",
+        "hi": "वर्तनी शुद्धि"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Choose the correctly spelt word:",
+        "hi": "सही वर्तनी वाले शब्द का चयन कीजिए:"
+      },
+      "options": {
+        "en": [
+          "Acommodate",
+          "Accomodate",
+          "Acomodate",
+          "Accommodate"
+        ],
+        "hi": [
+          "Acommodate",
+          "Accomodate",
+          "Acomodate",
+          "Accommodate"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The correct spelling has double 'c' and double 'm': A-C-C-O-M-M-O-D-A-T-E.",
+        "hi": "सही वर्तनी 'Accommodate' है (दो c और दो m)।"
+      }
+    },
+    {
+      "id": "cgl-e10",
+      "section": "english",
+      "topic": "improvement",
+      "topicName": {
+        "en": "Sentence Improvement",
+        "hi": "वाक्य सुधार"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Select the best alternative for the underlined part: \n'He is senior than me in service.'",
+        "hi": "रेखांकित भाग के स्थान पर सही विकल्प चुनिए: \n'He is senior than me in service.'"
+      },
+      "options": {
+        "en": [
+          "senior to me",
+          "senior more than me",
+          "more senior than me",
+          "No improvement"
+        ],
+        "hi": [
+          "senior to me",
+          "senior more than me",
+          "more senior than me",
+          "No improvement"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Latin adjectives ending in -ior (senior, junior, superior, inferior) are followed by the preposition 'to', not 'than'.",
+        "hi": "Senior, junior आदि तुलनात्मक शब्दों के बाद 'than' की जगह 'to' का प्रयोग किया जाता है।"
+      }
+    },
+    {
+      "id": "cgl-e11",
+      "section": "english",
+      "topic": "idioms",
+      "topicName": {
+        "en": "Idioms & Phrases",
+        "hi": "मुहावरे"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "What does the idiom 'A piece of cake' mean?",
+        "hi": "मुहावरे 'A piece of cake' का सही अर्थ क्या है?"
+      },
+      "options": {
+        "en": [
+          "Something very easy to do",
+          "A delicious dessert",
+          "A very difficult task",
+          "A celebration"
+        ],
+        "hi": [
+          "कोई बहुत ही आसान कार्य",
+          "एक स्वादिष्ट केक",
+          "एक कठिन कार्य",
+          "एक उत्सव"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "'A piece of cake' describes something that is very simple and effortless to accomplish.",
+        "hi": "इस मुहावरे का आशय किसी अत्यंत सरल कार्य से है।"
+      }
+    },
+    {
+      "id": "cgl-e12",
+      "section": "english",
+      "topic": "one-word",
+      "topicName": {
+        "en": "One Word Substitution",
+        "hi": "अनेक शब्दों के लिए एक शब्द"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "A person who does not believe in the existence of God is called an:",
+        "hi": "ईश्वर के अस्तित्व पर विश्वास न करने वाले व्यक्ति को क्या कहा जाता है?"
+      },
+      "options": {
+        "en": [
+          "Theist",
+          "Agnostic",
+          "Fanatic",
+          "Atheist"
+        ],
+        "hi": [
+          "Theist (आस्तिक)",
+          "Agnostic (अज्ञेयवादी)",
+          "Fanatic (कट्टर)",
+          "Atheist (नास्तिक)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "An 'Atheist' disbelieves or lacks belief in the existence of God.",
+        "hi": "ईश्वर के अस्तित्व को न मानने वाला व्यक्ति नास्तिक (Atheist) कहलाता है।"
+      }
+    },
+    {
+      "id": "cgl-e13",
+      "section": "english",
+      "topic": "synonyms",
+      "topicName": {
+        "en": "Synonyms",
+        "hi": "समानार्थी शब्द"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Select the synonym of: \nMETICULOUS",
+        "hi": "दिए गए शब्द का पर्यायवाची चुनिए: \nMETICULOUS"
+      },
+      "options": {
+        "en": [
+          "Careless",
+          "Careful",
+          "Hasty",
+          "Sloppy"
+        ],
+        "hi": [
+          "Careless (लापरवाह)",
+          "Careful (सटीक/सावधान)",
+          "Hasty (जल्दबाज)",
+          "Sloppy (अव्यवस्थित)"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "'Meticulous' means showing great attention to detail; very careful and precise.",
+        "hi": "'Meticulous' का अर्थ सूक्ष्म विवरणों पर ध्यान देने वाला या सतर्क होता है।"
+      }
+    },
+    {
+      "id": "cgl-e14",
+      "section": "english",
+      "topic": "antonyms",
+      "topicName": {
+        "en": "Antonyms",
+        "hi": "विलोम शब्द"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Select the antonym of: \nHUMBLE",
+        "hi": "दिए गए शब्द का विलोम चुनिए: \nHUMBLE"
+      },
+      "options": {
+        "en": [
+          "Proud",
+          "Modest",
+          "Meek",
+          "Polite"
+        ],
+        "hi": [
+          "Proud (अभिमानी)",
+          "Modest (विनम्र)",
+          "Meek (दब्बू)",
+          "Polite (सभ्य)"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "'Humble' means having or showing a modest or low estimate of one's importance. Antonym is 'Proud' or 'Arrogant'.",
+        "hi": "'Humble' का अर्थ विनम्र होता है। इसका विलोम 'Proud' (अभिमानी/घमंडी) है।"
+      }
+    },
+    {
+      "id": "cgl-e15",
+      "section": "english",
+      "topic": "spot-error",
+      "topicName": {
+        "en": "Spotting Errors",
+        "hi": "त्रुटि पहचान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Find the grammatical error: \n'Scarcely had he entered the room (A) / than the phone (B) / started ringing loudly (C) / No error (D)'",
+        "hi": "व्याकरणिक त्रुटि पहचानिए: \n'Scarcely had he entered the room (A) / than the phone (B) / started ringing loudly (C) / No error (D)'"
+      },
+      "options": {
+        "en": [
+          "(A) Scarcely had he entered",
+          "(C) started ringing loudly",
+          "(B) than the phone",
+          "(D) No error"
+        ],
+        "hi": [
+          "(A) Scarcely had he entered",
+          "(C) started ringing loudly",
+          "(B) than the phone",
+          "(D) No error"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "'Scarcely' and 'Hardly' are always followed by the conjunction 'when' or 'before', never 'than' ('No sooner' takes 'than'). Replace 'than' with 'when'.",
+        "hi": "'Scarcely' के बाद 'than' का नहीं बल्कि 'when' का प्रयोग किया जाता है।"
+      }
+    },
+    {
+      "id": "cgl-e16",
+      "section": "english",
+      "topic": "spelling",
+      "topicName": {
+        "en": "Spelling",
+        "hi": "वर्तनी"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Identify the correctly spelt word:",
+        "hi": "सही वर्तनी वाले शब्द को पहचानिए:"
+      },
+      "options": {
+        "en": [
+          "Priviledge",
+          "Privelige",
+          "Privilage",
+          "Privilege"
+        ],
+        "hi": [
+          "Priviledge",
+          "Privelige",
+          "Privilage",
+          "Privilege"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The correct spelling is P-R-I-V-I-L-E-G-E.",
+        "hi": "सही वर्तनी 'Privilege' (विशेषाधिकार) है।"
+      }
+    },
+    {
+      "id": "cgl-e17",
+      "section": "english",
+      "topic": "one-word",
+      "topicName": {
+        "en": "One Word Substitution",
+        "hi": "अनेक शब्दों के लिए एक शब्द"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "A remedy for all diseases is termed as:",
+        "hi": "सभी रोगों की अचूक दवा (रामबाण) को क्या कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Antibiotic",
+          "Analgesic",
+          "Narcotic",
+          "Panacea"
+        ],
+        "hi": [
+          "Antibiotic (एंटीबायोटिक)",
+          "Analgesic (दर्द निवारक)",
+          "Narcotic (मादक औषधि)",
+          "Panacea (रामबाण)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "A 'Panacea' is a solution or remedy for all difficulties or diseases.",
+        "hi": "सभी रोगों की रामबाण औषधि को 'Panacea' कहा जाता है।"
+      }
+    },
+    {
+      "id": "cgl-e18",
+      "section": "english",
+      "topic": "fill-blanks",
+      "topicName": {
+        "en": "Prepositions",
+        "hi": "कारक/पूर्वसर्ग"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "He has been suffering from fever ______ Monday last.",
+        "hi": "He has been suffering from fever ______ Monday last."
+      },
+      "options": {
+        "en": [
+          "for",
+          "since",
+          "from",
+          "by"
+        ],
+        "hi": [
+          "for",
+          "since",
+          "from",
+          "by"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "'Since' is used to denote a specific point of time in the past for Present Perfect Continuous tense.",
+        "hi": "निश्चित समय बिंदु (Point of time) के लिए 'since' का प्रयोग किया जाता है।"
+      }
+    },
+    {
+      "id": "cgl-e19",
+      "section": "english",
+      "topic": "idioms",
+      "topicName": {
+        "en": "Idioms",
+        "hi": "मुहावरे"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "What is the meaning of 'To cry over spilt milk'?",
+        "hi": "'To cry over spilt milk' का क्या अर्थ है?"
+      },
+      "options": {
+        "en": [
+          "To complain about a loss from the past that cannot be changed",
+          "To drop milk accidentally",
+          "To celebrate unexpectedly",
+          "To feel sorry for others"
+        ],
+        "hi": [
+          "बीती हुई बात पर व्यर्थ पछताना जिसे बदला नहीं जा सकता",
+          "दूध गिर जाने पर रोना",
+          "अचानक उत्सव मनाना",
+          "दूसरों पर दया करना"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "'To cry over spilt milk' means to regret or waste time grieving over past losses that cannot be undone.",
+        "hi": "अब पछताए होत क्या जब चिड़िया चुग गई खेत - बीती बातों पर व्यर्थ पछतावा करना।"
+      }
+    },
+    {
+      "id": "cgl-e20",
+      "section": "english",
+      "topic": "improvement",
+      "topicName": {
+        "en": "Sentence Improvement",
+        "hi": "वाक्य सुधार"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Replace the highlighted part: \n'One of my friends are going to Canada.'",
+        "hi": "वाक्य सुधार कीजिए: \n'One of my friends are going to Canada.'"
+      },
+      "options": {
+        "en": [
+          "were going",
+          "have gone",
+          "is going",
+          "No improvement"
+        ],
+        "hi": [
+          "were going",
+          "have gone",
+          "is going",
+          "No improvement"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The subject is 'One' (singular pronoun) followed by plural noun 'of my friends'. It takes a singular verb 'is going'.",
+        "hi": "'One of' के बाद संज्ञा बहुवचन होती है किन्तु क्रिया एकवचन ('is going') आती है।"
+      }
+    },
+    {
+      "id": "cgl-e21",
+      "section": "english",
+      "topic": "cloze-test",
+      "group": "cgl-cloze-1",
+      "topicName": {
+        "en": "Cloze Test",
+        "hi": "क्लोज टेस्ट"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Read the passage and select the best option for blank (1): \n'Education is not merely the acquisition of facts (1)______ the cultivation of critical thinking. A true education empowers individuals to question assumptions and contribute meaningfully (2)______ society. In the modern era, rapid technological advances (3)______ continuous learning essential. Without ethical grounding, however, mere intellectual knowledge can lead to disastrous (4)______. Therefore, moral values must be seamlessly (5)______ into the curriculum.' \n\nSelect the word for blank (1):",
+        "hi": "अनुच्छेद पढ़कर रिक्त स्थान (1) के लिए सबसे उपयुक्त शब्द चुनिए: \n'Education is not merely the acquisition of facts (1)______ the cultivation of critical thinking...'"
+      },
+      "options": {
+        "en": [
+          "and",
+          "but",
+          "or",
+          "though"
+        ],
+        "hi": [
+          "and",
+          "but",
+          "or",
+          "though"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Correlative conjunction pair is 'not merely ... but (also)'.",
+        "hi": "'Not merely' के साथ सहसंबंधी संयोजक 'but' का प्रयोग होता है।"
+      }
+    },
+    {
+      "id": "cgl-e22",
+      "section": "english",
+      "topic": "cloze-test",
+      "group": "cgl-cloze-1",
+      "topicName": {
+        "en": "Cloze Test",
+        "hi": "क्लोज टेस्ट"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Select the best option for blank (2): '...contribute meaningfully (2)______ society.'",
+        "hi": "रिक्त स्थान (2) के लिए उपयुक्त शब्द चुनिए: '...contribute meaningfully (2)______ society.'"
+      },
+      "options": {
+        "en": [
+          "for",
+          "with",
+          "into",
+          "to"
+        ],
+        "hi": [
+          "for",
+          "with",
+          "into",
+          "to"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The verb 'contribute' takes the preposition 'to' (contribute to something).",
+        "hi": "क्रिया 'contribute' के बाद 'to' पूर्वसर्ग का प्रयोग होता है।"
+      }
+    },
+    {
+      "id": "cgl-e23",
+      "section": "english",
+      "topic": "cloze-test",
+      "group": "cgl-cloze-1",
+      "topicName": {
+        "en": "Cloze Test",
+        "hi": "क्लोज टेस्ट"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Select the best option for blank (3): '...rapid technological advances (3)______ continuous learning essential.'",
+        "hi": "रिक्त स्थान (3) के लिए उपयुक्त शब्द चुनिए: '...rapid technological advances (3)______ continuous learning essential.'"
+      },
+      "options": {
+        "en": [
+          "makes",
+          "making",
+          "make",
+          "made"
+        ],
+        "hi": [
+          "makes",
+          "making",
+          "make",
+          "made"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The subject 'technological advances' is plural, requiring the plural present verb 'make'.",
+        "hi": "कर्ता 'advances' बहुवचन है, अतः वर्तमान काल की बहुवचन क्रिया 'make' उपयुक्त है।"
+      }
+    },
+    {
+      "id": "cgl-e24",
+      "section": "english",
+      "topic": "cloze-test",
+      "group": "cgl-cloze-1",
+      "topicName": {
+        "en": "Cloze Test",
+        "hi": "क्लोज टेस्ट"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Select the best option for blank (4): '...mere intellectual knowledge can lead to disastrous (4)______.'",
+        "hi": "रिक्त स्थान (4) के लिए उपयुक्त शब्द चुनिए: '...mere intellectual knowledge can lead to disastrous (4)______.'"
+      },
+      "options": {
+        "en": [
+          "advantages",
+          "consequences",
+          "benefits",
+          "origins"
+        ],
+        "hi": [
+          "advantages (लाभ)",
+          "consequences (दुष्परिणाम)",
+          "benefits (फायदे)",
+          "origins (उत्पत्ति)"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The adjective 'disastrous' collocates naturally with negative outcomes: 'consequences'.",
+        "hi": "'Disastrous' (विनाशकारी) के साथ नकारात्मक परिणाम दर्शाने वाला शब्द 'consequences' आएगा।"
+      }
+    },
+    {
+      "id": "cgl-e25",
+      "section": "english",
+      "topic": "cloze-test",
+      "group": "cgl-cloze-1",
+      "topicName": {
+        "en": "Cloze Test",
+        "hi": "क्लोज टेस्ट"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Select the best option for blank (5): 'Therefore, moral values must be seamlessly (5)______ into the curriculum.'",
+        "hi": "रिक्त स्थान (5) के लिए उपयुक्त शब्द चुनिए: 'Therefore, moral values must be seamlessly (5)______ into the curriculum.'"
+      },
+      "options": {
+        "en": [
+          "separated",
+          "removed",
+          "isolated",
+          "integrated"
+        ],
+        "hi": [
+          "separated (पृथक)",
+          "removed (हटाए)",
+          "isolated (अलग-थलग)",
+          "integrated (समायोजित)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "To incorporate values into educational curriculum seamlessly means to 'integrate' them.",
+        "hi": "पाठ्यक्रम में मूल्यों को शामिल करने के लिए 'integrated' शब्द सबसे उपयुक्त है।"
+      }
+    }
+  ]
+}

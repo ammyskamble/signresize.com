@@ -1,0 +1,930 @@
+{
+  "id": "rrb-group-d-science-sectional",
+  "slug": "cbt-science-sectional-test",
+  "exam": "rrb-group-d",
+  "examTitle": {
+    "en": "RRB Group D (RRC Level-1)",
+    "hi": "आरआरबी ग्रुप डी (आरआरसी लेवल-1 भर्ती)"
+  },
+  "title": {
+    "en": "RRB Group D General Science (10th NCERT) Sectional Test",
+    "hi": "आरआरबी ग्रुप डी सामान्य विज्ञान (NCERT) अनुभागीय टेस्ट"
+  },
+  "subtitle": {
+    "en": "25 Questions, 20 Minutes, Real TCS iON CBT Interface",
+    "hi": "25 प्रश्न, 20 मिनट, वास्तविक परीक्षा इंटरफेस"
+  },
+  "type": "sectional",
+  "durationMin": 20,
+  "marksPerCorrect": 1,
+  "negativeMark": 0.3333333333333333,
+  "sections": [
+    {
+      "id": "science",
+      "name": {
+        "en": "General Science",
+        "hi": "सामान्य विज्ञान"
+      },
+      "questionCount": 25
+    }
+  ],
+  "categoryCutoffs": {
+    "UR": 17,
+    "OBC": 15.75,
+    "EWS": 14.5,
+    "SC": 13.5,
+    "ST": 12.25
+  },
+  "syllabusTopics": [
+    {
+      "en": "Physics, Chemistry and Life Sciences (10th Standard CBSE/NCERT level)",
+      "hi": "भौतिक विज्ञान, रसायन विज्ञान एवं जीव विज्ञान (10वीं स्तर एनसीईआरटी)"
+    },
+    {
+      "en": "BODMAS, Decimals, Fractions, LCM, HCF, Ratio, Percentages, Mensuration, Time & Work",
+      "hi": "संख्या पद्धति, सरलीकरण, भिन्न, ल.स.-म.स., प्रतिशत, लाभ-हानि, क्षेत्रमिति, समय और कार्य"
+    },
+    {
+      "en": "Analogies, Series, Coding-Decoding, Relationships, Syllogisms, Venn Diagrams, Directions",
+      "hi": "सादृश्यता, श्रृंखला, कोडिंग-डिकोडिंग, रक्त संबंध, न्याय निगमन, वेन आरेख, दिशा परीक्षण"
+    },
+    {
+      "en": "Indian Railways GK, Science & Tech, Sports, Culture, Personalities, Economics, Politics",
+      "hi": "भारतीय रेलवे सामान्य ज्ञान, विज्ञान एवं प्रौद्योगिकी, खेलकूद, संस्कृति, राजनीति"
+    }
+  ],
+  "sampleQuestionsPreview": [
+    {
+      "q": {
+        "en": "What is the SI unit of force?",
+        "hi": "बल का SI मात्रक क्या है?"
+      },
+      "a": {
+        "en": "Newton",
+        "hi": "न्यूटन"
+      }
+    },
+    {
+      "q": {
+        "en": "In which year did the first passenger train run in India between Mumbai and Thane?",
+        "hi": "भारत में पहली यात्री रेलगाड़ी मुंबई और ठाणे के बीच किस वर्ष चली थी?"
+      },
+      "a": {
+        "en": "1853",
+        "hi": "1853"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "grpd-s01",
+      "section": "science",
+      "topic": "physics-force",
+      "topicName": {
+        "en": "Physics - Force & Motion",
+        "hi": "भौतिक विज्ञान - बल एवं गति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "What is the SI unit of force?",
+        "hi": "बल का SI मात्रक क्या है?"
+      },
+      "options": {
+        "en": [
+          "Joule",
+          "Pascal",
+          "Watt",
+          "Newton"
+        ],
+        "hi": [
+          "जूल (Joule)",
+          "पास्कल (Pascal)",
+          "वाट (Watt)",
+          "न्यूटन (Newton)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The SI unit of force is Newton (N = kg·m/s²).",
+        "hi": "बल का SI मात्रक न्यूटन है (F = m × a)।"
+      }
+    },
+    {
+      "id": "grpd-s02",
+      "section": "science",
+      "topic": "physics-work",
+      "topicName": {
+        "en": "Physics - Work & Energy",
+        "hi": "भौतिक विज्ञान - कार्य एवं ऊर्जा"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "If an object of mass 10 kg is lifted to a height of 5 meters, what is its potential energy? (Take g = 9.8 m/s²)",
+        "hi": "यदि 10 किग्रा द्रव्यमान की एक वस्तु को 5 मीटर की ऊंचाई तक उठाया जाता है, तो उसकी स्थितिज ऊर्जा क्या होगी? (g = 9.8 m/s² लें)"
+      },
+      "options": {
+        "en": [
+          "490 Joules",
+          "450 Joules",
+          "500 Joules",
+          "392 Joules"
+        ],
+        "hi": [
+          "490 जूल",
+          "450 जूल",
+          "500 जूल",
+          "392 जूल"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Potential Energy PE = m × g × h = 10 × 9.8 × 5 = 490 Joules.",
+        "hi": "स्थितिज ऊर्जा = m × g × h = 10 × 9.8 × 5 = 490 जूल।"
+      }
+    },
+    {
+      "id": "grpd-s03",
+      "section": "science",
+      "topic": "physics-sound",
+      "topicName": {
+        "en": "Physics - Sound",
+        "hi": "भौतिक विज्ञान - ध्वनि"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "In which of the following media does sound travel the fastest?",
+        "hi": "ध्वनि की गति निम्नलिखित में से किस माध्यम में सर्वाधिक तीव्र होती है?"
+      },
+      "options": {
+        "en": [
+          "Water (Liquid)",
+          "Air (Gas)",
+          "Vacuum",
+          "Steel (Solid)"
+        ],
+        "hi": [
+          "जल (द्रव)",
+          "वायु (गैस)",
+          "निर्वात",
+          "इस्पात/स्टील (ठोस)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Sound is a mechanical wave and travels fastest in solids (elastic media) like steel (~5960 m/s). It cannot travel in a vacuum.",
+        "hi": "ध्वनि ठोस माध्यम (जैसे स्टील) में सबसे तेज चलती है और निर्वात में संचरित नहीं हो सकती।"
+      }
+    },
+    {
+      "id": "grpd-s04",
+      "section": "science",
+      "topic": "physics-light",
+      "topicName": {
+        "en": "Physics - Optics",
+        "hi": "भौतिक विज्ञान - प्रकाशिकी"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Which type of mirror is commonly used as a rear-view mirror in vehicles?",
+        "hi": "वाहनों में पीछे का दृश्य देखने (Rear-view) के लिए किस दर्पण का प्रयोग किया जाता है?"
+      },
+      "options": {
+        "en": [
+          "Concave mirror",
+          "Convex mirror",
+          "Plane mirror",
+          "Parabolic mirror"
+        ],
+        "hi": [
+          "अवतल दर्पण (Concave)",
+          "उत्तल दर्पण (Convex)",
+          "समतल दर्पण (Plane)",
+          "परवलयाकार दर्पण"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Convex mirrors produce an erect, diminished image and provide a wide field of view.",
+        "hi": "उत्तल दर्पण हमेशा सीधा और छोटा प्रतिबिंब बनाता है तथा दृष्टि क्षेत्र विस्तृत प्रदान करता है।"
+      }
+    },
+    {
+      "id": "grpd-s05",
+      "section": "science",
+      "topic": "physics-electricity",
+      "topicName": {
+        "en": "Physics - Electricity",
+        "hi": "भौतिक विज्ञान - विद्युत धारा"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "According to Ohm's Law, what is the relation between Voltage (V), Current (I), and Resistance (R)?",
+        "hi": "ओम के नियम के अनुसार विभवांतर (V), धारा (I) और प्रतिरोध (R) के बीच क्या संबंध है?"
+      },
+      "options": {
+        "en": [
+          "I = V × R",
+          "R = V × I",
+          "V = I × R",
+          "V = I / R"
+        ],
+        "hi": [
+          "I = V × R",
+          "R = V × I",
+          "V = I × R",
+          "V = I / R"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Ohm's law states that V = I × R at constant temperature.",
+        "hi": "ओम के नियम के अनुसार नियत ताप पर V = I × R होता है।"
+      }
+    },
+    {
+      "id": "grpd-s06",
+      "section": "science",
+      "topic": "chem-acids",
+      "topicName": {
+        "en": "Chemistry - Acids & Bases",
+        "hi": "रसायन विज्ञान - अम्ल एवं क्षार"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "What is the pH value of pure water at 25°C?",
+        "hi": "25°C पर शुद्ध जल का pH मान क्या होता है?"
+      },
+      "options": {
+        "en": [
+          "0",
+          "14",
+          "5.5",
+          "7 (Neutral)"
+        ],
+        "hi": [
+          "0",
+          "14",
+          "5.5",
+          "7 (उदासीन)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Pure neutral water has equal concentrations of H+ and OH- ions, corresponding to pH 7.",
+        "hi": "शुद्ध जल का pH मान 7 होता है जो उदासीन प्रकृति को दर्शाता है।"
+      }
+    },
+    {
+      "id": "grpd-s07",
+      "section": "science",
+      "topic": "chem-metals",
+      "topicName": {
+        "en": "Chemistry - Metals",
+        "hi": "रसायन विज्ञान - धातुएं"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Which non-metal is a liquid at room temperature?",
+        "hi": "कमरे के सामान्य तापमान पर द्रव अवस्था में पाई जाने वाली एकमात्र अधातु कौन-सी है?"
+      },
+      "options": {
+        "en": [
+          "Mercury",
+          "Chlorine",
+          "Bromine",
+          "Iodine"
+        ],
+        "hi": [
+          "पारा (Mercury)",
+          "क्लोरीन (Chlorine)",
+          "ब्रोमीन (Bromine)",
+          "आयोडीन (Iodine)"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Bromine (Br) is the only non-metal that exists as a reddish-brown liquid at room temperature. Mercury is a liquid metal.",
+        "hi": "ब्रोमीन कमरे के तापमान पर तरल रहने वाली एकमात्र अधातु है। पारा एक द्रव धातु है।"
+      }
+    },
+    {
+      "id": "grpd-s08",
+      "section": "science",
+      "topic": "chem-reactions",
+      "topicName": {
+        "en": "Chemistry - Chemical Equations",
+        "hi": "रसायन विज्ञान - रासायनिक अभिक्रियाएं"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Rusting of iron in moist air is an example of which chemical process?",
+        "hi": "नम वायु में लोहे पर जंग लगना किस रासायनिक प्रक्रिया का उदाहरण है?"
+      },
+      "options": {
+        "en": [
+          "Reduction only",
+          "Oxidation and Corrosion",
+          "Thermal decomposition",
+          "Sublimation"
+        ],
+        "hi": [
+          "केवल अपचयन",
+          "ऑक्सीकरण एवं संक्षारण",
+          "तापीय अपघटन",
+          "ऊर्ध्वपातन"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Iron reacts with oxygen and moisture to form hydrated iron(III) oxide (Fe2O3·xH2O), an oxidation reaction.",
+        "hi": "लोहा ऑक्सीजन और नमी के साथ क्रिया करके जंग बनाता है, जो एक ऑक्सीकरण और संक्षारण प्रक्रिया है।"
+      }
+    },
+    {
+      "id": "grpd-s09",
+      "section": "science",
+      "topic": "chem-periodic",
+      "topicName": {
+        "en": "Chemistry - Periodic Table",
+        "hi": "रसायन विज्ञान - आवर्त सारणी"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Modern Periodic Table was formulated based on atomic numbers by which scientist?",
+        "hi": "परमाणु क्रमांक पर आधारित आधुनिक आवर्त सारणी का प्रतिपादन किस वैज्ञानिक ने किया था?"
+      },
+      "options": {
+        "en": [
+          "Dmitri Mendeleev",
+          "John Newlands",
+          "Henry Moseley",
+          "J.J. Thomson"
+        ],
+        "hi": [
+          "दिमित्री मेंडेलीव",
+          "जॉन न्यूलैंड्स",
+          "हेनरी मोज़ले (Henry Moseley)",
+          "जे.जे. थॉमसन"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Henry Moseley arranged elements in order of increasing atomic numbers in 1913.",
+        "hi": "1913 में हेनरी मोज़ले ने तत्वों को उनके परमाणु क्रमांक के बढ़ते क्रम में सजाया।"
+      }
+    },
+    {
+      "id": "grpd-s10",
+      "section": "science",
+      "topic": "chem-gas",
+      "topicName": {
+        "en": "Chemistry - Common Compounds",
+        "hi": "रसायन विज्ञान - सामान्य यौगिक"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "What is the chemical formula of Baking Soda?",
+        "hi": "बेकिंग सोडा (खाने का सोडा) का रासायनिक सूत्र क्या है?"
+      },
+      "options": {
+        "en": [
+          "Na2CO3·10H2O",
+          "NaHCO3",
+          "NaOH",
+          "CaOCl2"
+        ],
+        "hi": [
+          "Na2CO3·10H2O",
+          "NaHCO3",
+          "NaOH",
+          "CaOCl2"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Baking soda is Sodium Hydrogen Carbonate / Sodium Bicarbonate (NaHCO3).",
+        "hi": "बेकिंग सोडा सोडियम बाइकार्बोनेट (NaHCO3) होता है।"
+      }
+    },
+    {
+      "id": "grpd-s11",
+      "section": "science",
+      "topic": "bio-cell",
+      "topicName": {
+        "en": "Biology - Cell Structure",
+        "hi": "जीव विज्ञान - कोशिका"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Which cell organelle contains digestive enzymes and is nicknamed the 'Suicide Bag' of the cell?",
+        "hi": "किस कोशिकांग को कोशिका की 'आत्मघाती थैली' (Suicide Bag) कहा जाता है?"
+      },
+      "options": {
+        "en": [
+          "Lysosome",
+          "Centrosome",
+          "Vacuole",
+          "Ribosome"
+        ],
+        "hi": [
+          "लाइसोसोम (Lysosome)",
+          "तारककाय (Centrosome)",
+          "रसधानी (Vacuole)",
+          "राइबोसोम (Ribosome)"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Lysosomes contain hydrolytic digestive enzymes that break down waste; if damaged, they can digest the cell itself.",
+        "hi": "लाइसोसोम में पाचक एंजाइम होते हैं जो क्षतिग्रस्त होने पर स्वयं की कोशिका को नष्ट कर सकते हैं।"
+      }
+    },
+    {
+      "id": "grpd-s12",
+      "section": "science",
+      "topic": "bio-plants",
+      "topicName": {
+        "en": "Biology - Plant Tissues",
+        "hi": "जीव विज्ञान - पादप ऊतक"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Which plant vascular tissue conducts water and dissolved minerals from roots upwards to leaves?",
+        "hi": "पौधों में जड़ों से पत्तियों तक जल और खनिज लवणों का संवहन कौन-सा ऊतक करता है?"
+      },
+      "options": {
+        "en": [
+          "Phloem",
+          "Collenchyma",
+          "Xylem",
+          "Parenchyma"
+        ],
+        "hi": [
+          "फ्लोएम (Phloem)",
+          "स्थूलकोण ऊतक",
+          "जाइलम (Xylem)",
+          "मृदूतक"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Xylem transports water and minerals unidirectionally upwards. Phloem transports food (photosynthates).",
+        "hi": "जाइलम ऊतक जल का संवहन करता है तथा फ्लोएम भोजन का परिवहन करता है।"
+      }
+    },
+    {
+      "id": "grpd-s13",
+      "section": "science",
+      "topic": "bio-human",
+      "topicName": {
+        "en": "Biology - Human Heart",
+        "hi": "जीव विज्ञान - मानव हृदय"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "How many chambers are there in a normal human heart?",
+        "hi": "सामान्य मानव हृदय में कितने कक्ष (Chambers) होते हैं?"
+      },
+      "options": {
+        "en": [
+          "2 chambers",
+          "3 chambers",
+          "5 chambers",
+          "4 chambers"
+        ],
+        "hi": [
+          "2 कक्ष",
+          "3 कक्ष",
+          "5 कक्ष",
+          "4 कक्ष (2 अलिंद, 2 निलय)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The human heart has 4 chambers: two atria and two ventricles.",
+        "hi": "मानव हृदय में 4 कक्ष (दायां व बायां अलिंद और दायां व बायां निलय) होते हैं।"
+      }
+    },
+    {
+      "id": "grpd-s14",
+      "section": "science",
+      "topic": "bio-genetics",
+      "topicName": {
+        "en": "Biology - Genetics",
+        "hi": "जीव विज्ञान - आनुवंशिकी"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Who is recognized as the 'Father of Genetics' for his work on pea plants?",
+        "hi": "मटर के पौधों पर अपने प्रयोगों के लिए किसे 'आनुवंशिकी का जनक' कहा जाता है?"
+      },
+      "options": {
+        "en": [
+          "Charles Darwin",
+          "Louis Pasteur",
+          "Gregor Johann Mendel",
+          "Robert Hooke"
+        ],
+        "hi": [
+          "चार्ल्स डार्विन",
+          "लुई पाश्चर",
+          "ग्रेगर जोहान मेंडल",
+          "रॉबर्ट हुक"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Gregor Mendel established the fundamental laws of inheritance through his experiments on Pisum sativum.",
+        "hi": "ग्रेगर मेंडल ने उद्यान मटर पर प्रयोग करके आनुवंशिकता के नियमों की खोज की थी।"
+      }
+    },
+    {
+      "id": "grpd-s15",
+      "section": "science",
+      "topic": "bio-diseases",
+      "topicName": {
+        "en": "Biology - Diseases",
+        "hi": "जीव विज्ञान - मानव रोग"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Malaria is caused by which pathogen transmitted through the bite of female Anopheles mosquito?",
+        "hi": "मलेरिया रोग मादा एनाफिलीज़ मच्छर के काटने से किस सूक्ष्मजीव के संक्रमण से होता है?"
+      },
+      "options": {
+        "en": [
+          "Mycobacterium (Bacterium)",
+          "Rhinovirus (Virus)",
+          "Aspergillus (Fungus)",
+          "Plasmodium (Protozoan)"
+        ],
+        "hi": [
+          "माइकोबैक्टीरियम (जीवाणु)",
+          "राइनोवायरस (विषाणु)",
+          "कवक",
+          "प्लाज्मोडियम (प्रोटोजोआ)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Malaria is caused by the unicellular protozoan parasite Plasmodium.",
+        "hi": "मलेरिया प्लाज्मोडियम नामक प्रोटोजोआ परजीवी के कारण होता है।"
+      }
+    },
+    {
+      "id": "grpd-s16",
+      "section": "science",
+      "topic": "physics-energy",
+      "topicName": {
+        "en": "Physics - Energy Forms",
+        "hi": "भौतिक विज्ञान - ऊर्जा"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "What is the kinetic energy of an object of mass m moving with velocity v?",
+        "hi": "v वेग से गतिमान m द्रव्यमान की वस्तु की गतिज ऊर्जा का सूत्र क्या है?"
+      },
+      "options": {
+        "en": [
+          "m v",
+          "1/2 m v²",
+          "m g h",
+          "1/2 m² v"
+        ],
+        "hi": [
+          "m v",
+          "1/2 m v²",
+          "m g h",
+          "1/2 m² v"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Kinetic Energy KE = 1/2 × m × v².",
+        "hi": "गतिज ऊर्जा = 1/2 × द्रव्यमान × वेग का वर्ग (1/2 mv²)।"
+      }
+    },
+    {
+      "id": "grpd-s17",
+      "section": "science",
+      "topic": "chem-solutions",
+      "topicName": {
+        "en": "Chemistry - Metals",
+        "hi": "रसायन विज्ञान - धातुएं"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Which metal can be easily cut with a regular knife due to its extreme softness?",
+        "hi": "अत्यधिक मुलायम होने के कारण किस धातु को साधारण चाकू से आसानी से काटा जा सकता है?"
+      },
+      "options": {
+        "en": [
+          "Sodium (Na)",
+          "Iron (Fe)",
+          "Aluminium (Al)",
+          "Copper (Cu)"
+        ],
+        "hi": [
+          "सोडियम (Na)",
+          "लोहा (Fe)",
+          "एल्युमिनियम (Al)",
+          "तांबा (Cu)"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Alkali metals like Sodium (Na) and Potassium (K) are very soft and can be easily cut with a knife.",
+        "hi": "सोडियम और पोटेशियम क्षार धातुएं बहुत मुलायम होती हैं और चाकू से काटी जा सकती हैं।"
+      }
+    },
+    {
+      "id": "grpd-s18",
+      "section": "science",
+      "topic": "physics-lens",
+      "topicName": {
+        "en": "Physics - Eye & Defects",
+        "hi": "भौतिक विज्ञान - नेत्र दोष"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Myopia (short-sightedness) is corrected using which type of lens?",
+        "hi": "निकट दृष्टि दोष (Myopia) के निवारण के लिए किस लेंस का उपयोग किया जाता है?"
+      },
+      "options": {
+        "en": [
+          "Convex lens",
+          "Bifocal lens",
+          "Concave lens",
+          "Cylindrical lens"
+        ],
+        "hi": [
+          "उत्तल लेंस (Convex lens)",
+          "द्विफोकसी लेंस",
+          "अवतल लेंस (Concave lens)",
+          "बेलनाकार लेंस"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "A concave lens diverges incoming light rays to focus the image correctly onto the retina.",
+        "hi": "निकट दृष्टि दोष में दूर की वस्तु स्पष्ट नहीं दिखती, इसके निवारण हेतु अवतल लेंस का चश्मा लगाया जाता है।"
+      }
+    },
+    {
+      "id": "grpd-s19",
+      "section": "science",
+      "topic": "bio-nutrition",
+      "topicName": {
+        "en": "Biology - Enzymes",
+        "hi": "जीव विज्ञान - पाचक एंजाइम"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Which enzyme present in human saliva begins the chemical digestion of dietary starch into maltose?",
+        "hi": "मानव लार (Saliva) में कौन-सा एंजाइम पाया जाता है जो स्टार्च के पाचन की शुरुआत करता है?"
+      },
+      "options": {
+        "en": [
+          "Pepsin",
+          "Salivary Amylase (Ptyalin)",
+          "Trypsin",
+          "Lipase"
+        ],
+        "hi": [
+          "पेप्सिन",
+          "लार एमाइलेज / टायलिन (Ptyalin)",
+          "ट्रिप्सिन",
+          "लाइपेस"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Salivary amylase (ptyalin) breaks down carbohydrates/starch into simpler sugars in the mouth.",
+        "hi": "लार में टायलिन (एमाइलेज) एंजाइम होता है जो स्टार्च को माल्टोज में परिवर्तित करता है।"
+      }
+    },
+    {
+      "id": "grpd-s20",
+      "section": "science",
+      "topic": "physics-units",
+      "topicName": {
+        "en": "Physics - Pressure",
+        "hi": "भौतिक विज्ञान - दाब"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "What is the SI unit of pressure?",
+        "hi": "दाब का SI मात्रक क्या है?"
+      },
+      "options": {
+        "en": [
+          "Newton",
+          "Tesla",
+          "Pascal",
+          "Coulomb"
+        ],
+        "hi": [
+          "न्यूटन",
+          "टेस्ला",
+          "पास्कल (Pascal)",
+          "कूलम्ब"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Pressure is Force per unit Area (N/m²), termed Pascal (Pa).",
+        "hi": "दाब = बल / क्षेत्रफल। इसका SI मात्रक पास्कल (N/m²) है।"
+      }
+    },
+    {
+      "id": "grpd-s21",
+      "section": "science",
+      "topic": "chem-gas",
+      "topicName": {
+        "en": "Chemistry - Noble Gases",
+        "hi": "रसायन विज्ञान - अक्रिय गैसें"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Which group of the periodic table contains the noble/inert gases?",
+        "hi": "आवर्त सारणी के किस वर्ग (Group) में अक्रिय/उत्कृष्ट गैसें स्थित हैं?"
+      },
+      "options": {
+        "en": [
+          "Group 1",
+          "Group 17",
+          "Group 2",
+          "Group 18"
+        ],
+        "hi": [
+          "वर्ग 1",
+          "वर्ग 17",
+          "वर्ग 2",
+          "वर्ग 18 (Group 18)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Group 18 consists of Helium, Neon, Argon, Krypton, Xenon, and Radon with fully filled outer valence shells.",
+        "hi": "वर्ग 18 में हीलियम, नियॉन, ऑर्गन आदि अक्रिय गैसें स्थित हैं जिनका अष्टक पूर्ण होता है।"
+      }
+    },
+    {
+      "id": "grpd-s22",
+      "section": "science",
+      "topic": "bio-hormone",
+      "topicName": {
+        "en": "Biology - Endocrine System",
+        "hi": "जीव विज्ञान - अंतःस्रावी तंत्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Insulin hormone, which regulates blood glucose levels, is secreted by which organ?",
+        "hi": "रक्त में शर्करा के स्तर को नियंत्रित करने वाला इंसुलिन हार्मोन किस ग्रंथि/अंग द्वारा स्रावित होता है?"
+      },
+      "options": {
+        "en": [
+          "Liver",
+          "Thyroid",
+          "Kidney",
+          "Pancreas (Islets of Langerhans)"
+        ],
+        "hi": [
+          "यकृत / लिवर",
+          "थायरॉयड",
+          "वृक्क / किडनी",
+          "अग्न्याशय / पैन्क्रियाज"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Insulin is produced by the beta cells of the Islets of Langerhans in the Pancreas.",
+        "hi": "इंसुलिन अग्न्याशय के लैंगरहैंस द्वीपिकाओं की बीटा कोशिकाओं से स्रावित होता है।"
+      }
+    },
+    {
+      "id": "grpd-s23",
+      "section": "science",
+      "topic": "physics-heat",
+      "topicName": {
+        "en": "Physics - Temperature",
+        "hi": "भौतिक विज्ञान - तापमान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "At what temperature do the Celsius and Fahrenheit scales read exactly the same value?",
+        "hi": "किस तापमान पर सेल्सियस और फारेनहाइट दोनों पैमानों का मान समान होता है?"
+      },
+      "options": {
+        "en": [
+          "0°",
+          "-40°",
+          "100°",
+          "-32°"
+        ],
+        "hi": [
+          "0°",
+          "-40°",
+          "100°",
+          "-32°"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Using C/5 = (F - 32)/9: When C = F = x, 9x = 5x - 160 -> 4x = -160 -> x = -40°.",
+        "hi": "C/5 = (F - 32)/9 सूत्र से C = F = -40° पर दोनों पैमाने एक समान पाठ्यांक देते हैं।"
+      }
+    },
+    {
+      "id": "grpd-s24",
+      "section": "science",
+      "topic": "chem-acids",
+      "topicName": {
+        "en": "Chemistry - Natural Acids",
+        "hi": "रसायन विज्ञान - प्राकृतिक अम्ल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Which acid is naturally present in lemon and citrus fruits?",
+        "hi": "नींबू और खट्टे फलों में प्राकृतिक रूप से कौन-सा अम्ल पाया जाता है?"
+      },
+      "options": {
+        "en": [
+          "Acetic acid",
+          "Citric acid",
+          "Lactic acid",
+          "Tartaric acid"
+        ],
+        "hi": [
+          "एसिटिक अम्ल",
+          "साइट्रिक अम्ल (Citric acid)",
+          "लैक्टिक अम्ल",
+          "टार्टरिक अम्ल"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Citrus fruits contain Citric acid. Vinegar has acetic acid, and milk/curd has lactic acid.",
+        "hi": "नींबू और संतरे में साइट्रिक अम्ल पाया जाता है। सिरके में एसिटिक अम्ल होता है।"
+      }
+    },
+    {
+      "id": "grpd-s25",
+      "section": "science",
+      "topic": "physics-gravity",
+      "topicName": {
+        "en": "Physics - Gravitation",
+        "hi": "भौतिक विज्ञान - गुरुत्वाकर्षण"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "What is the approximate acceleration due to gravity (g) at the surface of the Earth?",
+        "hi": "पृथ्वी की सतह पर गुरुत्वीय त्वरण (g) का मान लगभग कितना होता है?"
+      },
+      "options": {
+        "en": [
+          "9.8 m/s²",
+          "8.9 m/s²",
+          "10.8 m/s²",
+          "6.67 m/s²"
+        ],
+        "hi": [
+          "9.8 मीटर/सेकंड²",
+          "8.9 मीटर/सेकंड²",
+          "10.8 मीटर/सेकंड²",
+          "6.67 मीटर/सेकंड²"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The standard acceleration due to gravity near Earth's surface is 9.8 m/s².",
+        "hi": "पृथ्वी की सतह पर मानक गुरुत्वीय त्वरण 9.8 m/s² होता है।"
+      }
+    }
+  ]
+}

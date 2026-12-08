@@ -1,0 +1,760 @@
+{
+  "id": "ssc-gd-maths-sectional",
+  "slug": "cbt-maths-sectional-test",
+  "exam": "ssc-gd",
+  "examTitle": {
+    "en": "SSC GD Constable (CAPFs, SSF, Rifleman GD)",
+    "hi": "एसएससी जीडी कांस्टेबल (केंद्रीय सशस्त्र पुलिस बल)"
+  },
+  "title": {
+    "en": "SSC GD Elementary Mathematics Sectional Test",
+    "hi": "एसएससी जीडी प्रारंभिक गणित अनुभागीय टेस्ट"
+  },
+  "subtitle": {
+    "en": "20 Questions, 18 Minutes, Real TCS iON CBT Interface",
+    "hi": "20 प्रश्न, 18 मिनट, वास्तविक परीक्षा इंटरफेस"
+  },
+  "type": "sectional",
+  "durationMin": 18,
+  "marksPerCorrect": 2,
+  "negativeMark": 0.25,
+  "sections": [
+    {
+      "id": "maths",
+      "name": {
+        "en": "Elementary Mathematics",
+        "hi": "प्रारंभिक गणित"
+      },
+      "questionCount": 20
+    }
+  ],
+  "categoryCutoffs": {
+    "UR": 33.75,
+    "OBC": 33,
+    "EWS": 32,
+    "SC": 30,
+    "ST": 28
+  },
+  "syllabusTopics": [
+    {
+      "en": "Analogies, Series, Coding-Decoding, Blood Relations, Directions, Seating Arrangement",
+      "hi": "सादृश्यता, श्रृंखला, कोडिंग-डिकोडिंग, रक्त संबंध, दिशा ज्ञान, बैठक व्यवस्था"
+    },
+    {
+      "en": "India & Neighbors, Sports, History, Culture, Geography, Constitution, General Science",
+      "hi": "भारत और पड़ोसी देश, खेलकूद, इतिहास, संस्कृति, भूगोल, संविधान, सामान्य विज्ञान"
+    },
+    {
+      "en": "BODMAS, Percentages, Ratio, Averages, Profit & Loss, SI & CI, Time & Work, Mensuration",
+      "hi": "सरलीकरण, प्रतिशत, अनुपात, औसत, लाभ-हानि, साधारण व चक्रवृद्धि ब्याज, समय-दूरी"
+    },
+    {
+      "en": "Grammar, Synonyms, Antonyms, Idioms, One Word Substitution, Reading Comprehension",
+      "hi": "व्याकरण, पर्यायवाची, विलोम शब्द, मुहावरे, अनेक शब्दों के लिए एक शब्द, अपठित गद्यांश"
+    }
+  ],
+  "sampleQuestionsPreview": [
+    {
+      "q": {
+        "en": "Who was the permanent Chairman of the Constituent Assembly of India?",
+        "hi": "भारत की संविधान सभा के स्थायी अध्यक्ष कौन थे?"
+      },
+      "a": {
+        "en": "Dr. Rajendra Prasad",
+        "hi": "डॉ. राजेन्द्र प्रसाद"
+      }
+    },
+    {
+      "q": {
+        "en": "What is 20% of 450?",
+        "hi": "450 का 20% क्या होगा?"
+      },
+      "a": {
+        "en": "90",
+        "hi": "90"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "gd-m01",
+      "section": "maths",
+      "topic": "simplification",
+      "topicName": {
+        "en": "BODMAS",
+        "hi": "सरलीकरण"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Evaluate: 45 ÷ 5 + 3 × 6 - 8",
+        "hi": "मान ज्ञात कीजिए: 45 ÷ 5 + 3 × 6 - 8"
+      },
+      "options": {
+        "en": [
+          "19",
+          "21",
+          "25",
+          "17"
+        ],
+        "hi": [
+          "19",
+          "21",
+          "25",
+          "17"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "45 ÷ 5 = 9. 3 × 6 = 18. 9 + 18 - 8 = 27 - 8 = 19.",
+        "hi": "BODMAS नियम से: 9 + 18 - 8 = 19।"
+      }
+    },
+    {
+      "id": "gd-m02",
+      "section": "maths",
+      "topic": "percentage",
+      "topicName": {
+        "en": "Percentage",
+        "hi": "प्रतिशत"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "What is 20% of 450?",
+        "hi": "450 का 20% क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "90",
+          "80",
+          "100",
+          "85"
+        ],
+        "hi": [
+          "90",
+          "80",
+          "100",
+          "85"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "450 × (20/100) = 45 × 2 = 90.",
+        "hi": "450 × 20 / 100 = 90।"
+      }
+    },
+    {
+      "id": "gd-m03",
+      "section": "maths",
+      "topic": "profit-loss",
+      "topicName": {
+        "en": "Profit & Loss",
+        "hi": "लाभ और हानि"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "An article bought for ₹500 is sold for ₹600. What is the profit percentage?",
+        "hi": "₹500 में खरीदी गई वस्तु ₹600 में बेची जाती है। लाभ प्रतिशत क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "25%",
+          "20%",
+          "15%",
+          "18%"
+        ],
+        "hi": [
+          "25%",
+          "20%",
+          "15%",
+          "18%"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Profit = 600 - 500 = ₹100. Profit % = (100 / 500) × 100 = 20%.",
+        "hi": "लाभ = ₹100। लाभ % = (100 / 500) × 100 = 20%।"
+      }
+    },
+    {
+      "id": "gd-m04",
+      "section": "maths",
+      "topic": "ratio",
+      "topicName": {
+        "en": "Ratio & Proportion",
+        "hi": "अनुपात"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Divide ₹1,200 between Ram and Shyam in the ratio 3 : 2. How much does Ram get?",
+        "hi": "₹1,200 को राम और श्याम के बीच 3 : 2 के अनुपात में विभाजित कीजिए। राम को कितनी राशि मिलेगी?"
+      },
+      "options": {
+        "en": [
+          "₹480",
+          "₹720",
+          "₹600",
+          "₹750"
+        ],
+        "hi": [
+          "₹480",
+          "₹720",
+          "₹600",
+          "₹750"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Total parts = 5. Ram gets (3/5) × 1200 = 3 × 240 = ₹720.",
+        "hi": "कुल भाग = 5। राम का हिस्सा = (3/5) × 1200 = ₹720।"
+      }
+    },
+    {
+      "id": "gd-m05",
+      "section": "maths",
+      "topic": "average",
+      "topicName": {
+        "en": "Averages",
+        "hi": "औसत"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Find the average of the first five prime numbers (2, 3, 5, 7, 11):",
+        "hi": "प्रथम पाँच अभाज्य संख्याओं (2, 3, 5, 7, 11) का औसत ज्ञात कीजिए:"
+      },
+      "options": {
+        "en": [
+          "5.6",
+          "5.4",
+          "5.8",
+          "6.0"
+        ],
+        "hi": [
+          "5.6",
+          "5.4",
+          "5.8",
+          "6.0"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Sum = 2 + 3 + 5 + 7 + 11 = 28. Average = 28 / 5 = 5.6.",
+        "hi": "योग = 28। औसत = 28 / 5 = 5.6।"
+      }
+    },
+    {
+      "id": "gd-m06",
+      "section": "maths",
+      "topic": "si",
+      "topicName": {
+        "en": "Simple Interest",
+        "hi": "साधारण ब्याज"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Find the simple interest on ₹4,000 at 5% per annum for 3 years:",
+        "hi": "₹4,000 पर 5% वार्षिक दर से 3 वर्ष का साधारण ब्याज ज्ञात कीजिए:"
+      },
+      "options": {
+        "en": [
+          "₹600",
+          "₹500",
+          "₹450",
+          "₹650"
+        ],
+        "hi": [
+          "₹600",
+          "₹500",
+          "₹450",
+          "₹650"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "SI = (P × R × T) / 100 = (4000 × 5 × 3) / 100 = ₹600.",
+        "hi": "साधारण ब्याज = (4000 × 5 × 3) / 100 = ₹600।"
+      }
+    },
+    {
+      "id": "gd-m07",
+      "section": "maths",
+      "topic": "time-work",
+      "topicName": {
+        "en": "Time & Work",
+        "hi": "कार्य और समय"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "10 men can complete a wall in 6 days. In how many days can 15 men complete the same wall?",
+        "hi": "10 व्यक्ति किसी दीवार को 6 दिनों में बना सकते हैं। 15 व्यक्ति उसी दीवार को कितने दिनों में बनाएंगे?"
+      },
+      "options": {
+        "en": [
+          "5 days",
+          "3 days",
+          "4 days",
+          "6 days"
+        ],
+        "hi": [
+          "5 दिन",
+          "3 दिन",
+          "4 दिन",
+          "6 दिन"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "M1 × D1 = M2 × D2 -> 10 × 6 = 15 × D2 -> 60 / 15 = 4 days.",
+        "hi": "सूत्र: M1 × D1 = M2 × D2। 10 × 6 = 15 × D2 -> D2 = 4 दिन।"
+      }
+    },
+    {
+      "id": "gd-m08",
+      "section": "maths",
+      "topic": "speed-dist",
+      "topicName": {
+        "en": "Speed & Distance",
+        "hi": "चाल और दूरी"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "A cyclist covers a distance of 18 km in 1 hour. What is his speed in meters per second?",
+        "hi": "एक साइकिल चालक 1 घंटे में 18 किमी की दूरी तय करता है। उसकी गति मीटर प्रति सेकंड में क्या होगी?"
+      },
+      "options": {
+        "en": [
+          "5 m/s",
+          "10 m/s",
+          "15 m/s",
+          "2.5 m/s"
+        ],
+        "hi": [
+          "5 मीटर/सेकंड",
+          "10 मीटर/सेकंड",
+          "15 मीटर/सेकंड",
+          "2.5 मीटर/सेकंड"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "18 km/h × (5/18) = 5 m/s.",
+        "hi": "18 किमी/घंटा × 5/18 = 5 मीटर/सेकंड।"
+      }
+    },
+    {
+      "id": "gd-m09",
+      "section": "maths",
+      "topic": "lcm-hcf",
+      "topicName": {
+        "en": "LCM and HCF",
+        "hi": "ल.स.प. और म.स.प."
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Find the LCM of 12, 15, and 20:",
+        "hi": "12, 15 और 20 का ल.स.प. (LCM) ज्ञात कीजिए:"
+      },
+      "options": {
+        "en": [
+          "120",
+          "30",
+          "90",
+          "60"
+        ],
+        "hi": [
+          "120",
+          "30",
+          "90",
+          "60"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "LCM(12, 15, 20) = 60.",
+        "hi": "12, 15 और 20 का सबसे छोटा उभयनिष्ठ गुणज 60 है।"
+      }
+    },
+    {
+      "id": "gd-m10",
+      "section": "maths",
+      "topic": "mensuration",
+      "topicName": {
+        "en": "Area of Rectangle",
+        "hi": "आयत का क्षेत्रफल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "The length of a rectangular field is 25 m and its breadth is 16 m. Find its perimeter:",
+        "hi": "एक आयताकार मैदान की लंबाई 25 मीटर और चौड़ाई 16 मीटर है। उसका परिमाप ज्ञात कीजिए:"
+      },
+      "options": {
+        "en": [
+          "80 m",
+          "82 m",
+          "400 m",
+          "72 m"
+        ],
+        "hi": [
+          "80 मीटर",
+          "82 मीटर",
+          "400 मीटर",
+          "72 मीटर"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Perimeter = 2 × (L + B) = 2 × (25 + 16) = 2 × 41 = 82 m.",
+        "hi": "परिमाप = 2 × (लंबाई + चौड़ाई) = 2 × (25 + 16) = 82 मीटर।"
+      }
+    },
+    {
+      "id": "gd-m11",
+      "section": "maths",
+      "topic": "discount",
+      "topicName": {
+        "en": "Discount",
+        "hi": "छूट"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "A jacket marked at ₹2,000 is offered at a discount of 15%. What is the selling price?",
+        "hi": "₹2,000 अंकित मूल्य वाली जैकेट पर 15% की छूट दी जाती है। विक्रय मूल्य क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "₹1,750",
+          "₹1,700",
+          "₹1,800",
+          "₹1,650"
+        ],
+        "hi": [
+          "₹1,750",
+          "₹1,700",
+          "₹1,800",
+          "₹1,650"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Discount = 15% of 2000 = ₹300. SP = 2000 - 300 = ₹1,700.",
+        "hi": "छूट = ₹300। विक्रय मूल्य = 2000 - 300 = ₹1,700।"
+      }
+    },
+    {
+      "id": "gd-m12",
+      "section": "maths",
+      "topic": "fractions",
+      "topicName": {
+        "en": "Fractions",
+        "hi": "भिन्न"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Which of the following fractions is the largest? \n3/4, 5/6, 2/3, 1/2",
+        "hi": "इनमें से कौन-सी भिन्न सबसे बड़ी है? \n3/4, 5/6, 2/3, 1/2"
+      },
+      "options": {
+        "en": [
+          "3/4",
+          "2/3",
+          "5/6",
+          "1/2"
+        ],
+        "hi": [
+          "3/4",
+          "2/3",
+          "5/6",
+          "1/2"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Decimals: 3/4 = 0.75; 5/6 ≈ 0.833; 2/3 ≈ 0.667; 1/2 = 0.50. Largest is 5/6.",
+        "hi": "दशमलव मान: 5/6 ≈ 0.833 सबसे बड़ा मान है।"
+      }
+    },
+    {
+      "id": "gd-m13",
+      "section": "maths",
+      "topic": "ratio",
+      "topicName": {
+        "en": "Ages",
+        "hi": "आयु संबंधी प्रश्न"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "The ratio of ages of father and son is 5 : 2. If the father is 40 years old, what is the age of the son?",
+        "hi": "पिता और पुत्र की आयु का अनुपात 5 : 2 है। यदि पिता की आयु 40 वर्ष है, तो पुत्र की आयु क्या होगी?"
+      },
+      "options": {
+        "en": [
+          "14 years",
+          "16 years",
+          "18 years",
+          "20 years"
+        ],
+        "hi": [
+          "14 वर्ष",
+          "16 वर्ष",
+          "18 वर्ष",
+          "20 वर्ष"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "5 units = 40 years -> 1 unit = 8 years. Son's age = 2 × 8 = 16 years.",
+        "hi": "5 अनुपात = 40 वर्ष -> 1 अनुपात = 8 वर्ष। पुत्र की आयु = 2 × 8 = 16 वर्ष।"
+      }
+    },
+    {
+      "id": "gd-m14",
+      "section": "maths",
+      "topic": "mensuration",
+      "topicName": {
+        "en": "Square Area",
+        "hi": "वर्ग का क्षेत्रफल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "If the side of a square is 12 cm, find its area:",
+        "hi": "यदि किसी वर्ग की भुजा 12 सेमी है, तो उसका क्षेत्रफल क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "48 cm²",
+          "144 cm²",
+          "120 cm²",
+          "169 cm²"
+        ],
+        "hi": [
+          "48 सेमी²",
+          "144 सेमी²",
+          "120 सेमी²",
+          "169 सेमी²"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Area of square = side^2 = 12 × 12 = 144 cm².",
+        "hi": "वर्ग का क्षेत्रफल = भुजा^2 = 12 × 12 = 144 वर्ग सेमी।"
+      }
+    },
+    {
+      "id": "gd-m15",
+      "section": "maths",
+      "topic": "num-sys",
+      "topicName": {
+        "en": "Divisibility",
+        "hi": "विभाज्यता"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Which of the following numbers is completely divisible by 9? \n3429, 4512, 6721, 5132",
+        "hi": "इनमें से कौन-सी संख्या 9 से पूर्णतः विभाज्य है? \n3429, 4512, 6721, 5132"
+      },
+      "options": {
+        "en": [
+          "4512",
+          "6721",
+          "3429",
+          "5132"
+        ],
+        "hi": [
+          "4512",
+          "6721",
+          "3429",
+          "5132"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "A number is divisible by 9 if the sum of its digits is a multiple of 9. For 3429: 3+4+2+9 = 18 (divisible by 9).",
+        "hi": "अंकों का योग 9 से कटना चाहिए। 3+4+2+9 = 18, जो 9 से विभाज्य है।"
+      }
+    },
+    {
+      "id": "gd-m16",
+      "section": "maths",
+      "topic": "ci",
+      "topicName": {
+        "en": "Compound Interest",
+        "hi": "चक्रवृद्धि ब्याज"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "What is the principal amount if the simple interest for 2 years at 10% per annum is ₹400?",
+        "hi": "यदि 10% वार्षिक दर से 2 वर्ष का साधारण ब्याज ₹400 है, तो मूलधन क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "₹1,800",
+          "₹2,000",
+          "₹2,500",
+          "₹2,200"
+        ],
+        "hi": [
+          "₹1,800",
+          "₹2,000",
+          "₹2,500",
+          "₹2,200"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "P = (SI × 100) / (R × T) = (400 × 100) / (10 × 2) = 40000 / 20 = ₹2,000.",
+        "hi": "मूलधन = (400 × 100) / (10 × 2) = ₹2,000।"
+      }
+    },
+    {
+      "id": "gd-m17",
+      "section": "maths",
+      "topic": "trains",
+      "topicName": {
+        "en": "Speed of Train",
+        "hi": "ट्रेन की चाल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "A train travels 300 km in 5 hours. What is its speed in km/h?",
+        "hi": "एक ट्रेन 5 घंटे में 300 किमी की दूरी तय करती है। उसकी चाल किमी/घंटा में क्या होगी?"
+      },
+      "options": {
+        "en": [
+          "50 km/h",
+          "65 km/h",
+          "60 km/h",
+          "70 km/h"
+        ],
+        "hi": [
+          "50 किमी/घंटा",
+          "65 किमी/घंटा",
+          "60 किमी/घंटा",
+          "70 किमी/घंटा"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Speed = Distance / Time = 300 / 5 = 60 km/h.",
+        "hi": "चाल = दूरी / समय = 300 / 5 = 60 किमी/घंटा।"
+      }
+    },
+    {
+      "id": "gd-m18",
+      "section": "maths",
+      "topic": "pipes",
+      "topicName": {
+        "en": "Pipes and Cisterns",
+        "hi": "नल और हौज"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "A pipe can fill a pool in 4 hours. How much of the pool does it fill in 1 hour?",
+        "hi": "एक नल किसी कुंड को 4 घंटे में भर सकता है। 1 घंटे में वह कुंड का कितना भाग भरेगा?"
+      },
+      "options": {
+        "en": [
+          "1/2",
+          "3/4",
+          "1/4",
+          "1/3"
+        ],
+        "hi": [
+          "1/2",
+          "3/4",
+          "1/4",
+          "1/3"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "In 1 hour, it fills 1/4 of the total volume.",
+        "hi": "1 घंटे में वह कुंड का 1/4 भाग भरेगा।"
+      }
+    },
+    {
+      "id": "gd-m19",
+      "section": "maths",
+      "topic": "decimals",
+      "topicName": {
+        "en": "Decimals",
+        "hi": "दशमलव"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Compute: 0.05 × 0.2",
+        "hi": "गणना कीजिए: 0.05 × 0.2"
+      },
+      "options": {
+        "en": [
+          "0.1",
+          "0.001",
+          "0.02",
+          "0.01"
+        ],
+        "hi": [
+          "0.1",
+          "0.001",
+          "0.02",
+          "0.01"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "5 × 2 = 10. There are 2 + 1 = 3 decimal places -> 0.010 = 0.01.",
+        "hi": "0.05 × 0.2 = 0.01।"
+      }
+    },
+    {
+      "id": "gd-m20",
+      "section": "maths",
+      "topic": "averages",
+      "topicName": {
+        "en": "Average of Numbers",
+        "hi": "संख्याओं का औसत"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "The sum of 4 numbers is 120. What is their average?",
+        "hi": "4 संख्याओं का योग 120 है। उनका औसत क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "30",
+          "25",
+          "35",
+          "40"
+        ],
+        "hi": [
+          "30",
+          "25",
+          "35",
+          "40"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Average = 120 / 4 = 30.",
+        "hi": "औसत = 120 / 4 = 30।"
+      }
+    }
+  ]
+}

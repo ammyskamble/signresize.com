@@ -1,0 +1,414 @@
+{
+  "id": "upsc-prelims-csat-mock-1",
+  "slug": "csat-paper-2-mock-test-1",
+  "exam": "upsc-prelims",
+  "examTitle": {
+    "en": "UPSC Civil Services Prelims (IAS / IPS / IFS)",
+    "hi": "यूपीएससी सिविल सेवा प्रारंभिक परीक्षा (IAS / IPS / IFS)"
+  },
+  "title": {
+    "en": "UPSC Prelims CSAT Paper-II Qualifying Mini-Mock (Maths & Reasoning)",
+    "hi": "यूपीएससी प्रारंभिक CSAT पेपर-II क्वालीफाइंग मिनी-मॉक (गणित एवं तर्कशक्ति)"
+  },
+  "subtitle": {
+    "en": "20 CSAT Numeracy & Logical Reasoning Questions, 30 Minutes, 33% Qualifying Benchmark",
+    "hi": "20 CSAT संख्यात्मक एवं तार्किक प्रश्न, 30 मिनट, 33% क्वालीफाइंग लक्ष्य"
+  },
+  "type": "sectional",
+  "interfaceStyle": "neutral",
+  "brandShort": "UPSC",
+  "languages": ["en", "hi"],
+  "durationMin": 30,
+  "marksPerCorrect": 2.5,
+  "negativeMark": 0.8333333333333334,
+  "qualifyingPct": 33,
+  "sections": [
+    { "id": "quant", "name": { "en": "Basic Numeracy & DI", "hi": "आधारभूत संख्यात्मक एवं DI" }, "questionCount": 12 },
+    { "id": "reasoning", "name": { "en": "Logical Reasoning & Analytical Ability", "hi": "तार्किक एवं विश्लेषणात्मक क्षमता" }, "questionCount": 8 }
+  ],
+  "categories": [
+    { "id": "QUAL", "label": { "en": "CSAT Qualifying (33% Min)", "hi": "CSAT पात्रता (न्यूनतम 33%)" }, "cutoff": 16.5 }
+  ],
+  "questions": [
+    {
+      "id": "csat-q-1",
+      "section": "quant",
+      "topic": "number-system",
+      "topicName": { "en": "Number System", "hi": "संख्या पद्धति" },
+      "text": {
+        "en": "What is the remainder when 2^100 is divided by 3?",
+        "hi": "जब 2^100 को 3 से विभाजित किया जाता है, तो शेषफल क्या होगा?"
+      },
+      "options": {
+        "en": ["0", "1", "2", "3"],
+        "hi": ["0", "1", "2", "3"]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "2 ≡ -1 (mod 3), so 2^100 ≡ (-1)^100 = 1 (mod 3).",
+        "hi": "2 ≡ -1 (mod 3), इसलिए 2^100 ≡ (-1)^100 = 1 (mod 3)।"
+      }
+    },
+    {
+      "id": "csat-q-2",
+      "section": "quant",
+      "topic": "number-system",
+      "topicName": { "en": "Number System", "hi": "संख्या पद्धति" },
+      "text": {
+        "en": "How many zeroes appear at the end of 50! (50 factorial)?",
+        "hi": "50! (50 फैक्टोरियल) के अंत में कितने शून्य होंगे?"
+      },
+      "options": {
+        "en": ["10", "11", "12", "13"],
+        "hi": ["10", "11", "12", "13"]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Trailing zeroes = floor(50/5) + floor(50/25) = 10 + 2 = 12.",
+        "hi": "अंतिम शून्यों की संख्या = floor(50/5) + floor(50/25) = 10 + 2 = 12।"
+      }
+    },
+    {
+      "id": "csat-q-3",
+      "section": "quant",
+      "topic": "percentage",
+      "topicName": { "en": "Percentage", "hi": "प्रतिशत" },
+      "text": {
+        "en": "If the price of sugar increases by 25%, by what percent must a household reduce consumption so expenditure stays unchanged?",
+        "hi": "यदि चीनी की कीमत में 25% की वृद्धि होती है, तो व्यय अपरिवर्तित रखने के लिए खपत में कितने प्रतिशत की कमी करनी होगी?"
+      },
+      "options": {
+        "en": ["20%", "25%", "16.67%", "15%"],
+        "hi": ["20%", "25%", "16.67%", "15%"]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Reduction = [25 / (100 + 25)] × 100 = (25/125) × 100 = 20%.",
+        "hi": "कमी % = [25 / (100 + 25)] × 100 = 20%।"
+      }
+    },
+    {
+      "id": "csat-q-4",
+      "section": "quant",
+      "topic": "combinatorics",
+      "topicName": { "en": "Permutations & Combinations", "hi": "क्रमचय एवं संचय" },
+      "text": {
+        "en": "How many distinct 3-digit numbers can be formed using digits 1, 2, 3, 4, 5 without repetition?",
+        "hi": "अंक 1, 2, 3, 4, 5 का प्रयोग बिना दोहराव के करके कितनी भिन्न 3-अंकीय संख्याएँ बनाई जा सकती हैं?"
+      },
+      "options": {
+        "en": ["125", "20", "45", "60"],
+        "hi": ["125", "20", "45", "60"]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Without repetition: 5 × 4 × 3 = 60 distinct 3-digit numbers.",
+        "hi": "बिना दोहराव के: 5 × 4 × 3 = 60 संख्याएँ।"
+      }
+    },
+    {
+      "id": "csat-q-5",
+      "section": "quant",
+      "topic": "speed-distance",
+      "topicName": { "en": "Speed, Time & Distance", "hi": "चाल, समय एवं दूरी" },
+      "text": {
+        "en": "A person travels A to B at 40 km/h and returns B to A at 60 km/h. What is the average speed for the whole journey?",
+        "hi": "एक व्यक्ति A से B तक 40 किमी/घंटा से जाता है और B से A तक 60 किमी/घंटा से लौटता है। पूरी यात्रा की औसत चाल क्या है?"
+      },
+      "options": {
+        "en": ["50 km/h", "48 km/h", "45 km/h", "52 km/h"],
+        "hi": ["50 किमी/घंटा", "48 किमी/घंटा", "45 किमी/घंटा", "52 किमी/घंटा"]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Average speed = (2 × 40 × 60) / (40 + 60) = 4800 / 100 = 48 km/h.",
+        "hi": "औसत चाल = (2 × 40 × 60) / (40 + 60) = 48 किमी/घंटा।"
+      }
+    },
+    {
+      "id": "csat-q-6",
+      "section": "quant",
+      "topic": "time-work",
+      "topicName": { "en": "Time & Work", "hi": "समय एवं कार्य" },
+      "text": {
+        "en": "A can complete a task in 12 days and B in 18 days. Working together, in how many days will they finish it?",
+        "hi": "A एक कार्य को 12 दिनों में और B उसे 18 दिनों में पूरा कर सकता है। दोनों मिलकर कार्य कितने दिनों में पूरा करेंगे?"
+      },
+      "options": {
+        "en": ["7.2 days", "6.5 days", "8.0 days", "9.0 days"],
+        "hi": ["7.2 दिन", "6.5 दिन", "8.0 दिन", "9.0 दिन"]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Combined rate = 1/12 + 1/18 = 5/36. Time = 36/5 = 7.2 days.",
+        "hi": "संयुक्त कार्य दर = 1/12 + 1/18 = 5/36। समय = 36/5 = 7.2 दिन।"
+      }
+    },
+    {
+      "id": "csat-q-7",
+      "section": "quant",
+      "topic": "ratio",
+      "topicName": { "en": "Ratio & Mixtures", "hi": "अनुपात एवं मिश्रण" },
+      "text": {
+        "en": "A 45-litre mixture has milk and water in the ratio 4:1. How many litres of water must be added to make the ratio 3:2?",
+        "hi": "45 लीटर मिश्रण में दूध और पानी का अनुपात 4:1 है। अनुपात को 3:2 बनाने के लिए कितना लीटर पानी मिलाना होगा?"
+      },
+      "options": {
+        "en": ["12 litres", "14 litres", "15 litres", "18 litres"],
+        "hi": ["12 लीटर", "14 लीटर", "15 लीटर", "18 लीटर"]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Milk = 36 L, Water = 9 L. To make 36 / (9 + w) = 3/2 => 72 = 27 + 3w => w = 15 litres.",
+        "hi": "दूध = 36 ली, पानी = 9 ली। 36 / (9 + w) = 3/2 => w = 15 लीटर।"
+      }
+    },
+    {
+      "id": "csat-q-8",
+      "section": "quant",
+      "topic": "probability",
+      "topicName": { "en": "Probability", "hi": "प्रायिकता" },
+      "text": {
+        "en": "Two fair dice are thrown simultaneously. What is the probability of getting a sum of 9?",
+        "hi": "दो निष्पक्ष पासे एक साथ फेंके जाते हैं। योग 9 आने की प्रायिकता क्या है?"
+      },
+      "options": {
+        "en": ["1/6", "1/12", "1/8", "1/9"],
+        "hi": ["1/6", "1/12", "1/8", "1/9"]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Favourable pairs: (3,6), (4,5), (5,4), (6,3) = 4 out of 36 outcomes => 4/36 = 1/9.",
+        "hi": "अनुकूल युग्म = 4 [(3,6), (4,5), (5,4), (6,3)]। प्रायिकता = 4/36 = 1/9।"
+      }
+    },
+    {
+      "id": "csat-q-9",
+      "section": "quant",
+      "topic": "average",
+      "topicName": { "en": "Averages", "hi": "औसत" },
+      "text": {
+        "en": "The average weight of 10 students is 50 kg. When a teacher joins, the average increases to 52 kg. What is the teacher's weight?",
+        "hi": "10 छात्रों का औसत वजन 50 किग्रा है। शिक्षक के शामिल होने पर औसत 52 किग्रा हो जाता है। शिक्षक का वजन क्या है?"
+      },
+      "options": {
+        "en": ["72 kg", "70 kg", "68 kg", "74 kg"],
+        "hi": ["72 किग्रा", "70 किग्रा", "68 किग्रा", "74 किग्रा"]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Teacher's weight = (11 × 52) - (10 × 50) = 572 - 500 = 72 kg.",
+        "hi": "शिक्षक का वजन = (11 × 52) - (10 × 50) = 572 - 500 = 72 किग्रा।"
+      }
+    },
+    {
+      "id": "csat-q-10",
+      "section": "quant",
+      "topic": "mensuration",
+      "topicName": { "en": "Geometry & Mensuration", "hi": "ज्यामिति एवं क्षेत्रमिति" },
+      "text": {
+        "en": "If the radius of a circle is doubled, by what percentage does its area increase?",
+        "hi": "यदि किसी वृत्त की त्रिज्या दोगुनी कर दी जाए, तो उसके क्षेत्रफल में कितने प्रतिशत वृद्धि होगी?"
+      },
+      "options": {
+        "en": ["200%", "300%", "400%", "100%"],
+        "hi": ["200%", "300%", "400%", "100%"]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "New area = π(2r)^2 = 4πr^2. Increase = 3πr^2, which is +300%.",
+        "hi": "नया क्षेत्रफल = 4πr^2। वृद्धि = 3πr^2 अर्थात् 300%।"
+      }
+    },
+    {
+      "id": "csat-q-11",
+      "section": "quant",
+      "topic": "number-system",
+      "topicName": { "en": "Number System", "hi": "संख्या पद्धति" },
+      "text": {
+        "en": "What is the unit digit of 7^2025?",
+        "hi": "7^2025 का इकाई अंक क्या होगा?"
+      },
+      "options": {
+        "en": ["1", "3", "7", "9"],
+        "hi": ["1", "3", "7", "9"]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Powers of 7 repeat unit digits every 4 steps (7, 9, 3, 1). 2025 mod 4 = 1, so unit digit is 7^1 = 7.",
+        "hi": "7 की घात का चक्र 4 है (7, 9, 3, 1)। 2025 mod 4 = 1, अतः इकाई अंक 7 होगा।"
+      }
+    },
+    {
+      "id": "csat-q-12",
+      "section": "quant",
+      "topic": "simple-interest",
+      "topicName": { "en": "Compound Interest", "hi": "चक्रवृद्धि ब्याज" },
+      "text": {
+        "en": "A sum of money doubles itself in 5 years at compound interest. In how many years will it become 8 times?",
+        "hi": "चक्रवृद्धि ब्याज पर कोई धनराशि 5 वर्षों में दोगुनी हो जाती है। यह कितने वर्षों में 8 गुनी हो जाएगी?"
+      },
+      "options": {
+        "en": ["20 years", "12 years", "10 years", "15 years"],
+        "hi": ["20 वर्ष", "12 वर्ष", "10 वर्ष", "15 वर्ष"]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "8 = 2^3, so it takes 3 doubling periods: 3 × 5 = 15 years.",
+        "hi": "8 = 2^3, अतः 3 दोगुनी अवधि लगेंगी: 3 × 5 = 15 वर्ष।"
+      }
+    },
+    {
+      "id": "csat-r-1",
+      "section": "reasoning",
+      "topic": "data-sufficiency",
+      "topicName": { "en": "Data Sufficiency", "hi": "आँकड़ा पर्याप्तता" },
+      "text": {
+        "en": "Question: Is X > Y?\nStatement I: X^2 > Y^2\nStatement II: X > 0 and Y < 0",
+        "hi": "प्रश्न: क्या X > Y है?\nकथन I: X^2 > Y^2\nकथन II: X > 0 तथा Y < 0"
+      },
+      "options": {
+        "en": ["Statement II alone is sufficient", "Statement I alone is sufficient", "Both I and II together are required", "Neither I nor II is sufficient"],
+        "hi": ["केवल कथन II पर्याप्त है", "केवल कथन I पर्याप्त है", "I और II दोनों आवश्यक हैं", "न तो I न ही II पर्याप्त है"]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "From II alone, any positive number X is always greater than any negative number Y.",
+        "hi": "केवल कथन II से ही स्पष्ट है कि कोई भी धनात्मक संख्या X, ऋणात्मक संख्या Y से बड़ी होती है।"
+      }
+    },
+    {
+      "id": "csat-r-2",
+      "section": "reasoning",
+      "topic": "syllogism",
+      "topicName": { "en": "Syllogism", "hi": "न्याय निगमन" },
+      "text": {
+        "en": "Statements: All pens are books. Some books are pencils.\nConclusions: I. Some pens are pencils. II. All books are pens.",
+        "hi": "कथन: सभी पेन किताबें हैं। कुछ किताबें पेंसिल हैं।\nनिष्कर्ष: I. कुछ पेन पेंसिल हैं। II. सभी किताबें पेन हैं।"
+      },
+      "options": {
+        "en": ["Only I follows", "Only II follows", "Both I and II follow", "Neither I nor II follows"],
+        "hi": ["केवल I अनुसरण करता है", "केवल II अनुसरण करता है", "I और II दोनों अनुसरण करते हैं", "न तो I और न ही II अनुसरण करता है"]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Neither conclusion follows necessarily: pencils may overlap only with non-pen books, and 'All A are B' does not imply 'All B are A'.",
+        "hi": "न तो निष्कर्ष I और न ही II निश्चित रूप से निकलता है।"
+      }
+    },
+    {
+      "id": "csat-r-3",
+      "section": "reasoning",
+      "topic": "series",
+      "topicName": { "en": "Number Series", "hi": "संख्या श्रृंखला" },
+      "text": {
+        "en": "Find the next term in the series: 2, 6, 12, 20, 30, ?",
+        "hi": "श्रृंखला का अगला पद ज्ञात कीजिए: 2, 6, 12, 20, 30, ?"
+      },
+      "options": {
+        "en": ["40", "42", "36", "44"],
+        "hi": ["40", "42", "36", "44"]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Differences are +4, +6, +8, +10, so next is 30 + 12 = 42 (or n(n+1): 6×7 = 42).",
+        "hi": "अंतर +4, +6, +8, +10, +12 है। अतः 30 + 12 = 42।"
+      }
+    },
+    {
+      "id": "csat-r-4",
+      "section": "reasoning",
+      "topic": "clocks",
+      "topicName": { "en": "Clocks & Angles", "hi": "घड़ी एवं कोण" },
+      "text": {
+        "en": "What is the acute angle between the hour hand and minute hand at 3:30?",
+        "hi": "3:30 बजे घंटे और मिनट की सुइयों के बीच न्यून कोण कितना होगा?"
+      },
+      "options": {
+        "en": ["90°", "60°", "75°", "105°"],
+        "hi": ["90°", "60°", "75°", "105°"]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Angle = |30H - 5.5M| = |90 - 165| = 75°.",
+        "hi": "कोण = |30H - 5.5M| = |90 - 165| = 75°।"
+      }
+    },
+    {
+      "id": "csat-r-5",
+      "section": "reasoning",
+      "topic": "calendar",
+      "topicName": { "en": "Calendar", "hi": "कैलेंडर" },
+      "text": {
+        "en": "If 1st January of a non-leap year is Monday, what day of the week is 31st December of the same year?",
+        "hi": "यदि किसी सामान्य (गैर-लीप) वर्ष की 1 जनवरी को सोमवार है, तो उसी वर्ष की 31 दिसंबर को कौन-सा दिन होगा?"
+      },
+      "options": {
+        "en": ["Monday", "Tuesday", "Sunday", "Wednesday"],
+        "hi": ["सोमवार", "मंगलवार", "रविवार", "बुधवार"]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "An ordinary year has 365 days = 52 weeks + 1 day, so 1 Jan and 31 Dec fall on the exact same weekday (Monday).",
+        "hi": "सामान्य वर्ष में 365 दिन (52 सप्ताह + 1 दिन) होते हैं, इसलिए 1 जनवरी और 31 दिसंबर को समान दिन (सोमवार) होता है।"
+      }
+    },
+    {
+      "id": "csat-r-6",
+      "section": "reasoning",
+      "topic": "coding",
+      "topicName": { "en": "Coding-Decoding", "hi": "कोडिंग-डिकोडिंग" },
+      "text": {
+        "en": "In a certain code, UPSC is written as VQTD. How is IAS written in that code?",
+        "hi": "किसी कूट भाषा में UPSC को VQTD लिखा जाता है। उसी कूट में IAS को कैसे लिखा जाएगा?"
+      },
+      "options": {
+        "en": ["JBR", "JBT", "HZT", "KCU"],
+        "hi": ["JBR", "JBT", "HZT", "KCU"]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Each letter shifts +1 forward: I->J, A->B, S->T => JBT.",
+        "hi": "प्रत्येक अक्षर +1 आगे बढ़ता है: I->J, A->B, S->T => JBT।"
+      }
+    },
+    {
+      "id": "csat-r-7",
+      "section": "reasoning",
+      "topic": "blood-relations",
+      "topicName": { "en": "Blood Relations", "hi": "रक्त संबंध" },
+      "text": {
+        "en": "Pointing to a photograph, Ravi says, 'He is the son of my father's only daughter.' How is Ravi related to the person in the photograph?",
+        "hi": "एक तस्वीर की ओर इशारा करते हुए रवि ने कहा, 'वह मेरे पिता की इकलौती पुत्री का पुत्र है।' तस्वीर वाले व्यक्ति से रवि का क्या संबंध है?"
+      },
+      "options": {
+        "en": ["Father", "Brother", "Maternal Uncle (Mama)", "Cousin"],
+        "hi": ["पिता", "भाई", "मामा", "चचेरा भाई"]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Ravi's father's only daughter is Ravi's sister. Her son is Ravi's nephew, so Ravi is his Maternal Uncle.",
+        "hi": "रवि के पिता की इकलौती पुत्री रवि की बहन है, अतः बहन के पुत्र का रवि मामा है।"
+      }
+    },
+    {
+      "id": "csat-r-8",
+      "section": "reasoning",
+      "topic": "direction",
+      "topicName": { "en": "Direction Sense", "hi": "दिशा परीक्षण" },
+      "text": {
+        "en": "A walks 6 km North, then turns right and walks 8 km. How far is A from the starting point?",
+        "hi": "A उत्तर की ओर 6 किमी चलता है, फिर दाएँ मुड़कर 8 किमी चलता है। A प्रारंभिक बिंदु से कितनी दूरी पर है?"
+      },
+      "options": {
+        "en": ["14 km", "12 km", "9 km", "10 km"],
+        "hi": ["14 किमी", "12 किमी", "9 किमी", "10 किमी"]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "By Pythagoras theorem: sqrt(6^2 + 8^2) = sqrt(36 + 64) = 10 km.",
+        "hi": "पाइथागोरस प्रमेय से: sqrt(6^2 + 8^2) = 10 किमी।"
+      }
+    }
+  ]
+}

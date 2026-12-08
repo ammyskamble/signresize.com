@@ -8,18 +8,39 @@ import rrbNtpcGa from './rrb-ntpc-cbt1-ga.json';
 
 // SSC CGL manifests
 import sscCglMock1 from './ssc-cgl-tier1-mock-1.json';
+import sscCglQuant from './ssc-cgl-tier1-quant.json';
+import sscCglReasoning from './ssc-cgl-tier1-reasoning.json';
+import sscCglEnglish from './ssc-cgl-tier1-english.json';
+import sscCglGa from './ssc-cgl-tier1-ga.json';
 
 // SSC GD manifests
 import sscGdMock1 from './ssc-gd-cbt-mock-1.json';
+import sscGdMaths from './ssc-gd-maths.json';
+import sscGdReasoning from './ssc-gd-reasoning.json';
+import sscGdGk from './ssc-gd-gk.json';
 
 // RRB Group D manifests
 import rrbGroupDMock1 from './rrb-group-d-cbt-mock-1.json';
+import rrbGroupDScience from './rrb-group-d-science.json';
+import rrbGroupDMaths from './rrb-group-d-maths.json';
+import rrbGroupDReasoning from './rrb-group-d-reasoning.json';
 
 // MPSC Combined Prelims (Group B & C) manifests
 import mpscCombinedMock1 from './mpsc-combined-prelims-mock-1.json';
+import mpscCombinedPolityHistory from './mpsc-combined-polity-history-sectional.json';
+
+// UPSC Defence (NDA I & CDS I) manifests
+import upscNdaCdsGkMock1 from './upsc-nda-cds-gk-mock-1.json';
+
+// IBPS / SBI Clerk Prelims manifests
+import ibpsSbiClerkMock1 from './ibps-sbi-clerk-prelims-mock-1.json';
 
 // UPSC Civil Services Prelims manifests
 import upscGs1Mock1 from './upsc-prelims-gs1-mock-1.json';
+import upscCsatMock1 from './upsc-prelims-csat-mock-1.json';
+
+// UPTET 2026 manifests
+import uptetPaper1Mock1 from './uptet-2026-paper1-mock-1.json';
 
 export const allMockTests: Record<string, TestManifest> = {
   'cbt-1-mock-test-1': rrbNtpcMock1 as unknown as TestManifest,
@@ -27,10 +48,25 @@ export const allMockTests: Record<string, TestManifest> = {
   'cbt-1-reasoning-sectional-test': rrbNtpcReasoning as unknown as TestManifest,
   'cbt-1-ga-sectional-test': rrbNtpcGa as unknown as TestManifest,
   'ssc-cgl-tier-1-mock-test-1': sscCglMock1 as unknown as TestManifest,
+  'ssc-cgl-tier-1-quant-sectional-test': sscCglQuant as unknown as TestManifest,
+  'ssc-cgl-tier-1-reasoning-sectional-test': sscCglReasoning as unknown as TestManifest,
+  'ssc-cgl-tier-1-english-sectional-test': sscCglEnglish as unknown as TestManifest,
+  'ssc-cgl-tier-1-ga-sectional-test': sscCglGa as unknown as TestManifest,
   'ssc-gd-cbt-mock-test-1': sscGdMock1 as unknown as TestManifest,
+  'ssc-gd-cbt-maths-sectional-test': sscGdMaths as unknown as TestManifest,
+  'ssc-gd-cbt-reasoning-sectional-test': sscGdReasoning as unknown as TestManifest,
+  'ssc-gd-cbt-gk-sectional-test': sscGdGk as unknown as TestManifest,
   'rrb-group-d-cbt-mock-test-1': rrbGroupDMock1 as unknown as TestManifest,
+  'rrb-group-d-cbt-science-sectional-test': rrbGroupDScience as unknown as TestManifest,
+  'rrb-group-d-cbt-maths-sectional-test': rrbGroupDMaths as unknown as TestManifest,
+  'rrb-group-d-cbt-reasoning-sectional-test': rrbGroupDReasoning as unknown as TestManifest,
   'mpsc-combined-prelims-mock-test-1': mpscCombinedMock1 as unknown as TestManifest,
+  'mpsc-combined-polity-history-sectional-test': mpscCombinedPolityHistory as unknown as TestManifest,
+  'upsc-nda-cds-gat-gs-mock-test-1': upscNdaCdsGkMock1 as unknown as TestManifest,
   'upsc-prelims-gs1-mock-test-1': upscGs1Mock1 as unknown as TestManifest,
+  'upsc-prelims-csat-paper-2-mock-test-1': upscCsatMock1 as unknown as TestManifest,
+  'uptet-2026-paper-1-mock-test-1': uptetPaper1Mock1 as unknown as TestManifest,
+  'ibps-sbi-clerk-prelims-mock-test-1': ibpsSbiClerkMock1 as unknown as TestManifest,
 };
 
 export const testsByExam: Record<string, TestManifest[]> = {
@@ -42,18 +78,39 @@ export const testsByExam: Record<string, TestManifest[]> = {
   ],
   'ssc-cgl': [
     sscCglMock1 as unknown as TestManifest,
+    sscCglQuant as unknown as TestManifest,
+    sscCglReasoning as unknown as TestManifest,
+    sscCglEnglish as unknown as TestManifest,
+    sscCglGa as unknown as TestManifest,
   ],
   'ssc-gd': [
     sscGdMock1 as unknown as TestManifest,
+    sscGdMaths as unknown as TestManifest,
+    sscGdReasoning as unknown as TestManifest,
+    sscGdGk as unknown as TestManifest,
   ],
   'rrb-group-d': [
     rrbGroupDMock1 as unknown as TestManifest,
+    rrbGroupDScience as unknown as TestManifest,
+    rrbGroupDMaths as unknown as TestManifest,
+    rrbGroupDReasoning as unknown as TestManifest,
   ],
   'mpsc-combined': [
     mpscCombinedMock1 as unknown as TestManifest,
+    mpscCombinedPolityHistory as unknown as TestManifest,
+  ],
+  'upsc-nda-cds': [
+    upscNdaCdsGkMock1 as unknown as TestManifest,
   ],
   'upsc-prelims': [
     upscGs1Mock1 as unknown as TestManifest,
+    upscCsatMock1 as unknown as TestManifest,
+  ],
+  'uptet-2026': [
+    uptetPaper1Mock1 as unknown as TestManifest,
+  ],
+  'ibps-sbi-clerk': [
+    ibpsSbiClerkMock1 as unknown as TestManifest,
   ],
 };
 
@@ -374,6 +431,106 @@ export const examsMetadata: Record<string, ExamInfo> = {
     languages: ['en', 'hi'],
     documentToolUrl: '/upsc-photo-resize/',
     documentToolLabel: 'Resize UPSC Photo & Signature',
+  },
+  'uptet-2026': {
+    id: 'uptet-2026',
+    slug: 'uptet-2026',
+    name: {
+      en: 'UPTET 2026 Paper I (UPESSC Advt. 10/2026)',
+      hi: 'यूपीटीईटी 2026 पेपर-I (UPESSC विज्ञापन 10/2026)',
+    },
+    authority: 'Uttar Pradesh Education Service Selection Commission (UPESSC)',
+    officialNotice: 'Advt. No. 10/2026 · Exam 26–27 Feb 2027',
+    badge: 'Teaching TET',
+    description: {
+      en: 'Practice UPTET 2026 Paper I (Classes 1–5) questions covering Child Development & Pedagogy, Mathematics, EVS, and Hindi/English with zero negative marking and 60% General / 55% reserved qualifying target.',
+      hi: 'UPTET 2026 पेपर-I (कक्षा 1–5) के लिए बाल विकास, गणित, पर्यावरण अध्ययन और भाषा का अभ्यास करें — कोई नकारात्मक अंकन नहीं, सामान्य के लिए 60% व आरक्षित वर्ग के लिए 55% पात्रता लक्ष्य।',
+    },
+    patternSummary: {
+      totalQuestions: 30,
+      totalMarks: 30,
+      durationMin: 30,
+      negativeMarkingText: 'None (0 negative marking)',
+      marksPerCorrect: 1,
+      negativeMark: 0,
+    },
+    patternTable: [
+      { sectionName: { en: 'Child Development & Pedagogy', hi: 'बाल विकास एवं शिक्षण शास्त्र' }, questions: 10, marks: 10, negativeMarkText: '0 (None)', timeText: '30 Minutes (Diagnostic)' },
+      { sectionName: { en: 'Mathematics', hi: 'गणित' }, questions: 8, marks: 8, negativeMarkText: '0 (None)' },
+      { sectionName: { en: 'Environmental Studies (EVS)', hi: 'पर्यावरण अध्ययन' }, questions: 7, marks: 7, negativeMarkText: '0 (None)' },
+      { sectionName: { en: 'Language (Hindi & English)', hi: 'भाषा (हिंदी एवं अंग्रेजी)' }, questions: 5, marks: 5, negativeMarkText: '0 (None)' },
+    ],
+    categoryCutoffs: { UR: 18, OBC: 16.5, EWS: 18, SC: 16.5, ST: 16.5 },
+    categories: (uptetPaper1Mock1 as unknown as TestManifest).categories,
+    languages: ['en', 'hi'],
+    documentToolUrl: '/uptet-photo-signature-resize/',
+    documentToolLabel: 'Resize UPTET Photo (20–50 KB) & Sign',
+  },
+  'upsc-nda-cds': {
+    id: 'upsc-nda-cds',
+    slug: 'upsc-nda-cds',
+    name: {
+      en: 'UPSC NDA I & CDS I 2027 (Defence GS / GAT)',
+      hi: 'यूपीएससी एनडीए-I एवं सीडीएस-I 2027 (रक्षा सामान्य ज्ञान)',
+    },
+    authority: 'Union Public Service Commission (UPSC)',
+    officialNotice: 'Notice 3/2027-NDA-I & 4/2027-CDS-I · Closes 22 Dec 2026',
+    badge: 'UPSC Defence',
+    description: {
+      en: 'Free bilingual General Studies & Science diagnostic mock for UPSC NDA & NA (I) and CDS (I) 2027 (Exam 11 Apr 2027). Features -1/3 negative marking and worked solutions without login.',
+      hi: 'UPSC NDA (I) एवं CDS (I) 2027 (परीक्षा 11 अप्रैल 2027) के लिए निःशुल्क सामान्य ज्ञान एवं विज्ञान मॉक टेस्ट — बिना लॉगिन, -1/3 नकारात्मक अंकन एवं व्याख्या सहित।',
+    },
+    patternSummary: {
+      totalQuestions: 20,
+      totalMarks: 20,
+      durationMin: 25,
+      negativeMarkingText: '-0.33 (1/3 of mark)',
+      marksPerCorrect: 1,
+      negativeMark: 1 / 3,
+    },
+    patternTable: [
+      { sectionName: { en: 'General Science & Defence', hi: 'सामान्य विज्ञान एवं रक्षा' }, questions: 8, marks: 8, negativeMarkText: '-0.33', timeText: '25 Minutes (Starter Mock)' },
+      { sectionName: { en: 'Indian Polity & Constitution', hi: 'भारतीय राजव्यवस्था' }, questions: 6, marks: 6, negativeMarkText: '-0.33' },
+      { sectionName: { en: 'Geography & History', hi: 'भूगोल एवं इतिहास' }, questions: 6, marks: 6, negativeMarkText: '-0.33' },
+    ],
+    categoryCutoffs: { UR: 12, OBC: 12, EWS: 12, SC: 11, ST: 11 },
+    categories: (upscNdaCdsGkMock1 as unknown as TestManifest).categories,
+    languages: ['en', 'hi'],
+    documentToolUrl: '/cds-photo-resize/',
+    documentToolLabel: 'Resize NDA / CDS Photo & Triple Sign',
+  },
+  'ibps-sbi-clerk': {
+    id: 'ibps-sbi-clerk',
+    slug: 'ibps-sbi-clerk',
+    name: {
+      en: 'IBPS & SBI Clerk / PO Prelims (Banking)',
+      hi: 'आईबीपीएस एवं एसबीआई क्लर्क / पीओ प्रारंभिक परीक्षा',
+    },
+    authority: 'Institute of Banking Personnel Selection (IBPS) & SBI',
+    officialNotice: 'IBPS CRP Clerk / PO & SBI Junior Associates Pattern',
+    badge: 'Banking CBT',
+    description: {
+      en: 'Practice high-speed Banking Prelims questions across Simplification, Number Series, Quadratic Equations, Only-a-Few Syllogism, Inequalities, Seating Puzzles, and English with -0.25 negative marking.',
+      hi: 'बैंकिंग प्रारंभिक परीक्षा (IBPS/SBI) के लिए सरलीकरण, नंबर सीरीज़, द्विघात समीकरण, सिलॉजिज्म, असमानता और अंग्रेजी का उच्च-गति अभ्यास (-0.25 नकारात्मक अंकन सहित)।',
+    },
+    patternSummary: {
+      totalQuestions: 25,
+      totalMarks: 25,
+      durationMin: 20,
+      negativeMarkingText: '-0.25 (1/4 of mark)',
+      marksPerCorrect: 1,
+      negativeMark: 0.25,
+    },
+    patternTable: [
+      { sectionName: { en: 'Quantitative Aptitude', hi: 'संख्यात्मक अभियोग्यता' }, questions: 10, marks: 10, negativeMarkText: '-0.25', timeText: '20 Minutes (Speed Mock)' },
+      { sectionName: { en: 'Reasoning Ability', hi: 'तर्कशक्ति योग्यता' }, questions: 10, marks: 10, negativeMarkText: '-0.25' },
+      { sectionName: { en: 'English Language', hi: 'अंग्रेजी भाषा' }, questions: 5, marks: 5, negativeMarkText: '-0.25' },
+    ],
+    categoryCutoffs: { UR: 18, OBC: 16.5, EWS: 16.5, SC: 14.5, ST: 13 },
+    categories: (ibpsSbiClerkMock1 as unknown as TestManifest).categories,
+    languages: ['en', 'hi'],
+    documentToolUrl: '/sbi-clerk-photo-resize/',
+    documentToolLabel: 'Resize SBI/IBPS Photo, Sign & Declaration',
   },
 };
 

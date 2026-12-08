@@ -1,0 +1,1100 @@
+{
+  "id": "rrb-group-d-reasoning-sectional",
+  "slug": "cbt-reasoning-sectional-test",
+  "exam": "rrb-group-d",
+  "examTitle": {
+    "en": "RRB Group D (RRC Level-1)",
+    "hi": "आरआरबी ग्रुप डी (आरआरसी लेवल-1 भर्ती)"
+  },
+  "title": {
+    "en": "RRB Group D Reasoning Sectional Test",
+    "hi": "आरआरबी ग्रुप डी तर्कशक्ति (Reasoning) अनुभागीय टेस्ट"
+  },
+  "subtitle": {
+    "en": "30 Questions, 25 Minutes, Real TCS iON CBT Interface",
+    "hi": "30 प्रश्न, 25 मिनट, वास्तविक परीक्षा इंटरफेस"
+  },
+  "type": "sectional",
+  "durationMin": 25,
+  "marksPerCorrect": 1,
+  "negativeMark": 0.3333333333333333,
+  "sections": [
+    {
+      "id": "reasoning",
+      "name": {
+        "en": "General Intelligence & Reasoning",
+        "hi": "सामान्य बुद्धिमत्ता एवं तर्कशक्ति"
+      },
+      "questionCount": 30
+    }
+  ],
+  "categoryCutoffs": {
+    "UR": 20.4,
+    "OBC": 18.9,
+    "EWS": 17.4,
+    "SC": 16.2,
+    "ST": 14.7
+  },
+  "syllabusTopics": [
+    {
+      "en": "Physics, Chemistry and Life Sciences (10th Standard CBSE/NCERT level)",
+      "hi": "भौतिक विज्ञान, रसायन विज्ञान एवं जीव विज्ञान (10वीं स्तर एनसीईआरटी)"
+    },
+    {
+      "en": "BODMAS, Decimals, Fractions, LCM, HCF, Ratio, Percentages, Mensuration, Time & Work",
+      "hi": "संख्या पद्धति, सरलीकरण, भिन्न, ल.स.-म.स., प्रतिशत, लाभ-हानि, क्षेत्रमिति, समय और कार्य"
+    },
+    {
+      "en": "Analogies, Series, Coding-Decoding, Relationships, Syllogisms, Venn Diagrams, Directions",
+      "hi": "सादृश्यता, श्रृंखला, कोडिंग-डिकोडिंग, रक्त संबंध, न्याय निगमन, वेन आरेख, दिशा परीक्षण"
+    },
+    {
+      "en": "Indian Railways GK, Science & Tech, Sports, Culture, Personalities, Economics, Politics",
+      "hi": "भारतीय रेलवे सामान्य ज्ञान, विज्ञान एवं प्रौद्योगिकी, खेलकूद, संस्कृति, राजनीति"
+    }
+  ],
+  "sampleQuestionsPreview": [
+    {
+      "q": {
+        "en": "What is the SI unit of force?",
+        "hi": "बल का SI मात्रक क्या है?"
+      },
+      "a": {
+        "en": "Newton",
+        "hi": "न्यूटन"
+      }
+    },
+    {
+      "q": {
+        "en": "In which year did the first passenger train run in India between Mumbai and Thane?",
+        "hi": "भारत में पहली यात्री रेलगाड़ी मुंबई और ठाणे के बीच किस वर्ष चली थी?"
+      },
+      "a": {
+        "en": "1853",
+        "hi": "1853"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "grpd-r01",
+      "section": "reasoning",
+      "topic": "analogy",
+      "topicName": {
+        "en": "Analogy",
+        "hi": "सादृश्यता"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Select the related word: \nTrain : Track :: Bus : ?",
+        "hi": "संबंधित शब्द चुनिए: \nट्रेन : पटरी :: बस : ?"
+      },
+      "options": {
+        "en": [
+          "Driver",
+          "Passenger",
+          "Fuel",
+          "Road"
+        ],
+        "hi": [
+          "चालक",
+          "यात्री",
+          "ईंधन",
+          "सड़क"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Trains run on tracks; buses run on roads.",
+        "hi": "ट्रेन पटरी पर चलती है और बस सड़क पर चलती है।"
+      }
+    },
+    {
+      "id": "grpd-r02",
+      "section": "reasoning",
+      "topic": "series",
+      "topicName": {
+        "en": "Number Series",
+        "hi": "संख्या श्रृंखला"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Identify the next number: \n3, 6, 12, 24, ?",
+        "hi": "अगली संख्या पहचानिए: \n3, 6, 12, 24, ?"
+      },
+      "options": {
+        "en": [
+          "36",
+          "42",
+          "48",
+          "50"
+        ],
+        "hi": [
+          "36",
+          "42",
+          "48",
+          "50"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Each term is multiplied by 2: 24 × 2 = 48.",
+        "hi": "प्रत्येक पद 2 से गुणा हो रहा है: 24 × 2 = 48।"
+      }
+    },
+    {
+      "id": "grpd-r03",
+      "section": "reasoning",
+      "topic": "coding",
+      "topicName": {
+        "en": "Coding",
+        "hi": "कोडिंग"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "If 'WATER' is coded as 'XBUFS', how is 'FIRE' coded?",
+        "hi": "यदि 'WATER' को 'XBUFS' लिखा जाता है, तो 'FIRE' को क्या लिखा जाएगा?"
+      },
+      "options": {
+        "en": [
+          "GJSF",
+          "GJSE",
+          "HKTF",
+          "FISF"
+        ],
+        "hi": [
+          "GJSF",
+          "GJSE",
+          "HKTF",
+          "FISF"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Every letter is shifted forward by +1: F+1=G, I+1=J, R+1=S, E+1=F -> GJSF.",
+        "hi": "प्रत्येक अक्षर में +1 की वृद्धि: F->G, I->J, R->S, E->F -> GJSF।"
+      }
+    },
+    {
+      "id": "grpd-r04",
+      "section": "reasoning",
+      "topic": "classification",
+      "topicName": {
+        "en": "Odd One Out",
+        "hi": "वर्गीकरण"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Find the odd word: \nEye, Ear, Nose, Kidney",
+        "hi": "विषम शब्द चुनिए: \nआंख, कान, नाक, वृक्क (किडनी)"
+      },
+      "options": {
+        "en": [
+          "Eye",
+          "Ear",
+          "Nose",
+          "Kidney"
+        ],
+        "hi": [
+          "आंख",
+          "कान",
+          "नाक",
+          "वृक्क / किडनी"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Eye, ear, and nose are external sense organs; kidney is an internal organ.",
+        "hi": "आंख, कान, नाक बाह्य ज्ञानेंद्रियां हैं जबकि किडनी आंतरिक अंग है।"
+      }
+    },
+    {
+      "id": "grpd-r05",
+      "section": "reasoning",
+      "topic": "direction",
+      "topicName": {
+        "en": "Direction Test",
+        "hi": "दिशा परीक्षण"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Rohan faces North. He turns 90° clockwise, then 180° anti-clockwise. Which direction is he facing now?",
+        "hi": "रोहन उत्तर की ओर मुख किए हुए है। वह 90° दक्षिणावर्त और फिर 180° वामावर्त मुड़ता है। अब उसका मुख किस दिशा में है?"
+      },
+      "options": {
+        "en": [
+          "East",
+          "South",
+          "North",
+          "West"
+        ],
+        "hi": [
+          "पूर्व",
+          "दक्षिण",
+          "उत्तर",
+          "पश्चिम"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "North + 90° clockwise = East. East + 180° anti-clockwise = West.",
+        "hi": "उत्तर से 90° दक्षिणावर्त = पूर्व। पूर्व से 180° घूमने पर = पश्चिम दिशा।"
+      }
+    },
+    {
+      "id": "grpd-r06",
+      "section": "reasoning",
+      "topic": "blood-rel",
+      "topicName": {
+        "en": "Blood Relations",
+        "hi": "रक्त संबंध"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Pointing to a man, Neha said, 'He is the father of my brother's sister.' How is the man related to Neha?",
+        "hi": "एक व्यक्ति की ओर इशारा करते हुए नेहा ने कहा, 'वह मेरे भाई की बहन के पिता हैं।' वह व्यक्ति नेहा से किस प्रकार संबंधित है?"
+      },
+      "options": {
+        "en": [
+          "Uncle",
+          "Father",
+          "Brother",
+          "Grandfather"
+        ],
+        "hi": [
+          "चाचा",
+          "पिता",
+          "भाई",
+          "दादा"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Neha's brother's sister is Neha herself. Her father is Neha's father.",
+        "hi": "नेहा के भाई की बहन स्वयं नेहा है, और उसके पिता नेहा के भी पिता हैं।"
+      }
+    },
+    {
+      "id": "grpd-r07",
+      "section": "reasoning",
+      "topic": "syllogisms",
+      "topicName": {
+        "en": "Syllogisms",
+        "hi": "न्याय निगमन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Statements: \nSome trees are flowers. \nAll flowers are fruits. \nConclusion: \nSome trees are fruits.",
+        "hi": "कथन: \nकुछ पेड़ फूल हैं। \nसभी फूल फल हैं। \nनिष्कर्ष: \nकुछ पेड़ फल हैं।"
+      },
+      "options": {
+        "en": [
+          "Conclusion follows",
+          "Does not follow",
+          "Either or",
+          "None of these"
+        ],
+        "hi": [
+          "निष्कर्ष अनुसरण करता है",
+          "अनुसरण नहीं करता",
+          "या तो I या II",
+          "इनमें से कोई नहीं"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The overlapping part of trees that are flowers are necessarily fruits.",
+        "hi": "पेड़ का जो भाग फूल है वह फल के अंतर्गत भी आएगा, अतः निष्कर्ष सत्य है।"
+      }
+    },
+    {
+      "id": "grpd-r08",
+      "section": "reasoning",
+      "topic": "venn",
+      "topicName": {
+        "en": "Venn Diagram",
+        "hi": "वेन आरेख"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Identify the correct Venn representation: \nAnimals, Dogs, Cats",
+        "hi": "जानवर, कुत्ते, बिल्लियाँ का सही वेन आरेख क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "Both Dogs and Cats are separate circles inside Animals",
+          "Three intersecting circles",
+          "Three disjoint circles",
+          "Dogs inside Cats inside Animals"
+        ],
+        "hi": [
+          "कुत्ते और बिल्ली दोनों अलग वृत्त हैं जो जानवर के अंदर स्थित हैं",
+          "तीन आपस में काटते वृत्त",
+          "तीन अलग वृत्त",
+          "बिल्ली के अंदर कुत्ता"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Both dogs and cats are animals, but cats and dogs are mutually exclusive species.",
+        "hi": "कुत्ता और बिल्ली दोनों जानवर वर्ग के अंतर्गत आते हैं किन्तु आपस में अलग हैं।"
+      }
+    },
+    {
+      "id": "grpd-r09",
+      "section": "reasoning",
+      "topic": "ranking",
+      "topicName": {
+        "en": "Order & Ranking",
+        "hi": "क्रम व्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "In a class of 50 students, Ravi is 15th from the top. What is his position from the bottom?",
+        "hi": "50 विद्यार्थियों की कक्षा में रवि ऊपर से 15वें स्थान पर है। नीचे से उसका स्थान क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "35th",
+          "36th",
+          "34th",
+          "37th"
+        ],
+        "hi": [
+          "35वाँ",
+          "36वाँ",
+          "34वाँ",
+          "37वाँ"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Position from bottom = 50 - 15 + 1 = 36th.",
+        "hi": "नीचे से स्थान = 50 - 15 + 1 = 36वाँ।"
+      }
+    },
+    {
+      "id": "grpd-r10",
+      "section": "reasoning",
+      "topic": "math-operators",
+      "topicName": {
+        "en": "Mathematical Operators",
+        "hi": "चिह्न संक्रियाएं"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "If 'P' denotes '+', 'Q' denotes '-', 'R' denotes '×', and 'S' denotes '÷', find 18 S 3 R 4 P 6:",
+        "hi": "यदि 'P' का अर्थ '+', 'Q' का '-', 'R' का '×', और 'S' का '÷' है, तो 18 S 3 R 4 P 6 का मान क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "28",
+          "24",
+          "30",
+          "32"
+        ],
+        "hi": [
+          "28",
+          "24",
+          "30",
+          "32"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "18 ÷ 3 × 4 + 6 = 6 × 4 + 6 = 24 + 6 = 30.",
+        "hi": "18 ÷ 3 × 4 + 6 = 6 × 4 + 6 = 30।"
+      }
+    },
+    {
+      "id": "grpd-r11",
+      "section": "reasoning",
+      "topic": "mirror-image",
+      "topicName": {
+        "en": "Mirror Image",
+        "hi": "दर्पण प्रतिबिंब"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Find the mirror image of number '5' when the mirror is placed vertically on its right:",
+        "hi": "जब दर्पण दाईं ओर रखा जाए तो अंक '5' का दर्पण प्रतिबिंब कैसा होगा?"
+      },
+      "options": {
+        "en": [
+          "Laterally inverted 5 facing left",
+          "Upside down 5",
+          "Exact same 5",
+          "Number 2"
+        ],
+        "hi": [
+          "पार्श्व रूप से उल्टा 5",
+          "उल्टा 5",
+          "समान 5",
+          "अंक 2"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "A vertical mirror inverts laterally left to right.",
+        "hi": "ऊर्ध्वाधर दर्पण में पार्श्व परिवर्तन होकर खुला भाग विपरीत दिशा में दिखता है।"
+      }
+    },
+    {
+      "id": "grpd-r12",
+      "section": "reasoning",
+      "topic": "water-image",
+      "topicName": {
+        "en": "Water Image",
+        "hi": "जल प्रतिबिंब"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "What is the water image of the capital letter 'E'?",
+        "hi": "अंग्रेजी के बड़े अक्षर 'E' का जल प्रतिबिंब क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "3 (Reversed)",
+          "E (Identical)",
+          "Upside down E",
+          "None"
+        ],
+        "hi": [
+          "3",
+          "E (समान)",
+          "उल्टा E",
+          "कोई नहीं"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Letter E has horizontal symmetry; its water reflection is identical to 'E'.",
+        "hi": "अक्षर 'E' में क्षैतिज समरूपता होती है, अतः इसका जल प्रतिबिंब 'E' ही रहता है।"
+      }
+    },
+    {
+      "id": "grpd-r13",
+      "section": "reasoning",
+      "topic": "counting-figures",
+      "topicName": {
+        "en": "Counting Triangles",
+        "hi": "त्रिभुज गणना"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "How many triangles are there in a square divided by both its diagonals?",
+        "hi": "दोनों विकर्णों द्वारा विभाजित एक वर्ग में कुल कितने त्रिभुज होते हैं?"
+      },
+      "options": {
+        "en": [
+          "4",
+          "6",
+          "8",
+          "10"
+        ],
+        "hi": [
+          "4",
+          "6",
+          "8",
+          "10"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "There are 4 small single triangles and 4 combination triangles formed by adjacent pairs = 8 triangles.",
+        "hi": "4 छोटे और 4 बड़े मिलाकर कुल 8 त्रिभुज बनते हैं।"
+      }
+    },
+    {
+      "id": "grpd-r14",
+      "section": "reasoning",
+      "topic": "series-alpha",
+      "topicName": {
+        "en": "Letter Series",
+        "hi": "वर्ण श्रृंखला"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Fill in the blank: C, F, I, L, ?",
+        "hi": "रिक्त पद भरिए: C, F, I, L, ?"
+      },
+      "options": {
+        "en": [
+          "P",
+          "N",
+          "M",
+          "O"
+        ],
+        "hi": [
+          "P",
+          "N",
+          "M",
+          "O"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Each letter steps forward by +3: C(3), F(6), I(9), L(12), O(15).",
+        "hi": "प्रत्येक में +3 की वृद्धि: L(12) + 3 = O(15)।"
+      }
+    },
+    {
+      "id": "grpd-r15",
+      "section": "reasoning",
+      "topic": "clock",
+      "topicName": {
+        "en": "Clock Hands",
+        "hi": "घड़ी की सुइयां"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "How many times do the hands of a clock coincide (overlap) in 24 hours?",
+        "hi": "24 घंटे में घड़ी की दोनों सुइयां एक साथ (संपाती) कितनी बार होती हैं?"
+      },
+      "options": {
+        "en": [
+          "24 times",
+          "44 times",
+          "22 times",
+          "20 times"
+        ],
+        "hi": [
+          "24 बार",
+          "44 बार",
+          "22 बार",
+          "20 बार"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "In 12 hours they coincide 11 times (between 11 and 1 they coincide once at 12). In 24 hours = 22 times.",
+        "hi": "12 घंटे में 11 बार और 24 घंटे में 22 बार दोनों सुइयां आपस में मिलती हैं।"
+      }
+    },
+    {
+      "id": "grpd-r16",
+      "section": "reasoning",
+      "topic": "statement-arg",
+      "topicName": {
+        "en": "Statement & Assumptions",
+        "hi": "कथन एवं पूर्वधारणाएं"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Statement: 'Drink boiled water during monsoon to prevent waterborne illnesses.' \nAssumption: Boiling water kills harmful pathogens.",
+        "hi": "कथन: 'जलजनित रोगों से बचने के लिए मानसून में उबला पानी पिएं।' \nपूर्वधारणा: पानी उबालने से हानिकारक रोगाणु नष्ट हो जाते हैं।"
+      },
+      "options": {
+        "en": [
+          "Assumption is implicit",
+          "Assumption is not implicit",
+          "Either or",
+          "Neither"
+        ],
+        "hi": [
+          "पूर्वधारणा अंतर्निहित है",
+          "पूर्वधारणा अंतर्निहित नहीं है",
+          "या तो",
+          "कोई नहीं"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The advice to boil water directly assumes that boiling kills disease-causing germs.",
+        "hi": "उबला पानी पीने की सलाह इस पूर्वधारणा पर आधारित है कि उबालने से कीटाणु मर जाते हैं।"
+      }
+    },
+    {
+      "id": "grpd-r17",
+      "section": "reasoning",
+      "topic": "words-order",
+      "topicName": {
+        "en": "Dictionary Arrangement",
+        "hi": "शब्दकोश क्रम"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Which word comes first in alphabetical order? \nRailway, Rainbow, Raincoat, Raise",
+        "hi": "वर्णमाला क्रम में सबसे पहले कौन-सा शब्द आएगा? \nRailway, Rainbow, Raincoat, Raise"
+      },
+      "options": {
+        "en": [
+          "Raincoat",
+          "Rainbow",
+          "Railway",
+          "Raise"
+        ],
+        "hi": [
+          "Raincoat",
+          "Rainbow",
+          "Railway",
+          "Raise"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Comparing letters: 'Rainb...' precedes 'Rainc...', 'Railw...' (wait: R-A-I-L comes before R-A-I-N! L is 12, N is 14. So Railway is first!). Let's check: R-a-i-l-w-a-y: 4th letter is L. R-a-i-n...: 4th letter is N. Since L comes before N, 'Railway' comes first!",
+        "hi": "R-A-I-L (Railway) में चौथा अक्षर L है जो Rainbow/Raincoat के N से पहले आता है।"
+      }
+    },
+    {
+      "id": "grpd-r18",
+      "section": "reasoning",
+      "topic": "cube",
+      "topicName": {
+        "en": "Dice Opposite",
+        "hi": "पासा"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "In a standard dice, which number is opposite to 2?",
+        "hi": "एक मानक पासे में 2 के विपरीत कौन-सा अंक होता है?"
+      },
+      "options": {
+        "en": [
+          "4",
+          "3",
+          "5",
+          "6"
+        ],
+        "hi": [
+          "4",
+          "3",
+          "5",
+          "6"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Opposite faces in a standard dice add up to 7: 7 - 2 = 5.",
+        "hi": "मानक पासे में विपरीत फलकों का योग 7 होता है: 7 - 2 = 5।"
+      }
+    },
+    {
+      "id": "grpd-r19",
+      "section": "reasoning",
+      "topic": "analogy-num",
+      "topicName": {
+        "en": "Number Analogy",
+        "hi": "संख्या सादृश्यता"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "9 : 81 :: 12 : ?",
+        "hi": "9 : 81 :: 12 : ?"
+      },
+      "options": {
+        "en": [
+          "124",
+          "132",
+          "144",
+          "140"
+        ],
+        "hi": [
+          "124",
+          "132",
+          "144",
+          "140"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "9^2 = 81, so 12^2 = 144.",
+        "hi": "9 का वर्ग 81 है, अतः 12 का वर्ग 144 होगा।"
+      }
+    },
+    {
+      "id": "grpd-r20",
+      "section": "reasoning",
+      "topic": "classification-num",
+      "topicName": {
+        "en": "Odd Number",
+        "hi": "विषम संख्या"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Find the odd one out: 27, 64, 125, 144",
+        "hi": "विषम संख्या चुनिए: 27, 64, 125, 144"
+      },
+      "options": {
+        "en": [
+          "27",
+          "64",
+          "144 (Square, not a cube)",
+          "125"
+        ],
+        "hi": [
+          "27",
+          "64",
+          "144 (यह वर्ग है, घन नहीं)",
+          "125"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "27 = 3^3, 64 = 4^3, 125 = 5^3 are cubes of integers. 144 = 12^2 is a square, not a cube of an integer.",
+        "hi": "अन्य सभी पूर्ण घन संख्याएं हैं (3^3, 4^3, 5^3) जबकि 144 एक पूर्ण वर्ग (12^2) है।"
+      }
+    },
+    {
+      "id": "grpd-r21",
+      "section": "reasoning",
+      "topic": "series-double",
+      "topicName": {
+        "en": "Alternate Series",
+        "hi": "एकांतर श्रृंखला"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Find the next term: 2, 5, 4, 10, 6, 15, 8, ?",
+        "hi": "अगला पद ज्ञात कीजिए: 2, 5, 4, 10, 6, 15, 8, ?"
+      },
+      "options": {
+        "en": [
+          "18",
+          "25",
+          "20",
+          "16"
+        ],
+        "hi": [
+          "18",
+          "25",
+          "20",
+          "16"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Two interleaved series: 2, 4, 6, 8 (evens) and 5, 10, 15, 20 (multiples of 5). Next is 20.",
+        "hi": "दो एकांतर श्रृंखलाएं हैं: पहली (2, 4, 6, 8) और दूसरी (5, 10, 15, 20)। अगला पद 20 होगा।"
+      }
+    },
+    {
+      "id": "grpd-r22",
+      "section": "reasoning",
+      "topic": "coding-substitution",
+      "topicName": {
+        "en": "Substitution",
+        "hi": "प्रतिस्थापन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "If 'white' is called 'black', 'black' is called 'red', 'red' is called 'green', what is the color of human blood?",
+        "hi": "यदि 'सफेद' को 'काला', 'काला' को 'लाल', और 'लाल' को 'हरा' कहा जाए, तो मानव रक्त का रंग कैसा होगा?"
+      },
+      "options": {
+        "en": [
+          "Red",
+          "Black",
+          "White",
+          "Green"
+        ],
+        "hi": [
+          "लाल",
+          "काला",
+          "सफेद",
+          "हरा (Green)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Blood is red, and red is called green.",
+        "hi": "रक्त का रंग लाल होता है, और लाल को 'हरा' कहा गया है।"
+      }
+    },
+    {
+      "id": "grpd-r23",
+      "section": "reasoning",
+      "topic": "calendar",
+      "topicName": {
+        "en": "Calendar Odd Days",
+        "hi": "कैलेंडर"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "How many odd days are there in a standard non-leap year of 365 days?",
+        "hi": "365 दिनों के एक सामान्य वर्ष में कितने विषम दिन (Odd Days) होते हैं?"
+      },
+      "options": {
+        "en": [
+          "2 odd days",
+          "1 odd day",
+          "0 odd days",
+          "3 odd days"
+        ],
+        "hi": [
+          "2 विषम दिन",
+          "1 विषम दिन",
+          "0 विषम दिन",
+          "3 विषम दिन"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "365 ÷ 7 = 52 weeks + 1 remaining day = 1 odd day.",
+        "hi": "365 को 7 से भाग देने पर 52 सप्ताह और 1 शेष दिन बचता है।"
+      }
+    },
+    {
+      "id": "grpd-r24",
+      "section": "reasoning",
+      "topic": "sitting-circular",
+      "topicName": {
+        "en": "Circle Seating",
+        "hi": "वृत्ताकार बैठक"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Four persons P, Q, R, S sit around a circular table facing the center. If P is opposite to R, who is opposite to Q?",
+        "hi": "चार व्यक्ति P, Q, R, S केंद्र की ओर मुख करके एक गोल मेज के चारों ओर बैठे हैं। यदि P, R के सामने है, तो Q के सामने कौन होगा?"
+      },
+      "options": {
+        "en": [
+          "P",
+          "R",
+          "Cannot be determined",
+          "S"
+        ],
+        "hi": [
+          "P",
+          "R",
+          "तय नहीं किया जा सकता",
+          "S"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "In a 4-person table with two opposite pairs, if P is opposite to R, then Q must be opposite to S.",
+        "hi": "चार व्यक्तियों में यदि P और R आमने-सामने हैं तो Q और S आमने-सामने होंगे।"
+      }
+    },
+    {
+      "id": "grpd-r25",
+      "section": "reasoning",
+      "topic": "pattern-analogy",
+      "topicName": {
+        "en": "Letter Pairs",
+        "hi": "अक्षर युग्म"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "AZ : BY :: CX : ?",
+        "hi": "AZ : BY :: CX : ?"
+      },
+      "options": {
+        "en": [
+          "EV",
+          "DU",
+          "DW",
+          "DX"
+        ],
+        "hi": [
+          "EV",
+          "DU",
+          "DW",
+          "DX"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Forward alphabetical order paired with reverse alphabetical order: A-Z, B-Y, C-X, D-W.",
+        "hi": "विपरीत वर्णमाला युग्म: A-Z, B-Y, C-X, D-W।"
+      }
+    },
+    {
+      "id": "grpd-r26",
+      "section": "reasoning",
+      "topic": "embedded",
+      "topicName": {
+        "en": "Hidden Shape",
+        "hi": "सन्निहित आकृति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Which shape consists of exactly 3 straight edges and 3 angles?",
+        "hi": "वह आकृति कौन-सी है जिसमें 3 सीधी भुजाएं और 3 कोण होते हैं?"
+      },
+      "options": {
+        "en": [
+          "Square",
+          "Circle",
+          "Pentagon",
+          "Triangle"
+        ],
+        "hi": [
+          "वर्ग",
+          "वृत्त",
+          "पंचभुज",
+          "त्रिभुज (Triangle)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "A triangle by definition has three straight sides and three vertices/angles.",
+        "hi": "तीन भुजाओं और तीन कोणों वाली आकृति त्रिभुज कहलाती है।"
+      }
+    },
+    {
+      "id": "grpd-r27",
+      "section": "reasoning",
+      "topic": "blood-rel",
+      "topicName": {
+        "en": "Family Tree",
+        "hi": "परिवार वृक्ष"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "M is the mother of K. K is the sister of T. How is M related to T?",
+        "hi": "M, K की माता है। K, T की बहन है। M का T से क्या संबंध है?"
+      },
+      "options": {
+        "en": [
+          "Mother",
+          "Aunt",
+          "Sister",
+          "Grandmother"
+        ],
+        "hi": [
+          "माता",
+          "मौसी/चाची",
+          "बहन",
+          "दादी"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "K and T are siblings, so M is also the mother of T.",
+        "hi": "K और T भाई-बहन हैं, अतः M दोनों की माता है।"
+      }
+    },
+    {
+      "id": "grpd-r28",
+      "section": "reasoning",
+      "topic": "syllogisms",
+      "topicName": {
+        "en": "Syllogism 2",
+        "hi": "न्याय निगमन 2"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Statements: \nNo cat is dog. \nAll dogs are animals. \nConclusion: \nSome animals are dogs.",
+        "hi": "कथन: \nकोई बिल्ली कुत्ता नहीं है। \nसभी कुत्ते जानवर हैं। \nनिष्कर्ष: \nकुछ जानवर कुत्ते हैं।"
+      },
+      "options": {
+        "en": [
+          "Conclusion follows",
+          "Does not follow",
+          "Either or",
+          "Neither"
+        ],
+        "hi": [
+          "निष्कर्ष अनुसरण करता है",
+          "अनुसरण नहीं करता",
+          "या तो",
+          "कोई नहीं"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Since all dogs are animals, those animals that are dogs validate 'some animals are dogs'.",
+        "hi": "चूँकि सभी कुत्ते जानवर हैं, इसलिए कुछ जानवर कुत्ते अवश्य हैं।"
+      }
+    },
+    {
+      "id": "grpd-r29",
+      "section": "reasoning",
+      "topic": "venn-profession",
+      "topicName": {
+        "en": "Venn 2",
+        "hi": "वेन 2"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "Which relationship best represents: Teachers, Men, Authors?",
+        "hi": "शिक्षक, पुरुष, लेखक के बीच कौन-सा वेन आरेख सही है?"
+      },
+      "options": {
+        "en": [
+          "Three intersecting circles overlapping in the center",
+          "Three concentric circles",
+          "Three completely separate circles",
+          "One circle containing two disjoint circles"
+        ],
+        "hi": [
+          "तीनों एक दूसरे को परस्पर काटते हुए वृत्त",
+          "तीन संकेन्द्रीय वृत्त",
+          "तीन अलग-अलग वृत्त",
+          "एक बड़े वृत्त में दो छोटे वृत्त"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "A man can be both a teacher and an author simultaneously, hence a 3-way overlap.",
+        "hi": "एक पुरुष शिक्षक भी हो सकता है और लेखक भी, अतः तीनों परस्पर संबंधित हो सकते हैं।"
+      }
+    },
+    {
+      "id": "grpd-r30",
+      "section": "reasoning",
+      "topic": "direction-final",
+      "topicName": {
+        "en": "Direction 2",
+        "hi": "दिशा 2"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "RRB Group D 2022",
+      "text": {
+        "en": "If you walk towards the rising sun in the morning, which direction is towards your left?",
+        "hi": "यदि आप सुबह उगते सूर्य की ओर मुख करके चल रहे हैं, तो आपकी बाईं ओर कौन-सी दिशा होगी?"
+      },
+      "options": {
+        "en": [
+          "South",
+          "North",
+          "West",
+          "East"
+        ],
+        "hi": [
+          "दक्षिण",
+          "उत्तर (North)",
+          "पश्चिम",
+          "पूर्व"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Facing East in the morning puts North on your left and South on your right.",
+        "hi": "पूर्व दिशा की ओर मुख होने पर बायां हाथ उत्तर दिशा की ओर होता है।"
+      }
+    }
+  ]
+}

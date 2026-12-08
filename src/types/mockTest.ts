@@ -60,6 +60,7 @@ export interface TestSection {
   id: SectionId;
   name: LocalizedString;
   questionCount: number;
+  timeLimitMin?: number;
 }
 
 export interface TestManifest {
@@ -71,6 +72,7 @@ export interface TestManifest {
   subtitle: LocalizedString;
   type: 'full' | 'sectional';
   durationMin: number;
+  sectionalTiming?: boolean;
   marksPerCorrect: number;
   negativeMark: number; // e.g. 0.3333333333333333 for 1/3 mark
   sections: TestSection[];

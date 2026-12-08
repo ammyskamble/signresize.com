@@ -1,0 +1,607 @@
+{
+  "id": "uptet-2026-paper1-mock-1",
+  "slug": "paper-1-mock-test-1",
+  "exam": "uptet-2026",
+  "examTitle": {
+    "en": "UPTET 2026 Paper I (Classes 1–5 Primary)",
+    "hi": "यूपीटीईटी 2026 पेपर-I (कक्षा 1–5 प्राथमिक स्तर)"
+  },
+  "title": {
+    "en": "UPTET 2026 Paper I Diagnostic Mock Test (CDP, Maths, EVS, Language)",
+    "hi": "यूपीटीईटी 2026 पेपर-I निदानात्मक मॉक टेस्ट (बाल विकास, गणित, पर्यावरण, भाषा)"
+  },
+  "subtitle": {
+    "en": "30 Official-Pattern Questions, 30 Minutes, Zero Negative Marking, 60% Qualifying Benchmark",
+    "hi": "30 आधिकारिक पैटर्न प्रश्न, 30 मिनट, कोई नकारात्मक अंकन नहीं, 60% पात्रता लक्ष्य"
+  },
+  "type": "full",
+  "interfaceStyle": "neutral",
+  "brandShort": "UPTET",
+  "languages": ["en", "hi"],
+  "durationMin": 30,
+  "marksPerCorrect": 1,
+  "negativeMark": 0,
+  "qualifyingPct": 60,
+  "sections": [
+    { "id": "cdp", "name": { "en": "Child Development & Pedagogy", "hi": "बाल विकास एवं शिक्षण शास्त्र" }, "questionCount": 10 },
+    { "id": "maths", "name": { "en": "Mathematics", "hi": "गणित" }, "questionCount": 8 },
+    { "id": "evs", "name": { "en": "Environmental Studies (EVS)", "hi": "पर्यावरण अध्ययन" }, "questionCount": 7 },
+    { "id": "language", "name": { "en": "Language (English & Hindi)", "hi": "भाषा (हिंदी एवं अंग्रेजी)" }, "questionCount": 5 }
+  ],
+  "categories": [
+    { "id": "UR", "label": { "en": "General (60% Qualifying)", "hi": "सामान्य (60% पात्रता)" }, "cutoff": 18 },
+    { "id": "OBC", "label": { "en": "OBC / SC / ST (55% Qualifying)", "hi": "ओबीसी / एससी / एसटी (55% पात्रता)" }, "cutoff": 16.5 }
+  ],
+  "questions": [
+    {
+      "id": "uptet-cdp-1",
+      "section": "cdp",
+      "topic": "learning-theories",
+      "topicName": { "en": "Learning Theories", "hi": "अधिगम सिद्धांत" },
+      "text": {
+        "en": "According to Jean Piaget, during which stage does a child develop the concept of conservation (mass, volume, number)?",
+        "hi": "जीन पियाजे के अनुसार, बालक में संरक्षण (द्रव्यमान, आयतन, संख्या) का संप्रत्यय किस अवस्था में विकसित होता है?"
+      },
+      "options": {
+        "en": ["Sensorimotor stage (0–2 years)", "Pre-operational stage (2–7 years)", "Concrete operational stage (7–11 years)", "Formal operational stage (11+ years)"],
+        "hi": ["संवेदी-गामक अवस्था (0–2 वर्ष)", "पूर्व-संक्रियात्मक अवस्था (2–7 वर्ष)", "मूर्त संक्रियात्मक अवस्था (7–11 वर्ष)", "औपचारिक संक्रियात्मक अवस्था (11+ वर्ष)"]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Conservation (understanding that quantity remains unchanged despite shape change) develops in the Concrete Operational stage (7–11 years).",
+        "hi": "संरक्षण की समझ (आकार बदलने पर भी मात्रा समान रहती है) मूर्त संक्रियात्मक अवस्था (7–11 वर्ष) में विकसित होती है।"
+      }
+    },
+    {
+      "id": "uptet-cdp-2",
+      "section": "cdp",
+      "topic": "learning-theories",
+      "topicName": { "en": "Learning Theories", "hi": "अधिगम सिद्धांत" },
+      "text": {
+        "en": "Lev Vygotsky's term 'Zone of Proximal Development (ZPD)' refers to:",
+        "hi": "लेव वाइगोत्स्की के 'समीपस्थ विकास का क्षेत्र (ZPD)' का अर्थ है:"
+      },
+      "options": {
+        "en": ["The gap between what a learner can do independently and with guided support", "Strictly biological maturation milestones", "Punishment and reward conditioning", "Memorizing textbook definitions verbatim"],
+        "hi": ["बालक स्वतंत्र रूप से क्या कर सकता है और सहायता से क्या कर सकता है, उसके बीच का अंतर", "केवल जैविक परिपक्वता के चरण", "दंड और पुरस्कार अनुबंधन", "पाठ्यपुस्तक की परिभाषाएँ रटना"]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "ZPD is the difference between a learner's actual developmental level (independent problem solving) and potential level under adult/peer scaffolding.",
+        "hi": "ZPD स्वतंत्र कार्य क्षमता और मार्गदर्शित सहायता (पाड़/Scaffolding) से प्राप्त संभावित क्षमता के बीच का क्षेत्र है।"
+      }
+    },
+    {
+      "id": "uptet-cdp-3",
+      "section": "cdp",
+      "topic": "learning-theories",
+      "topicName": { "en": "Learning Theories", "hi": "अधिगम सिद्धांत" },
+      "text": {
+        "en": "Who proposed the 'Trial and Error' theory of learning using puzzle-box experiments on cats?",
+        "hi": "बिल्लियों पर पहेली-बॉक्स प्रयोग द्वारा अधिगम का 'प्रयास एवं त्रुटि' सिद्धांत किसने प्रतिपादित किया?"
+      },
+      "options": {
+        "en": ["Ivan Pavlov", "E. L. Thorndike", "B. F. Skinner", "Wolfgang Kohler"],
+        "hi": ["इवान पावलोव", "ई. एल. थार्नडाइक", "बी. एफ. स्किनर", "वुल्फगैंग कोहलर"]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Edward Lee Thorndike formulated the Trial and Error theory along with the Laws of Readiness, Exercise, and Effect.",
+        "hi": "ई. एल. थार्नडाइक ने प्रयास एवं त्रुटि सिद्धांत तथा तत्परता, अभ्यास व प्रभाव के नियम दिए।"
+      }
+    },
+    {
+      "id": "uptet-cdp-4",
+      "section": "cdp",
+      "topic": "inclusive-education",
+      "topicName": { "en": "Inclusive Education & RTE", "hi": "समावेशी शिक्षा एवं RTE" },
+      "text": {
+        "en": "Under the Right to Education (RTE) Act, 2009, free and compulsory elementary education is guaranteed for children aged:",
+        "hi": "शिक्षा का अधिकार (RTE) अधिनियम, 2009 के अंतर्गत किस आयु वर्ग के बच्चों को निःशुल्क एवं अनिवार्य शिक्षा की गारंटी है?"
+      },
+      "options": {
+        "en": ["3 to 10 years", "5 to 12 years", "6 to 18 years", "6 to 14 years"],
+        "hi": ["3 से 10 वर्ष", "5 से 12 वर्ष", "6 से 18 वर्ष", "6 से 14 वर्ष"]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Article 21A and the RTE Act 2009 mandate free and compulsory elementary education (Classes 1–8) for all children aged 6 to 14 years.",
+        "hi": "अनुच्छेद 21A तथा RTE अधिनियम 2009 के तहत 6 से 14 वर्ष तक के बच्चों को कक्षा 1 से 8 तक निःशुल्क व अनिवार्य शिक्षा का अधिकार है।"
+      }
+    },
+    {
+      "id": "uptet-cdp-5",
+      "section": "cdp",
+      "topic": "intelligence",
+      "topicName": { "en": "Intelligence & Creativity", "hi": "बुद्धि एवं सृजनात्मकता" },
+      "text": {
+        "en": "Who introduced the Multiple Intelligences theory identifying linguistic, musical, spatial, and bodily-kinesthetic abilities?",
+        "hi": "बहु-बुद्धि सिद्धांत (Multiple Intelligences) किसने प्रतिपादित किया?"
+      },
+      "options": {
+        "en": ["Howard Gardner", "Charles Spearman", "Robert Sternberg", "Alfred Binet"],
+        "hi": ["हावर्ड गार्डनर", "चार्ल्स स्पीयरमैन", "रॉबर्ट स्टर्नबर्ग", "अल्फ्रेड बिने"]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Howard Gardner proposed the Theory of Multiple Intelligences in 1983 (Frames of Mind).",
+        "hi": "हावर्ड गार्डनर ने 1983 में बहु-बुद्धि सिद्धांत प्रस्तुत किया।"
+      }
+    },
+    {
+      "id": "uptet-cdp-6",
+      "section": "cdp",
+      "topic": "learning-disabilities",
+      "topicName": { "en": "Learning Disabilities", "hi": "अधिगम अक्षमता" },
+      "text": {
+        "en": "Difficulty in reading fluency, decoding words, and spelling is classified as:",
+        "hi": "पठन प्रवाह, शब्दों की पहचान और वर्तनी में कठिनाई किस अधिगम अक्षमता से संबंधित है?"
+      },
+      "options": {
+        "en": ["Dyscalculia", "Dyslexia", "Dysgraphia", "Aphasia"],
+        "hi": ["डिस्कैलकुलिया", "डिस्लेक्सिया", "डिस्ग्राफिया", "अफैजिया"]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Dyslexia affects reading/phonological processing, Dyscalculia affects arithmetic, and Dysgraphia affects handwriting/writing.",
+        "hi": "डिस्लेक्सिया पठन संबंधी, डिस्कैलकुलिया गणितीय गणना और डिस्ग्राफिया लेखन संबंधी अक्षमता है।"
+      }
+    },
+    {
+      "id": "uptet-cdp-7",
+      "section": "cdp",
+      "topic": "assessment",
+      "topicName": { "en": "Assessment & Pedagogy", "hi": "मूल्यांकन एवं शिक्षण" },
+      "text": {
+        "en": "In Continuous and Comprehensive Evaluation (CCE), 'Comprehensive' implies assessing:",
+        "hi": "सतत एवं व्यापक मूल्यांकन (CCE) में 'व्यापक' का आशय किसके आकलन से है?"
+      },
+      "options": {
+        "en": ["Only annual written exam scores", "Only attendance and discipline", "Both scholastic and co-scholastic aspects of growth", "Only homework completion"],
+        "hi": ["केवल वार्षिक लिखित परीक्षा अंक", "केवल उपस्थिति एवं अनुशासन", "शैक्षिक एवं सह-शैक्षिक दोनों पक्षों का विकास", "केवल गृहकार्य पूर्णता"]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "CCE evaluates both scholastic (academic subjects) and co-scholastic (life skills, attitudes, arts, health) development continuously.",
+        "hi": "CCE के अंतर्गत शैक्षिक (विषयगत) तथा सह-शैक्षिक (जीवन कौशल, अभिवृत्ति, कला, स्वास्थ्य) दोनों क्षेत्रों का समग्र मूल्यांकन किया जाता है।"
+      }
+    },
+    {
+      "id": "uptet-cdp-8",
+      "section": "cdp",
+      "topic": "motivation",
+      "topicName": { "en": "Motivation & Emotion", "hi": "अभिप्रेरणा एवं संवेग" },
+      "text": {
+        "en": "At the base of Abraham Maslow's hierarchy of needs sit:",
+        "hi": "अब्राहम मैस्लो के आवश्यकता पदानुक्रम के आधार में कौन-सी आवश्यकताएँ होती हैं?"
+      },
+      "options": {
+        "en": ["Self-actualization needs", "Esteem needs", "Social belonging needs", "Physiological needs"],
+        "hi": ["आत्म-सिद्धि की आवश्यकताएँ", "सम्मान की आवश्यकताएँ", "सामाजिक संबंध आवश्यकताएँ", "शारीरिक/दैहिक आवश्यकताएँ"]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Maslow's pyramid starts with basic physiological needs (food, water, sleep), followed by safety, belongingness, esteem, and self-actualization.",
+        "hi": "मैस्लो के पदानुक्रम के सबसे निचले स्तर पर शारीरिक आवश्यकताएँ (भोजन, जल, नींद) होती हैं।"
+      }
+    },
+    {
+      "id": "uptet-cdp-9",
+      "section": "cdp",
+      "topic": "pedagogy",
+      "topicName": { "en": "NCF 2005 & NEP 2020", "hi": "NCF 2005 एवं NEP 2020" },
+      "text": {
+        "en": "NEP 2020 restructures school education from 10+2 to which curricular and pedagogical structure?",
+        "hi": "राष्ट्रीय शिक्षा नीति (NEP) 2020 विद्यालयी शिक्षा के 10+2 ढाँचे को किस नए ढाँचे में बदलती है?"
+      },
+      "options": {
+        "en": ["5+3+3+4", "4+4+4+2", "6+3+3+2", "5+4+3+2"],
+        "hi": ["5+3+3+4", "4+4+4+2", "6+3+3+2", "5+4+3+2"]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "NEP 2020 introduces the 5+3+3+4 structure covering Foundational (5 yrs), Preparatory (3 yrs), Middle (3 yrs), and Secondary (4 yrs) stages.",
+        "hi": "NEP 2020 में 5+3+3+4 ढाँचा (फाउंडेशनल, प्रिपरेटरी, मिडिल, सेकेंडरी) अपनाया गया है।"
+      }
+    },
+    {
+      "id": "uptet-cdp-10",
+      "section": "cdp",
+      "topic": "learning-theories",
+      "topicName": { "en": "Moral Development", "hi": "नैतिक विकास" },
+      "text": {
+        "en": "Lawrence Kohlberg's theory of moral development consists of how many major levels?",
+        "hi": "लॉरेंस कोहलबर्ग के नैतिक विकास सिद्धांत में कुल कितने प्रमुख स्तर हैं?"
+      },
+      "options": {
+        "en": ["Two levels", "Three levels (6 stages)", "Four levels", "Five levels"],
+        "hi": ["दो स्तर", "तीन स्तर (6 अवस्थाएँ)", "चार स्तर", "पाँच स्तर"]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Kohlberg proposed 3 levels (Pre-conventional, Conventional, Post-conventional), each divided into 2 stages (6 stages total).",
+        "hi": "कोहलबर्ग ने 3 स्तर (पूर्व-परंपरागत, परंपरागत, उत्तर-परंपरागत) और कुल 6 अवस्थाएँ बताईं।"
+      }
+    },
+    {
+      "id": "uptet-maths-1",
+      "section": "maths",
+      "topic": "number-system",
+      "topicName": { "en": "Number System", "hi": "संख्या पद्धति" },
+      "text": {
+        "en": "What is the sum of the place value and face value of 7 in the number 54,782?",
+        "hi": "संख्या 54,782 में 7 के स्थानीय मान और अंकित मान का योग क्या है?"
+      },
+      "options": {
+        "en": ["77", "700", "707", "770"],
+        "hi": ["77", "700", "707", "770"]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Place value of 7 in hundreds position = 700; face value = 7. Sum = 700 + 7 = 707.",
+        "hi": "सैकड़ा स्थान पर 7 का स्थानीय मान = 700 और अंकित मान = 7। योग = 700 + 7 = 707।"
+      }
+    },
+    {
+      "id": "uptet-maths-2",
+      "section": "maths",
+      "topic": "lcm-hcf",
+      "topicName": { "en": "LCM & HCF", "hi": "ल.स. एवं म.स." },
+      "text": {
+        "en": "If the HCF of two numbers is 12 and their LCM is 144, and one number is 36, find the other number.",
+        "hi": "यदि दो संख्याओं का म.स. 12 तथा ल.स. 144 है और एक संख्या 36 है, तो दूसरी संख्या ज्ञात कीजिए।"
+      },
+      "options": {
+        "en": ["48", "36", "54", "60"],
+        "hi": ["48", "36", "54", "60"]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Product of two numbers = LCM × HCF => 36 × x = 144 × 12 => x = 1728 / 36 = 48.",
+        "hi": "पहली संख्या × दूसरी संख्या = ल.स. × म.स. => 36 × x = 144 × 12 => x = 48।"
+      }
+    },
+    {
+      "id": "uptet-maths-3",
+      "section": "maths",
+      "topic": "fractions",
+      "topicName": { "en": "Fractions & Decimals", "hi": "भिन्न एवं दशमलव" },
+      "text": {
+        "en": "How many 1/6 are there in 3 1/2?",
+        "hi": "3 1/2 में कितने 1/6 हैं?"
+      },
+      "options": {
+        "en": ["18", "21", "24", "15"],
+        "hi": ["18", "21", "24", "15"]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "3 1/2 = 7/2. Number of 1/6ths = (7/2) ÷ (1/6) = (7/2) × 6 = 21.",
+        "hi": "3 1/2 = 7/2। (7/2) ÷ (1/6) = (7/2) × 6 = 21।"
+      }
+    },
+    {
+      "id": "uptet-maths-4",
+      "section": "maths",
+      "topic": "mensuration",
+      "topicName": { "en": "Geometry & Mensuration", "hi": "ज्यामिति एवं क्षेत्रमिति" },
+      "text": {
+        "en": "The perimeter of a square is 48 cm. What is its area?",
+        "hi": "एक वर्ग का परिमाप 48 सेमी है। इसका क्षेत्रफल कितना होगा?"
+      },
+      "options": {
+        "en": ["120 cm²", "196 cm²", "169 cm²", "144 cm²"],
+        "hi": ["120 सेमी²", "196 सेमी²", "169 सेमी²", "144 सेमी²"]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Side = 48 / 4 = 12 cm. Area = 12 × 12 = 144 cm².",
+        "hi": "भुजा = 48 / 4 = 12 सेमी। क्षेत्रफल = 12 × 12 = 144 सेमी²।"
+      }
+    },
+    {
+      "id": "uptet-maths-5",
+      "section": "maths",
+      "topic": "average",
+      "topicName": { "en": "Average", "hi": "औसत" },
+      "text": {
+        "en": "Find the average of the first five prime numbers.",
+        "hi": "प्रथम पाँच अभाज्य संख्याओं का औसत ज्ञात कीजिए।"
+      },
+      "options": {
+        "en": ["5.6", "5.0", "6.2", "4.8"],
+        "hi": ["5.6", "5.0", "6.2", "4.8"]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "First five prime numbers: 2, 3, 5, 7, 11. Sum = 28. Average = 28 / 5 = 5.6.",
+        "hi": "प्रथम 5 अभाज्य संख्याएँ: 2, 3, 5, 7, 11। योग = 28, औसत = 28 / 5 = 5.6।"
+      }
+    },
+    {
+      "id": "uptet-maths-6",
+      "section": "maths",
+      "topic": "percentage",
+      "topicName": { "en": "Percentage & Profit-Loss", "hi": "प्रतिशत एवं लाभ-हानि" },
+      "text": {
+        "en": "An article bought for ₹400 is sold for ₹460. Find the profit percentage.",
+        "hi": "₹400 में खरीदी गई एक वस्तु ₹460 में बेची गई। लाभ प्रतिशत ज्ञात कीजिए।"
+      },
+      "options": {
+        "en": ["12%", "15%", "20%", "10%"],
+        "hi": ["12%", "15%", "20%", "10%"]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Profit = 460 - 400 = ₹60. Profit % = (60 / 400) × 100 = 15%.",
+        "hi": "लाभ = ₹60। लाभ % = (60 / 400) × 100 = 15%।"
+      }
+    },
+    {
+      "id": "uptet-maths-7",
+      "section": "maths",
+      "topic": "geometry",
+      "topicName": { "en": "Geometry", "hi": "ज्यामिति" },
+      "text": {
+        "en": "What is the supplement of an angle measuring 65°?",
+        "hi": "65° के कोण का संपूरक कोण कितना होगा?"
+      },
+      "options": {
+        "en": ["25°", "105°", "115°", "125°"],
+        "hi": ["25°", "105°", "115°", "125°"]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Supplementary angles sum to 180°. 180° - 65° = 115°.",
+        "hi": "संपूरक कोणों का योग 180° होता है। 180° - 65° = 115°।"
+      }
+    },
+    {
+      "id": "uptet-maths-8",
+      "section": "maths",
+      "topic": "unitary",
+      "topicName": { "en": "Time & Measurement", "hi": "समय एवं मापन" },
+      "text": {
+        "en": "How many seconds are there in 6 hours?",
+        "hi": "6 घंटे में कुल कितने सेकंड होते हैं?"
+      },
+      "options": {
+        "en": ["3,600", "10,800", "18,000", "21,600"],
+        "hi": ["3,600", "10,800", "18,000", "21,600"]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "1 hour = 3,600 seconds. 6 hours = 6 × 3,600 = 21,600 seconds.",
+        "hi": "1 घंटा = 3,600 सेकंड। 6 घंटे = 6 × 3,600 = 21,600 सेकंड।"
+      }
+    },
+    {
+      "id": "uptet-evs-1",
+      "section": "evs",
+      "topic": "evs-ecology",
+      "topicName": { "en": "Ecology & UP Geography", "hi": "पारिस्थितिकी एवं यूपी भूगोल" },
+      "text": {
+        "en": "Which is the only national park in Uttar Pradesh?",
+        "hi": "उत्तर प्रदेश का एकमात्र राष्ट्रीय उद्यान कौन-सा है?"
+      },
+      "options": {
+        "en": ["Dudhwa National Park", "Jim Corbett National Park", "Valmiki National Park", "Ranthambore National Park"],
+        "hi": ["दुधवा राष्ट्रीय उद्यान", "जिम कॉर्बेट राष्ट्रीय उद्यान", "वाल्मीकि राष्ट्रीय उद्यान", "रणथंभौर राष्ट्रीय उद्यान"]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Dudhwa National Park in Lakhimpur Kheri district is Uttar Pradesh's sole national park.",
+        "hi": "लखीमपुर खीरी जिले में स्थित दुधवा राष्ट्रीय उद्यान उत्तर प्रदेश का एकमात्र राष्ट्रीय उद्यान है।"
+      }
+    },
+    {
+      "id": "uptet-evs-2",
+      "section": "evs",
+      "topic": "evs-polity",
+      "topicName": { "en": "Indian Polity & Constitution", "hi": "भारतीय संविधान" },
+      "text": {
+        "en": "Which Constitutional Amendment added Fundamental Duties (Part IV-A) to the Indian Constitution?",
+        "hi": "किस संविधान संशोधन द्वारा भारतीय संविधान में मौलिक कर्तव्य (भाग IV-A) जोड़े गए?"
+      },
+      "options": {
+        "en": ["44th Amendment", "42nd Amendment (1976)", "73rd Amendment", "86th Amendment"],
+        "hi": ["44वाँ संशोधन", "42वाँ संशोधन (1976)", "73वाँ संशोधन", "86वाँ संशोधन"]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "On the Swaran Singh Committee's recommendation, the 42nd Amendment Act 1976 added Article 51A (Fundamental Duties).",
+        "hi": "स्वर्ण सिंह समिति की अनुशंसा पर 42वें संशोधन (1976) द्वारा अनुच्छेद 51A जोड़ा गया।"
+      }
+    },
+    {
+      "id": "uptet-evs-3",
+      "section": "evs",
+      "topic": "evs-science",
+      "topicName": { "en": "Food & Nutrition", "hi": "भोजन एवं पोषण" },
+      "text": {
+        "en": "Deficiency of Vitamin D in children causes which bone condition?",
+        "hi": "बच्चों में विटामिन D की कमी से कौन-सा अस्थि रोग होता है?"
+      },
+      "options": {
+        "en": ["Scurvy", "Beriberi", "Rickets", "Goitre"],
+        "hi": ["स्कर्वी", "बेरी-बेरी", "रिकेट्स (सूखा रोग)", "घेंघा"]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Vitamin D deficiency causes Rickets (soft/weak bones) in children; Vitamin C causes Scurvy, B1 causes Beriberi, Iodine deficiency causes Goitre.",
+        "hi": "विटामिन D की कमी से बच्चों में रिकेट्स (सूखा रोग) होता है।"
+      }
+    },
+    {
+      "id": "uptet-evs-4",
+      "section": "evs",
+      "topic": "evs-environment",
+      "topicName": { "en": "Environmental Days & Treaties", "hi": "पर्यावरण दिवस एवं संधियाँ" },
+      "text": {
+        "en": "World Environment Day is observed globally every year on:",
+        "hi": "विश्व पर्यावरण दिवस प्रतिवर्ष किस तिथि को मनाया जाता है?"
+      },
+      "options": {
+        "en": ["22 April", "16 September", "2 February", "5 June"],
+        "hi": ["22 अप्रैल", "16 सितंबर", "2 फरवरी", "5 जून"]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "World Environment Day is celebrated on 5 June (Earth Day: 22 April, Ozone Day: 16 Sept, Wetlands Day: 2 Feb).",
+        "hi": "विश्व पर्यावरण दिवस हर वर्ष 5 जून को मनाया जाता है।"
+      }
+    },
+    {
+      "id": "uptet-evs-5",
+      "section": "evs",
+      "topic": "evs-up",
+      "topicName": { "en": "UP Cultural & Environmental GK", "hi": "यूपी पर्यावरण एवं सामान्य ज्ञान" },
+      "text": {
+        "en": "The Chipko Movement (1973), aimed at protecting forest trees from felling, originated in present-day:",
+        "hi": "वृक्षों की कटाई रोकने हेतु चिपको आंदोलन (1973) वर्तमान के किस राज्य क्षेत्र से प्रारंभ हुआ था?"
+      },
+      "options": {
+        "en": ["Uttarakhand (Chamoli)", "Himachal Pradesh", "Madhya Pradesh", "Rajasthan"],
+        "hi": ["उत्तराखंड (चमोली)", "हिमाचल प्रदेश", "मध्य प्रदेश", "राजस्थान"]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Chipko started in Chamoli (then UP, now Uttarakhand) led by Gaura Devi, Chandi Prasad Bhatt, and Sunderlal Bahuguna.",
+        "hi": "चिपको आंदोलन 1973 में चमोली (तत्कालीन यूपी, वर्तमान उत्तराखंड) से शुरू हुआ था।"
+      }
+    },
+    {
+      "id": "uptet-evs-6",
+      "section": "evs",
+      "topic": "evs-atmosphere",
+      "topicName": { "en": "Atmosphere & Ozone", "hi": "वायुमंडल एवं ओजोन" },
+      "text": {
+        "en": "Which atmospheric layer contains the protective Ozone layer that absorbs harmful UV radiation?",
+        "hi": "हानिकारक पराबैंगनी (UV) किरणों को अवशोषित करने वाली ओजोन परत किस वायुमंडलीय परत में स्थित है?"
+      },
+      "options": {
+        "en": ["Troposphere", "Stratosphere", "Mesosphere", "Thermosphere"],
+        "hi": ["क्षोभमंडल", "समतापमंडल", "मध्यमंडल", "बाह्यमंडल"]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Most atmospheric ozone lies in the Stratosphere (~15–35 km altitude).",
+        "hi": "ओजोन परत मुख्यतः समतापमंडल (Stratosphere) में स्थित होती है।"
+      }
+    },
+    {
+      "id": "uptet-evs-7",
+      "section": "evs",
+      "topic": "evs-ecology",
+      "topicName": { "en": "Food Chain", "hi": "खाद्य श्रृंखला" },
+      "text": {
+        "en": "According to Lindeman's 10% Law, what percentage of energy passes from one trophic level to the next?",
+        "hi": "लिंडेमान के 10% नियम के अनुसार, एक पोषण स्तर से अगले स्तर में कितनी ऊर्जा स्थानांतरित होती है?"
+      },
+      "options": {
+        "en": ["90%", "50%", "10%", "25%"],
+        "hi": ["90%", "50%", "10%", "25%"]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Only about 10% of energy transfers to the next trophic level; ~90% is used in respiration/heat loss.",
+        "hi": "केवल लगभग 10% ऊर्जा अगले पोषण स्तर तक पहुँचती है और ~90% ऊष्मा/श्वसन में व्यय होती है।"
+      }
+    },
+    {
+      "id": "uptet-lang-1",
+      "section": "language",
+      "topic": "hindi-grammar",
+      "topicName": { "en": "Hindi Grammar", "hi": "हिंदी व्याकरण" },
+      "text": {
+        "en": "हिंदी वर्णमाला में ऊष्म व्यंजन कौन-से हैं?",
+        "hi": "हिंदी वर्णमाला में ऊष्म व्यंजन कौन-से हैं?"
+      },
+      "options": {
+        "en": ["य, र, ल, व", "क, ख, ग, घ", "प, फ, ब, भ", "श, ष, स, ह"],
+        "hi": ["य, र, ल, व", "क, ख, ग, घ", "प, फ, ब, भ", "श, ष, स, ह"]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "'श, ष, स, ह' are ऊष्म व्यंजन (sibilants/fricatives), whereas 'य, र, ल, व' are अंतःस्थ व्यंजन.",
+        "hi": "'श, ष, स, ह' ऊष्म व्यंजन हैं तथा 'य, र, ल, व' अंतःस्थ व्यंजन हैं।"
+      }
+    },
+    {
+      "id": "uptet-lang-2",
+      "section": "language",
+      "topic": "hindi-sandhi",
+      "topicName": { "en": "Hindi Sandhi", "hi": "संधि" },
+      "text": {
+        "en": "'पवन' शब्द का सही संधि-विच्छेद क्या है?",
+        "hi": "'पवन' शब्द का सही संधि-विच्छेद क्या है?"
+      },
+      "options": {
+        "en": ["पो + अन", "पौ + अन", "प + वन", "पव + न"],
+        "hi": ["पो + अन", "पौ + अन", "प + वन", "पव + न"]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "पवन = पो + अन (अयादि स्वर संधि: ओ + अ = अव).",
+        "hi": "पवन = पो + अन (अयादि स्वर संधि)।"
+      }
+    },
+    {
+      "id": "uptet-lang-3",
+      "section": "language",
+      "topic": "english-grammar",
+      "topicName": { "en": "English Grammar", "hi": "अंग्रेजी व्याकरण" },
+      "text": {
+        "en": "Choose the correct passive voice of: 'The teacher praised the diligent student.'",
+        "hi": "'The teacher praised the diligent student.' का सही Passive Voice चुनें:"
+      },
+      "options": {
+        "en": ["The diligent student is praised by the teacher.", "The diligent student was praised by the teacher.", "The teacher was praised by the diligent student.", "The diligent student has been praised by the teacher."],
+        "hi": ["The diligent student is praised by the teacher.", "The diligent student was praised by the teacher.", "The teacher was praised by the diligent student.", "The diligent student has been praised by the teacher."]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Simple past active ('praised') converts to 'was/were + past participle': 'The diligent student was praised by the teacher.'",
+        "hi": "Simple past active वाक्य का passive 'was + V3' से बनता है: 'The diligent student was praised by the teacher.'"
+      }
+    },
+    {
+      "id": "uptet-lang-4",
+      "section": "language",
+      "topic": "english-vocab",
+      "topicName": { "en": "English Vocabulary", "hi": "अंग्रेजी शब्दावली" },
+      "text": {
+        "en": "Identify the correct plural form of the noun 'Criterion':",
+        "hi": "'Criterion' शब्द का सही बहुवचन (Plural) चुनें:"
+      },
+      "options": {
+        "en": ["Criterions", "Criterias", "Criteria", "Criterion"],
+        "hi": ["Criterions", "Criterias", "Criteria", "Criterion"]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "'Criterion' is Greek-origin singular; its plural is 'Criteria' (never 'criterias').",
+        "hi": "'Criterion' एकवचन है और इसका सही बहुवचन 'Criteria' होता है।"
+      }
+    },
+    {
+      "id": "uptet-lang-5",
+      "section": "language",
+      "topic": "hindi-samas",
+      "topicName": { "en": "Hindi Samas", "hi": "समास" },
+      "text": {
+        "en": "'चौराहा' शब्द में कौन-सा समास है?",
+        "hi": "'चौराहा' शब्द में कौन-सा समास है?"
+      },
+      "options": {
+        "en": ["द्वंद्व समास", "तत्पुरुष समास", "अव्ययीभाव समास", "द्विगु समास"],
+        "hi": ["द्वंद्व समास", "तत्पुरुष समास", "अव्ययीभाव समास", "द्विगु समास"]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "जिस समास का पहला पद संख्यावाचक हो (चार राहों का समूह), वह द्विगु समास कहलाता है।",
+        "hi": "पहला पद संख्यावाचक होने के कारण 'चौराहा' में द्विगु समास है।"
+      }
+    }
+  ]
+}

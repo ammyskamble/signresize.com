@@ -1,0 +1,930 @@
+{
+  "id": "ssc-cgl-tier1-quant-sectional",
+  "slug": "tier-1-quant-sectional-test",
+  "exam": "ssc-cgl",
+  "examTitle": {
+    "en": "SSC Combined Graduate Level (CGL Tier-1)",
+    "hi": "एसएससी संयुक्त स्नातक स्तरीय परीक्षा (CGL टियर-1)"
+  },
+  "title": {
+    "en": "SSC CGL Tier-1 Quantitative Aptitude Sectional Test",
+    "hi": "एसएससी सीजीएल टियर-1 गणित (Quant) अनुभागीय टेस्ट"
+  },
+  "subtitle": {
+    "en": "25 Questions, 18 Minutes, Real TCS iON CBT Interface",
+    "hi": "25 प्रश्न, 18 मिनट, वास्तविक परीक्षा इंटरफेस"
+  },
+  "type": "sectional",
+  "durationMin": 18,
+  "marksPerCorrect": 2,
+  "negativeMark": 0.5,
+  "sections": [
+    {
+      "id": "quant",
+      "name": {
+        "en": "Quantitative Aptitude",
+        "hi": "मात्रात्मक अभिरुचि"
+      },
+      "questionCount": 25
+    }
+  ],
+  "categoryCutoffs": {
+    "UR": 37.5,
+    "OBC": 36.25,
+    "EWS": 35,
+    "SC": 31.5,
+    "ST": 29.5
+  },
+  "syllabusTopics": [
+    {
+      "en": "Analogy, Series, Coding-Decoding, Syllogisms, Blood Relations, Venn Diagrams, Non-verbal",
+      "hi": "सादृश्यता, श्रृंखला, कोडिंग-डिकोडिंग, न्याय निगमन, रक्त संबंध, वेन आरेख"
+    },
+    {
+      "en": "Indian History, Polity & Constitution, Geography, Economy, General Science, Current Affairs",
+      "hi": "भारतीय इतिहास, राजव्यवस्था एवं संविधान, भूगोल, अर्थव्यवस्था, सामान्य विज्ञान, समसामयिकी"
+    },
+    {
+      "en": "Number System, Percentage, Profit & Loss, Ratio, Time & Work, Algebra, Geometry, Trigonometry",
+      "hi": "संख्या पद्धति, प्रतिशत, लाभ और हानि, अनुपात, समय और कार्य, बीजगणित, ज्यामिति, त्रिकोणमिति"
+    },
+    {
+      "en": "Error Spotting, Synonyms & Antonyms, Idioms, One Word Substitution, Cloze Test",
+      "hi": "त्रुटि पहचान, पर्यायवाची एवं विलोम, मुहावरे, अनेक शब्दों के लिए एक शब्द, क्लोज टेस्ट"
+    }
+  ],
+  "sampleQuestionsPreview": [
+    {
+      "q": {
+        "en": "Which Article of the Indian Constitution provides for the 'Abolition of Untouchability'?",
+        "hi": "भारतीय संविधान का कौन-सा अनुच्छेद 'अस्पृश्यता के उन्मूलन' का प्रावधान करता है?"
+      },
+      "a": {
+        "en": "Article 17",
+        "hi": "अनुच्छेद 17"
+      }
+    },
+    {
+      "q": {
+        "en": "If x + 1/x = 4, find the value of x^2 + 1/x^2.",
+        "hi": "यदि x + 1/x = 4 है, तो x^2 + 1/x^2 का मान ज्ञात कीजिए।"
+      },
+      "a": {
+        "en": "14 ((x+1/x)^2 - 2 = 16 - 2 = 14)",
+        "hi": "14 (16 - 2 = 14)"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "cgl-q01",
+      "section": "quant",
+      "topic": "num-sys",
+      "topicName": {
+        "en": "Number System",
+        "hi": "संख्या पद्धति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "What is the remainder when (7^19 + 2) is divided by 6?",
+        "hi": "जब (7^19 + 2) को 6 से विभाजित किया जाता है, तो शेषफल क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "1",
+          "2",
+          "5",
+          "3"
+        ],
+        "hi": [
+          "1",
+          "2",
+          "5",
+          "3"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "7 ≡ 1 (mod 6). Therefore 7^19 ≡ 1^19 = 1. (1 + 2) = 3. Remainder is 3.",
+        "hi": "7 को 6 से भाग देने पर शेषफल 1 आता है। 1^19 = 1. अतः 1 + 2 = 3 शेषफल होगा।"
+      }
+    },
+    {
+      "id": "cgl-q02",
+      "section": "quant",
+      "topic": "percentage",
+      "topicName": {
+        "en": "Percentage",
+        "hi": "प्रतिशत"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "If the price of sugar increases by 25%, by what percentage must a household reduce its consumption so that expenditure remains unchanged?",
+        "hi": "यदि चीनी के मूल्य में 25% की वृद्धि होती है, तो एक परिवार को अपनी खपत में कितने प्रतिशत की कमी करनी चाहिए ताकि खर्च समान रहे?"
+      },
+      "options": {
+        "en": [
+          "25%",
+          "16.66%",
+          "20%",
+          "15%"
+        ],
+        "hi": [
+          "25%",
+          "16.66%",
+          "20%",
+          "15%"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Reduction % = [r / (100 + r)] × 100 = [25 / 125] × 100 = 1/5 × 100 = 20%.",
+        "hi": "खपत में कमी = [r / (100 + r)] × 100 = [25 / 125] × 100 = 20%।"
+      }
+    },
+    {
+      "id": "cgl-q03",
+      "section": "quant",
+      "topic": "profit-loss",
+      "topicName": {
+        "en": "Profit and Loss",
+        "hi": "लाभ और हानि"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "A shopkeeper marks an article 40% above its cost price and gives a discount of 20%. What is his net profit percentage?",
+        "hi": "एक दुकानदार एक वस्तु का अंकित मूल्य उसके क्रय मूल्य से 40% अधिक रखता है और 20% की छूट देता है। उसका शुद्ध लाभ प्रतिशत क्या है?"
+      },
+      "options": {
+        "en": [
+          "15%",
+          "12%",
+          "10%",
+          "14%"
+        ],
+        "hi": [
+          "15%",
+          "12%",
+          "10%",
+          "14%"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Let CP = 100. MP = 140. Discount 20% of 140 = 28. SP = 140 - 28 = 112. Profit = 12%.",
+        "hi": "माना क्रय मूल्य = 100, अंकित मूल्य = 140। 20% छूट = 28। विक्रय मूल्य = 112। अतः लाभ = 12%।"
+      }
+    },
+    {
+      "id": "cgl-q04",
+      "section": "quant",
+      "topic": "ratio",
+      "topicName": {
+        "en": "Ratio & Proportion",
+        "hi": "अनुपात एवं समानुपात"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "If A : B = 3 : 4 and B : C = 8 : 9, find A : B : C.",
+        "hi": "यदि A : B = 3 : 4 और B : C = 8 : 9 है, तो A : B : C ज्ञात कीजिए।"
+      },
+      "options": {
+        "en": [
+          "3 : 4 : 9",
+          "6 : 8 : 9",
+          "6 : 8 : 12",
+          "8 : 6 : 9"
+        ],
+        "hi": [
+          "3 : 4 : 9",
+          "6 : 8 : 9",
+          "6 : 8 : 12",
+          "8 : 6 : 9"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Multiply A:B by 2 to equate B: 6 : 8. Since B:C = 8:9, A : B : C = 6 : 8 : 9.",
+        "hi": "B को समान करने के लिए A:B को 2 से गुणा करें: 6 : 8। अतः A : B : C = 6 : 8 : 9।"
+      }
+    },
+    {
+      "id": "cgl-q05",
+      "section": "quant",
+      "topic": "time-work",
+      "topicName": {
+        "en": "Time and Work",
+        "hi": "कार्य और समय"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "A can complete a work in 12 days and B can do it in 18 days. If they work together for 4 days, what fraction of work is left?",
+        "hi": "A किसी कार्य को 12 दिनों में और B उसे 18 दिनों में पूरा कर सकता है। यदि वे दोनों 4 दिन तक मिलकर कार्य करते हैं, तो कार्य का कितना भाग शेष रह जाएगा?"
+      },
+      "options": {
+        "en": [
+          "5/9",
+          "1/3",
+          "2/9",
+          "4/9"
+        ],
+        "hi": [
+          "5/9",
+          "1/3",
+          "2/9",
+          "4/9"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "LCM(12, 18) = 36 units. Rate of A = 3, B = 2. Combined rate = 5 units/day. Work done in 4 days = 20 units. Remaining = 36 - 20 = 16 units. Fraction left = 16/36 = 4/9.",
+        "hi": "कुल कार्य = 36 इकाई। A की कार्यक्षमता = 3, B की = 2। दोनों मिलकर 4 दिन में = 20 इकाई करेंगे। शेष = 16/36 = 4/9 भाग।"
+      }
+    },
+    {
+      "id": "cgl-q06",
+      "section": "quant",
+      "topic": "pipes",
+      "topicName": {
+        "en": "Pipes and Cisterns",
+        "hi": "नल और टंकी"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Pipe A can fill a tank in 10 hours and Pipe B can empty it in 15 hours. If both are opened together, in how many hours will the tank be filled?",
+        "hi": "नल A एक टंकी को 10 घंटे में भर सकता है और नल B उसे 15 घंटे में खाली कर सकता है। यदि दोनों नलों को एक साथ खोल दिया जाए, तो टंकी कितने घंटों में भर जाएगी?"
+      },
+      "options": {
+        "en": [
+          "25 hours",
+          "20 hours",
+          "30 hours",
+          "35 hours"
+        ],
+        "hi": [
+          "25 घंटे",
+          "20 घंटे",
+          "30 घंटे",
+          "35 घंटे"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Net filling rate = 1/10 - 1/15 = (3 - 2)/30 = 1/30 tank per hour. Total time = 30 hours.",
+        "hi": "प्रति घंटा कार्य = 1/10 - 1/15 = (3 - 2)/30 = 1/30। अतः टंकी 30 घंटे में भर जाएगी।"
+      }
+    },
+    {
+      "id": "cgl-q07",
+      "section": "quant",
+      "topic": "speed-dist",
+      "topicName": {
+        "en": "Speed Time Distance",
+        "hi": "चाल, समय और दूरी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "A train 240 m long is moving at a speed of 72 km/h. How many seconds will it take to cross a pole?",
+        "hi": "72 किमी/घंटा की गति से चल रही 240 मीटर लंबी एक रेलगाड़ी को एक खंभे को पार करने में कितने सेकंड लगेंगे?"
+      },
+      "options": {
+        "en": [
+          "12 seconds",
+          "15 seconds",
+          "10 seconds",
+          "18 seconds"
+        ],
+        "hi": [
+          "12 सेकंड",
+          "15 सेकंड",
+          "10 सेकंड",
+          "18 सेकंड"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Speed = 72 × (5/18) = 20 m/s. Time = Distance / Speed = 240 / 20 = 12 seconds.",
+        "hi": "गति = 72 × 5/18 = 20 मीटर/सेकंड। समय = दूरी / चाल = 240 / 20 = 12 सेकंड।"
+      }
+    },
+    {
+      "id": "cgl-q08",
+      "section": "quant",
+      "topic": "ci-si",
+      "topicName": {
+        "en": "Compound Interest",
+        "hi": "चक्रवृद्धि ब्याज"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Find the compound interest on ₹10,000 for 2 years at 10% per annum compounded annually.",
+        "hi": "₹10,000 की राशि पर 10% वार्षिक दर से 2 वर्ष का वार्षिक संयोजित चक्रवृद्धि ब्याज क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "₹2,000",
+          "₹2,200",
+          "₹2,050",
+          "₹2,100"
+        ],
+        "hi": [
+          "₹2,000",
+          "₹2,200",
+          "₹2,050",
+          "₹2,100"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Amount = 10000 × (1.1)^2 = 10000 × 1.21 = ₹12,100. CI = 12100 - 10000 = ₹2,100.",
+        "hi": "मिश्रधन = 10000 × (1 + 10/100)^2 = ₹12,100। चक्रवृद्धि ब्याज = 12,100 - 10,000 = ₹2,100।"
+      }
+    },
+    {
+      "id": "cgl-q09",
+      "section": "quant",
+      "topic": "si",
+      "topicName": {
+        "en": "Simple Interest",
+        "hi": "साधारण ब्याज"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "At what rate percent per annum simple interest will a sum double itself in 8 years?",
+        "hi": "कितने प्रतिशत वार्षिक साधारण ब्याज की दर से कोई राशि 8 वर्षों में दोगुनी हो जाएगी?"
+      },
+      "options": {
+        "en": [
+          "10%",
+          "12.5%",
+          "15%",
+          "12%"
+        ],
+        "hi": [
+          "10%",
+          "12.5%",
+          "15%",
+          "12%"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "SI = P. Time = 8 years. Rate = (SI × 100)/(P × T) = (P × 100)/(P × 8) = 100/8 = 12.5%.",
+        "hi": "ब्याज = मूलधन P। दर = (ब्याज × 100) / (मूलधन × समय) = 100 / 8 = 12.5%।"
+      }
+    },
+    {
+      "id": "cgl-q10",
+      "section": "quant",
+      "topic": "algebra",
+      "topicName": {
+        "en": "Algebraic Identities",
+        "hi": "बीजगणित"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "If x + 1/x = 4, find the value of x^2 + 1/x^2.",
+        "hi": "यदि x + 1/x = 4 है, तो x^2 + 1/x^2 का मान ज्ञात कीजिए।"
+      },
+      "options": {
+        "en": [
+          "16",
+          "14",
+          "18",
+          "12"
+        ],
+        "hi": [
+          "16",
+          "14",
+          "18",
+          "12"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Squaring both sides: (x + 1/x)^2 = x^2 + 1/x^2 + 2 = 16. x^2 + 1/x^2 = 16 - 2 = 14.",
+        "hi": "दोनों पक्षों का वर्ग करने पर: (x + 1/x)^2 = x^2 + 1/x^2 + 2 = 16। अतः x^2 + 1/x^2 = 14।"
+      }
+    },
+    {
+      "id": "cgl-q11",
+      "section": "quant",
+      "topic": "algebra",
+      "topicName": {
+        "en": "Algebraic Cubes",
+        "hi": "बीजगणित"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "If x + 1/x = 3, find the value of x^3 + 1/x^3.",
+        "hi": "यदि x + 1/x = 3 है, तो x^3 + 1/x^3 का मान ज्ञात कीजिए।"
+      },
+      "options": {
+        "en": [
+          "27",
+          "18",
+          "21",
+          "24"
+        ],
+        "hi": [
+          "27",
+          "18",
+          "21",
+          "24"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "x^3 + 1/x^3 = (x + 1/x)^3 - 3(x + 1/x) = 3^3 - 3(3) = 27 - 9 = 18.",
+        "hi": "सूत्र: k^3 - 3k। यहाँ 3^3 - 3(3) = 27 - 9 = 18।"
+      }
+    },
+    {
+      "id": "cgl-q12",
+      "section": "quant",
+      "topic": "geometry",
+      "topicName": {
+        "en": "Triangles",
+        "hi": "त्रिभुज ज्यामिति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "In a triangle ABC, the bisectors of ∠B and ∠C intersect at point I (incentre). If ∠A = 70°, find ∠BIC.",
+        "hi": "त्रिभुज ABC में, ∠B और ∠C के द्विभाजक बिंदु I (अंतःकेंद्र) पर मिलते हैं। यदि ∠A = 70° है, तो ∠BIC का मान क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "125°",
+          "110°",
+          "135°",
+          "140°"
+        ],
+        "hi": [
+          "125°",
+          "110°",
+          "135°",
+          "140°"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Angle at incentre ∠BIC = 90° + ∠A / 2 = 90° + 35° = 125°.",
+        "hi": "अंतःकेंद्र पर कोण = 90° + ∠A / 2 = 90° + 70°/2 = 125°।"
+      }
+    },
+    {
+      "id": "cgl-q13",
+      "section": "quant",
+      "topic": "geometry",
+      "topicName": {
+        "en": "Circles & Tangents",
+        "hi": "वृत्त एवं स्पर्शरेखा"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Two circles of radii 9 cm and 4 cm touch each other externally. What is the length of their direct common tangent?",
+        "hi": "9 सेमी और 4 सेमी त्रिज्या वाले दो वृत्त एक दूसरे को बाह्य रूप से स्पर्श करते हैं। उनकी उभयनिष्ठ अनुस्पर्श रेखा (Direct Common Tangent) की लंबाई क्या होगी?"
+      },
+      "options": {
+        "en": [
+          "13 cm",
+          "10 cm",
+          "12 cm",
+          "14 cm"
+        ],
+        "hi": [
+          "13 सेमी",
+          "10 सेमी",
+          "12 सेमी",
+          "14 सेमी"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Formula for direct common tangent of externally touching circles = 2√(r1 × r2) = 2√(9 × 4) = 2 × 6 = 12 cm.",
+        "hi": "बाहरी रूप से स्पर्श करने वाले वृत्तों की सीधी स्पर्श रेखा = 2√(r1 × r2) = 2√(36) = 12 सेमी।"
+      }
+    },
+    {
+      "id": "cgl-q14",
+      "section": "quant",
+      "topic": "trigo",
+      "topicName": {
+        "en": "Trigonometric Identities",
+        "hi": "त्रिकोणमिति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "If sin θ = 3/5, find the value of tan θ (for acute angle θ).",
+        "hi": "यदि sin θ = 3/5 है, तो tan θ का मान क्या होगा? (जहाँ θ एक न्यून कोण है)"
+      },
+      "options": {
+        "en": [
+          "4/3",
+          "3/4",
+          "4/5",
+          "5/4"
+        ],
+        "hi": [
+          "4/3",
+          "3/4",
+          "4/5",
+          "5/4"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Perpendicular = 3, Hypotenuse = 5. Base = √(5^2 - 3^2) = 4. tan θ = P/B = 3/4.",
+        "hi": "लंब = 3, कर्ण = 5, आधार = 4। अतः tan θ = लंब / आधार = 3/4।"
+      }
+    },
+    {
+      "id": "cgl-q15",
+      "section": "quant",
+      "topic": "trigo",
+      "topicName": {
+        "en": "Heights and Distances",
+        "hi": "ऊंचाई और दूरी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "From the top of a 30 m high tower, the angle of depression of a car on the ground is 30°. How far is the car from the base of the tower?",
+        "hi": "30 मीटर ऊंचे एक टावर के शीर्ष से जमीन पर खड़ी एक कार का अवनमन कोण 30° है। कार टावर के आधार से कितनी दूरी पर है?"
+      },
+      "options": {
+        "en": [
+          "30 m",
+          "30√3 m",
+          "15√3 m",
+          "60 m"
+        ],
+        "hi": [
+          "30 मीटर",
+          "30√3 मीटर",
+          "15√3 मीटर",
+          "60 मीटर"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "tan 30° = 1/√3 = Height / Distance = 30 / d. Hence d = 30√3 m.",
+        "hi": "tan 30° = 1/√3 = 30 / d। अतः दूरी d = 30√3 मीटर।"
+      }
+    },
+    {
+      "id": "cgl-q16",
+      "section": "quant",
+      "topic": "mensuration",
+      "topicName": {
+        "en": "2D Mensuration",
+        "hi": "क्षेत्रमिति (2D)"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "The ratio of the radii of two circles is 3 : 5. What is the ratio of their areas?",
+        "hi": "दो वृत्तों की त्रिज्याओं का अनुपात 3 : 5 है। उनके क्षेत्रफलों का अनुपात क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "9 : 25",
+          "3 : 5",
+          "6 : 10",
+          "27 : 125"
+        ],
+        "hi": [
+          "9 : 25",
+          "3 : 5",
+          "6 : 10",
+          "27 : 125"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Area ratio = (r1/r2)^2 = (3/5)^2 = 9 : 25.",
+        "hi": "क्षेत्रफल का अनुपात त्रिज्याओं के वर्ग के अनुपात में होता है: (3/5)^2 = 9 : 25।"
+      }
+    },
+    {
+      "id": "cgl-q17",
+      "section": "quant",
+      "topic": "mensuration",
+      "topicName": {
+        "en": "3D Mensuration",
+        "hi": "क्षेत्रमिति (3D)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Find the total surface area of a solid hemisphere of radius 7 cm (take π = 22/7).",
+        "hi": "7 सेमी त्रिज्या वाले एक ठोस अर्धगोले का कुल पृष्ठीय क्षेत्रफल ज्ञात कीजिए (π = 22/7 लें)।"
+      },
+      "options": {
+        "en": [
+          "462 cm²",
+          "308 cm²",
+          "616 cm²",
+          "154 cm²"
+        ],
+        "hi": [
+          "462 सेमी²",
+          "308 सेमी²",
+          "616 सेमी²",
+          "154 सेमी²"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "TSA of solid hemisphere = 3πr^2 = 3 × (22/7) × 7 × 7 = 3 × 154 = 462 cm².",
+        "hi": "ठोस अर्धगोले का संपूर्ण पृष्ठीय क्षेत्रफल = 3πr^2 = 3 × 22/7 × 49 = 462 वर्ग सेमी।"
+      }
+    },
+    {
+      "id": "cgl-q18",
+      "section": "quant",
+      "topic": "averages",
+      "topicName": {
+        "en": "Averages",
+        "hi": "औसत"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "The average of 5 consecutive odd numbers is 27. What is the largest of these numbers?",
+        "hi": "5 क्रमागत विषम संख्याओं का औसत 27 है। इनमें से सबसे बड़ी संख्या कौन-सी है?"
+      },
+      "options": {
+        "en": [
+          "29",
+          "31",
+          "33",
+          "27"
+        ],
+        "hi": [
+          "29",
+          "31",
+          "33",
+          "27"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The average of consecutive numbers is the middle number (3rd number) = 27. The numbers are 23, 25, 27, 29, 31. Largest is 31.",
+        "hi": "क्रमागत संख्याओं का औसत मध्य संख्या होती है। अतः संख्याएं 23, 25, 27, 29, 31 हैं। सबसे बड़ी संख्या 31 है।"
+      }
+    },
+    {
+      "id": "cgl-q19",
+      "section": "quant",
+      "topic": "alligation",
+      "topicName": {
+        "en": "Mixture and Alligation",
+        "hi": "मिश्रण एवं पृथक्करण"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "In what ratio must tea worth ₹60 per kg be mixed with tea worth ₹75 per kg so that the mixture is worth ₹65 per kg?",
+        "hi": "₹60 प्रति किग्रा वाली चाय को ₹75 प्रति किग्रा वाली चाय के साथ किस अनुपात में मिलाया जाए कि मिश्रण का मूल्य ₹65 प्रति किग्रा हो जाए?"
+      },
+      "options": {
+        "en": [
+          "2 : 1",
+          "3 : 1",
+          "1 : 2",
+          "3 : 2"
+        ],
+        "hi": [
+          "2 : 1",
+          "3 : 1",
+          "1 : 2",
+          "3 : 2"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "By rule of alligation: (75 - 65) : (65 - 60) = 10 : 5 = 2 : 1.",
+        "hi": "पृथक्करण नियम से: (75 - 65) : (65 - 60) = 10 : 5 = 2 : 1।"
+      }
+    },
+    {
+      "id": "cgl-q20",
+      "section": "quant",
+      "topic": "lcm-hcf",
+      "topicName": {
+        "en": "HCF and LCM",
+        "hi": "म.स.प. एवं ल.स.प."
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "The HCF and LCM of two numbers are 12 and 336 respectively. If one number is 84, find the other number.",
+        "hi": "दो संख्याओं का म.स.प. 12 और ल.स.प. 336 है। यदि एक संख्या 84 है, तो दूसरी संख्या ज्ञात कीजिए।"
+      },
+      "options": {
+        "en": [
+          "36",
+          "42",
+          "56",
+          "48"
+        ],
+        "hi": [
+          "36",
+          "42",
+          "56",
+          "48"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Product of two numbers = HCF × LCM. Other number = (12 × 336) / 84 = 336 / 7 = 48.",
+        "hi": "पहली संख्या × दूसरी संख्या = म.स.प. × ल.स.प.। दूसरी संख्या = (12 × 336) / 84 = 48।"
+      }
+    },
+    {
+      "id": "cgl-q21",
+      "section": "quant",
+      "topic": "algebra",
+      "topicName": {
+        "en": "Linear Equations",
+        "hi": "रैखिक समीकरण"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "If 2x + 3y = 13 and 3x + 2y = 12, find the value of (x + y).",
+        "hi": "यदि 2x + 3y = 13 और 3x + 2y = 12 है, तो (x + y) का मान ज्ञात कीजिए।"
+      },
+      "options": {
+        "en": [
+          "5",
+          "6",
+          "4",
+          "7"
+        ],
+        "hi": [
+          "5",
+          "6",
+          "4",
+          "7"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Add both equations: 5x + 5y = 25. Divide by 5: x + y = 5.",
+        "hi": "दोनों समीकरणों को जोड़ने पर: 5x + 5y = 25। 5 से भाग देने पर: x + y = 5।"
+      }
+    },
+    {
+      "id": "cgl-q22",
+      "section": "quant",
+      "topic": "boat-stream",
+      "topicName": {
+        "en": "Boats and Streams",
+        "hi": "नाव एवं धारा"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "A boat can travel with the stream (downstream) at 14 km/h and against the stream (upstream) at 8 km/h. What is the speed of the boat in still water?",
+        "hi": "एक नाव धारा के अनुकूल 14 किमी/घंटे और धारा के प्रतिकूल 8 किमी/घंटे की गति से चल सकती है। शांत जल में नाव की गति क्या है?"
+      },
+      "options": {
+        "en": [
+          "10 km/h",
+          "12 km/h",
+          "11 km/h",
+          "9 km/h"
+        ],
+        "hi": [
+          "10 किमी/घंटा",
+          "12 किमी/घंटा",
+          "11 किमी/घंटा",
+          "9 किमी/घंटा"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Speed in still water = (Downstream + Upstream) / 2 = (14 + 8) / 2 = 22 / 2 = 11 km/h.",
+        "hi": "शांत जल में नाव की चाल = (धारा के अनुकूल चाल + धारा के प्रतिकूल चाल) / 2 = 22 / 2 = 11 किमी/घंटा।"
+      }
+    },
+    {
+      "id": "cgl-q23",
+      "section": "quant",
+      "topic": "di",
+      "topicName": {
+        "en": "Data Interpretation",
+        "hi": "आंकड़ों की व्याख्या"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "In a college of 1200 students, the ratio of boys to girls is 7 : 5. How many more boys are there than girls?",
+        "hi": "1200 छात्रों के एक कॉलेज में लड़कों और लड़कियों का अनुपात 7 : 5 है। लड़कों की संख्या लड़कियों से कितनी अधिक है?"
+      },
+      "options": {
+        "en": [
+          "150",
+          "200",
+          "100",
+          "250"
+        ],
+        "hi": [
+          "150",
+          "200",
+          "100",
+          "250"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Total parts = 7 + 5 = 12. 1 part = 1200 / 12 = 100. Difference = (7 - 5) × 100 = 200.",
+        "hi": "कुल भाग = 12। 1 भाग का मान = 100। अंतर = (7 - 5) × 100 = 200 लड़के अधिक हैं।"
+      }
+    },
+    {
+      "id": "cgl-q24",
+      "section": "quant",
+      "topic": "trigo",
+      "topicName": {
+        "en": "Trigonometry Values",
+        "hi": "त्रिकोणमिति मान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Evaluate: cos 60° × cos 30° - sin 60° × sin 30°.",
+        "hi": "मान ज्ञात कीजिए: cos 60° × cos 30° - sin 60° × sin 30°।"
+      },
+      "options": {
+        "en": [
+          "1",
+          "1/2",
+          "0",
+          "√3/2"
+        ],
+        "hi": [
+          "1",
+          "1/2",
+          "0",
+          "√3/2"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Using identity cos(A + B) = cos A cos B - sin A sin B: cos(60° + 30°) = cos 90° = 0.",
+        "hi": "सूत्र cos(A + B) = cos(60° + 30°) = cos 90° = 0।"
+      }
+    },
+    {
+      "id": "cgl-q25",
+      "section": "quant",
+      "topic": "statistics",
+      "topicName": {
+        "en": "Statistics",
+        "hi": "सांख्यिकी"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "CGL Tier-1 2024",
+      "text": {
+        "en": "Find the median of the following set of numbers: 15, 7, 22, 13, 9, 18, 5.",
+        "hi": "दिए गए आंकड़ों की माध्यिका (Median) ज्ञात कीजिए: 15, 7, 22, 13, 9, 18, 5।"
+      },
+      "options": {
+        "en": [
+          "13",
+          "15",
+          "9",
+          "14"
+        ],
+        "hi": [
+          "13",
+          "15",
+          "9",
+          "14"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Arrange in ascending order: 5, 7, 9, 13, 15, 18, 22. There are 7 values, so the median is the 4th value = 13.",
+        "hi": "आरोही क्रम में व्यवस्थित करने पर: 5, 7, 9, 13, 15, 18, 22। 7 पदों में चौथा पद 13 माध्यिका है।"
+      }
+    }
+  ]
+}

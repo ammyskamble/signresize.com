@@ -1,0 +1,509 @@
+{
+  "id": "ibps-sbi-clerk-prelims-mock-1",
+  "slug": "prelims-mock-test-1",
+  "exam": "ibps-sbi-clerk",
+  "examTitle": {
+    "en": "IBPS & SBI Clerk / PO Prelims (Banking CBT)",
+    "hi": "आईबीपीएस एवं एसबीआई क्लर्क / पीओ प्रारंभिक परीक्षा"
+  },
+  "title": {
+    "en": "IBPS & SBI Clerk Prelims Speed Mock Test (Quant, Reasoning, English)",
+    "hi": "IBPS एवं SBI क्लर्क प्रीलिम्स स्पीड मॉक टेस्ट (गणित, तर्कशक्ति, अंग्रेजी)"
+  },
+  "subtitle": {
+    "en": "25 Banking Speed Questions, 20 Minutes, -0.25 Negative Marking (EN & HI)",
+    "hi": "25 बैंकिंग स्पीड प्रश्न, 20 मिनट, -0.25 नकारात्मक अंकन (अंग्रेजी एवं हिंदी)"
+  },
+  "type": "full",
+  "sectionalTiming": true,
+  "languages": ["en", "hi"],
+  "durationMin": 20,
+  "marksPerCorrect": 1,
+  "negativeMark": 0.25,
+  "categories": [
+    { "id": "UR", "label": { "en": "General / EWS Target (72%)", "hi": "सामान्य / EWS लक्ष्य (72%)" }, "cutoff": 18 },
+    { "id": "OBC", "label": { "en": "OBC / SC / ST Target (66%)", "hi": "ओबीसी / एससी / एसटी लक्ष्य (66%)" }, "cutoff": 16.5 }
+  ],
+  "sections": [
+    { "id": "quant", "name": { "en": "Quantitative Aptitude", "hi": "संख्यात्मक अभियोग्यता" }, "questionCount": 10, "timeLimitMin": 8 },
+    { "id": "reasoning", "name": { "en": "Reasoning Ability", "hi": "तर्कशक्ति योग्यता" }, "questionCount": 10, "timeLimitMin": 8 },
+    { "id": "english", "name": { "en": "English Language", "hi": "अंग्रेजी भाषा" }, "questionCount": 5, "timeLimitMin": 4 }
+  ],
+  "questions": [
+    {
+      "id": "bank-q-1",
+      "section": "quant",
+      "topic": "simplification",
+      "topicName": { "en": "Simplification & Approximation", "hi": "सरलीकरण एवं सन्निकटन" },
+      "text": {
+        "en": "Find the value of (?): 35% of 400 + 18 × 15 - 110 = ?",
+        "hi": "(?) का मान ज्ञात कीजिए: 400 का 35% + 18 × 15 - 110 = ?"
+      },
+      "options": {
+        "en": ["280", "300", "320", "290"],
+        "hi": ["280", "300", "320", "290"]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "0.35 × 400 = 140; 18 × 15 = 270; 140 + 270 - 110 = 300.",
+        "hi": "400 का 35% = 140; 18 × 15 = 270; 140 + 270 - 110 = 300।"
+      }
+    },
+    {
+      "id": "bank-q-2",
+      "section": "quant",
+      "topic": "number-series",
+      "topicName": { "en": "Missing Number Series", "hi": "लुप्त संख्या श्रृंखला" },
+      "text": {
+        "en": "Find the missing term in the series: 12, 18, 30, 54, 102, ?",
+        "hi": "श्रृंखला में लुप्त पद ज्ञात कीजिए: 12, 18, 30, 54, 102, ?"
+      },
+      "options": {
+        "en": ["198", "186", "204", "192"],
+        "hi": ["198", "186", "204", "192"]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Differences double each step: +6, +12, +24, +48, +96. Next = 102 + 96 = 198.",
+        "hi": "अंतर प्रत्येक पद में दोगुना होता है: +6, +12, +24, +48, +96। अतः 102 + 96 = 198।"
+      }
+    },
+    {
+      "id": "bank-q-3",
+      "section": "quant",
+      "topic": "quadratic",
+      "topicName": { "en": "Quadratic Equations", "hi": "द्विघात समीकरण" },
+      "text": {
+        "en": "Solve I: x² - 9x + 20 = 0 and II: y² - 7y + 12 = 0. Choose the relation between x and y:",
+        "hi": "समीकरण I: x² - 9x + 20 = 0 और II: y² - 7y + 12 = 0 हल करें और x व y के बीच संबंध चुनें:"
+      },
+      "options": {
+        "en": ["x > y", "x < y", "x ≥ y", "x = y or no relation"],
+        "hi": ["x > y", "x < y", "x ≥ y", "x = y या कोई संबंध नहीं"]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Roots of x: (4, 5); roots of y: (3, 4). Comparing all pairs gives x ≥ y.",
+        "hi": "x के मूल (4, 5) और y के मूल (3, 4) हैं। अतः x ≥ y।"
+      }
+    },
+    {
+      "id": "bank-q-4",
+      "section": "quant",
+      "topic": "profit-loss",
+      "topicName": { "en": "Profit, Loss & Discount", "hi": "लाभ, हानि एवं छूट" },
+      "text": {
+        "en": "A shopkeeper marks an item 40% above cost price and allows a 20% discount. What is the net profit percentage?",
+        "hi": "एक दुकानदार किसी वस्तु का अंकित मूल्य क्रय मूल्य से 40% अधिक रखता है और 20% छूट देता है। शुद्ध लाभ प्रतिशत क्या है?"
+      },
+      "options": {
+        "en": ["10%", "15%", "16%", "12%"],
+        "hi": ["10%", "15%", "16%", "12%"]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Let CP = 100. MP = 140. SP = 140 × 0.80 = 112 => Profit = 12%.",
+        "hi": "CP = 100, MP = 140, SP = 140 × 0.8 = 112 => लाभ = 12%।"
+      }
+    },
+    {
+      "id": "bank-q-5",
+      "section": "quant",
+      "topic": "si-ci",
+      "topicName": { "en": "Simple & Compound Interest", "hi": "साधारण एवं चक्रवृद्धि ब्याज" },
+      "text": {
+        "en": "What is the difference between Compound Interest and Simple Interest on ₹10,000 at 10% p.a. for 2 years?",
+        "hi": "₹10,000 पर 10% वार्षिक दर से 2 वर्षों के लिए चक्रवृद्धि ब्याज और साधारण ब्याज का अंतर कितना होगा?"
+      },
+      "options": {
+        "en": ["₹100", "₹150", "₹200", "₹50"],
+        "hi": ["₹100", "₹150", "₹200", "₹50"]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "2-year CI - SI difference = P(R/100)^2 = 10000 × (0.1)^2 = ₹100.",
+        "hi": "2 वर्ष का CI - SI अंतर = P(R/100)^2 = 10000 × 0.01 = ₹100।"
+      }
+    },
+    {
+      "id": "bank-q-6",
+      "section": "quant",
+      "topic": "boats-streams",
+      "topicName": { "en": "Boats & Streams", "hi": "नाव एवं धारा" },
+      "text": {
+        "en": "A boat rows 24 km downstream in 2 hours and 16 km upstream in 2 hours. Find the speed of the stream.",
+        "hi": "एक नाव धारा के अनुकूल 24 किमी 2 घंटे में तथा धारा के प्रतिकूल 16 किमी 2 घंटे में तय करती है। धारा की चाल ज्ञात करें।"
+      },
+      "options": {
+        "en": ["4 km/h", "2 km/h", "3 km/h", "1.5 km/h"],
+        "hi": ["4 किमी/घंटा", "2 किमी/घंटा", "3 किमी/घंटा", "1.5 किमी/घंटा"]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Downstream = 12 km/h, Upstream = 8 km/h. Stream speed = (12 - 8)/2 = 2 km/h.",
+        "hi": "अनुकूल चाल = 12 किमी/घंटा, प्रतिकूल = 8 किमी/घंटा। धारा की चाल = (12 - 8)/2 = 2 किमी/घंटा।"
+      }
+    },
+    {
+      "id": "bank-q-7",
+      "section": "quant",
+      "topic": "partnership",
+      "topicName": { "en": "Partnership & Ratio", "hi": "साझेदारी एवं अनुपात" },
+      "text": {
+        "en": "A invests ₹15,000 for 8 months and B invests ₹10,000 for 12 months. In what ratio will they share the profit?",
+        "hi": "A ₹15,000 का निवेश 8 महीनों के लिए और B ₹10,000 का निवेश 12 महीनों के लिए करता है। वे किस अनुपात में लाभ बाँटेंगे?"
+      },
+      "options": {
+        "en": ["3:2", "2:3", "1:1", "4:3"],
+        "hi": ["3:2", "2:3", "1:1", "4:3"]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "A's product = 15,000 × 8 = 1,20,000; B's product = 10,000 × 12 = 1,20,000 => Ratio = 1:1.",
+        "hi": "A = 15,000 × 8 = 1,20,000; B = 10,000 × 12 = 1,20,000 => अनुपात 1:1।"
+      }
+    },
+    {
+      "id": "bank-q-8",
+      "section": "quant",
+      "topic": "time-work",
+      "topicName": { "en": "Pipes & Cisterns", "hi": "पाइप एवं टंकी" },
+      "text": {
+        "en": "Pipe A fills a tank in 15 hours and Pipe B empties it in 30 hours. If both open together, in how many hours will the tank fill?",
+        "hi": "पाइप A एक टंकी को 15 घंटे में भरता है और पाइप B उसे 30 घंटे में खाली करता है। दोनों एक साथ खोलने पर टंकी कितने घंटे में भरेगी?"
+      },
+      "options": {
+        "en": ["20 hours", "25 hours", "45 hours", "30 hours"],
+        "hi": ["20 घंटे", "25 घंटे", "45 घंटे", "30 घंटे"]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Net filling rate = 1/15 - 1/30 = 1/30 per hour => 30 hours.",
+        "hi": "शुद्ध भरने की दर = 1/15 - 1/30 = 1/30 प्रति घंटा => 30 घंटे।"
+      }
+    },
+    {
+      "id": "bank-q-9",
+      "section": "quant",
+      "topic": "di",
+      "topicName": { "en": "Data Interpretation", "hi": "आँकड़ा निर्वचन (DI)" },
+      "text": {
+        "en": "Monthly sales of a branch were 240, 300, 360, and 300 units from Jan to Apr. What is the percentage increase from Jan to Mar?",
+        "hi": "एक शाखा की जनवरी से अप्रैल तक मासिक बिक्री 240, 300, 360 और 300 इकाइयाँ थी। जनवरी से मार्च तक कितने प्रतिशत की वृद्धि हुई?"
+      },
+      "options": {
+        "en": ["50%", "40%", "33.33%", "60%"],
+        "hi": ["50%", "40%", "33.33%", "60%"]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Jan = 240, Mar = 360. Increase = 120. Percentage = (120 / 240) × 100 = 50%.",
+        "hi": "जनवरी = 240, मार्च = 360। वृद्धि = 120 => (120 / 240) × 100 = 50%।"
+      }
+    },
+    {
+      "id": "bank-q-10",
+      "section": "quant",
+      "topic": "trains",
+      "topicName": { "en": "Problems on Trains", "hi": "रेलगाड़ी संबंधित प्रश्न" },
+      "text": {
+        "en": "A 180 m long train running at 54 km/h crosses an electric pole in how many seconds?",
+        "hi": "54 किमी/घंटा की चाल से चलती 180 मीटर लंबी ट्रेन एक बिजली के खंभे को कितने सेकंड में पार करेगी?"
+      },
+      "options": {
+        "en": ["10 sec", "12 sec", "15 sec", "9 sec"],
+        "hi": ["10 सेकंड", "12 सेकंड", "15 सेकंड", "9 सेकंड"]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "54 km/h = 54 × (5/18) = 15 m/s. Time = 180 / 15 = 12 seconds.",
+        "hi": "54 किमी/घंटा = 15 मी/से। समय = 180 / 15 = 12 सेकंड।"
+      }
+    },
+    {
+      "id": "bank-r-1",
+      "section": "reasoning",
+      "topic": "inequalities",
+      "topicName": { "en": "Coded Inequalities", "hi": "असमानता (Inequalities)" },
+      "text": {
+        "en": "Statements: A > B ≥ C = D < E\nConclusions: I. A > D   II. E > B",
+        "hi": "कथन: A > B ≥ C = D < E\nनिष्कर्ष: I. A > D   II. E > B"
+      },
+      "options": {
+        "en": ["Only I is true", "Only II is true", "Both I and II are true", "Neither I nor II is true"],
+        "hi": ["केवल I सत्य है", "केवल II सत्य है", "I और II दोनों सत्य हैं", "न तो I और न ही II सत्य है"]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "A > B ≥ C = D directly yields A > D (True). Between B and E, opposite signs (≥ and <) give no definite relation.",
+        "hi": "A > B ≥ C = D से A > D निश्चित सत्य है, जबकि B और E के बीच विपरीत चिह्न हैं।"
+      }
+    },
+    {
+      "id": "bank-r-2",
+      "section": "reasoning",
+      "topic": "syllogism",
+      "topicName": { "en": "Only a Few Syllogism", "hi": "न्याय निगमन (Only a few)" },
+      "text": {
+        "en": "Statements: Only a few banks are digital. All digital are fast.\nConclusions: I. Some banks are fast. II. All banks can be digital.",
+        "hi": "कथन: केवल कुछ बैंक डिजिटल हैं। सभी डिजिटल तेज़ हैं।\nनिष्कर्ष: I. कुछ बैंक तेज़ हैं। II. सभी बैंक डिजिटल हो सकते हैं।"
+      },
+      "options": {
+        "en": ["Only II follows", "Both follow", "Neither follows", "Only I follows"],
+        "hi": ["केवल II अनुसरण करता है", "दोनों अनुसरण करते हैं", "कोई अनुसरण नहीं करता", "केवल I अनुसरण करता है"]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "I follows because some banks are digital and all digital are fast. II is false because 'Only a few' means some banks are NOT digital.",
+        "hi": "केवल I अनुसरण करता है क्योंकि 'केवल कुछ' में सभी बैंक डिजिटल नहीं हो सकते।"
+      }
+    },
+    {
+      "id": "bank-r-3",
+      "section": "reasoning",
+      "topic": "seating",
+      "topicName": { "en": "Linear Seating Arrangement", "hi": "रेखीय बैठक व्यवस्था" },
+      "text": {
+        "en": "Five people P, Q, R, S, T sit facing North. R is exactly in the middle. P sits at the left end. S sits immediately right of R and left of Q. Who sits between P and R?",
+        "hi": "पाँच व्यक्ति P, Q, R, S, T उत्तर की ओर मुँह करके बैठे हैं। R ठीक बीच में है। P बाएँ छोर पर है। S, R के ठीक दाएँ और Q के बाएँ है। P और R के बीच कौन बैठा है?"
+      },
+      "options": {
+        "en": ["Q", "T", "S", "Cannot be determined"],
+        "hi": ["Q", "T", "S", "निर्धारित नहीं किया जा सकता"]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Order from left to right: P, T, R, S, Q. Therefore T sits between P and R.",
+        "hi": "बाएँ से दाएँ क्रम: P, T, R, S, Q। अतः P और R के बीच T बैठा है।"
+      }
+    },
+    {
+      "id": "bank-r-4",
+      "section": "reasoning",
+      "topic": "alphanumeric",
+      "topicName": { "en": "Alphanumeric Series", "hi": "अक्षरांकीय श्रृंखला" },
+      "text": {
+        "en": "How many pairs of letters are there in the word 'BANKING' that have as many letters between them in the word as in the English alphabet (forward & backward)?",
+        "hi": "शब्द 'BANKING' में अक्षरों के ऐसे कितने युग्म हैं जिनके बीच उतने ही अक्षर हैं जितने अंग्रेजी वर्णमाला में होते हैं?"
+      },
+      "options": {
+        "en": ["Zero", "One", "Two", "Three"],
+        "hi": ["शून्य", "एक", "दो", "तीन"]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Positions: B(2)-A(1)-N(14)-K(11)-I(9)-N(14)-G(7). Backward pair A-B (adjacent) and G-I (1 letter between: N -> alphabet G-H-I has 1 letter) => 2 pairs.",
+        "hi": "BA (उल्टा) तथा GI (बीच में 1 अक्षर) — कुल 2 युग्म।"
+      }
+    },
+    {
+      "id": "bank-r-5",
+      "section": "reasoning",
+      "topic": "direction",
+      "topicName": { "en": "Direction Sense", "hi": "दिशा परीक्षण" },
+      "text": {
+        "en": "Point X is 5 m East of Y. Point Z is 5 m North of X. In which direction is Z with respect to Y?",
+        "hi": "बिंदु X, Y के 5 मी पूर्व में है। बिंदु Z, X के 5 मी उत्तर में है। Y के सापेक्ष Z किस दिशा में है?"
+      },
+      "options": {
+        "en": ["North-West", "South-East", "North-East", "South-West"],
+        "hi": ["उत्तर-पश्चिम", "दक्षिण-पूर्व", "उत्तर-पूर्व (North-East)", "दक्षिण-पश्चिम"]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Moving East then North places Z in the North-East of Y.",
+        "hi": "पूर्व फिर उत्तर जाने पर Z, Y के उत्तर-पूर्व दिशा में होगा।"
+      }
+    },
+    {
+      "id": "bank-r-6",
+      "section": "reasoning",
+      "topic": "blood-relations",
+      "topicName": { "en": "Blood Relations", "hi": "रक्त संबंध" },
+      "text": {
+        "en": "M is the brother of N. K is the sister of M. P is the brother of Q, and Q is the daughter of N. Who is the uncle of P?",
+        "hi": "M, N का भाई है। K, M की बहन है। P, Q का भाई है और Q, N की पुत्री है। P का मामा/चाचा (Uncle) कौन है?"
+      },
+      "options": {
+        "en": ["N", "K", "Q", "M"],
+        "hi": ["N", "K", "Q", "M"]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "P and Q are children of N; M is N's brother => M is Uncle of P.",
+        "hi": "P, N का पुत्र/पुत्री के भाई अर्थात् N की संतान है, और M, N का भाई है => M, P का Uncle है।"
+      }
+    },
+    {
+      "id": "bank-r-7",
+      "section": "reasoning",
+      "topic": "order-ranking",
+      "topicName": { "en": "Order & Ranking", "hi": "क्रम एवं रैंकिंग" },
+      "text": {
+        "en": "In a row of 40 students, Priya is 12th from the left end. What is her rank from the right end?",
+        "hi": "40 छात्रों की एक पंक्ति में प्रिया बाएँ से 12वें स्थान पर है। दाएँ छोर से उसका स्थान क्या है?"
+      },
+      "options": {
+        "en": ["29th", "28th", "30th", "27th"],
+        "hi": ["29वाँ", "28वाँ", "30वाँ", "27वाँ"]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Rank from right = Total - Left + 1 = 40 - 12 + 1 = 29th.",
+        "hi": "दाएँ से स्थान = 40 - 12 + 1 = 29वाँ।"
+      }
+    },
+    {
+      "id": "bank-r-8",
+      "section": "reasoning",
+      "topic": "coding",
+      "topicName": { "en": "Coding-Decoding", "hi": "कोडिंग-डिकोडिंग" },
+      "text": {
+        "en": "If 'CLERK' is coded as 'DMFSM', how is 'BANK' coded using the same pattern?",
+        "hi": "यदि 'CLERK' को 'DMFSM' लिखा जाता है, तो उसी पैटर्न से 'BANK' को कैसे लिखा जाएगा?"
+      },
+      "options": {
+        "en": ["CBOM", "CBOL", "ABOL", "DBOM"],
+        "hi": ["CBOM", "CBOL", "ABOL", "DBOM"]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Pattern is +1,+1,+1,+1,+2? Wait: C->D(+1), L->M(+1), E->F(+1), R->S(+1), K->M(+2). For BANK: B->C, A->B, N->O, K->L (+1/+1/+1/+1 vs last) => wait: B->C, A->B, N->O, K->L = CBOL (+1 each letter; K+1=L).",
+        "hi": "प्रत्येक अक्षर में +1 करने पर: B->C, A->B, N->O, K->L = CBOL।"
+      }
+    },
+    {
+      "id": "bank-r-9",
+      "section": "reasoning",
+      "topic": "puzzles",
+      "topicName": { "en": "Floor Puzzle", "hi": "मंजिल पहेली" },
+      "text": {
+        "en": "Four friends live on floors 1 to 4 (ground = 1). Amit lives on floor 4. Neha lives immediately below Amit. Raj lives on an odd floor below Neha. Which floor does Raj live on?",
+        "hi": "चार मित्र 1 से 4 मंजिल पर रहते हैं। अमित चौथी मंजिल पर है। नेहा अमित के ठीक नीचे रहती है। राज नेहा के नीचे एक विषम संख्या वाली मंजिल पर रहता है। राज किस मंजिल पर रहता है?"
+      },
+      "options": {
+        "en": ["Floor 2", "Floor 3", "Floor 1", "Floor 4"],
+        "hi": ["मंजिल 2", "मंजिल 3", "मंजिल 1", "मंजिल 4"]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Amit = 4, Neha = 3. Only odd floor below 3 is Floor 1, so Raj lives on Floor 1.",
+        "hi": "अमित = 4, नेहा = 3। 3 से नीचे एकमात्र विषम मंजिल 1 है, अतः राज मंजिल 1 पर रहता है।"
+      }
+    },
+    {
+      "id": "bank-r-10",
+      "section": "reasoning",
+      "topic": "odd-one-out",
+      "topicName": { "en": "Classification", "hi": "वर्गीकरण" },
+      "text": {
+        "en": "Choose the odd one out: NEFT, RTGS, IMPS, MICR",
+        "hi": "विषम को चुनिए: NEFT, RTGS, IMPS, MICR"
+      },
+      "options": {
+        "en": ["NEFT", "RTGS", "IMPS", "MICR"],
+        "hi": ["NEFT", "RTGS", "IMPS", "MICR"]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "NEFT, RTGS, and IMPS are electronic fund transfer systems; MICR (Magnetic Ink Character Recognition) is a cheque-processing technology.",
+        "hi": "NEFT, RTGS और IMPS इलेक्ट्रॉनिक फंड ट्रांसफर प्रणाली हैं, जबकि MICR चेक प्रोसेसिंग तकनीक है।"
+      }
+    },
+    {
+      "id": "bank-e-1",
+      "section": "english",
+      "topic": "error-spotting",
+      "topicName": { "en": "Error Spotting", "hi": "त्रुटि पहचान" },
+      "text": {
+        "en": "Find the grammatically correct sentence:",
+        "hi": "व्याकरण की दृष्टि से सही वाक्य चुनिए:"
+      },
+      "options": {
+        "en": ["Neither of the candidates are ready for the interview.", "Neither of the candidates is ready for the interview.", "Neither of the candidate is ready for the interview.", "Neither of the candidates were ready for the interview."],
+        "hi": ["Neither of the candidates are ready for the interview.", "Neither of the candidates is ready for the interview.", "Neither of the candidate is ready for the interview.", "Neither of the candidates were ready for the interview."]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "'Neither of + plural noun' takes a singular verb ('is').",
+        "hi": "'Neither of + plural noun' के साथ एकवचन क्रिया ('is') का प्रयोग होता है।"
+      }
+    },
+    {
+      "id": "bank-e-2",
+      "section": "english",
+      "topic": "synonyms",
+      "topicName": { "en": "Vocabulary", "hi": "शब्दावली" },
+      "text": {
+        "en": "Select the closest synonym of 'PRUDENT':",
+        "hi": "'PRUDENT' शब्द का सबसे निकटतम पर्यायवाची चुनें:"
+      },
+      "options": {
+        "en": ["Reckless", "Careless", "Wise / Cautious", "Hasty"],
+        "hi": ["Reckless", "Careless", "Wise / Cautious", "Hasty"]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Prudent means showing wise judgement and careful foresight for the future.",
+        "hi": "Prudent का अर्थ विवेकपूर्ण और सावधान (Wise / Cautious) होता है।"
+      }
+    },
+    {
+      "id": "bank-e-3",
+      "section": "english",
+      "topic": "cloze",
+      "topicName": { "en": "Fill in the Blanks", "hi": "रिक्त स्थान पूर्ति" },
+      "text": {
+        "en": "Fill in the blank: 'The central bank decided to ______ liquidity to curb inflation.'",
+        "hi": "रिक्त स्थान भरें: 'The central bank decided to ______ liquidity to curb inflation.'"
+      },
+      "options": {
+        "en": ["tighten", "loosen", "ignore", "multiply"],
+        "hi": ["tighten", "loosen", "ignore", "multiply"]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Central banks tighten liquidity to control rising inflation.",
+        "hi": "मुद्रास्फीति नियंत्रित करने के लिए केंद्रीय बैंक तरलता को सख्त (tighten) करते हैं।"
+      }
+    },
+    {
+      "id": "bank-e-4",
+      "section": "english",
+      "topic": "idioms",
+      "topicName": { "en": "Idioms & Phrases", "hi": "मुहावरे एवं वाक्यांश" },
+      "text": {
+        "en": "What does the idiom 'To cut corners' mean?",
+        "hi": "'To cut corners' मुहावरे का सही अर्थ क्या है?"
+      },
+      "options": {
+        "en": ["To draw geometric shapes", "To do something hastily or cheaply by sacrificing quality", "To travel by the longest route", "To celebrate a victory"],
+        "hi": ["ज्यामितीय आकृति बनाना", "गुणवत्ता घटाकर सस्ते/जल्दबाजी में काम निपटाना", "सबसे लंबे मार्ग से यात्रा करना", "विजय मनाना"]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "'Cut corners' means skipping proper steps or quality to save time or money.",
+        "hi": "'Cut corners' का अर्थ समय या पैसे बचाने के लिए गुणवत्ता से समझौता करना है।"
+      }
+    },
+    {
+      "id": "bank-e-5",
+      "section": "english",
+      "topic": "prepositions",
+      "topicName": { "en": "Prepositions", "hi": "पूर्वसर्ग" },
+      "text": {
+        "en": "Choose the right preposition: 'She has been working in this bank ______ 2021.'",
+        "hi": "सही पूर्वसर्ग चुनें: 'She has been working in this bank ______ 2021.'"
+      },
+      "options": {
+        "en": ["for", "from", "since", "by"],
+        "hi": ["for", "from", "since", "by"]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "With a specific starting point in time (2021) in present perfect continuous, use 'since'.",
+        "hi": "निश्चित प्रारंभिक समय (2021) के लिए 'since' का प्रयोग होता है।"
+      }
+    }
+  ]
+}

@@ -1,0 +1,760 @@
+{
+  "id": "ssc-gd-gk-sectional",
+  "slug": "cbt-gk-sectional-test",
+  "exam": "ssc-gd",
+  "examTitle": {
+    "en": "SSC GD Constable (CAPFs, SSF, Rifleman GD)",
+    "hi": "एसएससी जीडी कांस्टेबल (केंद्रीय सशस्त्र पुलिस बल)"
+  },
+  "title": {
+    "en": "SSC GD General Knowledge & Awareness Sectional Test",
+    "hi": "एसएससी जीडी सामान्य ज्ञान (GK) अनुभागीय टेस्ट"
+  },
+  "subtitle": {
+    "en": "20 Questions, 12 Minutes, Real TCS iON CBT Interface",
+    "hi": "20 प्रश्न, 12 मिनट, वास्तविक परीक्षा इंटरफेस"
+  },
+  "type": "sectional",
+  "durationMin": 12,
+  "marksPerCorrect": 2,
+  "negativeMark": 0.25,
+  "sections": [
+    {
+      "id": "gk",
+      "name": {
+        "en": "General Knowledge & General Awareness",
+        "hi": "सामान्य ज्ञान एवं सामान्य जागरूकता"
+      },
+      "questionCount": 20
+    }
+  ],
+  "categoryCutoffs": {
+    "UR": 33.75,
+    "OBC": 33,
+    "EWS": 32,
+    "SC": 30,
+    "ST": 28
+  },
+  "syllabusTopics": [
+    {
+      "en": "Analogies, Series, Coding-Decoding, Blood Relations, Directions, Seating Arrangement",
+      "hi": "सादृश्यता, श्रृंखला, कोडिंग-डिकोडिंग, रक्त संबंध, दिशा ज्ञान, बैठक व्यवस्था"
+    },
+    {
+      "en": "India & Neighbors, Sports, History, Culture, Geography, Constitution, General Science",
+      "hi": "भारत और पड़ोसी देश, खेलकूद, इतिहास, संस्कृति, भूगोल, संविधान, सामान्य विज्ञान"
+    },
+    {
+      "en": "BODMAS, Percentages, Ratio, Averages, Profit & Loss, SI & CI, Time & Work, Mensuration",
+      "hi": "सरलीकरण, प्रतिशत, अनुपात, औसत, लाभ-हानि, साधारण व चक्रवृद्धि ब्याज, समय-दूरी"
+    },
+    {
+      "en": "Grammar, Synonyms, Antonyms, Idioms, One Word Substitution, Reading Comprehension",
+      "hi": "व्याकरण, पर्यायवाची, विलोम शब्द, मुहावरे, अनेक शब्दों के लिए एक शब्द, अपठित गद्यांश"
+    }
+  ],
+  "sampleQuestionsPreview": [
+    {
+      "q": {
+        "en": "Who was the permanent Chairman of the Constituent Assembly of India?",
+        "hi": "भारत की संविधान सभा के स्थायी अध्यक्ष कौन थे?"
+      },
+      "a": {
+        "en": "Dr. Rajendra Prasad",
+        "hi": "डॉ. राजेन्द्र प्रसाद"
+      }
+    },
+    {
+      "q": {
+        "en": "What is 20% of 450?",
+        "hi": "450 का 20% क्या होगा?"
+      },
+      "a": {
+        "en": "90",
+        "hi": "90"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "id": "gd-gk01",
+      "section": "gk",
+      "topic": "polity",
+      "topicName": {
+        "en": "Constitution",
+        "hi": "संविधान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Who was the permanent Chairman of the Constituent Assembly of India?",
+        "hi": "भारत की संविधान सभा के स्थायी अध्यक्ष कौन थे?"
+      },
+      "options": {
+        "en": [
+          "Dr. B.R. Ambedkar",
+          "Jawaharlal Nehru",
+          "Dr. Rajendra Prasad",
+          "Sardar Patel"
+        ],
+        "hi": [
+          "डॉ. बी.आर. अम्बेडकर",
+          "जवाहरलाल नेहरू",
+          "डॉ. राजेन्द्र प्रसाद",
+          "सरदार पटेल"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Dr. Rajendra Prasad was elected as the permanent President of the Constituent Assembly on 11 December 1946.",
+        "hi": "11 दिसंबर 1946 को डॉ. राजेन्द्र प्रसाद को संविधान सभा का स्थायी अध्यक्ष चुना गया था।"
+      }
+    },
+    {
+      "id": "gd-gk02",
+      "section": "gk",
+      "topic": "geography",
+      "topicName": {
+        "en": "Rivers of India",
+        "hi": "भारतीय नदियां"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Which is the longest river in India that flows entirely within the country?",
+        "hi": "भारत की सबसे लंबी नदी कौन-सी है?"
+      },
+      "options": {
+        "en": [
+          "Ganga",
+          "Godavari",
+          "Yamuna",
+          "Narmada"
+        ],
+        "hi": [
+          "गंगा",
+          "गोदावरी",
+          "यमुना",
+          "नर्मदा"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The Ganga is the longest river in India, stretching over 2,525 km.",
+        "hi": "गंगा भारत की सबसे लंबी नदी है, जिसकी कुल लंबाई 2,525 किमी है।"
+      }
+    },
+    {
+      "id": "gd-gk03",
+      "section": "gk",
+      "topic": "history",
+      "topicName": {
+        "en": "Freedom Struggle",
+        "hi": "स्वतंत्रता संग्राम"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "The historic Jallianwala Bagh massacre took place in which city in 1919?",
+        "hi": "1919 का प्रसिद्ध जलियांवाला बाग हत्याकांड किस शहर में हुआ था?"
+      },
+      "options": {
+        "en": [
+          "Lahore",
+          "Jalandhar",
+          "Amritsar",
+          "Ludhiana"
+        ],
+        "hi": [
+          "लाहौर",
+          "जालंधर",
+          "अमृतसर",
+          "लुधियाना"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The Jallianwala Bagh massacre occurred on 13 April 1919 at Amritsar, Punjab.",
+        "hi": "जलियांवाला बाग नरसंहार 13 अप्रैल 1919 को अमृतसर में बैसाखी के दिन हुआ था।"
+      }
+    },
+    {
+      "id": "gd-gk04",
+      "section": "gk",
+      "topic": "science",
+      "topicName": {
+        "en": "Human Body",
+        "hi": "मानव शरीर"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Which pigment gives red color to human blood?",
+        "hi": "मानव रक्त को लाल रंग कौन-सा वर्णक प्रदान करता है?"
+      },
+      "options": {
+        "en": [
+          "Chlorophyll",
+          "Melanin",
+          "Hemoglobin",
+          "Carotene"
+        ],
+        "hi": [
+          "क्लोरोफिल",
+          "मेलेनिन",
+          "हीमोग्लोबिन",
+          "कैरोटीन"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Hemoglobin, an iron-rich protein in red blood cells, gives blood its red color.",
+        "hi": "लाल रक्त कोशिकाओं में मौजूद हीमोग्लोबिन रक्त को लाल रंग देता है।"
+      }
+    },
+    {
+      "id": "gd-gk05",
+      "section": "gk",
+      "topic": "sports",
+      "topicName": {
+        "en": "Olympics",
+        "hi": "ओलंपिक"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Neeraj Chopra won the Olympic Gold medal in which athletics event?",
+        "hi": "नीरज चोपड़ा ने किस एथलेटिक्स स्पर्धा में ओलंपिक स्वर्ण पदक जीता?"
+      },
+      "options": {
+        "en": [
+          "Long Jump",
+          "Javelin Throw",
+          "Shot Put",
+          "Discus Throw"
+        ],
+        "hi": [
+          "लंबी कूद",
+          "भाला फेंक (Javelin Throw)",
+          "गोला फेंक",
+          "चक्का फेंक"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Neeraj Chopra made history by winning India's first track and field Olympic gold in Javelin Throw at Tokyo 2020.",
+        "hi": "नीरज चोपड़ा ने टोक्यो ओलंपिक 2020 में भाला फेंक में भारत को पहला एथलेटिक्स स्वर्ण पदक दिलाया।"
+      }
+    },
+    {
+      "id": "gd-gk06",
+      "section": "gk",
+      "topic": "culture",
+      "topicName": {
+        "en": "Folk Dances",
+        "hi": "लोक नृत्य"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Bihu is a world-renowned folk dance and harvest festival of which state?",
+        "hi": "बिहू किस राज्य का प्रसिद्ध लोक नृत्य एवं फसल उत्सव है?"
+      },
+      "options": {
+        "en": [
+          "Assam",
+          "Tripura",
+          "Manipur",
+          "Nagaland"
+        ],
+        "hi": [
+          "असम",
+          "त्रिपुरा",
+          "मणिपुर",
+          "नागालैंड"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Bihu is the most popular folk dance and celebration of Assam.",
+        "hi": "बिहू असम का सबसे प्रमुख लोक नृत्य और सांस्कृतिक त्योहार है।"
+      }
+    },
+    {
+      "id": "gd-gk07",
+      "section": "gk",
+      "topic": "economy",
+      "topicName": {
+        "en": "Currency",
+        "hi": "मुद्रा"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "What is the official currency of Bangladesh?",
+        "hi": "बांग्लादेश की आधिकारिक मुद्रा क्या है?"
+      },
+      "options": {
+        "en": [
+          "Rupee",
+          "Rial",
+          "Taka",
+          "Kyat"
+        ],
+        "hi": [
+          "रुपया",
+          "रियाल",
+          "टका (Taka)",
+          "क्याट"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The official currency of Bangladesh is the Bangladeshi Taka (BDT).",
+        "hi": "बांग्लादेश की मुद्रा टका है और राजधानी ढाका है।"
+      }
+    },
+    {
+      "id": "gd-gk08",
+      "section": "gk",
+      "topic": "polity",
+      "topicName": {
+        "en": "Fundamental Duties",
+        "hi": "मौलिक कर्तव्य"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Fundamental Duties were incorporated into the Indian Constitution on the recommendation of which committee?",
+        "hi": "किस समिति की सिफारिश पर भारतीय संविधान में मौलिक कर्तव्यों को शामिल किया गया?"
+      },
+      "options": {
+        "en": [
+          "Swaran Singh Committee",
+          "Sarkaria Commission",
+          "Balwant Rai Mehta Committee",
+          "Verma Committee"
+        ],
+        "hi": [
+          "स्वर्ण सिंह समिति",
+          "सरकारिया आयोग",
+          "बलवंत राय मेहता समिति",
+          "वर्मा समिति"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The Swaran Singh Committee recommended Fundamental Duties, added by the 42nd Amendment in 1976.",
+        "hi": "42वें संशोधन 1976 द्वारा स्वर्ण सिंह समिति की सिफारिश पर मौलिक कर्तव्य जोड़े गए।"
+      }
+    },
+    {
+      "id": "gd-gk09",
+      "section": "gk",
+      "topic": "science",
+      "topicName": {
+        "en": "Everyday Science",
+        "hi": "दैनिक विज्ञान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Which gas is predominantly filled in electric light bulbs to prevent oxidation of filament?",
+        "hi": "विद्युत बल्ब के फिलामेंट के ऑक्सीकरण को रोकने के लिए आमतौर पर कौन-सी अक्रिय गैस भरी जाती है?"
+      },
+      "options": {
+        "en": [
+          "Argon / Nitrogen",
+          "Oxygen",
+          "Hydrogen",
+          "Chlorine"
+        ],
+        "hi": [
+          "ऑर्गन / नाइट्रोजन",
+          "ऑक्सीजन",
+          "हाइड्रोजन",
+          "क्लोरीन"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Argon and nitrogen are chemically unreactive and prolong tungsten filament life.",
+        "hi": "ऑर्गन और नाइट्रोजन जैसी अक्रिय गैसें टंगस्टन फिलामेंट को जलने से बचाती हैं।"
+      }
+    },
+    {
+      "id": "gd-gk10",
+      "section": "gk",
+      "topic": "geography",
+      "topicName": {
+        "en": "Capital Cities",
+        "hi": "राजधानी"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "What is the capital city of Australia?",
+        "hi": "ऑस्ट्रेलिया की राजधानी कौन-सी है?"
+      },
+      "options": {
+        "en": [
+          "Sydney",
+          "Canberra",
+          "Melbourne",
+          "Brisbane"
+        ],
+        "hi": [
+          "सिडनी",
+          "कैनबरा",
+          "मेलबर्न",
+          "ब्रिस्बेन"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Canberra is the federal capital of Australia.",
+        "hi": "ऑस्ट्रेलिया की राजधानी कैनबरा है।"
+      }
+    },
+    {
+      "id": "gd-gk11",
+      "section": "gk",
+      "topic": "history",
+      "topicName": {
+        "en": "Mughal Era",
+        "hi": "मुगल काल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Who was the founder of the Mughal Empire in India after winning the First Battle of Panipat in 1526?",
+        "hi": "1526 में पानीपत की पहली लड़ाई जीतकर भारत में मुगल साम्राज्य की नींव किसने रखी?"
+      },
+      "options": {
+        "en": [
+          "Babur",
+          "Akbar",
+          "Humayun",
+          "Sher Shah Suri"
+        ],
+        "hi": [
+          "बाबर",
+          "अकबर",
+          "हुमायूँ",
+          "शेरशाह सूरी"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Zahir-ud-din Muhammad Babur defeated Ibrahim Lodi in 1526 to establish the Mughal dynasty.",
+        "hi": "बाबर ने 1526 में इब्राहिम लोदी को हराकर मुगल साम्राज्य की स्थापना की थी।"
+      }
+    },
+    {
+      "id": "gd-gk12",
+      "section": "gk",
+      "topic": "polity",
+      "topicName": {
+        "en": "President of India",
+        "hi": "राष्ट्रपति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "What is the minimum age required to become the President of India?",
+        "hi": "भारत का राष्ट्रपति बनने के लिए न्यूनतम आयु सीमा क्या है?"
+      },
+      "options": {
+        "en": [
+          "30 years",
+          "25 years",
+          "21 years",
+          "35 years"
+        ],
+        "hi": [
+          "30 वर्ष",
+          "25 वर्ष",
+          "21 वर्ष",
+          "35 वर्ष"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Article 58 prescribes a minimum age of 35 years for the President of India.",
+        "hi": "अनुच्छेद 58 के अनुसार राष्ट्रपति पद के लिए न्यूनतम आयु 35 वर्ष होनी चाहिए।"
+      }
+    },
+    {
+      "id": "gd-gk13",
+      "section": "gk",
+      "topic": "sports",
+      "topicName": {
+        "en": "National Sports",
+        "hi": "राष्ट्रीय खेल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "When is National Sports Day celebrated in India every year?",
+        "hi": "भारत में राष्ट्रीय खेल दिवस प्रत्येक वर्ष किस तिथि को मनाया जाता है?"
+      },
+      "options": {
+        "en": [
+          "15 August",
+          "29 August",
+          "5 September",
+          "14 November"
+        ],
+        "hi": [
+          "15 अगस्त",
+          "29 अगस्त",
+          "5 सितंबर",
+          "14 नवंबर"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "National Sports Day is celebrated on 29 August in honor of hockey legend Major Dhyan Chand's birth anniversary.",
+        "hi": "हॉकी के जादूगर मेजर ध्यानचंद की जयंती पर प्रत्येक वर्ष 29 अगस्त को राष्ट्रीय खेल दिवस मनाया जाता है।"
+      }
+    },
+    {
+      "id": "gd-gk14",
+      "section": "gk",
+      "topic": "science",
+      "topicName": {
+        "en": "Solar System",
+        "hi": "सौरमंडल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Which planet in our solar system is known as the 'Red Planet'?",
+        "hi": "सौरमंडल के किस ग्रह को 'लाल ग्रह' कहा जाता है?"
+      },
+      "options": {
+        "en": [
+          "Venus",
+          "Jupiter",
+          "Mercury",
+          "Mars"
+        ],
+        "hi": [
+          "शुक्र (Venus)",
+          "बृहस्पति (Jupiter)",
+          "बुध (Mercury)",
+          "मंगल (Mars)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Mars appears reddish due to iron oxide (rust) on its surface.",
+        "hi": "मंगल ग्रह की सतह पर आयरन ऑक्साइड की प्रचुरता के कारण इसे लाल ग्रह कहा जाता है।"
+      }
+    },
+    {
+      "id": "gd-gk15",
+      "section": "gk",
+      "topic": "geography",
+      "topicName": {
+        "en": "Highest Peaks",
+        "hi": "पर्वत शिखर"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Which is the highest mountain peak situated entirely in India?",
+        "hi": "पूरी तरह से भारत में स्थित सबसे ऊँची पर्वत चोटी कौन-सी है?"
+      },
+      "options": {
+        "en": [
+          "Nanda Devi",
+          "K2 (Mount Godwin-Austen)",
+          "Kamet",
+          "Kangchenjunga"
+        ],
+        "hi": [
+          "नंदा देवी",
+          "के2",
+          "कामेत",
+          "कंचनजंगा"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Kangchenjunga (8,586 m) on the India-Nepal border in Sikkim is the highest peak in India.",
+        "hi": "सिक्किम में स्थित कंचनजंगा (8,586 मीटर) भारत की सबसे ऊँची चोटी है।"
+      }
+    },
+    {
+      "id": "gd-gk16",
+      "section": "gk",
+      "topic": "history",
+      "topicName": {
+        "en": "Gandhian Era",
+        "hi": "गांधी युग"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "In which year did Mahatma Gandhi lead the historic Dandi Salt March?",
+        "hi": "महात्मा गांधी ने ऐतिहासिक दांडी नमक सत्याग्रह किस वर्ष शुरू किया था?"
+      },
+      "options": {
+        "en": [
+          "1920",
+          "1942",
+          "1930",
+          "1919"
+        ],
+        "hi": [
+          "1920",
+          "1942",
+          "1930",
+          "1919"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The Dandi March started from Sabarmati Ashram on 12 March 1930 and concluded on 6 April 1930.",
+        "hi": "दांडी मार्च 12 मार्च 1930 को साबरमती आश्रम से शुरू होकर 6 अप्रैल 1930 को नमक कानून तोड़कर संपन्न हुआ।"
+      }
+    },
+    {
+      "id": "gd-gk17",
+      "section": "gk",
+      "topic": "economy",
+      "topicName": {
+        "en": "Five Year Plans",
+        "hi": "पंचवर्षीय योजनाएं"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Which Five-Year Plan in India was primarily focused on heavy industries (Mahalanobis Model)?",
+        "hi": "भारत की कौन-सी पंचवर्षीय योजना मुख्य रूप से भारी उद्योगों (महालनोबिस मॉडल) पर केंद्रित थी?"
+      },
+      "options": {
+        "en": [
+          "Second Five-Year Plan (1956-61)",
+          "First Five-Year Plan (1951-56)",
+          "Third Five-Year Plan (1961-66)",
+          "Fifth Five-Year Plan (1974-79)"
+        ],
+        "hi": [
+          "दूसरी पंचवर्षीय योजना (1956-61)",
+          "पहली पंचवर्षीय योजना (1951-56)",
+          "तीसरी पंचवर्षीय योजना (1961-66)",
+          "पाँचवीं पंचवर्षीय योजना (1974-79)"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The Second Plan was based on the P.C. Mahalanobis model focusing on heavy industrialization.",
+        "hi": "द्वितीय पंचवर्षीय योजना पी.सी. महालनोबिस मॉडल पर आधारित थी और भारी उद्योगों पर केंद्रित थी।"
+      }
+    },
+    {
+      "id": "gd-gk18",
+      "section": "gk",
+      "topic": "defense",
+      "topicName": {
+        "en": "Paramilitary & Security",
+        "hi": "सुरक्षा बल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Which paramilitary force guards the borders of India with Pakistan and Bangladesh?",
+        "hi": "भारत की पाकिस्तान और बांग्लादेश के साथ लगने वाली सीमाओं की रक्षा कौन-सा बल करता है?"
+      },
+      "options": {
+        "en": [
+          "Indo-Tibetan Border Police (ITBP)",
+          "Border Security Force (BSF)",
+          "Sashastra Seema Bal (SSB)",
+          "Assam Rifles"
+        ],
+        "hi": [
+          "भारत-तिब्बत सीमा पुलिस (ITBP)",
+          "सीमा सुरक्षा बल (BSF)",
+          "सशस्त्र सीमा बल (SSB)",
+          "असम राइफल्स"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The Border Security Force (BSF) was raised in 1965 to guard India's borders with Pakistan and Bangladesh.",
+        "hi": "सीमा सुरक्षा बल (BSF) पाकिस्तान और बांग्लादेश से लगती अंतरराष्ट्रीय सीमाओं की चौकसी करता है।"
+      }
+    },
+    {
+      "id": "gd-gk19",
+      "section": "gk",
+      "topic": "science",
+      "topicName": {
+        "en": "Vitamins",
+        "hi": "विटामिन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Which vitamin helps in the normal clotting of human blood?",
+        "hi": "मानव रक्त का थक्का जमने में कौन-सा विटामिन सहायक होता है?"
+      },
+      "options": {
+        "en": [
+          "Vitamin K",
+          "Vitamin A",
+          "Vitamin D",
+          "Vitamin E"
+        ],
+        "hi": [
+          "विटामिन K",
+          "विटामिन A",
+          "विटामिन D",
+          "विटामिन E"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Vitamin K is essential for synthesis of prothrombin, necessary for blood coagulation.",
+        "hi": "विटामिन K रक्त का थक्का बनाने वाले प्रोथ्रोम्बिन के निर्माण के लिए आवश्यक है।"
+      }
+    },
+    {
+      "id": "gd-gk20",
+      "section": "gk",
+      "topic": "polity",
+      "topicName": {
+        "en": "Panchayati Raj",
+        "hi": "पंचायती राज"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "SSC GD 2024",
+      "text": {
+        "en": "Which state was the first to establish the Panchayati Raj system in India (Nagaur, 1959)?",
+        "hi": "1959 में नागौर में पंचायती राज व्यवस्था लागू करने वाला पहला भारतीय राज्य कौन-सा था?"
+      },
+      "options": {
+        "en": [
+          "Rajasthan",
+          "Andhra Pradesh",
+          "Uttar Pradesh",
+          "Gujarat"
+        ],
+        "hi": [
+          "राजस्थान",
+          "आंध्र प्रदेश",
+          "उत्तर प्रदेश",
+          "गुजरात"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Prime Minister Jawaharlal Nehru inaugurated the first Panchayati Raj at Nagaur, Rajasthan on 2 October 1959.",
+        "hi": "2 अक्टूबर 1959 को पंडित जवाहरलाल नेहरू ने राजस्थान के नागौर जिले में त्रिस्तरीय पंचायती राज का उद्घाटन किया था।"
+      }
+    }
+  ]
+}
