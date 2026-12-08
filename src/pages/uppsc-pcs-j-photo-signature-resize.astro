@@ -11,27 +11,31 @@ import GoogleFonts from '../components/GoogleFonts.astro';
 import ThemeScript from '../components/ThemeScript.astro';
 import { SignatureTool } from '../components/SignatureTool';
 
-const pageTitle = "UPPSC PCS-J Photo & Signature Resize 2026 — OTR Profile Upload | SignResize";
-const metaDescription = "UPPSC PCS-J 2026 (Advt. A-6/E-1/2026, 365 posts) has no combined photo-signature scan — your photo and signature are uploaded separately in your OTR profile. Prepare both files free, in your browser.";
+const pageTitle = "UPPSC PCS-J Photo & Signature Resize 2026 (365 Posts) — OTR <50 KB & <30 KB | SignResize";
+const metaDescription = "UPPSC PCS-J 2026 (Advt. A-6/E-1/2026, 365 Civil Judge posts, closes 21 Dec 2026): photo and signature are uploaded separately in OTR (otr.pariksha.nic.in). Format Photo 394×472 px (<50 KB) & Black-Ink Signature 472×236 px (<30 KB) JPG free.";
 const canonicalUrl = "https://signresize.in/uppsc-pcs-j-photo-signature-resize/";
-const ogImageUrl = "https://signresize.in/og-image.png";
+const ogImageUrl = "https://signresize.in/uppsc-pcsj-resizer-preview.jpg";
 
 const faqs = [
   {
     q: "What is the photo and signature size for UPPSC PCS-J 2026?",
-    a: "The detailed advertisement (A-6/E-1/2026) publishes no KB, pixel or cm size for the photo or signature. Both are uploaded once in your OTR profile at otr.pariksha.nic.in — a latest colour photograph and a signature in black ball-point pen, as two separate files. Prepare clean JPGs (this tool's defaults are ≤100 KB for the photo and ≤50 KB for the signature) and follow any limit the OTR screen itself shows at upload."
+    a: "Advt. A-6/E-1/2026 delegates both uploads to your OTR profile at otr.pariksha.nic.in (two separate JPG files, no combined scan). UPPSC's official OTR instruction PDF (OTR_PHOTO_INSTRUCTION.pdf) sets Photo: 5.0×6.0 cm @ 200 DPI (394×472 px), strictly under 50 KB; Signature: 6.0×3.0 cm @ 200 DPI (472×236 px), strictly under 30 KB in black ball-point pen running handwriting (no initials or ALL CAPS)."
   },
   {
     q: "Do I upload one combined photo and signature image for PCS-J 2026?",
-    a: "No. That combined-scan pattern belongs to an older UPPSC cycle and is not in this advertisement. PCS-J 2026 is OTR-based: photo and signature are separate uploads in your OTR profile and are fetched into the application automatically."
+    a: "No. That combined-scan pattern belongs to an older UPPSC cycle and is not in this advertisement. PCS-J 2026 is OTR-based: photo (<50 KB) and signature (<30 KB) are separate uploads in your OTR profile and are fetched into the application automatically."
   },
   {
     q: "I already have an OTR number from another UPPSC exam. Do I upload my photo again?",
-    a: "No. After you authenticate with your OTR number, all personal details as filled in OTR — including photo & signature — are displayed automatically in the application. Only change them in OTR if they are wrong, and synchronise the change on your Dashboard."
+    a: "No. After you authenticate with your OTR number, all personal details as filled in OTR — including photo & signature — are displayed automatically in the application. Only change them in OTR if they are outdated, and synchronise the change on your Dashboard."
   },
   {
-    q: "What is the last date for UPPSC PCS-J 2026?",
-    a: "Online applications and bank fee payment close on 21 December 2026. Corrections/modifications and fee reconciliation close on 28 December 2026. The advertisement advises obtaining your OTR number 72 hours before submitting the application."
+    q: "What is the last date and competition scale for UPPSC PCS-J 2026?",
+    a: "Online applications and bank fee payment for the 365 Civil Judge (Junior Division) posts close on 21 December 2026 (corrections/modifications and fee reconciliation close 28 December 2026; last 2022 cycle recorded 79,565 applicants and 50,837 appeared in Prelims). The advertisement advises obtaining your OTR number at least 72 hours before submitting."
+  },
+  {
+    q: "What signature mistakes get UPPSC OTR forms rejected?",
+    a: "Signing with blue ink/pencil, writing only initials, signing in ALL CAPITAL / BLOCK letters, using files at/above 30 KB, or uploading an outdated combined photo+signature image. Sign your full name in running handwriting using a black ball-point pen on plain white paper."
   },
   {
     q: "What happens if my application has no photograph or signature?",
@@ -40,6 +44,14 @@ const faqs = [
   {
     q: "Do I need printed photographs at any stage?",
     a: "Yes — at the Interview stage. Candidates must furnish four passport-size photographs (two unattested and two attested by their Head of Department/Institution or a Gazetted Officer) when original certificates are verified at the interview."
+  },
+  {
+    q: "यूपीपीएससी पीसीएस-जे (UPPSC PCS-J 2026) में फोटो और हस्ताक्षर का साइज कितना होना चाहिए?",
+    a: "Advt. A-6/E-1/2026 (365 पद, अंतिम तिथि 21 दिसंबर 2026) में फोटो व हस्ताक्षर otr.pariksha.nic.in पर OTR में अलग-अलग अपलोड होते हैं। आधिकारिक OTR दिशानिर्देश के अनुसार फोटो 5×6 सेमी (394×472 px @ 200 DPI, 50 KB से कम JPG) और काले बॉलपॉइंट पेन से रनिंग हैंडराइटिंग में हस्ताक्षर 6×3 सेमी (472×236 px, 30 KB से कम JPG) होने चाहिए।"
+  },
+  {
+    q: "अगर मेरे पास पहले से UPPSC OTR नंबर है, तो क्या मुझे दोबारा फोटो अपलोड करनी होगी?",
+    a: "नहीं। OTR नंबर से प्रमाणीकरण (Authenticate) करते ही आपका फोटो और हस्ताक्षर फॉर्म में अपने आप आ जाते हैं। केवल बदलाव करने पर Dashboard पर Synchronise करना अनिवार्य है, और नया OTR आवेदन से 72 घंटे पहले बना लेना चाहिए।"
   }
 ];
 
@@ -62,7 +74,7 @@ const howToApply = [
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{pageTitle}</title>
     <meta name="description" content={metaDescription} />
-    <meta name="keywords" content="uppsc pcs-j photo signature, uppsc pcs j photo size, uppsc civil judge photo signature, pcs-j otr photo upload, uppsc judicial service 2026 signature, a-6/e-1/2026, otr.pariksha.nic.in photo signature" />
+    <meta name="keywords" content="uppsc pcs-j photo signature, uppsc pcs j photo size 394x472 under 50 kb, uppsc civil judge signature 472x236 under 30 kb, pcs-j otr photo upload, uppsc judicial service 2026 signature 365 posts, a-6/e-1/2026, otr.pariksha.nic.in photo signature" />
     <meta name="author" content="SignResize.in" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <link rel="canonical" href={canonicalUrl} />
@@ -75,8 +87,9 @@ const howToApply = [
     <meta property="og:site_name" content="SignResize" />
     <meta property="og:locale" content="en_IN" />
     <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    <meta property="og:image:height" content="675" />
 
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={pageTitle} />
@@ -93,14 +106,16 @@ const howToApply = [
     <script type="application/ld+json" set:html={JSON.stringify({
       "@context": "https://schema.org",
       "@type": "WebApplication",
-      "name": "UPPSC PCS-J 2026 OTR Photo & Signature Resizer",
+      "name": "UPPSC PCS-J 2026 OTR Photo & Signature Resizer (365 Posts)",
       "url": canonicalUrl,
       "applicationCategory": "UtilityApplication",
       "operatingSystem": "All (Android, iOS, Windows, macOS, Linux)",
       "browserRequirements": "Requires JavaScript. Requires HTML5 Canvas support.",
       "description": metaDescription,
+      "image": ogImageUrl,
+      "screenshot": ogImageUrl,
       "datePublished": "2026-12-02T09:00:00+05:30",
-      "dateModified": "2026-12-02T09:00:00+05:30",
+      "dateModified": "2026-12-08T12:00:00+05:30",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
     })} />
 
@@ -149,8 +164,11 @@ const howToApply = [
             <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
             100% Client-Side Private
           </span>
+          <a href="https://uppsc.up.nic.in/CMS/OTR_DOC/OTR_PHOTO_INSTRUCTION.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-mono text-primary bg-primary/10 border border-primary/20 hover:bg-primary/20 transition">
+            OTR Photo/Sign PDF ↗
+          </a>
           <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-mono text-muted-foreground bg-muted/60 border border-border">
-            Checked 2026-12-02
+            Checked 2026-12-08
           </span>
         </div>
 
@@ -160,22 +178,45 @@ const howToApply = [
 
         <div id="answer" class="rounded-xl border border-amber-500/30 bg-amber-500/10 p-4 space-y-2 text-sm text-foreground/90 leading-relaxed max-w-5xl">
           <p>
-            <strong>U.P. Judicial Service Civil Judge (Junior Division) Examination 2026, Advertisement No. A-6/E-1/2026 — 365 posts.</strong> Apply online from <strong>20 November to 21 December 2026</strong>; corrections and fee reconciliation close <strong>28 December 2026</strong>.
+            <strong>U.P. Judicial Service Civil Judge (Junior Division) Examination 2026, Advertisement No. A-6/E-1/2026 — 365 posts.</strong> Apply online from <strong>20 November to 21 December 2026</strong> on <a href="https://uppsc.up.nic.in" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">uppsc.up.nic.in</a>; corrections and fee reconciliation close <strong>28 December 2026</strong> (the previous 2022 PCS-J cycle recorded <strong>79,565</strong> applications and <strong>50,837</strong> appeared in Prelims).
           </p>
           <p>
-            <strong>There is no photo or signature upload inside the PCS-J application itself, and no combined photo+signature scan.</strong> PCS-J 2026 is an <strong>OTR-based application</strong>: your photograph and signature sit in your <strong>One Time Registration (OTR) profile</strong> at <code class="font-mono text-xs">otr.pariksha.nic.in</code> and are fetched into the application automatically. You upload them <strong>once, as two separate files</strong> — a <strong>latest colour photograph</strong> and a <strong>signature in black ball-point pen</strong>.
+            <strong>There is no photo or signature upload inside the PCS-J application itself, and no combined photo+signature scan.</strong> PCS-J 2026 is an <strong>OTR-based application</strong>: your photograph and signature sit in your <strong>One Time Registration (OTR) profile</strong> at <code class="font-mono text-xs">otr.pariksha.nic.in</code> and are fetched automatically. While Advt. A-6/E-1/2026 does not repeat pixel/KB limits inside the notice PDF, UPPSC's official <a href="https://uppsc.up.nic.in/CMS/OTR_DOC/OTR_PHOTO_INSTRUCTION.pdf" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">OTR_PHOTO_INSTRUCTION.pdf</a> enforces <strong>Photo: 5.0×6.0 cm @ 200 DPI (394×472 px, &lt;50 KB JPG)</strong> and <strong>Signature: 6.0×3.0 cm @ 200 DPI (472×236 px, &lt;30 KB JPG)</strong> in black ball-point pen running handwriting.
           </p>
           <p>
-            The advertisement publishes <strong>no KB or pixel size</strong> for these files, so prepare clean JPGs with the tool below and follow any limit the OTR screen itself shows when you upload. An application found <strong>without photograph and signature may be summarily rejected</strong> — check both files are in your OTR profile before you apply. <em class="text-muted-foreground">Source: UPPSC Advt. A-6/E-1/2026 (detailed advertisement, English) and the UPPSC OTR guideline · Checked 2026-12-02.</em>
+            Our calibrated defaults (&le;49 KB Photo, &le;29 KB Signature) pass both Advt. A-6/E-1/2026 and the strict OTR ceilings cleanly (always confirm any limit displayed on your live OTR upload screen). Applications without OTR photo and signature may be summarily rejected. <em class="text-muted-foreground">Checked 2026-12-08.</em>
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 max-w-6xl">
+          <figure class="rounded-xl border border-border bg-card p-2 space-y-1.5">
+            <img src="/images/uppsc-pcsj-otr-photo-spec.svg" alt="UPPSC PCS-J OTR Photograph Specification: 5.0 x 6.0 cm, 394 x 472 px at 200 DPI, under 50 KB JPG" width="640" height="360" class="w-full h-auto rounded-lg" loading="lazy" />
+            <figcaption class="text-[11px] text-muted-foreground text-center">OTR Photo: 5.0×6.0 cm · 394×472 px · &lt;50 KB JPG</figcaption>
+          </figure>
+          <figure class="rounded-xl border border-border bg-card p-2 space-y-1.5">
+            <img src="/images/uppsc-pcsj-otr-signature-spec.svg" alt="UPPSC PCS-J OTR Signature Specification: 6.0 x 3.0 cm, 472 x 236 px at 200 DPI, under 30 KB JPG" width="640" height="360" class="w-full h-auto rounded-lg" loading="lazy" />
+            <figcaption class="text-[11px] text-muted-foreground text-center">OTR Signature: 6.0×3.0 cm · 472×236 px · &lt;30 KB JPG</figcaption>
+          </figure>
+          <figure class="rounded-xl border border-border bg-card p-2 space-y-1.5">
+            <img src="/images/uppsc-pcsj-separate-vs-combined-flow.svg" alt="UPPSC PCS-J 2026 Separate OTR Uploads vs Legacy Combined Photo-Signature Scan" width="640" height="360" class="w-full h-auto rounded-lg" loading="lazy" />
+            <figcaption class="text-[11px] text-muted-foreground text-center">Separate OTR Uploads vs Obsolete Combined Scan</figcaption>
+          </figure>
+        </div>
+
+        <div class="rounded-xl border border-border bg-muted/30 p-3 text-xs space-y-1.5 max-w-5xl" lang="hi">
+          <div class="font-bold text-foreground">यूपीपीएससी पीसीएस-जे (UPPSC PCS-J 2026 · 365 पद · अंतिम तिथि: 21 दिसंबर) — OTR नियम</div>
+          <p class="text-muted-foreground leading-relaxed">
+            <strong>फोटो:</strong> 5.0 × 6.0 सेमी @ 200 DPI (<strong>394 × 472 px</strong>), <strong>50 KB से कम</strong> JPG।
+            <strong>हस्ताक्षर:</strong> 6.0 × 3.0 सेमी @ 200 DPI (<strong>472 × 236 px</strong>), <strong>30 KB से कम</strong> JPG, सफेद कागज पर काले बॉलपॉइंट पेन से पूरी रनिंग हैंडराइटिंग (शॉर्ट इनिशियल्स या सभी कैपिटल अक्षर अमान्य)। आवेदन से 72 घंटे पहले <code class="font-mono">otr.pariksha.nic.in</code> पर OTR तैयार रखें।
           </p>
         </div>
 
         <div class="flex flex-wrap items-center gap-3 pt-1">
           <button type="button" data-pcsj-preset="uppsc-pcs-j-photo" class="inline-flex min-h-11 items-center justify-center rounded-xl bg-primary px-4 py-2.5 text-xs sm:text-sm font-bold text-primary-foreground hover:opacity-90 transition shadow-xs cursor-pointer">
-            📷 Photograph (tool default 413×531 px · ≤100 KB)
+            📷 Photograph (394×472 px · &lt;50 KB OTR)
           </button>
           <button type="button" data-pcsj-preset="uppsc-pcs-j-signature" class="inline-flex min-h-11 items-center justify-center rounded-xl border border-border bg-card px-4 py-2.5 text-xs sm:text-sm font-bold text-foreground hover:border-primary/50 transition cursor-pointer">
-            ✍️ Signature (tool default 560×160 px · ≤50 KB)
+            ✍️ Signature (472×236 px · &lt;30 KB OTR)
           </button>
           <a href="#spec-table" class="inline-flex min-h-11 items-center text-xs sm:text-sm font-semibold text-primary underline underline-offset-4">What the advertisement says ↓</a>
         </div>
@@ -213,15 +254,15 @@ const howToApply = [
                 <th scope="row" class="p-3 font-semibold text-primary">Photograph</th>
                 <td class="p-3">OTR profile (<code class="font-mono">otr.pariksha.nic.in</code>)</td>
                 <td class="p-3">Separate file — “latest colored photo”</td>
-                <td class="p-3"><strong>Not published</strong> in Advt. A-6/E-1/2026 <span class="text-muted-foreground">(tool default: ≤100 KB)</span></td>
-                <td class="p-3">Not published <span class="text-muted-foreground">(tool outputs JPG)</span></td>
+                <td class="p-3"><strong>Not printed inside Advt.</strong> <span class="text-muted-foreground">(OTR_PHOTO_INSTRUCTION.pdf: 5×6 cm @ 200 DPI / 394×472 px, <strong>&lt;50 KB</strong>; tool target &le;49 KB)</span></td>
+                <td class="p-3">JPG / JPEG <span class="text-muted-foreground">(200 DPI True Colour)</span></td>
               </tr>
               <tr>
                 <th scope="row" class="p-3 font-semibold text-primary">Signature</th>
                 <td class="p-3">OTR profile (<code class="font-mono">otr.pariksha.nic.in</code>)</td>
-                <td class="p-3">Separate file — black ball-point pen</td>
-                <td class="p-3"><strong>Not published</strong> in Advt. A-6/E-1/2026 <span class="text-muted-foreground">(tool default: ≤50 KB)</span></td>
-                <td class="p-3">Not published <span class="text-muted-foreground">(tool outputs JPG)</span></td>
+                <td class="p-3">Separate file — black ball-point pen (full running handwriting, no initials/ALL CAPS)</td>
+                <td class="p-3"><strong>Not printed inside Advt.</strong> <span class="text-muted-foreground">(OTR_PHOTO_INSTRUCTION.pdf: 6×3 cm @ 200 DPI / 472×236 px, <strong>&lt;30 KB</strong>; tool target &le;29 KB)</span></td>
+                <td class="p-3">JPG / JPEG <span class="text-muted-foreground">(plain white paper)</span></td>
               </tr>
               <tr>
                 <th scope="row" class="p-3 font-semibold text-primary">Combined photo+signature scan</th>
@@ -234,7 +275,7 @@ const howToApply = [
           </table>
         </div>
         <p class="text-xs text-muted-foreground">
-          Tool canvases: photograph 413 × 531 px (a 3.5 × 4.5 cm passport print at 300 DPI) and signature 560 × 160 px. These are tool canvases, not UPPSC-published dimensions.
+          Tool canvases match UPPSC's OTR Scanning Instruction PDF at 200 DPI: photograph 394 × 472 px (5.0 × 6.0 cm, target ~38 KB / &le;49 KB) and signature 472 × 236 px (6.0 × 3.0 cm, target ~20 KB / &le;29 KB). Always follow any specific size cap shown on the live OTR upload screen.
         </p>
       </section>
 
@@ -244,7 +285,7 @@ const howToApply = [
         <ul class="list-disc pl-5 space-y-2 text-sm text-muted-foreground leading-relaxed">
           <li><strong class="text-foreground">Preparing one combined photo+signature image.</strong> That was an older UPPSC flow. For PCS-J 2026 the photo and signature are two separate uploads inside your OTR profile.</li>
           <li><strong class="text-foreground">Leaving OTR to the last day.</strong> The advertisement tells candidates to obtain the OTR number <strong>72 hours before</strong> submitting the application — and the application window itself closes 21 December 2026.</li>
-          <li><strong class="text-foreground">Signature in blue ink or pencil.</strong> The OTR upload box asks for a “Signature in Black ball point pen” — sign in black on plain white paper.</li>
+          <li><strong class="text-foreground">Signature in blue ink, initials only, or ALL CAPITAL letters.</strong> The OTR screen asks for a “Signature in Black ball point pen” and UPPSC OTR instructions require full running handwriting on plain white paper.</li>
           <li><strong class="text-foreground">An old or dull photograph.</strong> The OTR upload box asks for a “latest colored photo”.</li>
           <li><strong class="text-foreground">Changing your photo or signature in OTR and not synchronising.</strong> The advertisement (Special Instructions, para 4): “If any change is to be made in the personal detail mentioned in the O.T.R. it will be mandatory to Synchronise it on the Dashboard after that change, otherwise change will not be allowed.”</li>
         </ul>
@@ -291,7 +332,7 @@ const howToApply = [
       </nav>
 
       <p class="text-[11px] text-muted-foreground text-center">
-        Checked 2026-12-02 · Source: UPPSC Advt. A-6/E-1/2026 detailed advertisement (English PDF, <span class="font-mono">uppsc.up.nic.in</span>) + UPPSC OTR guideline (<span class="font-mono">otr.pariksha.nic.in</span>)
+        Checked 2026-12-08 · Source: UPPSC Advt. A-6/E-1/2026 detailed advertisement (English PDF, <span class="font-mono">uppsc.up.nic.in</span>) + UPPSC OTR guideline (<span class="font-mono">otr.pariksha.nic.in</span> &amp; <span class="font-mono">OTR_PHOTO_INSTRUCTION.pdf</span>)
       </p>
     </main>
 

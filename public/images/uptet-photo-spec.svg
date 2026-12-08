@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 340" role="img" aria-label="UPTET 2026 Photo Specification Diagram: 3.5 by 4.5 cm, 413 by 531 pixels, 20 to 50 KB JPG">
+  <rect width="640" height="340" rx="18" fill="#0f172a"/>
+  <rect x="20" y="20" width="600" height="300" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+  <rect x="44" y="40" width="230" height="28" rx="14" fill="#4f46e5" fill-opacity="0.22" stroke="#818cf8" stroke-width="1"/>
+  <text x="159" y="58" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#c7d2fe">UPESSC ADVT. 10/2026 · PHOTO</text>
+
+  <rect x="52" y="88" width="145" height="186" rx="10" fill="#f8fafc" stroke="#38bdf8" stroke-width="2.5"/>
+  <circle cx="124" cy="148" r="32" fill="#94a3b8"/>
+  <path d="M74 252 C74 206, 174 206, 174 252 Z" fill="#64748b"/>
+  <line x1="52" y1="286" x2="197" y2="286" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="124" y="302" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#38bdf8">3.5 cm (413 px)</text>
+  <text x="215" y="182" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#38bdf8" transform="rotate(-90 215 182)">4.5 cm (531 px)</text>
+
+  <text x="255" y="108" font-family="system-ui, sans-serif" font-size="20" font-weight="800" fill="#f8fafc">UPTET Photograph Rules</text>
+  <rect x="255" y="126" width="335" height="44" rx="10" fill="#0f172a" stroke="#334155"/>
+  <text x="273" y="153" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#34d399">Size Corridor: 20 KB – 50 KB (JPG/JPEG)</text>
+
+  <rect x="255" y="182" width="335" height="44" rx="10" fill="#0f172a" stroke="#334155"/>
+  <text x="273" y="209" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#e2e8f0">Plain Light / White Background · Both Ears Clear</text>
+
+  <rect x="255" y="238" width="335" height="44" rx="10" fill="#0f172a" stroke="#334155"/>
+  <text x="273" y="265" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600" fill="#e2e8f0">No Caps, Dark Sunglasses, or Selfies</text>
+</svg>

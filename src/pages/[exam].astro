@@ -41,13 +41,19 @@ const examGuidance = EXAM_GUIDANCE[examData.slug];
 const canonicalUrl = propCanonicalUrl || `https://signresize.in/${examData.slug}/`;
 const isGujaratPoliceOg = examData.slug === 'gujarat-police-photo-signature-resize';
 const isRssbJeOg = examData.slug === 'rssb-je-photo-signature-resize';
+const isNdaOg = examData.slug === 'nda-photo-resize' || examData.slug === 'nda-signature-resize';
+const isCdsOg = examData.slug === 'cds-photo-resize' || examData.slug === 'cds-signature-resize';
 const ogImageUrl = isGujaratPoliceOg
   ? 'https://signresize.in/gujarat-police-resizer-preview.jpg'
   : isRssbJeOg
     ? 'https://signresize.in/rssb-je-resizer-preview.jpg'
-    : 'https://signresize.in/og-image.png';
-const ogImageHeight = (isGujaratPoliceOg || isRssbJeOg) ? '675' : '630';
-const ogImageType = (isGujaratPoliceOg || isRssbJeOg) ? 'image/jpeg' : 'image/png';
+    : isNdaOg
+      ? 'https://signresize.in/nda-resizer-preview.jpg'
+      : isCdsOg
+        ? 'https://signresize.in/cds-resizer-preview.jpg'
+        : 'https://signresize.in/og-image.png';
+const ogImageHeight = (isGujaratPoliceOg || isRssbJeOg || isNdaOg || isCdsOg) ? '675' : '630';
+const ogImageType = (isGujaratPoliceOg || isRssbJeOg || isNdaOg || isCdsOg) ? 'image/jpeg' : 'image/png';
 
 const pageTitle = examData.pageTitle;
 const pageDescription = examData.metaDescription;
@@ -82,9 +88,11 @@ const isMaharashtraPolice = examData.slug === 'maharashtra-police-signature-resi
 const isWbPolice = examData.slug === 'wb-police-signature-resize' || examData.slug === 'wb-police-photo-resize';
 const isGujaratPolice = examData.slug === 'gujarat-police-photo-signature-resize';
 const isRssbJe = examData.slug === 'rssb-je-photo-signature-resize';
+const isNda = examData.slug === 'nda-photo-resize' || examData.slug === 'nda-signature-resize';
+const isCds = examData.slug === 'cds-photo-resize' || examData.slug === 'cds-signature-resize';
 const isNepalLokSewa = examData.slug === 'lok-sewa-photo-resize-nepal';
 const isPhotoPage = examData.presetId.includes('photo') || examData.slug.includes('photo');
-const hasDocumentSuite = isBanking || isJam || isGate || isSarathi || isPan || isIbAcio || isGds || isSscMts || isCuet || isUpsssc || isBssc || isDsssb || isKeralaPsc || isCtet || isRrb || isWbpsc || isMaharashtraPolice || isWbPolice || isJee || isGujaratPolice || isRssbJe;
+const hasDocumentSuite = isBanking || isJam || isGate || isSarathi || isPan || isIbAcio || isGds || isSscMts || isCuet || isUpsssc || isBssc || isDsssb || isKeralaPsc || isCtet || isRrb || isWbpsc || isMaharashtraPolice || isWbPolice || isJee || isGujaratPolice || isRssbJe || isNda || isCds;
 const relatedTools = (examData.relatedTools || [])
   .filter(slug => slug !== examData.slug)
   .map(slug => {
@@ -1051,6 +1059,166 @@ const bottomBlogPosts = (!isCoastGuard && !isTnpsc) ? relevantBlogPosts.slice(1)
         </aside>
       )}
 
+      {isNda && (
+        <aside class="rounded-2xl border-2 border-primary/30 bg-gradient-to-r from-primary/10 via-card to-card p-4 sm:p-5 shadow-sm space-y-3" aria-label="UPSC NDA I 2027 Document Suite">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="space-y-1">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="text-lg">🎖️</span>
+                <span class="font-bold text-sm sm:text-base text-foreground">UPSC NDA &amp; NA (I) 2027 Document Suite</span>
+                <span class="px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 text-[10px] font-bold uppercase tracking-wider border border-emerald-500/20">Notice 3/2027-NDA-I · 394 Posts</span>
+              </div>
+              <p class="text-xs text-muted-foreground leading-relaxed">
+                UPSC upsconline.nic.in requires three exact JPG files — <strong>photo.jpg</strong> (20–200 KB + live webcam/QR photo capture), <strong>signature.jpg</strong> (20–100 KB, 3 vertical black-ink signatures, 350–500 px), and <strong>id_card.jpg</strong> (20–200 KB). Switch tools below:
+              </p>
+            </div>
+            <div class="flex items-center gap-2 flex-wrap shrink-0">
+              <a
+                href="/nda-photo-resize/"
+                class={`px-3.5 py-2 rounded-xl text-xs font-bold transition inline-flex items-center gap-1.5 border ${examData.slug === 'nda-photo-resize' ? 'bg-primary text-primary-foreground border-primary shadow-xs' : 'bg-card text-foreground border-border hover:border-primary/50'}`}
+              >
+                <span>📸</span>
+                <span>Photo (photo.jpg · 20–200 KB)</span>
+              </a>
+              <a
+                href="/nda-signature-resize/"
+                class={`px-3.5 py-2 rounded-xl text-xs font-bold transition inline-flex items-center gap-1.5 border ${examData.slug === 'nda-signature-resize' ? 'bg-primary text-primary-foreground border-primary shadow-xs' : 'bg-card text-foreground border-border hover:border-primary/50'}`}
+              >
+                <span>✍️</span>
+                <span>Triple Sign (signature.jpg · 20–100 KB)</span>
+              </a>
+              <a
+                href="/document-resizer/"
+                class="px-3.5 py-2 rounded-xl text-xs font-bold transition inline-flex items-center gap-1.5 border bg-card text-foreground border-border hover:border-primary/50"
+              >
+                <span>🪪</span>
+                <span>Photo ID (id_card.jpg · 20–200 KB)</span>
+              </a>
+            </div>
+          </div>
+          <div class="pt-2 border-t border-border/50 flex flex-wrap items-center justify-between gap-2 text-xs text-muted-foreground">
+            <span class="flex items-center gap-1.5">
+              <span>🪖</span>
+              <span><strong>159th NDA &amp; 121st INAC (394 Posts — 370 Men + 24 Women):</strong> 208 Army · 42 Navy · 120 Air Force · 24 INA (~5–6 lakh applicants last cycles).</span>
+            </span>
+            <span class="text-[11px] font-semibold text-primary">
+              Apply: 2 Dec – 22 Dec 2026 (6:00 PM) · Exam: 11 Apr 2027
+            </span>
+          </div>
+
+          <div class="rounded-xl border border-amber-500/30 bg-amber-500/5 p-3 text-xs space-y-1.5">
+            <div class="font-bold text-amber-800 dark:text-amber-300">ℹ️ UPSC Pixel Range (350×350–1000×1000 px) &amp; Triple Vertical Signature Rule</div>
+            <p class="text-muted-foreground leading-relaxed">
+              Sign <strong>three times vertically</strong> (one below the other with clear gaps) in black ink on plain white paper and upload as a single JPG named <strong>signature.jpg</strong> (350–500 px square, 20–100 KB). For <strong>photo.jpg</strong> (20–200 KB), frame at least <strong>75% face coverage</strong> on a plain white background (guides cite 350×350 to 1000×1000 px; our 400×400 px square fits cleanly) and complete the mandatory portal <strong>Live Webcam / QR Photo Capture</strong>.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3 pt-1">
+            <figure class="rounded-xl border border-border bg-card p-2 space-y-1.5">
+              <img src="/images/nda-photo-spec-75-face.svg" alt="UPSC NDA I 2027 Photo Specification: photo.jpg 20 to 200 KB JPG white background at least 75 percent face coverage" width="640" height="360" class="w-full h-auto rounded-lg" loading="lazy" />
+              <figcaption class="text-[11px] text-muted-foreground text-center">photo.jpg: ≥75% Face · 20–200 KB + Live Photo</figcaption>
+            </figure>
+            <figure class="rounded-xl border border-border bg-card p-2 space-y-1.5">
+              <img src="/images/nda-triple-signature-spec.svg" alt="UPSC NDA Triple Vertical Signature Specification: 3 stacked black ink signatures in signature.jpg 350 to 500 px 20 to 100 KB" width="640" height="360" class="w-full h-auto rounded-lg" loading="lazy" />
+              <figcaption class="text-[11px] text-muted-foreground text-center">signature.jpg: 3× Stacked · 350–500 px · 20–100 KB</figcaption>
+            </figure>
+            <figure class="rounded-xl border border-border bg-card p-2 space-y-1.5">
+              <img src="/images/nda-3-file-upload-checklist.svg" alt="UPSC NDA I 2027 Required Filenames Checklist: photo.jpg, signature.jpg, and id_card.jpg" width="640" height="360" class="w-full h-auto rounded-lg" loading="lazy" />
+              <figcaption class="text-[11px] text-muted-foreground text-center">3-File CAF Checklist: photo / signature / id_card</figcaption>
+            </figure>
+          </div>
+
+          <div class="rounded-xl border border-border bg-muted/30 p-3 text-xs space-y-1.5" lang="hi">
+            <div class="font-bold text-foreground">यूपीएससी एनडीए (UPSC NDA &amp; NA I 2027 · 394 पद · अंतिम तिथि: 22 दिसंबर 2026, शाम 6 बजे)</div>
+            <p class="text-muted-foreground leading-relaxed">
+              <strong>फोटो (<code class="font-mono">photo.jpg</code>):</strong> 20–200 KB JPG, सफेद बैकग्राउंड पर चेहरा ≥75% साफ़ दिखना चाहिए (+ फॉर्म में लाइव वेबकैम फोटो अनिवार्य)।
+              <strong>हस्ताक्षर (<code class="font-mono">signature.jpg</code>):</strong> सफेद कागज पर काले पेन से ऊपर-नीचे <strong>3 बार हस्ताक्षर</strong> एक ही फोटो में (350–500 px, 20–100 KB JPG)।
+              <strong>फोटो ID (<code class="font-mono">id_card.jpg</code>):</strong> 20–200 KB JPG। परीक्षा तिथि: <strong>11 अप्रैल 2027</strong>।
+            </p>
+          </div>
+        </aside>
+      )}
+
+      {isCds && (
+        <aside class="rounded-2xl border-2 border-primary/30 bg-gradient-to-r from-primary/10 via-card to-card p-4 sm:p-5 shadow-sm space-y-3" aria-label="UPSC CDS I 2027 Document Suite">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="space-y-1">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="text-lg">🎖️</span>
+                <span class="font-bold text-sm sm:text-base text-foreground">UPSC CDS (I) 2027 Document Suite</span>
+                <span class="px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 text-[10px] font-bold uppercase tracking-wider border border-emerald-500/20">Notice 4/2027-CDS-I · 451 Posts</span>
+              </div>
+              <p class="text-xs text-muted-foreground leading-relaxed">
+                UPSC upsconline.nic.in requires three exact JPG files for IMA, INA, AFA &amp; OTA — <strong>photo.jpg</strong> (20–200 KB + live webcam/QR capture), <strong>signature.jpg</strong> (20–100 KB, 3 vertical black-ink signatures, 350–500 px), and <strong>id_card.jpg</strong> (20–200 KB). Switch tools below:
+              </p>
+            </div>
+            <div class="flex items-center gap-2 flex-wrap shrink-0">
+              <a
+                href="/cds-photo-resize/"
+                class={`px-3.5 py-2 rounded-xl text-xs font-bold transition inline-flex items-center gap-1.5 border ${examData.slug === 'cds-photo-resize' ? 'bg-primary text-primary-foreground border-primary shadow-xs' : 'bg-card text-foreground border-border hover:border-primary/50'}`}
+              >
+                <span>📸</span>
+                <span>Photo (photo.jpg · 20–200 KB)</span>
+              </a>
+              <a
+                href="/cds-signature-resize/"
+                class={`px-3.5 py-2 rounded-xl text-xs font-bold transition inline-flex items-center gap-1.5 border ${examData.slug === 'cds-signature-resize' ? 'bg-primary text-primary-foreground border-primary shadow-xs' : 'bg-card text-foreground border-border hover:border-primary/50'}`}
+              >
+                <span>✍️</span>
+                <span>Triple Sign (signature.jpg · 20–100 KB)</span>
+              </a>
+              <a
+                href="/document-resizer/"
+                class="px-3.5 py-2 rounded-xl text-xs font-bold transition inline-flex items-center gap-1.5 border bg-card text-foreground border-border hover:border-primary/50"
+              >
+                <span>🪪</span>
+                <span>Photo ID (id_card.jpg · 20–200 KB)</span>
+              </a>
+            </div>
+          </div>
+          <div class="pt-2 border-t border-border/50 flex flex-wrap items-center justify-between gap-2 text-xs text-muted-foreground">
+            <span class="flex items-center gap-1.5">
+              <span>🪖</span>
+              <span><strong>451 Posts (Notif-CDSE-I-27-Engl):</strong> 100 IMA · 26 INA · 32 AFA · 275 OTA Men · 18 OTA Women (~3–4 lakh applicants last cycles).</span>
+            </span>
+            <span class="text-[11px] font-semibold text-primary">
+              Apply: 2 Dec – 22 Dec 2026 (6:00 PM) · Exam: 11 Apr 2027
+            </span>
+          </div>
+
+          <div class="rounded-xl border border-amber-500/30 bg-amber-500/5 p-3 text-xs space-y-1.5">
+            <div class="font-bold text-amber-800 dark:text-amber-300">ℹ️ UPSC Pixel Range (350×350–1000×1000 px) &amp; Triple Vertical Signature Rule</div>
+            <p class="text-muted-foreground leading-relaxed">
+              Sign <strong>three times vertically</strong> (one below the other with clear gaps) in black ink on plain white paper and upload as one JPG named <strong>signature.jpg</strong> (350–500 px square, 20–100 KB). For <strong>photo.jpg</strong> (20–200 KB), frame at least <strong>75% face coverage</strong> on a plain white background (guides cite 350×350 to 1000×1000 px; our 400×400 px square fits cleanly) and complete the mandatory portal <strong>Live Webcam / QR Photo Capture</strong>.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3 pt-1">
+            <figure class="rounded-xl border border-border bg-card p-2 space-y-1.5">
+              <img src="/images/cds-photo-spec-75-face.svg" alt="UPSC CDS I 2027 Photo Specification: photo.jpg 20 to 200 KB JPG white background at least 75 percent face coverage" width="640" height="360" class="w-full h-auto rounded-lg" loading="lazy" />
+              <figcaption class="text-[11px] text-muted-foreground text-center">photo.jpg: ≥75% Face · 20–200 KB + Live Photo</figcaption>
+            </figure>
+            <figure class="rounded-xl border border-border bg-card p-2 space-y-1.5">
+              <img src="/images/cds-triple-signature-spec.svg" alt="UPSC CDS Triple Vertical Signature Specification: 3 stacked black ink signatures in signature.jpg 350 to 500 px 20 to 100 KB" width="640" height="360" class="w-full h-auto rounded-lg" loading="lazy" />
+              <figcaption class="text-[11px] text-muted-foreground text-center">signature.jpg: 3× Stacked · 350–500 px · 20–100 KB</figcaption>
+            </figure>
+            <figure class="rounded-xl border border-border bg-card p-2 space-y-1.5">
+              <img src="/images/cds-3-file-upload-checklist.svg" alt="UPSC CDS I 2027 Required Filenames Checklist: photo.jpg, signature.jpg, and id_card.jpg" width="640" height="360" class="w-full h-auto rounded-lg" loading="lazy" />
+              <figcaption class="text-[11px] text-muted-foreground text-center">3-File CAF Checklist: photo / signature / id_card</figcaption>
+            </figure>
+          </div>
+
+          <div class="rounded-xl border border-border bg-muted/30 p-3 text-xs space-y-1.5" lang="hi">
+            <div class="font-bold text-foreground">यूपीएससी सीडीएस I 2027 (UPSC CDS I · 451 पद · अंतिम तिथि: 22 दिसंबर 2026, शाम 6 बजे)</div>
+            <p class="text-muted-foreground leading-relaxed">
+              <strong>फोटो (<code class="font-mono">photo.jpg</code>):</strong> 20–200 KB JPG, सफेद बैकग्राउंड पर चेहरा ≥75% साफ़ (+ फॉर्म में लाइव वेबकैम/QR फोटो अनिवार्य)।
+              <strong>हस्ताक्षर (<code class="font-mono">signature.jpg</code>):</strong> सफेद कागज पर काले पेन से ऊपर-नीचे <strong>3 बार हस्ताक्षर</strong> एक ही फोटो में (350–500 px, 20–100 KB JPG)।
+              <strong>फोटो ID (<code class="font-mono">id_card.jpg</code>):</strong> 20–200 KB JPG। परीक्षा: <strong>11 अप्रैल 2027</strong> (IMA, INA, AFA, OTA)।
+            </p>
+          </div>
+        </aside>
+      )}
+
       {isBssc && (
         <aside class="rounded-2xl border-2 border-primary/30 bg-gradient-to-r from-primary/10 via-card to-card p-4 sm:p-5 shadow-sm space-y-3" aria-label="BSSC Inter-Level Document Suite">
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
@@ -1579,6 +1747,148 @@ const bottomBlogPosts = (!isCoastGuard && !isTnpsc) ? relevantBlogPosts.slice(1)
                   💡 <strong>Applying for Rajasthan Police?</strong> Rajasthan Police is a separate recruitment board with separate photo upload rules (photo is uploaded, not live in OTR). Visit the <a href="/rajasthan-police-signature-resize/" class="text-primary font-semibold hover:underline">Rajasthan Police Signature Resizer</a> or <a href="/rajasthan-police-photo-resize/" class="text-primary font-semibold hover:underline">Rajasthan Police Photo Resizer</a>.
                 </span>
               </div>
+            </div>
+          )}
+
+          {isNda && (
+            <div class="space-y-6">
+              <section class="rounded-2xl border border-border bg-card p-4 sm:p-6 shadow-sm space-y-4">
+                <div class="flex items-center justify-between flex-wrap gap-2">
+                  <div class="flex items-center gap-2">
+                    <span class="text-xl">🎖️</span>
+                    <h2 class="text-lg sm:text-xl font-bold text-foreground">NDA &amp; NA (I) 2027 Vacancy Breakup — 394 Posts (Notice 3/2027-NDA-I)</h2>
+                  </div>
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-primary/10 text-primary border border-primary/20">159th NDA &amp; 121st INAC</span>
+                </div>
+                <div class="overflow-x-auto rounded-xl border border-border">
+                  <table class="w-full text-xs text-left">
+                    <thead class="bg-muted text-foreground font-semibold">
+                      <tr>
+                        <th class="p-2.5 border-b border-border">Academy / Wing</th>
+                        <th class="p-2.5 border-b border-border">Men</th>
+                        <th class="p-2.5 border-b border-border">Women</th>
+                        <th class="p-2.5 border-b border-border">Total</th>
+                      </tr>
+                    </thead>
+                    <tbody class="divide-y divide-border/60">
+                      <tr><td class="p-2.5 font-medium text-foreground">NDA Army Wing</td><td class="p-2.5">198</td><td class="p-2.5">10</td><td class="p-2.5 font-bold">208</td></tr>
+                      <tr><td class="p-2.5 font-medium text-foreground">NDA Navy Wing (Executive)</td><td class="p-2.5">37</td><td class="p-2.5">5</td><td class="p-2.5 font-bold">42</td></tr>
+                      <tr><td class="p-2.5 font-medium text-foreground">NDA Air Force (92 Flying · 18 Ground Tech · 10 Non-Tech)</td><td class="p-2.5">114</td><td class="p-2.5">6</td><td class="p-2.5 font-bold">120</td></tr>
+                      <tr><td class="p-2.5 font-medium text-foreground">Naval Academy (10+2 Cadet Entry Scheme)</td><td class="p-2.5">21</td><td class="p-2.5">3</td><td class="p-2.5 font-bold">24</td></tr>
+                      <tr class="bg-muted/30 font-bold text-foreground"><td class="p-2.5">Total Provisional Vacancies</td><td class="p-2.5">370</td><td class="p-2.5">24</td><td class="p-2.5 text-primary">394</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </section>
+
+              <section class="rounded-2xl border border-border bg-card p-4 sm:p-6 shadow-sm space-y-4">
+                <div class="flex items-center gap-2">
+                  <span class="text-xl">⚠️</span>
+                  <h2 class="text-lg sm:text-xl font-bold text-foreground">Mistakes That Get UPSC NDA Applications Rejected</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                  <div class="p-3.5 rounded-xl bg-muted/40 border border-border space-y-2">
+                    <strong class="text-foreground font-bold flex items-center gap-1.5 text-xs uppercase tracking-wider"><span>✍️</span> Uploading Single Signature Instead of 3</strong>
+                    <p class="text-muted-foreground leading-relaxed text-xs">upsconline.nic.in CAF instructions require signing three times vertically (one below another) on plain unruled white paper in dark black ink and uploading all three together as signature.jpg (20–100 KB, 350–500 px).</p>
+                  </div>
+                  <div class="p-3.5 rounded-xl bg-muted/40 border border-border space-y-2">
+                    <strong class="text-foreground font-bold flex items-center gap-1.5 text-xs uppercase tracking-wider"><span>📄</span> Wrong File Name or Uncompressed ID Card</strong>
+                    <p class="text-muted-foreground leading-relaxed text-xs">Name exports strictly photo.jpg (20–200 KB), signature.jpg (20–100 KB), and id_card.jpg (20–200 KB JPG scan of Aadhaar/PAN/Voter ID/Passport/DL/12th School ID).</p>
+                  </div>
+                  <div class="p-3.5 rounded-xl bg-muted/40 border border-border space-y-2">
+                    <strong class="text-foreground font-bold flex items-center gap-1.5 text-xs uppercase tracking-wider"><span>📸</span> Mismatch Between photo.jpg &amp; Live Photo</strong>
+                    <p class="text-muted-foreground leading-relaxed text-xs">Keep ≥75% face coverage against a plain white backdrop for photo.jpg without caps or dark glasses, and use similar clear lighting when capturing your mandatory Live Photo via webcam or QR code.</p>
+                  </div>
+                  <div class="p-3.5 rounded-xl bg-muted/40 border border-border space-y-2">
+                    <strong class="text-foreground font-bold flex items-center gap-1.5 text-xs uppercase tracking-wider"><span>⏰</span> Waiting Until 22 Dec Afternoon Traffic</strong>
+                    <p class="text-muted-foreground leading-relaxed text-xs">With ~5–6 lakh applicants every cycle competing for 394 seats, UPSC servers slow heavily near 22 December 2026, 6:00 PM. Complete CAF upload &amp; fee submission early.</p>
+                  </div>
+                </div>
+              </section>
+
+              <section class="rounded-2xl border border-border bg-card p-4 sm:p-6 shadow-sm space-y-4">
+                <div class="flex items-center gap-2">
+                  <span class="text-xl">📋</span>
+                  <h2 class="text-lg sm:text-xl font-bold text-foreground">How to Apply for NDA &amp; NA (I) 2027 on upsconline.nic.in</h2>
+                </div>
+                <ol class="space-y-3 text-xs sm:text-sm text-muted-foreground list-decimal list-inside leading-relaxed">
+                  <li class="p-2.5 rounded-xl bg-muted/30 border border-border"><strong class="text-foreground">Prepare the 3-file JPG bundle:</strong> Export <code class="font-mono">photo.jpg</code> (20–200 KB), <code class="font-mono">signature.jpg</code> (20–100 KB, triple vertical black ink), and <code class="font-mono">id_card.jpg</code> (20–200 KB).</li>
+                  <li class="p-2.5 rounded-xl bg-muted/30 border border-border"><strong class="text-foreground">Complete Account &amp; Aadhaar / CAF on upsconline:</strong> Sign in at <a href="https://upsconline.nic.in" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">upsconline.nic.in</a> and fill the Universal Registration &amp; Common Application Form (CAF).</li>
+                  <li class="p-2.5 rounded-xl bg-muted/30 border border-border"><strong class="text-foreground">Upload files &amp; capture Live Photo:</strong> Upload <code class="font-mono">photo.jpg</code>, <code class="font-mono">signature.jpg</code>, and <code class="font-mono">id_card.jpg</code>, then capture your Live Photo via webcam or QR code.</li>
+                  <li class="p-2.5 rounded-xl bg-muted/30 border border-border"><strong class="text-foreground">Submit NDA (I) 2027 by 22 Dec (6:00 PM):</strong> Select Notice No. 3/2027-NDA-I preferences (Army, Navy, Air Force, INA), pay ₹100 fee (exempted for Women/SC/ST), and download confirmation before the 11 April 2027 exam.</li>
+                </ol>
+              </section>
+            </div>
+          )}
+
+          {isCds && (
+            <div class="space-y-6">
+              <section class="rounded-2xl border border-border bg-card p-4 sm:p-6 shadow-sm space-y-4">
+                <div class="flex items-center justify-between flex-wrap gap-2">
+                  <div class="flex items-center gap-2">
+                    <span class="text-xl">🎖️</span>
+                    <h2 class="text-lg sm:text-xl font-bold text-foreground">CDS (I) 2027 Vacancy Breakup — 451 Posts (Notice 4/2027-CDS-I)</h2>
+                  </div>
+                  <span class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-primary/10 text-primary border border-primary/20">IMA · INA · AFA · OTA</span>
+                </div>
+                <div class="overflow-x-auto rounded-xl border border-border">
+                  <table class="w-full text-xs text-left">
+                    <thead class="bg-muted text-foreground font-semibold">
+                      <tr>
+                        <th class="p-2.5 border-b border-border">Academy &amp; Course</th>
+                        <th class="p-2.5 border-b border-border">Commission / Notes</th>
+                        <th class="p-2.5 border-b border-border">Vacancies</th>
+                      </tr>
+                    </thead>
+                    <tbody class="divide-y divide-border/60">
+                      <tr><td class="p-2.5 font-medium text-foreground">Indian Military Academy (IMA), Dehradun</td><td class="p-2.5">Permanent Commission (incl. 13 NCC 'C' Army seats)</td><td class="p-2.5 font-bold">100</td></tr>
+                      <tr><td class="p-2.5 font-medium text-foreground">Indian Naval Academy (INA), Ezhimala</td><td class="p-2.5">Permanent Commission Exec / Hydro (incl. 6 NCC Navy seats)</td><td class="p-2.5 font-bold">26</td></tr>
+                      <tr><td class="p-2.5 font-medium text-foreground">Air Force Academy (AFA), Hyderabad</td><td class="p-2.5">Pre-Flying Training (incl. 3 NCC Air Wing seats)</td><td class="p-2.5 font-bold">32</td></tr>
+                      <tr><td class="p-2.5 font-medium text-foreground">Officers' Training Academy (OTA), Chennai — Men</td><td class="p-2.5">127th SSC Men (Non-Technical)</td><td class="p-2.5 font-bold">275</td></tr>
+                      <tr><td class="p-2.5 font-medium text-foreground">Officers' Training Academy (OTA), Chennai — Women</td><td class="p-2.5">127th SSC Women (Non-Technical)</td><td class="p-2.5 font-bold">18</td></tr>
+                      <tr class="bg-muted/30 font-bold text-foreground"><td class="p-2.5">Total Provisional Vacancies</td><td class="p-2.5">~3–4 lakh applicants in recent CDS cycles</td><td class="p-2.5 text-primary">451</td></tr>
+                    </tbody>
+                  </table>
+                </div>
+              </section>
+
+              <section class="rounded-2xl border border-border bg-card p-4 sm:p-6 shadow-sm space-y-4">
+                <div class="flex items-center gap-2">
+                  <span class="text-xl">⚠️</span>
+                  <h2 class="text-lg sm:text-xl font-bold text-foreground">Mistakes That Get UPSC CDS Applications Rejected</h2>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+                  <div class="p-3.5 rounded-xl bg-muted/40 border border-border space-y-2">
+                    <strong class="text-foreground font-bold flex items-center gap-1.5 text-xs uppercase tracking-wider"><span>✍️</span> Uploading 1 Signature Instead of 3</strong>
+                    <p class="text-muted-foreground leading-relaxed text-xs">upsconline.nic.in CAF rules require signing three times vertically on plain unruled white paper in dark black ink and uploading all three stacked together as signature.jpg (20–100 KB, 350–500 px).</p>
+                  </div>
+                  <div class="p-3.5 rounded-xl bg-muted/40 border border-border space-y-2">
+                    <strong class="text-foreground font-bold flex items-center gap-1.5 text-xs uppercase tracking-wider"><span>📄</span> Wrong Filename or Oversized Photo ID</strong>
+                    <p class="text-muted-foreground leading-relaxed text-xs">Save exports strictly as photo.jpg (20–200 KB), signature.jpg (20–100 KB), and id_card.jpg (20–200 KB JPG scan of your Aadhaar/PAN/Voter ID/Passport/DL).</p>
+                  </div>
+                  <div class="p-3.5 rounded-xl bg-muted/40 border border-border space-y-2">
+                    <strong class="text-foreground font-bold flex items-center gap-1.5 text-xs uppercase tracking-wider"><span>📸</span> Mismatch With Live Portal Photo</strong>
+                    <p class="text-muted-foreground leading-relaxed text-xs">Frame ≥75% face coverage against a plain white backdrop for photo.jpg without caps or dark glasses, matching your live webcam/QR capture appearance cleanly.</p>
+                  </div>
+                  <div class="p-3.5 rounded-xl bg-muted/40 border border-border space-y-2">
+                    <strong class="text-foreground font-bold flex items-center gap-1.5 text-xs uppercase tracking-wider"><span>⏰</span> Waiting Until 22 Dec (6:00 PM)</strong>
+                    <p class="text-muted-foreground leading-relaxed text-xs">With ~3–4 lakh graduates competing for 451 vacancies, complete your CAF uploads and academy preferences before peak 22 December server load.</p>
+                  </div>
+                </div>
+              </section>
+
+              <section class="rounded-2xl border border-border bg-card p-4 sm:p-6 shadow-sm space-y-4">
+                <div class="flex items-center gap-2">
+                  <span class="text-xl">📋</span>
+                  <h2 class="text-lg sm:text-xl font-bold text-foreground">How to Apply for CDS (I) 2027 on upsconline.nic.in</h2>
+                </div>
+                <ol class="space-y-3 text-xs sm:text-sm text-muted-foreground list-decimal list-inside leading-relaxed">
+                  <li class="p-2.5 rounded-xl bg-muted/30 border border-border"><strong class="text-foreground">Prepare the 3-file JPG bundle:</strong> Export <code class="font-mono">photo.jpg</code> (20–200 KB), <code class="font-mono">signature.jpg</code> (20–100 KB, triple vertical black ink), and <code class="font-mono">id_card.jpg</code> (20–200 KB).</li>
+                  <li class="p-2.5 rounded-xl bg-muted/30 border border-border"><strong class="text-foreground">Sign in to upsconline.nic.in CAF:</strong> Log in to <a href="https://upsconline.nic.in" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">upsconline.nic.in</a> and verify graduation stream eligibility (IMA/OTA any degree, INA Engineering, AFA Physics &amp; Maths at 10+2 or Engg).</li>
+                  <li class="p-2.5 rounded-xl bg-muted/30 border border-border"><strong class="text-foreground">Upload files &amp; capture Live Photo:</strong> Upload <code class="font-mono">photo.jpg</code>, <code class="font-mono">signature.jpg</code>, and <code class="font-mono">id_card.jpg</code>, then finish webcam/QR live photo verification.</li>
+                  <li class="p-2.5 rounded-xl bg-muted/30 border border-border"><strong class="text-foreground">Submit CDS (I) 2027 by 22 Dec (6:00 PM):</strong> Set academy preferences (IMA, INA, AFA, OTA), pay ₹200 fee (exempted for Women/SC/ST), and save receipt before the 11 April 2027 exam.</li>
+                </ol>
+              </section>
             </div>
           )}
 

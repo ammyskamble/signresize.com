@@ -66,6 +66,7 @@ export function ComplianceRejectionAudit({
   const exportIssues = processedResult && verificationRule ? inspectExport(processedResult, verificationRule) : [];
   const isOutOfBounds = Boolean(processedResult && !processedResult.withinTargetBounds);
   const hasBgIssues = Boolean(backgroundIssues && backgroundIssues.length > 0);
+  const tripleSignatureIssue = backgroundIssues?.find((i) => i.code === 'triple_signature');
   const ruledPaperIssue = backgroundIssues?.find((i) => i.code === 'ruled_paper');
   const genericBgIssue = backgroundIssues?.find((i) => i.code === 'background' || i.code === 'bg');
 
@@ -487,6 +488,22 @@ export function ComplianceRejectionAudit({
           </div>
         ))}
       </div>
+
+      {/* Triple Signature Warning Banner if fewer than 3 stacked signatures detected */}
+      {tripleSignatureIssue && (
+        <div role="status" className="p-2.5 rounded-lg bg-rose-500/15 border-2 border-rose-500/60 text-rose-900 dark:text-rose-200 space-y-1.5">
+          <div className="flex items-center gap-1.5 text-xs font-bold text-rose-700 dark:text-rose-300">
+            <AlertTriangle className="w-4 h-4 text-rose-600 dark:text-rose-400 shrink-0" />
+            <span>3 Stacked Signatures Missing (Guaranteed Rejection Risk)</span>
+          </div>
+          <p className="text-[11px] leading-relaxed">
+            {tripleSignatureIssue.message}
+          </p>
+          <p className="text-[10px] text-muted-foreground font-medium">
+            {tripleSignatureIssue.fix}
+          </p>
+        </div>
+      )}
 
       {/* Ruled Notebook Paper Warning Banner if detected */}
       {ruledPaperIssue && (

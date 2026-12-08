@@ -89,7 +89,7 @@ import { UploadChecks } from './tool/UploadChecks';
 import { PortraitBackgroundFix } from './tool/PortraitBackgroundFix';
 import { ImageRuleChecks, ExportChecksDialog } from './tool/ImageRuleChecks';
 import { ComplianceRejectionAudit } from './tool/ComplianceRejectionAudit';
-import { fileIntakeError, inspectExport, inspectBackground, inspectRuledPaper, type UploadIssue } from '../utils/uploadValidation';
+import { fileIntakeError, inspectExport, inspectBackground, inspectRuledPaper, inspectTripleSignature, type UploadIssue } from '../utils/uploadValidation';
 import { takeBackgroundTransfer, TRANSFER_HASH, type BackgroundTransfer, type BackgroundMode } from '../utils/backgroundTransfer';
 import { trackBackgroundEvent } from '../utils/backgroundEvents';
 
@@ -2318,6 +2318,8 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
           if (targetType === 'signature') {
             const ruledCheck = inspectRuledPaper(imgData.data, targetWidthPx, targetHeightPx);
             detectedBgIssues.push(...ruledCheck);
+            const tripleCheck = inspectTripleSignature(imgData.data, targetWidthPx, targetHeightPx, selectedPreset.notes);
+            detectedBgIssues.push(...tripleCheck);
           }
         }
       } catch (e) {
@@ -6191,6 +6193,16 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                             <AlertCircle className="w-3.5 h-3.5 text-amber-600" />
                             <span>Fix Export</span>
                           </button>
+                        ) : backgroundIssues?.some((i) => i.code === 'triple_signature') ? (
+                          <button
+                            type="button"
+                            onClick={() => setShowExportChecks(true)}
+                            className="inline-flex items-center gap-1 font-bold text-rose-700 dark:text-rose-400 bg-rose-500/15 border border-rose-500/40 px-2 py-0.5 rounded text-[10px] cursor-pointer hover:bg-rose-500/25 transition"
+                            title="3 vertically stacked signatures required for UPSC CAF / NDA / CDS"
+                          >
+                            <AlertCircle className="w-3.5 h-3.5 text-rose-600" />
+                            <span>3 Signs Needed</span>
+                          </button>
                         ) : backgroundIssues?.some((i) => i.code === 'ruled_paper') ? (
                           <button
                             type="button"
@@ -7057,6 +7069,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
         result={processedResult}
         preset={selectedPreset}
         rule={exportRule}
+        backgroundIssues={backgroundIssues}
         busy={isProcessing}
         mode={targetType}
         lang={lang}

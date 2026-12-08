@@ -10,9 +10,9 @@ import { SignatureTool } from '../components/SignatureTool';
 import FaqSection from '../components/FaqSection.astro';
 
 const pageTitle = "UPTET Photo & Signature Resize — 20–50 KB Photo (3.5×4.5 cm) & 10–20 KB Signature | SignResize";
-const metaDescription = "Free in-browser UPTET 2026 photo and signature resizer. Format UPTET photo to 3.5×4.5 cm (20–50 KB JPG) and signature to 10–20 KB JPG. Application window open 24 Nov – 23 Dec 2026.";
+const metaDescription = "Free in-browser UPTET 2026 (UPESSC Advt. 10/2026) photo and signature resizer. Format photo to 3.5×4.5 cm (20–50 KB JPG) and signature to 10–20 KB JPG. Apply by 23 Dec 2026; Exam 26–27 Feb 2027.";
 const canonicalUrl = "https://signresize.in/uptet-photo-signature-resize/";
-const ogImageUrl = "https://signresize.in/og-image.png";
+const ogImageUrl = "https://signresize.in/uptet-resizer-preview.jpg";
 
 const uptetFaqs = [
   {
@@ -24,8 +24,8 @@ const uptetFaqs = [
     a: "The UPTET portal rejects files outside the strict KB corridor (below 20 KB or above 50 KB for photo; below 10 KB or above 20 KB for signature). SignResize targets the safe middle of each range automatically."
   },
   {
-    q: "When does the UPTET 2026 application window close?",
-    a: "The UPTET 2026 application window opened on 24 Nov 2026 and closes on 23 Dec 2026."
+    q: "When does the UPTET 2026 application window close and when is the exam?",
+    a: "Under UPESSC Advt. No. 10/2026, OTR & applications run from 24 Nov to 23 Dec 2026 (corrections till 27 Dec 2026), and the Paper I & Paper II OMR exams are scheduled for 26 & 27 February 2027."
   },
   {
     q: "Are my UPTET photo and signature uploaded to any server?",
@@ -72,18 +72,21 @@ const faqSchema = {
       <section class="space-y-4">
         <div class="flex flex-wrap items-center gap-2 text-xs">
           <span class="px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20 font-semibold">
-            Live Window · 24 Nov – 23 Dec 2026
+            UPESSC Advt. 10/2026 · Apply Till 23 Dec 2026
+          </span>
+          <span class="px-2.5 py-1 rounded-full bg-amber-500/10 text-amber-800 dark:text-amber-300 border border-amber-500/20 font-semibold">
+            Exam 26–27 Feb 2027 · ~15–20L Applicants
           </span>
           <span class="px-2.5 py-1 rounded-full bg-primary/10 text-primary border border-primary/20 font-semibold">
-            Checked 2026-11-28
+            Checked 2026-12-08
           </span>
         </div>
 
         <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground">
-          UPTET Photo &amp; Signature Resize <span class="text-primary">(20–50 KB &amp; 10–20 KB)</span>
+          UPTET 2026 Photo &amp; Signature Resize <span class="text-primary">(20–50 KB &amp; 10–20 KB)</span>
         </h1>
         <p class="text-sm sm:text-base text-muted-foreground max-w-3xl leading-relaxed">
-          Resize your UPTET 2026 photograph to <strong>3.5×4.5 cm (20–50 KB JPG)</strong> and signature to <strong>10–20 KB JPG</strong> in seconds. Switch between Photo and Signature presets below.
+          Resize your UPESSC UPTET 2026 (Paper I &amp; Paper II) photograph to <strong>3.5×4.5 cm (20–50 KB JPG)</strong> and black-ink running signature to <strong>10–20 KB JPG</strong>. Corrections stay open till <strong>27 Dec 2026</strong> (<a href="/blog/uptet-2026-photo-signature-resize-otr-upload-guide/" class="text-primary font-semibold hover:underline">Full OTR &amp; Upload Guide →</a>).
         </p>
 
         <div class="flex flex-wrap gap-2">
@@ -135,6 +138,12 @@ const faqSchema = {
 
       <section id="tool-workspace" class="scroll-mt-20">
         <SignatureTool client:idle initialPresetId="uptet-photo" initialTargetType="photo" />
+      </section>
+
+      <section class="grid grid-cols-1 md:grid-cols-3 gap-4" aria-label="UPTET 2026 Visual Spec Guides">
+        <img src="/images/uptet-photo-spec.svg" alt="UPTET Photo Size 3.5x4.5 cm 20-50 KB" class="w-full rounded-xl border border-border bg-card shadow-xs" loading="lazy" />
+        <img src="/images/uptet-signature-running-spec.svg" alt="UPTET Signature Running Handwriting Rule 10-20 KB" class="w-full rounded-xl border border-border bg-card shadow-xs" loading="lazy" />
+        <img src="/images/uptet-otr-paper-1-2-checklist.svg" alt="UPTET 2026 OTR & Timeline Checklist" class="w-full rounded-xl border border-border bg-card shadow-xs" loading="lazy" />
       </section>
 
       <section class="space-y-6">

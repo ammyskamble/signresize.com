@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { build } from 'esbuild';
 const result = await build({ stdin: { contents: "export * from './src/utils/uploadValidation'; export { EXAM_PRESETS, PHOTO_PRESETS, DOCUMENT_PRESETS } from './src/data/examPresets';", resolveDir: process.cwd() }, bundle: true, write: false, platform: 'node', format: 'esm' });
-const { fileIntakeError, MAX_UPLOAD_BYTES, inspectSource, inspectExport, inspectBackground, EXAM_PRESETS, PHOTO_PRESETS, DOCUMENT_PRESETS } = await import(`data:text/javascript;base64,${Buffer.from(result.outputFiles[0].text).toString('base64')}`);
+const { fileIntakeError, MAX_UPLOAD_BYTES, inspectSource, inspectExport, inspectBackground, inspectTripleSignature, requiresTripleSignature, EXAM_PRESETS, PHOTO_PRESETS, DOCUMENT_PRESETS } = await import(`data:text/javascript;base64,${Buffer.from(result.outputFiles[0].text).toString('base64')}`);
 const solidPixels = (r, g, b, a = 255) => Uint8ClampedArray.from(Array.from({ length: 16 * 16 }, () => [r, g, b, a]).flat());
 const customRule = { widthPx: 280, heightPx: 120, minKb: 20, maxKb: 40, format: 'JPEG' };
 const customOutput = { width: 280, height: 120, sizeBytes: 30 * 1024, format: 'JPG' };
@@ -15,6 +15,29 @@ assert.equal(inspectBackground(solidPixels(220, 220, 220), 16, 16, 'light gray b
 assert.equal(inspectBackground(solidPixels(220, 220, 220), 16, 16, 'white background').length, 1);
 assert.equal(inspectBackground(solidPixels(255, 255, 255, 0), 16, 16, 'white paper').length, 1);
 assert.equal(inspectBackground(solidPixels(0, 0, 0), 16, 16, 'Upload a clear certificate').length, 0, 'Do not invent background rules');
+const drawSignatureBands = (bandsY) => {
+  const w = 120, h = 120;
+  const px = new Uint8ClampedArray(w * h * 4).fill(255);
+  for (const cy of bandsY) {
+    for (let x = 20; x < 100; x++) {
+      const y = Math.round(cy + Math.sin(x * 0.45) * 6);
+      for (let dy = -1; dy <= 1; dy++) {
+        const py = Math.max(0, Math.min(h - 1, y + dy));
+        const i = (py * w + x) * 4;
+        px[i] = 20; px[i + 1] = 20; px[i + 2] = 40; px[i + 3] = 255;
+      }
+    }
+  }
+  return px;
+};
+for (const tripleId of ['upsc-civil-services', 'nda-signature', 'cds-signature', 'upsc-direct-recruitment-signature']) {
+  const preset = EXAM_PRESETS.find(p => p.id === tripleId);
+  assert.ok(preset && requiresTripleSignature(preset.notes), `${tripleId} must require triple signature`);
+  assert.equal(inspectTripleSignature(drawSignatureBands([60]), 120, 120, preset.notes)[0]?.code, 'triple_signature', `${tripleId} must reject single signature`);
+  assert.equal(inspectTripleSignature(drawSignatureBands([38, 84]), 120, 120, preset.notes)[0]?.code, 'triple_signature', `${tripleId} must reject 2 stacked signatures`);
+  assert.equal(inspectTripleSignature(drawSignatureBands([24, 60, 96]), 120, 120, preset.notes).length, 0, `${tripleId} must accept 3 stacked signatures`);
+}
+assert.equal(inspectTripleSignature(drawSignatureBands([60]), 120, 120, EXAM_PRESETS.find(p => p.id === 'ssc-general').notes).length, 0, 'SSC single signature preset must not enforce 3 stacked signatures');
 for (const preset of [...EXAM_PRESETS, ...PHOTO_PRESETS, ...DOCUMENT_PRESETS]) {
   assert.equal(inspectExport({ width: preset.widthPx, height: preset.heightPx, sizeBytes: preset.minKb * 1024, format: preset.format }, preset).length, 0, preset.id);
 }

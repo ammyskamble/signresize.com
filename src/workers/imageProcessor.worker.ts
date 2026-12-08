@@ -1,4 +1,4 @@
-import { inspectBackground, inspectRuledPaper, type UploadIssue } from '../utils/uploadValidation';
+import { inspectBackground, inspectRuledPaper, inspectTripleSignature, type UploadIssue } from '../utils/uploadValidation';
 import type { CropArea, FilterOptions, OutputFormat, ProcessedImageResult, ToolTargetMode } from '../types';
 import { setJpegDpi } from '../utils/imageProcessor';
 
@@ -164,7 +164,10 @@ self.onmessage = async (event: MessageEvent<ProcessRequest>) => {
     if (request.targetType === 'document' && request.documentHighContrast) applyDocumentContrast(ctx, request.targetWidth, request.targetHeight);
     const pixels = ctx.getImageData(0, 0, request.targetWidth, request.targetHeight).data;
     const issues: UploadIssue[] = request.presetNotes ? inspectBackground(pixels, request.targetWidth, request.targetHeight, request.presetNotes) : [];
-    if (request.targetType === 'signature') issues.push(...inspectRuledPaper(pixels, request.targetWidth, request.targetHeight));
+    if (request.targetType === 'signature') {
+      issues.push(...inspectRuledPaper(pixels, request.targetWidth, request.targetHeight));
+      if (request.presetNotes) issues.push(...inspectTripleSignature(pixels, request.targetWidth, request.targetHeight, request.presetNotes));
+    }
     let blob = await compress(canvas, request.format, request.minKb, request.maxKb, request.targetKb);
     if (request.format === 'image/jpeg' && request.dpi && request.dpi > 0) blob = await setJpegDpi(blob, request.dpi);
     const result: ProcessedImageResult = {

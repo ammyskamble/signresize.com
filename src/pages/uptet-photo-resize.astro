@@ -10,9 +10,9 @@ import { SignatureTool } from '../components/SignatureTool';
 import FaqSection from '../components/FaqSection.astro';
 
 const pageTitle = "UPTET Photo Resize 20 to 50 KB (3.5×4.5 cm / 413×531 px JPG) | SignResize";
-const metaDescription = "Free in-browser UPTET 2026 photo resizer. Crop and compress your UPTET photograph to 3.5×4.5 cm (413×531 px) and strictly 20–50 KB JPG/JPEG. Application window 24 Nov – 23 Dec 2026.";
+const metaDescription = "Free in-browser UPTET 2026 (UPESSC Advt. 10/2026) photo resizer. Crop and compress to 3.5×4.5 cm (413×531 px) and strictly 20–50 KB JPG/JPEG. Apply by 23 Dec 2026; Exam 26–27 Feb 2027.";
 const canonicalUrl = "https://signresize.in/uptet-photo-resize/";
-const ogImageUrl = "https://signresize.in/og-image.png";
+const ogImageUrl = "https://signresize.in/uptet-resizer-preview.jpg";
 
 const faqs = [
   {
@@ -68,10 +68,13 @@ const faqSchema = {
       <section class="space-y-4">
         <div class="flex flex-wrap items-center gap-2 text-xs">
           <span class="px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20 font-semibold">
-            Live Window · 24 Nov – 23 Dec 2026
+            UPESSC Advt. 10/2026 · Apply Till 23 Dec 2026
+          </span>
+          <span class="px-2.5 py-1 rounded-full bg-amber-500/10 text-amber-800 dark:text-amber-300 border border-amber-500/20 font-semibold">
+            Exam 26–27 Feb 2027
           </span>
           <span class="px-2.5 py-1 rounded-full bg-primary/10 text-primary border border-primary/20 font-semibold">
-            Checked 2026-11-28
+            Checked 2026-12-08
           </span>
         </div>
 
@@ -88,6 +91,11 @@ const faqSchema = {
 
       <section id="tool-workspace" class="scroll-mt-20">
         <SignatureTool client:idle initialPresetId="uptet-photo" initialTargetType="photo" />
+      </section>
+
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-4" aria-label="UPTET Photo Visual Guides">
+        <img src="/images/uptet-photo-spec.svg" alt="UPTET Photo Specification 3.5x4.5 cm 20-50 KB" class="w-full rounded-xl border border-border bg-card shadow-xs" loading="lazy" />
+        <img src="/images/uptet-otr-paper-1-2-checklist.svg" alt="UPTET 2026 OTR & Timeline Checklist" class="w-full rounded-xl border border-border bg-card shadow-xs" loading="lazy" />
       </section>
 
       <section class="space-y-6">

@@ -96,6 +96,105 @@ export function inspectRuledPaper(pixels: ArrayLike<number>, width: number, heig
 
   return [];
 }
+
+/** Returns true when a preset's notes require 3 vertically stacked signatures (UPSC CAF, NDA, CDS). */
+export function requiresTripleSignature(notes: string): boolean {
+  return /sign three times|3 vertical stacked signatures|triple[- ]sign(?:ature)?/i.test(notes);
+}
+
+/**
+ * Counts vertically separated handwritten signature bands using a two-sided
+ * horizontal stroke-ridge detector. Smooth phone shadows (dark on one side) and
+ * continuous horizontal notebook ruled lines produce ~0 ridge contrast, while
+ * real ink strokes surrounded by paper on both left and right form crisp bands.
+ */
+export function inspectTripleSignature(pixels: ArrayLike<number>, width: number, height: number, notes: string): UploadIssue[] {
+  if (!requiresTripleSignature(notes) || width < 30 || height < 30) return [];
+
+  const lum = new Float32Array(width * height);
+  for (let i = 0, p = 0; i < width * height; i++, p += 4) {
+    lum[i] = pixels[p + 3] < 200 ? 255 : (0.299 * pixels[p] + 0.587 * pixels[p + 1] + 0.114 * pixels[p + 2]);
+  }
+
+  const k1 = Math.max(2, Math.round(width * 0.015));
+  const k2 = Math.max(4, Math.round(width * 0.04));
+  const rowInk = new Int32Array(height);
+  const rowMinX = new Int32Array(height).fill(width);
+  const rowMaxX = new Int32Array(height).fill(-1);
+
+  for (let y = 0; y < height; y++) {
+    const rowOff = y * width;
+    let count = 0;
+    for (let x = k2; x < width - k2; x++) {
+      const l = lum[rowOff + x];
+      const ridge1 = Math.min(lum[rowOff + x - k1] - l, lum[rowOff + x + k1] - l);
+      const ridge2 = Math.min(lum[rowOff + x - k2] - l, lum[rowOff + x + k2] - l);
+      if (Math.max(ridge1, ridge2) >= 20) {
+        count++;
+        if (x < rowMinX[y]) rowMinX[y] = x;
+        if (x > rowMaxX[y]) rowMaxX[y] = x;
+      }
+    }
+    rowInk[y] = count;
+  }
+
+  const minRowInk = Math.max(2, Math.round(width * 0.005));
+  const mergeGap = Math.max(2, Math.round(height * 0.025));
+  const rawBands: Array<{ y0: number; y1: number; mass: number; minX: number; maxX: number }> = [];
+  let active: { y0: number; y1: number; mass: number; minX: number; maxX: number } | null = null;
+  let gap = 0;
+
+  for (let y = 0; y < height; y++) {
+    if (rowInk[y] >= minRowInk) {
+      if (!active) {
+        active = { y0: y, y1: y, mass: rowInk[y], minX: rowMinX[y], maxX: rowMaxX[y] };
+      } else {
+        active.y1 = y;
+        active.mass += rowInk[y];
+        if (rowMinX[y] < active.minX) active.minX = rowMinX[y];
+        if (rowMaxX[y] > active.maxX) active.maxX = rowMaxX[y];
+      }
+      gap = 0;
+    } else if (active) {
+      gap++;
+      if (gap > mergeGap) {
+        rawBands.push(active);
+        active = null;
+        gap = 0;
+      }
+    }
+  }
+  if (active) rawBands.push(active);
+
+  const minHeight = Math.max(3, Math.round(height * 0.025));
+  const minSpan = Math.max(8, Math.round(width * 0.06));
+  const edgeMargin = Math.max(2, Math.round(height * 0.04));
+  const minAbsoluteMass = Math.max(4, Math.round(width * height * 0.00015));
+  const maxMass = rawBands.reduce((max, b) => Math.max(max, b.mass), 0);
+
+  const validBands = rawBands.filter((b) => {
+    const bandHeight = b.y1 - b.y0 + 1;
+    const span = b.maxX - b.minX + 1;
+    if (bandHeight < minHeight || span < minSpan) return false;
+    const touchesBorder = b.y0 <= edgeMargin || b.y1 >= height - 1 - edgeMargin;
+    const minRatio = touchesBorder ? 0.25 : 0.18;
+    return b.mass >= maxMass * minRatio && b.mass >= minAbsoluteMass;
+  });
+
+  if (validBands.length >= 3) return [];
+
+  const detectedLabel = validBands.length === 1
+    ? 'Only 1 signature detected instead of 3 vertically stacked signatures.'
+    : validBands.length === 2
+      ? 'Only 2 stacked signatures detected instead of 3.'
+      : '3 vertically stacked signatures not detected in this image.';
+
+  return [{
+    code: 'triple_signature',
+    message: `${detectedLabel} UPSC CAF (IAS/NDA/CDS) strictly requires signing three times vertically, one below the other, in black ink on plain white unruled paper.`,
+    fix: 'Sign 3 times vertically (with small gaps between each) using black ink on plain white unruled paper, and upload all 3 signatures together in one photo.',
+  }];
+}
 export const MAX_UPLOAD_BYTES = 15 * 1024 * 1024;
 export function fileIntakeError(file: Pick<FileFacts, 'size' | 'type' | 'name'>): string | null {
   if (file.size === 0) return 'This file is empty. Choose a saved JPG, PNG, or WebP image.';

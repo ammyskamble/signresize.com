@@ -109,6 +109,18 @@
     "verification": "UPPSC Candidate Notifications Portal (Advt. A-4/E-1/2026; modification till 3 Dec 2026)"
   },
   {
+    "id": "uppsc-pcs-j-2026",
+    "title": "UPPSC PCS-J (Civil Judge) · Advt. A-6/E-1/2026 (365 posts)",
+    "label": "UPPSC PCS-J 2026",
+    "opensOn": "2026-11-20",
+    "closesOn": "2026-12-21",
+    "closingTime": null,
+    "toolUrl": "/uppsc-pcs-j-photo-signature-resize/",
+    "sourceUrl": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
+    "verifiedOn": "2026-12-08",
+    "verification": "UPPSC Advt. A-6/E-1/2026 (365 Civil Judge Jr. Div. posts; corrections till 28 Dec 2026; OTR mandatory)"
+  },
+  {
     "id": "icg-cgept-2026",
     "title": "Coast Guard CGEPT · Navik & Yantrik",
     "label": "Coast Guard Navik",
@@ -242,27 +254,39 @@
   },
   {
     "id": "upsc-nda-1-2027",
-    "title": "UPSC NDA & NA (I) 2027",
+    "title": "UPSC NDA & NA (I) 2027 · Notice 3/2027-NDA-I (394 posts)",
     "label": "UPSC NDA I 2027",
     "opensOn": "2026-12-02",
     "closesOn": "2026-12-22",
-    "closingTime": null,
+    "closingTime": "18:00",
     "toolUrl": "/nda-photo-resize/",
     "sourceUrl": "https://upsconline.nic.in/",
-    "verifiedOn": "2026-11-25",
-    "verification": "UPSC Programme of Examinations 2027 (exam 11 Apr 2027)"
+    "verifiedOn": "2026-12-08",
+    "verification": "UPSC Notice No. 3/2027-NDA-I (394 posts: Army 208, Navy 42, AF 120, INA 24; closes 22 Dec 2026 6:00 PM; exam 11 Apr 2027)"
   },
   {
     "id": "upsc-cds-1-2027",
-    "title": "UPSC CDS (I) 2027",
+    "title": "UPSC CDS (I) 2027 · Notice 4/2027-CDS-I (451 posts)",
     "label": "UPSC CDS I 2027",
     "opensOn": "2026-12-02",
     "closesOn": "2026-12-22",
-    "closingTime": null,
+    "closingTime": "18:00",
     "toolUrl": "/cds-photo-resize/",
     "sourceUrl": "https://upsconline.nic.in/",
-    "verifiedOn": "2026-11-25",
-    "verification": "UPSC Programme of Examinations 2027 (exam 11 Apr 2027)"
+    "verifiedOn": "2026-12-08",
+    "verification": "UPSC Notice No. 4/2027-CDS-I (451 posts: 100 IMA, 26 INA, 32 AFA, 275 OTA Men, 18 OTA Women; closes 22 Dec 2026 6:00 PM; exam 11 Apr 2027)"
+  },
+  {
+    "id": "uptet-2026",
+    "title": "UPTET 2026 (UPESSC Advt. 10/2026) · Eligibility Test",
+    "label": "UPTET 2026",
+    "opensOn": "2026-11-24",
+    "closesOn": "2026-12-23",
+    "closingTime": "23:59",
+    "toolUrl": "/uptet-photo-signature-resize/",
+    "sourceUrl": "https://upessc.up.gov.in/",
+    "verifiedOn": "2026-12-08",
+    "verification": "UPESSC UPTET Advt. No. 10/2026 (eligibility exam / no fixed posts; historically 15–20 lakh applicants; corrections till 27 Dec 2026; exam 26–27 Feb 2027)"
   },
   {
     "id": "afcat-01-2027",

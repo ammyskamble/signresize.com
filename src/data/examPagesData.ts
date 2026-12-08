@@ -1749,14 +1749,14 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
   {
     slug: 'nda-signature-resize',
     presetId: 'nda-signature',
-    pageTitle: 'NDA Signature Resize 20 to 100 KB (350–500 px) — UPSC NDA I 2027',
-    metaDescription: 'Prepare your UPSC NDA & NA (I) 2027 triple signature in black ink: 20–100 KB JPG, 350–500 px, saved as signature.jpg for upsconline.nic.in. Apply by 22 Dec 2026.',
-    keywords: 'nda signature resize, nda 2027 signature size, upsc nda signature resize 20 to 100 kb, nda triple signature upload, upsc nda 1 2027 signature format, upsconline nda signature size',
+    pageTitle: 'NDA I 2027 Signature Resize 20–100 KB (Triple Sign, 394 Posts) — SignResize',
+    metaDescription: 'UPSC NDA & NA (I) 2027 (Notice 3/2027-NDA-I, 394 posts, closes 22 Dec 2026 6 PM): resize triple black-ink vertical signature to 20–100 KB JPG (350–500 px), saved as signature.jpg for upsconline.nic.in.',
+    keywords: 'nda signature resize, nda 2027 signature size, upsc nda signature resize 20 to 100 kb, nda triple signature upload, upsc nda 1 2027 394 posts, upsconline nda signature.jpg id_card.jpg',
     h1: 'UPSC NDA I 2027 Signature Resizer (20–100 KB)',
-    datesStrip: 'NDA & NA (I) 2027 · Notification 2 Dec 2026 · Apply by 22 Dec 2026 · Exam 11 Apr 2027',
+    datesStrip: 'NDA & NA (I) 2027 (Notice 3/2027-NDA-I · 394 Posts) · Open 2 Dec – 22 Dec 2026, 6:00 PM · Exam 11 Apr 2027',
     subheading: 'UPSC portal spec: 20–100 KB JPG/JPEG, 350–500 px (the tool uses a 400×400 px square canvas inside that range), per the upsconline.nic.in CAF signature instructions (triple black-ink vertical sheet). Save file as signature.jpg (also prepare photo.jpg and id_card.jpg at 20–200 KB).',
-    guidanceLabel: 'UPSC Portal Spec Guide',
-    verifiedOn: '2026-12-02',
+    guidanceLabel: 'Notice 3/2027-NDA-I · 394 Posts',
+    verifiedOn: '2026-12-08',
     hidePhysicalSize: true,
     pixelNote: '400×400 px sits cleanly inside UPSC’s required 350–500 px signature width/height bounds.',
     fileSizeNote: 'Preset bounds 20–100 KB (~45 KB target) match UPSC’s portal rule ("Allowed Signature size: 20 KB to 100 KB"). Name the exported file signature.jpg.',
@@ -1800,6 +1800,14 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
       {
         q: 'Can I use blue ink or capital letters for the NDA signature?',
         a: 'Use a dark black ink pen on unruled white paper in natural running handwriting. Capital/block-letter signatures or faint scans with paper shadows risk scrutiny rejection.'
+      },
+      {
+        q: 'How many posts and applicants are in NDA I 2027?',
+        a: 'Notice No. 3/2027-NDA-I notifies 394 provisional posts (370 Men + 24 Women across Army 208, Navy 42, Air Force 120, Naval Academy 24) for the 159th NDA & 121st INAC courses. Recent NDA cycles receive ~5–6 lakh applications; apply before 22 Dec 2026, 6:00 PM.'
+      },
+      {
+        q: 'यूपीएससी एनडीए I 2027 (NDA 394 पद) के लिए हस्ताक्षर का साइज क्या होना चाहिए?',
+        a: 'upsconline.nic.in पर सफेद बिना लाइन वाले कागज पर काले पेन से ऊपर-नीचे 3 बार हस्ताक्षर करके एक ही फोटो में signature.jpg नाम से सेव करें (350–500 पिक्सल, 20 KB से 100 KB JPG)।'
       }
     ]
   },
@@ -1807,16 +1815,16 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
   {
     slug: 'nda-photo-resize',
     presetId: 'nda-photo',
-    pageTitle: 'NDA Photo Resize 20 to 200 KB, White Background — UPSC NDA I 2027',
-    metaDescription: 'Prepare your UPSC NDA & NA (I) 2027 photo: 20–200 KB JPG, white background, face ≥75% of frame, saved as photo.jpg — plus the live photo capture and id_card.jpg checklist for upsconline.nic.in.',
-    keywords: 'nda photo resize, upsc nda photo size 20 to 200 kb, nda 2027 passport photo dimensions, upsc nda 1 2027 photo upload, nda photo white background, nda photo.jpg id_card.jpg',
+    pageTitle: 'NDA I 2027 Photo Resize 20–200 KB (394 Posts, White BG) — SignResize',
+    metaDescription: 'UPSC NDA & NA (I) 2027 (Notice 3/2027-NDA-I, 394 posts, closes 22 Dec 2026 6 PM): resize passport photo (20–200 KB JPG, ≥75% face, white BG, photo.jpg) + Live Photo Capture & id_card.jpg guide.',
+    keywords: 'nda photo resize, upsc nda photo size 20 to 200 kb, nda 2027 passport photo 350x350 1000x1000, upsc nda 1 2027 394 posts, nda photo white background, nda photo.jpg id_card.jpg',
     h1: 'UPSC NDA I 2027 Photo Resizer (20–200 KB)',
-    datesStrip: 'NDA & NA (I) 2027 · Notification 2 Dec 2026 · Apply by 22 Dec 2026 · Exam 11 Apr 2027',
-    subheading: 'Confirmed portal spec (20–200 KB JPG/JPEG, white background, face ≥75% of frame; 400×400 px tool canvas) for upsconline.nic.in upload alongside mandatory live photo capture. Save file as photo.jpg (also prepare signature.jpg and id_card.jpg).',
-    guidanceLabel: 'UPSC Portal Spec Guide',
-    verifiedOn: '2026-12-02',
+    datesStrip: 'NDA & NA (I) 2027 (Notice 3/2027-NDA-I · 394 Posts) · Open 2 Dec – 22 Dec 2026, 6:00 PM · Exam 11 Apr 2027',
+    subheading: 'Confirmed portal spec (20–200 KB JPG/JPEG, white background, face ≥75% of frame; 400×400 px canvas inside 350×350–1000×1000 px framing guides) for upsconline.nic.in upload alongside mandatory live photo capture. Save file as photo.jpg.',
+    guidanceLabel: 'Notice 3/2027-NDA-I · 394 Posts',
+    verifiedOn: '2026-12-08',
     hidePhysicalSize: true,
-    pixelNote: 'UPSC sets no pixel dimensions for the NDA photograph — 400×400 px is a clean square tool canvas for framing ≥75% face coverage.',
+    pixelNote: 'UPSC publishes no strict fixed pixel requirement for photo.jpg (popular framing guides recommend 350×350 to 1000×1000 px; 400×400 px frames ≥75% face coverage cleanly).',
     fileSizeNote: 'Preset bounds 20–200 KB (~60 KB target) match UPSC’s portal rule. Name the exported photo file photo.jpg (and your Photo ID scan id_card.jpg, also 20–200 KB).',
     sources: [
       { label: 'UPSC Online Application Portal Instructions (upsconline.nic.in) · Checked 2 Dec 2026', url: 'https://upsconline.nic.in/' },
@@ -1853,7 +1861,15 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
       },
       {
         q: 'Does NDA 2027 require Live Photo Capture on the portal?',
-        a: 'Yes. UPSC photographs the candidate live in the form and matches it against photo.jpg. Keep the same clean appearance and lighting for both.'
+        a: 'Yes. UPSC photographs the candidate live via webcam or QR code in the form and matches it against photo.jpg. Keep the same clean appearance and lighting for both.'
+      },
+      {
+        q: 'What is the last date and total vacancies for NDA I 2027?',
+        a: 'Applications under Notice No. 3/2027-NDA-I (394 provisional posts: Army 208, Navy 42, Air Force 120, INA 24; 370 Men + 24 Women) close on 22 December 2026 at 6:00 PM on upsconline.nic.in, ahead of the 11 April 2027 exam (~5–6 lakh applicants last cycles).'
+      },
+      {
+        q: 'यूपीएससी एनडीए I 2027 (NDA 394 पद) के लिए फोटो, लाइव फोटो और ID कार्ड का साइज क्या है?',
+        a: 'आवेदन में photo.jpg (20–200 KB JPG, सफेद बैकग्राउंड, चेहरा कम से कम 75%), signature.jpg (20–100 KB, काले पेन से ऊपर-नीचे 3 हस्ताक्षर) और id_card.jpg (20–200 KB JPG) अपलोड करने होंगे, साथ ही फॉर्म में लाइव वेबकैम/QR फोटो भी अनिवार्य है।'
       }
     ]
   },
@@ -1861,14 +1877,14 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
   {
     slug: 'cds-signature-resize',
     presetId: 'cds-signature',
-    pageTitle: 'CDS Signature Resize 20 to 100 KB (400×400 px) — UPSC CDS I 2027',
-    metaDescription: 'Prepare your UPSC CDS (I) 2027 signature JPG (20–100 KB, 400×400 px square prep preset) for IMA, INA, AFA & OTA on upsconline.nic.in. Notification opens 2 Dec 2026.',
-    keywords: 'cds signature resize, cds 2027 signature size, upsc cds signature resize 20 to 100 kb, cds triple signature upload, upsc cds 1 2027 signature format, ima ina afa ota signature size',
+    pageTitle: 'CDS I 2027 Signature Resize 20–100 KB (Triple Sign, 451 Posts) — SignResize',
+    metaDescription: 'UPSC CDS (I) 2027 (Notice 4/2027-CDS-I, 451 posts across IMA, INA, AFA & OTA, closes 22 Dec 2026 6 PM): resize triple black-ink vertical signature to 20–100 KB JPG (350–500 px), saved as signature.jpg.',
+    keywords: 'cds signature resize, cds 2027 signature size, upsc cds signature resize 20 to 100 kb, cds triple signature upload, upsc cds 1 2027 451 posts, ima ina afa ota signature.jpg id_card.jpg',
     h1: 'UPSC CDS I 2027 Signature Resizer (20–100 KB)',
-    datesStrip: 'CDS (I) 2027 · Notification 2 Dec 2026 (Notif-CDSE-I-27-Engl) · Apply by 22 Dec 2026, 6:00 PM · Exam 11 Apr 2027',
+    datesStrip: 'CDS (I) 2027 (Notice 4/2027-CDS-I · 451 Posts) · Open 2 Dec – 22 Dec 2026, 6:00 PM · Exam 11 Apr 2027',
     subheading: 'Verified against CDS (I) 2027 Notification (Notif-CDSE-I-27-Engl, NOTE 3 & NOTE 4) and upsconline.nic.in "Photos and Signature" rules: 3 stacked black-ink signatures, 350–500 px (400×400 px canvas), 20–100 KB JPG named signature.jpg.',
-    guidanceLabel: 'Notif-CDSE-I-27-Engl + Portal Spec',
-    verifiedOn: '2026-12-02',
+    guidanceLabel: 'Notice 4/2027-CDS-I · 451 Posts',
+    verifiedOn: '2026-12-08',
     hidePhysicalSize: true,
     pixelNote: 'Notif-CDSE-I-27-Engl NOTE 4 defers pixel & KB bounds to upsconline.nic.in "Photos and Signature" rules (350–500 px square for signature; 400×400 px sits inside this band).',
     fileSizeNote: 'Notif-CDSE-I-27-Engl states no KB cap directly (NOTE 4 points to upsconline portal instructions: 20–100 KB JPG, ~45 KB target). Name the file signature.jpg.',
@@ -1908,6 +1924,14 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
       {
         q: 'Does UPSC CDS also require a Photo ID upload (id_card.jpg)?',
         a: 'Yes. Along with photo.jpg and signature.jpg, the form requires a JPG scan of your valid Photo ID between 20 KB and 200 KB named id_card.jpg.'
+      },
+      {
+        q: 'How many vacancies and applicants are in UPSC CDS I 2027?',
+        a: 'Notice No. 4/2027-CDS-I notifies 451 tentative posts across IMA (100), INA (26), AFA (32), OTA Men (275), and OTA Women (18). Recent CDS cycles receive ~3–4 lakh applications; online submission closes 22 December 2026 at 6:00 PM.'
+      },
+      {
+        q: 'यूपीएससी सीडीएस I 2027 (CDS 451 पद) के लिए हस्ताक्षर का साइज क्या होना चाहिए?',
+        a: 'upsconline.nic.in पर सफेद बिना लाइन वाले कागज पर काले पेन से ऊपर-नीचे 3 बार हस्ताक्षर करके एक ही फोटो में signature.jpg नाम से सेव करें (350–500 पिक्सल, 20 KB से 100 KB JPG)।'
       }
     ]
   },
@@ -1915,16 +1939,16 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
   {
     slug: 'cds-photo-resize',
     presetId: 'cds-photo',
-    pageTitle: 'CDS Photo Resize 20 to 200 KB (400×400 px) — UPSC CDS I 2027',
-    metaDescription: 'Prepare your UPSC CDS (I) 2027 passport photo (20–200 KB, 400×400 px JPG) for IMA, INA, AFA & OTA on upsconline.nic.in with live webcam capture notes.',
-    keywords: 'cds photo resize, upsc cds photo size 20 to 200 kb, cds 2027 passport photo dimensions, upsc cds 1 2027 photo upload, ima ina afa ota photo resize',
+    pageTitle: 'CDS I 2027 Photo Resize 20–200 KB (451 Posts, White BG) — SignResize',
+    metaDescription: 'UPSC CDS (I) 2027 (Notice 4/2027-CDS-I, 451 posts for IMA, INA, AFA & OTA, closes 22 Dec 2026 6 PM): resize passport photo (20–200 KB JPG, ≥75% face, photo.jpg) + Live Photo & id_card.jpg guide.',
+    keywords: 'cds photo resize, upsc cds photo size 20 to 200 kb, cds 2027 passport photo 350x350 1000x1000, upsc cds 1 2027 451 posts, ima ina afa ota photo resize, cds photo.jpg id_card.jpg',
     h1: 'UPSC CDS I 2027 Photo Resizer (20–200 KB)',
-    datesStrip: 'CDS (I) 2027 · Notification 2 Dec 2026 (Notif-CDSE-I-27-Engl) · Apply by 22 Dec 2026, 6:00 PM · Exam 11 Apr 2027',
-    subheading: 'Verified against CDS (I) 2027 Notification (Notif-CDSE-I-27-Engl, NOTE 2 & NOTE 4) and upsconline.nic.in "Photos and Signature" rules: 20–200 KB JPG, white background, ≥75% face, plus mandatory live photo capture on CAF. Save as photo.jpg.',
-    guidanceLabel: 'Notif-CDSE-I-27-Engl + Portal Spec',
-    verifiedOn: '2026-12-02',
+    datesStrip: 'CDS (I) 2027 (Notice 4/2027-CDS-I · 451 Posts) · Open 2 Dec – 22 Dec 2026, 6:00 PM · Exam 11 Apr 2027',
+    subheading: 'Verified against CDS (I) 2027 Notification (Notif-CDSE-I-27-Engl, NOTE 2 & NOTE 4) and upsconline.nic.in "Photos and Signature" rules: 20–200 KB JPG, white background, ≥75% face (400×400 px canvas inside 350×350–1000×1000 px guides), plus live webcam/QR capture. Save as photo.jpg.',
+    guidanceLabel: 'Notice 4/2027-CDS-I · 451 Posts',
+    verifiedOn: '2026-12-08',
     hidePhysicalSize: true,
-    pixelNote: 'Notif-CDSE-I-27-Engl NOTE 4 points to upsconline.nic.in "Photos and Signature" instructions (no pixel size mandated for photo; 400×400 px is a clean tool canvas).',
+    pixelNote: 'Notif-CDSE-I-27-Engl NOTE 4 points to upsconline.nic.in instructions (no fixed photo pixels in PDF; framing guides cite 350×350 to 1000×1000 px, and 400×400 px frames ≥75% face cleanly).',
     fileSizeNote: 'Notif-CDSE-I-27-Engl states no KB cap directly (NOTE 4 points to upsconline portal instructions: 20–200 KB JPG, ~60 KB target). Name photo.jpg (and Photo ID id_card.jpg, 20–200 KB).',
     sources: [
       { label: 'UPSC CDS (I) 2027 Notification (Notif-CDSE-I-27-Engl · NOTE 2, 3, 4)', url: 'https://upsc.gov.in/' },
@@ -1962,6 +1986,14 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
       {
         q: 'Can I reuse the same resized photo for CDS IMA, INA, AFA, and OTA?',
         a: 'Yes — all four CDS academies share one common UPSC CDS application and identical upload rules on upsconline.nic.in.'
+      },
+      {
+        q: 'What is the last date and total seats for CDS I 2027?',
+        a: 'Applications under Notice No. 4/2027-CDS-I (451 provisional vacancies: IMA 100, INA 26, AFA 32, OTA Men 275, OTA Women 18) close on 22 December 2026 at 6:00 PM on upsconline.nic.in ahead of the 11 April 2027 exam (~3–4 lakh applicants last cycles).'
+      },
+      {
+        q: 'यूपीएससी सीडीएस I 2027 (CDS 451 पद) के लिए फोटो, लाइव फोटो और ID कार्ड का साइज क्या है?',
+        a: 'आवेदन में photo.jpg (20–200 KB JPG, सफेद बैकग्राउंड, चेहरा ≥75%), signature.jpg (20–100 KB, काले पेन से ऊपर-नीचे 3 हस्ताक्षर) और id_card.jpg (20–200 KB JPG) अपलोड करने होंगे, साथ ही फॉर्म में लाइव वेबकैम/QR फोटो भी अनिवार्य है।'
       }
     ]
   },

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" role="img" aria-label="UPTET 2026 Application Timeline and OTR Upload Checklist">
+  <rect width="640" height="300" rx="18" fill="#0f172a"/>
+  <rect x="20" y="20" width="600" height="260" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+  <text x="44" y="54" font-family="system-ui, sans-serif" font-size="18.5" font-weight="800" fill="#f8fafc">UPESSC UPTET 2026 Schedule &amp; OTR Checklist (Advt. 10/2026)</text>
+  <text x="44" y="76" font-family="system-ui, sans-serif" font-size="12" fill="#94a3b8">Historically 15–20 lakh applicants across Paper I (Classes 1–5) &amp; Paper II (Classes 6–8)</text>
+
+  <rect x="44" y="98" width="176" height="96" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="58" y="122" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#38bdf8">1. APPLY &amp; OTR</text>
+  <text x="58" y="146" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#f8fafc">24 Nov – 23 Dec</text>
+  <text x="58" y="168" font-family="system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">upessc.up.gov.in</text>
+  <text x="58" y="184" font-family="system-ui, sans-serif" font-size="11" fill="#94a3b8">Complete OTR first</text>
+
+  <rect x="232" y="98" width="176" height="96" rx="12" fill="#0f172a" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="246" y="122" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#fbbf24">2. CORRECTION</text>
+  <text x="246" y="146" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#f8fafc">Up to 27 Dec 2026</text>
+  <text x="246" y="168" font-family="system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">Fix upload/form</text>
+  <text x="246" y="184" font-family="system-ui, sans-serif" font-size="11" fill="#94a3b8">Before window closes</text>
+
+  <rect x="420" y="98" width="176" height="96" rx="12" fill="#0f172a" stroke="#34d399" stroke-width="1.5"/>
+  <text x="434" y="122" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#34d399">3. UPTET EXAM</text>
+  <text x="434" y="146" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#f8fafc">26–27 Feb 2027</text>
+  <text x="434" y="168" font-family="system-ui, sans-serif" font-size="11.5" fill="#cbd5e1">Paper I &amp; Paper II</text>
+  <text x="434" y="184" font-family="system-ui, sans-serif" font-size="11" fill="#94a3b8">OMR Eligibility Test</text>
+
+  <rect x="44" y="212" width="552" height="44" rx="10" fill="#0f172a" stroke="#334155"/>
+  <text x="320" y="239" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#e2e8f0">Prepare photo.jpg (20–50 KB) &amp; sign.jpg (10–20 KB) before peak 20–23 Dec portal rush</text>
+</svg>

@@ -11,6 +11,11 @@ const headers = fs.readFileSync('public/_headers', 'utf8');
 const searchIndexHeaders = headers.match(/\/search-index\.json\s*\r?\n((?:[ \t]+.*\r?\n?)*)/)?.[1] || '';
 assert.match(searchIndexHeaders, /X-Robots-Tag:\s*noindex/i, 'Search index must not be indexed');
 const htmlPath = pathname => path.join('dist', pathname, 'index.html');
+const fileExists = pathname => {
+  const candidate = path.join('dist', pathname);
+  return fs.existsSync(candidate) && fs.statSync(candidate).isFile();
+};
+const destinationExists = pathname => fs.existsSync(htmlPath(pathname)) || (!pathname.endsWith('/') && fileExists(pathname));
 const readPage = pathname => fs.readFileSync(htmlPath(pathname), 'utf8');
 const canonical = html => html.match(/<link\b[^>]*rel="canonical"[^>]*href="([^"]+)"/i)?.[1];
 const noindex = html => /<meta\b[^>]*name="robots"[^>]*content="[^"]*noindex/i.test(html);
@@ -18,10 +23,10 @@ const noindex = html => /<meta\b[^>]*name="robots"[^>]*content="[^"]*noindex/i.t
 for (const [source, target] of rules) {
   assert.notEqual(source, target, `Self redirect: ${source}`);
   assert.ok(!exactRules.has(target), `Redirect chain: ${source} -> ${target}`);
-  assert.ok(fs.existsSync(htmlPath(target)), `Missing redirect destination: ${source} -> ${target}`);
+  assert.ok(destinationExists(target), `Missing redirect destination: ${source} -> ${target}`);
 }
 
-const xml = fs.readFileSync('dist/sitemap-0.xml', 'utf8');
+const xml = fs.readFileSync('dist/sitemap.xml', 'utf8');
 const urls = [...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(match => match[1]);
 assert.ok(urls.length > 0, 'Sitemap must not be empty');
 assert.equal(new Set(urls).size, urls.length, 'Duplicate sitemap URLs');
@@ -56,5 +61,6 @@ for (const url of urls) {
 }
 assert.equal(redirectingLinks.size, 0, `Internal links to redirects: ${JSON.stringify([...redirectingLinks])}`);
 assert.equal(brokenLinks.size, 0, `Broken internal page links: ${JSON.stringify([...brokenLinks])}`);
-assert.equal(fs.readFileSync('dist/sitemap.xml', 'utf8'), xml, 'Legacy sitemap must match');
+assert.ok(!fs.existsSync('dist/sitemap-0.xml'), 'Duplicate sitemap-0.xml must not exist in dist');
+assert.match(fs.readFileSync('dist/sitemap-index.xml', 'utf8'), /sitemap\.xml/, 'sitemap-index.xml must reference sitemap.xml');
 console.log(`Indexing checks passed: ${urls.length} sitemap URLs, ${rules.length} redirect rules, internal page links.`);

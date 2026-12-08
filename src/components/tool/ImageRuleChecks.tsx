@@ -1,7 +1,7 @@
 import { useMemo, useRef, useEffect, useState } from 'react';
 import { Download } from 'lucide-react';
 import type { ExamPreset, ProcessedImageResult, ToolTargetMode } from '../../types';
-import { inspectBackground, inspectRuledPaper, inspectSource, inspectExport, type FileFacts, type ExportRule } from '../../utils/uploadValidation';
+import { inspectBackground, inspectRuledPaper, inspectTripleSignature, inspectSource, inspectExport, type FileFacts, type ExportRule, type UploadIssue } from '../../utils/uploadValidation';
 import { ComplianceRejectionAudit } from './ComplianceRejectionAudit';
 
 export function ImageRuleChecks({
@@ -35,6 +35,7 @@ export function ExportChecksDialog({
   result,
   preset,
   rule,
+  backgroundIssues,
   busy,
   mode = 'signature',
   lang = 'en',
@@ -56,6 +57,7 @@ export function ExportChecksDialog({
   result: ProcessedImageResult | null;
   preset: ExamPreset | null;
   rule: ExportRule;
+  backgroundIssues?: UploadIssue[] | null;
   busy: boolean;
   mode?: ToolTargetMode;
   lang?: 'en' | 'hi' | 'mr';
@@ -74,45 +76,50 @@ export function ExportChecksDialog({
   onConfirmTnpscSign?: (confirmed: boolean) => void;
 }) {
   const ref = useRef<HTMLDialogElement>(null);
-  const [backgroundMessage, setBackgroundMessage] = useState('');
+  const [localBackgroundIssues, setLocalBackgroundIssues] = useState<UploadIssue[]>([]);
+  const [analysisError, setAnalysisError] = useState('');
 
   useEffect(() => {
-    setBackgroundMessage('');
-    if (!open || !result || !preset) return;
+    setLocalBackgroundIssues([]);
+    setAnalysisError('');
+    if (!open || !result || !preset || backgroundIssues !== undefined) return;
     let cancelled = false;
     const image = new Image();
     image.onload = () => {
       if (cancelled) return;
       try {
+        const size = 240;
         const canvas = document.createElement('canvas');
-        canvas.width = canvas.height = 96;
+        canvas.width = canvas.height = size;
         const ctx = canvas.getContext('2d', { willReadFrequently: true });
         if (!ctx) return;
         ctx.fillStyle = '#FFFFFF';
-        ctx.fillRect(0, 0, 96, 96);
-        const scale = Math.min(96 / (image.naturalWidth || 96), 96 / (image.naturalHeight || 96));
-        const dw = Math.round((image.naturalWidth || 96) * scale);
-        const dh = Math.round((image.naturalHeight || 96) * scale);
-        const dx = Math.round((96 - dw) / 2);
-        const dy = Math.round((96 - dh) / 2);
+        ctx.fillRect(0, 0, size, size);
+        const scale = Math.min(size / (image.naturalWidth || size), size / (image.naturalHeight || size));
+        const dw = Math.round((image.naturalWidth || size) * scale);
+        const dh = Math.round((image.naturalHeight || size) * scale);
+        const dx = Math.round((size - dw) / 2);
+        const dy = Math.round((size - dh) / 2);
         ctx.drawImage(image, dx, dy, dw, dh);
-        const imgData = ctx.getImageData(0, 0, 96, 96).data;
-        const bgIssues = inspectBackground(imgData, 96, 96, preset.notes);
-        const ruledIssues = mode === 'signature' ? inspectRuledPaper(imgData, 96, 96) : [];
-        const allIssues = [...bgIssues, ...ruledIssues];
-        setBackgroundMessage(allIssues[0]?.message || '');
+        const imgData = ctx.getImageData(0, 0, size, size).data;
+        const bgIssues = inspectBackground(imgData, size, size, preset.notes);
+        const ruledIssues = mode === 'signature' ? inspectRuledPaper(imgData, size, size) : [];
+        const tripleIssues = mode === 'signature' ? inspectTripleSignature(imgData, size, size, preset.notes) : [];
+        setLocalBackgroundIssues([...bgIssues, ...ruledIssues, ...tripleIssues]);
       } catch {
-        setBackgroundMessage('Background analysis unavailable. Inspect the processed preview yourself.');
+        setAnalysisError('Background analysis unavailable. Inspect the processed preview yourself.');
       }
     };
     image.onerror = () => {
-      if (!cancelled) setBackgroundMessage('Background analysis unavailable. Inspect the processed preview yourself.');
+      if (!cancelled) setAnalysisError('Background analysis unavailable. Inspect the processed preview yourself.');
     };
     image.src = result.dataUrl;
     return () => {
       cancelled = true;
     };
-  }, [open, result, preset]);
+  }, [open, result, preset, mode, backgroundIssues]);
+
+  const resolvedBackgroundIssues = backgroundIssues ?? localBackgroundIssues;
 
   useEffect(() => {
     const dialog = ref.current;
@@ -281,12 +288,17 @@ export function ExportChecksDialog({
         </div>
       )}
 
-      {/* Background Warning */}
-      {backgroundMessage && (
+      {/* Pixel & Background Warnings */}
+      {analysisError && (
         <p role="alert" className="text-xs rounded-xl border border-amber-500/40 bg-amber-500/10 p-3 text-amber-800 dark:text-amber-200">
-          ⚠️ {backgroundMessage}
+          ⚠️ {analysisError}
         </p>
       )}
+      {resolvedBackgroundIssues.map((issue) => (
+        <p key={issue.code} role="alert" className={`text-xs rounded-xl border p-3 ${issue.code === 'triple_signature' || issue.code === 'ruled_paper' ? 'border-rose-500/40 bg-rose-500/10 text-rose-800 dark:text-rose-200' : 'border-amber-500/40 bg-amber-500/10 text-amber-800 dark:text-amber-200'}`}>
+          ⚠️ {issue.message}
+        </p>
+      ))}
 
       {/* 🚨 Full Compliance Rejection Audit Inside Dialog Modal for ALL presets */}
       <div className="border-t border-border pt-3">
@@ -295,17 +307,7 @@ export function ExportChecksDialog({
           mode={mode}
           rule={rule}
           processedResult={result}
-          backgroundIssues={
-            backgroundMessage
-              ? [
-                  {
-                    code: backgroundMessage.includes('Ruled notebook lines') ? 'ruled_paper' : 'bg',
-                    message: backgroundMessage,
-                    fix: 'Check background or paper'
-                  }
-                ]
-              : null
-          }
+          backgroundIssues={resolvedBackgroundIssues.length > 0 ? resolvedBackgroundIssues : null}
           onRemoveBackground={onRemoveBackground}
           onClean={onClean}
           slateConfirmed={slateConfirmed}

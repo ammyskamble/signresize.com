@@ -209,12 +209,21 @@ export default defineConfig({
         const modified = post && new Date((post.lastUpdated || post.publishDate).replace(/Sept\b/i, 'Sep'));
 
         if ([
+          '/cds-photo-resize/',
+          '/cds-signature-resize/',
+          '/nda-photo-resize/',
+          '/nda-signature-resize/',
+          '/uppsc-pcs-j-photo-signature-resize/',
+          '/government-jobs/',
+          '/'
+        ].includes(pathname)) {
+          item.lastmod = '2026-12-08';
+        } else if ([
           '/document-resizer/',
           '/gujarat-police-photo-signature-resize/',
           '/rssb-je-photo-signature-resize/',
           '/appsc-photo-signature-resize/',
           '/appsc-signature-resize/',
-          '/',
           '/bd/ju-admission-photo-signature-resizer/',
           '/bd/buet-admission-photo-signature-resizer/',
           '/bd/kuet-admission-photo-signature-resizer/',
@@ -224,9 +233,7 @@ export default defineConfig({
         ].includes(pathname)) {
           item.lastmod = '2026-12-07';
         } else if ([
-          '/afcat-photo-signature-resize/',
-          '/nda-signature-resize/',
-          '/nda-photo-resize/'
+          '/afcat-photo-signature-resize/'
         ].includes(pathname)) {
           item.lastmod = '2026-12-06';
         } else if ([
@@ -247,11 +254,9 @@ export default defineConfig({
         } else if ([
           '/uptet-photo-signature-resize/',
           '/uptet-photo-resize/',
-          '/uptet-signature-resize/',
-          '/cds-signature-resize/',
-          '/cds-photo-resize/'
+          '/uptet-signature-resize/'
         ].includes(pathname)) {
-          item.lastmod = '2026-12-02';
+          item.lastmod = '2026-12-08';
         } else if ([
           '/blog/',
           '/privacy/'

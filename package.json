@@ -11,6 +11,7 @@
     "dev": "astro dev",
     "build": "astro build && node scripts/copy-sitemap.mjs",
     "verify:indexing": "node scripts/verify-indexing.mjs",
+    "ping:indexnow": "node scripts/ping-indexnow.mjs",
     "verify:specs": "node scripts/verify-spec-consistency.mjs",
     "verify:mock-tests": "node scripts/verify-mock-tests.mjs",
     "verify:exam-guidance": "node scripts/verify-exam-guidance.mjs",
