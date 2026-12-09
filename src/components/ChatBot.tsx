@@ -163,8 +163,8 @@ export default function ChatBot({ initialOpen = false }: { initialOpen?: boolean
     // State Police
     if (q.includes('police') || q.includes('up police') || q.includes('rajasthan') || q.includes('bihar') || q.includes('mp police')) {
       return {
-        text: '👮 **State Police Recruitment Standards:**\n\n• **UP Police:** Photo 20–50 KB (35×45 mm), Signature 5–20 KB (3.5×1.5 cm, Black ink).\n• **Rajasthan Police (SSO):** Photo 50–100 KB, Signature 20–50 KB.\n• **Bihar Police (CSBC):** Photo 20–50 KB, Hindi & English signatures 10–20 KB each.\n• **MP Police:** Combined Photo & Sign Template under 200 KB.',
-        action: { label: '🚀 Open UP Police Resizer', url: '/up-police-signature-resize/' }
+        text: '👮 **State Police Recruitment Standards:**\n\n• **UP Police SI 2026 (1,668 posts, closes 4 Jan 2027):** Photo is **live capture** in the form (no upload); Signature **140×60 px, 30–50 KB** JPG in black ink (PRPB-B-25/2026).\n• **Rajasthan Police (SSO):** Photo 50–100 KB, Signature 20–50 KB.\n• **Bihar Police (CSBC):** Photo 20–50 KB, Hindi & English signatures 10–20 KB each.\n• **MP Police:** Combined Photo & Sign Template under 200 KB.',
+        action: { label: '🚀 Open UP Police SI 2026 Resizer', url: '/up-police-si-photo-signature-resize/' }
       };
     }
 

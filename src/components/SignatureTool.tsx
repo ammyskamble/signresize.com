@@ -385,6 +385,8 @@ const PRESET_ALIASES: Record<string, string> = {
   'uppsc-pcs-j-photo': 'uppsc-pcs-j-photo',
   'uppsc-pcs-j-signature': 'uppsc-pcs-j-signature',
   bpsc: 'bpsc',
+  'bpsc-aedo': 'bpsc-aedo',
+  aedo: 'bpsc-aedo',
   mpsc: 'mpsc',
   appsc: 'appsc-preset',
   'appsc-signature': 'appsc-preset',
@@ -404,6 +406,13 @@ const PRESET_ALIASES: Record<string, string> = {
   'maharashtra-police': 'maharashtra-police',
   'up-police': 'up-police',
   uppolice: 'up-police',
+  'up-police-si': 'up-police-si',
+  'up-police-si-2026': 'up-police-si',
+  uksssc: 'uksssc',
+  'uksssc-signature': 'uksssc',
+  'uksssc-photo': 'uksssc-photo',
+  'uksssc-si': 'uksssc-si',
+  'uksssc-si-photo': 'uksssc-si-photo',
   // Bangladesh aliases
   teletalk: 'teletalk-bd',
   'teletalk-bd': 'teletalk-bd',
@@ -1314,6 +1323,9 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
         if (newType === 'signature') targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'maharashtra-police');
         else if (newType === 'photo') targetPreset = PHOTO_PRESETS.find(p => p.id === 'maharashtra-police-photo');
         else if (newType === 'document') targetPreset = DOCUMENT_PRESETS.find(p => p.id === 'domicile-certificate');
+      } else if (examAnchor.includes('up-police-si')) {
+        if (newType === 'signature') targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'up-police-si');
+        else if (newType === 'document') targetPreset = DOCUMENT_PRESETS.find(p => p.id === 'marksheet-10th');
       } else if (examAnchor.includes('up-police') || examAnchor.includes('uppolice')) {
         if (newType === 'signature') targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'up-police');
         else if (newType === 'photo') targetPreset = PHOTO_PRESETS.find(p => p.id === 'up-police-photo');
@@ -1340,6 +1352,17 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
     else if (matchesExam('rssb', 'rsmssb') || examAnchor.includes('rssb') || examAnchor.includes('rsmssb')) {
       if (newType === 'signature') targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'rssb-je-signature');
       else if (newType === 'document' || newType === 'thumb') targetPreset = DOCUMENT_PRESETS.find(p => p.id === 'rssb-je-thumb');
+    }
+    // 20.2 UKSSSC Advt 84/2026 & 85/2026 (SI)
+    else if (examAnchor.includes('uksssc-si')) {
+      if (newType === 'signature') targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'uksssc-si');
+      else if (newType === 'photo') targetPreset = PHOTO_PRESETS.find(p => p.id === 'uksssc-si-photo');
+      else if (newType === 'document') targetPreset = DOCUMENT_PRESETS.find(p => p.id === 'marksheet-10th');
+    }
+    else if (examAnchor.includes('uksssc')) {
+      if (newType === 'signature') targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'uksssc');
+      else if (newType === 'photo') targetPreset = PHOTO_PRESETS.find(p => p.id === 'uksssc-photo');
+      else if (newType === 'document') targetPreset = DOCUMENT_PRESETS.find(p => p.id === 'marksheet-10th');
     }
     // 21. NTA (NEET & JEE Main)
     else if (examAnchor.includes('jee-main') || matchesExam('jee main', 'jee (main)')) {
@@ -1525,7 +1548,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
     initialPresetId?.includes('wbcs')
   );
 
-  const isBpscActive = ['bpsc', 'bpsc-tre-hindi-sign', 'bpsc-tre-english-sign'].includes(
+  const isBpscActive = ['bpsc', 'bpsc-aedo', 'bpsc-tre-hindi-sign', 'bpsc-tre-english-sign'].includes(
     selectedPreset?.id ?? resolvedPreset?.id ?? initialPresetId ?? ''
   );
   const requiresNoticeCheck = selectedPreset?.portalExactSpecsVerified === false;
@@ -3436,7 +3459,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
     ? ALL_COMBINED_PRESETS.filter(preset => ['iit-jam', 'iit-jam-photo'].includes(preset.id))
         .map(preset => ({ id: preset.id, short: preset.id === 'iit-jam' ? 'JAM Signature' : 'JAM Photo', label: preset.name, specs: `${preset.widthPx}×${preset.heightPx} • ${preset.minKb}–${preset.maxKb} KB` }))
     : isBpscActive
-    ? SIGNATURE_PRESETS.filter(preset => ['bpsc', 'bpsc-tre-hindi-sign', 'bpsc-tre-english-sign'].includes(preset.id))
+    ? SIGNATURE_PRESETS.filter(preset => ['bpsc', 'bpsc-aedo', 'bpsc-tre-hindi-sign', 'bpsc-tre-english-sign'].includes(preset.id))
         .map(preset => ({ id: preset.id, short: preset.shortCode, label: preset.name, specs: `${preset.widthPx}×${preset.heightPx} • ${preset.minKb}–${preset.maxKb} KB` }))
     : isIbpsActive
     ? [

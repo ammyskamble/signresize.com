@@ -253,6 +253,102 @@
     "verification": "BUET UG Admission Guidelines 2026-27, Sections 5–6 (apply by 7 Jan 2027 3:00 PM; test 1 Feb 2027)"
   },
   {
+    "id": "bd-bwdb-recruitment-2026",
+    "title": "BWDB Recruitment 2026 · 879 Posts (AD, Work Assistant, Accounts Clerk, Office Assistant)",
+    "label": "BWDB (879 Posts)",
+    "opensOn": "2026-12-03",
+    "closesOn": "2027-01-04",
+    "closingTime": "16:00:00",
+    "toolUrl": "/bd/bwdb-photo-signature-resizer/",
+    "sourceUrl": "https://jobs.bwdb.gov.bd/",
+    "verifiedOn": "2026-12-09",
+    "verification": "BWDB 879 posts (AD 30, Work Assistant 468, Accounts Clerk 97, Office Assistant 284); closes 4 Jan 2027, 4:00 PM on jobs.bwdb.gov.bd. Photo/sign sizes unverified in circular (editable 300×300 / 300×80 prep defaults)."
+  },
+  {
+    "id": "bd-bmu-admission-2026",
+    "title": "BMU (Bangladesh Maritime University) UG Admission 2026–27",
+    "label": "BMU Admission (BD)",
+    "opensOn": "2026-12-05",
+    "closesOn": "2026-12-31",
+    "closingTime": "23:59:00",
+    "toolUrl": "/bd/bmu-admission-photo-signature-resizer/",
+    "sourceUrl": "https://applyonline.bmu.edu.bd/",
+    "verifiedOn": "2026-12-09",
+    "verification": "BMU (formerly BSMRMU) 2026-27 admission closes 31 Dec 2026 (11:59 PM) on applyonline.bmu.edu.bd; admit card 17–28 Jan, test 29–30 Jan 2027. Seat count (~200 reported) and photo/sign sizes unverified in circular (editable 300×300 / 300×80 prep defaults)."
+  },
+  {
+    "id": "bd-bup-admission-2026",
+    "title": "BUP (Bangladesh University of Professionals) Admission 2026–27",
+    "label": "BUP Admission (BD)",
+    "opensOn": "2026-12-01",
+    "closesOn": "2027-01-05",
+    "closingTime": "23:59:00",
+    "toolUrl": "/bd/bup-admission-photo-signature-resizer/",
+    "sourceUrl": "https://admission.bup.edu.bd/",
+    "verifiedOn": "2026-12-09",
+    "verification": "BUP 2026-27 admission runs 1 Dec 2026 – 5 Jan 2027 on admission.bup.edu.bd (tests 16–23 Jan 2027). Seat count (~1,700 reported) and photo/sign sizes unverified (conflicting 300×300 vs 300×400 secondary citations; editable 300×300 / 300×80 prep defaults)."
+  },
+  {
+    "id": "np-tsc-license-2026",
+    "title": "Nepal TSC Lower Secondary Teaching Licence (Advt. 46/083/84)",
+    "label": "TSC Teaching Licence (NP)",
+    "opensOn": "2026-12-06",
+    "closesOn": "2027-01-04",
+    "closingTime": "23:59:00",
+    "toolUrl": "/np/tsc-teaching-license-photo-signature-resize/",
+    "sourceUrl": "https://license.tsc.gov.np/",
+    "verifiedOn": "2026-12-09",
+    "verification": "TSC Advt. 46/083/84 single fee closes Poush 20, 2083 (4 Jan 2027), double fee Poush 27, 2083 (11 Jan 2027) on license.tsc.gov.np. Photo/sign sizes unverified in circular (secondary guides cite 75–200 KB or 264×340 / 340×264 px <200 KB)."
+  },
+  {
+    "id": "lk-common-competitive-2026",
+    "title": "Sri Lanka Common Competitive Exam 2026 · 974 Posts (Grade III All-Island Services)",
+    "label": "Sri Lanka Common Exam (LK)",
+    "opensOn": "2026-11-11",
+    "closesOn": "2026-12-11",
+    "closingTime": "21:00:00",
+    "toolUrl": "/lk/common-competitive-exam-photo-signature-resize/",
+    "sourceUrl": "https://applications.doenets.lk/",
+    "verifiedOn": "2026-12-09",
+    "verification": "974 posts across 8 services (SLEngS 201, SLEAS 168, SLAS 153, SLAgS 135, SLSS 128, SLAcS 105, SLPS 74, SLArcS 10); closes 11 Dec 2026 (9:00 PM) on applications.doenets.lk; exam Feb 2027. Photo/sign sizes unverified in Gazette (editable prep defaults)."
+  },
+  {
+    "id": "pk-lums-fall-2027",
+    "title": "LUMS Fall 2027 Undergraduate & Graduate Admission",
+    "label": "LUMS Fall 2027 (PK)",
+    "opensOn": "2026-10-01",
+    "closesOn": "2027-01-27",
+    "closingTime": "17:00:00",
+    "toolUrl": "/pk/lums-admission-photo-resizer/",
+    "sourceUrl": "https://admissions.lums.edu.pk/",
+    "verifiedOn": "2026-12-09",
+    "verification": "Online application closes 27 Jan 2027 (5:00 PM PKT); supporting documents & fee deadline 28 Jan 2027 on admissions.lums.edu.pk. Requires recent passport-size photo with white background (JPG/JPEG, <1 MB); exact pixel size not fixed."
+  },
+  {
+    "id": "id-cpns-2026",
+    "title": "CPNS 2026 (SSCASN BKN · 154,052 formasi)",
+    "label": "CPNS 2026 (ID)",
+    "opensOn": "2026-11-27",
+    "closesOn": "2026-12-21",
+    "closingTime": "23:59:00",
+    "toolUrl": "/id/cpns-sscasn-photo-resizer/",
+    "sourceUrl": "https://sscasn.bkn.go.id/",
+    "verifiedOn": "2026-12-09",
+    "verification": "154,052 formasi (27 Nov – 21 Dec 2026) on sscasn.bkn.go.id. Swafoto is live camera liveness detection at account creation (no file upload); Pasfoto Formal (3×4 red background, JPG, max 200 KB / 120–200 KB) is still uploaded at Unggah Dokumen."
+  },
+  {
+    "id": "pk-nust-net-2-2027",
+    "title": "NUST Entry Test (NET) Series 2 · 2027",
+    "label": "NUST NET Series 2 (PK)",
+    "opensOn": "2026-12-13",
+    "closesOn": "2027-01-17",
+    "closingTime": "23:59:00",
+    "toolUrl": "/pk/nust-net-photo-resizer/",
+    "sourceUrl": "https://ugadmissions.nust.edu.pk/",
+    "verifiedOn": "2026-12-09",
+    "verification": "Online registration 13 Dec 2026 – 17 Jan 2027 on ugadmissions.nust.edu.pk; CBNET Islamabad from 23 Jan 2027, PBNET Karachi 13–16 Mar 2027, CBNET Quetta 20–22 Mar 2027. Recent photo (<1 month old) on plain white/light background, JPG/JPEG; exact px/KB ceiling not published."
+  },
+  {
     "id": "upsc-nda-1-2027",
     "title": "UPSC NDA & NA (I) 2027 · Notice 3/2027-NDA-I (394 posts)",
     "label": "UPSC NDA I 2027",
@@ -311,6 +407,18 @@
     "sourceUrl": "https://psc.ap.gov.in/",
     "verifiedOn": "2026-12-07",
     "verification": "APPSC Notification No. 37/2026, 720 posts (471 Executive + 249 Non-Executive; screening test 21 Feb 2027)"
+  },
+  {
+    "id": "sbi-sco-28-2026",
+    "title": "SBI SCO Advt CRPD/SCO/2026-27/28 (Security · 60 posts)",
+    "label": "SBI SCO 28 (Security)",
+    "opensOn": "2026-11-04",
+    "closesOn": "2026-12-12",
+    "closingTime": null,
+    "toolUrl": "/sbi-sco-photo-signature-resize/",
+    "sourceUrl": "https://sbi.bank.in/web/careers/current-openings",
+    "verifiedOn": "2026-12-09",
+    "verification": "SBI Advt CRPD/SCO/2026-27/28 (Manager & Deputy Manager Security, 60 posts); extended registration & fee closure confirmed as 12 Dec 2026 (print deadline 27 Dec 2026)."
   },
   {
     "id": "sbi-sco-31-2026",

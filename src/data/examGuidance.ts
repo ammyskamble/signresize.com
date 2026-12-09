@@ -373,6 +373,7 @@ const bpscPortal = 'https://bpsconline.bihar.gov.in/candidate/login';
 const bpscCaution = 'The manual contains conflicting pixel instructions. Confirm the width, height and file-size cap in your active application before exporting. CCE and TRE advertisements may add different requirements; this tool does not certify acceptance.';
 const bpscLinks = [
   { href: '/bpsc-signature-resize/', label: 'BPSC CCE and TRE overview' },
+  { href: '/bpsc-aedo-signature-resize/', label: 'BPSC AEDO (935 posts, closes 31 Dec)' },
   { href: '/bpsc-tre-hindi-signature-resize/', label: 'Prepare Hindi signature' },
   { href: '/bpsc-tre-english-signature-resize/', label: 'Prepare English signature' },
   { href: '/live-webcam-photo-checker/', label: 'Practise webcam framing (not a BPSC upload)' },
@@ -740,6 +741,106 @@ EXAM_GUIDANCE['rssb-je-photo-signature-resize'] = {
     { href: '/photo-resizer/', label: 'Passport Photo Resizer (if an older OTR KYC fallback asks for 240×320–480×640 px)' },
   ],
   changes: 'Checked 7 Dec 2026: added 47,476 first-window applicant continuity rule, free 22–31 Dec Department Preference window, 280×80–560×160 px bounds, and OTR live-photo vs legacy 50–100 KB clarity.',
+};
+
+EXAM_GUIDANCE['up-police-si-signature-resize'] = {
+  reviewedOn: '2026-12-09',
+  title: 'UP Police SI 2026 Verified Upload Rules (1,668 Posts · Closes 4 Jan 2027)',
+  cycle: 'UP Police Sub-Inspector (SI) 2026 · PRPB-B-25/2026 paras 5.7–5.8',
+  summary: 'Checked 2026-12-09 against PRPB-B-25/2026 paras 5.7–5.8: UP Police SI 2026 (1,668 posts, closes 4 Jan 2027) captures your photograph LIVE inside the application form (no photo file to upload or resize), and requires a 140 × 60 px JPG signature between 30 KB and 50 KB in black ink.',
+  rows: [
+    { label: 'Vacancies & deadline', value: '1,668 Posts · Closes 4 Jan 2027', evidence: 'UP Police SI 2026 recruitment cycle (PRPB-B-25/2026).' },
+    { label: 'Photograph', value: 'Live capture in the application form — no upload', evidence: 'PRPB-B-25/2026: no photo file to upload or resize; captured live in the form.' },
+    { label: 'Signature dimensions', value: '140 × 60 px (JPG/JPEG)', evidence: 'PRPB-B-25/2026 paras 5.7–5.8.' },
+    { label: 'Signature file size & ink', value: '30 KB to 50 KB · Black ink on white paper', evidence: 'PRPB-B-25/2026 paras 5.7–5.8.' },
+  ],
+  caution: 'Photo is live capture in the application form (no photo file upload). Signature must be 140×60 px, 30–50 KB JPG in black ink.',
+  links: [
+    { href: '/up-police-si-photo-signature-resize/', label: 'UP Police SI Photo & Signature Resize 2026' },
+    { href: '/live-webcam-photo-checker/', label: 'Practise live photo lighting & framing' },
+  ],
+  changes: 'Checked 2026-12-09 against PRPB-B-25/2026 paras 5.7–5.8 (1,668 posts, closes 4 Jan 2027).',
+};
+
+EXAM_GUIDANCE['up-police-si-photo-signature-resize'] = {
+  ...EXAM_GUIDANCE['up-police-si-signature-resize'],
+  links: [
+    { href: '/up-police-signature-resize/', label: 'UP Police Signature Resize (SI 2026)' },
+    { href: '/live-webcam-photo-checker/', label: 'Practise live photo lighting & framing' },
+  ],
+};
+
+EXAM_GUIDANCE['up-police-signature-resize'] = {
+  reviewedOn: '2026-12-09',
+  title: 'UP Police SI 2026 Upload Rules (Checked 2026-12-09 · PRPB-B-25/2026)',
+  cycle: 'UP Police SI 2026 · 1,668 Posts · Closes 4 Jan 2027',
+  summary: 'Photo is live capture in the application form — no photo file to upload or resize. Per UP Police Recruitment notice PRPB-B-25/2026 (paras 5.7–5.8), your signature must be 140 × 60 px, 30–50 KB JPG in black ink. (Note: past closed Constable cycles used 5–20 KB signature and a 20–50 KB photo upload.)',
+  rows: [
+    { label: 'UP Police SI 2026 window', value: '1,668 Posts · Closes 4 Jan 2027', evidence: 'UP Police Recruitment notice PRPB-B-25/2026.' },
+    { label: 'Photograph', value: 'Live capture in the application form (no upload)', evidence: 'Do not prepare or resize a photo file for SI 2026.' },
+    { label: 'Signature', value: '140 × 60 px · 30–50 KB JPG · Black ink', evidence: 'PRPB-B-25/2026 paras 5.7–5.8 (checked 2026-12-09).' },
+  ],
+  caution: 'Photo is live capture in the UP Police SI 2026 form — no photo file upload. Signature must be 140×60 px, 30–50 KB in black ink.',
+  links: [
+    { href: '/up-police-si-photo-signature-resize/', label: 'Dedicated UP Police SI Photo & Signature Resize 2026 page' },
+    { href: '/live-webcam-photo-checker/', label: 'Practise live photo lighting & framing' },
+  ],
+  changes: 'Checked 2026-12-09: updated generic UP Police page from closed Constable 5–20 KB rules to verified UP Police SI 2026 rules (PRPB-B-25/2026 paras 5.7–5.8; 1,668 posts, closes 4 Jan 2027; live photo capture, 140×60 px / 30–50 KB signature).',
+};
+
+EXAM_GUIDANCE['uksssc-photo-signature-resize'] = {
+  reviewedOn: '2026-12-08',
+  title: 'UKSSSC Advt 84/2026 — Unverified Specs & Source Conflict Notice',
+  cycle: 'UKSSSC Advt 84/2026 (1,694 Posts · Closes 25 Dec) · sssc.uk.gov.in',
+  summary: 'Official upload rules for UKSSSC Advt 84/2026 (1,694 posts, closes 25 Dec) are currently unverified against the primary sssc.uk.gov.in PDF, and secondary sources conflict. Use this page as an editable preparation tool and confirm every dimension and KB limit on the live sssc.uk.gov.in form.',
+  rows: [
+    { label: 'Recruitment & deadline', value: 'Advt 84/2026 · 1,694 Posts · Closes 25 Dec', evidence: 'Uniformed Constable & Group-C posts on sssc.uk.gov.in.' },
+    { label: 'Photograph (sources conflict)', value: 'Live webcam capture OR 150×200 px JPG upload', evidence: 'Secondary sources conflict between live portal capture and legacy OTR 150×200 px static upload; check your active form.' },
+    { label: 'Signature (unverified)', value: '150×100 px working canvas · 10–50 KB default', evidence: 'Third-party guides cite 150×100 px JPG; KB range is not yet confirmed from the official PDF. Adjust custom bounds if needed.' },
+    { label: 'Left Thumb Impression', value: 'Check active form (some guides cite 150×100 px)', evidence: 'Verify inside sssc.uk.gov.in whether Advt 84/2026 requires an LTI upload and its exact KB range.' },
+  ],
+  caution: 'Specs for UKSSSC Advt 84/2026 are unverified and third-party sources conflict. Do not rely on any preset without checking the live upload prompt on sssc.uk.gov.in.',
+  links: [
+    { href: '/live-webcam-photo-checker/', label: 'Practise live webcam framing (if portal uses live capture)' },
+    { href: '/photo-resizer/', label: 'Editable Passport Photo Resizer (if portal uses static upload)' },
+  ],
+  changes: 'Added UKSSSC Advt 84/2026 preparation page on 8 Dec 2026 with explicit unverified-spec and source-conflict disclosure.',
+};
+
+EXAM_GUIDANCE['bpsc-aedo-signature-resize'] = {
+  reviewedOn: '2026-12-08',
+  title: 'BPSC AEDO (935 Posts · Closes 31 Dec) — Upload Rules & Unverified Spec Notice',
+  cycle: 'BPSC Assistant Education Development Officer (AEDO) · bpsconline.bihar.gov.in',
+  summary: 'BPSC AEDO-specific advertisement upload limits are currently unverified. This page applies the reviewed bpsconline.bihar.gov.in User Manual baseline (separate Hindi & English signatures under 20 KB, plus live photo capture in the portal) and flags the manual’s pixel conflict.',
+  rows: [
+    { label: 'Vacancies & deadline', value: '935 Posts · Closes 31 Dec', evidence: 'BPSC AEDO 2026 recruitment cycle.' },
+    { label: 'Photograph', value: 'Live capture in the BPSC application', evidence: 'Reviewed BPSC User Manual uses live webcam capture inside bpsconline.bihar.gov.in (do not rely on static 250×250 px uploads unless the live form prompts for one).' },
+    { label: 'Signatures', value: 'Separate Hindi & English JPGs · < 20 KB', evidence: 'BPSC User Manual Step 6 (pages 12–13); 1–19 KB tool range is a preparation default.' },
+    { label: 'Pixel dimensions (conflict)', value: '280 × 180 px editable canvas (unverified)', evidence: 'Manual’s English text (150–220 × 250–320 px) conflicts with Hindi annotations; third-party sites cite 220×100 px. Confirm the live AEDO form.' },
+  ],
+  caution: 'AEDO-specific advertisement specs are unverified and the BPSC User Manual contains conflicting pixel instructions. Confirm the exact width, height, and KB cap on your live bpsconline.bihar.gov.in AEDO upload screen before exporting.',
+  links: bpscLinks.filter(link => link.href !== '/bpsc-aedo-signature-resize/'),
+  changes: 'Added dedicated BPSC AEDO page on 8 Dec 2026 (935 posts, closes 31 Dec) with unverified-spec disclosure, Hindi/English dual-signature flow, and live photo capture guidance.',
+};
+
+EXAM_GUIDANCE['uksssc-si-signature-resize'] = {
+  reviewedOn: '2026-12-09',
+  title: 'UKSSSC SI Advt 85/2026 (200 Posts · Closes 31 Dec) — Partly Verified & Conflicting Specs',
+  cycle: 'UKSSSC Sub-Inspector Advt 85/2026 · sssc.uk.gov.in',
+  summary: 'Upload specifications for UKSSSC SI Advt 85/2026 (200 posts, closes 31 Dec) are only partly verified and secondary sources conflict. Use this editable preset to prepare your file, then confirm the live sssc.uk.gov.in upload screen before submitting.',
+  rows: [
+    { label: 'Recruitment & deadline', value: 'Advt 85/2026 · 200 Posts · Closes 31 Dec', evidence: 'UKSSSC Sub-Inspector and equivalent posts on sssc.uk.gov.in.' },
+    { label: 'Photograph (conflict)', value: 'Live webcam capture OR 150×200 px JPG', evidence: 'Sources conflict between live portal capture and 150×200 px static upload (20–50 KB vs 200–500 KB).' },
+    { label: 'Signature (partly verified)', value: '150×100 px JPG · 10–50 KB working default', evidence: '150×100 px is widely cited, but KB ceilings conflict (10–50 KB vs up to 200 KB). Adjust custom bounds if needed.' },
+    { label: 'Left Thumb & PDFs', value: 'LTI: 150×100 px JPG · Certs: PDF (100–200 KB)', evidence: 'Confirm on the active sssc.uk.gov.in dashboard whether LTI is required.' },
+  ],
+  caution: 'UKSSSC SI Advt 85/2026 specs are partly verified and sources conflict. Check the exact pixel and KB prompt inside sssc.uk.gov.in before exporting.',
+  links: [
+    { href: '/uksssc-photo-signature-resize/', label: 'UKSSSC Advt 84/2026 (1,694 posts, closes 25 Dec)' },
+    { href: '/live-webcam-photo-checker/', label: 'Practise live webcam framing' },
+    { href: '/photo-resizer/', label: 'Editable Passport Photo Resizer' },
+  ],
+  changes: 'Added UKSSSC SI Advt 85/2026 page on 9 Dec 2026 (200 posts, closes 31 Dec) with partly-verified and source-conflict disclosure.',
 };
 
 export const GUIDANCE_PRESET_UPDATES: Record<string, Partial<ExamPreset>> = {

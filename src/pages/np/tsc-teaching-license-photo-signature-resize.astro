@@ -1,0 +1,186 @@
+---
+// src/pages/np/tsc-teaching-license-photo-signature-resize.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import { SignatureTool } from '../../components/SignatureTool';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "Nepal TSC Teaching Licence Photo & Signature Resize (Advt. 46/083/84) - SignResize";
+const pageDescription = "Prepare photo and signature for Nepal Teacher Service Commission (TSC) Lower Secondary Teaching Licence (closes 4 Jan 2027, double fee 11 Jan) on license.tsc.gov.np. Editable 75–200 KB JPG defaults (unverified in circular).";
+const canonicalUrl = "https://signresize.in/np/tsc-teaching-license-photo-signature-resize/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "tsc teaching license nepal photo signature resize, license.tsc.gov.np photo size, online.tsc.gov.np photo 264x340 signature 340x264, tsc 46/083/84 4 jan 2027";
+
+const faqs = [
+  {
+    q: "Are 75–200 KB and 264×340 / 340×264 px verified in the TSC Advt. 46/083/84 circular?",
+    a: "No. Exact pixel and KB limits are not verified against the official circular PDF, and secondary guides differ (citing 75–200 KB JPEG/PNG on license.tsc.gov.np or <200 KB at 264×340 px photo / 340×264 px signature on online.tsc.gov.np). Confirm the live upload prompt on license.tsc.gov.np."
+  },
+  {
+    q: "Why shouldn't I use the Lok Sewa ≤ 50 KB preset for TSC Teaching Licence?",
+    a: "Federal Lok Sewa defaults target ≤ 50 KB. If license.tsc.gov.np enforces a 75 KB minimum (75–200 KB), a ≤ 50 KB file will be rejected as too small. This TSC preset targets 75–200 KB (~120 KB) and pads small files up if needed."
+  },
+  {
+    q: "What are the TSC Lower Secondary Teaching Licence (Advt. 46/083/84) deadlines?",
+    a: "Applications opened Mangsir 20, 2083 on license.tsc.gov.np. Single fee closes Poush 20, 2083 (4 Jan 2027, midnight); double fee closes Poush 27, 2083 (11 Jan 2027, midnight)."
+  },
+  {
+    q: "शिक्षक सेवा आयोग (TSC) अध्यापन अनुमतिपत्र फोटो र हस्ताक्षरको साइज कति हुनुपर्छ?",
+    a: "विज्ञापन नं. ४६/०८३/८४ (निम्न माध्यमिक तह अध्यापन अनुमतिपत्र) को एकल दस्तुर म्याद पुस २०, २०८३ (४ जनवरी २०२७) र दोब्बर दस्तुर पुस २७, २०८३ (११ जनवरी २०२७) सम्म license.tsc.gov.np मा खुला छ। आधिकारिक सूचनामा पিক্সेल/KB प्रमाणित नभएकोले अपलोड गर्नुअघि पोर्टलको बक्समा साइज जाँच्नुहोस् (सामान्यतया ७५–२०० KB वा २०० KB भन्दा कम JPG प्रयोग हुन्छ)।"
+  }
+];
+---
+
+<!doctype html>
+<html lang="en-NP" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <meta name="author" content="SignResize.in" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="alternate" hreflang="en-NP" href={canonicalUrl} />
+    <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:locale" content="en_NP" />
+    <meta property="og:image" content={ogImageUrl} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#4f46e5" />
+
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": faqs.map((f) => ({
+        "@type": "Question",
+        "name": f.q,
+        "acceptedAnswer": { "@type": "Answer", "text": f.a }
+      }))
+    })} />
+  </head>
+
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased selection:bg-primary/20 selection:text-primary">
+    <Header />
+
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
+      <!-- 1. One-line header -->
+      <section class="space-y-2.5">
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span class="px-2.5 py-0.5 rounded-full bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-500/25 font-semibold">
+            Sizes unverified in circular · Secondary sources conflict · Confirm on license.tsc.gov.np
+          </span>
+          <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20 font-semibold">
+            100% client-side · Checked 2026-12-09
+          </span>
+        </div>
+        <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground">
+          Nepal TSC Teaching Licence Photo &amp; Signature Resize
+        </h1>
+        <p class="text-sm text-muted-foreground max-w-3xl leading-relaxed">
+          Teacher Service Commission (TSC) Lower Secondary Teaching Licence (Advt. 46/083/84) — single fee closes Poush 20, 2083 (<strong>4 Jan 2027</strong>), double fee closes Poush 27, 2083 (<strong>11 Jan 2027</strong>) on <a href="https://license.tsc.gov.np/" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">license.tsc.gov.np ↗</a>.
+        </p>
+      </section>
+
+      <!-- 2. Numbered tool -->
+      <section class="space-y-4" aria-label="TSC Teaching Licence photo and signature resizer tools">
+        <div class="space-y-2">
+          <h2 class="text-base sm:text-lg font-bold text-foreground">Step 1 — Prepare Photo</h2>
+          <div class="bg-card border border-border rounded-2xl p-3 sm:p-5">
+            <SignatureTool client:load initialPresetId="tsc-license-photo-np" initialMode="photo" />
+          </div>
+        </div>
+        <div class="space-y-2">
+          <h2 class="text-base sm:text-lg font-bold text-foreground">Step 2 — Prepare Signature</h2>
+          <div class="bg-card border border-border rounded-2xl p-3 sm:p-5">
+            <SignatureTool client:visible initialPresetId="tsc-license-sign-np" initialMode="signature" />
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Output Settings cards -->
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm" aria-label="Output settings">
+        <div class="rounded-2xl border border-border bg-card p-4 space-y-1.5">
+          <div class="font-bold text-foreground">Photo (Editable Prep Default)</div>
+          <p class="text-muted-foreground font-mono text-xs">264 × 340 px · JPG/JPEG · 75–200 KB</p>
+          <p class="text-xs text-muted-foreground">Secondary guides cite 75–200 KB or &lt;200 KB at 264×340 px (portal also has a built-in crop/zoom box). Check yourself: plain light background, clear face.</p>
+        </div>
+        <div class="rounded-2xl border border-border bg-card p-4 space-y-1.5">
+          <div class="font-bold text-foreground">Signature (Editable Prep Default)</div>
+          <p class="text-muted-foreground font-mono text-xs">340 × 264 px · JPG/JPEG · 75–200 KB</p>
+          <p class="text-xs text-muted-foreground">Check yourself: black/blue ink on plain white paper. Confirm exact KB and pixel prompt on <code class="font-mono text-foreground">license.tsc.gov.np</code>.</p>
+        </div>
+      </section>
+
+      <!-- 5. Rejection list -->
+      <section class="rounded-2xl border border-border bg-card p-5 space-y-2.5">
+        <h2 class="text-base font-bold text-foreground">Common upload rejection causes</h2>
+        <ul class="list-disc list-inside space-y-1.5 text-xs sm:text-sm text-muted-foreground">
+          <li>File under 75 KB or over 200 KB — avoid ≤ 50 KB Lok Sewa files if your form checks the 75–200 KB band; adjust Min/Max KB in the tool if the portal states another limit.</li>
+          <li>Wrong file format or uppercase extension — export as lowercase <code class="font-mono text-foreground">.jpg</code> / <code class="font-mono text-foreground">.jpeg</code>.</li>
+          <li>Dark or patterned photo background — use a recent passport photo on a plain light background.</li>
+          <li>Shadowy or ruled-paper signature — sign on unruled white paper and enable Clean White Paper if needed.</li>
+        </ul>
+      </section>
+
+      <!-- 7. FAQ -->
+      <section class="rounded-2xl border border-border bg-card p-5 space-y-3">
+        <h2 class="text-base font-bold text-foreground">Frequently Asked Questions</h2>
+        <div class="space-y-2">
+          {faqs.map((faq) => (
+            <details class="rounded-xl border border-border bg-muted/20 p-3.5 open:bg-card">
+              <summary class="font-semibold text-xs sm:text-sm text-foreground cursor-pointer">{faq.q}</summary>
+              <p class="pt-2 text-xs text-muted-foreground leading-relaxed">{faq.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+
+      <!-- 8. Related links -->
+      <nav class="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs sm:text-sm text-muted-foreground pt-1" aria-label="Related Nepal tools">
+        <span class="font-semibold text-foreground">Related tools:</span>
+        <a href="/np/lok-sewa-photo-resize-nepal/" class="text-primary font-medium hover:underline">Federal Lok Sewa</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/np/pradesh-lok-sewa-photo-resize/" class="text-primary font-medium hover:underline">Pradesh Lok Sewa</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/np/nepal-telecom-photo-signature-resize/" class="text-primary font-medium hover:underline">Nepal Telecom</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/np/" class="text-primary font-semibold hover:underline">All Nepal tools &rarr;</a>
+      </nav>
+
+      <!-- 9. Sources line -->
+      <p class="text-xs text-muted-foreground border-t border-border pt-3">
+        <span class="font-semibold text-foreground">Official sources:</span>
+        <a href="https://license.tsc.gov.np/" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">TSC Teaching Licence Portal (license.tsc.gov.np) ↗</a>
+        &middot;
+        <a href="https://www.tsc.gov.np/" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">tsc.gov.np ↗</a>
+        &middot; Checked <time datetime="2026-12-09">2026-12-09</time>
+        &middot; Preparation defaults only; not affiliated with TSC Nepal.
+      </p>
+    </main>
+
+    <Footer />
+  </body>
+</html>

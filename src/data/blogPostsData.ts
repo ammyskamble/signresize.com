@@ -13466,7 +13466,7 @@ Shortlisting Ratio for CBT-2 = 1:20 (Twenty times the vacancy count per Zone)</c
       },
       {
         "label": "TSC Teacher Exam",
-        "value": "tsc.gov.np (Teacher Service Commission 50 KB Photo Standard)"
+        "value": "license.tsc.gov.np (separate 75–200 KB / <200 KB portal rules — see /np/tsc-teaching-license-photo-signature-resize/)"
       }
     ],
     "faqs": [

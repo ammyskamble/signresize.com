@@ -457,8 +457,107 @@ export const ONGOING_EXAMS_DATA: ExamNewsItem[] = [
     }
   },
   {
+    id: 'uksssc-si-advt-85-2026',
+    examName: 'UKSSSC SI Advt 85/2026',
+    shortCode: 'UKSSSC SI',
+    authority: 'Uttarakhand Subordinate Services Selection Commission (UKSSSC)',
+    category: 'State PSC',
+    vacancies: '200 Posts',
+    startDate: '2026-12-01',
+    lastDate: '2026-12-31',
+    examDate: '2027 (TBA)',
+    notificationTitle: 'Sub-Inspector (SI) & Equivalent Posts Recruitment (Advt 85/2026)',
+    badgeText: 'Closes 31 Dec',
+    toolSlug: 'uksssc-si-signature-resize',
+    officialUrl: 'https://sssc.uk.gov.in',
+    isHot: true,
+    notificationDetails: {
+      advtNumber: '85/UKSSSC/2026',
+      posts: 'Sub-Inspector (SI) & Equivalent Posts — 200 Posts',
+      qualification: 'Graduation or post-wise qualification per Advt 85/2026',
+      ageLimit: 'As per UKSSSC Advt 85/2026 notification',
+      applicationFee: 'As per UKSSSC Advt 85/2026 notification',
+      selectionProcess: 'Physical Test / Written Examination + Document Verification',
+      photoRule: 'Partly verified (conflict): live capture in form OR 150×200 px JPG (20–50 KB vs 200–500 KB) — confirm on sssc.uk.gov.in.',
+      signRule: 'Partly verified (conflict): 150×100 px JPG (10–50 KB working default vs up to 200 KB) — confirm live form limits.',
+      importantDates: [
+        { label: 'Last Date for Online Application', date: 'December 31, 2026' },
+      ],
+      keyHighlights: [
+        '200 Sub-Inspector (SI) & equivalent posts under Advt 85/2026.',
+        'Upload specs are partly verified and sources conflict — confirm live limits on sssc.uk.gov.in.'
+      ]
+    }
+  },
+  {
+    id: 'uksssc-advt-84-2026',
+    examName: 'UKSSSC Advt 84/2026',
+    shortCode: 'UKSSSC',
+    authority: 'Uttarakhand Subordinate Services Selection Commission (UKSSSC)',
+    category: 'State PSC',
+    vacancies: '1,694 Posts',
+    startDate: '2026-12-01',
+    lastDate: '2026-12-25',
+    examDate: '2027 (TBA)',
+    notificationTitle: 'Uniformed Constable & Group-C Posts Recruitment (Advt 84/2026)',
+    badgeText: 'Closes 25 Dec',
+    toolSlug: 'uksssc-photo-signature-resize',
+    officialUrl: 'https://sssc.uk.gov.in',
+    isHot: true,
+    notificationDetails: {
+      advtNumber: '84/UKSSSC/2026',
+      posts: 'Police Constable, Fireman, Forest Guard, Jail Warder & Group-C Posts (1,694 Posts)',
+      qualification: '10+2 (Intermediate) or as specified per post in Advt 84/2026',
+      ageLimit: 'As per UKSSSC Advt 84/2026 notification',
+      applicationFee: 'As per UKSSSC Advt 84/2026 notification',
+      selectionProcess: 'Physical Test / Written Examination + Document Verification',
+      photoRule: 'Unverified (sources conflict): live capture in form OR 150×200 px JPG — confirm on sssc.uk.gov.in.',
+      signRule: 'Unverified (sources conflict): working preset 150×100 px (10–50 KB JPG) — confirm live form limits.',
+      importantDates: [
+        { label: 'Last Date for Online Application', date: 'December 25, 2026' },
+      ],
+      keyHighlights: [
+        '1,694 Uniformed & Group-C posts under Advt 84/2026.',
+        'Official upload specs are currently unverified and secondary sources conflict — always check sssc.uk.gov.in live form limits.'
+      ]
+    }
+  },
+  {
+    id: 'up-police-si-2026',
+    examName: 'UP Police SI 2026',
+    shortCode: 'UP Police SI',
+    authority: 'UP Police Recruitment & Promotion Board (UPPRPB)',
+    category: 'State PSC',
+    vacancies: '1,668 Posts',
+    startDate: '2026-12-01',
+    lastDate: '2027-01-04',
+    examDate: '2027 (TBA)',
+    notificationTitle: 'Direct Recruitment for UP Police Sub-Inspector (SI) — 1,668 Posts',
+    badgeText: 'Closes 4 Jan',
+    toolSlug: 'up-police-si-signature-resize',
+    officialUrl: 'https://uppbpb.gov.in',
+    isHot: true,
+    notificationDetails: {
+      posts: 'Sub-Inspector (SI) — 1,668 Posts',
+      qualification: 'Graduation from a recognized university',
+      ageLimit: '21 to 28 Years (with applicable category relaxation)',
+      applicationFee: 'As per UPPRPB SI 2026 notification',
+      selectionProcess: 'Written Examination + DV/PST + Physical Efficiency Test (PET)',
+      photoRule: 'Live capture in the application form (no static photo file upload).',
+      signRule: '140 × 60 px JPG signature, strictly 30–50 KB in black ink on white paper.',
+      importantDates: [
+        { label: 'Last Date for Online Application', date: 'January 04, 2027' },
+      ],
+      keyHighlights: [
+        '1,668 Sub-Inspector (SI) posts under UPPRPB.',
+        'Photograph is captured live in the form — do not upload a pre-saved photo file.',
+        'Signature must be 140×60 px and 30–50 KB JPG (not Constable’s 5–20 KB).'
+      ]
+    }
+  },
+  {
     id: 'up-police-constable-2026',
-    examName: 'UP Police Constable & SI 2026',
+    examName: 'UP Police Constable 2026',
     shortCode: 'UP Police',
     authority: 'UP Police Recruitment & Promotion Board (UPPRPB)',
     category: 'State PSC',
@@ -529,6 +628,39 @@ export const ONGOING_EXAMS_DATA: ExamNewsItem[] = [
         'Apex central banking career with gross starting pay of ~₹1,16,000+ monthly.',
         'Strict 60% graduation score barrier strictly enforced across all semesters.',
         'Phase-II answers must be typed on a computer keyboard in English or Hindi.'
+      ]
+    }
+  },
+  {
+    id: 'bpsc-aedo-2026',
+    examName: 'BPSC AEDO 2026',
+    shortCode: 'BPSC AEDO',
+    authority: 'Bihar Public Service Commission (BPSC)',
+    category: 'State PSC',
+    vacancies: '935 Posts',
+    startDate: '2026-12-01',
+    lastDate: '2026-12-31',
+    examDate: '2027 (TBA)',
+    notificationTitle: 'Assistant Education Development Officer (AEDO) Recruitment — 935 Posts',
+    badgeText: 'Closes 31 Dec',
+    toolSlug: 'bpsc-aedo-signature-resize',
+    officialUrl: 'https://bpsconline.bihar.gov.in/candidate/login',
+    isHot: true,
+    notificationDetails: {
+      posts: 'Assistant Education Development Officer (AEDO) — 935 Posts',
+      qualification: 'Graduation from a recognized university (per BPSC AEDO notification)',
+      ageLimit: 'As per BPSC AEDO 2026 notification',
+      applicationFee: 'As per BPSC AEDO 2026 notification',
+      selectionProcess: 'Written Examination + Document Verification',
+      photoRule: 'Live webcam capture inside bpsconline.bihar.gov.in portal (Advt-specific limits unverified).',
+      signRule: 'Separate Hindi & English JPG signatures under 20 KB per BPSC User Manual (pixel specs unverified — confirm live form).',
+      importantDates: [
+        { label: 'Last Date for Online Application', date: 'December 31, 2026' },
+      ],
+      keyHighlights: [
+        '935 Assistant Education Development Officer (AEDO) posts under BPSC.',
+        'Separate Hindi (Devanagari) and English signatures required; live photo capture in portal.',
+        'Advt-specific pixel dimensions are unverified — check live bpsconline.bihar.gov.in upload screen.'
       ]
     }
   },

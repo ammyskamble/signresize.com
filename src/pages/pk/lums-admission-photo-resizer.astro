@@ -1,0 +1,171 @@
+---
+// src/pages/pk/lums-admission-photo-resizer.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import { SignatureTool } from '../../components/SignatureTool';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "LUMS Fall 2027 Admission Photo Resizer (White Background, JPG) - SignResize";
+const pageDescription = "Resize and format your passport-size photograph for LUMS Fall 2027 admissions (closes 27 Jan 2027 at 5:00 PM PKT; documents/fee 28 Jan 2027) on admissions.lums.edu.pk. White-background JPG prep in your browser.";
+const canonicalUrl = "https://signresize.in/pk/lums-admission-photo-resizer/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "lums fall 2027 admission photo size, lums portal photo upload error, admissions.lums.edu.pk photo white background, lums passport photo resize jpg";
+
+const faqs = [
+  {
+    q: "What are the official LUMS Fall 2027 photo requirements?",
+    a: "LUMS requires a recent passport-size photograph with a plain white background in JPG/JPEG (or PNG) format under 1 MB. Exact pixel dimensions are not fixed on the checklist, so our 350×450 px (20–200 KB) prep default stays safely inside portal limits."
+  },
+  {
+    q: "When do LUMS Fall 2027 applications close?",
+    a: "Online applications close on 27 January 2027 (5:00 PM PKT), and supporting documents plus fee submission close on 28 January 2027 on admissions.lums.edu.pk."
+  },
+  {
+    q: "Why does the LUMS portal reject my photo upload?",
+    a: "Large smartphone photos (2–5 MB), HEIC files from iPhone, spaces or special characters in the filename, or non-white backgrounds commonly fail. Export a clean JPG under 200 KB named applicant_photo.jpg and retry in Chrome or Incognito."
+  },
+  {
+    q: "Does LUMS require a separate signature image upload?",
+    a: "No separate signature-image resizer upload is required for the standard LUMS online admission photo slot — only your recent white-background passport photograph and supporting academic documents."
+  }
+];
+---
+
+<!doctype html>
+<html lang="en-PK" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <meta name="author" content="SignResize.in" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="alternate" hreflang="en-PK" href={canonicalUrl} />
+    <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:locale" content="en_PK" />
+    <meta property="og:image" content={ogImageUrl} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#059669" />
+
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": faqs.map((f) => ({
+        "@type": "Question",
+        "name": f.q,
+        "acceptedAnswer": { "@type": "Answer", "text": f.a }
+      }))
+    })} />
+  </head>
+
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased selection:bg-primary/20 selection:text-primary">
+    <Header />
+
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
+      <!-- 1. One-line header -->
+      <section class="space-y-2.5">
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20 font-semibold">
+            Official Guidelines · White Background JPG · 100% client-side
+          </span>
+          <span class="px-2.5 py-0.5 rounded-full bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-500/25 font-semibold">
+            Exact px dimensions not fixed by LUMS · Checked 2026-12-09
+          </span>
+        </div>
+        <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground">
+          LUMS Fall 2027 Admission Photo Resizer
+        </h1>
+        <p class="text-sm text-muted-foreground max-w-3xl leading-relaxed">
+          Lahore University of Management Sciences (LUMS) — recent white-background passport photo (JPG/JPEG, under 1 MB); online application closes <strong>27 Jan 2027 (5:00 PM PKT)</strong> and documents/fee close <strong>28 Jan 2027</strong> on <a href="https://admissions.lums.edu.pk/" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">admissions.lums.edu.pk ↗</a>.
+        </p>
+      </section>
+
+      <!-- 2. Numbered tool -->
+      <section class="space-y-2" aria-label="LUMS admission photo resizer tool">
+        <h2 class="text-base sm:text-lg font-bold text-foreground">Step 1 — Prepare White-Background Passport Photo</h2>
+        <div class="bg-card border border-border rounded-2xl p-3 sm:p-5">
+          <SignatureTool client:load initialPresetId="lums-fall-2027-photo" initialMode="photo" />
+        </div>
+      </section>
+
+      <!-- 3. Output Settings card -->
+      <section class="grid grid-cols-1 gap-4 text-xs sm:text-sm" aria-label="Output settings">
+        <div class="rounded-2xl border border-border bg-card p-4 space-y-1.5">
+          <div class="font-bold text-foreground">Photo Output Settings (LUMS Prep Default)</div>
+          <p class="text-muted-foreground font-mono text-xs">350 × 450 px (3.5 × 4.5 cm) · JPG/JPEG · 20–200 KB (portal cap &lt; 1 MB)</p>
+          <p class="text-xs text-muted-foreground">Check yourself: plain white background, head and shoulders centered, clear lighting, no shadows or filters.</p>
+        </div>
+      </section>
+
+      <!-- 5. Rejection list -->
+      <section class="rounded-2xl border border-border bg-card p-5 space-y-2.5">
+        <h2 class="text-base font-bold text-foreground">Common LUMS portal upload errors</h2>
+        <ul class="list-disc list-inside space-y-1.5 text-xs sm:text-sm text-muted-foreground">
+          <li>Non-white or patterned background — LUMS checklist requires a clear white background.</li>
+          <li>Oversized phone photo or iPhone HEIC file — export as JPG/JPEG well under 1 MB (20–200 KB recommended).</li>
+          <li>Spaces or symbols in filename — rename to simple letters/underscores like <code class="font-mono text-foreground">lums_photo.jpg</code>.</li>
+          <li>Browser script glitch — clear cache or retry upload in Chrome Incognito / Firefox.</li>
+        </ul>
+      </section>
+
+      <!-- 7. FAQ -->
+      <section class="rounded-2xl border border-border bg-card p-5 space-y-3">
+        <h2 class="text-base font-bold text-foreground">Frequently Asked Questions</h2>
+        <div class="space-y-2">
+          {faqs.map((faq) => (
+            <details class="rounded-xl border border-border bg-muted/20 p-3.5 open:bg-card">
+              <summary class="font-semibold text-xs sm:text-sm text-foreground cursor-pointer">{faq.q}</summary>
+              <p class="pt-2 text-xs text-muted-foreground leading-relaxed">{faq.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+
+      <!-- 8. Related links -->
+      <nav class="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs sm:text-sm text-muted-foreground pt-1" aria-label="Related tools">
+        <span class="font-semibold text-foreground">Related tools:</span>
+        <a href="/pk/nust-net-photo-resizer/" class="text-primary font-medium hover:underline">NUST NET Series 2</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/pk/" class="text-primary font-medium hover:underline">Pakistan Hub</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/background-remover/" class="text-primary font-medium hover:underline">White Background Tool</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/#exam-specs" class="text-primary font-semibold hover:underline">All exams &rarr;</a>
+      </nav>
+
+      <!-- 9. Sources line -->
+      <p class="text-xs text-muted-foreground border-t border-border pt-3">
+        <span class="font-semibold text-foreground">Official sources:</span>
+        <a href="https://admissions.lums.edu.pk/" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">LUMS Admissions (admissions.lums.edu.pk) ↗</a>
+        &middot; Checked <time datetime="2026-12-09">2026-12-09</time>
+        &middot; Independent browser tool; not affiliated with LUMS.
+      </p>
+    </main>
+
+    <Footer />
+  </body>
+</html>

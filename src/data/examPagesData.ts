@@ -897,78 +897,49 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
       }
     ]
   },
-  // UP Police Constable (UPPRPB)
+  // UP Police SI 2026 (UPPRPB) — corrected from generic Constable page
   {
     slug: 'up-police-signature-resize',
-    presetId: 'up-police',
-    pageTitle: 'UP Police Constable Signature & Photo Resize 5 to 20 KB – SignResize',
-    metaDescription: 'Resize signature (140×60 px, 5–20 KB) and photo (200×230 px, 20–50 KB) for UP Police Constable & SI 2025/2026. Free online tool for uppbpb.gov.in. Covers vacancy, syllabus, admit card, result & salary.',
-    keywords: 'up police vacancy 2026, up police constable, up police constable exam date 2026, up police vacancy 2025, up police constable syllabus, up police exam date 2026, up police constable vacancy 2025, up police constable result date 2026, up police admit card, up police syllabus, up police result 2026, up police constable admit card 2026, up police constable vacancy 2026, up police constable salary, up police constable result 2026, up police answer key 2026, up police vacancy 2025 online form date, up police exam city, up police logo',
-    h1: 'UP Police Constable Photo & Signature Resize (5 KB – 20 KB)',
-    subheading: 'Official 140×60 px signature (5–20 KB) and 200×230 px photo (20–50 KB) for UP Police Constable & SI 2025–2026 application at uppbpb.gov.in.',
+    presetId: 'up-police-si',
+    pageTitle: 'UP Police Signature Resize 2026 (SI 140×60 px, 30–50 KB) – SignResize',
+    metaDescription: 'UP Police SI 2026 (1,668 posts, closes 4 Jan 2027): photo is live capture in the application form (no upload); resize signature to 140×60 px, 30–50 KB JPG in black ink per PRPB-B-25/2026 paras 5.7–5.8.',
+    keywords: 'up police signature resize, up police si signature resize 2026, up police si 30 to 50 kb, uppbpb.gov.in signature 140x60, prpb-b-25/2026',
+    h1: 'UP Police SI 2026 Signature Resize (140×60 px, 30–50 KB)',
+    subheading: 'Photo is live capture in the application form — no photo file to upload or resize. Resize your signature to 140×60 px, 30–50 KB JPG in black ink (UP Police SI 2026 · 1,668 posts, closes 4 Jan 2027 · PRPB-B-25/2026 paras 5.7–5.8).',
     authority: 'UP Police Recruitment & Promotion Board (UPPRPB)',
-    targetExams: 'UP Police Constable (Civil Police), PAC Constable, Fireman, Sub-Inspector (SI), Platoon Commander',
+    targetExams: 'UP Police Sub-Inspector (SI) 2026 — 1,668 posts, closes 4 Jan 2027 (PRPB-B-25/2026)',
+    verifiedOn: '2026-12-09',
+    sources: [{ label: 'UP Police Recruitment notice PRPB-B-25/2026, paras 5.7–5.8 (uppbpb.gov.in)', url: 'https://uppbpb.gov.in' }],
+    relatedTools: ['up-police-si-photo-signature-resize', 'live-webcam-photo-checker', 'make-signature-background-white'],
     widthPx: 140,
     heightPx: 60,
     widthCm: 3.5,
     heightCm: 1.5,
-    minKb: 5,
-    maxKb: 20,
-    recommendedKb: 12,
+    minKb: 30,
+    maxKb: 50,
+    recommendedKb: 40,
     dpi: 200,
-    ink: 'Black Ballpoint Pen Only',
+    ink: 'Black Ink Only on Plain White Paper',
     aspectRatioLabel: '7:3 (140×60 px)',
-    strictNotice: 'Signature must be in running cursive handwriting in black ink on plain white paper. Block or capital letter signatures cause immediate rejection on the UPPRPB portal.',
+    strictNotice: 'UP Police SI 2026 (PRPB-B-25/2026 paras 5.7–5.8 · 1,668 posts, closes 4 Jan 2027): Photo is live capture in the form — do not prepare or upload a photo file. Signature must be 140×60 px, 30–50 KB JPG in black ink on plain white paper.',
     tips: [
-      'Sign on clean unruled white paper with a dark black ballpoint pen.',
-      'Crop closely around the signature — it should fill 75–85% of the image frame.',
-      'Ensure the final JPG file size is between 5.0 KB and 19.9 KB before uploading.',
-      'Your photograph must have a plain white or light grey background — no dark backgrounds, sunglasses, or caps.'
+      'Do not prepare or upload a photo file: UP Police SI 2026 captures your photograph live inside the application form.',
+      'Sign on clean unruled white paper with a black ink pen and crop closely around the signature.',
+      'Export at 140×60 px in JPG format strictly between 30 KB and 50 KB per PRPB-B-25/2026 paras 5.7–5.8.',
+      'Use /live-webcam-photo-checker/ only if you want to test camera lighting and background before starting the live capture step.'
     ],
     faqs: [
       {
-        q: 'What are the photo and signature specifications for UP Police Constable & SI application?',
-        a: 'For UP Police Constable (UPPRPB), the signature must be 140 × 60 pixels (3.5 cm × 1.5 cm), in JPG format, between 5 KB and 20 KB, signed in black ink on plain white paper. The photograph must be 200 × 230 pixels (3.5 cm × 4.5 cm), in JPG format, between 20 KB and 50 KB, on a plain white or light grey background, without caps or sunglasses. Both are uploaded on uppbpb.gov.in during online application.'
+        q: 'Do I need to upload a photo for UP Police SI 2026?',
+        a: 'No. Per UP Police Recruitment notice PRPB-B-25/2026, the photograph is captured live inside the application form — there is no photo file to upload or resize.'
       },
       {
-        q: 'What is the UP Police Constable vacancy 2026 and total posts?',
-        a: 'UP Police Constable & SI 2026 notifies a total of 60,244 posts for direct recruitment. Posts include Reserve Civil Police Constable, Provincial Armed Constabulary (PAC) Constable, Fireman, and Sub-Inspector (Civil Police). The recruitment is conducted by the UP Police Recruitment & Promotion Board (UPPRPB) through Advertisement No. PRPB:One-1(138)/2026.'
+        q: 'What is the signature size and ink rule for UP Police SI 2026?',
+        a: 'Per PRPB-B-25/2026 paras 5.7–5.8, the signature must be 140 × 60 pixels in JPG format, between 30 KB and 50 KB, signed in black ink on plain white paper. (Past closed Constable cycles used 5–20 KB signature and a 20–50 KB photo upload, which do not apply to SI 2026.)'
       },
       {
-        q: 'What is the UP Police Constable exam date 2026?',
-        a: 'The UP Police Constable OMR-based written examination for 2026 is tentatively scheduled for November–December 2026. The online application window runs from September 1, 2026 to October 25, 2026. Fee correction and edit window: October 26–28, 2026. Official date notifications are published on uppbpb.gov.in.'
-      },
-      {
-        q: 'What is the UP Police Constable syllabus and exam pattern 2026?',
-        a: 'The written examination consists of 150 objective-type questions carrying 300 marks (2 marks each) to be completed in 2 hours on OMR sheets. The 4 subjects are: (1) General Knowledge (GK) — 38 questions, 76 marks; (2) General Hindi — 37 questions, 74 marks; (3) Numerical & Mental Ability Test — 38 questions, 76 marks; (4) Mental Aptitude/IQ/Reasoning — 37 questions, 74 marks. Negative marking: 0.50 marks deducted per wrong answer.'
-      },
-      {
-        q: 'When is the UP Police admit card 2026 released and how to download?',
-        a: 'UP Police Constable admit card 2026 (also called UP Police hall ticket or pravesh patra) is released approximately 10–15 days before the written examination on the official portal uppbpb.gov.in. Candidates can download by entering their registration number and date of birth. The admit card contains the exam center details, roll number, shift timings, and exam city information.'
-      },
-      {
-        q: 'How to check UP Police result 2026 and what is the result date?',
-        a: 'UP Police Constable result 2026 is published on uppbpb.gov.in after the written examination. After the written exam, the qualifying candidates proceed to Document Verification (DV), Physical Standard Test (PST), and Physical Efficiency Test (PET). The final result is merit-based combining written exam scores. Results are typically announced within 30–60 days of the exam.'
-      },
-      {
-        q: 'When is the UP Police answer key 2026 released?',
-        a: 'The provisional UP Police answer key 2026 is released on uppbpb.gov.in within 7–15 days after the written examination. Candidates can raise objections to any answer within a specified objection window (usually 3–7 days). A final answer key is published after reviewing all objections, and the result is based on the final verified answer key.'
-      },
-      {
-        q: 'What are the physical running standards (PET) for UP Police Constable?',
-        a: 'UP Police Physical Efficiency Test (PET) is qualifying only. Male candidates must run 4.8 km within 25 minutes. Female candidates must run 2.4 km within 14 minutes. Failing to complete the run within the time limit results in instant elimination regardless of written exam marks. No grace time or second attempt is provided.'
-      },
-      {
-        q: 'What is the UP Police Constable salary (pay scale) 2026?',
-        a: 'UP Police Constable salary as per the 7th Pay Commission Pay Matrix is Level 3: Basic Pay ₹21,700 per month. With all allowances including Dearness Allowance (DA), House Rent Allowance (HRA), and other perks, the gross monthly salary ranges approximately from ₹28,000 to ₹35,000 depending on posting location. Sub-Inspector (SI) salary is Level 6: Basic Pay ₹35,400 per month.'
-      },
-      {
-        q: 'How to check UP Police exam city 2026?',
-        a: 'UP Police exam city intimation slip (also called city intimation letter) is released on uppbpb.gov.in approximately 7–10 days before the written examination. Candidates log in with their registration number to view the assigned exam city and district. The actual exam center hall ticket with the complete address is released separately closer to the exam date.'
-      },
-      {
-        q: 'What is the age limit for UP Police Constable 2025 and 2026?',
-        a: 'For UP Police Constable (Civil): Male General candidates — 18 to 25 years; Female General candidates — 18 to 28 years (3-year relaxation). OBC male — up to 28 years; OBC female — up to 31 years. SC/ST male — up to 30 years; SC/ST female — up to 33 years. For Sub-Inspector (SI): 21 to 28 years (General). Age is calculated as on July 1 of the recruitment year.'
+        q: 'When does UP Police SI 2026 close and how many posts are there?',
+        a: 'UP Police SI 2026 covers 1,668 posts and closes on 4 Jan 2027. Verify final submission details on uppbpb.gov.in.'
       }
     ]
   },
@@ -3667,12 +3638,12 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     slug: 'lok-sewa-photo-resize-nepal',
     presetId: 'loksewa-np',
     pageTitle: 'Lok Sewa Aayog Photo Resizer Nepal (Tool Default ≤50 KB) - SignResize',
-    metaDescription: 'Free Lok Sewa Aayog photo resizer for Nepal PSC & TSC forms. Tool default 35×45 mm (350×450 px, ≤50 KB JPG) where PSC notices publish no single official pixel/KB spec.',
+    metaDescription: 'Free Lok Sewa Aayog photo resizer for Nepal PSC & e-Passport forms. Tool default 35×45 mm (350×450 px, ≤50 KB JPG) where PSC notices publish no single official pixel/KB spec.',
     keywords: 'lok sewa aayog photo resizer nepal, nepal passport photo size resizer 50kb, public service commission nepal photo size, e-passport nepal photo editor',
     h1: 'Lok Sewa Aayog Nepal Photo & Signature Resizer (Tool Default ≤ 50 KB)',
-    subheading: 'Tool default preset (35×45 mm / 350×450 px, ≤50 KB JPG) for Public Service Commission Nepal (Lok Sewa Aayog), TSC Teacher Exam, and e-Passport forms. Note: Nepal PSC notices state no single official pixel/KB spec.',
+    subheading: 'Tool default preset (35×45 mm / 350×450 px, ≤50 KB JPG) for Public Service Commission Nepal (Lok Sewa Aayog) and e-Passport forms. Note: Nepal PSC notices state no single official pixel/KB spec. For TSC Teaching Licence (75–200 KB), use the dedicated TSC tool.',
     authority: 'Lok Sewa Aayog (Public Service Commission Nepal)',
-    targetExams: 'Lok Sewa Kharidar, NaSu, Section Officer, TSC Teacher Service Commission, Nepal e-Passport Pre-Enrollment',
+    targetExams: 'Lok Sewa Kharidar, NaSu, Section Officer, Nepal e-Passport Pre-Enrollment',
     relatedTools: ['pradesh-lok-sewa-photo-resize', 'nepal-telecom-photo-signature-resize', 'nea-photo-signature-resize'],
     widthPx: 350,
     heightPx: 450,
@@ -5375,7 +5346,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     ink: 'Photo: light/white background · Signature: black ink on white paper',
     aspectRatioLabel: 'Photo 200×230 px / Sign 140×60 px',
     strictNotice: 'The SBI SCO form will not register your application until the photo, signature, left-hand thumb impression and hand-written declaration are all uploaded as specified. Signatures in CAPITAL LETTERS are not accepted. A live photo is also captured by webcam or phone during registration.',
-    verifiedOn: '2026-12-05',
+    verifiedOn: '2026-12-09',
     sources: [
       { label: 'SBI Advt CRPD/SCO/2026-27/31 (Section H, How to Upload Documents)', url: 'https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708' },
       { label: 'SBI Advt CRPD/SCO/2026-27/32 (Rajbhasha Adhikari)', url: 'https://sbi.bank.in/documents/77530/57941334/30112026_Detail_+ADV_CRPD_SCO_2026_27_32.pdf/d805baf5-13d7-3374-429c-f72596f259b1?t=1796019459598' },
@@ -5405,6 +5376,10 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
       {
         q: 'When do the SBI SCO Advt 31 and 32 applications close?',
         a: 'Advt CRPD/SCO/2026-27/31 (Data Scientist posts) is open 20 Nov – 10 Dec 2026. Advt CRPD/SCO/2026-27/32 (Rajbhasha Adhikari, 21 posts) is open 30 Nov – 20 Dec 2026. Check sbi.bank.in/web/careers for any extension or active dates on other SCO notices.'
+      },
+      {
+        q: 'What is the closing date for SBI SCO Advt CRPD/SCO/2026-27/28 (Security)?',
+        a: 'The extended closing date for SBI SCO Advt CRPD/SCO/2026-27/28 (Manager & Deputy Manager — Security, 60 posts) is confirmed as 12 Dec 2026 (online registration & fee payment; application print closes 27 Dec 2026).'
       },
       {
         q: 'Do I need to upload a live photo as well?',

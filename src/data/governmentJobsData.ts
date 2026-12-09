@@ -719,9 +719,117 @@ export const PAN_INDIA_GOV_JOBS: GovernmentJob[] = [
     toolLabel: 'Resize for UPSSSC'
   },
   {
+    id: 'uksssc-si-advt-85-2026',
+    title: 'UKSSSC Sub-Inspector (SI) Recruitment 2026 (Advt 85/2026)',
+    shortCode: 'UKSSSC SI 85/2026',
+    organization: 'Uttarakhand Subordinate Services Selection Commission (UKSSSC)',
+    category: 'Police',
+    state: 'Uttarakhand',
+    region: 'North',
+    vacancies: '200 Posts',
+    qualification: 'Graduate',
+    qualificationDetail: 'Graduation or post-wise qualification per Advt 85/2026',
+    ageLimit: 'As per UKSSSC Advt 85/2026',
+    lastDate: '2026-12-31',
+    examDate: 'Closes 31 Dec',
+    status: 'Ongoing',
+    badge: 'Closes 31 Dec · 200 Posts',
+    officialUrl: 'https://sssc.uk.gov.in',
+    applicationFee: 'As per UKSSSC Advt 85/2026',
+    notificationSummary: 'UKSSSC SI Advt 85/2026 for 200 posts (closes 31 Dec). Specs are partly verified and sources conflict — confirm live limits on sssc.uk.gov.in.',
+    keyPosts: ['Sub-Inspector (SI)'],
+    selectionSteps: ['Physical Test / Written Exam', 'Document Verification'],
+    photoSpecs: {
+      dimensions: 'Live capture OR 150 × 200 px (conflict)',
+      fileSize: '20–50 KB vs 200–500 KB (conflict)',
+      format: 'JPG / Live Capture',
+      note: 'Sources conflict between live webcam capture and 150×200 px upload; confirm on sssc.uk.gov.in.'
+    },
+    signatureSpecs: {
+      dimensions: '150 × 100 px (partly verified)',
+      fileSize: '10–50 KB vs up to 200 KB (conflict)',
+      format: 'JPG',
+      note: 'Editable preparation preset; confirm exact KB cap on sssc.uk.gov.in.'
+    },
+    toolPresetSlug: 'uksssc-si-signature-resize',
+    toolLabel: 'Prepare for UKSSSC SI 85/2026'
+  },
+  {
+    id: 'uksssc-advt-84-2026',
+    title: 'UKSSSC Advt 84/2026 Uniformed & Group-C Recruitment',
+    shortCode: 'UKSSSC 84/2026',
+    organization: 'Uttarakhand Subordinate Services Selection Commission (UKSSSC)',
+    category: 'Police',
+    state: 'Uttarakhand',
+    region: 'North',
+    vacancies: '1,694 Posts',
+    qualification: '12th Pass',
+    qualificationDetail: '10+2 (Intermediate) or post-wise qualification per Advt 84/2026',
+    ageLimit: 'As per UKSSSC Advt 84/2026',
+    lastDate: '2026-12-25',
+    examDate: 'Closes 25 Dec',
+    status: 'Ongoing',
+    badge: 'Closes 25 Dec · 1,694 Posts',
+    officialUrl: 'https://sssc.uk.gov.in',
+    applicationFee: 'As per UKSSSC Advt 84/2026',
+    notificationSummary: 'UKSSSC Advt 84/2026 for 1,694 posts (closes 25 Dec). Upload specs are unverified and secondary sources conflict — verify on sssc.uk.gov.in.',
+    keyPosts: ['Police Constable', 'Fireman', 'Forest Guard', 'Jail Warder'],
+    selectionSteps: ['Physical Test / Written Exam', 'Document Verification'],
+    photoSpecs: {
+      dimensions: 'Unverified (sources conflict)',
+      fileSize: 'Verify live form',
+      format: 'JPG / Live Capture',
+      note: 'Sources conflict between live webcam capture and 150×200 px upload; confirm on sssc.uk.gov.in.'
+    },
+    signatureSpecs: {
+      dimensions: '150 × 100 px (working preset)',
+      fileSize: '10 KB – 50 KB (unverified)',
+      format: 'JPG',
+      note: 'Editable preparation preset only; confirm exact KB/px limits on sssc.uk.gov.in.'
+    },
+    toolPresetSlug: 'uksssc-photo-signature-resize',
+    toolLabel: 'Prepare for UKSSSC 84/2026'
+  },
+  {
+    id: 'up-police-si-2026',
+    title: 'UP Police Sub-Inspector (SI) Recruitment 2026',
+    shortCode: 'UP Police SI',
+    organization: 'UP Police Recruitment and Promotion Board (UPPRPB)',
+    category: 'Police',
+    state: 'Uttar Pradesh',
+    region: 'North',
+    vacancies: '1,668 Posts',
+    qualification: 'Graduate',
+    qualificationDetail: 'Graduation from a recognized university',
+    ageLimit: '21 to 28 Years (with applicable relaxation)',
+    lastDate: '2027-01-04',
+    examDate: 'Closes 4 Jan',
+    status: 'Ongoing',
+    badge: 'Closes 4 Jan · 1,668 Posts',
+    officialUrl: 'https://uppbpb.gov.in',
+    applicationFee: 'As per UPPRPB SI 2026 notice',
+    notificationSummary: 'UP Police SI 2026 recruitment for 1,668 Sub-Inspector posts. Photo is live capture in the form; signature is 140×60 px, 30–50 KB JPG.',
+    keyPosts: ['Sub-Inspector (SI)'],
+    selectionSteps: ['Written Examination', 'Physical Standard Test (PST) & Document Verification', 'Physical Efficiency Test (PET)'],
+    photoSpecs: {
+      dimensions: 'Live capture in form',
+      fileSize: 'Live camera capture',
+      format: 'Live Capture',
+      note: 'Captured live inside the application form (no photo file upload).'
+    },
+    signatureSpecs: {
+      dimensions: '140 × 60 px',
+      fileSize: '30 KB – 50 KB',
+      format: 'JPG',
+      note: 'Black ink signature on plain white paper.'
+    },
+    toolPresetSlug: 'up-police-si-signature-resize',
+    toolLabel: 'Resize for UP Police SI'
+  },
+  {
     id: 'up-police-constable-si-2026',
-    title: 'UP Police Constable & Sub-Inspector Recruitment 2026',
-    shortCode: 'UP Police Bharti',
+    title: 'UP Police Constable Recruitment 2026',
+    shortCode: 'UP Police Constable',
     organization: 'UP Police Recruitment and Promotion Board (UPPRPB)',
     category: 'Police',
     state: 'Uttar Pradesh',
@@ -866,6 +974,42 @@ export const PAN_INDIA_GOV_JOBS: GovernmentJob[] = [
 
   // --- STATE LEVEL GOV JOBS (Eastern India) ---
   {
+    id: 'bpsc-aedo-2026',
+    title: 'BPSC Assistant Education Development Officer (AEDO) 2026',
+    shortCode: 'BPSC AEDO',
+    organization: 'Bihar Public Service Commission (BPSC)',
+    category: 'State',
+    state: 'Bihar',
+    region: 'East',
+    vacancies: '935 Posts',
+    qualification: 'Graduate',
+    qualificationDetail: 'Graduation from a recognized university (per BPSC AEDO notice)',
+    ageLimit: 'As per BPSC AEDO 2026 notice',
+    lastDate: '2026-12-31',
+    examDate: 'Closes 31 Dec',
+    status: 'Ongoing',
+    badge: 'Closes 31 Dec · 935 Posts',
+    officialUrl: 'https://bpsconline.bihar.gov.in/candidate/login',
+    applicationFee: 'As per BPSC AEDO 2026 notice',
+    notificationSummary: 'BPSC AEDO recruitment for 935 posts (closes 31 Dec). Separate Hindi & English signatures under 20 KB and live photo capture per BPSC manual; Advt-specific pixel specs unverified.',
+    keyPosts: ['Assistant Education Development Officer (AEDO)'],
+    selectionSteps: ['Written Examination', 'Document Verification'],
+    photoSpecs: {
+      dimensions: 'Live capture in BPSC portal',
+      fileSize: 'Live camera capture',
+      format: 'Live Capture',
+      note: 'Captured live inside bpsconline.bihar.gov.in (verify active AEDO form).'
+    },
+    signatureSpecs: {
+      dimensions: '280 × 180 px (editable; manual has pixel conflict)',
+      fileSize: 'Under 20 KB (1–19 KB preset)',
+      format: 'JPG / JPEG',
+      note: 'Separate Hindi & English signatures; Advt-specific pixel limits unverified.'
+    },
+    toolPresetSlug: 'bpsc-aedo-signature-resize',
+    toolLabel: 'Prepare for BPSC AEDO'
+  },
+  {
     id: 'bpsc-cce-teacher-2026',
     title: 'BPSC 70th / 71st CCE & TRE 4.0 Teacher Recruitment 2026',
     shortCode: 'BPSC Bihar',
@@ -887,16 +1031,16 @@ export const PAN_INDIA_GOV_JOBS: GovernmentJob[] = [
     keyPosts: ['Sub-Divisional Officer (SDO)', 'Deputy Superintendent of Police (DSP)', 'Revenue Officer', 'Primary & High School Teacher'],
     selectionSteps: ['BPSC Preliminary Examination (150 Marks)', 'Main Written Exam', 'Interview (for Administrative posts)'],
     photoSpecs: {
-      dimensions: 'Live webcam capture on BPSC portal + uploaded photo',
-      fileSize: 'Under 50 KB',
-      format: 'JPG / JPEG',
-      note: 'Both English and Hindi signatures are required on Bihar portals.'
+      dimensions: 'Live webcam capture on BPSC portal',
+      fileSize: 'Live camera capture',
+      format: 'Live Capture',
+      note: 'BPSC User Manual uses live photo capture inside bpsconline.bihar.gov.in.'
     },
     signatureSpecs: {
-      dimensions: '220 × 100 pixels',
-      fileSize: '15 KB – 25 KB',
+      dimensions: '280 × 180 px (editable; manual has pixel conflict)',
+      fileSize: 'Under 20 KB (1–19 KB preset)',
       format: 'JPG / JPEG',
-      note: 'Separate signatures in English and Hindi required.'
+      note: 'Separate Hindi and English signatures required; confirm exact pixel limits in active form.'
     },
     toolPresetSlug: 'bpsc-signature-resize',
     toolLabel: 'Resize Photo & Sign for BPSC'
