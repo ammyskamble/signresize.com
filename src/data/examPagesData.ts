@@ -5334,7 +5334,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     h1: 'SBI SCO Photo & Signature Resizer (Specialist Cadre Officer 2026)',
     subheading: 'Official upload sizes from SBI Advt CRPD/SCO/2026-27/31 (Data Scientist, closes 10 Dec) and /32 (Rajbhasha Adhikari, closes 20 Dec): photo 200×230 px at 20–50 KB and signature 140×60 px at 10–20 KB, JPG.',
     authority: 'State Bank of India (SBI) — CRPD',
-    targetExams: 'SBI Specialist Cadre Officers: Advt CRPD/SCO/2026-27/31 (Chief Manager, Manager & Deputy Manager — Data Scientist) and CRPD/SCO/2026-27/32 (Rajbhasha Adhikari, 21 posts)',
+    targetExams: 'SBI Specialist Cadre Officers: Advt CRPD/SCO/2026-27/31 (Chief Manager, Manager & Deputy Manager — Data Scientist, 20 posts) and CRPD/SCO/2026-27/32 (Rajbhasha Adhikari, 21 posts)',
     widthPx: 200,
     heightPx: 230,
     widthCm: 3.5,
@@ -5352,7 +5352,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
       { label: 'SBI Advt CRPD/SCO/2026-27/32 (Rajbhasha Adhikari)', url: 'https://sbi.bank.in/documents/77530/57941334/30112026_Detail_+ADV_CRPD_SCO_2026_27_32.pdf/d805baf5-13d7-3374-429c-f72596f259b1?t=1796019459598' },
       { label: 'SBI Careers — Current Openings', url: 'https://sbi.bank.in/web/careers/current-openings' }
     ],
-    relatedTools: ['sbi-clerk-thumb-impression-resize', 'sbi-clerk-handwritten-declaration-resize', 'sbi-po-photo-resize', 'sbi-signature-resize'],
+    relatedTools: ['sbi-sco-data-scientist-photo-signature-resize', 'sbi-clerk-thumb-impression-resize', 'sbi-clerk-handwritten-declaration-resize', 'sbi-po-photo-resize', 'sbi-signature-resize'],
     tips: [
       'Photo: recent colour passport-style picture, 200 × 230 px (preferred), JPG between 20 KB and 50 KB, light or white background.',
       'Signature: sign on white paper with a black ink pen, 140 × 60 px (preferred), JPG between 10 KB and 20 KB. Do not sign in CAPITAL LETTERS.',
@@ -5388,6 +5388,164 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
       {
         q: 'What size should my resume and certificates be?',
         a: 'All documents other than the photograph and signature must be PDFs on A4 pages, each no larger than 500 KB. If a scan is bigger, lower the scanner DPI or colour depth.'
+      }
+    ]
+  },
+  {
+    slug: 'sbi-sco-data-scientist-photo-signature-resize',
+    presetId: 'sbi-sco-data-scientist-photo',
+    pageTitle: 'SBI SCO Data Scientist Photo, Signature & Thumb Resize 2026 — Advt 31 | SignResize',
+    metaDescription: 'Resize photo (200×230 px, 20–50 KB JPG), signature (140×60 px, 10–20 KB) and left thumb impression (240×240 px, 20–50 KB) for SBI Specialist Cadre Officers — Data Scientist (Advt CRPD/SCO/2026-27/31, 20 posts).',
+    keywords: 'sbi sco data scientist photo signature resize, sbi data scientist photo size 2026, sbi specialist cadre officer data scientist upload size, crpd/sco/2026-27/31, sbi sco thumb impression size',
+    h1: 'SBI SCO Data Scientist Photo, Signature & Thumb Resizer (2026)',
+    subheading: 'Official specs for SBI Specialist Cadre Officers — Data Scientist (Advt CRPD/SCO/2026-27/31, 20 posts, window 20 Nov – 10 Dec 2026): Photo 200×230 px (20–50 KB JPG), Signature 140×60 px (10–20 KB), Left Thumb 240×240 px (20–50 KB).',
+    authority: 'State Bank of India (SBI) — CRPD',
+    targetExams: 'SBI Specialist Cadre Officers — Data Scientist (Advt CRPD/SCO/2026-27/31, 20 posts: Chief Manager, Manager & Deputy Manager — Data Scientist)',
+    widthPx: 200,
+    heightPx: 230,
+    widthCm: 3.5,
+    heightCm: 4.5,
+    minKb: 20,
+    maxKb: 50,
+    recommendedKb: 35,
+    dpi: 200,
+    ink: 'Photo: light/white background · Signature: black ink on white paper · Thumb: black/blue ink',
+    aspectRatioLabel: 'Photo 200×230 · Sign 140×60 · Thumb 240×240 px',
+    strictNotice: 'Application window: 20 Nov – 10 Dec 2026 (20 posts). SBI CRPD rejects signatures in CAPITAL LETTERS. Upload Photo (200×230 px, 20–50 KB JPG), Signature (140×60 px, 10–20 KB JPG), Left Thumb Impression (240×240 px, 20–50 KB JPG), and Handwritten Declaration (800×400 px, 50–100 KB JPG).',
+    verifiedOn: '2026-12-10',
+    sources: [
+      { label: 'SBI Advt CRPD/SCO/2026-27/31 (Section H, How to Upload Documents)', url: 'https://sbi.bank.in/documents/77530/57941334/20112026_Final_ADV_CRPD_SCO_2026-27_31.pdf/30ed8874-9669-c1eb-17bd-e8e4dfe534bb?t=1795161793708' },
+      { label: 'SBI Careers — Current Openings', url: 'https://sbi.bank.in/web/careers/current-openings' }
+    ],
+    relatedTools: ['sbi-sco-photo-signature-resize', 'sbi-signature-resize', 'sbi-clerk-thumb-impression-resize', 'sbi-clerk-handwritten-declaration-resize'],
+    tips: [
+      'Photo: recent colour passport-style picture, 200 × 230 px (preferred), 20–50 KB JPG against a light or white background.',
+      'Signature: black ink on white paper, 140 × 60 px (preferred), 10–20 KB JPG. Do not sign in CAPITAL LETTERS.',
+      'Left-hand thumb impression: black or blue ink on white paper, 240 × 240 px at 200 DPI (3 × 3 cm), 20–50 KB JPG.',
+      'Hand-written declaration: in English, black ink on white paper, 800 × 400 px at 200 DPI (10 × 5 cm), 50–100 KB JPG.',
+      'Supporting documents (resume, ID proof, qualification & experience certificates) must be A4 PDFs up to 500 KB each.'
+    ],
+    faqs: [
+      {
+        q: 'What are the exact upload dimensions for SBI SCO Data Scientist (Advt CRPD/SCO/2026-27/31)?',
+        a: 'Per Section H of Advt CRPD/SCO/2026-27/31 (20 posts): Photograph 200 × 230 px (20–50 KB JPG), Signature 140 × 60 px (10–20 KB JPG), and Left Thumb Impression 240 × 240 px at 200 DPI (20–50 KB JPG).'
+      },
+      {
+        q: 'What is the application window and vacancy count for SBI SCO Data Scientist?',
+        a: 'The online application window for SBI Specialist Cadre Officers — Data Scientist (Advt CRPD/SCO/2026-27/31) is 20 Nov 2026 to 10 Dec 2026 for 20 posts across Chief Manager, Manager, and Deputy Manager cadres.'
+      },
+      {
+        q: 'Are signatures in CAPITAL LETTERS accepted on the SBI SCO portal?',
+        a: 'No. State Bank of India strictly rejects signatures written in CAPITAL / BLOCK LETTERS. Sign in running cursive handwriting using black ink on plain white paper.'
+      },
+      {
+        q: 'How do I resize the left thumb impression and handwritten declaration for Advt 31?',
+        a: 'Use the SBI Left Thumb (240 × 240 px, 20–50 KB JPG) and Handwritten Declaration (800 × 400 px, 50–100 KB JPG) tools linked in the Banking Document Suite above.'
+      }
+    ]
+  },
+  {
+    slug: 'rrc-nr-apprentice-photo-signature-resize',
+    presetId: 'rrc-nr-apprentice-photo',
+    pageTitle: 'Northern Railway Act Apprentice Photo, Signature & Thumb Resize (10–50 KB) | SignResize',
+    metaDescription: 'Resize photo, signature, and left thumb impression (10–50 KB JPG) for Northern Railway Act Apprentice (RRC/NR/03/2026, 4,651 training slots, closes 11 Dec 2026 at 23:59 on rrcnr.org).',
+    keywords: 'northern railway act apprentice photo signature resize, rrc nr apprentice photo size 10 to 50 kb, rrcnr.org photo resize, rrc nr 03 2026 apprentice thumb impression size, railway apprentice document resize',
+    h1: 'Northern Railway Act Apprentice Photo, Signature & Thumb Resizer (2026)',
+    subheading: 'Official upload specs for RRC Northern Railway Act Apprentice (RRC/NR/03/2026, 4,651 training slots, closes 11 Dec 2026 at 23:59): Photo, Signature & Left Thumb Impression strictly 10–50 KB JPG on rrcnr.org.',
+    authority: 'Railway Recruitment Cell (RRC) — Northern Railway',
+    targetExams: 'Northern Railway Act Apprentice (Notification RRC/NR/03/2026/Act Apprentice — 4,651 Training Slots across LKO, DLI, UMB, FZR, MB & Jammu)',
+    widthPx: 350,
+    heightPx: 450,
+    widthCm: 3.5,
+    heightCm: 4.5,
+    minKb: 10,
+    maxKb: 50,
+    recommendedKb: 30,
+    dpi: 200,
+    ink: 'Photo: clear colour portrait · Signature & LTI: black or blue ink on white paper',
+    aspectRatioLabel: 'Photo 350×450 · Sign 140×60 · Thumb 240×240 px (editable)',
+    hidePhysicalSize: true,
+    strictNotice: 'Indian Railways Apprenticeship (not a PSC exam) — closes 11 Dec 2026 (23:59). Notification RRC/NR/03/2026 requires Photo, Signature, and Left Thumb Impression in JPG strictly between 10 KB and 50 KB each. Exact pixel dimensions are not mandated in the notice text; signatures in CAPITAL LETTERS are rejected.',
+    verifiedOn: '2026-12-10',
+    sources: [
+      { label: 'RRC Northern Railway Official Portal (rrcnr.org — Notification RRC/NR/03/2026)', url: 'https://www.rrcnr.org/' }
+    ],
+    relatedTools: ['rrb-photo-resize', 'rrb-signature-resize', 'make-signature-background-white', 'photo-resizer'],
+    tips: [
+      'Photograph: recent colour passport photo in JPG strictly 10–50 KB (no caps, goggles, or masks; 350×450 px working canvas).',
+      'Signature: black or blue ink on plain white paper, 10–50 KB JPG. Do not sign in CAPITAL LETTERS.',
+      'Left Thumb Impression (LTI): clear impression on plain white paper, 10–50 KB JPG.',
+      'Supporting certificates: keep 10th marksheet/DOB proof, ITI consolidated/semester marksheets, NCVT/SCVT NTC, and category/PwBD certificates legible (commonly ≤200–500 KB per live rrcnr.org prompt).',
+      'Selection is purely merit-based (average of Class 10th ≥50% + ITI NCVT/SCVT marks) — no written exam or interview.'
+    ],
+    faqs: [
+      {
+        q: 'What is the photo, signature, and left thumb size for Northern Railway Act Apprentice 2026?',
+        a: 'Per Notification No. RRC/NR/03/2026/Act Apprentice on rrcnr.org, your Photograph, Signature, and Left Thumb Impression must each be in JPG/JPEG format strictly between 10 KB and 50 KB. Exact pixel dimensions are not mandated in the notice text.'
+      },
+      {
+        q: 'When is the last date to apply for Northern Railway Act Apprentice (RRC/NR/03/2026)?',
+        a: 'Online applications run from 11 November 2026 to 11 December 2026 (up to 23:59 Hrs) for 4,651 training slots across Lucknow, Delhi, Ambala, Firozpur, Moradabad, and Jammu divisions.'
+      },
+      {
+        q: 'Are signatures in CAPITAL LETTERS accepted on rrcnr.org?',
+        a: 'No. Signatures written in CAPITAL / BLOCK LETTERS are rejected. Sign in running handwriting using dark blue or black ink on plain white paper.'
+      },
+      {
+        q: 'Is there any written exam for Northern Railway Act Apprentice?',
+        a: 'No. This is an Indian Railways apprenticeship under the Apprentices Act, 1961 (not a PSC exam). Selection is strictly merit-based on the average of Class 10th (minimum 50% marks) and ITI (NCVT/SCVT) marks.'
+      },
+      {
+        q: 'Which supporting certificates are needed on rrcnr.org?',
+        a: 'Keep clear scans of your Class 10th marksheet & certificate (DOB proof), ITI semester/consolidated marksheets, NCVT/SCVT National Trade Certificate, and SC/ST/OBC-NCL/EWS/PwBD certificate (if applicable) within the size limit shown on the live rrcnr.org upload screen (typically ≤200–500 KB).'
+      }
+    ]
+  },
+  {
+    slug: 'asrb-technical-assistant-photo-signature-resize',
+    presetId: 'asrb-t3-t4-photo',
+    pageTitle: 'ASRB Technical Assistant T-3 / T-4 Photo & Signature Resize (≤200 KB) | SignResize',
+    metaDescription: 'Resize photo (≤200 KB JPG), signature (≤100 KB JPG), and certificates (≤100 KB) for ASRB Technical Assistant (T-3) & Sr. Technical Assistant (T-4) 2026 (1,393 posts, closes 17 Dec on asrb.gov.in).',
+    keywords: 'asrb technical assistant photo signature resize, asrb t-3 t-4 photo size 200 kb, asrb sr technical assistant signature 100 kb, asrb.gov.in upload guidelines, icar technical assistant 2026',
+    h1: 'ASRB Technical Assistant (T-3 / T-4) Photo & Signature Resizer 2026',
+    subheading: 'ICAR / ASRB Combined Exam 2026 (File No. 2(2)/2025-Exam, 1,393 posts: T-3 1,254 + T-4 139 · closes 17 Dec 2026 at 11:59 PM): Photo ≤200 KB JPG, Signature ≤100 KB JPG, Certificates ≤100 KB.',
+    authority: 'Agricultural Scientists Recruitment Board (ASRB / ICAR)',
+    targetExams: 'ASRB Technical Assistant (T-3 · 1,254 posts) & Senior Technical Assistant (T-4 · 139 posts) — Centralized Combined Exam 2026 (1,393 posts)',
+    widthPx: 350,
+    heightPx: 450,
+    widthCm: 3.5,
+    heightCm: 4.5,
+    minKb: 10,
+    maxKb: 200,
+    recommendedKb: 80,
+    dpi: 200,
+    ink: 'Photo: plain white background, no spectacles · Signature: black or blue ink on white paper',
+    aspectRatioLabel: 'Photo ≤200 KB · Sign ≤100 KB · Docs ≤100 KB (editable)',
+    hidePhysicalSize: true,
+    strictNotice: 'ASRB File No. 2(2)/2025-Exam closes 17 Dec 2026 (11:59 PM; correction 18–20 Dec 2026). Photo max 200 KB JPG (white background, face ≥2/3rd, no spectacles); Signature & Certificates max 100 KB JPG each. Exact pixel dimensions are not mandated in the notice text.',
+    verifiedOn: '2026-12-10',
+    sources: [
+      { label: 'ASRB Official Portal (asrb.gov.in — File No. 2(2)/2025-Exam)', url: 'https://asrb.gov.in/' }
+    ],
+    relatedTools: ['photo-resizer', 'make-signature-background-white', 'upsc-photo-resize', 'upsc-signature-resize'],
+    tips: [
+      'Photograph: recent colour passport photo in JPG/JPEG ≤200 KB on a plain white background, face covering ≥2/3rd of frame, without spectacles.',
+      'Signature: black or blue ink on plain white paper in JPG/JPEG ≤100 KB (running handwriting; avoid CAPITAL letters).',
+      'Supporting Certificates: keep degree, DOB, and category certificate scans ≤100 KB each in JPG/JPEG (or PDF if prompted on the live form).',
+      'Application window: 18 Nov – 17 Dec 2026 (11:59 PM), with correction window 18–20 Dec 2026 and tentative Prelims in Feb 2027.'
+    ],
+    faqs: [
+      {
+        q: 'What is the photo, signature, and document size for ASRB Technical Assistant T-3 / T-4?',
+        a: 'Per ASRB 2026 upload guidelines on asrb.gov.in, the photograph must be ≤200 KB (JPG/JPEG, plain white background, no spectacles, face ≥2/3rd), while the signature and each supporting certificate must be ≤100 KB in JPG/JPEG.'
+      },
+      {
+        q: 'How many vacancies are in ASRB T-3 & T-4 2026 and when does it close?',
+        a: 'ASRB File No. 2(2)/2025-Exam covers 1,393 posts across ICAR institutes and KVKs (1,254 Technical Assistant T-3 + 139 Sr. Technical Assistant T-4). Online applications close on 17 December 2026 (11:59 PM), with corrections open 18–20 December 2026.'
+      },
+      {
+        q: 'Does ASRB mandate exact pixel dimensions for T-3 / T-4 photos?',
+        a: 'No strict pixel dimensions are mandated in the notice text; the portal enforces the 200 KB (photo) and 100 KB (signature/certificates) ceilings. SignResize uses standard 350×450 px and 140×60 px working canvases that you can adjust anytime.'
       }
     ]
   },

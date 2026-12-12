@@ -1,0 +1,222 @@
+---
+// src/pages/bd/cou-admission-photo-signature-resizer.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import { SignatureTool } from '../../components/SignatureTool';
+import FaqSection from '../../components/FaqSection.astro';
+import ExamSpecsTable from '../../components/ExamSpecsTable.astro';
+import CountryBlogSection from '../../components/CountryBlogSection.astro';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "Comilla University (CoU) Admission Photo & Signature Resizer 2026-27 | SignResize";
+const pageDescription = "Preparation photo & signature resizer for Comilla University (CoU) Admission 2026-27 (open 10 Dec – 31 Dec 2026 per Prothom Alo / bdpublicnews). Editable 300×300 px (≤100 KB) photo & 300×80 px (≤60 KB) signature JPG presets; confirm exact limits on cou.ac.bd.";
+const canonicalUrl = "https://signresize.in/bd/cou-admission-photo-signature-resizer/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "comilla university admission photo resize, cou admission 2026-27 photo size, cou admission signature size, cou.ac.bd photo resizer, কুমিল্লা বিশ্ববিদ্যালয় ভর্তি ছবির মাপ";
+
+const couFaqs = [
+  {
+    q: "When do Comilla University (CoU) 2026-27 admission applications open and close?",
+    summary: "Per CoU schedule reports published on 10 December 2026 (Prothom Alo / bdpublicnews), online applications open on 10 December 2026 and close on 31 December 2026.",
+    details: "Always confirm unit-wise dates, fee deadlines, and admit card notices directly on cou.ac.bd or the official CoU admission portal."
+  },
+  {
+    q: "Are the photo and signature pixel/KB sizes for CoU 2026-27 verified?",
+    summary: "No — exact photo and signature pixel/KB limits for CoU 2026-27 are currently unverified against the primary CoU admission circular.",
+    details: "This page loads the standard Bangladesh university baseline (300×300 px ≤100 KB JPG for photo; 300×80 px ≤60 KB JPG for signature) as an editable starting point. If your live CoU form shows different dimensions or KB limits, edit Width, Height, Min KB, and Max KB directly inside the tool."
+  },
+  {
+    q: "How do I resize both my CoU photo and signature on this page?",
+    summary: "Use the Document tab bar above the tool to switch in-place between Photo (300×300 px · ≤100 KB) and Signature (300×80 px · ≤60 KB).",
+    details: "All cropping and compression run locally inside your browser with zero server upload."
+  },
+  {
+    q: "কুমিল্লা বিশ্ববিদ্যালয় (CoU) ভর্তি আবেদনে ছবি ও স্বাক্ষরের মাপ কত?",
+    summary: "কুমিল্লা বিশ্ববিদ্যালয় (CoU) ২০২৬-২৭ ভর্তির আবেদন ১০ ডিসেম্বর ২০২৬ থেকে ৩১ ডিসেম্বর ২০২৬ পর্যন্ত চলবে। প্রাথমিক বিজ্ঞপ্তি থেকে ছবির নির্দিষ্ট মাপ এখনো যাচাই করা হয়নি, তবে সাধারণত ৩০০×৩০০ পিক্সেল (সর্বোচ্চ ১০০ KB) রঙিন ছবি এবং ৩০০×৮০ পিক্সেল (সর্বোচ্চ ৬০ KB) স্বাক্ষর JPG ফরম্যাটে ব্যবহৃত হয়।",
+    details: "আপলোডের আগে cou.ac.bd পোর্টালে প্রদর্শিত নির্দেশনা দেখে প্রয়োজনে টুল থেকে পিক্সেল ও KB পরিবর্তন করে নিন।"
+  }
+];
+---
+
+<!doctype html>
+<html lang="en-BD" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <meta name="author" content="SignResize.in" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+
+    <!-- Hreflang Tags -->
+    <link rel="alternate" hreflang="en-BD" href={canonicalUrl} />
+    <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
+
+    <!-- Open Graph (OG) Meta Tags -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:locale" content="en_BD" />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <!-- Web Fonts & Favicons -->
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#4f46e5" />
+
+    <!-- Schema.org WebApplication JSON-LD -->
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Comilla University (CoU) Admission Photo & Signature Resizer (2026-27)",
+      "url": canonicalUrl,
+      "image": ogImageUrl,
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "description": pageDescription,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "BDT"
+      },
+      "featureList": [
+        "Editable 300x300 px CoU Admission Photo Preparation Preset (≤100 KB JPG)",
+        "Editable 300x80 px CoU Admission Signature Preparation Preset (≤60 KB JPG)",
+        "Zero Server Upload - 100% Browser-Based Privacy"
+      ]
+    })} />
+  </head>
+
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased selection:bg-primary/20 selection:text-primary">
+    <Header />
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <!-- Tool Page Header with Selector Dropdown -->
+      <section class="space-y-4">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="space-y-2">
+            <div class="flex flex-wrap items-center gap-2">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-500/20">
+                <svg class="w-4 h-2.5 rounded-xs shadow-2xs shrink-0 inline-block" viewBox="0 0 20 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="20" height="12" fill="#006a4e" rx="1" />
+                  <circle cx="9" cy="6" r="4" fill="#f42a41" />
+                </svg>
+                <span>Comilla University (cou.ac.bd)</span>
+              </div>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/25">
+                Applications 10 Dec – 31 Dec 2026 · Specs Unverified
+              </span>
+            </div>
+            <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-foreground">
+              Comilla University (CoU) Photo &amp; Signature Resizer <span class="text-primary">(2026-27)</span>
+            </h1>
+            <div class="text-xs font-semibold text-amber-700 dark:text-amber-400">
+              কুমিল্লা বিশ্ববিদ্যালয় (CoU) ভর্তি ২০২৬-২৭ · আবেদন: ১০ ডিসেম্বর – ৩১ ডিসেম্বর ২০২৬ (পোর্টালের নির্ধারিত মাপ যাচাই করে নিন)
+            </div>
+            <p class="text-muted-foreground text-sm sm:text-base max-w-3xl">
+              Preparation resizer for <span class="font-medium text-foreground">Comilla University (CoU) 2026-27</span> (applications opened 10 Dec – 31 Dec 2026, reported by Prothom Alo / bdpublicnews). Exact photo &amp; signature limits are <span class="font-medium text-foreground">unverified against the primary circular</span> — starts at the standard Bangladesh baseline (<span class="font-medium text-foreground">300×300 px ≤100 KB</span> photo, <span class="font-medium text-foreground">300×80 px ≤60 KB</span> signature) with editable px/KB controls.
+            </p>
+          </div>
+
+          <!-- Quick Dropdown Hub Selector -->
+          <div class="w-full md:w-auto min-w-[280px] bg-card p-3 rounded-xl border border-border shadow-sm">
+            <label for="bd-tool-select" class="block text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-1.5">
+              Select Bangladesh Portal Tool:
+            </label>
+            <select
+              id="bd-tool-select"
+              class="w-full bg-background border border-input text-foreground rounded-lg px-3 py-2 text-sm font-medium focus:ring-2 focus:ring-primary focus:outline-none cursor-pointer"
+              onchange="if(this.value) window.location.href=this.value;"
+            >
+              <option value="/bd/">Bangladesh Main Hub</option>
+              <option value="/teletalk-photo-signature-resize/">Teletalk Photo &amp; Signature</option>
+              <option value="/bd/cou-admission-photo-signature-resizer/" selected>Comilla University (CoU 2026-27)</option>
+              <option value="/bd/ju-admission-photo-signature-resizer/">Jahangirnagar University (JU 300×300 / 300×80)</option>
+              <option value="/bd/kuet-admission-photo-signature-resizer/">KUET Admission (300×300 / 300×80)</option>
+              <option value="/bd/buet-admission-photo-signature-resizer/">BUET Admission (350×450 / 300×80)</option>
+              <option value="/bd/agri-cluster-photo-resizer/">Agri Cluster ACAS (≤50 KB JPG)</option>
+              <option value="/bd/medical-admission-photo-resizer/">DGME Medical MBBS/BDS Admission</option>
+              <option value="/bd/bcs-photo-signature-resizer/">BCS &amp; BPSC (300×300 / 300×80 px)</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <!-- Unverified Spec Disclosure & Schedule Block -->
+      <section aria-labelledby="cou-admission-2026-27-heading" class="rounded-2xl border border-amber-500/35 bg-card p-4 sm:p-6 shadow-sm space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="space-y-1">
+            <p class="text-xs font-bold uppercase tracking-wider text-amber-700 dark:text-amber-400">Admission 2026-27 · Unverified Spec Preparation Guide</p>
+            <h2 id="cou-admission-2026-27-heading" class="text-lg sm:text-xl font-bold text-foreground">
+              CoU 2026-27 Schedule &amp; Working Baseline Specifications
+            </h2>
+          </div>
+          <a href="#tool-workspace" class="inline-flex min-h-11 items-center justify-center rounded-xl bg-primary px-4 py-2 text-xs sm:text-sm font-bold text-primary-foreground hover:opacity-90 transition shrink-0">
+            Resize Photo &amp; Signature ↓
+          </a>
+        </div>
+
+        <div class="rounded-xl border border-amber-500/30 bg-amber-500/10 p-3.5 text-xs sm:text-sm text-amber-950 dark:text-amber-100">
+          <strong>Unverified Specification Notice:</strong> Comilla University (CoU) 2026-27 exact photo and signature pixel/KB rules have not been verified from the primary CoU admission circular. Confirm the live upload prompt on <span class="font-mono font-semibold">cou.ac.bd</span> and adjust Width, Height, or KB limits in the tool if needed.
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm">
+          <div class="rounded-xl border border-indigo-500/30 bg-indigo-500/10 p-3 space-y-0.5">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-indigo-800 dark:text-indigo-200">Online Applications</div>
+            <div class="font-bold text-indigo-700 dark:text-indigo-300">10 Dec – 31 Dec 2026</div>
+            <div class="text-xs text-muted-foreground">Reported 10 Dec 2026 by Prothom Alo / bdpublicnews · <span class="font-mono text-foreground">cou.ac.bd</span></div>
+          </div>
+          <div class="rounded-xl border border-border bg-muted/40 p-3 space-y-0.5">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">Working Baseline (Editable)</div>
+            <div class="font-bold text-foreground">Photo 300×300 px (≤100 KB) · Sign 300×80 px (≤60 KB)</div>
+            <div class="text-xs text-muted-foreground">Standard Bangladesh university JPG baseline — editable in Custom Dimensions &amp; Bounds</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Signature Tool Canvas Widget with In-Page Quick Switcher -->
+      <section id="tool-workspace" class="scroll-mt-20 bg-card rounded-2xl p-4 sm:p-6 border border-border shadow-sm">
+        <SignatureTool
+          client:idle
+          initialPresetId="cou-admission-photo-bd"
+          initialMode="photo"
+          quickPresets={[
+            { label: 'Photo (300×300 px · ≤100 KB)', presetId: 'cou-admission-photo-bd' },
+            { label: 'Signature (300×80 px · ≤60 KB)', presetId: 'cou-admission-sign-bd' },
+          ]}
+        />
+      </section>
+
+      <!-- Specifications Table, Country Blog Section & FAQ Section -->
+      <section class="space-y-6">
+        <ExamSpecsTable country="BD" />
+        <CountryBlogSection country="BD" />
+        <FaqSection faqs={couFaqs} title="Frequently Asked Questions (CoU Admission 2026-27)" />
+      </section>
+    </main>
+
+    <Footer />
+  </body>
+</html>

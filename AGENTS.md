@@ -30,4 +30,17 @@ A dual-tier automated publishing pipeline publishes fresh articles daily at **9:
 - **Target Data Source:** [`src/data/blogPostsData.ts`](file:///d:/Testing/sign%20resize/signresize.in/src/data/blogPostsData.ts)
 - **Agent Skill & Protocol:** [`.agents/skills/daily-article-agent/SKILL.md`](file:///d:/Testing/sign%20resize/signresize.in/.agents/skills/daily-article-agent/SKILL.md)
 
+## Exam Preset & Page Installation Rule
+
+Whenever adding or updating any exam preset, exam resizer page, or application window ([`src/data/examPresets.ts`](file:///d:/Testing/sign%20resize/signresize.in/src/data/examPresets.ts), [`src/data/examPagesData.ts`](file:///d:/Testing/sign%20resize/signresize.in/src/data/examPagesData.ts), [`src/data/focusedExamPages.ts`](file:///d:/Testing/sign%20resize/signresize.in/src/data/focusedExamPages.ts), [`src/pages/bd/`](file:///d:/Testing/sign%20resize/signresize.in/src/pages/bd/), [`src/data/applicationWindows.json`](file:///d:/Testing/sign%20resize/signresize.in/src/data/applicationWindows.json)):
+
+1. **Check Top-Ranking SERP Pages:** Search for the exam's photo, signature, thumb, and PDF resize queries to inspect what top-ranking competitor pages offer.
+2. **Identify Gaps & Present a Plan of Action:** Compare SignResize against top-ranking pages and always report any gaps plus a concrete plan of action covering:
+   - Missing presets or in-page `quickPresets` document switcher tabs (Photo / Signature / Thumb / Declaration) in [`src/pages/[exam].astro`](file:///d:/Testing/sign%20resize/signresize.in/src/pages/%5Bexam%5D.astro) or country pages
+   - Spec conflicts or unverified-spec disclosures (`portalExactSpecsVerified: false` unless verified from the primary official circular)
+   - Missing advertisement numbers, post names, keywords, FAQs, or supporting PDF limits
+   - Missing [`src/data/applicationWindows.json`](file:///d:/Testing/sign%20resize/signresize.in/src/data/applicationWindows.json) entries, [`src/data/directoryPresets.ts`](file:///d:/Testing/sign%20resize/signresize.in/src/data/directoryPresets.ts) links, or companion blog guides in [`src/data/blogPostsData.ts`](file:///d:/Testing/sign%20resize/signresize.in/src/data/blogPostsData.ts)
+3. **Fix, Verify & Deploy:** Implement the identified gap fixes immediately, run `npm run verify:specs` and `npm run build`, and deploy (`npm run deploy`) without stopping to ask.
+
+
 

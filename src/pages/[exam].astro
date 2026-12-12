@@ -193,7 +193,7 @@ const bottomBlogPosts = (!isCoastGuard && !isTnpsc) ? relevantBlogPosts.slice(1)
 
     <!-- PWA & Mobile Meta Tags -->
     <meta name="theme-color" content="#4f46e5" />
-    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="apple-mobile-web-app-title" content="SignResize" />
     <link rel="manifest" href="/site.webmanifest" />
@@ -454,6 +454,57 @@ const bottomBlogPosts = (!isCoastGuard && !isTnpsc) ? relevantBlogPosts.slice(1)
           initialPresetId={examData.presetId} 
           initialMode={examData.slug.includes('photo') ? 'photo' : 'signature'} 
           canvasFirst={isStationMaster || isNtpc}
+          quickPresets={
+            examData.slug === 'sbi-sco-data-scientist-photo-signature-resize'
+              ? [
+                  { label: 'Photo (200×230 px · 20–50 KB)', presetId: 'sbi-sco-data-scientist-photo' },
+                  { label: 'Signature (140×60 px · 10–20 KB)', presetId: 'sbi-sco-signature' },
+                  { label: 'Left Thumb (240×240 px · 20–50 KB)', presetId: 'sbi-sco-thumb' },
+                ]
+              : examData.slug === 'sbi-sco-photo-signature-resize'
+                ? [
+                    { label: 'Photo (200×230 px · 20–50 KB)', presetId: 'sbi-sco-photo' },
+                    { label: 'Signature (140×60 px · 10–20 KB)', presetId: 'sbi-sco-signature' },
+                    { label: 'Left Thumb (240×240 px · 20–50 KB)', presetId: 'sbi-sco-thumb' },
+                  ]
+                : examData.slug === 'uksssc-photo-signature-resize'
+                  ? [
+                      { label: 'Signature (150×100 px · 10–50 KB)', presetId: 'uksssc' },
+                      { label: 'Passport Photo (150×200 px · 20–50 KB)', presetId: 'uksssc-photo' },
+                      { label: 'Left Thumb (150×100 px · 10–50 KB)', presetId: 'uksssc-lti' },
+                    ]
+                  : examData.slug === 'uksssc-si-signature-resize'
+                    ? [
+                        { label: 'Signature (150×100 px · 10–50 KB)', presetId: 'uksssc-si' },
+                        { label: 'Passport Photo (150×200 px · 20–50 KB)', presetId: 'uksssc-si-photo' },
+                        { label: 'Left Thumb (150×100 px · 10–50 KB)', presetId: 'uksssc-lti' },
+                      ]
+                    : examData.slug === 'bpsc-aedo-signature-resize'
+                      ? [
+                          { label: 'Hindi / English Signature (280×180 px · < 20 KB)', presetId: 'bpsc-aedo' },
+                          { label: 'Signature (220×100 px · 10–20 KB)', presetId: 'bpsc-aedo-220x100' },
+                          { label: 'Passport Photo (if static upload needed)', presetId: 'passport-photo-general' },
+                        ]
+                      : (examData.slug === 'up-police-signature-resize' || examData.slug === 'up-police-si-photo-signature-resize' || examData.slug === 'up-police-si-signature-resize')
+                        ? [
+                            { label: 'SI 2026 Signature (140×60 px · 30–50 KB)', presetId: 'up-police-si' },
+                            { label: 'Constable / OTR Signature (5–20 KB)', presetId: 'up-police' },
+                            { label: 'OTR Photo (if static upload: 20–50 KB)', presetId: 'up-police-photo' },
+                          ]
+                        : examData.slug === 'rrc-nr-apprentice-photo-signature-resize'
+                          ? [
+                              { label: 'Photo (10–50 KB JPG)', presetId: 'rrc-nr-apprentice-photo' },
+                              { label: 'Signature (10–50 KB JPG)', presetId: 'rrc-nr-apprentice-signature' },
+                              { label: 'Left Thumb (10–50 KB JPG)', presetId: 'rrc-nr-apprentice-lti' },
+                            ]
+                          : examData.slug === 'asrb-technical-assistant-photo-signature-resize'
+                            ? [
+                                { label: 'Photo (≤200 KB JPG)', presetId: 'asrb-t3-t4-photo' },
+                                { label: 'Signature (≤100 KB JPG)', presetId: 'asrb-t3-t4-signature' },
+                                { label: 'Certificate (≤100 KB JPG)', presetId: 'asrb-t3-t4-document' },
+                              ]
+                            : undefined
+          }
         />
       </div>
 
@@ -2544,7 +2595,7 @@ const bottomBlogPosts = (!isCoastGuard && !isTnpsc) ? relevantBlogPosts.slice(1)
             {examData.sources && !examData.slug.includes('photo') && <SignatureCropExamples />}
             <div class="space-y-3 pt-4 border-t border-border">
               <h3 class="text-sm font-bold text-foreground flex items-center gap-2">
-                <span>🛡️</span> {isPreparationGuide ? 'Preparation checklist' : `4 Rules to Avoid ${examData.slug.includes('photo') ? 'Photo' : 'Signature'} Rejection`} for {examData.authority}
+                <span>🛡️</span> {isPreparationGuide ? 'Preparation checklist' : `${examData.tips.length} Rules to Avoid ${examData.slug.includes('photo') ? 'Photo' : 'Signature'} Rejection`} for {examData.authority}
               </h3>
               <ul class="space-y-2 text-xs text-muted-foreground">
                 {examData.tips.map((tip, idx) => (

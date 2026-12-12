@@ -1,13 +1,17 @@
 .exam-alert-bar:has(section[hidden]) { display: none; }
 /* Searchable preset chooser: an inline panel stays clear of the mobile keyboard. */
 .home-workspace .preset-picker { min-width: 0; }
-.home-workspace .preset-picker > * + * { margin-top: 8px; }
-.home-workspace #workspace-exam-select { display: flex; align-items: center; gap: 12px; width: 100%; min-width: 0; min-height: 70px; padding: 12px; text-align: left; border: 1px solid color-mix(in oklab, var(--primary) 35%, var(--border)); border-radius: 12px; background: linear-gradient(110deg, color-mix(in oklab, var(--primary) 7%, var(--card)), var(--card)); color: var(--foreground); cursor: pointer; }
-.home-workspace .preset-picker-icon { display: grid; place-items: center; width: 38px; height: 38px; flex-shrink: 0; border-radius: 10px; background: color-mix(in oklab, var(--primary) 12%, var(--card)); color: var(--primary); }
-.home-workspace .preset-picker-title { flex: 1; min-width: 0; }
-.home-workspace .preset-picker-title small { display: block; color: var(--muted-foreground); font-size: 10px; font-weight: 600; margin-bottom: 3px; }
-.home-workspace .preset-picker-title strong { display: block; font-size: 13px; line-height: 1.4; overflow-wrap: anywhere; }
-.home-workspace .preset-picker-change { font-size: 11px; font-weight: 600; color: var(--primary); }
+.home-workspace .preset-picker > * + * { margin-top: 6px; }
+.home-workspace #workspace-exam-select { display: flex; align-items: center; gap: 10px; width: 100%; min-width: 0; min-height: 46px; padding: 6px 10px; text-align: left; border: 1px solid color-mix(in oklab, var(--primary) 35%, var(--border)); border-radius: 10px; background: linear-gradient(110deg, color-mix(in oklab, var(--primary) 7%, var(--card)), var(--card)); color: var(--foreground); cursor: pointer; }
+.home-workspace .preset-picker-icon { display: grid; place-items: center; width: 28px; height: 28px; flex-shrink: 0; border-radius: 7px; background: color-mix(in oklab, var(--primary) 12%, var(--card)); color: var(--primary); }
+.home-workspace .preset-picker-title { flex: 1; min-width: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; }
+.home-workspace .preset-picker-title strong { font-size: 12.5px; line-height: 1.3; overflow-wrap: anywhere; }
+.home-workspace .preset-inline-meta { font-size: 11px; font-weight: 600; color: var(--primary); white-space: nowrap; }
+.home-workspace .preset-picker-change { font-size: 11px; font-weight: 600; color: var(--primary); shrink: 0; }
+.home-workspace .preset-quick-chips { display: flex; flex-wrap: wrap; gap: 5px; border: 0 !important; padding: 0 !important; background: transparent !important; }
+.home-workspace .preset-quick-chips button { padding: 3px 9px; border-radius: 7px; font-size: 11px; font-weight: 600; border: 1px solid var(--border); background: var(--card); color: var(--foreground); cursor: pointer; transition: border-color 140ms, background 140ms, color 140ms; }
+.home-workspace .preset-quick-chips button:hover { border-color: color-mix(in oklab, var(--primary) 45%, var(--border)); }
+.home-workspace .preset-quick-chips button[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: var(--primary-foreground); font-weight: 700; }
 .home-workspace #workspace-exam-select > svg { flex-shrink: 0; transition: transform 160ms; }
 .home-workspace #workspace-exam-select[aria-expanded="true"] > svg { transform: rotate(180deg); }
 .home-workspace .preset-picker :is(button, input):focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
@@ -18,31 +22,34 @@
 .home-workspace .preset-picker-search button { display: grid; place-items: center; width: 44px; height: 44px; flex-shrink: 0; border-radius: 8px; cursor: pointer; }
 .home-workspace .preset-picker-count, .home-workspace .preset-picker-note { margin: 0; padding: 8px 12px; font-size: 11px; color: var(--muted-foreground); }
 .home-workspace .preset-picker-note { border-top: 1px solid var(--border); }
-.home-workspace .preset-picker-results { max-height: 280px; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
-.home-workspace .preset-picker-option { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; min-height: 64px; padding: 10px 14px; text-align: left; color: var(--foreground); border: 0; border-top: 1px solid var(--border); background: transparent; cursor: pointer; }
+.home-workspace .preset-picker-results { max-height: 280px; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--border); }
+.home-workspace .preset-picker-option { display: flex; align-items: center; justify-content: space-between; gap: 8px; width: 100%; min-height: 48px; padding: 7px 10px; text-align: left; color: var(--foreground); border: 0; background: var(--card); cursor: pointer; }
 .home-workspace .preset-picker-option:hover, .home-workspace .preset-picker-option[aria-pressed="true"] { background: color-mix(in oklab, var(--primary) 8%, var(--card)); color: var(--primary); }
-.home-workspace .preset-picker-option strong { display: block; font-size: 13px; line-height: 1.4; }
-.home-workspace .preset-picker-option small { display: block; font-size: 11px; line-height: 1.6; color: var(--muted-foreground); margin-top: 3px; }
+.home-workspace .preset-picker-option strong { display: block; font-size: 12px; line-height: 1.3; }
+.home-workspace .preset-picker-option small { display: block; font-size: 10.5px; line-height: 1.4; color: var(--muted-foreground); margin-top: 2px; }
+@media (max-width: 639px) {
+  .home-workspace .preset-picker-results { grid-template-columns: 1fr; }
+}
 .home-workspace .preset-picker-option i { font-style: normal; padding-inline: 4px; }
 .home-workspace .preset-picker-empty { padding: 16px; font-size: 13px; line-height: 1.6; }
 .home-workspace .preset-picker-empty button { min-height: 44px; color: var(--primary); text-decoration: underline; }
 /* Calendar cards occupy their own place in the page, leaving the header compact. */
-.home-workspace .application-planner { display: grid; grid-template-columns: 180px minmax(0, 1fr); align-items: center; gap: 20px; padding: 16px 20px; border: 1px solid var(--border); border-radius: 12px; background: var(--card); }
-.application-planner-heading > div > p { font-size: 9px; letter-spacing: .13em; font-weight: 700; color: var(--primary); margin-bottom: 4px; }
-.application-planner-heading h2 { font-size: 18px; font-weight: 700; }
-.application-planner-heading > span { font-size: 11px; color: var(--muted-foreground); }
-.application-date-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; min-width: 0; }
-.application-date-card { display: flex; align-items: center; gap: 12px; padding: 10px 14px; border: 1px solid var(--border); border-radius: 10px; background: color-mix(in oklab, var(--primary) 3%, var(--card)); }
-.application-date-stamp { display: flex; flex-direction: column; align-items: center; justify-content: center; width: 48px; min-height: 58px; flex-shrink: 0; border: 1px solid color-mix(in oklab, var(--primary) 20%, var(--border)); border-radius: 8px; background: var(--card); color: var(--primary); }
-.application-date-stamp span { text-transform: uppercase; font-size: 10px; font-weight: 700; letter-spacing: .07em; }
-.application-date-stamp strong { font-size: 24px; line-height: 1.15; }
-.application-date-info { min-width: 0; }
-.application-date-title { font-size: 13px; font-weight: 700; }
-.application-date-info p { font-size: 11px; color: var(--muted-foreground); margin-top: 3px; }
+.home-workspace .application-planner { display: grid; grid-template-columns: 145px minmax(0, 1fr); align-items: center; gap: 12px; padding: 7px 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--card); }
+.application-planner-heading > div > p { font-size: 8.5px; letter-spacing: .12em; font-weight: 700; color: var(--primary); margin-bottom: 1px; }
+.application-planner-heading h2 { font-size: 14px; font-weight: 700; line-height: 1.2; }
+.application-planner-heading > span { font-size: 10px; color: var(--muted-foreground); }
+.application-date-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 8px; min-width: 0; }
+.application-date-card { display: flex; align-items: center; gap: 8px; padding: 5px 9px; border: 1px solid var(--border); border-radius: 8px; background: color-mix(in oklab, var(--primary) 3%, var(--card)); min-width: 0; }
+.application-date-stamp { display: flex; flex-direction: column; align-items: center; justify-content: center; width: 34px; min-height: 36px; flex-shrink: 0; border: 1px solid color-mix(in oklab, var(--primary) 20%, var(--border)); border-radius: 6px; background: var(--card); color: var(--primary); }
+.application-date-stamp span { text-transform: uppercase; font-size: 8px; font-weight: 700; letter-spacing: .05em; line-height: 1; }
+.application-date-stamp strong { font-size: 15px; line-height: 1.1; }
+.application-date-info { min-width: 0; flex: 1; }
+.application-date-title { font-size: 11.5px; font-weight: 700; line-height: 1.25; display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.application-date-info p { font-size: 10px; line-height: 1.25; color: var(--muted-foreground); margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .application-date-info b { color: var(--primary); font-weight: 600; }
 .application-date-card[data-urgent="true"] { border-color: #d97706; }
-.application-date-source { display: inline-flex; align-items: center; min-height: 28px; font-size: 11px; color: var(--muted-foreground); text-decoration: underline; text-underline-offset: 3px; }
-.application-date-placeholder { min-height: 90px; display: flex; align-items: center; flex-wrap: wrap; gap: 6px; font-size: 12px; color: var(--muted-foreground); }
+.application-date-source { display: inline-flex; align-items: center; min-height: 16px; font-size: 10px; color: var(--muted-foreground); text-decoration: underline; text-underline-offset: 2px; }
+.application-date-placeholder { min-height: 44px; display: flex; align-items: center; flex-wrap: wrap; gap: 6px; font-size: 11px; color: var(--muted-foreground); }
 @media (max-width: 767px) {
   .home-workspace .application-planner { grid-template-columns: 1fr; gap: 12px; padding: 14px; }
   .application-planner-heading { display: flex; align-items: center; justify-content: space-between; gap: 8px; }

@@ -422,14 +422,14 @@
   },
   {
     "id": "sbi-sco-31-2026",
-    "title": "SBI SCO Advt CRPD/SCO/2026-27/31 (Data Scientist)",
+    "title": "SBI SCO Advt CRPD/SCO/2026-27/31 (Data Scientist · 20 posts)",
     "label": "SBI SCO 31",
     "opensOn": "2026-11-20",
     "closesOn": "2026-12-10",
     "closingTime": null,
-    "toolUrl": "/sbi-sco-photo-signature-resize/",
+    "toolUrl": "/sbi-sco-data-scientist-photo-signature-resize/",
     "sourceUrl": "https://sbi.bank.in/web/careers/current-openings",
-    "verifiedOn": "2026-12-05",
+    "verifiedOn": "2026-12-10",
     "verification": "SBI Advt CRPD/SCO/2026-27/31, Section H upload specs"
   },
   {
@@ -503,5 +503,113 @@
     "sourceUrl": "https://admission.kuet.ac.bd/",
     "verifiedOn": "2026-12-02",
     "verification": "KUET Admission Guidelines 2026–27 §3 + §15 (closes 10 Dec 2026, 5:00 PM; test 8 Jan 2027)"
+  },
+  {
+    "id": "uksssc-84-2026",
+    "title": "UKSSSC Uniformed Group-C Advt 84/2026 (Constable, PAC/IRB, Fireman, Forest Guard, Jail Warder · 1,694 posts)",
+    "label": "UKSSSC 84/2026",
+    "opensOn": "2026-12-01",
+    "closesOn": "2026-12-25",
+    "closingTime": null,
+    "toolUrl": "/uksssc-photo-signature-resize/",
+    "sourceUrl": "https://sssc.uk.gov.in",
+    "verifiedOn": "2026-12-10",
+    "verification": "UKSSSC Advt 84/2026, sssc.uk.gov.in; confirmed 10 Dec (closes 25 Dec 2026; some guides say 30 Dec — unverified)"
+  },
+  {
+    "id": "uksssc-85-2026",
+    "title": "UKSSSC Advt 85/2026 (SI & related · 200 posts)",
+    "label": "UKSSSC 85/2026 (SI)",
+    "opensOn": "2026-12-01",
+    "closesOn": "2026-12-31",
+    "closingTime": null,
+    "toolUrl": "/uksssc-si-signature-resize/",
+    "sourceUrl": "https://sssc.uk.gov.in",
+    "verifiedOn": "2026-12-10",
+    "verification": "UKSSSC Advt 85/2026 (Sub-Inspector & related, 200 posts), sssc.uk.gov.in; closes 31 Dec 2026"
+  },
+  {
+    "id": "bpsc-aedo-16-2026",
+    "title": "BPSC AEDO Advt 16/2026 (Bihar · 935 posts)",
+    "label": "BPSC AEDO 16/2026",
+    "opensOn": "2026-12-01",
+    "closesOn": "2026-12-31",
+    "closingTime": null,
+    "toolUrl": "/bpsc-aedo-signature-resize/",
+    "sourceUrl": "https://bpsconline.bihar.gov.in/",
+    "verifiedOn": "2026-12-10",
+    "verification": "BPSC AEDO Advt 16/2026 (Bihar, 935 posts, closes 31 Dec 2026); bpsconline.bihar.gov.in"
+  },
+  {
+    "id": "up-police-si-2026",
+    "title": "UP Police SI & equivalent (SI Civil 115 · Platoon Commander PAC 1,513 · SSF 40)",
+    "label": "UP Police SI 2026",
+    "opensOn": "2026-12-05",
+    "closesOn": "2027-01-04",
+    "closingTime": null,
+    "toolUrl": "/up-police-si-photo-signature-resize/",
+    "sourceUrl": "https://uppbpb.gov.in/",
+    "verifiedOn": "2026-12-10",
+    "verification": "UP Police Recruitment notice PRPB-B-25/2026 (1,668 posts: SI Civil Police 115, Platoon Commander PAC 1,513, SSF 40; opens 5 Dec 2026, closes 4 Jan 2027, fee reconciliation to 7 Jan 2027; signature 140×60 px, 30–50 KB JPG; photo is live capture)"
+  },
+  {
+    "id": "bd-cou-admission-2026",
+    "title": "Comilla University (CoU) Admission 2026–27",
+    "label": "CoU Admission (BD)",
+    "opensOn": "2026-12-10",
+    "closesOn": "2026-12-31",
+    "closingTime": null,
+    "toolUrl": "/bd/cou-admission-photo-signature-resizer/",
+    "sourceUrl": "https://www.cou.ac.bd/",
+    "verifiedOn": "2026-12-10",
+    "verification": "CoU 2026-27 schedule reported 10 Dec 2026 by Prothom Alo / bdpublicnews (opens 10 Dec, closes 31 Dec 2026; photo/signature specs unverified)"
+  },
+  {
+    "id": "bd-cu-admission-2026",
+    "title": "Chittagong University (CU) Admission 2026–27",
+    "label": "CU Admission (BD)",
+    "opensOn": "2026-12-10",
+    "closesOn": "2027-01-10",
+    "closingTime": null,
+    "toolUrl": "/bd/cu-admission-photo-signature-resizer/",
+    "sourceUrl": "https://admission.cu.ac.bd/",
+    "verifiedOn": "2026-12-10",
+    "verification": "University of Chittagong (admission.cu.ac.bd) 2026-27: opened 10 Dec 2026, closes 10 Jan 2027 (fee by 12 Jan 2027); photo 500×500 px ≤200 KB, signature 300×80 px ≤150 KB"
+  },
+  {
+    "id": "rrc-nr-apprentice-2026",
+    "title": "Northern Railway Act Apprentice (RRC/NR/03/2026 · 4,651 slots)",
+    "label": "RRC NR Apprentice",
+    "opensOn": "2026-11-11",
+    "closesOn": "2026-12-11",
+    "closingTime": "23:59",
+    "toolUrl": "/rrc-nr-apprentice-photo-signature-resize/",
+    "sourceUrl": "https://www.rrcnr.org/",
+    "verifiedOn": "2026-12-10",
+    "verification": "Notification No. RRC/NR/03/2026/Act Apprentice (4,651 training slots across LKO, DLI, UMB, FZR, MB, Jammu; closes 11 Dec 2026, 23:59; photo/sign/LTI 10–50 KB JPG)"
+  },
+  {
+    "id": "asrb-t3-t4-2026",
+    "title": "ASRB Technical Assistant T-3 / T-4 (ICAR · 1,393 posts)",
+    "label": "ASRB T-3 / T-4",
+    "opensOn": "2026-11-18",
+    "closesOn": "2026-12-17",
+    "closingTime": "23:59",
+    "toolUrl": "/asrb-technical-assistant-photo-signature-resize/",
+    "sourceUrl": "https://asrb.gov.in/",
+    "verifiedOn": "2026-12-10",
+    "verification": "ASRB File No. 2(2)/2025-Exam (1,393 posts: T-3 1,254 + T-4 139; closes 17 Dec 2026, 11:59 PM; correction 18–20 Dec; Prelims Feb 2027; photo ≤200 KB, sign/docs ≤100 KB JPG)"
+  },
+  {
+    "id": "np-army-sainya-2026",
+    "title": "Nepali Army Sainya & Trade Followers (5,778 vacancies)",
+    "label": "Nepali Army Sainya (NP)",
+    "opensOn": "2026-11-25",
+    "closesOn": "2026-12-24",
+    "closingTime": null,
+    "toolUrl": "/np/#nepali-army-sainya",
+    "sourceUrl": "https://recruitment.nepalarmy.mil.np/",
+    "verifiedOn": "2026-12-10",
+    "verification": "Nepali Army Sainya & Trade Followers (5,778 vacancies; closes 24 Dec 2026, double fee 31 Dec; pre-registration on recruitment.nepalarmy.mil.np + physical passport photo submission at 33 recruitment centres)"
   }
 ]

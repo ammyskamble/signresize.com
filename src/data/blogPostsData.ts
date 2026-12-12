@@ -94,6 +94,1015 @@ const redirectedBlogPostSlugs = new Set([
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "asrb-technical-assistant-t3-t4-2026-photo-signature-200kb-guide",
+    title: "ASRB Technical Assistant (T-3 & T-4) 2026 Photo (≤200 KB), Sign & Certificate Guide",
+    metaTitle: "ASRB T-3 & T-4 2026 Photo <=200 KB, Sign <=100 KB & Vacancy Guide",
+    metaDescription: "ASRB Technical Assistant (T-3: 1,254) & Sr. Technical Assistant (T-4: 139) 2026 (1,393 posts, closes 17 Dec on asrb.gov.in): Photo <=200 KB JPG, Signature <=100 KB JPG & Certificates <=100 KB.",
+    excerpt: "Complete guide for ASRB Combined Exam 2026 (File No. 2(2)/2025-Exam, 1,393 ICAR posts, closes 17 Dec): T-3 vs T-4 vacancy breakdown, 18–20 Dec correction dates, and Photo (≤200 KB) / Sign (≤100 KB) rules.",
+    category: "Exam Alerts",
+    country: "IN",
+    ogImage: "https://signresize.in/og-image.png",
+    publishDate: "Dec 10, 2026",
+    publishTime: "07:25 PM IST",
+    lastUpdated: "Dec 10, 2026",
+    deployedAt: "Dec 10, 2026 • 07:25 PM IST",
+    author: "SignResize Technical Editorial Desk",
+    authorRole: "ICAR & Central Govt Exam Upload Compliance Team",
+    readTime: "10 min read",
+    featured: true,
+    tags: [
+      "ASRB Technical Assistant 2026",
+      "ASRB T-3 T-4 Photo 200KB",
+      "asrb.gov.in Upload Rules",
+      "ICAR Technical Assistant 1393",
+      "ASRB File No 2(2)/2025-Exam"
+    ],
+    relatedExamPreset: "asrb-t3-t4-photo",
+    guideTool: {
+      href: "/asrb-technical-assistant-photo-signature-resize/",
+      label: "ASRB T-3 / T-4 Photo, Signature & Certificate Resizer",
+      buttonText: "Open ASRB T-3 / T-4 Resizer →",
+      stickyButtonText: "Resize ASRB Files →"
+    },
+    quickFacts: [
+      { label: "Notification", value: "ASRB File No. 2(2)/2025-Exam (asrb.gov.in)" },
+      { label: "Total Vacancies", value: "1,393 Posts (T-3: 1,254 · T-4: 139 across ICAR & KVKs)" },
+      { label: "Apply & Correction", value: "18 Nov – 17 Dec 2026 (11:59 PM) · Correction: 18–20 Dec 2026" },
+      { label: "Tentative Prelims", value: "February 2027 · Age: 21–30 Years (as of 17 Dec 2026)" },
+      { label: "Upload Limits", value: "Photo ≤200 KB JPG · Signature & Certificates ≤100 KB JPG" }
+    ],
+    faqs: [
+      {
+        question: "What are the photo and signature limits for ASRB T-3 & T-4 2026?",
+        answer: "Photograph must be JPG/JPEG ≤200 KB on a plain white background (face ≥2/3rd of frame, no spectacles). Signature and each supporting certificate must be JPG/JPEG ≤100 KB."
+      },
+      {
+        question: "When is the last date and correction window for ASRB 2026?",
+        answer: "Online applications and fee payment close on 17 December 2026 (11:59 PM), and the correction window runs from 18 to 20 December 2026."
+      },
+      {
+        question: "Is there any interview for ASRB Technical Assistant T-3 or T-4?",
+        answer: "No. There is no interview. Selection consists of Paper-I (Prelims, qualifying) followed by Paper-II (Mains, 300 marks), and final merit is decided solely by Paper-II Mains marks + document verification."
+      }
+    ],
+    contentHtml: `
+      <p>The <strong>Agricultural Scientists Recruitment Board (ASRB)</strong> is closing online applications for the <strong>Centralized Combined Examination 2026 (File No. 2(2)/2025-Exam)</strong> on <strong>17 December 2026 (11:59 PM)</strong> at <a href="https://asrb.gov.in/" target="_blank" rel="noopener noreferrer">asrb.gov.in</a>. The recruitment covers <strong>1,393 Technical Assistant (T-3) and Senior Technical Assistant (T-4)</strong> posts across ICAR institutes and Krishi Vigyan Kendras (KVKs).</p>
+
+      <figure class="my-6">
+        <img src="/images/ibps-photo-signature-spec.svg" alt="Passport Photo and Signature Framing Guide for ASRB T-3 and T-4" class="w-full rounded-xl border border-border shadow-xs" loading="lazy" />
+        <figcaption class="text-xs text-muted-foreground mt-2 text-center">ASRB T-3 &amp; T-4 framing guide: plain white background without spectacles (≤200 KB JPG photo) and clean running signature (≤100 KB JPG).</figcaption>
+      </figure>
+
+      <h2>1. ASRB T-3 &amp; T-4 2026 Notification Summary &amp; Schedule</h2>
+      <div class="overflow-x-auto my-4">
+        <table class="w-full text-left border-collapse border border-border text-sm">
+          <thead class="bg-muted">
+            <tr>
+              <th class="p-3 border border-border">Notification Detail</th>
+              <th class="p-3 border border-border">Official Schedule / Rule</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Examination &amp; File No.</td>
+              <td class="p-3 border border-border">Centralized Combined Exam 2026 — <code>File No. 2(2)/2025-Exam</code></td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Vacancies (1,393 Total)</td>
+              <td class="p-3 border border-border"><strong>Technical Assistant (T-3, ICAR Institutes): 1,254</strong> · <strong>Sr. Technical Assistant (T-4, KVKs): 139</strong></td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Application &amp; Fee Deadline</td>
+              <td class="p-3 border border-border"><strong>18 November 2026 – 17 December 2026 (11:59 PM)</strong></td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Correction Window</td>
+              <td class="p-3 border border-border"><strong>18 December – 20 December 2026</strong></td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Tentative Prelims Date</td>
+              <td class="p-3 border border-border">February 2027 (Two-tier CBT; <strong>No Interview</strong>)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>2. Salary &amp; 7th CPC Pay Level (T-3 vs. T-4)</h2>
+      <div class="overflow-x-auto my-4">
+        <table class="w-full text-left border-collapse border border-border text-sm">
+          <thead class="bg-muted">
+            <tr>
+              <th class="p-3 border border-border">Post &amp; Posting</th>
+              <th class="p-3 border border-border">Vacancies</th>
+              <th class="p-3 border border-border">7th CPC Pay Level</th>
+              <th class="p-3 border border-border">Basic Pay Matrix</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Technical Assistant (T-3) — ICAR Institutes</td>
+              <td class="p-3 border border-border"><strong>1,254</strong></td>
+              <td class="p-3 border border-border">Level 5</td>
+              <td class="p-3 border border-border"><strong>₹29,200 – ₹92,300</strong> (+ DA, HRA, TA)</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Senior Technical Assistant (T-4) — KVKs</td>
+              <td class="p-3 border border-border"><strong>139</strong></td>
+              <td class="p-3 border border-border">Level 6</td>
+              <td class="p-3 border border-border"><strong>₹35,400 – ₹1,12,400</strong> (+ DA, HRA, TA)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>3. Application Fee (Single Post vs. Both Posts) &amp; Age Relaxation</h2>
+      <div class="overflow-x-auto my-4">
+        <table class="w-full text-left border-collapse border border-border text-sm">
+          <thead class="bg-muted">
+            <tr>
+              <th class="p-3 border border-border">Category</th>
+              <th class="p-3 border border-border">Single Post (T-3 or T-4)</th>
+              <th class="p-3 border border-border">Both Posts (T-3 + T-4)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="p-3 border border-border font-semibold">Unreserved (UR) / General</td><td class="p-3 border border-border">₹300</td><td class="p-3 border border-border">₹600</td></tr>
+            <tr><td class="p-3 border border-border font-semibold">OBC (NCL) / EWS</td><td class="p-3 border border-border">₹150</td><td class="p-3 border border-border">₹300</td></tr>
+            <tr><td class="p-3 border border-border font-semibold">SC / ST / PwBD / Women / Transgender / ESM</td><td class="p-3 border border-border"><strong>₹0 (Exempted)</strong></td><td class="p-3 border border-border"><strong>₹0 (Exempted)</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul>
+        <li><strong>Age Limit (as of 17 Dec 2026):</strong> 21 to 30 years (UR). Relaxations: <strong>SC/ST +5 yrs</strong>, <strong>OBC-NCL +3 yrs</strong>, <strong>PwBD +10 yrs</strong>, <strong>Ex-Servicemen (service + 3 yrs)</strong>, <strong>In-service ICAR Technical Staff (up to 40 yrs UR)</strong>, and <strong>ICAR RAs/SRFs (contractual service up to 16 yrs 3 months)</strong>.</li>
+      </ul>
+
+      <h2>4. Selection Process &amp; Exam Pattern (Prelims + Mains, No Interview)</h2>
+      <p>Selection consists of <strong>Paper-I (Prelims — Qualifying)</strong>, <strong>Paper-II (Mains — Merit Deciding)</strong>, and <strong>Document Verification</strong>. There is <strong>no interview</strong>.</p>
+      <div class="overflow-x-auto my-4">
+        <table class="w-full text-left border-collapse border border-border text-sm">
+          <thead class="bg-muted">
+            <tr>
+              <th class="p-3 border border-border">Paper-I (Prelims — 1 Hr, 100 Marks, −0.25)</th>
+              <th class="p-3 border border-border">Questions / Marks</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="p-3 border border-border">1. General Knowledge</td><td class="p-3 border border-border">25 Qs / 25 Marks</td></tr>
+            <tr><td class="p-3 border border-border">2. General English</td><td class="p-3 border border-border">25 Qs / 25 Marks</td></tr>
+            <tr><td class="p-3 border border-border">3. Quantitative Aptitude</td><td class="p-3 border border-border">25 Qs / 25 Marks</td></tr>
+            <tr><td class="p-3 border border-border">4. General Agriculture</td><td class="p-3 border border-border">25 Qs / 25 Marks</td></tr>
+            <tr><td class="p-3 border border-border font-semibold">Paper-II (Mains — 2 Hrs, 300 Marks, −1.00)</td><td class="p-3 border border-border"><strong>100 Domain MCQs (3 marks each; 1/3rd negative)</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><strong>10 Mains Functional Groups:</strong> Agriculture, Animal Science, Fisheries Science, Home/Community Science, Civil Engineering, Agricultural Engineering, Electrical Engineering, Electronics &amp; Instrumentation, Library Information Science, and Information Technology (IT).</p>
+
+      <h2>5. Photo, Signature &amp; Certificate Upload Matrix</h2>
+      <div class="overflow-x-auto my-4">
+        <table class="w-full text-left border-collapse border border-border text-sm">
+          <thead class="bg-muted">
+            <tr>
+              <th class="p-3 border border-border">Upload Slot</th>
+              <th class="p-3 border border-border">Max File Size</th>
+              <th class="p-3 border border-border">Format &amp; Portal Rules</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Photograph</td>
+              <td class="p-3 border border-border"><strong>≤ 200 KB JPG</strong></td>
+              <td class="p-3 border border-border">Plain white background, face ≥2/3rd of frame, <strong>no spectacles/glasses</strong> (350×450 px working canvas).</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Signature</td>
+              <td class="p-3 border border-border"><strong>≤ 100 KB JPG</strong></td>
+              <td class="p-3 border border-border">Black or blue ink on plain white paper, running handwriting (140×60 px working canvas).</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Supporting Certificates</td>
+              <td class="p-3 border border-border"><strong>≤ 100 KB each</strong></td>
+              <td class="p-3 border border-border">Degree, DOB, and category scans in JPG/JPEG (or PDF if prompted on <code>asrb.gov.in</code>).</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <figure class="my-6">
+        <img src="/images/ibps-signature-capital-letters-rule.svg" alt="Running Cursive Signature Rule vs Capital Letters Rejection" class="w-full rounded-xl border border-border shadow-xs" loading="lazy" />
+      </figure>
+
+      <h2>6. Resize All 3 Uploads in One Workspace</h2>
+      <p>Open our <a href="/asrb-technical-assistant-photo-signature-resize/">ASRB Technical Assistant (T-3 / T-4) Resizer</a> and use the in-page <strong>Document</strong> tabs to switch between Photo (≤200 KB), Signature (≤100 KB), and Certificate Scan (≤100 KB) locally in your browser.</p>
+    `
+  },
+  {
+    slug: "rrc-nr-act-apprentice-2026-photo-signature-lti-10-50kb-guide",
+    title: "Northern Railway Act Apprentice (RRC/NR/03/2026) Photo, Signature & LTI (10–50 KB) Guide",
+    metaTitle: "Northern Railway Act Apprentice 2026 Photo, Sign & LTI (10-50 KB) Guide",
+    metaDescription: "RRC Northern Railway Act Apprentice (RRC/NR/03/2026, 4,651 training slots, closes 11 Dec 2026 at 23:59): resize Photo, Signature & Left Thumb to 10-50 KB JPG, plus division-wise vacancy & merit rules.",
+    excerpt: "Complete guide for Northern Railway Act Apprentice (RRC/NR/03/2026, 4,651 slots, closes 11 Dec 2026): division-wise vacancies (LKO, DLI, UMB, FZR, MB, Jammu), 10th + ITI merit selection, and 10–50 KB JPG upload rules.",
+    category: "Exam Alerts",
+    country: "IN",
+    ogImage: "https://signresize.in/og-image.png",
+    publishDate: "Dec 10, 2026",
+    publishTime: "04:55 PM IST",
+    lastUpdated: "Dec 10, 2026",
+    deployedAt: "Dec 10, 2026 • 04:55 PM IST",
+    author: "SignResize Technical Editorial Desk",
+    authorRole: "Indian Railways & RRC Document Compliance Team",
+    readTime: "10 min read",
+    featured: true,
+    tags: [
+      "Northern Railway Act Apprentice",
+      "RRC/NR/03/2026",
+      "rrcnr.org Photo Resize",
+      "Railway Apprentice 10 to 50 KB",
+      "RRC NR 4651 Vacancies"
+    ],
+    relatedExamPreset: "rrc-nr-apprentice-photo",
+    guideTool: {
+      href: "/rrc-nr-apprentice-photo-signature-resize/",
+      label: "Northern Railway Act Apprentice Photo, Sign & LTI Resizer (10–50 KB)",
+      buttonText: "Open RRC NR Resizer →",
+      stickyButtonText: "Resize RRC NR Files →"
+    },
+    quickFacts: [
+      { label: "Notification", value: "RRC/NR/03/2026/Act Apprentice (rrcnr.org)" },
+      { label: "Training Slots", value: "4,651 Slots (Apprentices Act, 1961 — not a PSC exam)" },
+      { label: "Apply Deadline", value: "11 Nov – 11 Dec 2026 (23:59 Hrs) · Merit List Feb 2027" },
+      { label: "Eligibility & Fee", value: "10th (≥50%) + ITI (NCVT/SCVT) · ₹100 (SC/ST/PwBD/Female Nil)" },
+      { label: "Photo, Sign & LTI", value: "10 KB to 50 KB JPG each (no CAPITAL letter signatures)" }
+    ],
+    faqs: [
+      {
+        question: "What is the photo, signature, and left thumb size for Northern Railway Act Apprentice?",
+        answer: "Notification RRC/NR/03/2026 requires Photograph, Signature, and Left Thumb Impression (LTI) in JPG/JPEG strictly between 10 KB and 50 KB each. Exact pixel dimensions are not mandated in the notice text."
+      },
+      {
+        question: "When does the RRC Northern Railway Act Apprentice 2026 form close?",
+        answer: "Online applications close on 11 December 2026 at 23:59 Hrs on rrcnr.org, with the merit list expected in February 2027."
+      },
+      {
+        question: "How is selection done for Northern Railway Act Apprentice?",
+        answer: "There is no written exam or interview. Selection is purely merit-based on the average percentage of Class 10th (minimum 50% aggregate) and ITI (NCVT/SCVT) marks."
+      }
+    ],
+    contentHtml: `
+      <p><strong>Railway Recruitment Cell (RRC), Northern Railway</strong> is closing online applications for <strong>Notification No. RRC/NR/03/2026/Act Apprentice</strong> on <strong>11 December 2026 (23:59 Hrs)</strong> at <a href="https://www.rrcnr.org/" target="_blank" rel="noopener noreferrer">rrcnr.org</a>. This is an <strong>Indian Railways apprenticeship engagement</strong> under the Apprentices Act, 1961 (not a PSC exam) covering <strong>4,651 training slots</strong> across six divisions.</p>
+
+      <figure class="my-6">
+        <img src="/images/rrb-ntpc-portal-upload-checklist.svg" alt="Railway Recruitment Cell Photo, Signature and Left Thumb Upload Checklist" class="w-full rounded-xl border border-border shadow-xs" loading="lazy" />
+        <figcaption class="text-xs text-muted-foreground mt-2 text-center">RRC Northern Railway Act Apprentice (RRC/NR/03/2026) upload checklist: Photo, Signature &amp; LTI in JPG strictly 10–50 KB each.</figcaption>
+      </figure>
+
+      <h2>1. RRC/NR/03/2026 Notification Summary &amp; Important Dates</h2>
+      <div class="overflow-x-auto my-4">
+        <table class="w-full text-left border-collapse border border-border text-sm">
+          <thead class="bg-muted">
+            <tr>
+              <th class="p-3 border border-border">Notification Detail</th>
+              <th class="p-3 border border-border">Official Schedule / Rule</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Notification Number</td>
+              <td class="p-3 border border-border"><code>RRC/NR/03/2026/Act Apprentice</code> (dated 6 Nov 2026)</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Application Window</td>
+              <td class="p-3 border border-border"><strong>11 November 2026 – 11 December 2026 (23:59 Hrs)</strong></td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Expected Merit List</td>
+              <td class="p-3 border border-border">February 2027 (No written exam or interview)</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Eligibility &amp; Age</td>
+              <td class="p-3 border border-border">Class 10th (≥50% aggregate) + ITI (NCVT/SCVT) · Age 15–24 years as of 11 Dec 2026</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Application Fee</td>
+              <td class="p-3 border border-border">₹100 (General/OBC/EWS) · Nil for SC/ST/PwBD/Female</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>2. Division-Wise Training Slots Breakdown (4,651 Slots)</h2>
+      <div class="overflow-x-auto my-4">
+        <table class="w-full text-left border-collapse border border-border text-sm">
+          <thead class="bg-muted">
+            <tr>
+              <th class="p-3 border border-border">Northern Railway Division / Cluster</th>
+              <th class="p-3 border border-border">Training Slots</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="p-3 border border-border">Lucknow (LKO)</td><td class="p-3 border border-border"><strong>1,525</strong></td></tr>
+            <tr><td class="p-3 border border-border">Delhi (DLI)</td><td class="p-3 border border-border"><strong>1,312</strong></td></tr>
+            <tr><td class="p-3 border border-border">Ambala (UMB)</td><td class="p-3 border border-border"><strong>979</strong></td></tr>
+            <tr><td class="p-3 border border-border">Firozpur (FZR)</td><td class="p-3 border border-border"><strong>740</strong></td></tr>
+            <tr><td class="p-3 border border-border">Moradabad (MB)</td><td class="p-3 border border-border"><strong>63</strong></td></tr>
+            <tr><td class="p-3 border border-border">Jammu</td><td class="p-3 border border-border"><strong>32</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>3. Photo, Signature &amp; Left Thumb Upload Matrix (10–50 KB JPG)</h2>
+      <div class="overflow-x-auto my-4">
+        <table class="w-full text-left border-collapse border border-border text-sm">
+          <thead class="bg-muted">
+            <tr>
+              <th class="p-3 border border-border">Document Slot</th>
+              <th class="p-3 border border-border">File Size &amp; Format</th>
+              <th class="p-3 border border-border">Working Canvas &amp; Rules</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Photograph</td>
+              <td class="p-3 border border-border"><strong>10–50 KB JPG</strong></td>
+              <td class="p-3 border border-border">Recent colour passport photo (350×450 px canvas); no caps, goggles, or masks.</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Signature</td>
+              <td class="p-3 border border-border"><strong>10–50 KB JPG</strong></td>
+              <td class="p-3 border border-border">Dark blue/black ink on white paper (140×60 px canvas); <strong>no CAPITAL LETTERS</strong>.</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Left Thumb Impression (LTI)</td>
+              <td class="p-3 border border-border"><strong>10–50 KB JPG</strong></td>
+              <td class="p-3 border border-border">Clear impression on white paper (240×240 px canvas).</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <figure class="my-6">
+        <img src="/images/rrb-signature-rejection-checklist.svg" alt="Railway Signature Rejection Checklist: No Capital Letters, Clean White Paper" class="w-full rounded-xl border border-border shadow-xs" loading="lazy" />
+      </figure>
+
+      <h2>4. Resize All 3 Uploads in One Workspace</h2>
+      <p>Open our <a href="/rrc-nr-apprentice-photo-signature-resize/">Northern Railway Act Apprentice Resizer</a> and use the in-page <strong>Document</strong> tabs to switch between Photo, Signature, and Left Thumb Impression — all compressed to <strong>10–50 KB JPG</strong> locally in your browser.</p>
+    `
+  },
+  {
+    slug: "bd-acas-agri-cluster-2026-27-photo-50kb-quota-pdf-guide",
+    title: "Agri Cluster (ACAS) 2026–27 Photo ≤50 KB & Quota PDF Guide (9 Universities)",
+    metaTitle: "Agri Cluster ACAS 2026-27 Photo <=50 KB & Admission Guide (acas.edu.bd)",
+    metaDescription: "Bangladesh Agricultural Cluster Admission System (ACAS, 9 universities, 3,795 seats): apply 25 Nov – 15 Dec 2026 on acas.edu.bd. Resize photo strictly under 50 KB JPG & prepare <=2 MB quota PDFs.",
+    excerpt: "Complete 2026–27 upload checklist for Bangladesh Agricultural Cluster (ACAS, 9 universities, 3,795 seats): strict ≤50 KB JPG photo rule, optional 300×80 px signature, ≤2 MB quota PDFs, and 15 Dec deadline.",
+    category: "Exam Alerts",
+    country: "BD",
+    ogImage: "https://signresize.in/agri-cluster-resizer-preview.jpg",
+    publishDate: "Dec 10, 2026",
+    publishTime: "04:20 PM IST",
+    lastUpdated: "Dec 10, 2026",
+    deployedAt: "Dec 10, 2026 • 04:20 PM IST",
+    author: "SignResize Technical Editorial Desk",
+    authorRole: "Bangladesh University & Teletalk Upload Compliance Team",
+    readTime: "10 min read",
+    featured: true,
+    tags: [
+      "ACAS 2026-27",
+      "Agri Cluster Photo 50KB",
+      "Krishi Guccho Admission",
+      "acas.edu.bd",
+      "Bangladesh Agricultural University"
+    ],
+    relatedExamPreset: "agri-cluster-photo-bd",
+    guideTool: {
+      href: "/bd/agri-cluster-photo-resizer/",
+      label: "Agri Cluster (ACAS) Photo Resizer (≤50 KB JPG)",
+      buttonText: "Open ACAS ≤50 KB Resizer →",
+      stickyButtonText: "Resize ACAS Photo →"
+    },
+    quickFacts: [
+      { label: "Portal", value: "acas.edu.bd (9 Public Agricultural Universities)" },
+      { label: "Seats / Fee", value: "3,795 Seats · Application Fee Tk 1,600" },
+      { label: "Apply Window", value: "25 Nov – 15 Dec 2026 (Test: 2 Jan 2027, 11 AM–12 PM)" },
+      { label: "Photo Limit", value: "Recent colour JPG strictly ≤ 50 KB (300×300 px preset)" },
+      { label: "Quota PDFs", value: "Up to 2 MB PDF each (Freedom Fighter, District, Disability)" }
+    ],
+    faqs: [
+      {
+        question: "What is the maximum photo file size for ACAS 2026–27?",
+        answer: "The Bangladesh Agricultural Cluster (acas.edu.bd) strictly caps the passport-size colour JPG/JPEG photograph at 50 KB. Both ears and your full face must be visible on a plain light or white background."
+      },
+      {
+        question: "What is the last date to apply for Agriculture Cluster 2026–27?",
+        answer: "Applications close on 15 December 2026 (fee Tk 1,600), and the 100-mark MCQ admission test is scheduled for Saturday, 2 January 2027 (11:00 AM – 12:00 PM)."
+      }
+    ],
+    contentHtml: `
+      <p>The <strong>Bangladesh Agricultural Universities Cluster Admission System (ACAS 2026–27)</strong> — popularly known as <strong>Krishi Guccho (কৃষি গুচ্ছ)</strong> — coordinates undergraduate admission for <strong>3,795 seats across 9 public agricultural universities</strong> through <a href="https://acas.edu.bd/" target="_blank" rel="noopener noreferrer">acas.edu.bd</a>. Online applications run from <strong>25 November to 15 December 2026</strong>, with the 100-mark MCQ admission test scheduled for <strong>Saturday, 2 January 2027 (11:00 AM – 12:00 PM)</strong>.</p>
+
+      <figure class="my-6">
+        <img src="/agri-cluster-resizer-preview.jpg" alt="ACAS Bangladesh Agricultural Cluster Admission 2026-27 Photo 50 KB JPG Visual Guide" class="w-full rounded-xl border border-border shadow-xs" loading="lazy" />
+        <figcaption class="text-xs text-muted-foreground mt-2 text-center">ACAS 2026–27 upload overview: strictly ≤50 KB JPG colour passport photograph (300×300 px working preset) and ≤2 MB quota PDFs on acas.edu.bd.</figcaption>
+      </figure>
+
+      <h2>1. ACAS 2026–27 Official Notification &amp; Important Dates</h2>
+      <p>Before uploading your photo or paying the application fee, verify every milestone from the ACAS 2026–27 admission notice:</p>
+      <div class="overflow-x-auto my-4">
+        <table class="w-full text-left border-collapse border border-border text-sm">
+          <thead class="bg-muted">
+            <tr>
+              <th class="p-3 border border-border">Notification Event</th>
+              <th class="p-3 border border-border">Official Schedule / Detail (2026–27)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Official Portal</td>
+              <td class="p-3 border border-border"><code>acas.edu.bd</code> (Bangladesh Agricultural Cluster Admission System)</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Online Application Window</td>
+              <td class="p-3 border border-border"><strong>25 November 2026 – 15 December 2026</strong></td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Total Seats &amp; Universities</td>
+              <td class="p-3 border border-border"><strong>3,795 Seats</strong> across <strong>9 Public Agricultural Universities</strong></td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Application Fee</td>
+              <td class="p-3 border border-border"><strong>Tk 1,600</strong> (payable via bKash, Nagad, Rocket, or DBBL NexusPay)</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Admission Test Date &amp; Time</td>
+              <td class="p-3 border border-border"><strong>Saturday, 2 January 2027 (11:00 AM – 12:00 PM)</strong> — 100-mark MCQ</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>2. Participating 9 Agricultural Universities Under ACAS</h2>
+      <p>A single application and single ≤50 KB photograph on <code>acas.edu.bd</code> covers merit-based admission across all nine participating agricultural universities:</p>
+      <ul>
+        <li>Bangladesh Agricultural University (BAU), Mymensingh</li>
+        <li>Bangabandhu Sheikh Mujibur Rahman Agricultural University (BSMRAU / Gazipur Agricultural University), Gazipur</li>
+        <li>Sher-e-Bangla Agricultural University (SAU), Dhaka</li>
+        <li>Chattogram Veterinary and Animal Sciences University (CVASU), Chattogram</li>
+        <li>Sylhet Agricultural University (SAU), Sylhet</li>
+        <li>Khulna Agricultural University (KAU), Khulna</li>
+        <li>Patuakhali Science and Technology University (PSTU), Patuakhali</li>
+        <li>Habiganj Agricultural University (HAU), Habiganj</li>
+        <li>Kurigram Agricultural University (KurAU), Kurigram</li>
+      </ul>
+
+      <h2>3. Exact Photo, Signature &amp; Quota PDF Upload Rules</h2>
+      <p>Unlike Teletalk job forms that allow up to 100 KB, <strong>ACAS enforces a strict 50 KB maximum ceiling</strong> on the candidate photograph. Files at 51 KB or saved as PNG/HEIC are rejected by the upload validator.</p>
+      <div class="overflow-x-auto my-4">
+        <table class="w-full text-left border-collapse border border-border text-sm">
+          <thead class="bg-muted">
+            <tr>
+              <th class="p-3 border border-border">Document Slot</th>
+              <th class="p-3 border border-border">Dimensions</th>
+              <th class="p-3 border border-border">File Size Limit</th>
+              <th class="p-3 border border-border">Format &amp; Compliance Rules</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Applicant Photograph</td>
+              <td class="p-3 border border-border">300 × 300 px (recommended preset)</td>
+              <td class="p-3 border border-border"><strong>Max 50 KB (≤ 50 KB)</strong></td>
+              <td class="p-3 border border-border">Recent colour passport photo in <strong>JPG/JPEG</strong>; plain light/white background; face &amp; both ears clearly visible; no caps or dark glasses.</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Signature (if prompted)</td>
+              <td class="p-3 border border-border">300 × 80 px</td>
+              <td class="p-3 border border-border">Max 60 KB (≤ 60 KB)</td>
+              <td class="p-3 border border-border">JPG/JPEG, black or blue ink on plain unruled white paper (preventive preset; confirm on live <code>acas.edu.bd</code> screen).</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Quota Certificates</td>
+              <td class="p-3 border border-border">A4 / legible scan</td>
+              <td class="p-3 border border-border"><strong>Max 2 MB (≤ 2 MB)</strong></td>
+              <td class="p-3 border border-border"><strong>PDF format</strong> (only if applying under Freedom Fighter, District Residence, or Disability quota).</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+        <img src="/images/teletalk-photo-spec-300x300.svg" alt="300x300 px Passport Photo Framing Diagram for Bangladesh Admission Portals" class="w-full rounded-xl border border-border" loading="lazy" />
+        <img src="/images/teletalk-signature-spec-300x80.svg" alt="300x80 px Signature Framing Diagram on White Paper" class="w-full rounded-xl border border-border" loading="lazy" />
+      </div>
+
+      <h2>4. How to Compress an ACAS Photo Under 50 KB Without Blurring</h2>
+      <ol>
+        <li>Open the <a href="/bd/agri-cluster-photo-resizer/">ACAS Photo &amp; Signature Resizer (≤50 KB JPG)</a> — it loads the <code>300 × 300 px</code>, <code>≤ 50 KB</code> preset automatically.</li>
+        <li>Upload your colour passport photo (even a high-resolution mobile photo or studio softcopy).</li>
+        <li>Crop tightly around your head and upper shoulders so your face occupies ~70% of the frame and both ears are visible.</li>
+        <li>Download the exported <code>.jpg</code> file (SignResize targets a sharp ~38 KB inside the 50 KB cap) and upload directly to <code>acas.edu.bd</code>.</li>
+      </ol>
+
+      <h2>5. কৃষি গুচ্ছ (ACAS) আবেদনকারীদের জন্য সংক্ষিপ্ত নির্দেশনা</h2>
+      <p><strong>কৃষি গুচ্ছ (acas.edu.bd)</strong> ২০২৬–২৭ শিক্ষাবর্ষে ৯টি কৃষি বিশ্ববিদ্যালয়ে মোট <strong>৩,৭৯৫টি আসনে</strong> আবেদন চলবে <strong>১৫ ডিসেম্বর ২০২৬</strong> পর্যন্ত (আবেদন ফি ১,৬০০ টাকা; ভর্তি পরীক্ষা ২ জানুয়ারি ২০২৭)। রঙিন পাসপোর্ট সাইজের ছবি অবশ্যই <strong>JPG ফরম্যাটে এবং সর্বোচ্চ ৫০ KB</strong>-এর মধ্যে হতে হবে। কোটার সনদ (মুক্তিযোদ্ধা/প্রতিবন্ধী/জেলা কোটা) থাকলে প্রতিটি <strong>সর্বোচ্চ ২ MB PDF</strong> হিসেবে আপলোড করতে হবে।</p>
+    `
+  },
+  {
+    slug: "bd-cu-cou-ju-admission-2026-27-photo-signature-resize-guide",
+    title: "CU (500×500), CoU & JU Admission 2026–27 Photo & Signature Resize Guide (Bangladesh)",
+    metaTitle: "CU 500x500, CoU & JU Admission 2026-27 Photo & Signature Guide",
+    metaDescription: "Official Chittagong University (CU: 500x500 px <=200 KB photo, 300x80 px <=150 KB sign), Comilla University (CoU: 10-31 Dec), and Jahangirnagar University (JU: 300x300 / 300x80) resize guide.",
+    excerpt: "Complete 2026–27 Bangladesh university admission upload guide: why Chittagong University (CU) requires 500×500 px (≤200 KB) instead of 300×300 px, plus CoU (10–31 Dec) and JU (closes 15 Dec) specs.",
+    category: "Exam Alerts",
+    country: "BD",
+    ogImage: "https://signresize.in/ju-admission-resizer-preview.jpg",
+    publishDate: "Dec 10, 2026",
+    publishTime: "04:05 PM IST",
+    lastUpdated: "Dec 10, 2026",
+    deployedAt: "Dec 10, 2026 • 04:05 PM IST",
+    author: "SignResize Technical Editorial Desk",
+    authorRole: "Bangladesh University & Teletalk Upload Compliance Team",
+    readTime: "10 min read",
+    featured: true,
+    tags: [
+      "Chittagong University Admission 2026-27",
+      "CU Photo 500x500",
+      "Comilla University Admission",
+      "JU Admission 300x300",
+      "admission.cu.ac.bd"
+    ],
+    relatedExamPreset: "cu-admission-photo-bd",
+    guideTool: {
+      href: "/bd/cu-admission-photo-signature-resizer/",
+      label: "Chittagong University (CU) Photo & Signature Resizer",
+      buttonText: "Open CU 500×500 Resizer →",
+      stickyButtonText: "Resize CU Files →"
+    },
+    quickFacts: [
+      { label: "Chittagong University (CU)", value: "10 Dec 2026 – 10 Jan 2027 (fee by 12 Jan) · admission.cu.ac.bd" },
+      { label: "CU Photo & Signature", value: "Photo 500×500 px (≤200 KB) · Sign 300×80 px (≤150 KB)" },
+      { label: "Comilla University (CoU)", value: "10 Dec – 31 Dec 2026 (unverified baseline: 300×300 / 300×80)" },
+      { label: "Jahangirnagar Univ (JU)", value: "22 Nov – 15 Dec 2026 · Photo 300×300 (≤100 KB) · Sign 300×80 (≤60 KB)" }
+    ],
+    faqs: [
+      {
+        question: "Why does Chittagong University (CU) reject 300×300 px photos?",
+        answer: "Unlike Teletalk-standard universities (such as JU), admission.cu.ac.bd specifies 500×500 px (≤200 KB) on a plain white background without school/college uniforms, and 300×80 px (≤150 KB) for signature."
+      },
+      {
+        question: "What happens if I upload the wrong photo on admission.cu.ac.bd?",
+        answer: "Profile photo or signature corrections on the Chittagong University portal incur a Tk 300 correction fee, so verify both dimensions before clicking Save Profile."
+      }
+    ],
+    contentHtml: `
+      <p>Three major Bangladesh public university admission portals are accepting applications in December 2026: <strong>Chittagong University (CU)</strong>, <strong>Comilla University (CoU)</strong>, and <strong>Jahangirnagar University (JU)</strong>. Unlike the standard 300×300 px Teletalk template, <strong>Chittagong University (admission.cu.ac.bd) mandates 500×500 px (≤200 KB)</strong> and charges a <strong>Tk 300 correction fee</strong> if you upload the wrong photo or signature.</p>
+
+      <figure class="my-6">
+        <img src="/ju-admission-resizer-preview.jpg" alt="Bangladesh University Admission 2026-27 Photo and Signature Upload Specifications Guide" class="w-full rounded-xl border border-border shadow-xs" loading="lazy" />
+        <figcaption class="text-xs text-muted-foreground mt-2 text-center">Compare CU (500×500 / 300×80), CoU (editable 300×300 / 300×80 baseline), and JU (300×300 / 300×80) before submitting your 2026–27 application.</figcaption>
+      </figure>
+
+      <h2>1. 2026–27 Schedule &amp; Specification Comparison Table</h2>
+      <div class="overflow-x-auto my-4">
+        <table class="w-full text-left border-collapse border border-border text-sm">
+          <thead class="bg-muted">
+            <tr>
+              <th class="p-3 border border-border">University &amp; Portal</th>
+              <th class="p-3 border border-border">Application Window</th>
+              <th class="p-3 border border-border">Photo Spec</th>
+              <th class="p-3 border border-border">Signature Spec</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Chittagong University (CU)<br/><span class="text-xs font-normal text-muted-foreground">admission.cu.ac.bd</span></td>
+              <td class="p-3 border border-border"><strong>10 Dec 2026 – 10 Jan 2027</strong><br/><span class="text-xs text-muted-foreground">Fee payment by 12 Jan 2027</span></td>
+              <td class="p-3 border border-border"><strong>500 × 500 px</strong><br/>Max 200 KB (JPG/PNG, plain white background, no uniform)</td>
+              <td class="p-3 border border-border"><strong>300 × 80 px</strong><br/>Max 150 KB (JPG/PNG)</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Comilla University (CoU)<br/><span class="text-xs font-normal text-muted-foreground">cou.ac.bd</span></td>
+              <td class="p-3 border border-border"><strong>10 Dec – 31 Dec 2026</strong><br/><span class="text-xs text-muted-foreground">Reported 10 Dec by Prothom Alo / bdpublicnews</span></td>
+              <td class="p-3 border border-border">300 × 300 px (≤100 KB)<br/><span class="text-xs text-amber-600 dark:text-amber-400">Unverified baseline — confirm on live form</span></td>
+              <td class="p-3 border border-border">300 × 80 px (≤60 KB)<br/><span class="text-xs text-amber-600 dark:text-amber-400">Unverified baseline</span></td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Jahangirnagar University (JU)<br/><span class="text-xs font-normal text-muted-foreground">admission.juniv.edu · 1,848 seats</span></td>
+              <td class="p-3 border border-border"><strong>22 Nov – 15 Dec 2026</strong><br/><span class="text-xs text-muted-foreground">Admit card from 25 Dec 2026</span></td>
+              <td class="p-3 border border-border"><strong>300 × 300 px</strong><br/>Max 100 KB (10–100 KB JPG)</td>
+              <td class="p-3 border border-border"><strong>300 × 80 px</strong><br/>Max 60 KB (≤ 60 KB JPG)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>2. Chittagong University (CU) Rules &amp; Tk 300 Correction Warning</h2>
+      <ul>
+        <li><strong>Head Ratio &amp; Uniform Ban:</strong> Your head must fill roughly <strong>two-thirds of the 500×500 px frame</strong> against a plain white background. School or college uniforms, sunglasses, and heavy filters are prohibited.</li>
+        <li><strong>Save Profile &amp; Correction Fee:</strong> Always click <strong>Save Profile</strong> after uploading both files. Changing a photo or signature later via the Correction tab costs <strong>Tk 300</strong>.</li>
+      </ul>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+        <img src="/images/teletalk-photo-spec-300x300.svg" alt="Square Passport Photo Framing Guide for Bangladesh Universities" class="w-full rounded-xl border border-border" loading="lazy" />
+        <img src="/images/teletalk-signature-spec-300x80.svg" alt="300x80 px Signature Framing Guide" class="w-full rounded-xl border border-border" loading="lazy" />
+      </div>
+
+      <h2>3. Open the Dedicated University Resizer</h2>
+      <ul>
+        <li><a href="/bd/cu-admission-photo-signature-resizer/"><strong>Chittagong University (CU) Resizer (500×500 / 300×80 px) →</strong></a></li>
+        <li><a href="/bd/cou-admission-photo-signature-resizer/"><strong>Comilla University (CoU) Preparation Resizer (10–31 Dec) →</strong></a></li>
+        <li><a href="/bd/ju-admission-photo-signature-resizer/"><strong>Jahangirnagar University (JU) Resizer (300×300 / 300×80 px) →</strong></a></li>
+      </ul>
+    `
+  },
+  {
+    slug: "up-police-si-2026-prpb-b-25-signature-30-50-kb-live-photo-guide",
+    title: "UP Police SI 2026 (PRPB-B-25/2026) Signature 30–50 KB (140×60 px) & Live Photo Guide",
+    metaTitle: "UP Police SI 2026 PRPB-B-25/2026 Signature 30-50 KB & Live Photo Guide",
+    metaDescription: "UP Police SI 2026 (PRPB-B-25/2026, 1,668 posts, closes 4 Jan 2027): photo is live webcam capture (no upload); signature must be 140x60 px, 30-50 KB JPG in black ink on white paper.",
+    excerpt: "Official PRPB-B-25/2026 upload checklist for UP Police Sub-Inspector (SI) 2026 (1,668 posts, closes 4 Jan 2027): why SI requires 30–50 KB (not Constable's 5–20 KB) and live webcam photo capture.",
+    category: "Exam Alerts",
+    country: "IN",
+    publishDate: "Dec 10, 2026",
+    publishTime: "02:20 PM IST",
+    lastUpdated: "Dec 10, 2026",
+    deployedAt: "Dec 10, 2026 • 02:20 PM IST",
+    author: "SignResize Technical Editorial Desk",
+    authorRole: "Uttar Pradesh & Police Recruitment Upload Compliance Team",
+    readTime: "4 min read",
+    featured: true,
+    tags: [
+      "UP Police SI 2026",
+      "PRPB-B-25/2026",
+      "UP Police SI Signature 30 to 50 KB",
+      "UP Police SI 140x60 px",
+      "UPPRPB Live Photo"
+    ],
+    relatedExamPreset: "up-police-si",
+    guideTool: {
+      href: "/up-police-si-photo-signature-resize/",
+      label: "UP Police SI 2026 Signature Resizer (140×60 px · 30–50 KB)",
+      buttonText: "Open UP Police SI Resizer →",
+      stickyButtonText: "Resize SI Signature →"
+    },
+    quickFacts: [
+      { label: "Notice", value: "UPPRPB PRPB-B-25/2026 (paras 5.7–5.8)" },
+      { label: "Posts / Deadline", value: "1,668 SI Posts · Closes 4 January 2027" },
+      { label: "Photograph", value: "Live webcam capture in form (no static file upload)" },
+      { label: "Signature Size", value: "140 × 60 px JPG · strictly 30 KB to 50 KB" },
+      { label: "Ink & Style", value: "Black ink on white paper · no CAPITAL letters" }
+    ],
+    faqs: [
+      {
+        question: "Do I upload a passport photo file for UP Police SI 2026 (PRPB-B-25/2026)?",
+        answer: "No. Per PRPB-B-25/2026, your photograph is captured live inside the uppbpb.gov.in application form via webcam or phone camera. Do not upload a pre-saved 20–50 KB photo."
+      },
+      {
+        question: "Why is UP Police SI signature 30–50 KB instead of 5–20 KB?",
+        answer: "While the closed UP Police Constable cycle used 5–20 KB, UP Police SI 2026 (PRPB-B-25/2026 paras 5.7–5.8) specifies 140×60 px in JPG strictly between 30 KB and 50 KB. Files under 30 KB are rejected by the SI form."
+      }
+    ],
+    contentHtml: `
+      <p><strong>UP Police Recruitment &amp; Promotion Board (UPPRPB)</strong> notice <strong>PRPB-B-25/2026</strong> (<strong>1,668 Sub-Inspector posts</strong>, closing <strong>4 January 2027</strong>) enforces two critical upload rules that many third-party portals still confuse with the closed Constable cycle:</p>
+
+      <h2>1. UP Police SI 2026 Official Notification Summary (PRPB-B-25/2026)</h2>
+      <div class="overflow-x-auto my-4">
+        <table class="w-full text-left border-collapse border border-border text-sm">
+          <thead class="bg-muted">
+            <tr>
+              <th class="p-3 border border-border">Field</th>
+              <th class="p-3 border border-border">Official Detail (PRPB-B-25/2026)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Recruiting Authority</td>
+              <td class="p-3 border border-border">UP Police Recruitment &amp; Promotion Board (<code>uppbpb.gov.in</code>)</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Vacancies &amp; Posts</td>
+              <td class="p-3 border border-border"><strong>1,668 Posts</strong> — SI Civil Police (115), Platoon Commander PAC (1,513), SSF (40)</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Application Window</td>
+              <td class="p-3 border border-border"><strong>10 December 2026 – 4 January 2027</strong></td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Photograph Rule (Para 5.7)</td>
+              <td class="p-3 border border-border"><strong>Live webcam / mobile capture inside the form</strong> — no static photo file upload</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Signature Rule (Para 5.8)</td>
+              <td class="p-3 border border-border"><strong>140 × 60 px JPG</strong>, strictly <strong>30 KB to 50 KB</strong>, black ink on plain white paper (no CAPITAL letters)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <figure class="my-6">
+        <img src="/images/ibps-signature-capital-letters-rule.svg" alt="Running Cursive Black Ink Signature Rule vs Rejected Capital Letters" class="w-full rounded-xl border border-border shadow-xs" loading="lazy" />
+        <figcaption class="text-xs text-muted-foreground mt-2 text-center">UP Police SI (PRPB-B-25/2026) requires running handwriting in black ink on plain white paper, 140×60 px at 30–50 KB JPG.</figcaption>
+      </figure>
+
+      <h2>2. Why 5–20 KB Signatures Fail on the SI 2026 Portal</h2>
+      <p>Many older guides copy the closed UP Police Constable spec (5–20 KB). On the <strong>PRPB-B-25/2026 SI form</strong>, any signature under <strong>30 KB</strong> triggers a file-size rejection. Use our <a href="/up-police-si-photo-signature-resize/">UP Police SI 2026 Signature Resizer (140×60 px · 30–50 KB)</a> to target ~40 KB cleanly, and check your camera framing with the <a href="/live-webcam-photo-checker/">Live Webcam Photo Pre-Check</a> before logging in.</p>
+    `
+  },
+  {
+    slug: "bpsc-aedo-advt-16-2026-hindi-english-signature-live-photo-guide",
+    title: "BPSC AEDO Advt 16/2026 (935 Posts) Hindi & English Signature (< 20 KB) & Live Photo Guide",
+    metaTitle: "BPSC AEDO Advt 16/2026 Photo & Hindi/English Signature Size Guide",
+    metaDescription: "BPSC AEDO Advt 16/2026 (Bihar, 935 posts, closes 31 Dec): separate Hindi & English signature JPGs under 20 KB (280x180 or 220x100 px) and live webcam photo capture on bpsconline.bihar.gov.in.",
+    excerpt: "Complete upload checklist for BPSC Assistant Education Development Officer (AEDO, Advt 16/2026, 935 posts): separate Hindi & English signatures under 20 KB, 220×100 vs 280×180 px conflict, and live webcam photo capture.",
+    category: "Exam Alerts",
+    country: "IN",
+    publishDate: "Dec 10, 2026",
+    publishTime: "02:10 PM IST",
+    lastUpdated: "Dec 10, 2026",
+    deployedAt: "Dec 10, 2026 • 02:10 PM IST",
+    author: "SignResize Technical Editorial Desk",
+    authorRole: "Bihar PSC & OAMS Upload Compliance Team",
+    readTime: "4 min read",
+    featured: true,
+    tags: [
+      "BPSC AEDO Advt 16/2026",
+      "BPSC AEDO Signature Size",
+      "BPSC Hindi English Signature",
+      "bpsconline.bihar.gov.in",
+      "BPSC 935 Posts"
+    ],
+    relatedExamPreset: "bpsc-aedo",
+    guideTool: {
+      href: "/bpsc-aedo-signature-resize/",
+      label: "BPSC AEDO Advt 16/2026 Signature Resizer (Hindi & English)",
+      buttonText: "Open BPSC AEDO Resizer →",
+      stickyButtonText: "Resize AEDO Signatures →"
+    },
+    quickFacts: [
+      { label: "Advertisement", value: "BPSC Advt 16/2026 (bpsconline.bihar.gov.in)" },
+      { label: "Posts / State", value: "935 AEDO Posts (Bihar)" },
+      { label: "Apply Deadline", value: "Closes 31 December 2026" },
+      { label: "Photograph", value: "Live webcam capture inside OAMS portal (no static upload)" },
+      { label: "Signatures", value: "Separate Hindi & English JPGs < 20 KB (280×180 or 220×100 px)" }
+    ],
+    faqs: [
+      {
+        question: "Do I upload a passport photo file for BPSC AEDO Advt 16/2026?",
+        answer: "Most active bpsconline.bihar.gov.in forms use live webcam photo capture directly inside the portal rather than a static passport photo upload. Use a plain white/light background and good front lighting."
+      },
+      {
+        question: "What size are the Hindi and English signatures for BPSC AEDO?",
+        answer: "Both Hindi and English signatures must be separate JPG files under 20 KB (10–20 KB). Because the BPSC User Manual and third-party guides vary between 280×180 px and 220×100 px, our resizer gives one-click tabs for both."
+      }
+    ],
+    contentHtml: `
+      <p><strong>Bihar Public Service Commission (BPSC)</strong> is accepting applications for <strong>935 Assistant Education Development Officer (AEDO)</strong> posts under <strong>Advt 16/2026</strong> on <code>bpsconline.bihar.gov.in</code> until <strong>31 December 2026</strong>.</p>
+
+      <h2>1. BPSC AEDO Advt 16/2026 Upload Rules</h2>
+      <ul>
+        <li><strong>Photograph:</strong> Captured <strong>live via webcam</strong> inside the BPSC OAMS application screen (sit against a plain light background without caps or dark glasses).</li>
+        <li><strong>English Signature:</strong> Separate JPG under <strong>20 KB</strong> (use our one-click <code>280 × 180 px</code> or <code>220 × 100 px</code> tab to match your live form).</li>
+        <li><strong>Hindi Signature (हिंदी हस्ताक्षर):</strong> Separate JPG under <strong>20 KB</strong>, signed clearly on plain white paper.</li>
+      </ul>
+
+      <h2>2. Resize Both Signatures in One Workspace</h2>
+      <p>Open our <a href="/bpsc-aedo-signature-resize/">BPSC AEDO Advt 16/2026 Signature Resizer</a> to switch between <code>280×180 px</code> (&lt; 20 KB) and <code>220×100 px</code> (10–20 KB) in-place, or test your camera framing with the <a href="/live-webcam-photo-checker/">Live Webcam Photo Pre-Check</a> before logging in.</p>
+    `
+  },
+  {
+    slug: "uksssc-advt-84-85-2026-constable-si-photo-signature-lti-guide",
+    title: "UKSSSC Advt 84 & 85/2026 (Constable & SI) Photo, Signature, LTI & PDF Guide",
+    metaTitle: "UKSSSC Advt 84 & 85/2026 Constable & SI Photo, Sign 150x100 & LTI Guide",
+    metaDescription: "UKSSSC Advt 84/2026 (1,694 Constable/Group C posts) and Advt 85/2026 (200 SI, Fire Officer & Platoon Commander posts): live photo vs 150x200 px upload, 150x100 px signature/LTI, and 100-200 KB PDF guide.",
+    excerpt: "Preparation checklist for Uttarakhand Police Constable (Advt 84/2026) and Sub-Inspector / Fire Officer / Platoon Commander (Advt 85/2026): live webcam photo vs 150x200 px upload, 150x100 px signature & LTI, and PDF limits.",
+    category: "Exam Alerts",
+    country: "IN",
+    publishDate: "Dec 10, 2026",
+    publishTime: "01:25 PM IST",
+    lastUpdated: "Dec 10, 2026",
+    deployedAt: "Dec 10, 2026 • 01:25 PM IST",
+    author: "SignResize Technical Editorial Desk",
+    authorRole: "Uttarakhand & State Police Exam Upload Compliance Team",
+    readTime: "4 min read",
+    featured: true,
+    tags: [
+      "UKSSSC Advt 84/2026",
+      "UKSSSC SI Advt 85/2026",
+      "Uttarakhand Police SI",
+      "UKSSSC Signature 150x100",
+      "UKSSSC Photo 150x200"
+    ],
+    relatedExamPreset: "uksssc-si",
+    guideTool: {
+      href: "/uksssc-si-signature-resize/",
+      label: "UKSSSC SI Advt 85/2026 Photo, Signature & LTI Resizer",
+      buttonText: "Open UKSSSC SI Resizer →",
+      stickyButtonText: "Resize UKSSSC Files →"
+    },
+    quickFacts: [
+      { label: "Advt 84/2026", value: "1,694 Constable & Uniformed Group C (Closes 25 Dec; 30 Dec unverified)" },
+      { label: "Advt 85/2026", value: "200 SI, Fire Officer & Platoon Commander (Closes 31 Dec 2026)" },
+      { label: "Photograph", value: "Live webcam capture OR 150×200 px JPG (20–50 KB; confirm active form)" },
+      { label: "Signature & LTI", value: "150×100 px JPG (10–50 KB working range; confirm portal ceiling)" },
+      { label: "Supporting PDFs", value: "100–200 KB PDF (10th cert, Aadhaar, category cert)" }
+    ],
+    faqs: [
+      {
+        question: "What is the difference between UKSSSC Advt 84/2026 and Advt 85/2026?",
+        answer: "Advt 84/2026 covers 1,694 Constable and uniformed Group C posts (closing 25 Dec 2026; some guides say 30 Dec — unverified). Advt 85/2026 covers 200 Sub-Inspector (SI), Fire Officer, and Platoon Commander posts (closing 31 Dec 2026)."
+      },
+      {
+        question: "Does sssc.uk.gov.in require live webcam photo capture or a 150×200 px JPG?",
+        answer: "Secondary guides conflict: some report live webcam capture inside the portal while others cite a 150×200 px JPG upload. Check the photograph step on your active sssc.uk.gov.in form."
+      },
+      {
+        question: "What size are the signature and left thumb impression for UKSSSC SI?",
+        answer: "Preparation guides commonly cite 150×100 px JPG for both signature and Left Thumb Impression (LTI), with KB limits varying across notices (10–50 KB is a safe working default; adjust if the live portal validator specifies otherwise)."
+      }
+    ],
+    contentHtml: `
+      <p>The <strong>Uttarakhand Subordinate Services Selection Commission (UKSSSC)</strong> is running two major uniformed recruitments on <a href="https://sssc.uk.gov.in/" target="_blank" rel="noopener noreferrer">sssc.uk.gov.in</a>: <strong>Advt 84/2026 Uniformed Group-C</strong> (<strong>1,694 posts</strong> across Police Constable, PAC/IRB, Fireman, Forest Guard &amp; Jail Warder) and <strong>Advt 85/2026</strong> (<strong>200 posts</strong> for Sub-Inspector, Fire Officer &amp; Platoon Commander).</p>
+
+      <figure class="my-6">
+        <img src="/images/ibps-photo-signature-spec.svg" alt="Passport Photo and Signature Framing Guide for UKSSSC Advt 84 and 85/2026" class="w-full rounded-xl border border-border shadow-xs" loading="lazy" />
+        <figcaption class="text-xs text-muted-foreground mt-2 text-center">UKSSSC Uniformed Group-C &amp; SI preparation guide: confirm live webcam photo capture vs. 150×200 px upload on sssc.uk.gov.in.</figcaption>
+      </figure>
+
+      <h2>1. UKSSSC Advt 84/2026 vs. Advt 85/2026 Notification Summary</h2>
+      <div class="overflow-x-auto my-4">
+        <table class="w-full text-left border-collapse border border-border text-sm">
+          <thead class="bg-muted">
+            <tr>
+              <th class="p-3 border border-border">Advertisement</th>
+              <th class="p-3 border border-border">Posts Covered</th>
+              <th class="p-3 border border-border">Closing Date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Advt 84/2026 (Uniformed Group-C)</td>
+              <td class="p-3 border border-border"><strong>1,694 Posts</strong> — Police Constable, PAC/IRB, Fireman, Forest Guard, Jail Warder</td>
+              <td class="p-3 border border-border"><strong>25 Dec 2026</strong> (some guides cite 30 Dec — unverified)</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Advt 85/2026 (SI &amp; Related)</td>
+              <td class="p-3 border border-border"><strong>200 Posts</strong> — Sub-Inspector (SI), Fire Officer, Platoon Commander</td>
+              <td class="p-3 border border-border"><strong>31 Dec 2026</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>2. Upload Checklist (With Conflict Disclosure)</h2>
+      <div class="overflow-x-auto my-4">
+        <table class="w-full text-left border-collapse border border-border text-sm">
+          <thead class="bg-muted">
+            <tr>
+              <th class="p-3 border border-border">Upload Slot</th>
+              <th class="p-3 border border-border">Dimensions &amp; KB</th>
+              <th class="p-3 border border-border">Portal &amp; Conflict Notes</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Photograph</td>
+              <td class="p-3 border border-border">Live webcam capture OR <strong>150 × 200 px</strong> (20–50 KB JPG)</td>
+              <td class="p-3 border border-border">Secondary sources conflict; confirm on your live <code>sssc.uk.gov.in</code> screen.</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Signature</td>
+              <td class="p-3 border border-border"><strong>150 × 100 px JPG</strong> (10–50 KB working default)</td>
+              <td class="p-3 border border-border">Black or dark blue ink on plain white paper; no CAPITAL letters.</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Left Thumb Impression (LTI)</td>
+              <td class="p-3 border border-border"><strong>150 × 100 px JPG</strong> (10–50 KB working default)</td>
+              <td class="p-3 border border-border">Check if prompted on your active form.</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Certificates (PDF)</td>
+              <td class="p-3 border border-border"><strong>100–200 KB PDF</strong></td>
+              <td class="p-3 border border-border">10th certificate, Aadhaar, category/domicile PDFs.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>3. Open the Editable UKSSSC Resizer</h2>
+      <ul>
+        <li><a href="/uksssc-photo-signature-resize/"><strong>UKSSSC Uniformed Group-C Advt 84/2026 Resizer (Photo, Sign &amp; LTI) →</strong></a></li>
+        <li><a href="/uksssc-si-signature-resize/"><strong>UKSSSC SI Advt 85/2026 Resizer (Photo, Sign &amp; LTI) →</strong></a></li>
+      </ul>
+    `
+  },
+  {
+    slug: "sbi-sco-data-scientist-advt-31-photo-signature-thumb-pdf-guide",
+    title: "SBI SCO Data Scientist (Advt 31) Photo, Signature, Thumb & 500 KB PDF Guide 2026",
+    metaTitle: "SBI SCO Data Scientist (Advt 31) Photo 200x230, Sign 140x60 & Thumb Guide",
+    metaDescription: "Official Section H upload checklist for SBI Specialist Cadre Officers — Data Scientist (Advt CRPD/SCO/2026-27/31, 20 posts): Photo 200x230 px (20-50 KB), Signature 140x60 px (10-20 KB), Thumb 240x240 px (20-50 KB) & A4 PDF <= 500 KB.",
+    excerpt: "Complete upload checklist for SBI SCO Data Scientist (Advt CRPD/SCO/2026-27/31, 20 posts): exact pixel dimensions, KB bounds, A4 PDF <= 500 KB rules for resume/certificates, and quick links to resize all files locally.",
+    category: "Exam Alerts",
+    country: "IN",
+    publishDate: "Dec 10, 2026",
+    publishTime: "12:45 PM IST",
+    lastUpdated: "Dec 10, 2026",
+    deployedAt: "Dec 10, 2026 • 12:45 PM IST",
+    author: "SignResize Technical Editorial Desk",
+    authorRole: "Banking & CRPD Upload Compliance Team",
+    readTime: "4 min read",
+    featured: true,
+    tags: [
+      "SBI SCO Data Scientist",
+      "CRPD/SCO/2026-27/31",
+      "SBI SCO Photo 200x230",
+      "SBI SCO Signature 140x60",
+      "SBI SCO Thumb 240x240"
+    ],
+    relatedExamPreset: "sbi-sco-data-scientist-photo",
+    guideTool: {
+      href: "/sbi-sco-data-scientist-photo-signature-resize/",
+      label: "SBI SCO Data Scientist Photo, Signature & Thumb Resizer",
+      buttonText: "Open SBI SCO Data Scientist Resizer →",
+      stickyButtonText: "Resize SBI SCO Files →"
+    },
+    quickFacts: [
+      { label: "Advertisement", value: "SBI Advt CRPD/SCO/2026-27/31 (sbi.bank.in)" },
+      { label: "Posts / Seats", value: "20 Posts (Chief Manager, Manager & Deputy Manager — Data Scientist)" },
+      { label: "Apply Window", value: "20 November – 10 December 2026" },
+      { label: "Photo & Sign", value: "Photo 200×230 px (20–50 KB) · Sign 140×60 px (10–20 KB)" },
+      { label: "Left Thumb", value: "240×240 px @ 200 DPI (20–50 KB JPG)" },
+      { label: "Resume & Certs", value: "A4 PDF ≤ 500 KB each" }
+    ],
+    faqs: [
+      {
+        question: "What are the exact photo, signature, and thumb sizes for SBI SCO Data Scientist (Advt 31)?",
+        answer: "Per Section H of Advt CRPD/SCO/2026-27/31: Photograph 200×230 px (20–50 KB JPG), Signature 140×60 px (10–20 KB JPG, black ink, no CAPITAL letters), and Left Thumb Impression 240×240 px at 200 DPI (20–50 KB JPG)."
+      },
+      {
+        question: "What is the maximum PDF size for resume and certificates in SBI SCO?",
+        answer: "All supporting documents (resume, ID proof, educational qualification, and experience certificates) must be A4-sized PDFs of at most 500 KB each."
+      },
+      {
+        question: "Does SBI SCO also capture a live webcam photo?",
+        answer: "Yes. Alongside the scanned 200×230 px JPG photograph, the SBI CRPD portal captures a live webcam or mobile photo during online registration."
+      }
+    ],
+    contentHtml: `
+      <p><strong>State Bank of India (SBI)</strong> Recruitment of Specialist Cadre Officers — <strong>Data Scientist (Advt CRPD/SCO/2026-27/31, 20 posts)</strong> runs from <strong>20 November to 10 December 2026</strong> on <a href="https://sbi.bank.in/web/careers/current-openings" target="_blank" rel="noopener noreferrer">sbi.bank.in</a>. Section H of the official notice enforces strict dual-boundary KB and pixel limits across four image uploads plus A4 PDFs.</p>
+
+      <figure class="my-6">
+        <img src="/images/ibps-photo-signature-spec.svg" alt="SBI CRPD Photo 200x230 px and Signature 140x60 px Specification Diagram" class="w-full rounded-xl border border-border shadow-xs" loading="lazy" />
+        <figcaption class="text-xs text-muted-foreground mt-2 text-center">SBI CRPD Section H image standards: Photo 200×230 px (20–50 KB) and Signature 140×60 px (10–20 KB) in JPG/JPEG.</figcaption>
+      </figure>
+
+      <h2>1. SBI SCO Advt 31 Notification Summary &amp; Upload Matrix</h2>
+      <div class="overflow-x-auto my-4">
+        <table class="w-full text-left border-collapse border border-border text-sm">
+          <thead class="bg-muted">
+            <tr>
+              <th class="p-3 border border-border">Document</th>
+              <th class="p-3 border border-border">Dimensions / Page</th>
+              <th class="p-3 border border-border">File Size</th>
+              <th class="p-3 border border-border">Section H Rules</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Photograph</td>
+              <td class="p-3 border border-border">200 × 230 px (preferred)</td>
+              <td class="p-3 border border-border"><strong>20–50 KB JPG</strong></td>
+              <td class="p-3 border border-border">Recent colour photo on light/white background (+ live webcam capture on portal)</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Signature</td>
+              <td class="p-3 border border-border">140 × 60 px (preferred)</td>
+              <td class="p-3 border border-border"><strong>10–20 KB JPG</strong></td>
+              <td class="p-3 border border-border">Black ink on white paper; signatures in CAPITAL LETTERS are rejected</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Left Thumb Impression</td>
+              <td class="p-3 border border-border">240 × 240 px @ 200 DPI</td>
+              <td class="p-3 border border-border"><strong>20–50 KB JPG</strong></td>
+              <td class="p-3 border border-border">3 × 3 cm, black or blue stamp pad ink on white unruled paper</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Handwritten Declaration</td>
+              <td class="p-3 border border-border">800 × 400 px @ 200 DPI</td>
+              <td class="p-3 border border-border"><strong>50–100 KB JPG</strong></td>
+              <td class="p-3 border border-border">10 × 5 cm, written in English in black ink (no CAPITAL letters)</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Resume, ID &amp; Certificates</td>
+              <td class="p-3 border border-border">A4 PDF</td>
+              <td class="p-3 border border-border"><strong>≤ 500 KB each</strong></td>
+              <td class="p-3 border border-border">Lower scanner DPI (150 DPI) or grayscale if a certificate PDF exceeds 500 KB</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>2. Resize Photo, Signature &amp; Thumb in One Workspace</h2>
+      <p>Use the <a href="/sbi-sco-data-scientist-photo-signature-resize/">SBI SCO Data Scientist Photo, Signature &amp; Thumb Resizer</a> to switch between Photo (200×230 px), Signature (140×60 px), and Left Thumb (240×240 px) in-place without leaving the page. All processing runs locally in your browser.</p>
+    `
+  },
+  {
     slug: "uptet-2026-photo-signature-resize-otr-upload-guide",
     title: "UPTET 2026 Photo (20–50 KB) & Signature (10–20 KB) Resize & UPESSC OTR Guide",
     metaTitle: "UPTET 2026 Photo (20-50 KB) & Signature (10-20 KB) Upload Guide",
@@ -9162,7 +10171,7 @@ Fatal Pitfall:       Ignoring Banking Awareness &amp; Degree Background in Inter
     lastUpdated: "Oct 20, 2026",
     author: "SignResize Technical Verification Team",
     authorRole: "State Commission Standards Desk",
-    readTime: "7 min read",
+    readTime: "10 min read",
     featured: true,
     tags: ["State PSC", "OTR Registration", "UPPSC", "BPSC", "MPSC", "RPSC", "Document Guidelines"],
     relatedExamPreset: "uppsc",

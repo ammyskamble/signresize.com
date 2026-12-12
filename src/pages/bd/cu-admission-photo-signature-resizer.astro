@@ -1,0 +1,252 @@
+---
+// src/pages/bd/cu-admission-photo-signature-resizer.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import { SignatureTool } from '../../components/SignatureTool';
+import FaqSection from '../../components/FaqSection.astro';
+import ExamSpecsTable from '../../components/ExamSpecsTable.astro';
+import CountryBlogSection from '../../components/CountryBlogSection.astro';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "Chittagong University (CU) Admission Photo & Signature Resizer (500×500 / 300×80) | SignResize";
+const pageDescription = "Resize photo to 500×500 px (≤200 KB) and signature to 300×80 px (≤150 KB) in JPG for Chittagong University (CU) Admission 2026-27 on admission.cu.ac.bd. Opens 10 Dec 2026 – 10 Jan 2027 (fee by 12 Jan).";
+const canonicalUrl = "https://signresize.in/bd/cu-admission-photo-signature-resizer/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "chittagong university admission photo resize, cu admission 2026-27 photo size 500x500, cu admission signature size 300x80, admission.cu.ac.bd photo resizer, চট্টগ্রাম বিশ্ববিদ্যালয় ভর্তি ছবির মাপ";
+
+const cuFaqs = [
+  {
+    q: "What is the official photo size for Chittagong University (CU) admission 2026-27?",
+    summary: "Chittagong University (admission.cu.ac.bd) requires a 500 × 500 pixel colour photograph up to 200 KB in JPG or PNG format on a plain white background.",
+    details: "The head should fill roughly two-thirds of the image height, looking straight at the camera without sunglasses, filters, or school/college uniforms."
+  },
+  {
+    q: "What is the official signature size for CU admission?",
+    summary: "The specimen signature must be 300 × 80 pixels, up to 150 KB, in JPG or PNG format.",
+    details: "Sign cleanly on plain white paper using black or blue ink, crop tightly around the strokes, and save before clicking Save Profile on admission.cu.ac.bd."
+  },
+  {
+    q: "When are the Chittagong University (CU) 2026-27 application and fee deadlines?",
+    summary: "Online applications open on 10 December 2026 and close on 10 January 2027, with fee payment accepted up to 12 January 2027.",
+    details: "Double-check your photo and signature before submitting — profile photo or signature corrections on admission.cu.ac.bd carry a Tk 300 fee."
+  },
+  {
+    q: "চট্টগ্রাম বিশ্ববিদ্যালয় (CU) ভর্তি আবেদনে ছবি ও স্বাক্ষরের মাপ কত?",
+    summary: "চট্টগ্রাম বিশ্ববিদ্যালয় (admission.cu.ac.bd) ভর্তি আবেদনে সাদা ব্যাকগ্রাউন্ডের ৫০০ × ৫০০ পিক্সেল রঙিন ছবি (সর্বোচ্চ ২০০ KB) এবং ৩০০ × ৮০ পিক্সেল স্বাক্ষর (সর্বোচ্চ ১৫০ KB) JPG/PNG ফরম্যাটে আপলোড করতে হয়।",
+    details: "ছবিতে স্কুল/কলেজের ইউনিফর্ম বা সানগ্লাস পরা যাবে না এবং পরবর্তীতে ছবি/স্বাক্ষর সংশোধন করতে ৩০০ টাকা ফি লাগে।"
+  }
+];
+---
+
+<!doctype html>
+<html lang="en-BD" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <meta name="author" content="SignResize.in" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+
+    <!-- Hreflang Tags -->
+    <link rel="alternate" hreflang="en-BD" href={canonicalUrl} />
+    <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
+
+    <!-- Open Graph (OG) Meta Tags -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:locale" content="en_BD" />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <!-- Web Fonts & Favicons -->
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#4f46e5" />
+
+    <!-- Schema.org WebApplication JSON-LD -->
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Chittagong University (CU) Admission Photo & Signature Resizer (2026-27)",
+      "url": canonicalUrl,
+      "image": ogImageUrl,
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "description": pageDescription,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "BDT"
+      },
+      "featureList": [
+        "500x500 px CU Admission Photo Resizer (≤200 KB JPG)",
+        "300x80 px CU Admission Signature Resizer (≤150 KB JPG)",
+        "Zero Server Upload - 100% Browser-Based Privacy",
+        "Compatible with admission.cu.ac.bd"
+      ]
+    })} />
+  </head>
+
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased selection:bg-primary/20 selection:text-primary">
+    <Header />
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <!-- Tool Page Header with Selector Dropdown -->
+      <section class="space-y-4">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="space-y-2">
+            <div class="flex flex-wrap items-center gap-2">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-500/20">
+                <svg class="w-4 h-2.5 rounded-xs shadow-2xs shrink-0 inline-block" viewBox="0 0 20 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="20" height="12" fill="#006a4e" rx="1" />
+                  <circle cx="9" cy="6" r="4" fill="#f42a41" />
+                </svg>
+                <span>CU Admission Portal (admission.cu.ac.bd)</span>
+              </div>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/25">
+                Applications 10 Dec 2026 – 10 Jan 2027 (Fee by 12 Jan)
+              </span>
+            </div>
+            <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-foreground">
+              Chittagong University (CU) Photo &amp; Signature Resizer <span class="text-primary">(500×500 / 300×80)</span>
+            </h1>
+            <div class="text-xs font-semibold text-amber-700 dark:text-amber-400">
+              চট্টগ্রাম বিশ্ববিদ্যালয় (CU) ভর্তি ২০২৬-২৭ · রঙিন ছবি ৫০০×৫০০ পিক্সেল (সর্বোচ্চ ২০০ KB) ও স্বাক্ষর ৩০০×৮০ পিক্সেল (সর্বোচ্চ ১৫০ KB)
+            </div>
+            <p class="text-muted-foreground text-sm sm:text-base max-w-3xl">
+              CU Admission 2026-27: calibrated cropping and KB compression for <span class="font-medium text-foreground">admission.cu.ac.bd</span> — photo <span class="font-medium text-foreground">500×500 px (≤200 KB)</span> on a plain white background and signature <span class="font-medium text-foreground">300×80 px (≤150 KB)</span> in JPG format. Runs 100% locally in your browser.
+            </p>
+          </div>
+
+          <!-- Quick Dropdown Hub Selector -->
+          <div class="w-full md:w-auto min-w-[280px] bg-card p-3 rounded-xl border border-border shadow-sm">
+            <label for="bd-tool-select" class="block text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-1.5">
+              Select Bangladesh Portal Tool:
+            </label>
+            <select
+              id="bd-tool-select"
+              class="w-full bg-background border border-input text-foreground rounded-lg px-3 py-2 text-sm font-medium focus:ring-2 focus:ring-primary focus:outline-none cursor-pointer"
+              onchange="if(this.value) window.location.href=this.value;"
+            >
+              <option value="/bd/">Bangladesh Main Hub</option>
+              <option value="/teletalk-photo-signature-resize/">Teletalk Photo &amp; Signature</option>
+              <option value="/bd/cu-admission-photo-signature-resizer/" selected>Chittagong University (CU 500×500 / 300×80)</option>
+              <option value="/bd/cou-admission-photo-signature-resizer/">Comilla University (CoU 2026-27)</option>
+              <option value="/bd/ju-admission-photo-signature-resizer/">Jahangirnagar University (JU 300×300 / 300×80)</option>
+              <option value="/bd/kuet-admission-photo-signature-resizer/">KUET Admission (300×300 / 300×80)</option>
+              <option value="/bd/buet-admission-photo-signature-resizer/">BUET Admission (350×450 / 300×80)</option>
+              <option value="/bd/agri-cluster-photo-resizer/">Agri Cluster ACAS (≤50 KB JPG)</option>
+              <option value="/bd/medical-admission-photo-resizer/">DGME Medical MBBS/BDS Admission</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <!-- Admission 2026-27 Schedule & Upload Spec Block -->
+      <section aria-labelledby="cu-admission-2026-27-heading" class="rounded-2xl border border-primary/25 bg-card p-4 sm:p-6 shadow-sm space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="space-y-1">
+            <p class="text-xs font-bold uppercase tracking-wider text-primary">Admission 2026-27 · University of Chittagong (CU)</p>
+            <h2 id="cu-admission-2026-27-heading" class="text-lg sm:text-xl font-bold text-foreground">
+              CU 2026-27 Schedule &amp; Official Photo / Signature Specifications
+            </h2>
+          </div>
+          <a href="#tool-workspace" class="inline-flex min-h-11 items-center justify-center rounded-xl bg-primary px-4 py-2 text-xs sm:text-sm font-bold text-primary-foreground hover:opacity-90 transition shrink-0">
+            Resize Photo &amp; Signature ↓
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs sm:text-sm">
+          <div class="rounded-xl border border-indigo-500/30 bg-indigo-500/10 p-3 space-y-0.5">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-indigo-800 dark:text-indigo-200">Online Applications</div>
+            <div class="font-bold text-indigo-700 dark:text-indigo-300">10 Dec 2026 – 10 Jan 2027</div>
+            <div class="text-xs text-muted-foreground">Portal: <span class="font-mono text-foreground">admission.cu.ac.bd</span></div>
+          </div>
+          <div class="rounded-xl border border-border bg-muted/40 p-3 space-y-0.5">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">Fee Payment Deadline</div>
+            <div class="font-bold text-foreground">By 12 January 2027</div>
+            <div class="text-xs text-muted-foreground">Complete fee payment after saving your profile</div>
+          </div>
+          <div class="rounded-xl border border-amber-500/30 bg-amber-500/10 p-3 space-y-0.5">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-amber-800 dark:text-amber-200">Correction Fee Rule</div>
+            <div class="font-bold text-amber-700 dark:text-amber-300">Tk 300 via Correction Tab</div>
+            <div class="text-xs text-muted-foreground">Verify both uploads and click Save Profile</div>
+          </div>
+        </div>
+
+        <div class="overflow-x-auto rounded-xl border border-border">
+          <table class="w-full text-left text-xs sm:text-sm">
+            <caption class="sr-only">Chittagong University Admission 2026-27 Photo and Signature Upload Specifications</caption>
+            <thead class="bg-muted text-foreground font-semibold">
+              <tr>
+                <th scope="col" class="p-3">Upload File</th>
+                <th scope="col" class="p-3">Dimensions</th>
+                <th scope="col" class="p-3">File Size</th>
+                <th scope="col" class="p-3">Format &amp; Portal Rules</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border">
+              <tr>
+                <th scope="row" class="p-3 font-bold text-foreground">Applicant Photograph</th>
+                <td class="p-3 font-mono font-bold text-primary">500 × 500 px</td>
+                <td class="p-3 font-mono font-semibold text-emerald-700 dark:text-emerald-400">Max 200 KB (10–200 KB)</td>
+                <td class="p-3 text-muted-foreground">JPG/PNG, plain white background, head ~2/3 of frame, no school/college uniform or sunglasses.</td>
+              </tr>
+              <tr>
+                <th scope="row" class="p-3 font-bold text-foreground">Specimen Signature</th>
+                <td class="p-3 font-mono font-bold text-primary">300 × 80 px</td>
+                <td class="p-3 font-mono font-semibold text-emerald-700 dark:text-emerald-400">Max 150 KB (≤ 150 KB)</td>
+                <td class="p-3 text-muted-foreground">JPG/PNG, dark ink signature on clean unruled white paper; click Save Profile after upload.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Signature Tool Canvas Widget with In-Page Quick Switcher -->
+      <section id="tool-workspace" class="scroll-mt-20 bg-card rounded-2xl p-4 sm:p-6 border border-border shadow-sm">
+        <SignatureTool
+          client:idle
+          initialPresetId="cu-admission-photo-bd"
+          initialMode="photo"
+          quickPresets={[
+            { label: 'Photo (500×500 px · ≤200 KB)', presetId: 'cu-admission-photo-bd' },
+            { label: 'Signature (300×80 px · ≤150 KB)', presetId: 'cu-admission-sign-bd' },
+          ]}
+        />
+      </section>
+
+      <!-- Specifications Table, Country Blog Section & FAQ Section -->
+      <section class="space-y-6">
+        <ExamSpecsTable country="BD" />
+        <CountryBlogSection country="BD" />
+        <FaqSection faqs={cuFaqs} title="Frequently Asked Questions (CU Admission 2026-27)" />
+      </section>
+    </main>
+
+    <Footer />
+  </body>
+</html>

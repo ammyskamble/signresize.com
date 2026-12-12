@@ -470,3 +470,8 @@
 /sbi-clerk-photo-resizer/ /sbi-clerk-photo-resize/ 301
 /sbi-photo-resize /sbi-clerk-photo-resize/ 301
 /sbi-photo-resize/ /sbi-clerk-photo-resize/ 301
+# GSC 404 Cleanup Redirects (2026-12-10)
+/driving-license-photo-resize /sarathi-dl-photo-resize/ 301
+/driving-license-photo-resize/ /sarathi-dl-photo-resize/ 301
+/gate-photo-signature-resize /gate-signature-resize/ 301
+/gate-photo-signature-resize/ /gate-signature-resize/ 301

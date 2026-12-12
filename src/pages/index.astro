@@ -247,12 +247,12 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
 
       <section class="workspace-intro creative-hero" aria-label="Signature resizer introduction">
         <div class="hero-copy">
-          <div class="flex items-center gap-2 flex-wrap pb-1">
-            <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+          <div class="flex items-center gap-1.5 flex-wrap pb-0.5">
+            <span class="inline-flex items-center gap-1 px-2 py-px rounded-full text-[10px] leading-tight font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
               <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
               2026 Portal Standards Verified
             </span>
-            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-mono text-slate-300 bg-white/10 border border-white/15">
+            <span class="inline-flex items-center gap-1 px-1.5 py-px rounded-md text-[10px] leading-tight font-mono text-slate-300 bg-white/10 border border-white/15">
               <span>🗓️</span> Last updated: <time datetime={SITE_LAST_UPDATED_ISO}>{SITE_LAST_UPDATED_LABEL}</time>
             </span>
           </div>
@@ -263,30 +263,30 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
             <a class="hero-start" href="#crop-workspace">Open signature canvas <span aria-hidden="true">↗</span></a>
             <a class="hero-presets" href="#exam-specs">Browse all presets <span aria-hidden="true">→</span></a>
           </div>
-          <div class="hero-quick-presets flex flex-wrap items-center gap-1.5 pt-1 text-xs" aria-label="Trending exam presets">
-            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[10px] font-extrabold bg-amber-500/15 text-amber-300 border border-amber-500/30 uppercase tracking-wider shrink-0">
+          <div class="hero-quick-presets flex flex-wrap items-center gap-1 pt-0.5 text-[11px] leading-tight" aria-label="Trending exam presets">
+            <span class="inline-flex items-center gap-1 px-1.5 py-px rounded text-[9px] font-extrabold bg-amber-500/15 text-amber-300 border border-amber-500/30 uppercase tracking-wider shrink-0">
               <span class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse"></span>
               Popular:
             </span>
-            <button type="button" data-hero-preset="ssc-cgl" class="px-2 py-0.5 rounded-md bg-white/15 hover:bg-white/25 text-white border border-white/35 font-bold transition cursor-pointer inline-flex items-center gap-1">
+            <button type="button" data-hero-preset="ssc-cgl" class="px-1.5 py-px rounded bg-white/15 hover:bg-white/25 text-white border border-white/35 font-bold transition cursor-pointer inline-flex items-center gap-1">
               ★ SSC CGL 2026
             </button>
-            <a href="/rrb-ntpc-signature-resize/" class="px-2 py-0.5 rounded-md bg-white/5 hover:bg-white/10 text-slate-100 border border-white/15 font-semibold transition hover:border-white/50 inline-flex items-center gap-1">
+            <a href="/rrb-ntpc-signature-resize/" class="px-1.5 py-px rounded bg-white/5 hover:bg-white/10 text-slate-100 border border-white/15 font-semibold transition hover:border-white/50 inline-flex items-center gap-1">
               🚆 RRB NTPC
             </a>
-            <button type="button" data-hero-preset="ibps-sbi" class="px-2 py-0.5 rounded-md bg-white/5 hover:bg-white/10 text-slate-100 border border-white/15 font-semibold transition cursor-pointer hover:border-white/50 inline-flex items-center gap-1">
+            <button type="button" data-hero-preset="ibps-sbi" class="px-1.5 py-px rounded bg-white/5 hover:bg-white/10 text-slate-100 border border-white/15 font-semibold transition cursor-pointer hover:border-white/50 inline-flex items-center gap-1">
               🏦 IBPS / SBI
             </button>
-            <button type="button" data-hero-preset="upsc-civil-services" class="px-2 py-0.5 rounded-md bg-white/5 hover:bg-white/10 text-slate-100 border border-white/15 font-semibold transition cursor-pointer hover:border-white/50 inline-flex items-center gap-1">
+            <button type="button" data-hero-preset="upsc-civil-services" class="px-1.5 py-px rounded bg-white/5 hover:bg-white/10 text-slate-100 border border-white/15 font-semibold transition cursor-pointer hover:border-white/50 inline-flex items-center gap-1">
               🏛️ UPSC IAS
             </button>
-            <button type="button" data-hero-preset="neet-ug-photo" class="px-2 py-0.5 rounded-md bg-white/5 hover:bg-white/10 text-slate-100 border border-white/15 font-semibold transition cursor-pointer hover:border-white/50 inline-flex items-center gap-1">
+            <button type="button" data-hero-preset="neet-ug-photo" class="px-1.5 py-px rounded bg-white/5 hover:bg-white/10 text-slate-100 border border-white/15 font-semibold transition cursor-pointer hover:border-white/50 inline-flex items-center gap-1">
               🩺 NEET Photo
             </button>
-            <a href="/resize-signature-to-10kb-20kb/" class="px-2 py-0.5 rounded-md bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 border border-emerald-500/30 font-bold transition inline-flex items-center gap-1">
+            <a href="/resize-signature-to-10kb-20kb/" class="px-1.5 py-px rounded bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 border border-emerald-500/30 font-bold transition inline-flex items-center gap-1">
               ⚡ 10–20 KB Tool
             </a>
-            <a href="/photo-with-name-and-date-maker/" class="px-2 py-0.5 rounded-md bg-white/10 hover:bg-white/20 text-[#fffef0] border border-white/25 font-bold transition inline-flex items-center gap-1">
+            <a href="/photo-with-name-and-date-maker/" class="px-1.5 py-px rounded bg-white/10 hover:bg-white/20 text-[#fffef0] border border-white/25 font-bold transition inline-flex items-center gap-1">
               🏷️ Name &amp; Date
             </a>
           </div>

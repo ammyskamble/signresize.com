@@ -789,12 +789,12 @@ EXAM_GUIDANCE['up-police-signature-resize'] = {
 };
 
 EXAM_GUIDANCE['uksssc-photo-signature-resize'] = {
-  reviewedOn: '2026-12-08',
+  reviewedOn: '2026-12-10',
   title: 'UKSSSC Advt 84/2026 — Unverified Specs & Source Conflict Notice',
-  cycle: 'UKSSSC Advt 84/2026 (1,694 Posts · Closes 25 Dec) · sssc.uk.gov.in',
-  summary: 'Official upload rules for UKSSSC Advt 84/2026 (1,694 posts, closes 25 Dec) are currently unverified against the primary sssc.uk.gov.in PDF, and secondary sources conflict. Use this page as an editable preparation tool and confirm every dimension and KB limit on the live sssc.uk.gov.in form.',
+  cycle: 'UKSSSC Advt 84/2026 (1,694 Posts · Closes 25 Dec 2026; some guides say 30 Dec — unverified) · sssc.uk.gov.in',
+  summary: 'Official upload rules for UKSSSC Advt 84/2026 (1,694 posts, closes 25 Dec 2026; some guides say 30 Dec — unverified) are currently unverified against the primary sssc.uk.gov.in PDF, and secondary sources conflict. Use this page as an editable preparation tool and confirm every dimension and KB limit on the live sssc.uk.gov.in form.',
   rows: [
-    { label: 'Recruitment & deadline', value: 'Advt 84/2026 · 1,694 Posts · Closes 25 Dec', evidence: 'Uniformed Constable & Group-C posts on sssc.uk.gov.in.' },
+    { label: 'Recruitment & deadline', value: 'Advt 84/2026 · 1,694 Posts · Closes 25 Dec 2026 (30 Dec unverified)', evidence: 'Uniformed Constable & Group-C posts on sssc.uk.gov.in (confirmed 10 Dec; some guides cite 30 Dec — unverified).' },
     { label: 'Photograph (sources conflict)', value: 'Live webcam capture OR 150×200 px JPG upload', evidence: 'Secondary sources conflict between live portal capture and legacy OTR 150×200 px static upload; check your active form.' },
     { label: 'Signature (unverified)', value: '150×100 px working canvas · 10–50 KB default', evidence: 'Third-party guides cite 150×100 px JPG; KB range is not yet confirmed from the official PDF. Adjust custom bounds if needed.' },
     { label: 'Left Thumb Impression', value: 'Check active form (some guides cite 150×100 px)', evidence: 'Verify inside sssc.uk.gov.in whether Advt 84/2026 requires an LTI upload and its exact KB range.' },
@@ -808,9 +808,9 @@ EXAM_GUIDANCE['uksssc-photo-signature-resize'] = {
 };
 
 EXAM_GUIDANCE['bpsc-aedo-signature-resize'] = {
-  reviewedOn: '2026-12-08',
-  title: 'BPSC AEDO (935 Posts · Closes 31 Dec) — Upload Rules & Unverified Spec Notice',
-  cycle: 'BPSC Assistant Education Development Officer (AEDO) · bpsconline.bihar.gov.in',
+  reviewedOn: '2026-12-10',
+  title: 'BPSC AEDO Advt 16/2026 (935 Posts · Closes 31 Dec) — Upload Rules & Unverified Spec Notice',
+  cycle: 'BPSC Assistant Education Development Officer (AEDO) Advt 16/2026 · bpsconline.bihar.gov.in',
   summary: 'BPSC AEDO-specific advertisement upload limits are currently unverified. This page applies the reviewed bpsconline.bihar.gov.in User Manual baseline (separate Hindi & English signatures under 20 KB, plus live photo capture in the portal) and flags the manual’s pixel conflict.',
   rows: [
     { label: 'Vacancies & deadline', value: '935 Posts · Closes 31 Dec', evidence: 'BPSC AEDO 2026 recruitment cycle.' },
@@ -824,7 +824,7 @@ EXAM_GUIDANCE['bpsc-aedo-signature-resize'] = {
 };
 
 EXAM_GUIDANCE['uksssc-si-signature-resize'] = {
-  reviewedOn: '2026-12-09',
+  reviewedOn: '2026-12-10',
   title: 'UKSSSC SI Advt 85/2026 (200 Posts · Closes 31 Dec) — Partly Verified & Conflicting Specs',
   cycle: 'UKSSSC Sub-Inspector Advt 85/2026 · sssc.uk.gov.in',
   summary: 'Upload specifications for UKSSSC SI Advt 85/2026 (200 posts, closes 31 Dec) are only partly verified and secondary sources conflict. Use this editable preset to prepare your file, then confirm the live sssc.uk.gov.in upload screen before submitting.',

@@ -610,9 +610,10 @@ export interface SignatureToolProps {
   studioModeTabs?: boolean;
   focusedWorkspace?: boolean;
   canvasFirst?: boolean;
+  quickPresets?: Array<{ label: string; presetId: string }>;
 }
 
-export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, defaultPresetId, initialMode = 'signature', initialLang, initialNameDateStamp = false, compactStudio = false, studioModeTabs = !compactStudio, focusedWorkspace = false, canvasFirst = false }) => {
+export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, defaultPresetId, initialMode = 'signature', initialLang, initialNameDateStamp = false, compactStudio = false, studioModeTabs = !compactStudio, focusedWorkspace = false, canvasFirst = false, quickPresets }) => {
   const effectivePresetPropId = initialPresetId || defaultPresetId;
   // Multilingual Support ('en' | 'hi' | 'mr')
   const [lang, setLang] = useState<SupportedLang>(() => {
@@ -4854,6 +4855,36 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
       {/* ========================================================================= */}
       {toolMode === 'single' && (
         <div className="space-y-3.5 scroll-mt-24" id="studio-container">
+
+          {quickPresets && quickPresets.length > 0 && (
+            <div className="flex flex-wrap items-center gap-2 rounded-xl border border-border bg-card/80 px-3 py-2.5 shadow-xs" role="tablist" aria-label="Switch document type">
+              <span className="text-[11px] font-bold uppercase tracking-wider text-muted-foreground mr-1">Document:</span>
+              {quickPresets.map((item) => {
+                const isActive = selectedPreset?.id === item.presetId;
+                return (
+                  <button
+                    key={item.presetId}
+                    type="button"
+                    role="tab"
+                    aria-selected={isActive}
+                    onClick={() => {
+                      const matched = findPresetByKey(item.presetId);
+                      if (matched) {
+                        applyPreset({ ...matched, targetType: presetMode(matched) });
+                      }
+                    }}
+                    className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition border cursor-pointer ${
+                      isActive
+                        ? 'bg-primary text-primary-foreground border-primary shadow-xs'
+                        : 'bg-background text-foreground border-border hover:border-primary/50 hover:bg-muted/40'
+                    }`}
+                  >
+                    {item.label}
+                  </button>
+                );
+              })}
+            </div>
+          )}
 
           {/* 3-Step Guided Workflow Bar */}
           {!compactStudio && !isCoastGuardActive && !isTnpscActive && <StepIndicator

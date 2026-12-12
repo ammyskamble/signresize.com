@@ -274,7 +274,15 @@ const acasFaqs = [
 
       <!-- Signature Tool Canvas Widget loaded with Agri Cluster 50 KB Photo preset -->
       <section id="tool-workspace" class="scroll-mt-20 bg-card rounded-2xl p-4 sm:p-6 border border-border shadow-sm">
-        <SignatureTool client:idle initialPresetId="agri-cluster-photo-bd" initialMode="photo" />
+        <SignatureTool
+          client:idle
+          initialPresetId="agri-cluster-photo-bd"
+          initialMode="photo"
+          quickPresets={[
+            { label: 'Photo (300×300 px · ≤50 KB)', presetId: 'agri-cluster-photo-bd' },
+            { label: 'Signature (300×80 px · ≤60 KB)', presetId: 'agri-cluster-sign-bd' },
+          ]}
+        />
       </section>
 
       <!-- Educational & Troubleshooting Guide Section -->

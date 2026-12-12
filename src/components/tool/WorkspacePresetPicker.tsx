@@ -17,6 +17,7 @@ interface Props {
 export function WorkspacePresetPicker({ presets, allPresets, selected, mode, width, height, minKb, maxKb, onSelect }: Props) {
   const [open, setOpen] = useState(false);
   const [query, setQuery] = useState('');
+  const [categoryFilter, setCategoryFilter] = useState<'all' | 'SSC' | 'Banking' | 'Railways' | 'UPSC/PSC' | 'Defense' | 'BD'>('all');
   const trigger = useRef<HTMLButtonElement>(null);
   const input = useRef<HTMLInputElement>(null);
 
@@ -27,6 +28,7 @@ export function WorkspacePresetPicker({ presets, allPresets, selected, mode, wid
   useEffect(() => {
     setOpen(false);
     setQuery('');
+    setCategoryFilter('all');
   }, [mode, selected?.id]);
 
   // Check if current context is United States
@@ -51,7 +53,13 @@ export function WorkspacePresetPicker({ presets, allPresets, selected, mode, wid
         .toLowerCase()
         .includes(term)
     );
-  const scopedMatches = scopedPresets.filter(matchesQuery);
+  const matchesCategory = (p: ExamPreset) => {
+    if (categoryFilter === 'all') return true;
+    if (categoryFilter === 'BD') return p.country === 'BD';
+    if (categoryFilter === 'UPSC/PSC') return p.category === 'UPSC' || p.category === 'State PSC';
+    return p.category === categoryFilter;
+  };
+  const scopedMatches = scopedPresets.filter(p => matchesCategory(p) && matchesQuery(p));
   const fallbackMatches =
     terms.length > 0 && scopedMatches.length === 0 && allPresets
       ? scopeList(allPresets)
@@ -59,6 +67,16 @@ export function WorkspacePresetPicker({ presets, allPresets, selected, mode, wid
           .filter(matchesQuery)
       : [];
   const matches = scopedMatches.length > 0 ? scopedMatches : fallbackMatches;
+
+  const categoryTabs: Array<{ id: typeof categoryFilter; label: string }> = [
+    { id: 'all', label: `All (${scopedPresets.length})` },
+    { id: 'SSC', label: 'SSC' },
+    { id: 'Banking', label: 'Banking' },
+    { id: 'Railways', label: 'Railways' },
+    { id: 'UPSC/PSC', label: 'UPSC / PSC' },
+    { id: 'Defense', label: 'Defense' },
+    { id: 'BD', label: 'Bangladesh' },
+  ];
 
   const choose = (preset: ExamPreset) => {
     onSelect(preset);
@@ -92,6 +110,27 @@ export function WorkspacePresetPicker({ presets, allPresets, selected, mode, wid
         </a>
       </div>
 
+      {!isUS && (
+        <div className="preset-quick-chips" role="tablist" aria-label="Filter presets by exam category">
+          {categoryTabs.map(tab => (
+            <button
+              key={tab.id}
+              type="button"
+              role="tab"
+              aria-selected={categoryFilter === tab.id}
+              aria-pressed={categoryFilter === tab.id}
+              onClick={() => {
+                setCategoryFilter(tab.id);
+                setQuery('');
+                setOpen(true);
+              }}
+            >
+              {tab.label}
+            </button>
+          ))}
+        </div>
+      )}
+
       <button
         ref={trigger}
         id="workspace-exam-select"
@@ -106,34 +145,17 @@ export function WorkspacePresetPicker({ presets, allPresets, selected, mode, wid
         }}
       >
         <span className="preset-picker-icon">
-          <SlidersHorizontal size={20} aria-hidden="true" />
+          <SlidersHorizontal size={16} aria-hidden="true" />
         </span>
         <span className="preset-picker-title">
-          <small>
-            {isUS
-              ? 'United States Preset'
-              : mode === 'document'
-              ? 'Document'
-              : mode === 'photo'
-              ? 'Photo'
-              : 'Signature'}{' '}
-            preset
-          </small>
           <strong>{selected?.name || 'Custom settings'}</strong>
+          <span id="workspace-preset-specs" className="preset-inline-meta">
+            {width}×{height} px · {minKb}–{maxKb} KB{mode === 'signature' && selected ? ` · ${selected.inkRequirement}` : ''}
+          </span>
         </span>
-        <span className="preset-picker-change">Change</span>
-        <ChevronDown size={17} aria-hidden="true" />
+        <span className="preset-picker-change">{open ? 'Close' : 'Select'}</span>
+        <ChevronDown size={16} aria-hidden="true" />
       </button>
-
-      <div id="workspace-preset-specs" className="preset-spec-chips">
-        <span>
-          {width} × {height} px
-        </span>
-        <span>
-          {minKb}–{maxKb} KB
-        </span>
-        {mode === 'signature' && selected && <span>{selected.inkRequirement}</span>}
-      </div>
 
       {open && (
         <section
