@@ -56,7 +56,7 @@ const EVENTS: Record<EventType, EventRule> = {
   },
   'shotput-male': {
     id: 'shotput-male',
-    name: 'Shot Put 7.26 kg (Male)',
+    name: 'Shot Put (Male)',
     category: 'Shot Put',
     gender: 'Male',
     maxMarks: 15,
@@ -66,7 +66,7 @@ const EVENTS: Record<EventType, EventRule> = {
   },
   'shotput-female': {
     id: 'shotput-female',
-    name: 'Shot Put 4.00 kg (Female)',
+    name: 'Shot Put 4 kg (Female)',
     category: 'Shot Put',
     gender: 'Female',
     maxMarks: 15,
@@ -134,7 +134,7 @@ function calculate100mMale(sec: number): { marks: number; grade: string; tip: st
   } else if (sec <= 16.50) {
     return { marks: 4, grade: 'Below Average', tip: `Improve by ${(sec - 15.50).toFixed(2)}s to reach 6 marks (≤15.50s).` };
   } else if (sec <= 17.50) {
-    return { marks: 2, grade: 'Borderline Pass', tip: `Improve by ${(sec - 16.50).toFixed(2)}s to reach 4 marks (≤16.50s).` };
+    return { marks: 1, grade: 'Borderline Pass', tip: `Improve by ${(sec - 16.50).toFixed(2)}s to reach 4 marks (≤16.50s).` };
   } else {
     return { marks: 0, grade: 'Disqualified (0 Marks)', tip: 'Official cutoff is 17.50 sec. Any time above 17.50s scores 0 marks.' };
   }
@@ -154,7 +154,7 @@ function calculate100mFemale(sec: number): { marks: number; grade: string; tip: 
   } else if (sec <= 19.00) {
     return { marks: 4, grade: 'Below Average', tip: `Improve by ${(sec - 18.00).toFixed(2)}s to reach 6 marks (≤18.00s).` };
   } else if (sec <= 20.00) {
-    return { marks: 2, grade: 'Borderline Pass', tip: `Improve by ${(sec - 19.00).toFixed(2)}s to reach 4 marks (≤19.00s).` };
+    return { marks: 1, grade: 'Borderline Pass', tip: `Improve by ${(sec - 19.00).toFixed(2)}s to reach 4 marks (≤19.00s).` };
   } else {
     return { marks: 0, grade: 'Disqualified (0 Marks)', tip: 'Official cutoff is 20.00 sec. Any time above 20.00s scores 0 marks.' };
   }
@@ -172,11 +172,15 @@ function calculateShotPutMale(dist: number): { marks: number; grade: string; tip
   } else if (dist >= 6.10) {
     return { marks: 6, grade: 'Passing', tip: `Add ${(6.70 - dist).toFixed(2)}m to reach 8 marks (≥6.70m).` };
   } else if (dist >= 5.50) {
-    return { marks: 4, grade: 'Below Average', tip: `Add ${(6.10 - dist).toFixed(2)}m to reach 6 marks (≥6.10m).` };
+    return { marks: 5, grade: 'Below Average', tip: `Add ${(6.10 - dist).toFixed(2)}m to reach 6 marks (≥6.10m).` };
   } else if (dist >= 4.90) {
-    return { marks: 2, grade: 'Borderline Pass', tip: `Add ${(5.50 - dist).toFixed(2)}m to reach 4 marks (≥5.50m).` };
+    return { marks: 4, grade: 'Below Average', tip: `Add ${(5.50 - dist).toFixed(2)}m to reach 5 marks (≥5.50m).` };
+  } else if (dist >= 4.30) {
+    return { marks: 3, grade: 'Borderline', tip: `Add ${(4.90 - dist).toFixed(2)}m to reach 4 marks (≥4.90m).` };
+  } else if (dist >= 3.70) {
+    return { marks: 2, grade: 'Borderline Pass', tip: `Add ${(4.30 - dist).toFixed(2)}m to reach 3 marks (≥4.30m).` };
   } else {
-    return { marks: 0, grade: 'Disqualified (0 Marks)', tip: 'Minimum threshold is 4.90 meters. Below 4.90m scores 0 marks.' };
+    return { marks: 0, grade: 'Disqualified (0 Marks)', tip: 'Cutoff threshold in checked unit lists is 3.70m. Below 3.70m scores 0 marks.' };
   }
 }
 
@@ -188,15 +192,11 @@ function calculateShotPutFemale(dist: number): { marks: number; grade: string; t
   } else if (dist >= 5.00) {
     return { marks: 10, grade: 'Good', tip: `Add ${(5.50 - dist).toFixed(2)}m to reach 12 marks (≥5.50m).` };
   } else if (dist >= 4.50) {
-    return { marks: 8, grade: 'Average', tip: `Add ${(5.00 - dist).toFixed(2)}m to reach 10 marks (≥5.00m).` };
+    return { marks: 5, grade: 'Average', tip: `Add ${(5.00 - dist).toFixed(2)}m to reach 10 marks (≥5.00m).` };
   } else if (dist >= 4.00) {
-    return { marks: 6, grade: 'Passing', tip: `Add ${(4.50 - dist).toFixed(2)}m to reach 8 marks (≥4.50m).` };
-  } else if (dist >= 3.50) {
-    return { marks: 4, grade: 'Below Average', tip: `Add ${(4.00 - dist).toFixed(2)}m to reach 6 marks (≥4.00m).` };
-  } else if (dist >= 3.10) {
-    return { marks: 2, grade: 'Borderline Pass', tip: `Add ${(3.50 - dist).toFixed(2)}m to reach 4 marks (≥3.50m).` };
+    return { marks: 3, grade: 'Borderline Pass', tip: `Add ${(4.50 - dist).toFixed(2)}m to reach 5 marks (≥4.50m).` };
   } else {
-    return { marks: 0, grade: 'Disqualified (0 Marks)', tip: 'Minimum threshold is 3.10 meters. Below 3.10m scores 0 marks.' };
+    return { marks: 0, grade: 'Disqualified (0 Marks)', tip: 'Minimum cutoff in checked unit lists is 4.00 meters. Below 4.00m scores 0 marks.' };
   }
 }
 
@@ -269,8 +269,8 @@ export function PoliceRunningPlanner() {
       <div className="flex flex-wrap items-center justify-between gap-2 border-b border-border/70 pb-3">
         <div className="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wide text-primary">
           <span className="text-base" aria-hidden="true">⏱️</span>
-          <span>Maharashtra Police Bharti PET Ground Marks Checker</span>
-          <span className="rounded-full bg-primary/15 px-2 py-0.5 text-[11px] font-bold text-primary">Official GR Rules</span>
+          <span>Maharashtra Police Constable PET Ground Marks Checker</span>
+          <span className="rounded-full bg-primary/15 px-2 py-0.5 text-[11px] font-bold text-primary">Unit Lists + 2022 Rules</span>
         </div>
         <span className="text-[11px] font-mono text-muted-foreground">50 Ground Marks Benchmark</span>
       </div>
@@ -280,7 +280,7 @@ export function PoliceRunningPlanner() {
           Enter Your Practice Time / Distance &amp; See Your Expected Marks Instantly
         </h2>
         <p className="mt-1 text-xs sm:text-sm text-muted-foreground leading-relaxed">
-          Interactive PET ground test evaluator verified against Maharashtra Police Department recruitment gazette rules. Check your marks out of 20 (for 1600m &amp; 800m) or 15 (for 100m sprint &amp; shot put).
+          Event maxima (20 / 15 / 15) come from the Maharashtra Police Constables (Recruitment) Rules 2011 (amended 2022); time/distance bands match the units&apos; official 2024–25 marks lists (Nagpur Rural, Feb 2026; checked in Thane Rural, Pune City &amp; Jalgaon). Your unit&apos;s notice is final in a new drive.
         </p>
       </div>
 
@@ -425,7 +425,7 @@ export function PoliceRunningPlanner() {
       </form>
 
       <div className="mt-4 pt-3 border-t border-border/70 flex flex-wrap items-center justify-between gap-3 text-xs text-muted-foreground">
-        <span>Verified against Maharashtra Police Bharti Gazette &amp; Government Resolution (GR). Minimum qualifying score across all 3 events is 25 out of 50 marks.</span>
+        <span>Event maxima from 2011 Recruitment Rules (amended 2022); bands from 2024–25 unit marks lists. Ground officials announce exact men&apos;s shot weight (women&apos;s 4 kg is in 2011 rules). Minimum 25/50 marks required to qualify.</span>
         <div className="flex items-center gap-3 font-semibold text-primary">
           <a href="/downloads/maharashtra-police-bharti-2026-physical-chart-and-syllabus-en.pdf" download="Maharashtra-Police-Bharti-2026-Handbook-English.pdf" className="underline">
             Download PDF Chart (EN) 📥

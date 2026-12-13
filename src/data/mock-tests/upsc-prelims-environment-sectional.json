@@ -1,0 +1,943 @@
+{
+  "id": "upsc-prelims-environment-sectional-test",
+  "slug": "environment-geography-sectional-test",
+  "exam": "upsc-prelims",
+  "examTitle": {
+    "en": "UPSC Civil Services Prelims",
+    "hi": "यूपीएससी सिविल सेवा प्रारंभिक परीक्षा"
+  },
+  "title": {
+    "en": "UPSC Prelims Environment, Ecology & Geography Sectional Test (25 Qs)",
+    "hi": "यूपीएससी प्रारंभिक परीक्षा पर्यावरण एवं भूगोल सेक्शनल टेस्ट (25 प्रश्न)"
+  },
+  "subtitle": {
+    "en": "25 questions · 50 marks · 30 minutes · +2 / −0.67 per wrong answer · EN & HI",
+    "hi": "25 प्रश्न · 50 अंक · 30 मिनट · प्रत्येक गलत उत्तर पर −0.67 · अंग्रेज़ी व हिंदी"
+  },
+  "type": "sectional",
+  "durationMin": 30,
+  "marksPerCorrect": 2,
+  "negativeMark": 0.6666666666666666,
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "UPSC",
+  "sections": [
+    {
+      "id": "environment",
+      "name": {
+        "en": "Environment & Ecology",
+        "hi": "पर्यावरण एवं पारिस्थितिकी"
+      },
+      "questionCount": 15
+    },
+    {
+      "id": "geography",
+      "name": {
+        "en": "Geography",
+        "hi": "भूगोल"
+      },
+      "questionCount": 10
+    }
+  ],
+  "categories": [
+    {
+      "id": "GEN",
+      "label": {
+        "en": "General",
+        "hi": "सामान्य"
+      },
+      "cutoff": 23.16
+    },
+    {
+      "id": "EWS",
+      "label": {
+        "en": "EWS",
+        "hi": "आर्थिक रूप से कमज़ोर वर्ग (EWS)"
+      },
+      "cutoff": 22.34
+    },
+    {
+      "id": "OBC",
+      "label": {
+        "en": "OBC",
+        "hi": "अन्य पिछड़ा वर्ग (OBC)"
+      },
+      "cutoff": 23.0
+    },
+    {
+      "id": "SC",
+      "label": {
+        "en": "SC",
+        "hi": "अनुसूचित जाति (SC)"
+      },
+      "cutoff": 21.0
+    },
+    {
+      "id": "ST",
+      "label": {
+        "en": "ST",
+        "hi": "अनुसूचित जनजाति (ST)"
+      },
+      "cutoff": 20.66
+    }
+  ],
+  "cutoffNote": {
+    "en": "Proportionally scaled target (out of 50) for a 25-question sectional test, derived from official UPSC CSE 2025 GS Paper I cut-offs (/200). Verify PDFs on upsc.gov.in.",
+    "hi": "25 प्रश्नों (50 अंक) के सेक्शनल टेस्ट हेतु UPSC CSE 2025 GS पेपर-I कट-ऑफ़ (200 में से) का आनुपातिक लक्ष्य। आधिकारिक PDF upsc.gov.in पर देखें।"
+  },
+  "questions": [
+    {
+      "id": "upsc-env-s01",
+      "section": "environment",
+      "topic": "iucn-protected-categories",
+      "topicName": {
+        "en": "Wildlife & Protected Areas",
+        "hi": "वन्यजीव एवं संरक्षित क्षेत्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Comparing National Parks and Wildlife Sanctuaries under India's Wildlife (Protection) Act, 1972, which statement is correct?",
+        "hi": "वन्यजीव (संरक्षण) अधिनियम, 1972 के तहत राष्ट्रीय उद्यान और वन्यजीव अभयारण्य की तुलना में कौन-सा कथन सही है?"
+      },
+      "options": {
+        "en": [
+          "Grazing of livestock may be permitted in a regulated manner in a Wildlife Sanctuary, whereas it is prohibited inside a National Park",
+          "Boundaries of a Wildlife Sanctuary are more rigidly fixed than those of a National Park",
+          "Private land rights inside a National Park remain unrestricted permanently",
+          "A National Park can be created only for a single bird species"
+        ],
+        "hi": [
+          "अभयारण्य में विनियमित रूप से पशुचारण की अनुमति दी जा सकती है, जबकि राष्ट्रीय उद्यान में यह प्रतिबंधित है",
+          "अभयारण्य की सीमाएं राष्ट्रीय उद्यान से अधिक कठोर होती हैं",
+          "राष्ट्रीय उद्यान में निजी अधिकार सदैव बने रहते हैं",
+          "राष्ट्रीय उद्यान केवल एक पक्षी हेतु बनता है"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "A National Park enjoys stricter protection: livestock grazing and private tenancy rights are prohibited unless explicitly extinguished, whereas limited grazing/rights may be permitted in sanctuaries.",
+        "hi": "राष्ट्रीय उद्यानों में सुरक्षा अधिक सख्त होती है: वहां पशुचारण व निजी अधिकार वर्जित होते हैं, जबकि अभयारण्य में मुख्य वन्यजीव वार्डन की अनुमति से सीमित चराई हो सकती है।"
+      }
+    },
+    {
+      "id": "upsc-env-s02",
+      "section": "environment",
+      "topic": "ramsar-montreux",
+      "topicName": {
+        "en": "Ramsar Wetlands & Montreux Record",
+        "hi": "रामसर आर्द्रभूमि एवं मॉन्ट्रे रिकॉर्ड"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Which two Indian Ramsar wetlands are currently placed on the 'Montreux Record' (register of Ramsar sites facing adverse ecological change due to human or technological interference)?",
+        "hi": "वर्तमान में भारत के कौन-से दो रामसर स्थल 'मॉन्ट्रे रिकॉर्ड' (मानवीय/तकनीकी हस्तक्षेप से पारिस्थितिक संकट वाले स्थलों की सूची) में शामिल हैं?"
+      },
+      "options": {
+        "en": [
+          "Chilika Lake and Wular Lake",
+          "Keoladeo National Park (Rajasthan) and Loktak Lake (Manipur)",
+          "Sundarbans and Vembanad-Kol",
+          "Lonar Lake and Sambhar Lake"
+        ],
+        "hi": [
+          "चिलका झील और वूलर झील",
+          "केवलादेव राष्ट्रीय उद्यान (राजस्थान) और लोकटक झील (मणिपुर)",
+          "सुंदरबन और वेम्बनाड-कोल",
+          "लोणार और सांभर झील"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Keoladeo National Park (added 1990) and Loktak Lake (1993) remain on the Montreux Record; Chilika Lake was removed in 2002 after successful restoration (winning the Ramsar Wetland Conservation Award).",
+        "hi": "केवलादेव (राजस्थान) और लोकटक झील (मणिपुर) मॉन्ट्रे रिकॉर्ड में शामिल हैं (चिलका झील को सफल संरक्षण के बाद 2002 में इस सूची से हटा दिया गया था)।"
+      }
+    },
+    {
+      "id": "upsc-env-s03",
+      "section": "environment",
+      "topic": "blue-carbon-ecosystems",
+      "topicName": {
+        "en": "Coastal & Blue Carbon",
+        "hi": "तटीय एवं ब्लू कार्बन पारिस्थितिकी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Which three coastal marine ecosystems are globally recognized as the primary 'Blue Carbon' sinks sequestering carbon in marine sediments for centuries?",
+        "hi": "समुद्री तलछट में सदियों तक कार्बन अवशोषित करने वाले कौन-से तीन तटीय पारिस्थितिकी तंत्र विश्वभर में प्रमुख 'ब्लू कार्बन' (Blue Carbon) सिंक कहलाते हैं?"
+      },
+      "options": {
+        "en": [
+          "Coral reefs, open ocean trenches, and sandy beaches",
+          "Kelp farms, glacial fjords, and river pebbles",
+          "Mangroves, tidal salt marshes, and seagrass meadows",
+          "Alpine tundra, deserts, and savannahs"
+        ],
+        "hi": [
+          "प्रवाळ भित्तियां, समुद्री खाइयां और रेतीले तट",
+          "हिमनद फियोर्ड और नदी",
+          "मैंग्रोव (ज्वारीय वन), तटीय लवणीय दलदल (Salt Marshes) और समुद्री घास के मैदान (Seagrass)",
+          "टुंड्रा, मरुस्थल व सवाना"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Mangroves, seagrass beds, and salt marshes capture and store carbon far faster per unit area in anaerobic underwater soils than terrestrial forests.",
+        "hi": "मैंग्रोव, समुद्री घास (Seagrass) और लवणीय दलदल (Salt Marshes) तीन प्रमुख ब्लू कार्बन पारिस्थितिकी तंत्र हैं।"
+      }
+    },
+    {
+      "id": "upsc-env-s04",
+      "section": "environment",
+      "topic": "nitrogen-fixing-plants",
+      "topicName": {
+        "en": "Nutrient Cycling & Soil Ecology",
+        "hi": "पोषक चक्र एवं मृदा पारिस्थितिकी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Which bacterial symbiont lives inside root nodules of leguminous crops (like chickpea, soybean, and groundnut) to fix atmospheric nitrogen (N2) into ammonia?",
+        "hi": "दलहनी फसलों (चना, सोयाबीन, मूंगफली आदि) की जड़ों की गांठों में सहजीवी के रूप में रहकर वायुमंडलीय नाइट्रोजन स्थिरीकरण करने वाला जीवाणु कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "Nitrosomonas",
+          "Clostridium botulinum",
+          "Pseudomonas",
+          "Rhizobium"
+        ],
+        "hi": [
+          "नाइट्रोसोमोनास",
+          "क्लॉस्ट्रिडियम",
+          "स्यूडोमोनास",
+          "राइजोबियम (Rhizobium)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Rhizobium forms symbiotic root nodules in legumes to fix N2; Azotobacter and cyanobacteria (Anabaena, Nostoc) fix nitrogen free-living or with Azolla.",
+        "hi": "राइजोबियम दलहनी पौधों की जड़ों की ग्रंथियों में रहकर वायुमंडलीय नाइट्रोजन को अमोनिया में स्थिर करता है।"
+      }
+    },
+    {
+      "id": "upsc-env-s05",
+      "section": "environment",
+      "topic": "biomagnification-ddt",
+      "topicName": {
+        "en": "Ecotoxicology: Biomagnification",
+        "hi": "जैविक आवर्धन (Biomagnification)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Why does persistent toxicant DDT reach far higher concentrations in fish-eating raptors (like ospreys/eagles) than in lake plankton?",
+        "hi": "झील के प्लवक की तुलना में मछली खाने वाले शिकारी पक्षियों में DDT जैसे स्थायी विषैले रसायनों की सांद्रता कई गुना अधिक क्यों पाई जाती है?"
+      },
+      "options": {
+        "en": [
+          "DDT is fat-soluble and poorly degraded/excreted, so its concentration increases at each successive trophic level (Biomagnification)",
+          "Raptors inhale DDT directly from stratosphere",
+          "Plankton converts DDT into glucose",
+          "Water evaporates faster around birds"
+        ],
+        "hi": [
+          "DDT वसा में घुलनशील होने व आसानी से विघटित न होने के कारण प्रत्येक उच्च पोषण स्तर (Trophic Level) पर संचित होकर बढ़ता जाता है (जैविक आवर्धन)",
+          "पक्षी समतापमंडल से DDT ग्रहण करते हैं",
+          "प्लवक इसे ग्लूकोज में बदलते हैं",
+          "पक्षी अधिक पानी पीते हैं"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Lipophilic persistent pollutants (DDT, PCBs, methylmercury) undergo Biomagnification up the aquatic food chain, thinning birds' calcium eggshells.",
+        "hi": "जैविक आवर्धन (Biomagnification) के तहत अविघटनशील विषैले पदार्थ खाद्य शृंखला में ऊपर जाने पर हर स्तर पर सघन होते जाते हैं।"
+      }
+    },
+    {
+      "id": "upsc-env-s06",
+      "section": "environment",
+      "topic": "cites-appendices",
+      "topicName": {
+        "en": "International Wildlife Law",
+        "hi": "अंतरराष्ट्रीय वन्यजीव कानून"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Under CITES (Convention on International Trade in Endangered Species), which Appendix offers the strictest protection, prohibiting commercial international trade in specimens of threatened species?",
+        "hi": "CITES के अंतर्गत किस परिशिष्ट (Appendix) में सबसे कठोर संरक्षण दिया जाता है और संकटग्रस्त प्रजातियों के व्यावसायिक अंतरराष्ट्रीय व्यापार पर प्रतिबंध रहता है?"
+      },
+      "options": {
+        "en": [
+          "Appendix II",
+          "Appendix I",
+          "Appendix III",
+          "Schedule VI only"
+        ],
+        "hi": [
+          "परिशिष्ट II",
+          "परिशिष्ट I (Appendix I)",
+          "परिशिष्ट III",
+          "केवल अनुसूची VI"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "CITES Appendix I lists species threatened with extinction and bans commercial international trade except extraordinary non-commercial scientific/breeding permits; Appendix II allows regulated sustainable trade via permits.",
+        "hi": "CITES के परिशिष्ट I में विलुप्त होने के कगार पर खड़ी प्रजातियों के वाणिज्यिक अंतरराष्ट्रीय व्यापार पर पूर्ण प्रतिबंध होता है।"
+      }
+    },
+    {
+      "id": "upsc-env-s07",
+      "section": "environment",
+      "topic": "carbon-sink-lulucf",
+      "topicName": {
+        "en": "Forestry & Carbon Mechanisms",
+        "hi": "वानिकी एवं कार्बन तंत्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "What is the primary purpose of the UN-backed 'REDD+' framework?",
+        "hi": "संयुक्त राष्ट्र समर्थित 'REDD+' ढांचे का मुख्य उद्देश्य क्या है?"
+      },
+      "options": {
+        "en": [
+          "Funding deep-sea oil exploration",
+          "Taxing organic farming in Europe",
+          "Incentivising developing countries to reduce emissions from deforestation and forest degradation, plus conservation and enhancement of forest carbon stocks",
+          "Managing nuclear submarine disposal"
+        ],
+        "hi": [
+          "गहरे समुद्र में तेल खोज को बढ़ावा देना",
+          "जैविक खेती पर कर लगाना",
+          "विकासशील देशों को वनों की कटाई/क्षरण रोकने तथा वन कार्बन भंडार के संवर्धन एवं टिकाऊ प्रबंधन के लिए प्रोत्साहन देना",
+          "पनडुब्बी निस्तारण"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "REDD+ stands for Reducing Emissions from Deforestation and Forest Degradation in developing countries, plus sustainable management and enhancement of forest carbon stocks.",
+        "hi": "REDD+ विकासशील देशों में वनों की कटाई व क्षरण से होने वाले उत्सर्जन को कम करने तथा वन कार्बन स्टॉक बढ़ाने की पहल है।"
+      }
+    },
+    {
+      "id": "upsc-env-s08",
+      "section": "environment",
+      "topic": "species-indigen-india",
+      "topicName": {
+        "en": "Endangered Indian Fauna",
+        "hi": "भारत के संकटग्रस्त वन्यजीव"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Which one of the following Indian National Parks is famous as the ONLY remaining natural habitat of the critically endangered Hangul (Kashmir Stag)?",
+        "hi": "निम्नलिखित में से कौन-सा राष्ट्रीय उद्यान संकटग्रस्त 'हंगुल' (कश्मीरी बारहसिंगा) के एकमात्र शेष प्राकृतिक आवास के रूप में प्रसिद्ध है?"
+      },
+      "options": {
+        "en": [
+          "Hemis National Park",
+          "Khangchendzonga National Park",
+          "Great Himalayan National Park",
+          "Dachigam National Park"
+        ],
+        "hi": [
+          "हेमिस राष्ट्रीय उद्यान",
+          "कंचनजंगा राष्ट्रीय उद्यान",
+          "ग्रेट हिमालयन राष्ट्रीय उद्यान",
+          "दाचीगाम राष्ट्रीय उद्यान"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Dachigam National Park near Srinagar (Jammu & Kashmir) is the sole viable natural habitat of the critically endangered Hangul (Cervus hanglu hanglu).",
+        "hi": "श्रीनगर के निकट दाचीगाम राष्ट्रीय उद्यान कश्मीरी हंगुल का प्रमुख प्राकृतिक आवास है।"
+      }
+    },
+    {
+      "id": "upsc-env-s09",
+      "section": "environment",
+      "topic": "mycorrhizae-symbiosis",
+      "topicName": {
+        "en": "Ecological Interactions",
+        "hi": "पारिस्थितिक अंतःक्रियाएं"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "How does the symbiotic association 'Mycorrhiza' (between fungi and plant roots) benefit host forest trees?",
+        "hi": "कवक और पौधों की जड़ों के बीच होने वाला सहजीवी संबंध 'माइकोराइजा' (Mycorrhiza) पौधों को क्या लाभ पहुंचाता है?"
+      },
+      "options": {
+        "en": [
+          "Fungal hyphae expand surface area to improve uptake of phosphorus, water, and trace minerals (and confer drought/pathogen resistance), while receiving plant carbohydrates",
+          "Fungi kill all earthworms in soil",
+          "Fungi stop photosynthesis in leaves",
+          "Fungi turn roots into nitrogen cylinders"
+        ],
+        "hi": [
+          "कवक तंतु जड़ों के लिए मिट्टी से फॉस्फोरस, जल और खनिजों के अवशोषण व सूखा प्रतिरोधकता को बढ़ाते हैं, तथा बदले में पौधे से शर्करा लेते हैं",
+          "कवक केंचुओं को नष्ट करते हैं",
+          "पत्तों का प्रकाश संश्लेषण रोकते हैं",
+          "जड़ों को अक्रिय बनाते हैं"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Mycorrhizal fungi boost nutrient (especially immobile phosphate) & water absorption and help forests withstand drought and root pathogens.",
+        "hi": "माइकोराइजा सहजीवन में कवक पौधों को फॉस्फोरस व जल अवशोषण में मदद करता है तथा बदले में कार्बोहाइड्रेट प्राप्त करता है।"
+      }
+    },
+    {
+      "id": "upsc-env-s10",
+      "section": "environment",
+      "topic": "fly-ash-pollution",
+      "topicName": {
+        "en": "Industrial Pollutants: Fly Ash",
+        "hi": "औद्योगिक प्रदूषण: फ्लाई ऐश"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Fly ash, generated as a fine particulate residue from coal-based thermal power plants, consists primarily of oxides of silicon, aluminium, and iron and is usefully recycled in:",
+        "hi": "कोयला आधारित ताप विद्युत संयंत्रों से निकलने वाली 'फ्लाई ऐश' (Fly Ash) का पर्यावरण-अनुकूल उपयोग मुख्यतः किसमें किया जाता है?"
+      },
+      "options": {
+        "en": [
+          "Direct drinking water chlorination",
+          "Making pozzolana Portland cement, fly-ash bricks, road embankments, and mine backfilling",
+          "Pharmaceutical insulin tablets",
+          "Nuclear fuel cladding"
+        ],
+        "hi": [
+          "पेयजल क्लोरीनीकरण में",
+          "पोजोलाना सीमेंट, फ्लाई-ऐश ईंटें, सड़क निर्माण व खदान भराव में",
+          "इंसुलिन दवाओं में",
+          "परमाणु ईंधन आवरण में"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "India's Fly Ash Notifications mandate 100% utilisation in bricks/blocks, PPC cement blending, highway embankments, and agriculture soil conditioning (in controlled form).",
+        "hi": "फ्लाई ऐश का बड़े पैमाने पर उपयोग फ्लाई-ऐश ईंटों, पोजोलाना सीमेंट, सड़क तटबंध और भूमि सुधार में किया जाता है।"
+      }
+    },
+    {
+      "id": "upsc-env-s11",
+      "section": "environment",
+      "topic": "green-credit-rule",
+      "topicName": {
+        "en": "Environmental Policy Tools",
+        "hi": "पर्यावरण नीति उपकरण"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Launched alongside Mission LiFE, India's 'Green Credit Programme (GCP)' under the Environment (Protection) Act incentivises voluntary pro-environment actions by:",
+        "hi": "पर्यावरण (संरक्षण) अधिनियम के तहत भारत के 'ग्रीन क्रेडिट प्रोग्राम (GCP)' का उद्देश्य स्वैच्छिक पर्यावरण-अनुकूल कार्यों को कैसे प्रोत्साहित करना है?"
+      },
+      "options": {
+        "en": [
+          "Imposing criminal imprisonment for electricity bills",
+          "Replacing GST completely with green stamps",
+          "Issuing tradable Green Credits for activities such as degraded forest plantation, water conservation, sustainable agriculture, and waste reduction",
+          "Subsidising coal imports"
+        ],
+        "hi": [
+          "बिजली बिल पर जेल की सजा",
+          "GST समाप्त करके",
+          "अवक्रमित वन भूमि पर वृक्षारोपण, जल संरक्षण और अपशिष्ट प्रबंधन जैसे स्वैच्छिक कार्यों के लिए व्यापार योग्य (Tradable) ग्रीन क्रेडिट प्रदान करके",
+          "कोयला आयात पर सब्सिडी देकर"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Administered with ICFRE, the Green Credit Rules reward measurable pro-planet actions with tradable green credits distinct from carbon compliance credits.",
+        "hi": "ग्रीन क्रेडिट प्रोग्राम वृक्षारोपण, जल संरक्षण आदि स्वैच्छिक पर्यावरणीय कार्यों के लिए व्यापार योग्य ग्रीन क्रेडिट प्रदान करता है।"
+      }
+    },
+    {
+      "id": "upsc-env-s12",
+      "section": "environment",
+      "topic": "international-big-cat",
+      "topicName": {
+        "en": "Global Wildlife Coalitions",
+        "hi": "वैश्विक वन्यजीव गठबंधन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "The International Big Cat Alliance (IBCA), headquartered in India, is dedicated to the conservation of how many big cat species?",
+        "hi": "भारत में मुख्यालय वाला 'अंतरराष्ट्रीय बिग कैट अलायंस (IBCA)' कितनी बड़ी बिल्ली प्रजातियों के संरक्षण को समर्पित है?"
+      },
+      "options": {
+        "en": [
+          "Five species",
+          "Three species only",
+          "Nine species",
+          "Seven species (Tiger, Lion, Leopard, Snow Leopard, Puma, Jaguar, Cheetah)"
+        ],
+        "hi": [
+          "पांच प्रजातियां",
+          "केवल तीन प्रजातियां",
+          "नौ प्रजातियां",
+          "सात प्रजातियां (बाघ, शेर, तेंदुआ, हिम तेंदुआ, प्यूमा, जगुआर, चीता)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "IBCA targets 7 big cats globally (5 in India — Tiger, Lion, Leopard, Snow Leopard, Cheetah — plus Jaguar and Puma in the Americas).",
+        "hi": "IBCA विश्व की सात बड़ी बिल्ली प्रजातियों (बाघ, शेर, तेंदुआ, हिम तेंदुआ, चीता, जगुआर व प्यूमा) के संरक्षण पर केंद्रित है।"
+      }
+    },
+    {
+      "id": "upsc-env-s13",
+      "section": "environment",
+      "topic": "albedo-ice-feedback",
+      "topicName": {
+        "en": "Climate Feedback Loops",
+        "hi": "जलवायु फीडबैक चक्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Why does melting Arctic sea ice accelerate global warming through the 'Ice–Albedo Feedback'?",
+        "hi": "आर्कटिक की समुद्री बर्फ पिघलने से 'आइस–अल्बेडो फीडबैक' (Ice–Albedo Feedback) द्वारा ग्लोबल वार्मिंग क्यों तेज होती है?"
+      },
+      "options": {
+        "en": [
+          "Bright ice reflects most incoming sunlight (high albedo), whereas exposed dark ocean absorbs far more solar heat (low albedo), causing further melting",
+          "Open ocean water has higher albedo than white snow",
+          "Melting ice increases stratosphere ozone instantly",
+          "Ocean salt cools air globally"
+        ],
+        "hi": [
+          "सफेद बर्फ सूर्य की अधिकांश ऊर्जा परावर्तित (उच्च अल्बेडो) करती है, जबकि पिघलने से उजागर गहरा समुद्र अधिक सौर ऊष्मा सोखता है (कम अल्बेडो), जिससे तापमान और बढ़ता है",
+          "खुला समुद्र बर्फ से अधिक प्रकाश परावर्तित करता है",
+          "बर्फ पिघलने से ओजोन बढ़ती है",
+          "समुद्री नमक हवा ठंडी करता है"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Fresh snow/ice reflects ~60–90% of solar radiation, while dark ocean water absorbs ~90%, forming an amplifying warming feedback loop.",
+        "hi": "सफेद बर्फ का अल्बेडो उच्च होता है, जबकि गहरे समुद्र का अल्बेडो कम होने से वह अधिक ऊष्मा सोखकर तापन को और बढ़ाता है।"
+      }
+    },
+    {
+      "id": "upsc-env-s14",
+      "section": "environment",
+      "topic": "minamata-mercury",
+      "topicName": {
+        "en": "Heavy Metal Conventions",
+        "hi": "भारी धातु एवं अंतरराष्ट्रीय संधियां"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "The Minamata Convention (2013, effective 2017, ratified by India) is a legally binding global treaty designed to protect human health and the environment from emissions of:",
+        "hi": "मिनामाता अभिसमय (Minamata Convention — भारत द्वारा अनुसमर्थित) किस विषैले तत्व के उत्सर्जन और उपयोग से मानव स्वास्थ्य व पर्यावरण की रक्षा हेतु अंतरराष्ट्रीय संधि है?"
+      },
+      "options": {
+        "en": [
+          "Asbestos",
+          "Mercury (Hg)",
+          "Cadmium",
+          "Arsenic"
+        ],
+        "hi": [
+          "एस्बेस्टस",
+          "पारा (Mercury)",
+          "कैडमियम",
+          "आर्सेनिक"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Named after Minamata Bay (Japan) methylmercury poisoning tragedy, the Minamata Convention regulates mercury mining, trade, products, and industrial emissions.",
+        "hi": "मिनामाता अभिसमय पारे (Mercury) के प्रदूषण व विषैले प्रभावों को नियंत्रित करने हेतु वैश्विक संधि है।"
+      }
+    },
+    {
+      "id": "upsc-env-s15",
+      "section": "environment",
+      "topic": "ecozone-biodiversity-sunderbans",
+      "topicName": {
+        "en": "Biosphere & Mangrove Ecology",
+        "hi": "जीवमंडल एवं मैंग्रोव"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Which physiological adaptation allows true mangrove trees (like Rhizophora and Avicennia) to thrive in oxygen-poor saline tidal mudflats?",
+        "hi": "ज्वारीय खारे व ऑक्सीजन-रहित कीचड़ में उगने वाले मैंग्रोव वृक्षों (जैसे राइजोफोरा व एविसेनिया) में कौन-सा विशिष्ट अनुकूलन पाया जाता है?"
+      },
+      "options": {
+        "en": [
+          "Taproots extending 500 metres underground",
+          "Complete absence of chlorophyll",
+          "Pneumatophores (aerial breathing roots) and viviparous seed germination",
+          "Dry waxy desert thorns only"
+        ],
+        "hi": [
+          "500 मीटर गहरी जड़ें",
+          "पर्णहरित का पूर्ण अभाव",
+          "न्यूमैटोफोर्स (वायवीय श्वसन जड़ें) और सजीवप्रजक (Viviparous) बीज अंकुरण",
+          "केवल मरुस्थलीय कांटे"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Mangroves develop aerial breathing roots (pneumatophores), salt-excreting glands/ultrafiltration, stilt roots, and viviparous propagules that germinate while attached to the parent tree.",
+        "hi": "मैंग्रोव पौधों में श्वसन के लिए जलीय कीचड़ से ऊपर निकली न्यूमैटोफोर्स जड़ें, लवण निष्कासन ग्रंथियां तथा मातृ-पौधे पर ही बीज अंकुरण (Vivipary) होता है।"
+      }
+    },
+    {
+      "id": "upsc-env-s16",
+      "section": "geography",
+      "topic": "jet-streams-monsoon",
+      "topicName": {
+        "en": "Indian Monsoon & Jet Streams",
+        "hi": "मानसून एवं जेट स्ट्रीम"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "What role does the withdrawal of the Sub-Tropical Westerly Jet Stream (STWJ) north of the Himalayas and establishment of the Tropical Easterly Jet (TEJ) over peninsular India play in May–June?",
+        "hi": "मई–जून में हिमालय के उत्तर में उपोष्णकटिबंधीय पश्चिमी जेट स्ट्रीम (STWJ) के खिसकने तथा प्रायद्वीपीय भारत के ऊपर उष्णकटिबंधीय पूर्वी जेट (TEJ) के विकसित होने की क्या भूमिका है?"
+      },
+      "options": {
+        "en": [
+          "It causes severe winter frost in Tamil Nadu",
+          "It pushes cyclones solely toward Antarctica",
+          "It freezes Tibetan Plateau lakes",
+          "It triggers the sudden 'burst' and northward advance of the Southwest Monsoon across India"
+        ],
+        "hi": [
+          "तमिलनाडु में शीतलहर लाता है",
+          "चक्रवातों को अंटार्क्टिका भेजता है",
+          "तिब्बत की झीलें जमा देता है",
+          "यह भारत में दक्षिण-पश्चिम मानसून के अचानक 'प्रस्फोट' (Burst) और तीव्र उत्तरी विस्तार को प्रेरित करता है"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "As solar heating moves north and Tibetan Plateau warms rapidly in late May, STWJ shifts north of Tibet, allowing Mascarene High moisture flow and TEJ upper divergence to trigger the SW Monsoon onset.",
+        "hi": "तिब्बत के पठार के गर्म होने के साथ पश्चिमी जेट का उत्तर की ओर खिसकना और पूर्वी जेट का बनना मानसून के आकस्मिक आगमन से सीधे जुड़ा है।"
+      }
+    },
+    {
+      "id": "upsc-env-s17",
+      "section": "geography",
+      "topic": "western-disturbances",
+      "topicName": {
+        "en": "Extratropical Cyclones in India",
+        "hi": "पश्चिमी विक्षोभ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Winter rainfall in Punjab, Haryana, and western UP — vital for Rabi wheat crops — is brought by 'Western Disturbances' originating over which sea region?",
+        "hi": "पंजाब, हरियाणा व पश्चिमी उत्तर प्रदेश में रबी की गेहूं फसल के लिए अत्यंत उपयोगी शीतकालीन वर्षा लाने वाले 'पश्चिमी विक्षोभ' (Western Disturbances) मुख्यतः किस सागर क्षेत्र से उत्पन्न होते हैं?"
+      },
+      "options": {
+        "en": [
+          "Mediterranean Sea (and adjoining Caspian/Black Sea region)",
+          "South China Sea",
+          "Bay of Bengal",
+          "Coral Sea"
+        ],
+        "hi": [
+          "भूमध्य सागर (तथा कैस्पियन/काला सागर क्षेत्र)",
+          "दक्षिण चीन सागर",
+          "बंगाल की खाड़ी",
+          "कोरल सागर"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Western Disturbances are extratropical storms originating in the Mediterranean region and carried eastward to northwest India by the Sub-Tropical Westerly Jet.",
+        "hi": "पश्चिमी विक्षोभ भूमध्य सागर क्षेत्र में उत्पन्न होने वाले शीतोष्ण चक्रवात हैं जिन्हें उपोष्णकटिबंधीय पश्चिमी जेट धारा भारत लाती है।"
+      }
+    },
+    {
+      "id": "upsc-env-s18",
+      "section": "geography",
+      "topic": "coriolis-cyclones-equator",
+      "topicName": {
+        "en": "Atmospheric Dynamics",
+        "hi": "वायुमंडलीय गतिकी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Why do tropical cyclones rarely form within the 0° to 5° latitude belt on either side of the Equator despite warm sea surface temperatures (>27°C)?",
+        "hi": "समुद्री सतह का तापमान गर्म (>27°C) होने के बावजूद भूमध्य रेखा के 0° से 5° अक्षांश क्षेत्र में उष्णकटिबंधीय चक्रवात सामान्यतः क्यों नहीं बनते?"
+      },
+      "options": {
+        "en": [
+          "Oceans freeze at the equator",
+          "The Coriolis force is virtually zero near the equator, preventing air from acquiring cyclonic rotational spin",
+          "There is no water vapour at the equator",
+          "Jet streams block the equator vertically"
+        ],
+        "hi": [
+          "भूमध्य रेखा पर समुद्र जम जाता है",
+          "भूमध्य रेखा के निकट कोरिओलिस बल लगभग शून्य होने के कारण हवा को चक्रीय घूर्णन (Spin) नहीं मिल पाता",
+          "जलवाष्प का अभाव होता है",
+          "जेट स्ट्रीम ऊर्ध्वाधर अवरोध डालती है"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Coriolis force = 2·Omega·v·sin(phi); at phi = 0° (Equator), sin(0)=0, so converging air fills low pressure directly without spiralling into a vortex.",
+        "hi": "भूमध्य रेखा (0°) पर कोरिओलिस बल शून्य होने के कारण निम्न दाब के चारों ओर हवा में घूर्णन उत्पन्न नहीं हो पाता।"
+      }
+    },
+    {
+      "id": "upsc-env-s19",
+      "section": "geography",
+      "topic": "plateaus-rivers-peninsula",
+      "topicName": {
+        "en": "Peninsular Drainage",
+        "hi": "प्रायद्वीपीय नदी तंत्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Which pair of major Indian peninsular rivers flows WESTWARD into the Arabian Sea through structural rift valleys between the Vindhya, Satpura, and Ajanta ranges?",
+        "hi": "विंध्य, सतपुड़ा और अजंता पर्वत श्रेणियों के बीच भ्रंश घाटियों (Rift Valleys) से होकर पश्चिम की ओर अरब सागर में गिरने वाली दो प्रमुख नदियां कौन-सी हैं?"
+      },
+      "options": {
+        "en": [
+          "Mahanadi and Godavari",
+          "Krishna and Kaveri",
+          "Narmada and Tapi",
+          "Subarnarekha and Brahmani"
+        ],
+        "hi": [
+          "महानदी और गोदावरी",
+          "कृष्णा और कावेरी",
+          "नर्मदा और तापी",
+          "सुवर्णरेखा और ब्राह्मणी"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Narmada (between Vindhya & Satpura) and Tapi (south of Satpura, north of Ajanta/Satmala) flow west through rift faults and form estuaries rather than deltas.",
+        "hi": "नर्मदा और तापी भ्रंश घाटियों से होते हुए पश्चिम की ओर प्रवाहित होती हैं और डेल्टा के बजाय ज्वारनदमुख (Estuary) बनाती हैं।"
+      }
+    },
+    {
+      "id": "upsc-env-s20",
+      "section": "geography",
+      "topic": "kuroshio-fishing-banks",
+      "topicName": {
+        "en": "Oceanography & Marine Resources",
+        "hi": "समुद्र विज्ञान एवं मत्स्य क्षेत्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Why are regions where warm and cold ocean currents meet (such as off Newfoundland where Gulf Stream meets Labrador Current, or off Japan where Kuroshio meets Oyashio) among the world's richest fishing grounds?",
+        "hi": "जहां गर्म व ठंडी महासागरीय जलधाराएं मिलती हैं (जैसे न्यूफाउंडलैंड व जापान के तट), वे विश्व के सबसे समृद्ध मत्स्य क्षेत्र क्यों होते हैं?"
+      },
+      "options": {
+        "en": [
+          "Sharks freeze immediately",
+          "All predators migrate away permanently",
+          "Sea water turns fresh",
+          "Nutrient-rich mixing boosts phytoplankton growth (food for fish), though dense advection fog also forms"
+        ],
+        "hi": [
+          "शार्क तुरंत जम जाती हैं",
+          "शिकारी मछलियां चली जाती हैं",
+          "समुद्री जल मीठा हो जाता है",
+          "गर्म और ठंडे जल के मिलन से पोषक तत्वों का मिश्रण व फाइटोप्लांकटन की वृद्धि तेजी से होती है (तथा घना कोहरा भी बनता है)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Convergence & vertical mixing replenish surface nitrates/phosphates from deeper cold waters, supporting massive phytoplankton blooms and dense fisheries.",
+        "hi": "गर्म व ठंडी धाराओं के संगम पर पोषक तत्व ऊपर आते हैं, जिससे प्लवक (Plankton) व मछलियों की प्रचुरता रहती है (साथ ही घना कोहरा भी बनता है)।"
+      }
+    },
+    {
+      "id": "upsc-env-s21",
+      "section": "geography",
+      "topic": "straits-chokepoints",
+      "topicName": {
+        "en": "World Strategic Straits",
+        "hi": "विश्व की प्रमुख जलसंधियां"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Which strait connects the Persian Gulf to the Gulf of Oman and carries roughly a fifth of global seaborne petroleum trade?",
+        "hi": "कौन-सी जलसंधि फारस की खाड़ी को ओमान की खाड़ी से जोड़ती है और विश्व के समुद्री तेल व्यापार के बड़े हिस्से का प्रमुख मार्ग है?"
+      },
+      "options": {
+        "en": [
+          "Strait of Hormuz",
+          "Strait of Malacca",
+          "Bab-el-Mandeb",
+          "Bering Strait"
+        ],
+        "hi": [
+          "होर्मुज जलसंधि",
+          "मलक्का जलसंधि",
+          "बाब-अल-मंदेब",
+          "बेरिंग जलसंधि"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Strait of Hormuz links the Persian Gulf (Iran/UAE/Oman border) to Gulf of Oman & Arabian Sea; Bab-el-Mandeb links Red Sea to Gulf of Aden.",
+        "hi": "होर्मुज जलसंधि फारस की खाड़ी को ओमान की खाड़ी से जोड़ती है; बाब-अल-मंदेब लाल सागर को अदन की खाड़ी से जोड़ती है।"
+      }
+    },
+    {
+      "id": "upsc-env-s22",
+      "section": "geography",
+      "topic": "indian-minerals-belts",
+      "topicName": {
+        "en": "Minerals & Energy Geography",
+        "hi": "खनिज एवं ऊर्जा भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "India's largest reserves of monazite (thorium-bearing heavy mineral sand) are concentrated along which coastal state belt?",
+        "hi": "भारत में थोरियम युक्त मोनाजाइट (Monazite) रेत के सर्वाधिक भंडार मुख्यतः किस तटीय क्षेत्र में केंद्रित हैं?"
+      },
+      "options": {
+        "en": [
+          "Gujarat Rann salt marshes",
+          "Kerala (and adjoining Tamil Nadu / Odisha coastal placer sands)",
+          "Lakshadweep coral atolls",
+          "Sundarbans silt islands"
+        ],
+        "hi": [
+          "गुजरात के कच्छ रण",
+          "केरल (तथा तमिलनाडु व ओडिशा के तटीय प्लेसर रेत क्षेत्र)",
+          "लक्षद्वीप प्रवाल द्वीप",
+          "सुंदरबन"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Beach placer deposits in Kerala (Chavara/Kollam), Tamil Nadu (Manavalakurichi), Odisha (Chatrapur), and Andhra Pradesh hold rich thorium/monazite reserves.",
+        "hi": "केरल, तमिलनाडु और ओडिशा के तटीय क्षेत्रों की रेत में थोरियम युक्त मोनाजाइट के विशाल भंडार पाए जाते हैं।"
+      }
+    },
+    {
+      "id": "upsc-env-s23",
+      "section": "geography",
+      "topic": "soil-horizons-laterite",
+      "topicName": {
+        "en": "Indian Soil Types",
+        "hi": "भारत की प्रमुख मिट्टियां"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Why do Laterite soils typically develop under tropical high-temperature and heavy-seasonal-rainfall climates (e.g., Western Ghats, Shillong Plateau) and appear brick-red?",
+        "hi": "पश्चिमी घाट व मेघालय जैसे उच्च तापमान व भारी वर्षा वाले क्षेत्रों में विकसित होने वाली 'लैटेराइट मिट्टी' का रंग ईंट जैसा लाल क्यों होता है?"
+      },
+      "options": {
+        "en": [
+          "Volcanic glacial ice deposits",
+          "High humus turns clay pure white",
+          "Intense leaching washes away lime and silica while leaving iron and aluminium oxides concentrated",
+          "Lack of chemical weathering"
+        ],
+        "hi": [
+          "हिमनद निक्षेपण के कारण",
+          "अधिक ह्यूमस के कारण",
+          "तीव्र निक्षालन (Leaching) के कारण चूना व सिलिका बह जाते हैं और लोहे व एल्युमिनियम के ऑक्साइड शेष रह जाते हैं",
+          "रासायनिक अपक्षय न होने से"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Intense tropical rainfall leaches soluble bases and silica (desilication), leaving insoluble sesquioxides of iron (giving red colour) and aluminium (bauxite).",
+        "hi": "अत्यधिक वर्षा से घुलनशील सिलिका व चूना बह जाने (निक्षालन) से मिट्टी में लौह व एल्युमिनियम ऑक्साइड बचते हैं, जिससे रंग लाल हो जाता है।"
+      }
+    },
+    {
+      "id": "upsc-env-s24",
+      "section": "geography",
+      "topic": "karewas-kashmir-saffron",
+      "topicName": {
+        "en": "Himalayan Landforms",
+        "hi": "हिमालयी भू-आकृतियां"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "The thick fluvio-lacustrine glacial clay deposits in the Kashmir Valley famous for cultivating Zafran (saffron), almonds, and apples are known as:",
+        "hi": "कश्मीर घाटी में केसर (ज़ाफ़रान), बादाम व सेब की खेती के लिए प्रसिद्ध प्राचीन सरोवरी व हिमनद गाद के निक्षेप क्या कहलाते हैं?"
+      },
+      "options": {
+        "en": [
+          "Bhabar",
+          "Terai",
+          "Khadar",
+          "Karewas"
+        ],
+        "hi": [
+          "भाबर",
+          "तराई",
+          "खादर",
+          "करेवा (Karewas)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Karewas are lacustrine plateau terraces formed in the Valley of Kashmir between Pir Panjal and Great Himalayas, prized for Pampore saffron.",
+        "hi": "कश्मीर घाटी के पंपोर क्षेत्र में स्थित 'करेवा' (Karewas) निक्षेप केसर की खेती के लिए विश्व प्रसिद्ध हैं।"
+      }
+    },
+    {
+      "id": "upsc-env-s25",
+      "section": "geography",
+      "topic": "earth-interior-discontinuities",
+      "topicName": {
+        "en": "Geomorphology & Earth Interior",
+        "hi": "भू-आकृति विज्ञान एवं पृथ्वी का आंतरिक भाग"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Which seismic boundary marks the transition between Earth's rocky solid Mantle and the liquid Outer Core (detected because S-waves cannot travel through it)?",
+        "hi": "पृथ्वी के ठोस मेंटल (Mantle) और तरल बाह्य क्रोड (Outer Core) के बीच की सीमा, जहां से S-तरंगें पार नहीं जा पातीं, कौन-सी असंबद्धता (Discontinuity) कहलाती है?"
+      },
+      "options": {
+        "en": [
+          "Gutenberg (Gutenberg–Wiechert) Discontinuity",
+          "Mohorovicic (Moho) Discontinuity",
+          "Conrad Discontinuity",
+          "Lehmann Discontinuity"
+        ],
+        "hi": [
+          "गुटेनबर्ग असंबद्धता",
+          "मोहरोविचिक (Moho) असंबद्धता",
+          "कॉनराड असंबद्धता",
+          "लेहमन असंबद्धता"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Moho separates Crust–Mantle (~35 km); Gutenberg Discontinuity (~2,900 km) separates Mantle–Outer Core (blocking shear S-waves); Lehmann separates liquid Outer Core from solid Inner Core (~5,150 km).",
+        "hi": "गुटेनबर्ग असंबद्धता (~2,900 किमी) मेंटल व बाह्य तरल क्रोड को अलग करती है (मोहो भूपर्पटी-मेंटल और लेहमन बाह्य-आंतरिक क्रोड के बीच है)।"
+      }
+    }
+  ]
+}

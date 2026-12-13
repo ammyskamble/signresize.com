@@ -2671,30 +2671,30 @@
     "difficulty": "hard",
     "pyqStyle": "MPSC Combined Prelims style",
     "text": {
-      "en": "Han Kang, winner of the 2024 Nobel Prize in Literature, is from which country?",
-      "mr": "२०२४ च्या साहित्यातील नोबेल पुरस्काराच्या मानकरी हान कांग कोणत्या देशाच्या आहेत?"
+      "en": "Consider the following pairs of 2026 Nobel Prize laureates and their categories:\n1. Physics — Francis Halzen\n2. Literature — Anne Carson\n3. Peace — Navanethem (Navi) Pillay\nWhich of the pairs given above are correctly matched?",
+      "mr": "२०२६ च्या नोबेल पुरस्कार विजेत्यांच्या व विभागांच्या खालील जोड्या विचारात घ्या:\n१. भौतिकशास्त्र — फ्रान्सिस हाल्झेन\n२. साहित्य — ॲन कार्सन\n३. शांतता — नवनेथम (नवी) पिल्लै\nवरीलपैकी कोणत्या जोड्या बरोबर जुळतात?"
     },
     "image": null,
     "options": {
       "en": [
-        "Japan",
-        "China",
-        "Vietnam",
-        "South Korea"
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
       ],
       "mr": [
-        "जपान",
-        "चीन",
-        "व्हिएतनाम",
-        "दक्षिण कोरिया"
+        "फक्त १ व २",
+        "फक्त २ व ३",
+        "फक्त १ व ३",
+        "१, २ व ३"
       ]
     },
     "answer": 3,
     "solution": {
-      "en": "Han Kang of South Korea, author of “The Vegetarian”, won the 2024 Literature Nobel for intense poetic prose that confronts historical traumas. She is the first South Korean to win the literature prize.",
-      "mr": "‘द व्हेजिटेरियन’च्या लेखिका दक्षिण कोरियाच्या हान कांग यांना ऐतिहासिक आघातांना भिडणाऱ्या काव्यात्म गद्यासाठी २०२४ चा साहित्य नोबेल मिळाला. हा पुरस्कार मिळवणाऱ्या त्या पहिल्या दक्षिण कोरियन आहेत."
+      "en": "All three pairs are correct: Francis Halzen won Physics (IceCube Neutrino Observatory), Anne Carson won Literature, and Navanethem (Navi) Pillay won the 2026 Nobel Peace Prize.",
+      "mr": "तिन्ही जोड्या बरोबर आहेत: फ्रान्सिस हाल्झेन यांना भौतिकशास्त्र (आइसक्यूब न्यूट्रिनो वेधशाळा), ॲन कार्सन यांना साहित्य आणि नवनेथम (नवी) पिल्लै यांना २०२६ चा नोबेल शांतता पुरस्कार मिळाला."
     },
-    "asOf": "2024-10"
+    "asOf": "2026-10"
   },
   {
     "id": "mpsc-hard-current-003",
@@ -2735,38 +2735,38 @@
   {
     "id": "mpsc-hard-current-004",
     "section": "current",
-    "topic": "ca-sports-world",
+    "topic": "ca-maharashtra",
     "topicName": {
-      "en": "Current Affairs: Sports & World",
-      "mr": "चालू घडामोडी: क्रीडा व जग"
+      "en": "Current Affairs: Maharashtra",
+      "mr": "चालू घडामोडी: महाराष्ट्र"
     },
     "difficulty": "hard",
     "pyqStyle": "MPSC Combined Prelims style",
     "text": {
-      "en": "Who won India’s only wrestling medal at the Paris 2024 Olympics?",
-      "mr": "पॅरिस २०२४ ऑलिम्पिकमध्ये भारताचे कुस्तीतील एकमेव पदक कोणी जिंकले?"
+      "en": "Consider the following statements regarding the Maharashtra Budget 2026–27:\n1. The fiscal deficit is targeted at 2.8% of GSDP.\n2. ₹26,500 crore was allocated for the Mukhyamantri Majhi Ladki Bahin Yojana.\n3. Connectivity between Vadhvan Port and the Samruddhi Mahamarg was approved.\nWhich of the statements given above are correct?",
+      "mr": "महाराष्ट्र अर्थसंकल्प २०२६–२७ बाबत खालील विधाने विचारात घ्या:\n१. वित्तीय तुटीचे लक्ष्य GSDP च्या २.८% ठेवण्यात आले आहे.\n२. मुख्यमंत्री माझी लाडकी बहीण योजनेसाठी ₹२६,५०० कोटींची तरतूद करण्यात आली.\n३. वाढवण बंदराला समृद्धी महामार्गाशी थेट जोडण्यास मान्यता देण्यात आली.\nवरीलपैकी कोणती विधाने बरोबर आहेत?"
     },
     "image": null,
     "options": {
       "en": [
-        "Bajrang Punia",
-        "Ravi Kumar Dahiya",
-        "Aman Sehrawat",
-        "Antim Panghal"
+        "1 and 2 only",
+        "2 and 3 only",
+        "1, 2 and 3",
+        "1 and 3 only"
       ],
       "mr": [
-        "बजरंग पुनिया",
-        "रवी कुमार दहिया",
-        "अमन सेहरावत",
-        "अंतिम पंघाल"
+        "फक्त १ व २",
+        "फक्त २ व ३",
+        "१, २ व ३",
+        "फक्त १ व ३"
       ]
     },
     "answer": 2,
     "solution": {
-      "en": "Aman Sehrawat won bronze in the men’s 57 kg freestyle and, at 21, became India’s youngest Olympic medallist. Vinesh Phogat reached the women’s 50 kg final but was disqualified for being overweight on the morning of the final.",
-      "mr": "अमन सेहरावतने पुरुषांच्या ५७ किलो फ्रीस्टाइलमध्ये कांस्यपदक जिंकले व २१ व्या वर्षी तो भारताचा सर्वांत तरुण ऑलिम्पिक पदकविजेता ठरला. विनेश फोगाट महिलांच्या ५० किलो अंतिम फेरीत पोहोचली होती, पण अंतिम लढतीच्या दिवशी सकाळी वजन जास्त भरल्याने ती अपात्र ठरली."
+      "en": "All three statements are correct for the Maharashtra Budget 2026–27: fiscal deficit is targeted at 2.8% of GSDP, ₹26,500 crore is earmarked for Ladki Bahin Yojana, and linking Vadhvan Port directly to the Samruddhi Mahamarg was approved.",
+      "mr": "महाराष्ट्र अर्थसंकल्प २०२६–२७ संदर्भात तिन्ही विधाने बरोबर आहेत: वित्तीय तूट GSDP च्या २.८% लक्षित आहे, लाडकी बहीण योजनेसाठी ₹२६,५०० कोटींची तरतूद आहे आणि वाढवण बंदर समृद्धी महामार्गाशी जोडण्यास मान्यता दिली आहे."
     },
-    "asOf": "2024-08"
+    "asOf": "2026-03"
   },
   {
     "id": "mpsc-hard-current-005",

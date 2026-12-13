@@ -27,7 +27,18 @@ import rrbGroupDReasoning from './rrb-group-d-reasoning.json';
 
 // MPSC Combined Prelims (Group B & C) manifests
 import mpscCombinedMock1 from './mpsc-combined-prelims-mock-1.json';
+import mpscCombinedMock2 from './mpsc-combined-prelims-mock-2.json';
+import mpscCombinedPyqMock from './mpsc-combined-pyq-pattern-mock.json';
 import mpscCombinedPolityHistory from './mpsc-combined-polity-history-sectional.json';
+import mpscCombinedGeography from './mpsc-combined-geography-sectional.json';
+import mpscCombinedEconomy from './mpsc-combined-economy-sectional.json';
+import mpscCombinedScience from './mpsc-combined-science-sectional.json';
+import mpscCombinedCurrentAffairs from './mpsc-combined-current-affairs-sectional.json';
+
+// MPSC Rajyaseva Prelims (State Services GS Paper 1) manifests
+import mpscRajyasevaGs1Mock1 from './mpsc-rajyaseva-gs1-mock-1.json';
+import mpscRajyasevaEnvironment from './mpsc-rajyaseva-environment-sectional.json';
+import mpscRajyasevaMaharashtraGs from './mpsc-rajyaseva-maharashtra-gs-sectional.json';
 
 // UPSC Defence (NDA I & CDS I) manifests
 import upscNdaCdsGkMock1 from './upsc-nda-cds-gk-mock-1.json';
@@ -37,6 +48,11 @@ import ibpsSbiClerkMock1 from './ibps-sbi-clerk-prelims-mock-1.json';
 
 // UPSC Civil Services Prelims manifests
 import upscGs1Mock1 from './upsc-prelims-gs1-mock-1.json';
+import upscGs1Mock2 from './upsc-prelims-gs1-mock-2.json';
+import upscPyqPatternMock from './upsc-prelims-pyq-pattern-mock.json';
+import upscPolitySectional from './upsc-prelims-polity-sectional.json';
+import upscEconomySectional from './upsc-prelims-economy-sectional.json';
+import upscEnvironmentSectional from './upsc-prelims-environment-sectional.json';
 import upscCsatMock1 from './upsc-prelims-csat-mock-1.json';
 
 // UPTET 2026 manifests
@@ -61,9 +77,23 @@ export const allMockTests: Record<string, TestManifest> = {
   'rrb-group-d-cbt-maths-sectional-test': rrbGroupDMaths as unknown as TestManifest,
   'rrb-group-d-cbt-reasoning-sectional-test': rrbGroupDReasoning as unknown as TestManifest,
   'mpsc-combined-prelims-mock-test-1': mpscCombinedMock1 as unknown as TestManifest,
+  'mpsc-combined-prelims-mock-test-2': mpscCombinedMock2 as unknown as TestManifest,
+  'mpsc-combined-pyq-pattern-mock-test': mpscCombinedPyqMock as unknown as TestManifest,
   'mpsc-combined-polity-history-sectional-test': mpscCombinedPolityHistory as unknown as TestManifest,
+  'mpsc-combined-geography-sectional-test': mpscCombinedGeography as unknown as TestManifest,
+  'mpsc-combined-economy-sectional-test': mpscCombinedEconomy as unknown as TestManifest,
+  'mpsc-combined-science-sectional-test': mpscCombinedScience as unknown as TestManifest,
+  'mpsc-combined-current-affairs-sectional-test': mpscCombinedCurrentAffairs as unknown as TestManifest,
+  'mpsc-rajyaseva-gs1-mock-test-1': mpscRajyasevaGs1Mock1 as unknown as TestManifest,
+  'mpsc-rajyaseva-environment-sectional-test': mpscRajyasevaEnvironment as unknown as TestManifest,
+  'mpsc-rajyaseva-maharashtra-gs-sectional-test': mpscRajyasevaMaharashtraGs as unknown as TestManifest,
   'upsc-nda-cds-gat-gs-mock-test-1': upscNdaCdsGkMock1 as unknown as TestManifest,
   'upsc-prelims-gs1-mock-test-1': upscGs1Mock1 as unknown as TestManifest,
+  'upsc-prelims-gs1-mock-test-2': upscGs1Mock2 as unknown as TestManifest,
+  'upsc-prelims-pyq-pattern-mock-test': upscPyqPatternMock as unknown as TestManifest,
+  'upsc-prelims-polity-sectional-test': upscPolitySectional as unknown as TestManifest,
+  'upsc-prelims-economy-sectional-test': upscEconomySectional as unknown as TestManifest,
+  'upsc-prelims-environment-sectional-test': upscEnvironmentSectional as unknown as TestManifest,
   'upsc-prelims-csat-paper-2-mock-test-1': upscCsatMock1 as unknown as TestManifest,
   'uptet-2026-paper-1-mock-test-1': uptetPaper1Mock1 as unknown as TestManifest,
   'ibps-sbi-clerk-prelims-mock-test-1': ibpsSbiClerkMock1 as unknown as TestManifest,
@@ -97,13 +127,29 @@ export const testsByExam: Record<string, TestManifest[]> = {
   ],
   'mpsc-combined': [
     mpscCombinedMock1 as unknown as TestManifest,
+    mpscCombinedMock2 as unknown as TestManifest,
+    mpscCombinedPyqMock as unknown as TestManifest,
     mpscCombinedPolityHistory as unknown as TestManifest,
+    mpscCombinedGeography as unknown as TestManifest,
+    mpscCombinedEconomy as unknown as TestManifest,
+    mpscCombinedScience as unknown as TestManifest,
+    mpscCombinedCurrentAffairs as unknown as TestManifest,
+  ],
+  'mpsc-rajyaseva': [
+    mpscRajyasevaGs1Mock1 as unknown as TestManifest,
+    mpscRajyasevaEnvironment as unknown as TestManifest,
+    mpscRajyasevaMaharashtraGs as unknown as TestManifest,
   ],
   'upsc-nda-cds': [
     upscNdaCdsGkMock1 as unknown as TestManifest,
   ],
   'upsc-prelims': [
     upscGs1Mock1 as unknown as TestManifest,
+    upscGs1Mock2 as unknown as TestManifest,
+    upscPyqPatternMock as unknown as TestManifest,
+    upscPolitySectional as unknown as TestManifest,
+    upscEconomySectional as unknown as TestManifest,
+    upscEnvironmentSectional as unknown as TestManifest,
     upscCsatMock1 as unknown as TestManifest,
   ],
   'uptet-2026': [
@@ -389,6 +435,49 @@ export const examsMetadata: Record<string, ExamInfo> = {
     documentToolUrl: '/mpsc-signature-resize/',
     documentToolLabel: 'Resize MPSC Photo & Signature',
   },
+  'mpsc-rajyaseva': {
+    id: 'mpsc-rajyaseva',
+    slug: 'mpsc-rajyaseva',
+    name: {
+      en: 'MPSC Rajyaseva Prelims Paper 1 (State Services GS)',
+      mr: 'एमपीएससी राज्यसेवा पूर्व परीक्षा (सामान्य अध्ययन पेपर १)',
+    },
+    authority: 'Maharashtra Public Service Commission (MPSC)',
+    officialNotice: 'Maharashtra Gazetted Civil Services Prelims · 2027 Advt. Expected Late Dec 2026',
+    badge: 'MPSC State Services',
+    description: {
+      en: 'General Studies Paper I (100 questions, 200 marks, 120 minutes, +2 / −0.50 per wrong answer) in Marathi & English. Merit paper for Mains shortlisting; CSAT Paper II (80 Qs, 200 marks, 33% qualifying) is separate.',
+      mr: 'राज्यसेवा पूर्व सामान्य अध्ययन पेपर १ (१०० प्रश्न, २०० गुण, १२० मिनिटे, बरोबर +२, चुकीस −०.५०). मुख्य परीक्षा निवडीसाठी पेपर १ चे गुण ग्राह्य धरले जातात (CSAT पेपर २ केवळ ३३% पात्रता).',
+    },
+    patternSummary: {
+      totalQuestions: 100,
+      totalMarks: 200,
+      durationMin: 120,
+      negativeMarkingText: '-0.50 (1/4 of 2 marks)',
+      marksPerCorrect: 2,
+      negativeMark: 0.5,
+    },
+    patternTable: [
+      { sectionName: { en: 'History of India & Maharashtra', mr: 'भारत व महाराष्ट्राचा इतिहास' }, questions: 15, marks: 30, negativeMarkText: '-0.50', timeText: '120 Minutes (Composite)' },
+      { sectionName: { en: 'Geography (MH, India & World)', mr: 'भूगोल (महाराष्ट्र, भारत व जग)' }, questions: 15, marks: 30, negativeMarkText: '-0.50' },
+      { sectionName: { en: 'Indian Polity & Governance', mr: 'भारतीय राज्यव्यवस्था व प्रशासन' }, questions: 15, marks: 30, negativeMarkText: '-0.50' },
+      { sectionName: { en: 'Economic & Social Development', mr: 'आर्थिक व सामाजिक विकास' }, questions: 15, marks: 30, negativeMarkText: '-0.50' },
+      { sectionName: { en: 'Environment, Biodiversity & Climate', mr: 'पर्यावरण, जैवविविधता व हवामान बदल' }, questions: 10, marks: 20, negativeMarkText: '-0.50' },
+      { sectionName: { en: 'General Science & Technology', mr: 'सामान्य विज्ञान व तंत्रज्ञान' }, questions: 15, marks: 30, negativeMarkText: '-0.50' },
+      { sectionName: { en: 'Current Events (State, National, Intl)', mr: 'चालू घडामोडी' }, questions: 15, marks: 30, negativeMarkText: '-0.50' },
+    ],
+    categoryCutoffs: {
+      UR: 98,
+      OBC: 98,
+      EWS: 85.5,
+      SC: 94,
+      ST: 86.5,
+    },
+    categories: (mpscRajyasevaGs1Mock1 as unknown as TestManifest).categories,
+    languages: ['mr', 'en'],
+    documentToolUrl: '/mpsc-signature-resize/',
+    documentToolLabel: 'Resize MPSC Photo & Signature',
+  },
   'upsc-prelims': {
     id: 'upsc-prelims',
     slug: 'upsc-prelims',
@@ -397,7 +486,7 @@ export const examsMetadata: Record<string, ExamInfo> = {
       hi: 'यूपीएससी सिविल सेवा प्रारंभिक परीक्षा (IAS / IPS / IFS)',
     },
     authority: 'Union Public Service Commission (UPSC)',
-    officialNotice: 'Civil Services (Preliminary) Examination',
+    officialNotice: 'CSE 2027 Prelims: Sunday, 23 May 2027 (Notification 13 Jan 2027)',
     badge: 'UPSC CSE',
     description: {
       en: 'Two objective papers on the same day. GS Paper I (100 questions, 200 marks, 2 hours) decides selection for Mains; CSAT Paper II (80 questions, 200 marks, 2 hours) is qualifying at 33%. Each wrong answer costs one-third of the question’s marks.',
@@ -421,11 +510,11 @@ export const examsMetadata: Record<string, ExamInfo> = {
       { sectionName: { en: 'Current Affairs & IR', hi: 'समसामयिकी एवं अंतरराष्ट्रीय संबंध' }, questions: 15, marks: 30, negativeMarkText: '-0.67' },
     ],
     categoryCutoffs: {
-      UR: 87.98,
-      OBC: 87.28,
-      EWS: 85.92,
-      SC: 79.03,
-      ST: 74.23,
+      UR: 92.66,
+      OBC: 92.0,
+      EWS: 89.34,
+      SC: 84.0,
+      ST: 82.66,
     },
     categories: (upscGs1Mock1 as unknown as TestManifest).categories,
     languages: ['en', 'hi'],

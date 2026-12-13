@@ -10,6 +10,13 @@ import { getTestsByExam, getExamById } from '../../../data/mock-tests';
 import MockHubSyllabusFaq from '../../../components/mock-test/MockHubSyllabusFaq.astro';
 import MockHubSectionals from '../../../components/mock-test/MockHubSectionals.astro';
 import { MOCK_HUB_SEO_DATA, buildLearningResourceSchema } from '../../../data/mockHubSeoData';
+import type { Question } from '../../../types/mockTest';
+
+import bankHistGeo from '../../../data/mock-tests/banks/mpsc-combined-history-geography.json';
+import bankPolEco from '../../../data/mock-tests/banks/mpsc-combined-polity-economy.json';
+import bankSciCur from '../../../data/mock-tests/banks/mpsc-combined-science-current.json';
+import bankApt from '../../../data/mock-tests/banks/mpsc-combined-aptitude.json';
+import bankHard from '../../../data/mock-tests/banks/mpsc-combined-hard.json';
 
 const seoEntry = MOCK_HUB_SEO_DATA['mpsc-combined'];
 
@@ -19,16 +26,67 @@ const fullMocks = tests.filter((t) => t.type === 'full');
 const sectionals = tests.filter((t) => t.type === 'sectional');
 const categories = exam.categories ?? [];
 
-// Latest month covered by current-affairs questions across all mocks, e.g. "2025-07"
-const caMonths = tests.flatMap((t) => t.questions.map((q) => q.asOf).filter(Boolean)) as string[];
+// Deduplicate the full MPSC pool (authored mock-1 + 5 bank chunks = 400 unique questions)
+const poolMap = new Map<string, Question>();
+for (const q of [
+  ...tests.flatMap((t) => t.questions),
+  ...(bankHistGeo as unknown as Question[]),
+  ...(bankPolEco as unknown as Question[]),
+  ...(bankSciCur as unknown as Question[]),
+  ...(bankApt as unknown as Question[]),
+  ...(bankHard as unknown as Question[]),
+]) {
+  if (!poolMap.has(q.id)) poolMap.set(q.id, q);
+}
+const uniquePool = Array.from(poolMap.values());
+const bankTotal = uniquePool.length;
+
+// Topic-wise question breakdown built directly from the live bank
+const SECTION_ORDER: Array<{ id: string; en: string; mr: string }> = [
+  { id: 'history', en: 'History', mr: 'इतिहास' },
+  { id: 'geography', en: 'Geography', mr: 'भूगोल' },
+  { id: 'polity', en: 'Polity', mr: 'राज्यव्यवस्था' },
+  { id: 'economy', en: 'Economy', mr: 'अर्थव्यवस्था' },
+  { id: 'science', en: 'General Science', mr: 'सामान्य विज्ञान' },
+  { id: 'current', en: 'Current Affairs', mr: 'चालू घडामोडी' },
+  { id: 'aptitude', en: 'Arithmetic & Reasoning', mr: 'अंकगणित व बुद्धिमत्ता' },
+];
+
+const topicBreakdown = SECTION_ORDER.map((sec) => {
+  const secQs = uniquePool.filter((q) => q.section === sec.id);
+  const topicCounts = new Map<string, { en: string; mr: string; count: number }>();
+  for (const q of secQs) {
+    const existing = topicCounts.get(q.topic);
+    if (existing) {
+      existing.count += 1;
+    } else {
+      topicCounts.set(q.topic, {
+        en: q.topicName.en,
+        mr: q.topicName.mr || q.topicName.en,
+        count: 1,
+      });
+    }
+  }
+  const topics = Array.from(topicCounts.values()).sort((a, b) => b.count - a.count);
+  return { ...sec, total: secQs.length, topics };
+});
+
+// 5 bilingual sample questions (with options & full worked solutions)
+const sampleIds = ['mpsc-c1-q001', 'mpsc-c1-q016', 'mpsc-c1-q031', 'mpsc-c1-q046', 'mpsc-c1-q076'];
+const sampleQuestions = sampleIds
+  .map((id) => poolMap.get(id))
+  .filter((q): q is Question => Boolean(q));
+
+// Latest month covered by current-affairs questions across the entire MPSC bank
+const caMonths = uniquePool.map((q) => q.asOf).filter(Boolean) as string[];
 const latestCa = caMonths.sort().at(-1);
 const latestCaText = latestCa
   ? new Date(`${latestCa}-01T00:00:00Z`).toLocaleDateString('en-IN', { month: 'long', year: 'numeric', timeZone: 'UTC' })
-  : null;
+  : 'December 2026';
 
-const pageTitle = 'MPSC Combined Mock Test Free in Marathi (No Login) — Group B & C Prelims | SignResize';
+const pageTitle = 'MPSC Combined Mock Test Free in Marathi (No Login, 400Q Bank) — Group B & C Prelims | SignResize';
 const pageDescription =
-  'मोफत एमपीएससी संयुक्त पूर्व परीक्षा सराव चाचणी. Free MPSC Group B & C Combined Prelims mock test in Marathi and English: 100 questions, 60 minutes, −0.25 negative marking, category-wise cut-off comparison and detailed solutions. No login.';
+  `मोफत एमपीएससी संयुक्त पूर्व परीक्षा सराव चाचणी (${bankTotal} प्रश्नांची प्रश्नपेढी). Free MPSC Group B & C Combined Prelims mock tests in Marathi & English: 3 full mocks + 5 sectionals, 100 Qs, 60 min, −0.25 negative marking, CA updated to ${latestCaText}, Group C 24 Jan 2027 dates & worked solutions. No login.`;
 const canonicalUrl = 'https://signresize.in/mock-test/mpsc-combined/';
 
 const faqs = [
@@ -37,8 +95,24 @@ const faqs = [
     a: 'The Group B and Group C Combined Preliminary Examination is one General Ability Test of 100 objective questions for 100 marks in 60 minutes. Each wrong answer costs one-fourth of the question’s marks (−0.25). The paper is printed in Marathi and English.',
   },
   {
-    q: 'Is this MPSC mock test free and without login?',
-    a: 'Yes. The test starts in one click without any mobile number, email or OTP. Your answers are saved only in your own browser.',
+    q: 'How many free MPSC mock tests are available, and is it really free with no login?',
+    a: `There are ${fullMocks.length} full-length 100-question mock tests (Mock Test 1, Mock Test 2, and a PYQ-Pattern Mock) plus ${sectionals.length} subject-wise 30-question sectional tests, all drawing from a ${bankTotal}-question bank with a fresh paper on every attempt. Everything is 100% free with zero login, mobile number, OTP, or paywall. Your progress stays in your browser.`,
+  },
+  {
+    q: 'What does the result screen show after submitting?',
+    a: 'After submitting, you immediately see your Net Score (+1 / −0.25), Accuracy %, Attempted/Skipped count, Total Time Taken, an indicative category-wise previous cut-off comparison across 12 MPSC categories, a Section-Wise Performance table, a Topic-Wise Weakness Report (weakest topics first), per-question time spent, full worked solutions (in Marathi or English, matching your selected test language), and a one-click Re-attempt Wrong/Skipped drill.',
+  },
+  {
+    q: 'Are these questions copied from official past papers?',
+    a: 'No. Every question in our 400-question bank is originally written in MPSC PYQ style with a Maharashtra focus and original bilingual explanations. Official MPSC previous year question papers are linked separately on mpsc.gov.in/prev_que_papers/9.',
+  },
+  {
+    q: 'Which MPSC mock test should I take first?',
+    a: 'Start with Mock Test 1 (or Mock Test 2) under the full 60-minute timer to benchmark your score across all 7 subjects, check your Topic-Wise Weakness Report, and then use the 5 sectional speed tests (Polity & History, Geography, Economy, Science, and Current Affairs) plus the PYQ-Pattern Mock to tighten weak areas.',
+  },
+  {
+    q: 'When is the upcoming MPSC Group C Combined Prelims exam and how many posts are advertised?',
+    a: 'Per MPSC Press Note / Corrigendums for Advt. No. 017/2026 published on mpsc.gov.in (checked 12 December 2026), the Maharashtra Group-C Services Combined Preliminary Examination 2026 covers 16,717 posts and is rescheduled to 24 January 2027 in Offline OMR mode (applications closed on 29 Nov 2026). Always verify updates on mpsc.gov.in.',
   },
   {
     q: 'Are the cut-offs shown on the result official?',
@@ -115,32 +189,99 @@ const faqs = [
       <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8 dark:border-slate-800 dark:bg-slate-900">
         <div class="flex flex-col justify-between gap-4 md:flex-row md:items-center">
           <div>
-            <div class="inline-flex items-center gap-2 rounded-full bg-orange-100 px-3 py-1 text-xs font-bold text-orange-800 dark:bg-orange-950 dark:text-orange-300">
-              <span>{exam.authority}</span>
-              <span>·</span>
-              <span>मराठी + English</span>
+            <div class="flex flex-wrap items-center gap-2">
+              <div class="inline-flex items-center gap-2 rounded-full bg-orange-100 px-3 py-1 text-xs font-bold text-orange-800 dark:bg-orange-950 dark:text-orange-300">
+                <span>{exam.authority}</span>
+                <span>·</span>
+                <span>मराठी + English</span>
+              </div>
+              <span class="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-3 py-1 text-xs font-bold text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">
+                🔄 {bankTotal} Questions — Fresh Paper Every Attempt
+              </span>
+              <span class="inline-flex items-center gap-1 rounded-full bg-sky-100 px-3 py-1 text-xs font-bold text-sky-800 dark:bg-sky-950 dark:text-sky-300">
+                📅 CA Updated: {latestCaText}
+              </span>
             </div>
             <h1 class="mt-3 text-2xl font-black text-slate-900 sm:text-4xl dark:text-white">
               एमपीएससी संयुक्त पूर्व परीक्षा सराव चाचणी
             </h1>
             <p class="mt-1 text-base font-bold text-slate-700 sm:text-lg dark:text-slate-300">
-              MPSC Combined Prelims Mock Tests (Group B &amp; Group C)
+              MPSC Combined Prelims Mock Tests (Group B &amp; Group C) — {bankTotal}-Question Bank
             </p>
             <p class="mt-2 text-xs leading-relaxed text-slate-600 sm:text-sm dark:text-slate-400">
-              १०० प्रश्न · १०० गुण · ६० मिनिटे · चुकीच्या उत्तरास −०.२५ · मोफत, लॉगिनशिवाय, सविस्तर स्पष्टीकरणासह.
+              १०० प्रश्न · १०० गुण · ६० मिनिटे · चुकीच्या उत्तरास −०.२५ · {bankTotal} प्रश्नांची प्रश्नपेढी — प्रत्येक प्रयत्नात नवीन प्रश्नपत्रिका (न पाहिलेले प्रश्न आधी) · मोफत, लॉगिनशिवाय, सविस्तर स्पष्टीकरणासह.
               <br />
-              100 Questions · 100 Marks · 60 Minutes · −0.25 per wrong answer · Free, no login, full solutions.
+              100 Questions · 100 Marks · 60 Minutes · −0.25 per wrong answer · {fullMocks.length} Full Mocks + {sectionals.length} Sectionals · Free, no login, full bilingual solutions.
             </p>
           </div>
 
           {fullMocks[0] && (
-            <a
-              href={`/mock-test/mpsc-combined/${fullMocks[0].slug}/`}
-              class="inline-flex items-center justify-center rounded-xl bg-orange-600 px-6 py-3.5 text-sm font-bold text-white shadow-lg transition hover:bg-orange-500 active:scale-95"
-            >
-              सराव चाचणी १ सुरू करा →
-            </a>
+            <div class="flex shrink-0 flex-col gap-2">
+              <a
+                href={`/mock-test/mpsc-combined/${fullMocks[0].slug}/`}
+                class="inline-flex items-center justify-center rounded-xl bg-orange-600 px-6 py-3.5 text-sm font-bold text-white shadow-lg transition hover:bg-orange-500 active:scale-95"
+              >
+                सराव चाचणी १ सुरू करा →
+              </a>
+              {fullMocks[1] && (
+                <a
+                  href={`/mock-test/mpsc-combined/${fullMocks[1].slug}/`}
+                  class="inline-flex items-center justify-center rounded-xl border border-orange-300 bg-orange-50 px-5 py-2 text-xs font-bold text-orange-900 transition hover:bg-orange-100 dark:border-orange-800 dark:bg-orange-950/40 dark:text-orange-200"
+                >
+                  सराव चाचणी २ (Mock Test 2) →
+                </a>
+              )}
+              <a
+                href="/mock-test/mpsc-rajyaseva/"
+                class="inline-flex items-center justify-center rounded-xl border border-amber-300 bg-amber-50 px-5 py-2 text-xs font-bold text-amber-900 transition hover:bg-amber-100 dark:border-amber-800 dark:bg-amber-950/40 dark:text-amber-200"
+              >
+                राज्यसेवा पेपर १ (200 Marks) →
+              </a>
+            </div>
           )}
+        </div>
+
+        {/* Verified Official Dates & Vacancy Box */}
+        <div class="mt-6 rounded-2xl border border-emerald-200 bg-emerald-50/70 p-4 sm:p-5 dark:border-emerald-900/50 dark:bg-emerald-950/20">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h2 class="text-sm font-extrabold text-emerald-950 dark:text-emerald-200">
+              📌 अधिकृत परीक्षा वेळापत्रक व पदसंख्या · Verified Official Exam Dates &amp; Vacancies (Advt. No. 017/2026)
+            </h2>
+            <span class="rounded-full bg-emerald-600 px-2.5 py-0.5 text-[10px] font-bold text-white">
+              Checked on mpsc.gov.in · 12 Dec 2026
+            </span>
+          </div>
+          <div class="mt-3 grid grid-cols-1 gap-3 text-xs sm:grid-cols-2 lg:grid-cols-4">
+            <div class="rounded-xl border border-emerald-200/80 bg-white p-3 dark:border-emerald-900/40 dark:bg-slate-900">
+              <div class="text-[11px] font-semibold text-slate-500">गट-क संयुक्त पूर्व परीक्षा दिनांक · Group C Prelims Date</div>
+              <div class="mt-1 text-base font-black text-emerald-700 dark:text-emerald-400">Sunday, 24 Jan 2027</div>
+              <div class="text-[11px] text-slate-500">Rescheduled from 03 Jan 2027 (OMR Offline)</div>
+            </div>
+            <div class="rounded-xl border border-emerald-200/80 bg-white p-3 dark:border-emerald-900/40 dark:bg-slate-900">
+              <div class="text-[11px] font-semibold text-slate-500">एकूण पदे · Total Vacancies</div>
+              <div class="mt-1 text-base font-black text-slate-900 dark:text-white">16,717 Posts (27 cadres)</div>
+              <div class="text-[11px] text-slate-500">5,707 + 11,010 added via 06 Nov 2026 corrigendum</div>
+            </div>
+            <div class="rounded-xl border border-emerald-200/80 bg-white p-3 dark:border-emerald-900/40 dark:bg-slate-900">
+              <div class="text-[11px] font-semibold text-slate-500">जाहिरात व अर्ज स्थिती · Advt. &amp; Form Status</div>
+              <div class="mt-1 text-sm font-bold text-slate-900 dark:text-white">Advt. No. 017/2026</div>
+              <div class="text-[11px] text-slate-500">Applications closed 29 Nov 2026 (fee 30 Nov)</div>
+            </div>
+            <div class="rounded-xl border border-emerald-200/80 bg-white p-3 dark:border-emerald-900/40 dark:bg-slate-900">
+              <div class="text-[11px] font-semibold text-slate-500">अधिकृत दुवे · Official MPSC Links</div>
+              <div class="mt-1 flex flex-col gap-1">
+                <a href="https://mpsc.gov.in/adv_notification/8" target="_blank" rel="noopener nofollow" class="font-bold text-orange-600 hover:underline dark:text-orange-400">
+                  MPSC Notifications &amp; Corrigendums ↗
+                </a>
+                <a href="https://mpsc.gov.in/prev_que_papers/9" target="_blank" rel="noopener nofollow" class="font-bold text-sky-600 hover:underline dark:text-sky-400">
+                  Official MPSC PYQ PDFs ↗
+                </a>
+              </div>
+            </div>
+          </div>
+          <p class="mt-2.5 text-[11px] text-slate-600 dark:text-slate-400">
+            Source: Corrigendum <strong>No. CMA-0426/Pra.Kra.42/2026/Jahirat (06 Nov 2026)</strong> — <a href="https://mpsc.gov.in/web/api/v1/downloadFile/english/14520" target="_blank" rel="noopener nofollow" class="font-semibold underline">MPSC Press Note PDF (14520)</a> &amp; <a href="https://mpsc.gov.in/web/api/v1/downloadFile/english/14530" target="_blank" rel="noopener nofollow" class="font-semibold underline">Corrigendum PDF (14530, 17 Nov 2026)</a> on <a href="https://mpsc.gov.in/" target="_blank" rel="noopener nofollow" class="font-semibold underline">mpsc.gov.in</a>. Group B 2026 cycle &amp; Rajyaseva 2027 advertisement are not yet published on mpsc.gov.in as of 12 Dec 2026.
+          </p>
         </div>
 
         {/* Pattern Table */}
@@ -181,21 +322,38 @@ const faqs = [
 
       {/* Full Mock Tests */}
       <div class="mt-12">
-        <h2 class="text-xl font-black text-slate-900 dark:text-white">
-          पूर्ण सराव चाचण्या · Full-Length Mock Tests
-        </h2>
-        <p class="mt-1 text-xs text-slate-500">
-          Questions are original, written in the style of past MPSC papers, with a focus on Maharashtra.
-          {latestCaText && <> Current affairs covered up to <strong>{latestCaText}</strong>.</>}
-        </p>
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-xl font-black text-slate-900 dark:text-white">
+              पूर्ण सराव चाचण्या · Full-Length Mock Tests ({fullMocks.length} Free Tests)
+            </h2>
+            <p class="mt-1 text-xs text-slate-500">
+              Original PYQ-style questions with a Maharashtra focus from our <strong>{bankTotal}-question bank</strong> (fresh paper every attempt, unseen questions first).
+              {latestCaText && <> Current affairs updated up to <strong>{latestCaText}</strong>.</>}
+            </p>
+          </div>
+          <a
+            href="https://mpsc.gov.in/prev_que_papers/9"
+            target="_blank"
+            rel="noopener nofollow"
+            class="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-bold text-slate-700 shadow-2xs hover:border-orange-400 hover:text-orange-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+          >
+            <span>📄</span>
+            <span>Official MPSC Past Papers (mpsc.gov.in) ↗</span>
+          </a>
+        </div>
 
-        <div class="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
+        <div class="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {fullMocks.map((test) => (
             <div class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-orange-500/50 hover:shadow-md dark:border-slate-800 dark:bg-slate-900">
               <div>
                 <div class="flex items-center justify-between">
-                  <span class="rounded-full bg-emerald-100 px-2.5 py-0.5 text-[10px] font-bold uppercase text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">
-                    पूर्ण चाचणी · Full Test
+                  <span class={`rounded-full px-2.5 py-0.5 text-[10px] font-bold uppercase ${
+                    test.slug.includes('pyq')
+                      ? 'bg-violet-100 text-violet-800 dark:bg-violet-950 dark:text-violet-300'
+                      : 'bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300'
+                  }`}>
+                    {test.slug.includes('pyq') ? 'PYQ-Pattern · Hard' : 'पूर्ण चाचणी · Full Test'}
                   </span>
                   <span class="text-xs font-semibold text-slate-400">⏱️ {test.durationMin} min</span>
                 </div>
@@ -203,7 +361,7 @@ const faqs = [
                 <p class="text-xs text-slate-500">{test.title.en}</p>
                 <div class="mt-4 space-y-1 text-xs text-slate-600 dark:text-slate-400">
                   <p>• {test.sections.map((s) => `${s.name.mr} ${s.questionCount}`).join(' · ')}</p>
-                  <p>• +{test.marksPerCorrect} / −{test.negativeMark} · {test.questions.length} Qs</p>
+                  <p>• +{test.marksPerCorrect} / −{test.negativeMark} · {test.questions.length} Qs (draws from {bankTotal}Q bank)</p>
                   <p>• प्रत्येक प्रश्नाचे मराठी व इंग्रजी स्पष्टीकरण</p>
                 </div>
               </div>
@@ -219,6 +377,145 @@ const faqs = [
           ))}
         </div>
       </div>
+
+      {/* Sectional Speed Tests */}
+      <MockHubSectionals examId="mpsc-combined" sectionals={sectionals} />
+
+      {/* Topic-Wise Question Bank Map */}
+      <section class="mt-12 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-lg font-black text-slate-900 dark:text-white">
+              विषय व घटकनिहाय प्रश्नपेढी नकाशा · Topic-Wise Question Bank Map ({bankTotal} Questions)
+            </h2>
+            <p class="mt-1 text-xs text-slate-500">
+              Every fresh attempt draws unseen questions first from this {bankTotal}-question bilingual (MR+EN) bank across all 7 subjects.
+            </p>
+          </div>
+          <span class="rounded-full bg-slate-100 px-3 py-1 text-xs font-bold text-slate-700 dark:bg-slate-800 dark:text-slate-200">
+            Total Bank: {bankTotal} Qs
+          </span>
+        </div>
+
+        <div class="mt-4 overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-800">
+          <table class="w-full text-left text-xs">
+            <thead class="bg-slate-100 text-slate-600 uppercase dark:bg-slate-800 dark:text-slate-300">
+              <tr>
+                <th class="px-4 py-2.5 font-bold">विषय / Subject</th>
+                <th class="px-4 py-2.5 text-center font-bold">बँकेतील प्रश्न / Bank Qs</th>
+                <th class="px-4 py-2.5 font-bold">घटकनिहाय विभागणी / Sub-Topics &amp; Question Counts</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 dark:divide-slate-800">
+              {topicBreakdown.map((sec) => (
+                <tr>
+                  <td class="px-4 py-3 font-bold text-slate-900 dark:text-white whitespace-nowrap">
+                    {sec.mr} <span class="font-normal text-slate-500">/ {sec.en}</span>
+                  </td>
+                  <td class="px-4 py-3 text-center font-mono font-black text-orange-600 dark:text-orange-400">
+                    {sec.total} Qs
+                  </td>
+                  <td class="px-4 py-3 text-slate-600 dark:text-slate-300">
+                    <div class="flex flex-wrap gap-1.5">
+                      {sec.topics.map((t) => (
+                        <span class="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] dark:bg-slate-800">
+                          {t.en} (<strong>{t.count}</strong>)
+                        </span>
+                      ))}
+                    </div>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      {/* Try 5 Sample Questions With Full Solutions */}
+      {sampleQuestions.length > 0 && (
+        <section class="mt-12 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 class="text-lg font-black text-slate-900 dark:text-white">
+                नमुना ५ प्रश्न (सविस्तर स्पष्टीकरणासह) · Try 5 Sample Questions With Full Solutions
+              </h2>
+              <p class="mt-1 text-xs text-slate-500">
+                Preview real bilingual (मराठी + English) MPSC Combined Prelims questions, options, and worked solutions before starting the timer.
+              </p>
+            </div>
+            {fullMocks[0] && (
+              <a
+                href={`/mock-test/mpsc-combined/${fullMocks[0].slug}/`}
+                class="rounded-xl bg-orange-600 px-4 py-2 text-xs font-bold text-white hover:bg-orange-700"
+              >
+                Full 100-Q Test सुरू करा →
+              </a>
+            )}
+          </div>
+
+          <div class="mt-5 space-y-5">
+            {sampleQuestions.map((q, idx) => (
+              <article class="rounded-xl border border-slate-200 bg-slate-50/50 p-4 sm:p-5 dark:border-slate-800 dark:bg-slate-800/30">
+                <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] font-bold text-slate-500">
+                  <span>Q.{idx + 1} · {q.topicName.mr} / {q.topicName.en}</span>
+                  {q.asOf && <span class="rounded bg-sky-100 px-2 py-0.5 text-sky-800 dark:bg-sky-950 dark:text-sky-300">Checked: {q.asOf}</span>}
+                </div>
+                <p class="mt-2 text-sm font-bold text-slate-900 dark:text-white">{q.text.mr}</p>
+                <p class="mt-0.5 text-xs font-semibold text-slate-600 dark:text-slate-300">{q.text.en}</p>
+
+                <div class="mt-3 grid grid-cols-1 gap-2 text-xs sm:grid-cols-2">
+                  {q.options.en.map((optEn, oIdx) => {
+                    const optMr = q.options.mr?.[oIdx] ?? optEn;
+                    const isAns = oIdx === q.answer;
+                    return (
+                      <div
+                        class={`rounded-lg border px-3 py-2 ${
+                          isAns
+                            ? 'border-emerald-400 bg-emerald-50 font-bold text-emerald-900 dark:border-emerald-700 dark:bg-emerald-950/50 dark:text-emerald-200'
+                            : 'border-slate-200 bg-white text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300'
+                        }`}
+                      >
+                        <span>({String.fromCharCode(65 + oIdx)}) {optMr} / {optEn}</span>
+                        {isAns && <span class="ml-1.5 text-emerald-700 dark:text-emerald-300">✓</span>}
+                      </div>
+                    );
+                  })}
+                </div>
+
+                <div class="mt-3 rounded-lg border border-sky-100 bg-sky-50/70 p-3 text-xs leading-relaxed text-sky-950 dark:border-sky-900/40 dark:bg-sky-950/20 dark:text-sky-200">
+                  <p class="font-bold">💡 उत्तर व स्पष्टीकरण · Answer &amp; Solution: ({String.fromCharCode(65 + q.answer)}) {q.options.mr?.[q.answer] ?? q.options.en[q.answer]}</p>
+                  <p class="mt-1">{q.solution.mr}</p>
+                  <p class="mt-1 text-slate-700 dark:text-slate-300">{q.solution.en}</p>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* What Your Result Screen Shows (Verified Features Only) */}
+      <section class="mt-12 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+        <h2 class="text-lg font-black text-slate-900 dark:text-white">
+          निकाल स्क्रीनवर काय मिळते? · What Your Result Screen Shows (Instant, No Login)
+        </h2>
+        <p class="mt-1 text-xs text-slate-500">
+          Every completed MPSC mock or sectional test generates an instant client-side diagnostic report in Marathi or English:
+        </p>
+        <div class="mt-4 grid grid-cols-1 gap-3 text-xs sm:grid-cols-2 lg:grid-cols-3">
+          <div class="rounded-xl border border-slate-100 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-800/40">
+            <div class="font-bold text-slate-900 dark:text-white">📊 Net Score, Accuracy &amp; Time</div>
+            <p class="mt-1 text-slate-600 dark:text-slate-400">Exact +1 / −0.25 net score, positive vs. negative marks split, overall accuracy %, attempted/skipped counts, and total time taken.</p>
+          </div>
+          <div class="rounded-xl border border-slate-100 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-800/40">
+            <div class="font-bold text-slate-900 dark:text-white">🎯 Topic-Wise Weakness Report</div>
+            <p class="mt-1 text-slate-600 dark:text-slate-400">Ranks every sub-topic from lowest accuracy up, tagging each as <em>Needs Practice</em>, <em>Moderate</em>, or <em>Strong</em> so you know what to revise first.</p>
+          </div>
+          <div class="rounded-xl border border-slate-100 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-800/40">
+            <div class="font-bold text-slate-900 dark:text-white">⏱️ Per-Question Time &amp; Solutions</div>
+            <p class="mt-1 text-slate-600 dark:text-slate-400">Filter review by Incorrect, Unattempted, Marked, or Saved questions; inspect seconds spent per visited question, full worked solutions (in Marathi or English), and re-attempt missed questions in one click.</p>
+          </div>
+        </div>
+      </section>
 
       {/* Cut-off Reference */}
       {categories.length > 0 && (
@@ -244,7 +541,7 @@ const faqs = [
       {/* FAQ + document tool */}
       <div class="mt-12 grid grid-cols-1 gap-4 lg:grid-cols-3">
         <div class="rounded-2xl border border-slate-200 bg-white p-6 lg:col-span-2 dark:border-slate-800 dark:bg-slate-900">
-          <h3 class="text-sm font-bold text-slate-900 dark:text-white">Frequently Asked Questions</h3>
+          <h3 class="text-sm font-bold text-slate-900 dark:text-white">Frequently Asked Questions ({faqs.length})</h3>
           <div class="mt-3 space-y-4 text-xs leading-relaxed text-slate-600 dark:text-slate-400">
             {faqs.map((f) => (
               <div>
@@ -254,21 +551,35 @@ const faqs = [
             ))}
           </div>
         </div>
-        <div class="rounded-2xl border border-orange-200 bg-orange-50 p-6 dark:border-orange-900/40 dark:bg-orange-950/20">
-          <h3 class="text-sm font-bold text-orange-900 dark:text-orange-200">अर्ज भरताय? · Filling the MPSC form?</h3>
-          <p class="mt-1 text-xs text-orange-800 dark:text-orange-300">
-            Resize your photo and signature to the exact MPSC portal size for free.
-          </p>
-          <a
-            href={exam.documentToolUrl}
-            class="mt-4 inline-flex rounded-xl bg-orange-600 px-4 py-2 text-xs font-bold text-white hover:bg-orange-700"
-          >
-            {exam.documentToolLabel} →
-          </a>
+        <div class="space-y-4">
+          <div class="rounded-2xl border border-orange-200 bg-orange-50 p-6 dark:border-orange-900/40 dark:bg-orange-950/20">
+            <h3 class="text-sm font-bold text-orange-900 dark:text-orange-200">अर्ज भरताय? · Filling the MPSC form?</h3>
+            <p class="mt-1 text-xs text-orange-800 dark:text-orange-300">
+              Resize your photo and signature to the exact MPSC portal size (256×64 px, 10–50 KB) for free.
+            </p>
+            <a
+              href={exam.documentToolUrl}
+              class="mt-4 inline-flex rounded-xl bg-orange-600 px-4 py-2 text-xs font-bold text-white hover:bg-orange-700"
+            >
+              {exam.documentToolLabel} →
+            </a>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+            <h3 class="text-sm font-bold text-slate-900 dark:text-white">मागील वर्षांच्या प्रश्नपत्रिका · Official PYQs</h3>
+            <p class="mt-1 text-xs text-slate-600 dark:text-slate-400">
+              Download official MPSC previous question paper PDFs directly from the Commission portal, then test yourself on our original PYQ-pattern mock.
+            </p>
+            <div class="mt-3 flex flex-col gap-2 text-xs font-bold">
+              <a href="https://mpsc.gov.in/prev_que_papers/9" target="_blank" rel="noopener nofollow" class="text-sky-600 hover:underline dark:text-sky-400">
+                Open mpsc.gov.in/prev_que_papers/9 ↗
+              </a>
+              <a href="/mock-test/mpsc-combined/pyq-pattern-mock-test/" class="text-orange-600 hover:underline dark:text-orange-400">
+                Start PYQ-Pattern Mock Test →
+              </a>
+            </div>
+          </div>
         </div>
       </div>
-
-      <MockHubSectionals examId="mpsc-combined" sectionals={sectionals} />
 
       <MockHubSyllabusFaq examId="mpsc-combined" renderFaqs={false} />
     </main>

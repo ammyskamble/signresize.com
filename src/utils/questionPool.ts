@@ -7,15 +7,38 @@ import type { Question, TestManifest } from '../types/mockTest';
  * fetched only when the test page needs them (not inlined into the HTML).
  */
 const BANK_LOADERS: Record<string, () => Promise<Question[]>> = {
-  'mpsc-combined-prelims-mock-1': async () => {
+  'mpsc-combined': async () => {
     const parts = await Promise.all([
+      import('../data/mock-tests/mpsc-combined-prelims-mock-1.json'),
       import('../data/mock-tests/banks/mpsc-combined-history-geography.json'),
       import('../data/mock-tests/banks/mpsc-combined-polity-economy.json'),
       import('../data/mock-tests/banks/mpsc-combined-science-current.json'),
       import('../data/mock-tests/banks/mpsc-combined-aptitude.json'),
       import('../data/mock-tests/banks/mpsc-combined-hard.json'),
     ]);
-    return parts.flatMap((p) => p.default as unknown as Question[]);
+    return parts.flatMap((p) => {
+      const d = p.default as any;
+      return (Array.isArray(d) ? d : d.questions) as Question[];
+    });
+  },
+  'mpsc-rajyaseva': async () => {
+    const parts = await Promise.all([
+      import('../data/mock-tests/mpsc-rajyaseva-gs1-mock-1.json'),
+      import('../data/mock-tests/mpsc-rajyaseva-environment-sectional.json'),
+      import('../data/mock-tests/mpsc-rajyaseva-maharashtra-gs-sectional.json'),
+    ]);
+    return parts.flatMap((p) => (p.default as any).questions as Question[]);
+  },
+  'upsc-prelims': async () => {
+    const parts = await Promise.all([
+      import('../data/mock-tests/upsc-prelims-gs1-mock-1.json'),
+      import('../data/mock-tests/upsc-prelims-gs1-mock-2.json'),
+      import('../data/mock-tests/upsc-prelims-pyq-pattern-mock.json'),
+      import('../data/mock-tests/upsc-prelims-polity-sectional.json'),
+      import('../data/mock-tests/upsc-prelims-economy-sectional.json'),
+      import('../data/mock-tests/upsc-prelims-environment-sectional.json'),
+    ]);
+    return parts.flatMap((p) => (p.default as any).questions as Question[]);
   },
   'ssc-cgl-tier1-mock-1': async () => {
     const parts = await Promise.all([
@@ -43,10 +66,27 @@ const BANK_LOADERS: Record<string, () => Promise<Question[]>> = {
  * full mock too. Tests not listed here use their own id.
  */
 const SHARED_POOLS: Record<string, string> = {
+  'mpsc-combined-prelims-mock-1': 'mpsc-combined',
+  'mpsc-combined-prelims-mock-2': 'mpsc-combined',
+  'mpsc-combined-pyq-pattern-mock': 'mpsc-combined',
+  'mpsc-combined-polity-history-sectional': 'mpsc-combined',
+  'mpsc-combined-geography-sectional': 'mpsc-combined',
+  'mpsc-combined-economy-sectional': 'mpsc-combined',
+  'mpsc-combined-science-sectional': 'mpsc-combined',
+  'mpsc-combined-current-affairs-sectional': 'mpsc-combined',
+  'mpsc-rajyaseva-gs1-mock-test-1': 'mpsc-rajyaseva',
+  'mpsc-rajyaseva-environment-sectional-test': 'mpsc-rajyaseva',
+  'mpsc-rajyaseva-maharashtra-gs-sectional-test': 'mpsc-rajyaseva',
   'rrb-ntpc-cbt1-mock-1': 'rrb-ntpc',
   'rrb-ntpc-cbt1-maths-sectional': 'rrb-ntpc',
   'rrb-ntpc-cbt1-reasoning-sectional': 'rrb-ntpc',
   'rrb-ntpc-cbt1-ga-sectional': 'rrb-ntpc',
+  'upsc-prelims-gs1-mock-1': 'upsc-prelims',
+  'upsc-prelims-gs1-mock-2': 'upsc-prelims',
+  'upsc-prelims-pyq-pattern-mock-test': 'upsc-prelims',
+  'upsc-prelims-polity-sectional-test': 'upsc-prelims',
+  'upsc-prelims-economy-sectional-test': 'upsc-prelims',
+  'upsc-prelims-environment-sectional-test': 'upsc-prelims',
 };
 
 /** Key for this test's bank and its seen-question record on the device. */

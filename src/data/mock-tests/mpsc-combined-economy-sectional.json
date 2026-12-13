@@ -1,0 +1,1198 @@
+{
+  "id": "mpsc-combined-economy-sectional",
+  "slug": "economy-sectional-test",
+  "exam": "mpsc-combined",
+  "examTitle": {
+    "en": "MPSC Combined Prelims (Group B & C)",
+    "mr": "एमपीएससी संयुक्त पूर्व परीक्षा (गट ब व क)"
+  },
+  "title": {
+    "en": "MPSC Combined Prelims Economy Sectional Test (MR/EN)",
+    "mr": "एमपीएससी संयुक्त पूर्व परीक्षा अर्थव्यवस्था घटक चाचणी"
+  },
+  "subtitle": {
+    "en": "30 Bilingual Questions, 18 Minutes, −0.25 Negative Marking",
+    "mr": "३० द्विभाषिक प्रश्न, १८ मिनिटे, −०.२५ नकारात्मक गुण"
+  },
+  "type": "sectional",
+  "durationMin": 18,
+  "marksPerCorrect": 1,
+  "negativeMark": 0.25,
+  "languages": [
+    "mr",
+    "en"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "MPSC",
+  "preferHarder": true,
+  "sections": [
+    {
+      "id": "economy",
+      "name": {
+        "en": "Economy",
+        "mr": "अर्थव्यवस्था"
+      },
+      "questionCount": 30
+    }
+  ],
+  "categories": [
+    {
+      "id": "OPEN",
+      "label": {
+        "en": "Open (General)",
+        "mr": "खुला (सर्वसाधारण)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "OPEN-F",
+      "label": {
+        "en": "Open (Female)",
+        "mr": "खुला (महिला)"
+      },
+      "cutoff": 14.47
+    },
+    {
+      "id": "OBC",
+      "label": {
+        "en": "OBC",
+        "mr": "इतर मागास वर्ग (OBC)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "SEBC",
+      "label": {
+        "en": "SEBC",
+        "mr": "सामाजिक व शैक्षणिक मागास (SEBC)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "VJ-A",
+      "label": {
+        "en": "VJ (A) / DT (A)",
+        "mr": "विमुक्त जाती (अ)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "NT-B",
+      "label": {
+        "en": "NT (B)",
+        "mr": "भटक्या जमाती (ब)"
+      },
+      "cutoff": 15.15
+    },
+    {
+      "id": "NT-C",
+      "label": {
+        "en": "NT (C)",
+        "mr": "भटक्या जमाती (क)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "NT-D",
+      "label": {
+        "en": "NT (D)",
+        "mr": "भटक्या जमाती (ड)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "SBC",
+      "label": {
+        "en": "SBC",
+        "mr": "विशेष मागास प्रवर्ग (SBC)"
+      },
+      "cutoff": 15
+    },
+    {
+      "id": "SC",
+      "label": {
+        "en": "SC",
+        "mr": "अनुसूचित जाती (SC)"
+      },
+      "cutoff": 14.32
+    },
+    {
+      "id": "ST",
+      "label": {
+        "en": "ST",
+        "mr": "अनुसूचित जमाती (ST)"
+      },
+      "cutoff": 13.57
+    },
+    {
+      "id": "EWS",
+      "label": {
+        "en": "EWS",
+        "mr": "आर्थिकदृष्ट्या दुर्बल घटक (EWS)"
+      },
+      "cutoff": 13.5
+    }
+  ],
+  "cutoffNote": {
+    "en": "Indicative benchmark: latest MPSC Group B Combined Prelims general cut-offs as reported by coaching sites (out of 100). Always check the official cut-off PDF on mpsc.gov.in.",
+    "mr": "अंदाजे तुलना: नुकत्याच झालेल्या एमपीएससी गट-ब संयुक्त पूर्व परीक्षेचे (१०० पैकी) सर्वसाधारण कट-ऑफ, कोचिंग संकेतस्थळांनी दिल्याप्रमाणे. अधिकृत कट-ऑफ PDF नेहमी mpsc.gov.in वर तपासा."
+  },
+  "syllabusTopics": [
+    {
+      "en": "Economy",
+      "mr": "अर्थव्यवस्था"
+    }
+  ],
+  "questions": [
+    {
+      "id": "mpsc-bank-economy-001",
+      "section": "economy",
+      "topic": "banking-money",
+      "topicName": {
+        "en": "Banking, Money & Inflation",
+        "mr": "बँकिंग, पैसा व महागाई"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "In which year was the Reserve Bank of India nationalised?",
+        "mr": "भारतीय रिझर्व्ह बँकेचे राष्ट्रीयीकरण कोणत्या वर्षी झाले?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "1935",
+          "1947",
+          "1949",
+          "1969"
+        ],
+        "mr": [
+          "१९३५",
+          "१९४७",
+          "१९४९",
+          "१९६९"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The RBI was set up as a shareholders’ bank in 1935 and nationalised on 1 January 1949. In 1969 fourteen major commercial banks were nationalised.",
+        "mr": "रिझर्व्ह बँक १९३५ मध्ये भागधारकांची बँक म्हणून स्थापन झाली व १ जानेवारी १९४९ रोजी तिचे राष्ट्रीयीकरण झाले. १९६९ मध्ये १४ मोठ्या व्यापारी बँकांचे राष्ट्रीयीकरण झाले."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-002",
+      "section": "economy",
+      "topic": "banking-money",
+      "topicName": {
+        "en": "Banking, Money & Inflation",
+        "mr": "बँकिंग, पैसा व महागाई"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Fourteen major commercial banks were nationalised in India in:",
+        "mr": "भारतात १४ मोठ्या व्यापारी बँकांचे राष्ट्रीयीकरण कोणत्या वर्षी झाले?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "1969",
+          "1980",
+          "1955",
+          "1991"
+        ],
+        "mr": [
+          "१९६९",
+          "१९८०",
+          "१९५५",
+          "१९९१"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "On 19 July 1969 the government nationalised 14 banks with deposits above ₹50 crore. Six more banks were nationalised in 1980.",
+        "mr": "१९ जुलै १९६९ रोजी ₹५० कोटींपेक्षा जास्त ठेवी असलेल्या १४ बँकांचे राष्ट्रीयीकरण झाले. १९८० मध्ये आणखी सहा बँकांचे राष्ट्रीयीकरण झाले."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-003",
+      "section": "economy",
+      "topic": "banking-money",
+      "topicName": {
+        "en": "Banking, Money & Inflation",
+        "mr": "बँकिंग, पैसा व महागाई"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The State Bank of India was formed in 1955 by taking over:",
+        "mr": "१९५५ मध्ये कोणती बँक ताब्यात घेऊन स्टेट बँक ऑफ इंडिया स्थापन झाली?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Bank of Bombay",
+          "Allahabad Bank",
+          "Punjab National Bank",
+          "The Imperial Bank of India"
+        ],
+        "mr": [
+          "बँक ऑफ बॉम्बे",
+          "अलाहाबाद बँक",
+          "पंजाब नॅशनल बँक",
+          "इम्पीरियल बँक ऑफ इंडिया"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "SBI was created on 1 July 1955 by taking over the Imperial Bank of India, on the recommendation of the A. D. Gorwala committee. The Imperial Bank itself had been formed in 1921 by merging the three Presidency banks.",
+        "mr": "ए. डी. गोरवाला समितीच्या शिफारशीनुसार १ जुलै १९५५ रोजी इम्पीरियल बँक ऑफ इंडिया ताब्यात घेऊन SBI स्थापन झाली. इम्पीरियल बँक १९२१ मध्ये तीन प्रेसिडेन्सी बँकांच्या विलीनीकरणातून बनली होती."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-004",
+      "section": "economy",
+      "topic": "banking-money",
+      "topicName": {
+        "en": "Banking, Money & Inflation",
+        "mr": "बँकिंग, पैसा व महागाई"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The “reverse repo rate” is the rate at which:",
+        "mr": "“रिव्हर्स रेपो दर” म्हणजे कोणता दर?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Banks lend to their best customers",
+          "The RBI borrows money from commercial banks",
+          "The government borrows from the RBI",
+          "Banks pay interest on savings accounts"
+        ],
+        "mr": [
+          "बँका आपल्या उत्तम ग्राहकांना कर्ज देतात तो दर",
+          "रिझर्व्ह बँक व्यापारी बँकांकडून पैसे उसने घेते तो दर",
+          "सरकार रिझर्व्ह बँकेकडून कर्ज घेते तो दर",
+          "बँका बचत खात्यावर व्याज देतात तो दर"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Under the reverse repo, the RBI absorbs surplus liquidity by borrowing from banks. The repo rate is the opposite: the rate at which the RBI lends to banks.",
+        "mr": "रिव्हर्स रेपोअंतर्गत रिझर्व्ह बँक बँकांकडून पैसे उसने घेऊन अतिरिक्त तरलता शोषून घेते. रेपो दर याच्या उलट, म्हणजे रिझर्व्ह बँक बँकांना कर्ज देते तो दर."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-005",
+      "section": "economy",
+      "topic": "banking-money",
+      "topicName": {
+        "en": "Banking, Money & Inflation",
+        "mr": "बँकिंग, पैसा व महागाई"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Cash Reserve Ratio (CRR) is the share of a bank’s deposits that it must:",
+        "mr": "रोख राखीव प्रमाण (CRR) म्हणजे बँकेच्या ठेवींपैकी किती भाग बँकेला काय करावे लागते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Invest in government securities",
+          "Lend to the priority sector",
+          "Keep as cash balance with the RBI",
+          "Pay as dividend to shareholders"
+        ],
+        "mr": [
+          "सरकारी रोख्यांत गुंतवावा लागतो",
+          "प्राधान्य क्षेत्राला कर्ज म्हणून द्यावा लागतो",
+          "रिझर्व्ह बँकेकडे रोख शिल्लक म्हणून ठेवावा लागतो",
+          "भागधारकांना लाभांश म्हणून द्यावा लागतो"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "CRR is the share of net demand and time liabilities that banks must keep as cash with the RBI; it earns no interest. The Statutory Liquidity Ratio (SLR) is kept in liquid assets such as government securities.",
+        "mr": "CRR म्हणजे बँकांनी आपल्या निव्वळ मागणी व मुदत दायित्वांपैकी रिझर्व्ह बँकेकडे रोख स्वरूपात ठेवावा लागणारा भाग; त्यावर व्याज मिळत नाही. वैधानिक तरलता प्रमाण (SLR) सरकारी रोख्यांसारख्या तरल मालमत्तेत ठेवले जाते."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-006",
+      "section": "economy",
+      "topic": "banking-money",
+      "topicName": {
+        "en": "Banking, Money & Inflation",
+        "mr": "बँकिंग, पैसा व महागाई"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "NABARD, the apex bank for agriculture and rural development, was set up in:",
+        "mr": "शेती व ग्रामीण विकासासाठीची शिखर बँक नाबार्ड कोणत्या वर्षी स्थापन झाली?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "1982",
+          "1969",
+          "1975",
+          "1990"
+        ],
+        "mr": [
+          "१९८२",
+          "१९६९",
+          "१९७५",
+          "१९९०"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "NABARD was established on 12 July 1982 on the recommendation of the B. Sivaraman Committee. It is headquartered in Mumbai.",
+        "mr": "बी. शिवरामन समितीच्या शिफारशीनुसार १२ जुलै १९८२ रोजी नाबार्डची स्थापना झाली. तिचे मुख्यालय मुंबई येथे आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-007",
+      "section": "economy",
+      "topic": "banking-money",
+      "topicName": {
+        "en": "Banking, Money & Inflation",
+        "mr": "बँकिंग, पैसा व महागाई"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Where is the headquarters of SEBI, the securities market regulator?",
+        "mr": "रोखे बाजाराचे नियामक असलेल्या सेबी (SEBI) चे मुख्यालय कोठे आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "New Delhi",
+          "Kolkata",
+          "Chennai",
+          "Mumbai"
+        ],
+        "mr": [
+          "नवी दिल्ली",
+          "कोलकाता",
+          "चेन्नई",
+          "मुंबई"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "SEBI was set up in 1988 and given statutory powers by the SEBI Act, 1992. Its headquarters is at the Bandra-Kurla Complex in Mumbai.",
+        "mr": "सेबीची स्थापना १९८८ मध्ये झाली व सेबी कायदा, १९९२ द्वारे तिला वैधानिक अधिकार मिळाले. तिचे मुख्यालय मुंबईतील वांद्रे-कुर्ला संकुलात आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-008",
+      "section": "economy",
+      "topic": "banking-money",
+      "topicName": {
+        "en": "Banking, Money & Inflation",
+        "mr": "बँकिंग, पैसा व महागाई"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which currency note is issued by the Government of India (Ministry of Finance) and not by the RBI?",
+        "mr": "कोणती चलनी नोट रिझर्व्ह बँकेऐवजी भारत सरकार (वित्त मंत्रालय) जारी करते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "₹5 note",
+          "₹1 note",
+          "₹2 note",
+          "₹10 note"
+        ],
+        "mr": [
+          "₹५ ची नोट",
+          "₹१ ची नोट",
+          "₹२ ची नोट",
+          "₹१० ची नोट"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The ₹1 note is issued by the Ministry of Finance and carries the signature of the Finance Secretary. All other notes are issued by the RBI and signed by the Governor. Coins are also minted by the government.",
+        "mr": "₹१ ची नोट वित्त मंत्रालय जारी करते आणि तिच्यावर वित्त सचिवांची स्वाक्षरी असते. इतर सर्व नोटा रिझर्व्ह बँक जारी करते व त्यांवर गव्हर्नरची स्वाक्षरी असते. नाणीही सरकारच पाडते."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-009",
+      "section": "economy",
+      "topic": "public-finance-tax",
+      "topicName": {
+        "en": "Public Finance & Taxation",
+        "mr": "सार्वजनिक वित्त व करप्रणाली"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Who chairs the GST Council?",
+        "mr": "जीएसटी परिषदेचे अध्यक्ष कोण असतात?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "The Prime Minister",
+          "The RBI Governor",
+          "The Union Finance Minister",
+          "The President"
+        ],
+        "mr": [
+          "पंतप्रधान",
+          "रिझर्व्ह बँकेचे गव्हर्नर",
+          "केंद्रीय अर्थमंत्री",
+          "राष्ट्रपती"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The GST Council, set up under Article 279A (101st Amendment, 2016), is chaired by the Union Finance Minister. State finance ministers are its members.",
+        "mr": "अनुच्छेद २७९अ (१०१ वी घटनादुरुस्ती, २०१६) अंतर्गत स्थापन झालेल्या जीएसटी परिषदेचे अध्यक्ष केंद्रीय अर्थमंत्री असतात. राज्यांचे अर्थमंत्री तिचे सदस्य असतात."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-010",
+      "section": "economy",
+      "topic": "planning-development",
+      "topicName": {
+        "en": "Planning, Agriculture & External Sector",
+        "mr": "नियोजन, शेती व बाह्य क्षेत्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Gross Domestic Product (GDP) is the market value of:",
+        "mr": "स्थूल देशांतर्गत उत्पादन (GDP) म्हणजे कशाचे बाजारमूल्य?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "All final goods and services produced within a country in a year",
+          "All goods exported by a country in a year",
+          "All goods and services produced by a country’s citizens anywhere in the world",
+          "All raw materials used by industries in a year"
+        ],
+        "mr": [
+          "एका वर्षात देशाच्या सीमेत उत्पादित सर्व अंतिम वस्तू व सेवा",
+          "एका वर्षात देशाने निर्यात केलेल्या सर्व वस्तू",
+          "देशाच्या नागरिकांनी जगात कोठेही उत्पादित केलेल्या सर्व वस्तू व सेवा",
+          "एका वर्षात उद्योगांनी वापरलेला सर्व कच्चा माल"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "GDP measures final goods and services produced within the country’s borders in a period. Output of citizens anywhere in the world is measured by Gross National Product (GNP).",
+        "mr": "GDP एका कालावधीत देशाच्या सीमेत उत्पादित अंतिम वस्तू व सेवांचे मूल्य मोजते. नागरिकांनी जगात कोठेही केलेले उत्पादन स्थूल राष्ट्रीय उत्पादन (GNP) मध्ये मोजले जाते."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-011",
+      "section": "economy",
+      "topic": "planning-development",
+      "topicName": {
+        "en": "Planning, Agriculture & External Sector",
+        "mr": "नियोजन, शेती व बाह्य क्षेत्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Who was the Union Finance Minister when the economic reforms of 1991 (liberalisation, privatisation, globalisation) began?",
+        "mr": "१९९१ च्या आर्थिक सुधारणांना (उदारीकरण, खासगीकरण, जागतिकीकरण) सुरुवात झाली तेव्हा केंद्रीय अर्थमंत्री कोण होते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "P. Chidambaram",
+          "Yashwant Sinha",
+          "Pranab Mukherjee",
+          "Dr. Manmohan Singh"
+        ],
+        "mr": [
+          "पी. चिदंबरम",
+          "यशवंत सिन्हा",
+          "प्रणव मुखर्जी",
+          "डॉ. मनमोहन सिंग"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Under Prime Minister P. V. Narasimha Rao, Finance Minister Dr. Manmohan Singh presented the July 1991 budget that launched the LPG reforms after the balance-of-payments crisis.",
+        "mr": "पंतप्रधान पी. व्ही. नरसिंह राव यांच्या काळात अर्थमंत्री डॉ. मनमोहन सिंग यांनी जुलै १९९१ चा अर्थसंकल्प मांडला; त्याद्वारे परकीय चलन संकटानंतर उदारीकरण-खासगीकरण-जागतिकीकरण सुधारणा सुरू झाल्या."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-012",
+      "section": "economy",
+      "topic": "public-finance-tax",
+      "topicName": {
+        "en": "Public Finance & Taxation",
+        "mr": "सार्वजनिक वित्त व करप्रणाली"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Fiscal Responsibility and Budget Management (FRBM) Act was passed in:",
+        "mr": "राजकोषीय जबाबदारी व अर्थसंकल्प व्यवस्थापन (FRBM) कायदा कोणत्या वर्षी मंजूर झाला?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "2000",
+          "2003",
+          "2008",
+          "1991"
+        ],
+        "mr": [
+          "२०००",
+          "२००३",
+          "२००८",
+          "१९९१"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The FRBM Act, 2003 set targets to reduce the fiscal and revenue deficits and bring discipline to government borrowing.",
+        "mr": "FRBM कायदा, २००३ ने राजकोषीय व महसुली तूट कमी करण्याची उद्दिष्टे ठरवून सरकारी कर्जउभारणीत शिस्त आणली."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-013",
+      "section": "economy",
+      "topic": "public-finance-tax",
+      "topicName": {
+        "en": "Public Finance & Taxation",
+        "mr": "सार्वजनिक वित्त व करप्रणाली"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Union Budget is called the “Annual Financial Statement” under which Article?",
+        "mr": "कोणत्या अनुच्छेदानुसार केंद्रीय अर्थसंकल्पाला “वार्षिक वित्तीय विवरणपत्र” म्हणतात?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Article 110",
+          "Article 280",
+          "Article 112",
+          "Article 266"
+        ],
+        "mr": [
+          "अनुच्छेद ११०",
+          "अनुच्छेद २८०",
+          "अनुच्छेद ११२",
+          "अनुच्छेद २६६"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Article 112 requires the President to lay the Annual Financial Statement before Parliament every year. The word “budget” itself does not appear in the Constitution.",
+        "mr": "अनुच्छेद ११२ नुसार राष्ट्रपतींनी दरवर्षी वार्षिक वित्तीय विवरणपत्र संसदेसमोर ठेवले पाहिजे. “अर्थसंकल्प” हा शब्द संविधानात नाही."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-014",
+      "section": "economy",
+      "topic": "public-finance-tax",
+      "topicName": {
+        "en": "Public Finance & Taxation",
+        "mr": "सार्वजनिक वित्त व करप्रणाली"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Consolidated Fund of India is provided for under which Article?",
+        "mr": "भारताचा एकत्रित निधी कोणत्या अनुच्छेदात नमूद आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Article 266",
+          "Article 267",
+          "Article 112",
+          "Article 148"
+        ],
+        "mr": [
+          "अनुच्छेद २६६",
+          "अनुच्छेद २६७",
+          "अनुच्छेद ११२",
+          "अनुच्छेद १४८"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Article 266 creates the Consolidated Fund, into which all government revenues and loans go. Article 267 creates the Contingency Fund for unforeseen expenditure.",
+        "mr": "अनुच्छेद २६६ एकत्रित निधीची तरतूद करतो; सरकारचे सर्व महसूल व कर्जे त्यात जमा होतात. अनुच्छेद २६७ अनपेक्षित खर्चासाठी आकस्मिकता निधीची तरतूद करतो."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-015",
+      "section": "economy",
+      "topic": "maha-economy",
+      "topicName": {
+        "en": "Economy of Maharashtra",
+        "mr": "महाराष्ट्राची अर्थव्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which State has the largest Gross State Domestic Product (GSDP) in India?",
+        "mr": "भारतातील सर्वाधिक स्थूल राज्य देशांतर्गत उत्पादन (GSDP) असलेले राज्य कोणते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Tamil Nadu",
+          "Gujarat",
+          "Uttar Pradesh",
+          "Maharashtra"
+        ],
+        "mr": [
+          "तमिळनाडू",
+          "गुजरात",
+          "उत्तर प्रदेश",
+          "महाराष्ट्र"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Maharashtra has the largest state economy in India, contributing around 13% of national GDP. Mumbai is the country’s financial capital.",
+        "mr": "महाराष्ट्राची अर्थव्यवस्था देशातील सर्वात मोठी असून राष्ट्रीय GDP मध्ये तिचा वाटा सुमारे १३% आहे. मुंबई ही देशाची आर्थिक राजधानी आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-016",
+      "section": "economy",
+      "topic": "banking-money",
+      "topicName": {
+        "en": "Banking, Money & Inflation",
+        "mr": "बँकिंग, पैसा व महागाई"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Where is the central office (headquarters) of the Reserve Bank of India?",
+        "mr": "भारतीय रिझर्व्ह बँकेचे मध्यवर्ती कार्यालय (मुख्यालय) कोठे आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "New Delhi",
+          "Mumbai",
+          "Kolkata",
+          "Nagpur"
+        ],
+        "mr": [
+          "नवी दिल्ली",
+          "मुंबई",
+          "कोलकाता",
+          "नागपूर"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The RBI’s central office was first in Calcutta and moved permanently to Mumbai in 1937. Nagpur houses one of its major currency chests and offices.",
+        "mr": "रिझर्व्ह बँकेचे मध्यवर्ती कार्यालय सुरुवातीला कलकत्ता येथे होते व १९३७ मध्ये ते कायमचे मुंबईला हलवले गेले. नागपूर येथे बँकेचे महत्त्वाचे कार्यालय व चलन तिजोरी आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-017",
+      "section": "economy",
+      "topic": "maha-economy",
+      "topicName": {
+        "en": "Economy of Maharashtra",
+        "mr": "महाराष्ट्राची अर्थव्यवस्था"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "MIHAN (Multi-modal International Cargo Hub and Airport) is being developed at:",
+        "mr": "मिहान (मल्टी-मोडल इंटरनॅशनल कार्गो हब अँड एअरपोर्ट) कोठे विकसित होत आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Nagpur",
+          "Pune",
+          "Chhatrapati Sambhajinagar",
+          "Nashik"
+        ],
+        "mr": [
+          "नागपूर",
+          "पुणे",
+          "छत्रपती संभाजीनगर",
+          "नाशिक"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "MIHAN is built around Nagpur’s Dr. Babasaheb Ambedkar International Airport, using the city’s central location in India. It includes a Special Economic Zone.",
+        "mr": "मिहान नागपूरच्या डॉ. बाबासाहेब आंबेडकर आंतरराष्ट्रीय विमानतळाभोवती, शहराच्या देशातील मध्यवर्ती स्थानाचा लाभ घेत उभारले जात आहे. त्यात विशेष आर्थिक क्षेत्राचाही समावेश आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-018",
+      "section": "economy",
+      "topic": "maha-economy",
+      "topicName": {
+        "en": "Economy of Maharashtra",
+        "mr": "महाराष्ट्राची अर्थव्यवस्था"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "India’s first Cooperative Credit Societies Act was passed in:",
+        "mr": "भारतातील पहिला सहकारी पतसंस्था कायदा कोणत्या वर्षी मंजूर झाला?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "1912",
+          "1919",
+          "1904",
+          "1947"
+        ],
+        "mr": [
+          "१९१२",
+          "१९१९",
+          "१९०४",
+          "१९४७"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The Co-operative Credit Societies Act, 1904 started the cooperative movement in India to free farmers from moneylenders. The 1912 Act widened it to non-credit societies.",
+        "mr": "शेतकऱ्यांना सावकारांच्या तावडीतून सोडवण्यासाठी सहकारी पतसंस्था कायदा, १९०४ ने भारतात सहकारी चळवळ सुरू झाली. १९१२ च्या कायद्याने बिगर-पत संस्थांचाही समावेश केला."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-019",
+      "section": "economy",
+      "topic": "planning-development",
+      "topicName": {
+        "en": "Planning, Agriculture & External Sector",
+        "mr": "नियोजन, शेती व बाह्य क्षेत्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Who is known as the “Father of the White Revolution” in India?",
+        "mr": "भारतातील “धवलक्रांतीचे जनक” म्हणून कोणाला ओळखले जाते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "M. S. Swaminathan",
+          "Dr. Verghese Kurien",
+          "Norman Borlaug",
+          "C. Subramaniam"
+        ],
+        "mr": [
+          "एम. एस. स्वामीनाथन",
+          "डॉ. वर्गीस कुरियन",
+          "नॉर्मन बोरलॉग",
+          "सी. सुब्रमण्यम"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Dr. Verghese Kurien led Operation Flood (from 1970) through the National Dairy Development Board and Amul, making India the world’s largest milk producer. 26 November, his birthday, is National Milk Day.",
+        "mr": "डॉ. वर्गीस कुरियन यांनी राष्ट्रीय दुग्ध विकास मंडळ व अमूलद्वारे ऑपरेशन फ्लडचे (१९७० पासून) नेतृत्व केले आणि भारताला जगातील सर्वात मोठा दूध उत्पादक देश बनवले. त्यांचा जन्मदिवस २६ नोव्हेंबर हा राष्ट्रीय दूध दिन आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-020",
+      "section": "economy",
+      "topic": "planning-development",
+      "topicName": {
+        "en": "Planning, Agriculture & External Sector",
+        "mr": "नियोजन, शेती व बाह्य क्षेत्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The “Blue Revolution” is associated with:",
+        "mr": "“नीलक्रांती” कशाशी संबंधित आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Milk production",
+          "Oilseeds",
+          "Egg production",
+          "Fisheries"
+        ],
+        "mr": [
+          "दूध उत्पादन",
+          "तेलबिया",
+          "अंडी उत्पादन",
+          "मत्स्यव्यवसाय"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The Blue Revolution refers to growth in fish and aquaculture production. The White Revolution is milk, the Yellow Revolution oilseeds and the Silver Revolution eggs.",
+        "mr": "नीलक्रांती म्हणजे मत्स्य व जलसंवर्धन उत्पादनातील वाढ. धवलक्रांती दूध, पीतक्रांती तेलबिया तर रजतक्रांती अंडी उत्पादनाशी संबंधित आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-021",
+      "section": "economy",
+      "topic": "planning-development",
+      "topicName": {
+        "en": "Planning, Agriculture & External Sector",
+        "mr": "नियोजन, शेती व बाह्य क्षेत्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "MGNREGA guarantees how many days of wage employment per rural household in a financial year?",
+        "mr": "मनरेगा प्रत्येक ग्रामीण कुटुंबाला एका आर्थिक वर्षात किती दिवसांच्या मजुरी रोजगाराची हमी देते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "50 days",
+          "75 days",
+          "100 days",
+          "150 days"
+        ],
+        "mr": [
+          "५० दिवस",
+          "७५ दिवस",
+          "१०० दिवस",
+          "१५० दिवस"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "MGNREGA (2005) guarantees at least 100 days of unskilled wage employment a year to every rural household whose adult members volunteer for it. If work is not given within 15 days, an unemployment allowance is payable.",
+        "mr": "मनरेगा (२००५) अंगमेहनतीचे काम करण्यास तयार असलेल्या प्रत्येक ग्रामीण कुटुंबाला वर्षाला किमान १०० दिवसांच्या अकुशल रोजगाराची हमी देते. १५ दिवसांत काम न मिळाल्यास बेरोजगारी भत्ता देय असतो."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-022",
+      "section": "economy",
+      "topic": "planning-development",
+      "topicName": {
+        "en": "Planning, Agriculture & External Sector",
+        "mr": "नियोजन, शेती व बाह्य क्षेत्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Who wrote “Planned Economy for India” (1934) and is often called the father of Indian economic planning?",
+        "mr": "“प्लॅन्ड इकॉनॉमी फॉर इंडिया” (१९३४) कोणी लिहिले, ज्यांना भारतीय आर्थिक नियोजनाचे जनक म्हटले जाते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Sir M. Visvesvaraya",
+          "Jawaharlal Nehru",
+          "P. C. Mahalanobis",
+          "Dadabhai Naoroji"
+        ],
+        "mr": [
+          "सर एम. विश्वेश्वरय्या",
+          "जवाहरलाल नेहरू",
+          "पी. सी. महालनोबिस",
+          "दादाभाई नौरोजी"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Engineer-statesman Sir M. Visvesvaraya proposed a ten-year plan to double national income in “Planned Economy for India” (1934). His birthday, 15 September, is observed as Engineers’ Day.",
+        "mr": "अभियंता व मुत्सद्दी सर एम. विश्वेश्वरय्या यांनी “प्लॅन्ड इकॉनॉमी फॉर इंडिया” (१९३४) मध्ये राष्ट्रीय उत्पन्न दुप्पट करण्यासाठी दहा वर्षांची योजना मांडली. त्यांचा जन्मदिवस १५ सप्टेंबर हा अभियंता दिन म्हणून पाळला जातो."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-023",
+      "section": "economy",
+      "topic": "planning-development",
+      "topicName": {
+        "en": "Planning, Agriculture & External Sector",
+        "mr": "नियोजन, शेती व बाह्य क्षेत्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The “drain of wealth” theory, explaining how British rule drained India’s wealth, was put forward by:",
+        "mr": "ब्रिटिश राजवटीमुळे भारताची संपत्ती बाहेर कशी गेली हे सांगणारा “संपत्तीच्या निःसारणाचा” सिद्धांत कोणी मांडला?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "R. C. Dutt",
+          "M. G. Ranade",
+          "Gopal Krishna Gokhale",
+          "Dadabhai Naoroji"
+        ],
+        "mr": [
+          "आर. सी. दत्त",
+          "म. गो. रानडे",
+          "गोपाळ कृष्ण गोखले",
+          "दादाभाई नौरोजी"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Dadabhai Naoroji set out the drain theory in “Poverty and Un-British Rule in India” (1901). R. C. Dutt and Ranade also wrote on British economic policy, but the theory is chiefly linked to Naoroji.",
+        "mr": "दादाभाई नौरोजी यांनी “पॉव्हर्टी अँड अन-ब्रिटिश रूल इन इंडिया” (१९०१) मध्ये निःसारण सिद्धांत मांडला. आर. सी. दत्त व रानडे यांनीही ब्रिटिश आर्थिक धोरणांवर लिहिले, पण हा सिद्धांत प्रामुख्याने नौरोजींशी जोडला जातो."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-024",
+      "section": "economy",
+      "topic": "planning-development",
+      "topicName": {
+        "en": "Planning, Agriculture & External Sector",
+        "mr": "नियोजन, शेती व बाह्य क्षेत्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Second Five Year Plan (1956–61), which stressed heavy industry, was based on the model of:",
+        "mr": "अवजड उद्योगांवर भर देणारी दुसरी पंचवार्षिक योजना (१९५६–६१) कोणाच्या प्रतिमानावर आधारित होती?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Harrod and Domar",
+          "P. C. Mahalanobis",
+          "D. R. Gadgil",
+          "V. K. R. V. Rao"
+        ],
+        "mr": [
+          "हॅरॉड व डोमर",
+          "पी. सी. महालनोबिस",
+          "धनंजयराव गाडगीळ",
+          "व्ही. के. आर. व्ही. राव"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The Second Plan followed the Mahalanobis model, which gave priority to heavy and basic industries. The First Plan was based on the Harrod-Domar model.",
+        "mr": "दुसरी योजना अवजड व मूलभूत उद्योगांना प्राधान्य देणाऱ्या महालनोबिस प्रतिमानावर आधारित होती. पहिली योजना हॅरॉड-डोमर प्रतिमानावर आधारित होती."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-025",
+      "section": "economy",
+      "topic": "planning-development",
+      "topicName": {
+        "en": "Planning, Agriculture & External Sector",
+        "mr": "नियोजन, शेती व बाह्य क्षेत्र"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The “Gadgil Formula” (1969), named after the economist D. R. Gadgil, was used for:",
+        "mr": "अर्थतज्ज्ञ धनंजयराव गाडगीळ यांच्या नावाचे “गाडगीळ सूत्र” (१९६९) कशासाठी वापरले गेले?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Fixing minimum support prices for crops",
+          "Measuring the poverty line",
+          "Allocating central assistance among States for their plans",
+          "Dividing river waters between States"
+        ],
+        "mr": [
+          "पिकांचे किमान आधारभूत भाव ठरवणे",
+          "दारिद्र्यरेषा मोजणे",
+          "राज्यांच्या योजनांसाठी केंद्रीय सहाय्याचे राज्यांमध्ये वाटप करणे",
+          "राज्यांमध्ये नदीपाण्याचे वाटप करणे"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The Gadgil Formula, adopted for the Fourth Plan, distributed central plan assistance among States using population, per-capita income and other criteria. D. R. Gadgil was then Deputy Chairman of the Planning Commission.",
+        "mr": "चौथ्या योजनेसाठी स्वीकारलेल्या गाडगीळ सूत्रानुसार लोकसंख्या, दरडोई उत्पन्न इत्यादी निकषांवर राज्यांमध्ये केंद्रीय योजना सहाय्याचे वाटप होत असे. त्या वेळी धनंजयराव गाडगीळ नियोजन आयोगाचे उपाध्यक्ष होते."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-026",
+      "section": "economy",
+      "topic": "public-finance-tax",
+      "topicName": {
+        "en": "Public Finance & Taxation",
+        "mr": "सार्वजनिक वित्त व करप्रणाली"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which of the following taxes can only be levied by State governments?",
+        "mr": "खालीलपैकी कोणता कर फक्त राज्य सरकारेच आकारू शकतात?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Corporation tax",
+          "Customs duty",
+          "Tax on agricultural income",
+          "Income tax on salaries"
+        ],
+        "mr": [
+          "कंपनी कर",
+          "सीमाशुल्क",
+          "शेती उत्पन्नावरील कर",
+          "पगारावरील आयकर"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Taxes on agricultural income are in the State List, so only States can levy them; the Union income tax excludes agricultural income. Corporation tax and customs duty are Union taxes.",
+        "mr": "शेती उत्पन्नावरील कर राज्य सूचीत असल्याने फक्त राज्येच तो आकारू शकतात; केंद्राच्या आयकरातून शेती उत्पन्न वगळलेले आहे. कंपनी कर व सीमाशुल्क हे केंद्राचे कर आहेत."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-027",
+      "section": "economy",
+      "topic": "public-finance-tax",
+      "topicName": {
+        "en": "Public Finance & Taxation",
+        "mr": "सार्वजनिक वित्त व करप्रणाली"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Consumer Price Index (CPI) for India is compiled and released by:",
+        "mr": "भारताचा ग्राहक किंमत निर्देशांक (CPI) कोण संकलित करून प्रसिद्ध करते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "The National Statistics Office (Ministry of Statistics and Programme Implementation)",
+          "The Reserve Bank of India",
+          "The Office of the Economic Adviser (Ministry of Commerce and Industry)",
+          "NITI Aayog"
+        ],
+        "mr": [
+          "राष्ट्रीय सांख्यिकी कार्यालय (सांख्यिकी व कार्यक्रम अंमलबजावणी मंत्रालय)",
+          "भारतीय रिझर्व्ह बँक",
+          "आर्थिक सल्लागार कार्यालय (वाणिज्य व उद्योग मंत्रालय)",
+          "नीती आयोग"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The NSO under MoSPI releases CPI data every month; the RBI uses CPI inflation for its inflation target. The Wholesale Price Index (WPI) is released by the Office of the Economic Adviser.",
+        "mr": "सांख्यिकी मंत्रालयांतर्गत राष्ट्रीय सांख्यिकी कार्यालय दरमहा CPI प्रसिद्ध करते; रिझर्व्ह बँक महागाई लक्ष्यासाठी CPI महागाई वापरते. घाऊक किंमत निर्देशांक (WPI) आर्थिक सल्लागार कार्यालय प्रसिद्ध करते."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-028",
+      "section": "economy",
+      "topic": "public-finance-tax",
+      "topicName": {
+        "en": "Public Finance & Taxation",
+        "mr": "सार्वजनिक वित्त व करप्रणाली"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "“Stagflation” describes a situation of:",
+        "mr": "“स्टॅगफ्लेशन” (मंदीयुक्त महागाई) म्हणजे कोणती स्थिती?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Falling prices and rapid growth",
+          "High inflation together with stagnant growth and high unemployment",
+          "Stable prices with full employment",
+          "Rising exports and a falling currency"
+        ],
+        "mr": [
+          "घसरत्या किंमती व वेगवान वाढ",
+          "जास्त महागाईसोबत थांबलेली वाढ व जास्त बेरोजगारी",
+          "स्थिर किंमती व पूर्ण रोजगार",
+          "वाढती निर्यात व घसरते चलन"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Stagflation combines high inflation with stagnant output and high unemployment, as seen in many countries after the 1970s oil shocks. Deflation is a general fall in prices.",
+        "mr": "स्टॅगफ्लेशनमध्ये जास्त महागाईसोबत उत्पादनवाढ थांबलेली व बेरोजगारी जास्त असते; १९७० च्या दशकातील तेलसंकटानंतर अनेक देशांत असे दिसले. किंमतींची सर्वसाधारण घसरण म्हणजे चलनघट (डिफ्लेशन)."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-029",
+      "section": "economy",
+      "topic": "banking-money",
+      "topicName": {
+        "en": "Banking, Money & Inflation",
+        "mr": "बँकिंग, पैसा व महागाई"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Kisan Credit Card (KCC) scheme was launched in:",
+        "mr": "किसान क्रेडिट कार्ड (KCC) योजना कोणत्या वर्षी सुरू झाली?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "2004",
+          "1991",
+          "2014",
+          "1998"
+        ],
+        "mr": [
+          "२००४",
+          "१९९१",
+          "२०१४",
+          "१९९८"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The Kisan Credit Card scheme was introduced in August 1998, based on the R. V. Gupta Committee’s recommendations, to give farmers timely and flexible short-term credit through banks.",
+        "mr": "आर. व्ही. गुप्ता समितीच्या शिफारशींनुसार ऑगस्ट १९९८ मध्ये किसान क्रेडिट कार्ड योजना सुरू झाली; शेतकऱ्यांना बँकांमार्फत वेळेवर व लवचीक अल्पमुदत कर्ज देणे हा उद्देश होता."
+      }
+    },
+    {
+      "id": "mpsc-bank-economy-030",
+      "section": "economy",
+      "topic": "planning-development",
+      "topicName": {
+        "en": "Planning, Agriculture & External Sector",
+        "mr": "नियोजन, शेती व बाह्य क्षेत्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Under PM-KISAN, eligible farmer families receive how much income support per year?",
+        "mr": "पीएम-किसान योजनेत पात्र शेतकरी कुटुंबांना वर्षाला किती उत्पन्न सहाय्य मिळते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "₹6,000 in three instalments",
+          "₹12,000 in four instalments",
+          "₹10,000 in two instalments",
+          "₹5,000 in one instalment"
+        ],
+        "mr": [
+          "तीन हप्त्यांत ₹६,०००",
+          "चार हप्त्यांत ₹१२,०००",
+          "दोन हप्त्यांत ₹१०,०००",
+          "एका हप्त्यात ₹५,०००"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "PM-KISAN (2019) pays ₹6,000 a year to eligible farmer families in three equal instalments of ₹2,000, directly into their bank accounts. Maharashtra adds ₹6,000 more through the Namo Shetkari Mahasanman Nidhi.",
+        "mr": "पीएम-किसान (२०१९) अंतर्गत पात्र शेतकरी कुटुंबांना वर्षाला ₹६,००० तीन समान ₹२,००० च्या हप्त्यांत थेट बँक खात्यात मिळतात. महाराष्ट्र नमो शेतकरी महासन्मान निधीद्वारे आणखी ₹६,००० देतो."
+      }
+    }
+  ]
+}

@@ -782,11 +782,11 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
       },
       {
         q: 'What are the ground marks for Maharashtra Police Bharti (Physical Test)?',
-        a: 'The physical ground test carries 50 marks total. For Male candidates: 1600m running carries 20 marks, 100m sprint carries 15 marks, and Shot Put (7.26 kg) carries 15 marks. For Female candidates: 800m running carries 20 marks, 100m sprint carries 15 marks, and Shot Put (4 kg) carries 15 marks. Minimum qualifying mark is 25 out of 50 (50%).'
+        a: 'The physical ground test for Police Constable carries 50 marks total. For Male candidates: 1600m running carries 20 marks, 100m sprint carries 15 marks, and Shot Put carries 15 marks. For Female candidates: 800m running carries 20 marks, 100m sprint carries 15 marks, and Shot Put (4 kg) carries 15 marks. Minimum qualifying mark is 25 out of 50 (50%). Driver (1600m 30 marks + Shot Put 20 marks) and SRPF (5 km run / 100 marks) follow separate rules.'
       },
       {
         q: 'What is the 1600 meter running time and marks chart for Maharashtra Police Bharti?',
-        a: 'For male candidates: Completing 1600m in 5 minutes 10 seconds or less scores the full 20 marks. 5m 11s to 5m 30s scores 18 marks, 5m 31s to 5m 50s scores 15 marks, 5m 51s to 6m 10s scores 12 marks, 6m 11s to 6m 30s scores 10 marks, and over 6m 30s results in 0 marks.'
+        a: 'For male candidates, completing 1600m in 5 minutes 10 seconds or less scores 20 marks; 5m 11s–5m 30s scores 18; 5m 31s–5m 50s scores 16; 5m 51s–6m 10s scores 14; 6m 11s–6m 30s scores 12; 6m 31s–6m 50s scores 10; 6m 51s–7m 10s scores 8; 7m 11s–7m 30s scores 5; and over 7m 30s scores 0 marks (Ex-Servicemen get +2:30 extra).'
       },
       {
         q: 'What is the age limit for Maharashtra Police Bharti 2025 and 2026?',

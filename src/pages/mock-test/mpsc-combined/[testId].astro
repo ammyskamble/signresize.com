@@ -21,8 +21,30 @@ if (!manifest) {
   return Astro.redirect('/mock-test/mpsc-combined/');
 }
 
+const allMpscTests = getTestsByExam('mpsc-combined');
+
+// Pick 5 evenly spaced sample questions from this test so static HTML carries
+// full bilingual (MR + EN) questions, options, answers, and worked solutions.
+const qList = manifest.questions;
+const sampleIndices = Array.from(
+  new Set([
+    0,
+    Math.floor(qList.length * 0.2),
+    Math.floor(qList.length * 0.4),
+    Math.floor(qList.length * 0.6),
+    Math.floor(qList.length * 0.8),
+  ])
+)
+  .filter((i) => i >= 0 && i < qList.length)
+  .slice(0, 5);
+while (sampleIndices.length < Math.min(5, qList.length)) {
+  const next = sampleIndices.length;
+  if (!sampleIndices.includes(next)) sampleIndices.push(next);
+}
+const sampleQuestions = sampleIndices.map((i) => qList[i]);
+
 const pageTitle = `${manifest.title.mr} | ${manifest.title.en} — Free, No Login | SignResize`;
-const pageDescription = `${manifest.title.en}: ${manifest.questions.length} questions, ${manifest.durationMin} minutes, −${manifest.negativeMark} per wrong answer, in Marathi and English. Free MPSC Group B & C practice test with category-wise cut-off comparison, topic-wise weakness report and solutions.`;
+const pageDescription = `${manifest.title.en}: ${manifest.questions.length} questions, ${manifest.durationMin} minutes, −${manifest.negativeMark} per wrong answer, in Marathi and English. Draws fresh questions from our 400-question MPSC bank with category-wise cut-off comparison, topic-wise weakness report and worked solutions.`;
 const canonicalUrl = `https://signresize.in/mock-test/mpsc-combined/${manifest.slug}/`;
 ---
 
@@ -76,43 +98,94 @@ const canonicalUrl = `https://signresize.in/mock-test/mpsc-combined/${manifest.s
 
     {/* Pre-rendered crawlable content below the interactive engine */}
     <aside class="mx-auto mt-12 max-w-4xl px-4 py-8 text-xs text-slate-600 dark:text-slate-400">
-      <div class="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
-        <h2 class="text-sm font-bold text-slate-900 dark:text-white">
-          {manifest.title.mr} · {manifest.title.en}
-        </h2>
-        <p class="mt-1 leading-relaxed">
-          ही सराव चाचणी एमपीएससी गट ब व गट क संयुक्त पूर्व परीक्षेच्या स्वरूपानुसार तयार केली आहे: {manifest.questions.length} प्रश्न,
-          {manifest.durationMin} मिनिटे, प्रत्येक बरोबर उत्तरास {manifest.marksPerCorrect} गुण आणि चुकीच्या उत्तरास {manifest.negativeMark} गुण वजा.
-          This practice test follows the MPSC Group B &amp; C Combined Prelims pattern. The real exam is an OMR paper; this online version
-          keeps its pattern, marking and bilingual Marathi–English questions.
-        </p>
+      <div class="space-y-6 rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+        <div>
+          <h2 class="text-base font-extrabold text-slate-900 dark:text-white">
+            {manifest.title.mr} · {manifest.title.en}
+          </h2>
+          <p class="mt-1.5 leading-relaxed">
+            ही सराव चाचणी एमपीएससी गट ब व गट क संयुक्त पूर्व परीक्षेच्या स्वरूपानुसार तयार केली आहे: {manifest.questions.length} प्रश्न,
+            {manifest.durationMin} मिनिटे, प्रत्येक बरोबर उत्तरास +{manifest.marksPerCorrect} गुण आणि चुकीच्या उत्तरास −{manifest.negativeMark} गुण.
+            प्रत्येक नवीन प्रयत्नात ४०० प्रश्नांच्या प्रश्नपेढीतून न पाहिलेले प्रश्न आधी येतात.
+            <br />
+            This free test follows the MPSC Group B &amp; C Combined Prelims pattern with zero login. Each attempt draws a fresh paper from our 400-question bilingual (Marathi + English) bank, unseen questions first.
+            After submitting, you get your Net Score, Accuracy %, Section-Wise Marks, Topic-Wise Weakness Report, per-question time spent, indicative category cut-off comparison, and full worked solutions.
+          </p>
+        </div>
 
-        {manifest.syllabusTopics && manifest.syllabusTopics.length > 0 && (
-          <div class="mt-4">
-            <h3 class="font-bold text-slate-800 dark:text-slate-200">अभ्यासक्रम · Syllabus covered:</h3>
-            <ul class="mt-1 list-inside list-disc space-y-1">
-              {manifest.syllabusTopics.map((topic) => (
-                <li>{topic.mr} ({topic.en})</li>
+        <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+          <div class="rounded-xl border border-slate-100 bg-slate-50 p-3.5 dark:border-slate-800 dark:bg-slate-800/40">
+            <h3 class="font-bold text-slate-800 dark:text-slate-200">विषय व प्रश्न विभागणी · Sections Covered</h3>
+            <ul class="mt-1.5 list-inside list-disc space-y-1">
+              {manifest.sections.map((sec) => (
+                <li>{sec.name.mr} ({sec.name.en}) — {sec.questionCount} Qs</li>
               ))}
             </ul>
           </div>
-        )}
+          <div class="rounded-xl border border-emerald-200 bg-emerald-50/60 p-3.5 dark:border-emerald-900/40 dark:bg-emerald-950/20">
+            <h3 class="font-bold text-emerald-900 dark:text-emerald-200">MPSC Group C Prelims 2026 (Advt. 017/2026)</h3>
+            <p class="mt-1 leading-relaxed text-emerald-900/90 dark:text-emerald-300">
+              Exam Date: <strong>Sunday, 24 Jan 2027</strong> (OMR Offline) · Total Vacancies: <strong>16,717 posts (27 cadres)</strong> · Applications closed 29 Nov 2026 (Corrigendum No. CMA-0426/Pra.Kra.42/2026/Jahirat, 06 Nov 2026). Verified on <a href="https://mpsc.gov.in/adv_notification/8" target="_blank" rel="noopener nofollow" class="font-bold underline">mpsc.gov.in</a> on 12 Dec 2026.
+            </p>
+          </div>
+        </div>
 
-        {manifest.sampleQuestionsPreview && manifest.sampleQuestionsPreview.length > 0 && (
-          <div class="mt-4">
-            <h3 class="font-bold text-slate-800 dark:text-slate-200">नमुना प्रश्न · Sample questions:</h3>
-            <ul class="mt-1 list-inside list-decimal space-y-1">
-              {manifest.sampleQuestionsPreview.map((s) => (
-                <li>{s.q.mr} — <strong>{s.a.mr}</strong></li>
+        {/* Try 5 Sample Questions With Full Worked Solutions */}
+        {sampleQuestions.length > 0 && (
+          <div>
+            <h3 class="text-sm font-extrabold text-slate-900 dark:text-white">
+              नमुना ५ प्रश्न व सविस्तर स्पष्टीकरण · Try 5 Sample Questions (With Full Solutions)
+            </h3>
+            <div class="mt-3 space-y-4">
+              {sampleQuestions.map((q, idx) => (
+                <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-4 dark:border-slate-800 dark:bg-slate-800/40">
+                  <div class="text-[11px] font-bold text-slate-500">
+                    Sample Q.{idx + 1} · {q.topicName.mr} / {q.topicName.en}
+                  </div>
+                  <p class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white">{q.text.mr}</p>
+                  <p class="mt-0.5 text-xs font-semibold text-slate-600 dark:text-slate-300">{q.text.en}</p>
+
+                  <div class="mt-2.5 grid grid-cols-1 gap-1.5 sm:grid-cols-2">
+                    {q.options.en.map((optEn, oIdx) => {
+                      const optMr = q.options.mr?.[oIdx] ?? optEn;
+                      const isAns = oIdx === q.answer;
+                      return (
+                        <div
+                          class={`rounded-lg border px-2.5 py-1.5 ${
+                            isAns
+                              ? 'border-emerald-400 bg-emerald-50 font-bold text-emerald-900 dark:border-emerald-700 dark:bg-emerald-950/50 dark:text-emerald-200'
+                              : 'border-slate-200 bg-white text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300'
+                          }`}
+                        >
+                          ({String.fromCharCode(65 + oIdx)}) {optMr} / {optEn}{isAns ? ' ✓' : ''}
+                        </div>
+                      );
+                    })}
+                  </div>
+
+                  <div class="mt-2.5 rounded-lg border border-sky-100 bg-sky-50/70 p-3 text-xs leading-relaxed text-sky-950 dark:border-sky-900/40 dark:bg-sky-950/20 dark:text-sky-200">
+                    <p class="font-bold">💡 उत्तर व स्पष्टीकरण · Solution: ({String.fromCharCode(65 + q.answer)}) {q.options.mr?.[q.answer] ?? q.options.en[q.answer]}</p>
+                    <p class="mt-1">{q.solution.mr}</p>
+                    <p class="mt-0.5 text-slate-700 dark:text-slate-300">{q.solution.en}</p>
+                  </div>
+                </div>
               ))}
-            </ul>
+            </div>
           </div>
         )}
 
-        <div class="mt-6 border-t border-slate-100 pt-4 dark:border-slate-800">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 pt-4 dark:border-slate-800">
           <a href="/mock-test/mpsc-combined/" class="font-semibold text-orange-600 hover:underline dark:text-orange-400">
-            ← सर्व एमपीएससी सराव चाचण्या · All MPSC mock tests
+            ← सर्व {allMpscTests.length} एमपीएससी सराव चाचण्या · All MPSC mock tests
           </a>
+          <div class="flex flex-wrap gap-3">
+            <a href="https://mpsc.gov.in/prev_que_papers/9" target="_blank" rel="noopener nofollow" class="font-semibold text-sky-600 hover:underline dark:text-sky-400">
+              Official MPSC PYQ PDFs ↗
+            </a>
+            <a href="/mpsc-signature-resize/" class="font-semibold text-slate-700 hover:underline dark:text-slate-300">
+              MPSC Photo &amp; Signature Resizer →
+            </a>
+          </div>
         </div>
       </div>
     </aside>

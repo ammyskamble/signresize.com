@@ -510,6 +510,23 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
               <p className="mt-1 text-sm text-slate-500">
                 {loc(manifest.subtitle, defaultLanguage)}
               </p>
+              {manifest.exam === 'upsc-prelims' && (
+                <p className="mt-2 text-xs font-medium text-emerald-700 dark:text-emerald-400">
+                  {tr(
+                    defaultLanguage,
+                    'UPSC CSE Prelims 2027: Sunday, 23 May 2027. Notification 13 Jan 2027, apply by 2 Feb 2027. ',
+                    'यूपीएससी सिविल सेवा प्रारंभिक परीक्षा 2027: रविवार, 23 मई 2027। अधिसूचना 13 जनवरी 2027, आवेदन अंतिम तिथि 2 फरवरी 2027। '
+                  )}
+                  <a
+                    href="https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf"
+                    target="_blank"
+                    rel="noopener nofollow"
+                    className="font-bold underline hover:opacity-80"
+                  >
+                    {tr(defaultLanguage, 'Official calendar (PDF)', 'आधिकारिक कैलेंडर (PDF)')} ↗
+                  </a>
+                </p>
+              )}
             </div>
 
             {/* Language Preference */}

@@ -1,0 +1,1228 @@
+{
+  "id": "mpsc-combined-current-affairs-sectional",
+  "slug": "current-affairs-sectional-test",
+  "exam": "mpsc-combined",
+  "examTitle": {
+    "en": "MPSC Combined Prelims (Group B & C)",
+    "mr": "एमपीएससी संयुक्त पूर्व परीक्षा (गट ब व क)"
+  },
+  "title": {
+    "en": "MPSC Combined Prelims Current Affairs Test (2025–2026, MR/EN)",
+    "mr": "एमपीएससी संयुक्त पूर्व परीक्षा चालू घडामोडी चाचणी (२०२५–२०२६)"
+  },
+  "subtitle": {
+    "en": "30 Bilingual Questions, 18 Minutes, −0.25 Negative Marking",
+    "mr": "३० द्विभाषिक प्रश्न, १८ मिनिटे, −०.२५ नकारात्मक गुण"
+  },
+  "type": "sectional",
+  "durationMin": 18,
+  "marksPerCorrect": 1,
+  "negativeMark": 0.25,
+  "languages": [
+    "mr",
+    "en"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "MPSC",
+  "preferHarder": true,
+  "sections": [
+    {
+      "id": "current",
+      "name": {
+        "en": "Current Affairs",
+        "mr": "चालू घडामोडी"
+      },
+      "questionCount": 30
+    }
+  ],
+  "categories": [
+    {
+      "id": "OPEN",
+      "label": {
+        "en": "Open (General)",
+        "mr": "खुला (सर्वसाधारण)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "OPEN-F",
+      "label": {
+        "en": "Open (Female)",
+        "mr": "खुला (महिला)"
+      },
+      "cutoff": 14.47
+    },
+    {
+      "id": "OBC",
+      "label": {
+        "en": "OBC",
+        "mr": "इतर मागास वर्ग (OBC)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "SEBC",
+      "label": {
+        "en": "SEBC",
+        "mr": "सामाजिक व शैक्षणिक मागास (SEBC)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "VJ-A",
+      "label": {
+        "en": "VJ (A) / DT (A)",
+        "mr": "विमुक्त जाती (अ)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "NT-B",
+      "label": {
+        "en": "NT (B)",
+        "mr": "भटक्या जमाती (ब)"
+      },
+      "cutoff": 15.15
+    },
+    {
+      "id": "NT-C",
+      "label": {
+        "en": "NT (C)",
+        "mr": "भटक्या जमाती (क)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "NT-D",
+      "label": {
+        "en": "NT (D)",
+        "mr": "भटक्या जमाती (ड)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "SBC",
+      "label": {
+        "en": "SBC",
+        "mr": "विशेष मागास प्रवर्ग (SBC)"
+      },
+      "cutoff": 15
+    },
+    {
+      "id": "SC",
+      "label": {
+        "en": "SC",
+        "mr": "अनुसूचित जाती (SC)"
+      },
+      "cutoff": 14.32
+    },
+    {
+      "id": "ST",
+      "label": {
+        "en": "ST",
+        "mr": "अनुसूचित जमाती (ST)"
+      },
+      "cutoff": 13.57
+    },
+    {
+      "id": "EWS",
+      "label": {
+        "en": "EWS",
+        "mr": "आर्थिकदृष्ट्या दुर्बल घटक (EWS)"
+      },
+      "cutoff": 13.5
+    }
+  ],
+  "cutoffNote": {
+    "en": "Indicative benchmark: latest MPSC Group B Combined Prelims general cut-offs as reported by coaching sites (out of 100). Always check the official cut-off PDF on mpsc.gov.in.",
+    "mr": "अंदाजे तुलना: नुकत्याच झालेल्या एमपीएससी गट-ब संयुक्त पूर्व परीक्षेचे (१०० पैकी) सर्वसाधारण कट-ऑफ, कोचिंग संकेतस्थळांनी दिल्याप्रमाणे. अधिकृत कट-ऑफ PDF नेहमी mpsc.gov.in वर तपासा."
+  },
+  "syllabusTopics": [
+    {
+      "en": "Current Affairs",
+      "mr": "चालू घडामोडी"
+    }
+  ],
+  "questions": [
+    {
+      "id": "mpsc-bank-current-001",
+      "section": "current",
+      "topic": "ca-national",
+      "topicName": {
+        "en": "Current Affairs: National, Polity & Space",
+        "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "ISRO’s GSLV-F18 mission in October 2026 placed which second-generation navigation satellite into orbit for India’s NavIC system?",
+        "mr": "ऑक्टोबर २०२६ मधील इस्रोच्या GSLV-F18 मोहिमेद्वारे भारताच्या NavIC प्रणालीसाठी कोणता दुसऱ्या पिढीचा दिशादर्शन उपग्रह कक्षेत प्रक्षेपित करण्यात आला?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "NVS-01",
+          "NVS-02",
+          "NVS-03",
+          "EOS-05"
+        ],
+        "mr": [
+          "NVS-01",
+          "NVS-02",
+          "NVS-03",
+          "EOS-05"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "ISRO launched NVS-03 aboard GSLV-F18 in October 2026 to strengthen the NavIC regional navigation constellation. EOS-05 (GISAT-1A) was launched earlier in September 2026 via GSLV-F17.",
+        "mr": "भारताच्या NavIC प्रादेशिक दिशादर्शन प्रणालीला बळकटी देण्यासाठी इस्रोने ऑक्टोबर २०२६ मध्ये GSLV-F18 द्वारे NVS-03 प्रक्षेपित केला. यापूर्वी सप्टेंबर २०२६ मध्ये GSLV-F17 द्वारे EOS-05 (GISAT-1A) प्रक्षेपित झाला होता."
+      },
+      "asOf": "2026-10"
+    },
+    {
+      "id": "mpsc-bank-current-002",
+      "section": "current",
+      "topic": "ca-sports-world",
+      "topicName": {
+        "en": "Current Affairs: Sports & World",
+        "mr": "चालू घडामोडी: क्रीडा व जग"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which State is hosting the 8th Khelo India Youth Games in December 2026, whose official mascot is “Neelamani”?",
+        "mr": "डिसेंबर २०२६ मधील ८ व्या खेलो इंडिया युथ गेम्सचे यजमान राज्य कोणते, ज्याचा अधिकृत शुभंकर ‘नीलमणी’ आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Maharashtra",
+          "Telangana",
+          "Bihar",
+          "Tamil Nadu"
+        ],
+        "mr": [
+          "महाराष्ट्र",
+          "तेलंगणा",
+          "बिहार",
+          "तमिळनाडू"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The 8th Khelo India Youth Games (11–22 December 2026) are hosted across six cities in Telangana with Hyderabad as the main hub, and “Neelamani” as the official mascot.",
+        "mr": "८ वे खेलो इंडिया युथ गेम्स (११–२२ डिसेंबर २०२६) तेलंगणातील सहा शहरांत (मुख्य केंद्र हैदराबाद) आयोजित करण्यात आले असून ‘नीलमणी’ हा अधिकृत शुभंकर आहे."
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "mpsc-bank-current-003",
+      "section": "current",
+      "topic": "ca-sports-world",
+      "topicName": {
+        "en": "Current Affairs: Sports & World",
+        "mr": "चालू घडामोडी: क्रीडा व जग"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Who became India’s 100th Chess Grandmaster in November 2026?",
+        "mr": "नोव्हेंबर २०२६ मध्ये भारताचा १०० वा बुद्धिबळ ग्रँडमास्टर कोण ठरला?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Anuj Shrivatri",
+          "Divya Deshmukh",
+          "Raunak Sadhwani",
+          "Aarit Kapil"
+        ],
+        "mr": [
+          "अनुज श्रीवात्री",
+          "दिव्या देशमुख",
+          "रौनक साधवानी",
+          "आरित कपिल"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "22-year-old Anuj Shrivatri from Katni became India’s 100th Chess Grandmaster (and the first GM from Madhya Pradesh) in November 2026 by winning the 7th ASEAN+ Open Chess Championship.",
+        "mr": "कटनी येथील २२ वर्षीय अनुज श्रीवात्री नोव्हेंबर २०२६ मध्ये ७ वी ASEAN+ खुली बुद्धिबळ स्पर्धा जिंकून भारताचा १०० वा ग्रँडमास्टर (आणि मध्य प्रदेशचा पहिला ग्रँडमास्टर) ठरला."
+      },
+      "asOf": "2026-11"
+    },
+    {
+      "id": "mpsc-bank-current-004",
+      "section": "current",
+      "topic": "ca-sports-world",
+      "topicName": {
+        "en": "Current Affairs: Sports & World",
+        "mr": "चालू घडामोडी: क्रीडा व जग"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which team did the Indian women’s hockey team defeat 3–1 in November 2026 to win its fourth Women’s Asian Champions Trophy title?",
+        "mr": "नोव्हेंबर २०२६ मध्ये भारतीय महिला हॉकी संघाने अंतिम सामन्यात कोणत्या संघाला ३–१ असे हरवून चौथ्यांदा महिला आशियाई चॅम्पियन्स ट्रॉफीचे विजेतेपद पटकावले?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Japan",
+          "South Korea",
+          "Malaysia",
+          "China"
+        ],
+        "mr": [
+          "जपान",
+          "दक्षिण कोरिया",
+          "मलेशिया",
+          "चीन"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "India beat China 3–1 in late November 2026 to claim its fourth Women’s Asian Champions Trophy hockey title.",
+        "mr": "नोव्हेंबर २०२६ अखेर भारतीय महिला हॉकी संघाने चीनला ३–१ ने पराभूत करून चौथ्यांदा महिला आशियाई चॅम्पियन्स ट्रॉफी जिंकली."
+      },
+      "asOf": "2026-11"
+    },
+    {
+      "id": "mpsc-bank-current-005",
+      "section": "current",
+      "topic": "ca-sports-world",
+      "topicName": {
+        "en": "Current Affairs: Sports & World",
+        "mr": "चालू घडामोडी: क्रीडा व जग"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "India won the ICC Men’s T20 World Cup in June 2024 by defeating which team in the final?",
+        "mr": "जून २०२४ मध्ये भारताने अंतिम सामन्यात कोणत्या संघाला हरवून ICC पुरुष टी-२० विश्वचषक जिंकला?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Australia",
+          "South Africa",
+          "England",
+          "New Zealand"
+        ],
+        "mr": [
+          "ऑस्ट्रेलिया",
+          "दक्षिण आफ्रिका",
+          "इंग्लंड",
+          "न्यूझीलंड"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "India, led by Rohit Sharma, beat South Africa by 7 runs in the final at Barbados on 29 June 2024 to win their second T20 World Cup title (the first was in 2007).",
+        "mr": "रोहित शर्माच्या नेतृत्वाखाली भारताने २९ जून २०२४ रोजी बार्बाडोस येथे अंतिम सामन्यात दक्षिण आफ्रिकेला ७ धावांनी हरवून दुसरे टी-२० विश्वविजेतेपद मिळवले (पहिले २००७ मध्ये)."
+      },
+      "asOf": "2024-06"
+    },
+    {
+      "id": "mpsc-bank-current-006",
+      "section": "current",
+      "topic": "ca-sports-world",
+      "topicName": {
+        "en": "Current Affairs: Sports & World",
+        "mr": "चालू घडामोडी: क्रीडा व जग"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "India won the ICC Champions Trophy in March 2025 by defeating which team in the final at Dubai?",
+        "mr": "मार्च २०२५ मध्ये दुबई येथील अंतिम सामन्यात कोणत्या संघाला हरवून भारताने ICC चॅम्पियन्स ट्रॉफी जिंकली?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Australia",
+          "Pakistan",
+          "New Zealand",
+          "South Africa"
+        ],
+        "mr": [
+          "ऑस्ट्रेलिया",
+          "पाकिस्तान",
+          "न्यूझीलंड",
+          "दक्षिण आफ्रिका"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "India beat New Zealand by four wickets in the final on 9 March 2025, winning the Champions Trophy for a third time (after 2002, shared, and 2013).",
+        "mr": "भारताने ९ मार्च २०२५ रोजी अंतिम सामन्यात न्यूझीलंडवर चार गडी राखून विजय मिळवला आणि तिसऱ्यांदा (२००२ – संयुक्त, २०१३ नंतर) चॅम्पियन्स ट्रॉफी जिंकली."
+      },
+      "asOf": "2025-03"
+    },
+    {
+      "id": "mpsc-bank-current-007",
+      "section": "current",
+      "topic": "ca-sports-world",
+      "topicName": {
+        "en": "Current Affairs: Sports & World",
+        "mr": "चालू घडामोडी: क्रीडा व जग"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "India won its first ICC Women’s ODI World Cup in November 2025, defeating which team in the final at Navi Mumbai?",
+        "mr": "नोव्हेंबर २०२५ मध्ये नवी मुंबई येथील अंतिम सामन्यात कोणत्या संघाला हरवून भारताने पहिला ICC महिला एकदिवसीय विश्वचषक जिंकला?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Australia",
+          "England",
+          "New Zealand",
+          "South Africa"
+        ],
+        "mr": [
+          "ऑस्ट्रेलिया",
+          "इंग्लंड",
+          "न्यूझीलंड",
+          "दक्षिण आफ्रिका"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Harmanpreet Kaur’s team beat South Africa by 52 runs at the DY Patil Stadium, Navi Mumbai, on 2 November 2025, India’s first women’s ODI World Cup title.",
+        "mr": "हरमनप्रीत कौरच्या संघाने २ नोव्हेंबर २०२५ रोजी नवी मुंबईच्या डी. वाय. पाटील स्टेडियमवर दक्षिण आफ्रिकेला ५२ धावांनी हरवले; हे भारताचे पहिले महिला एकदिवसीय विश्वविजेतेपद आहे."
+      },
+      "asOf": "2025-11"
+    },
+    {
+      "id": "mpsc-bank-current-008",
+      "section": "current",
+      "topic": "ca-national",
+      "topicName": {
+        "en": "Current Affairs: National, Polity & Space",
+        "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "In the Union Budget 2026–27 (presented on 1 February 2026), public capital expenditure was set at ₹12.2 lakh crore and the fiscal deficit target was fixed at what percentage of GDP?",
+        "mr": "१ फेब्रुवारी २०२६ रोजी सादर झालेल्या केंद्रीय अर्थसंकल्प २०२६–२७ मध्ये सार्वजनिक भांडवली खर्च ₹१२.२ लाख कोटी ठेवला असून वित्तीय तुटीचे लक्ष्य GDP च्या किती टक्के ठेवण्यात आले आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "4.9%",
+          "4.6%",
+          "4.5%",
+          "4.3%"
+        ],
+        "mr": [
+          "४.९%",
+          "४.६%",
+          "४.५%",
+          "४.३%"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The Union Budget 2026–27 targeted a fiscal deficit of 4.3% of GDP (down from 4.4% in FY 2025–26 RE) while raising capital expenditure to ₹12.2 lakh crore.",
+        "mr": "केंद्रीय अर्थसंकल्प २०२६–२७ मध्ये वित्तीय तुटीचे लक्ष्य GDP च्या ४.३% (२०२५–२६ च्या ४.४% सुधारित अंदाजापेक्षा कमी) ठेवण्यात आले, तर भांडवली खर्च ₹१२.२ लाख कोटी केला."
+      },
+      "asOf": "2026-02"
+    },
+    {
+      "id": "mpsc-bank-current-009",
+      "section": "current",
+      "topic": "ca-national",
+      "topicName": {
+        "en": "Current Affairs: National, Polity & Space",
+        "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "How many Padma Awards in total were conferred for the year 2026 (including cricketer Rohit Sharma and tennis player Vijay Amritraj)?",
+        "mr": "२०२६ या वर्षासाठी (क्रिकेटपटू रोहित शर्मा व टेनिसपटू विजय अमृतराज यांच्यासह) एकूण किती पद्म पुरस्कार जाहीर करण्यात आले?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "131",
+          "113",
+          "139",
+          "125"
+        ],
+        "mr": [
+          "१३१",
+          "११३",
+          "१३९",
+          "१२५"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "A total of 131 Padma Awards were announced for 2026: 5 Padma Vibhushan, 13 Padma Bhushan and 113 Padma Shri awards.",
+        "mr": "२०२६ साठी एकूण १३१ पद्म पुरस्कार जाहीर झाले: ५ पद्मविभूषण, १३ पद्मभूषण आणि ११३ पद्मश्री पुरस्कार."
+      },
+      "asOf": "2026-01"
+    },
+    {
+      "id": "mpsc-bank-current-010",
+      "section": "current",
+      "topic": "ca-national",
+      "topicName": {
+        "en": "Current Affairs: National, Polity & Space",
+        "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Who was elected Speaker of the 18th Lok Sabha in June 2024?",
+        "mr": "जून २०२४ मध्ये १८ व्या लोकसभेच्या अध्यक्षपदी कोणाची निवड झाली?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "K. Suresh",
+          "Om Birla",
+          "Sumitra Mahajan",
+          "Rajnath Singh"
+        ],
+        "mr": [
+          "के. सुरेश",
+          "ओम बिर्ला",
+          "सुमित्रा महाजन",
+          "राजनाथ सिंह"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Om Birla was elected Speaker by voice vote on 26 June 2024, becoming Speaker for a second consecutive term. K. Suresh was the opposition’s candidate.",
+        "mr": "ओम बिर्ला यांची २६ जून २०२४ रोजी आवाजी मतदानाने अध्यक्षपदी निवड झाली; ते सलग दुसऱ्यांदा अध्यक्ष झाले. के. सुरेश हे विरोधकांचे उमेदवार होते."
+      },
+      "asOf": "2024-06"
+    },
+    {
+      "id": "mpsc-bank-current-011",
+      "section": "current",
+      "topic": "ca-maharashtra",
+      "topicName": {
+        "en": "Current Affairs: Maharashtra",
+        "mr": "चालू घडामोडी: महाराष्ट्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which party won the most seats in the Maharashtra Legislative Assembly election of November 2024?",
+        "mr": "नोव्हेंबर २०२४ च्या महाराष्ट्र विधानसभा निवडणुकीत सर्वाधिक जागा कोणत्या पक्षाने जिंकल्या?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Shiv Sena",
+          "Nationalist Congress Party",
+          "Bharatiya Janata Party",
+          "Indian National Congress"
+        ],
+        "mr": [
+          "शिवसेना",
+          "राष्ट्रवादी काँग्रेस पक्ष",
+          "भारतीय जनता पक्ष",
+          "भारतीय राष्ट्रीय काँग्रेस"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "In results declared on 23 November 2024, the BJP won 132 of the 288 seats, its best-ever tally in Maharashtra. The ruling Mahayuti alliance won a large majority and Devendra Fadnavis became Chief Minister.",
+        "mr": "२३ नोव्हेंबर २०२४ रोजी जाहीर झालेल्या निकालात भाजपने २८८ पैकी १३२ जागा जिंकल्या; महाराष्ट्रातील ही त्यांची आजवरची सर्वोत्तम कामगिरी होती. सत्ताधारी महायुतीला मोठे बहुमत मिळाले व देवेंद्र फडणवीस मुख्यमंत्री झाले."
+      },
+      "asOf": "2024-11"
+    },
+    {
+      "id": "mpsc-bank-current-012",
+      "section": "current",
+      "topic": "ca-maharashtra",
+      "topicName": {
+        "en": "Current Affairs: Maharashtra",
+        "mr": "चालू घडामोडी: महाराष्ट्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Hindu Hruday Samrat Balasaheb Thackeray Maharashtra Samruddhi Mahamarg, fully opened in June 2025, links Nagpur with:",
+        "mr": "जून २०२५ मध्ये पूर्णपणे खुला झालेला हिंदुहृदयसम्राट बाळासाहेब ठाकरे महाराष्ट्र समृद्धी महामार्ग नागपूरला कोणत्या शहराशी जोडतो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Mumbai",
+          "Pune",
+          "Goa",
+          "Solapur"
+        ],
+        "mr": [
+          "मुंबई",
+          "पुणे",
+          "गोवा",
+          "सोलापूर"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The roughly 700 km Samruddhi Mahamarg connects Nagpur with Mumbai (ending near Bhiwandi, Thane). Its last stretch, Igatpuri to Amane, opened in June 2025.",
+        "mr": "सुमारे ७०० किमी लांबीचा समृद्धी महामार्ग नागपूरला मुंबईशी (भिवंडी, ठाणेजवळ शेवट) जोडतो. इगतपुरी ते आमणे हा शेवटचा टप्पा जून २०२५ मध्ये खुला झाला."
+      },
+      "asOf": "2025-06"
+    },
+    {
+      "id": "mpsc-bank-current-013",
+      "section": "current",
+      "topic": "ca-national",
+      "topicName": {
+        "en": "Current Affairs: National, Polity & Space",
+        "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Who took oath as the 53rd Chief Justice of India in November 2025?",
+        "mr": "नोव्हेंबर २०२५ मध्ये भारताचे ५३ वे सरन्यायाधीश म्हणून कोणी शपथ घेतली?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Sanjiv Khanna",
+          "B. V. Nagarathna",
+          "Surya Kant",
+          "Vikram Nath"
+        ],
+        "mr": [
+          "संजीव खन्ना",
+          "बी. व्ही. नागरत्ना",
+          "सूर्यकांत",
+          "विक्रम नाथ"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Justice Surya Kant, from Haryana, took oath as the 53rd CJI on 24 November 2025, succeeding Justice B. R. Gavai of Amravati.",
+        "mr": "हरियाणाचे न्या. सूर्यकांत यांनी २४ नोव्हेंबर २०२५ रोजी ५३ वे सरन्यायाधीश म्हणून शपथ घेतली; त्यांनी अमरावतीचे न्या. भूषण गवई यांची जागा घेतली."
+      },
+      "asOf": "2025-11"
+    },
+    {
+      "id": "mpsc-bank-current-014",
+      "section": "current",
+      "topic": "ca-maharashtra",
+      "topicName": {
+        "en": "Current Affairs: Maharashtra",
+        "mr": "चालू घडामोडी: महाराष्ट्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "In September 2025, which person, then Governor of Maharashtra, was elected Vice-President of India?",
+        "mr": "सप्टेंबर २०२५ मध्ये त्या वेळचे महाराष्ट्राचे राज्यपाल असलेल्या कोणाची भारताच्या उपराष्ट्रपतीपदी निवड झाली?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Jagdeep Dhankhar",
+          "C. P. Radhakrishnan",
+          "B. Sudershan Reddy",
+          "Bhagat Singh Koshyari"
+        ],
+        "mr": [
+          "जगदीप धनखड",
+          "सी. पी. राधाकृष्णन",
+          "बी. सुदर्शन रेड्डी",
+          "भगतसिंह कोश्यारी"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "C. P. Radhakrishnan defeated B. Sudershan Reddy on 9 September 2025 to become the 15th Vice-President, after Jagdeep Dhankhar resigned in July 2025. He had been Governor of Maharashtra since July 2024.",
+        "mr": "जुलै २०२५ मध्ये जगदीप धनखड यांनी राजीनामा दिल्यानंतर ९ सप्टेंबर २०२५ रोजी सी. पी. राधाकृष्णन यांनी बी. सुदर्शन रेड्डी यांचा पराभव करून १५ वे उपराष्ट्रपती पद मिळवले. ते जुलै २०२४ पासून महाराष्ट्राचे राज्यपाल होते."
+      },
+      "asOf": "2025-09"
+    },
+    {
+      "id": "mpsc-bank-current-015",
+      "section": "current",
+      "topic": "ca-sports-world",
+      "topicName": {
+        "en": "Current Affairs: Sports & World",
+        "mr": "चालू घडामोडी: क्रीडा व जग"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "What was India’s result at the 45th Chess Olympiad in Budapest (September 2024)?",
+        "mr": "बुडापेस्ट येथील ४५ व्या बुद्धिबळ ऑलिम्पियाडमध्ये (सप्टेंबर २०२४) भारताची कामगिरी काय होती?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Gold in both the open and women’s sections",
+          "Gold in the open section only",
+          "Gold in the women’s section only",
+          "Silver in both sections"
+        ],
+        "mr": [
+          "खुला व महिला दोन्ही गटांत सुवर्ण",
+          "फक्त खुल्या गटात सुवर्ण",
+          "फक्त महिला गटात सुवर्ण",
+          "दोन्ही गटांत रौप्य"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "India won its first-ever Chess Olympiad gold medals in both the open and women’s sections at Budapest in 2024. Gukesh and Arjun Erigaisi also won individual board golds.",
+        "mr": "२०२४ मध्ये बुडापेस्ट येथे भारताने प्रथमच बुद्धिबळ ऑलिम्पियाडमध्ये खुला व महिला दोन्ही गटांत सुवर्णपदक जिंकले. गुकेश व अर्जुन एरिगैसी यांनी वैयक्तिक बोर्ड सुवर्णपदकेही जिंकली."
+      },
+      "asOf": "2024-09"
+    },
+    {
+      "id": "mpsc-bank-current-016",
+      "section": "current",
+      "topic": "ca-sports-world",
+      "topicName": {
+        "en": "Current Affairs: Sports & World",
+        "mr": "चालू घडामोडी: क्रीडा व जग"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which 19-year-old from Nagpur won the FIDE Women’s World Cup in July 2025, becoming a Grandmaster?",
+        "mr": "जुलै २०२५ मध्ये फिडे महिला विश्वचषक जिंकून ग्रँडमास्टर बनलेली नागपूरची १९ वर्षीय खेळाडू कोण?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Koneru Humpy",
+          "R. Vaishali",
+          "Harika Dronavalli",
+          "Divya Deshmukh"
+        ],
+        "mr": [
+          "कोनेरू हम्पी",
+          "आर. वैशाली",
+          "हरिका द्रोणवल्ली",
+          "दिव्या देशमुख"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Divya Deshmukh beat Koneru Humpy in the all-Indian final at Batumi, Georgia, winning the Women’s World Cup and the Grandmaster title. She became India’s 88th GM.",
+        "mr": "जॉर्जियातील बातुमी येथे झालेल्या भारतीय खेळाडूंच्या अंतिम लढतीत दिव्या देशमुखने कोनेरू हम्पीला हरवून महिला विश्वचषक व ग्रँडमास्टर किताब मिळवला. ती भारताची ८८ वी ग्रँडमास्टर ठरली."
+      },
+      "asOf": "2025-07"
+    },
+    {
+      "id": "mpsc-bank-current-017",
+      "section": "current",
+      "topic": "ca-national",
+      "topicName": {
+        "en": "Current Affairs: National, Polity & Space",
+        "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "“Operation Sindoor” (May 2025) was India’s military response to the terrorist attack at:",
+        "mr": "“ऑपरेशन सिंदूर” (मे २०२५) ही कोणत्या दहशतवादी हल्ल्याला भारताने दिलेली लष्करी प्रत्युत्तर कारवाई होती?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Pulwama",
+          "Pahalgam",
+          "Uri",
+          "Gulmarg"
+        ],
+        "mr": [
+          "पुलवामा",
+          "पहलगाम",
+          "उरी",
+          "गुलमर्ग"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "After the terrorist attack at Baisaran near Pahalgam on 22 April 2025, India struck terror infrastructure in Pakistan and Pakistan-occupied Kashmir on 7 May 2025 under Operation Sindoor.",
+        "mr": "२२ एप्रिल २०२५ रोजी पहलगामजवळील बैसरन येथे झालेल्या दहशतवादी हल्ल्यानंतर भारताने ७ मे २०२५ रोजी ऑपरेशन सिंदूरअंतर्गत पाकिस्तान व पाकव्याप्त काश्मीरमधील दहशतवादी ठिकाणांवर हल्ले केले."
+      },
+      "asOf": "2025-05"
+    },
+    {
+      "id": "mpsc-bank-current-018",
+      "section": "current",
+      "topic": "ca-national",
+      "topicName": {
+        "en": "Current Affairs: National, Polity & Space",
+        "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "India’s first vertical-lift railway sea bridge, the new Pamban Bridge (opened April 2025), is in which State?",
+        "mr": "भारतातील पहिला उभा उचलता (व्हर्टिकल लिफ्ट) रेल्वे सागरी पूल, नवा पांबन पूल (एप्रिल २०२५), कोणत्या राज्यात आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Kerala",
+          "Gujarat",
+          "Tamil Nadu",
+          "Odisha"
+        ],
+        "mr": [
+          "केरळ",
+          "गुजरात",
+          "तमिळनाडू",
+          "ओडिशा"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The new Pamban Bridge links Rameswaram island with the mainland in Tamil Nadu. Its central span lifts vertically to let ships pass. It was inaugurated on 6 April 2025.",
+        "mr": "नवा पांबन पूल तमिळनाडूतील रामेश्वरम बेटाला मुख्य भूमीशी जोडतो. जहाजांना वाट देण्यासाठी त्याचा मधला भाग उभा वर उचलला जातो. त्याचे उद्घाटन ६ एप्रिल २०२५ रोजी झाले."
+      },
+      "asOf": "2025-04"
+    },
+    {
+      "id": "mpsc-bank-current-019",
+      "section": "current",
+      "topic": "ca-national",
+      "topicName": {
+        "en": "Current Affairs: National, Polity & Space",
+        "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Chenab Bridge, the world’s highest railway arch bridge, opened in June 2025 in:",
+        "mr": "जगातील सर्वात उंच रेल्वे कमान पूल असलेला चिनाब पूल जून २०२५ मध्ये कोठे सुरू झाला?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Jammu and Kashmir",
+          "Himachal Pradesh",
+          "Uttarakhand",
+          "Sikkim"
+        ],
+        "mr": [
+          "जम्मू व काश्मीर",
+          "हिमाचल प्रदेश",
+          "उत्तराखंड",
+          "सिक्कीम"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The Chenab Bridge in Reasi district, about 359 m above the river, is part of the Udhampur–Srinagar–Baramulla rail link. It was inaugurated on 6 June 2025, along with the Vande Bharat service to Srinagar.",
+        "mr": "रियासी जिल्ह्यातील नदीपासून सुमारे ३५९ मी उंचीवरील चिनाब पूल उधमपूर–श्रीनगर–बारामुल्ला रेल्वे मार्गाचा भाग आहे. ६ जून २०२५ रोजी श्रीनगरसाठीच्या वंदे भारत सेवेसह त्याचे उद्घाटन झाले."
+      },
+      "asOf": "2025-06"
+    },
+    {
+      "id": "mpsc-bank-current-020",
+      "section": "current",
+      "topic": "ca-national",
+      "topicName": {
+        "en": "Current Affairs: National, Polity & Space",
+        "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Under the new income tax regime announced in the Union Budget 2025–26, salaried individuals pay no tax on income up to about:",
+        "mr": "केंद्रीय अर्थसंकल्प २०२५–२६ मध्ये जाहीर झालेल्या नव्या आयकर प्रणालीत पगारदारांना सुमारे किती उत्पन्नापर्यंत कर भरावा लागत नाही?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "₹7 lakh",
+          "₹10 lakh",
+          "₹5 lakh",
+          "₹12 lakh"
+        ],
+        "mr": [
+          "₹७ लाख",
+          "₹१० लाख",
+          "₹५ लाख",
+          "₹१२ लाख"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Budget 2025–26 raised the rebate so that no tax is payable on income up to ₹12 lakh under the new regime; with the ₹75,000 standard deduction, salaried people pay nothing up to ₹12.75 lakh.",
+        "mr": "अर्थसंकल्प २०२५–२६ मध्ये सवलत वाढवल्याने नव्या प्रणालीत ₹१२ लाखांपर्यंतच्या उत्पन्नावर कर नाही; ₹७५,००० च्या प्रमाणित वजावटीमुळे पगारदारांना ₹१२.७५ लाखांपर्यंत कर लागत नाही."
+      },
+      "asOf": "2025-02"
+    },
+    {
+      "id": "mpsc-bank-current-021",
+      "section": "current",
+      "topic": "ca-national",
+      "topicName": {
+        "en": "Current Affairs: National, Polity & Space",
+        "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Under the GST rate reform effective from 22 September 2025, most goods and services fall into which two main slabs?",
+        "mr": "२२ सप्टेंबर २०२५ पासून लागू झालेल्या जीएसटी दर सुधारणेनंतर बहुतेक वस्तू व सेवा कोणत्या दोन मुख्य टप्प्यांत येतात?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "5% and 12%",
+          "5% and 18%",
+          "12% and 18%",
+          "12% and 28%"
+        ],
+        "mr": [
+          "५% व १२%",
+          "५% व १८%",
+          "१२% व १८%",
+          "१२% व २८%"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The GST Council merged the earlier four-slab structure into two main rates, 5% and 18%, with a special 40% rate for a few luxury and “sin” goods.",
+        "mr": "जीएसटी परिषदेने पूर्वीची चार टप्प्यांची रचना बदलून ५% व १८% असे दोन मुख्य दर केले; काही चैनीच्या व हानिकारक वस्तूंसाठी ४०% चा विशेष दर ठेवला."
+      },
+      "asOf": "2025-09"
+    },
+    {
+      "id": "mpsc-bank-current-022",
+      "section": "current",
+      "topic": "ca-maharashtra",
+      "topicName": {
+        "en": "Current Affairs: Maharashtra",
+        "mr": "चालू घडामोडी: महाराष्ट्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The first World Audio Visual and Entertainment Summit (WAVES) was held in May 2025 in:",
+        "mr": "पहिली जागतिक दृकश्राव्य व मनोरंजन शिखर परिषद (WAVES) मे २०२५ मध्ये कोठे झाली?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Mumbai",
+          "Goa",
+          "New Delhi",
+          "Hyderabad"
+        ],
+        "mr": [
+          "मुंबई",
+          "गोवा",
+          "नवी दिल्ली",
+          "हैदराबाद"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "WAVES 2025 was held at the Jio World Centre, Mumbai, from 1 to 4 May 2025 and was inaugurated by the Prime Minister. It focused on media, film, gaming and animation.",
+        "mr": "WAVES २०२५ ही परिषद १ ते ४ मे २०२५ दरम्यान मुंबईतील जिओ वर्ल्ड सेंटर येथे झाली व पंतप्रधानांच्या हस्ते तिचे उद्घाटन झाले. माध्यमे, चित्रपट, गेमिंग व ॲनिमेशन हा तिचा केंद्रबिंदू होता."
+      },
+      "asOf": "2025-05"
+    },
+    {
+      "id": "mpsc-bank-current-023",
+      "section": "current",
+      "topic": "ca-national",
+      "topicName": {
+        "en": "Current Affairs: National, Polity & Space",
+        "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "India’s next Census, which will also count castes, has which reference date for most of the country?",
+        "mr": "जातिनिहाय गणनाही होणाऱ्या भारताच्या पुढील जनगणनेची देशातील बहुतांश भागासाठी संदर्भ तारीख कोणती?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "1 March 2026",
+          "1 October 2025",
+          "1 March 2027",
+          "1 January 2028"
+        ],
+        "mr": [
+          "१ मार्च २०२६",
+          "१ ऑक्टोबर २०२५",
+          "१ मार्च २०२७",
+          "१ जानेवारी २०२८"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The government notified in June 2025 that the Census will have a reference date of 1 March 2027, and 1 October 2026 for snow-bound areas such as Ladakh, Jammu and Kashmir, Himachal Pradesh and Uttarakhand.",
+        "mr": "जून २०२५ मध्ये सरकारने अधिसूचित केले की जनगणनेची संदर्भ तारीख १ मार्च २०२७ असेल; लडाख, जम्मू-काश्मीर, हिमाचल प्रदेश व उत्तराखंडसारख्या बर्फाळ भागांसाठी ती १ ऑक्टोबर २०२६ असेल."
+      },
+      "asOf": "2025-06"
+    },
+    {
+      "id": "mpsc-bank-current-024",
+      "section": "current",
+      "topic": "ca-sports-world",
+      "topicName": {
+        "en": "Current Affairs: Sports & World",
+        "mr": "चालू घडामोडी: क्रीडा व जग"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Who was awarded the Nobel Peace Prize for 2025?",
+        "mr": "२०२५ चा नोबेल शांतता पुरस्कार कोणाला मिळाला?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Narges Mohammadi",
+          "María Corina Machado",
+          "Nihon Hidankyo",
+          "Volodymyr Zelenskyy"
+        ],
+        "mr": [
+          "नर्गिस मोहम्मदी",
+          "मारिया कोरिना मचाडो",
+          "निहोन हिदांक्यो",
+          "वोलोदिमिर झेलेन्स्की"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The 2025 Peace Prize went to Venezuelan opposition leader María Corina Machado for her struggle for democracy. Nihon Hidankyo won in 2024 and Narges Mohammadi in 2023.",
+        "mr": "२०२५ चा शांतता पुरस्कार लोकशाहीसाठीच्या लढ्याबद्दल व्हेनेझुएलाच्या विरोधी नेत्या मारिया कोरिना मचाडो यांना मिळाला. निहोन हिदांक्यो यांना २०२४ मध्ये व नर्गिस मोहम्मदी यांना २०२३ मध्ये मिळाला."
+      },
+      "asOf": "2025-10"
+    },
+    {
+      "id": "mpsc-bank-current-025",
+      "section": "current",
+      "topic": "ca-sports-world",
+      "topicName": {
+        "en": "Current Affairs: Sports & World",
+        "mr": "चालू घडामोडी: क्रीडा व जग"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "What name did Cardinal Robert Prevost take on being elected Pope in May 2025?",
+        "mr": "मे २०२५ मध्ये पोपपदी निवड झाल्यावर कार्डिनल रॉबर्ट प्रेव्होस्ट यांनी कोणते नाव धारण केले?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Francis II",
+          "John XXIV",
+          "Benedict XVII",
+          "Leo XIV"
+        ],
+        "mr": [
+          "फ्रान्सिस दुसरे",
+          "जॉन चोविसावे",
+          "बेनेडिक्ट सतरावे",
+          "लिओ चौदावे"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Robert Francis Prevost, born in Chicago, was elected on 8 May 2025 after the death of Pope Francis and took the name Leo XIV. He is the first Pope from the United States.",
+        "mr": "शिकागोमध्ये जन्मलेले रॉबर्ट फ्रान्सिस प्रेव्होस्ट पोप फ्रान्सिस यांच्या निधनानंतर ८ मे २०२५ रोजी निवडले गेले व त्यांनी लिओ चौदावे हे नाव धारण केले. ते अमेरिकेतील पहिले पोप आहेत."
+      },
+      "asOf": "2025-05"
+    },
+    {
+      "id": "mpsc-bank-current-026",
+      "section": "current",
+      "topic": "ca-maharashtra",
+      "topicName": {
+        "en": "Current Affairs: Maharashtra",
+        "mr": "चालू घडामोडी: महाराष्ट्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Who took oath as the Chief Justice of the Bombay High Court in September 2026?",
+        "mr": "सप्टेंबर २०२६ मध्ये मुंबई उच्च न्यायालयाच्या मुख्य न्यायाधीशपदाची शपथ कोणी घेतली?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Justice Mahesh Chandra Tripathi",
+          "Justice Devendra Kumar Upadhyaya",
+          "Justice Alok Aradhe",
+          "Justice Bhushan R. Gavai"
+        ],
+        "mr": [
+          "न्यायमूर्ती महेश चंद्र त्रिपाठी",
+          "न्यायमूर्ती देवेंद्र कुमार उपाध्याय",
+          "न्यायमूर्ती आलोक अराधे",
+          "न्यायमूर्ती भूषण रा. गवई"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Justice Mahesh Chandra Tripathi was sworn in as Chief Justice of the Bombay High Court on 9 September 2026.",
+        "mr": "न्यायमूर्ती महेश चंद्र त्रिपाठी यांनी ९ सप्टेंबर २०२६ रोजी मुंबई उच्च न्यायालयाच्या मुख्य न्यायाधीशपदाची शपथ घेतली."
+      },
+      "asOf": "2026-09"
+    },
+    {
+      "id": "mpsc-bank-current-027",
+      "section": "current",
+      "topic": "ca-maharashtra",
+      "topicName": {
+        "en": "Current Affairs: Maharashtra",
+        "mr": "चालू घडामोडी: महाराष्ट्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Ahmednagar city and district have been renamed after which historical figure?",
+        "mr": "अहमदनगर शहर व जिल्ह्याचे नाव कोणत्या ऐतिहासिक व्यक्तीच्या नावावरून बदलण्यात आले आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Chhatrapati Shivaji Maharaj",
+          "Chhatrapati Sambhaji Maharaj",
+          "Punyashlok Ahilyabai Holkar",
+          "Rajmata Jijau"
+        ],
+        "mr": [
+          "छत्रपती शिवाजी महाराज",
+          "छत्रपती संभाजी महाराज",
+          "पुण्यश्लोक अहिल्यादेवी होळकर",
+          "राजमाता जिजाऊ"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Ahmednagar has been renamed Ahilyanagar after Ahilyabai Holkar, the Holkar queen born at Chondi in the district. Aurangabad became Chhatrapati Sambhajinagar and Osmanabad became Dharashiv in 2023.",
+        "mr": "जिल्ह्यातील चोंडी येथे जन्मलेल्या होळकर राणी अहिल्यादेवी होळकर यांच्या नावावरून अहमदनगरचे नाव अहिल्यानगर करण्यात आले. २०२३ मध्ये औरंगाबादचे छत्रपती संभाजीनगर व उस्मानाबादचे धाराशिव झाले."
+      },
+      "asOf": "2024-10"
+    },
+    {
+      "id": "mpsc-bank-current-028",
+      "section": "current",
+      "topic": "ca-national",
+      "topicName": {
+        "en": "Current Affairs: National, Polity & Space",
+        "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "At the 72nd National Film Awards held at Ekta Nagar (Kevadia), Gujarat in September 2026, who was conferred the Dadasaheb Phalke Award?",
+        "mr": "सप्टेंबर २०२६ मध्ये एकता नगर (केवडिया), गुजरात येथे झालेल्या ७२ व्या राष्ट्रीय चित्रपट पुरस्कार सोहळ्यात दादासाहेब फाळके पुरस्कार कोणाला प्रदान करण्यात आला?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Mithun Chakraborty",
+          "Anant Nag",
+          "Mammootty",
+          "Waheeda Rehman"
+        ],
+        "mr": [
+          "मिथुन चक्रवर्ती",
+          "अनंत नाग",
+          "मम्मूटी",
+          "वहीदा रहमान"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Veteran actor Anant Nag was honoured with the Dadasaheb Phalke Award (for 2024) by President Droupadi Murmu on 22 September 2026 at Ekta Nagar, the first time the National Film Awards ceremony was held outside New Delhi.",
+        "mr": "ज्येष्ठ अभिनेते अनंत नाग यांना राष्ट्रपती द्रौपदी मुर्मू यांच्या हस्ते २२ सप्टेंबर २०२६ रोजी एकता नगर येथे दादासाहेब फाळके पुरस्काराने (२०२४ साठी) सन्मानित करण्यात आले; राष्ट्रीय चित्रपट पुरस्कार सोहळा नवी दिल्लीबाहेर होण्याची ही पहिलीच वेळ होती."
+      },
+      "asOf": "2026-09"
+    },
+    {
+      "id": "mpsc-bank-current-029",
+      "section": "current",
+      "topic": "ca-maharashtra",
+      "topicName": {
+        "en": "Current Affairs: Maharashtra",
+        "mr": "चालू घडामोडी: महाराष्ट्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Mumbai Metro Line 3 (Aqua Line), the city’s first fully underground metro, fully opened in October 2025, runs between:",
+        "mr": "ऑक्टोबर २०२५ मध्ये पूर्णपणे सुरू झालेली मुंबईची पहिली संपूर्ण भुयारी मेट्रो, मेट्रो मार्ग ३ (ॲक्वा लाइन), कोणत्या दोन ठिकाणांदरम्यान धावते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Cuffe Parade (Colaba) and Aarey JVLR (SEEPZ)",
+          "Versova and Ghatkopar",
+          "Dahisar and Andheri East",
+          "Wadala and Thane"
+        ],
+        "mr": [
+          "कफ परेड (कुलाबा) व आरे JVLR (सीप्झ)",
+          "वर्सोवा व घाटकोपर",
+          "दहिसर व अंधेरी पूर्व",
+          "वडाळा व ठाणे"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The Aqua Line runs about 33.5 km underground from Cuffe Parade in south Mumbai to Aarey JVLR near SEEPZ, via Bandra-Kurla Complex and the airport. Versova–Ghatkopar is Line 1.",
+        "mr": "ॲक्वा लाइन दक्षिण मुंबईतील कफ परेडपासून वांद्रे-कुर्ला संकुल व विमानतळामार्गे सीप्झजवळील आरे JVLR पर्यंत सुमारे ३३.५ किमी भुयारी मार्गाने धावते. वर्सोवा–घाटकोपर हा मार्ग १ आहे."
+      },
+      "asOf": "2025-10"
+    },
+    {
+      "id": "mpsc-bank-current-030",
+      "section": "current",
+      "topic": "ca-sports-world",
+      "topicName": {
+        "en": "Current Affairs: Sports & World",
+        "mr": "चालू घडामोडी: क्रीडा व जग"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "How many medals did India win at the Paris 2024 Paralympics, its best-ever tally?",
+        "mr": "पॅरिस २०२४ पॅरालिम्पिकमध्ये भारताने आजवरची सर्वोत्तम कामगिरी करत किती पदके जिंकली?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "19",
+          "22",
+          "25",
+          "29"
+        ],
+        "mr": [
+          "१९",
+          "२२",
+          "२५",
+          "२९"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "India won 29 medals (7 gold, 9 silver, 13 bronze) at the Paris 2024 Paralympics, beating the 19 won at Tokyo 2020. Avani Lekhara defended her 10 m air rifle gold.",
+        "mr": "भारताने पॅरिस २०२४ पॅरालिम्पिकमध्ये २९ पदके (७ सुवर्ण, ९ रौप्य, १३ कांस्य) जिंकली; टोकियो २०२० मधील १९ पदकांचा विक्रम मोडला. अवनी लेखराने १० मी एअर रायफलचे सुवर्णपदक राखले."
+      },
+      "asOf": "2024-09"
+    }
+  ]
+}

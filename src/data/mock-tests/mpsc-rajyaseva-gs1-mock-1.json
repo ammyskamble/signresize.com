@@ -1,0 +1,3605 @@
+{
+  "id": "mpsc-rajyaseva-gs1-mock-test-1",
+  "slug": "gs-paper-1-mock-test-1",
+  "exam": "mpsc-rajyaseva",
+  "examTitle": {
+    "en": "MPSC Rajyaseva Prelims (GS Paper 1)",
+    "mr": "एमपीएससी राज्यसेवा पूर्व परीक्षा (सामान्य अध्ययन पेपर १)"
+  },
+  "title": {
+    "en": "MPSC Rajyaseva Prelims Paper 1 — Full Mock Test 1",
+    "mr": "एमपीएससी राज्यसेवा पूर्व परीक्षा पेपर १ — सराव चाचणी १"
+  },
+  "subtitle": {
+    "en": "100 questions · 200 marks · 120 minutes · +2 / −0.50 per wrong answer · Marathi & English",
+    "mr": "१०० प्रश्न · २०० गुण · १२० मिनिटे · बरोबर उत्तरास +२, चुकीस −०.५० · मराठी व इंग्रजी"
+  },
+  "type": "full",
+  "durationMin": 120,
+  "marksPerCorrect": 2,
+  "negativeMark": 0.5,
+  "languages": [
+    "mr",
+    "en"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "MPSC",
+  "preferHarder": true,
+  "sections": [
+    {
+      "id": "history",
+      "name": {
+        "en": "History (India & Maharashtra)",
+        "mr": "इतिहास (भारत व महाराष्ट्र)"
+      },
+      "questionCount": 15
+    },
+    {
+      "id": "geography",
+      "name": {
+        "en": "Geography (Maharashtra, India & World)",
+        "mr": "भूगोल (महाराष्ट्र, भारत व जग)"
+      },
+      "questionCount": 15
+    },
+    {
+      "id": "polity",
+      "name": {
+        "en": "Polity & Governance",
+        "mr": "राज्यव्यवस्था व प्रशासन"
+      },
+      "questionCount": 15
+    },
+    {
+      "id": "economy",
+      "name": {
+        "en": "Economic & Social Development",
+        "mr": "आर्थिक व सामाजिक विकास"
+      },
+      "questionCount": 15
+    },
+    {
+      "id": "environment",
+      "name": {
+        "en": "Environment, Biodiversity & Climate",
+        "mr": "पर्यावरण, जैवविविधता व हवामान बदल"
+      },
+      "questionCount": 10
+    },
+    {
+      "id": "science",
+      "name": {
+        "en": "General Science & Technology",
+        "mr": "सामान्य विज्ञान व तंत्रज्ञान"
+      },
+      "questionCount": 15
+    },
+    {
+      "id": "current",
+      "name": {
+        "en": "Current Events (State, National & Intl)",
+        "mr": "चालू घडामोडी"
+      },
+      "questionCount": 15
+    }
+  ],
+  "categories": [
+    {
+      "id": "OPEN",
+      "label": {
+        "en": "Open (General)",
+        "mr": "खुला (सर्वसाधारण)"
+      },
+      "cutoff": 98
+    },
+    {
+      "id": "OPEN-F",
+      "label": {
+        "en": "Open (Female)",
+        "mr": "खुला (महिला)"
+      },
+      "cutoff": 92
+    },
+    {
+      "id": "OBC",
+      "label": {
+        "en": "OBC",
+        "mr": "इतर मागास वर्ग (OBC)"
+      },
+      "cutoff": 98
+    },
+    {
+      "id": "SEBC",
+      "label": {
+        "en": "SEBC",
+        "mr": "सामाजिक व शैक्षणिक मागास (SEBC)"
+      },
+      "cutoff": 98
+    },
+    {
+      "id": "VJ-A",
+      "label": {
+        "en": "VJ (A) / DT (A)",
+        "mr": "विमुक्त जाती (अ)"
+      },
+      "cutoff": 98
+    },
+    {
+      "id": "NT-B",
+      "label": {
+        "en": "NT (B)",
+        "mr": "भटक्या जमाती (ब)"
+      },
+      "cutoff": 98
+    },
+    {
+      "id": "NT-C",
+      "label": {
+        "en": "NT (C)",
+        "mr": "भटक्या जमाती (क)"
+      },
+      "cutoff": 98
+    },
+    {
+      "id": "NT-D",
+      "label": {
+        "en": "NT (D)",
+        "mr": "भटक्या जमाती (ड)"
+      },
+      "cutoff": 98
+    },
+    {
+      "id": "SBC",
+      "label": {
+        "en": "SBC",
+        "mr": "विशेष मागास प्रवर्ग (SBC)"
+      },
+      "cutoff": 93.5
+    },
+    {
+      "id": "SC",
+      "label": {
+        "en": "SC",
+        "mr": "अनुसूचित जाती (SC)"
+      },
+      "cutoff": 94
+    },
+    {
+      "id": "ST",
+      "label": {
+        "en": "ST",
+        "mr": "अनुसूचित जमाती (ST)"
+      },
+      "cutoff": 86.5
+    },
+    {
+      "id": "EWS",
+      "label": {
+        "en": "EWS",
+        "mr": "आर्थिकदृष्ट्या दुर्बल घटक (EWS)"
+      },
+      "cutoff": 85.5
+    }
+  ],
+  "cutoffNote": {
+    "en": "Indicative benchmark (out of 200): 2026 Maharashtra Gazetted Civil Services Prelims Paper 1 (Advt. 132/2025, declared 22 June 2026). Always verify official cut-offs on mpsc.gov.in.",
+    "mr": "अंदाजे तुलना (२०० पैकी): २०२६ महाराष्ट्र राजपत्रित नागरी सेवा पूर्व परीक्षा पेपर १ (जाहिरात १३२/२०२५, निकाल २२ जून २०२६). अधिकृत कट-ऑफ PDF नेहमी mpsc.gov.in वर तपासा."
+  },
+  "questions": [
+    {
+      "id": "mpsc-rj1-q001",
+      "section": "history",
+      "topic": "indus-vedic",
+      "topicName": {
+        "en": "Ancient India & Culture",
+        "mr": "प्राचीन भारत व संस्कृती"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2018-style",
+      "text": {
+        "en": "Consider the following pairs regarding Harappan sites and their distinctive archaeological finds:\n1. Lothal — Tidal dockyard and bead-making factory\n2. Kalibangan — Ploughed field surface and fire altars\n3. Dholavira — Three-tier urban planning and signboard inscription\nWhich of the above pairs is/are correctly matched?",
+        "mr": "हडप्पा संस्कृतीची स्थळे आणि तेथील वैशिष्ट्यपूर्ण पुरातत्त्वीय अवशेष यांच्या जोड्या विचारात घ्या:\n१. लोथल — भरती-ओहोटीची गोदी (डॉकयार्ड) व मणी बनवण्याचा कारखाना\n२. कालीबंगन — नांगरलेल्या शेताचे अवशेष व अग्निकुंड\n३. धोलावीरा — त्रिस्तरीय नगररचना व दहा चिन्हांचा फलक\nवरीलपैकी कोणती/कोणत्या जोडी/जोड्या बरोबर आहेत?"
+      },
+      "options": {
+        "en": [
+          "1, 2 and 3",
+          "Only 2 and 3",
+          "Only 1 and 2",
+          "Only 1"
+        ],
+        "mr": [
+          "१, २ व ३",
+          "फक्त २ व ३",
+          "फक्त १ व २",
+          "फक्त १"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "All three pairs are classic Indus Valley Civilization matches: Lothal (Gujarat) had a brick-lined tidal basin dockyard; Kalibangan (Rajasthan) yielded furrow marks of a ploughed field and fire altars; Dholavira (Rann of Kutch) featured a citadel-middle-lower town division and a 10-sign Indus inscription.",
+        "mr": "तिन्ही जोड्या अचूक आहेत: लोथल (गुजरात) येथे विटांची गोदी व मणी कारखाना; कालीबंगन (राजस्थान) येथे नांगरलेल्या शेताचे अवशेष व अग्निकुंड; तर धोलावीरा (कच्छ) येथे त्रिस्तरीय नगररचना व १० चिन्हांचा फलक सापडला आहे."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q002",
+      "section": "history",
+      "topic": "deccan-dynasties",
+      "topicName": {
+        "en": "Deccan & Ancient Maharashtra",
+        "mr": "प्राचीन महाराष्ट्र व दख्खन"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2019-style",
+      "text": {
+        "en": "Match the following ancient texts/inscriptions of Maharashtra & the Deccan with their authors/issuers:\n(A) Gatha Saptashati — 1. Naganika\n(B) Nanaghat Inscription — 2. King Hala\n(C) Nashik Prashasti (Gautami Balasri) — 3. Someshvara III\n(D) Manasollasa — 4. Gautami Balasri",
+        "mr": "प्राचीन महाराष्ट्र व दख्खनमधील ग्रंथ/शिलालेख व त्यांचे कर्ते यांच्या जोड्या लावा:\n(अ) गाथासप्तशती — १. नागनिका\n(ब) नाणेघाट शिलालेख — २. राजा हाल\n(क) नाशिक प्रशस्ती — ३. सोमेश्वर तृतीय\n(ड) मानसोल्लास — ४. गौतमी बलश्री"
+      },
+      "options": {
+        "en": [
+          "A-1, B-2, C-4, D-3",
+          "A-2, B-1, C-4, D-3",
+          "A-2, B-4, C-1, D-3",
+          "A-3, B-1, C-4, D-2"
+        ],
+        "mr": [
+          "अ-१, ब-२, क-४, ड-३",
+          "अ-२, ब-१, क-४, ड-३",
+          "अ-२, ब-४, क-१, ड-३",
+          "अ-३, ब-१, क-४, ड-२"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "King Hala (Satavahana ruler) compiled Gatha Saptashati in Maharashtri Prakrit; Queen Naganika issued the Nanaghat cave inscription; Gautami Balasri recorded the Nashik cave prashasti glorifying Gautamiputra Satakarni; Western Chalukya ruler Someshvara III composed the encyclopaedic Sanskrit work Manasollasa.",
+        "mr": "सातवाहन राजा हाल यांनी महाराष्ट्री प्राकृतमध्ये 'गाथासप्तशती' संकलित केला; राणी नागनिका यांचा नाणेघाट शिलालेख; गौतमी बलश्री यांची नाशिक प्रशस्ती; आणि कल्याणी चालुक्य राजा सोमेश्वर तृतीय यांचा 'मानसोल्लास' ग्रंथ प्रसिद्ध आहे."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q003",
+      "section": "history",
+      "topic": "delhi-sultanate",
+      "topicName": {
+        "en": "Medieval India",
+        "mr": "मध्ययुगीन भारत"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2020-style",
+      "text": {
+        "en": "With reference to the administrative reforms of Alauddin Khalji, consider the following statements:\nI. He introduced Dagh (branding of horses) and Chehra (descriptive roll of soldiers).\nII. He paid soldiers in cash directly from the state treasury rather than in iqtas.\nWhich of the above statements is/are correct?",
+        "mr": "अलाउद्दीन खलजीच्या प्रशासकीय सुधारणांबाबत खालील विधाने विचारात घ्या:\nI. त्याने घोड्यांवर शिक्का मारण्याची 'दाग' व सैनिकांची ओळख नोंदवण्याची 'चेहरा' (हुलिया) पद्धत सुरू केली.\nII. त्याने सैनिकांना इक्ता (जमिनी) देण्याऐवजी राजकोषातून थेट रोख पगार दिला.\nवरीलपैकी कोणते/कोणती विधान/विधाने बरोबर आहेत?"
+      },
+      "options": {
+        "en": [
+          "Only I",
+          "Only II",
+          "Both I and II",
+          "Neither I nor II"
+        ],
+        "mr": [
+          "फक्त I",
+          "फक्त II",
+          "I व II दोन्ही",
+          "I आणि II दोन्ही नाही"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Both statements are correct. Alauddin Khalji maintained a large standing army paid in cash and checked fraud via Dagh (branding horses) and Chehra/Huliya (descriptive muster rolls), alongside price controls (Shahna-i-Mandi).",
+        "mr": "दोन्ही विधाने बरोबर आहेत. अलाउद्दीन खलजीने स्थायी सैन्य ठेवून रोख पगार सुरू केला व गैरप्रकार रोखण्यासाठी 'दाग' व 'चेहरा/हुलिया' पद्धती लागू केल्या."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q004",
+      "section": "history",
+      "topic": "maratha-history",
+      "topicName": {
+        "en": "Maratha Empire",
+        "mr": "मराठा साम्राज्य"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2022-style",
+      "text": {
+        "en": "Who among the following Asthapradhan ministers in Chhatrapati Shivaji Maharaj's administration held charge of foreign affairs?",
+        "mr": "छत्रपती शिवाजी महाराजांच्या अष्टप्रधान मंडळातील परराष्ट्र व्यवहार व सल्लामसलत ही जबाबदारी कोणाकडे होती?"
+      },
+      "options": {
+        "en": [
+          "Amatya",
+          "Sachiv",
+          "Mantri (Waqianavis)",
+          "Sumant (Dabir)"
+        ],
+        "mr": [
+          "अमात्य",
+          "सचिव",
+          "मंत्री (वाकनीस)",
+          "सुमंत (डबीर)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Sumant (also titled Dabir) handled foreign affairs and diplomacy under Chhatrapati Shivaji Maharaj's Ashta Pradhan council. Amatya handled finance, Sachiv royal correspondence, and Mantri internal intelligence/household records.",
+        "mr": "छत्रपती शिवाजी महाराजांच्या अष्टप्रधान मंडळात परराष्ट्र व्यवहार व राजनैतिक संबंधांची जबाबदारी 'सुमंत' (डबीर) यांच्याकडे होती. अमात्य अर्थव्यवहार, सचिव पत्रव्यवहार व मंत्री अंतर्गत वृत्तांत पाहत."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q005",
+      "section": "history",
+      "topic": "social-reforms-mh",
+      "topicName": {
+        "en": "Maharashtra Social Reformers",
+        "mr": "महाराष्ट्रातील समाजसुधारक"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2021-style",
+      "text": {
+        "en": "Arrange the following institutions founded in Maharashtra in correct chronological order (earliest to latest):\n1. Paramahansa Sabha\n2. Prarthana Samaj\n3. Satyashodhak Samaj\n4. Deccan Education Society",
+        "mr": "महाराष्ट्रात स्थापन झालेल्या खालील संस्थांचा योग्य कालानुक्रम लावा (सर्वात जुनी ते नवीन):\n१. परमहंस सभा\n२. प्रार्थना समाज\n३. सत्यशोधक समाज\n४. डेक्कन एज्युकेशन सोसायटी"
+      },
+      "options": {
+        "en": [
+          "1 - 2 - 3 - 4",
+          "2 - 1 - 3 - 4",
+          "1 - 3 - 2 - 4",
+          "3 - 1 - 2 - 4"
+        ],
+        "mr": [
+          "१ - २ - ३ - ४",
+          "२ - १ - ३ - ४",
+          "१ - ३ - २ - ४",
+          "३ - १ - २ - ४"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Chronology: Paramahansa Sabha (1849, Bombay by Dadoba Pandurang Tarkhadkar), Prarthana Samaj (1867, Bombay by Atmaram Pandurang), Satyashodhak Samaj (24 September 1873, Pune by Mahatma Jotirao Phule), and Deccan Education Society (1884, Pune by Tilak, Agarkar, Chiplunkar).",
+        "mr": "कालानुक्रम: परमहंस सभा (१८४९), प्रार्थना समाज (१८६७), सत्यशोधक समाज (२४ सप्टेंबर १८७३) आणि डेक्कन एज्युकेशन सोसायटी (१८८४)."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q006",
+      "section": "history",
+      "topic": "modern-india-1857",
+      "topicName": {
+        "en": "1857 Uprising & Early Nationalism",
+        "mr": "१८५७ चा उठाव व राष्ट्रवाद"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2019-style",
+      "text": {
+        "en": "In Maharashtra during 1857–1858, who led the uprising at Peth in Nashik district and worked closely with Bhagoji Naik?",
+        "mr": "१८५७–५८ च्या काळात नाशिक जिल्ह्यातील पेठ येथे कोणी उठावाचे नेतृत्व केले व भागोजी नाईक यांच्यासोबत कार्य केले?"
+      },
+      "options": {
+        "en": [
+          "Rango Bapuji Gupte",
+          "Bhagwantrao Nilkanthrao (Raja of Peth)",
+          "Chima Saheb",
+          "Umayaji Naik"
+        ],
+        "mr": [
+          "रंगो बापूजी गुप्ते",
+          "भगवंतराव नीळकंठराव (पेठचे राजे)",
+          "चिमा साहेब",
+          "उमाजी नाईक"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Bhagwantrao Nilkanthrao, the Raja of Peth (Nashik district), joined forces with Koli leader Bhagoji Naik in late 1857 against British rule and was subsequently captured and executed.",
+        "mr": "नाशिक जिल्ह्यातील पेठ संस्थानाचे राजे भगवंतराव नीळकंठराव यांनी १८५७ च्या अखेरीस कोळी नेते भागोजी नाईक यांच्यासोबत इंग्रजांविरुद्ध उठावाचे नेतृत्व केले."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q007",
+      "section": "history",
+      "topic": "freedom-struggle",
+      "topicName": {
+        "en": "Indian National Movement",
+        "mr": "भारतीय राष्ट्रीय चळवळ"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2023-style",
+      "text": {
+        "en": "Consider the following statements about the Indian National Congress session of 1936 at Faizpur:\nI. It was the first Congress session held in a rural village (Jalgaon district, Maharashtra).\nII. It was presided over by Subhas Chandra Bose.\nWhich of the statements given above is/are correct?",
+        "mr": "१९३६ च्या फैजपूर येथील भारतीय राष्ट्रीय काँग्रेस अधिवेशनाबाबत खालील विधाने विचारात घ्या:\nI. हे ग्रामीण भागात (जळगाव जिल्हा, महाराष्ट्र) भरलेले काँग्रेसचे पहिलेच अधिवेशन होते.\nII. या अधिवेशनाचे अध्यक्ष सुभाषचंद्र बोस होते.\nवरीलपैकी कोणते/कोणती विधान/विधाने बरोबर आहेत?"
+      },
+      "options": {
+        "en": [
+          "Both I and II",
+          "Only II",
+          "Only I",
+          "Neither I nor II"
+        ],
+        "mr": [
+          "I व II दोन्ही",
+          "फक्त II",
+          "फक्त I",
+          "I आणि II दोन्ही नाही"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Statement I is correct: the December 1936 Faizpur session in Jalgaon district (Khandesh) was the first rural INC session. Statement II is incorrect: Jawaharlal Nehru presided over the Faizpur session (Subhas Chandra Bose presided at Haripura 1938 and Tripuri 1939).",
+        "mr": "विधान I बरोबर आहे: डिसेंबर १९३६ मधील फैजपूर (जि. जळगाव) हे काँग्रेसचे पहिले ग्रामीण अधिवेशन होते. विधान II चूक आहे: या अधिवेशनाचे अध्यक्ष पंडित जवाहरलाल नेहरू होते (सुभाषचंद्र बोस १९३८ हरिपुरा व १९३९ त्रिपुरीचे अध्यक्ष होते)."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q008",
+      "section": "history",
+      "topic": "mh-freedom",
+      "topicName": {
+        "en": "Maharashtra Freedom Struggle",
+        "mr": "महाराष्ट्राचा स्वातंत्र्य लढा"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2020-style",
+      "text": {
+        "en": "Which of the following statements about the 'Prati Sarkar' (Parallel Government) established in Satara during the 1942 Quit India Movement are correct?\n1. Nana Patil was its key organizer alongside Krantiveer Nagnathanna Nayakwadi and G.D. Lad.\n2. Its people's courts were known as Nyayadan Mandals.\n3. Its armed underground squad was called Toofan Sena.",
+        "mr": "१९४२ च्या 'चले जाव' चळवळीदरम्यान साताऱ्यात स्थापन झालेल्या 'प्रतिसरकार'बाबत खालीलपैकी कोणती विधाने बरोबर आहेत?\n१. क्रांतिसिंह नाना पाटील हे क्रांतिवीर नागनाथअण्णा नायकवडी व जी.डी. लाड यांच्यासह प्रमुख संघटक होते.\n२. त्यांच्या जनन्यायालयांना 'न्यायदान मंडळे' म्हटले जात असे.\n३. त्यांच्या भूमिगत सशस्त्र दलाला 'तुफान सेना' असे नाव होते."
+      },
+      "options": {
+        "en": [
+          "Only 1 and 2",
+          "Only 2 and 3",
+          "Only 1",
+          "1, 2 and 3"
+        ],
+        "mr": [
+          "फक्त १ व २",
+          "फक्त २ व ३",
+          "फक्त १",
+          "१, २ व ३"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "All three statements are accurate. The Satara Prati Sarkar (1943–1946), inspired by Krantisinh Nana Patil, operated Nyayadan Mandals (people's courts), Toofan Sena (youth armed wing led by G.D. Lad), and Gram Rajya Samitis.",
+        "mr": "तिन्ही विधाने बरोबर आहेत. क्रांतिसिंह नाना पाटील यांच्या नेतृत्वाखालील सातारा प्रतिसरकारने न्यायदान मंडळे, तुफान सेना (जी.डी. लाड) आणि ग्रामराज्य समित्यांमार्फत कार्य केले."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q009",
+      "section": "history",
+      "topic": "bhakti-culture",
+      "topicName": {
+        "en": "Bhakti & Cultural Heritage",
+        "mr": "भक्ती चळवळ व सांस्कृतिक वारसा"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2024-style",
+      "text": {
+        "en": "Who composed 'Bhavartha Ramayana' and 'Bhavartha Deepika' (Dnyaneshwari) respectively?",
+        "mr": "'भावार्थ रामायण' आणि 'भावार्थ दीपिका' (ज्ञानेश्वरी) हे ग्रंथ अनुक्रमे कोणी रचले?"
+      },
+      "options": {
+        "en": [
+          "Sant Eknath and Sant Dnyaneshwar",
+          "Sant Tukaram and Sant Namdev",
+          "Sant Eknath and Sant Ramdas",
+          "Sant Namdev and Sant Dnyaneshwar"
+        ],
+        "mr": [
+          "संत एकनाथ व संत ज्ञानेश्वर",
+          "संत तुकाराम व संत नामदेव",
+          "संत एकनाथ व संत रामदास",
+          "संत नामदेव व संत ज्ञानेश्वर"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Sant Eknath composed Bhavartha Ramayana (and Eknathi Bhagavata) in the 16th century, while Sant Dnyaneshwar composed Bhavartha Deepika (popularly called Dnyaneshwari) in 1290 CE at Nevasa.",
+        "mr": "१६ व्या शतकात संत एकनाथ यांनी 'भावार्थ रामायण' रचले, तर १२९० मध्ये नेवासे येथे संत ज्ञानेश्वरांनी 'भावार्थ दीपिका' (ज्ञानेश्वरी) लिहिली."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q010",
+      "section": "history",
+      "topic": "british-acts",
+      "topicName": {
+        "en": "Constitutional & Administrative History",
+        "mr": "ब्रिटिशकालीन कायदे"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2021-style",
+      "text": {
+        "en": "Which Act separated Burma from British India and introduced provincial autonomy along with an All-India Federation proposal?",
+        "mr": "कोणत्या कायद्याने ब्रह्मदेश (म्यानमार) भारतापासून वेगळा केला आणि प्रांतिक स्वायत्तता व अखिल भारतीय संघराज्याची तरतूद केली?"
+      },
+      "options": {
+        "en": [
+          "Indian Councils Act, 1909",
+          "Government of India Act, 1935",
+          "Government of India Act, 1919",
+          "Indian Independence Act, 1947"
+        ],
+        "mr": [
+          "भारतीय परिषद कायदा, १९०९",
+          "भारत सरकार कायदा, १९३५",
+          "भारत सरकार कायदा, १९१९",
+          "भारतीय स्वातंत्र्य कायदा, १९४७"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The Government of India Act, 1935 abolished dyarchy in the provinces, introduced provincial autonomy, proposed an All-India Federation, established the Federal Court, and separated Burma (and Aden) from India (effective 1937).",
+        "mr": "भारत सरकार कायदा, १९३५ ने प्रांतांत द्विदल शासनपद्धती रद्द करून प्रांतिक स्वायत्तता दिली, अखिल भारतीय संघराज्याची तरतूद केली व १९३७ मध्ये ब्रह्मदेश भारतापासून वेगळा केला."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q011",
+      "section": "history",
+      "topic": "maratha-forts",
+      "topicName": {
+        "en": "Maratha Heritage",
+        "mr": "मराठा ऐतिहासिक वारसा"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2026-style",
+      "text": {
+        "en": "Which 12th fort outside Maharashtra forms part of the 'Maratha Military Landscapes of India' inscribed as India's 44th UNESCO World Heritage Site in July 2025?",
+        "mr": "जुलै २०२५ मध्ये भारताचे ४४ वे युनेस्को जागतिक वारसा स्थळ म्हणून घोषित झालेल्या 'मराठा लष्करी भूप्रदेश' (Maratha Military Landscapes) मधील महाराष्ट्राबाहेरील १२ वा किल्ला कोणता?"
+      },
+      "options": {
+        "en": [
+          "Gwalior Fort (Madhya Pradesh)",
+          "Golconda Fort (Telangana)",
+          "Gingee Fort (Tamil Nadu)",
+          "Bidar Fort (Karnataka)"
+        ],
+        "mr": [
+          "ग्वाल्हेर किल्ला (मध्य प्रदेश)",
+          "गोवळकोंडा किल्ला (तेलंगणा)",
+          "जिंजी किल्ला (तामिळनाडू)",
+          "बिदर किल्ला (कर्नाटक)"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The 12-fort serial UNESCO World Heritage Site 'Maratha Military Landscapes of India' (inscribed July 2025) includes 11 forts in Maharashtra (Salher, Shivneri, Lohagad, Khanderi, Raigad, Rajgad, Pratapgad, Suvarnadurg, Panhala, Vijaydurg, Sindhudurg) and Gingee Fort in Tamil Nadu.",
+        "mr": "जुलै २०२५ मध्ये युनेस्को यादीत समाविष्ट झालेल्या १२ किल्ल्यांच्या 'मराठा लष्करी भूप्रदेश' मध्ये महाराष्ट्रातील ११ किल्ले आणि तामिळनाडूतील 'जिंजी किल्ला' यांचा समावेश आहे."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q012",
+      "section": "history",
+      "topic": "dalit-labour-mh",
+      "topicName": {
+        "en": "Depressed Classes & Labour Movement",
+        "mr": "दलित व कामगार चळवळ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2022-style",
+      "text": {
+        "en": "Who founded the Bombay Millhands' Association in 1890 and edited the weekly newspaper 'Deenbandhu'?",
+        "mr": "१८९० मध्ये 'बॉम्बे मिलहँड्स असोसिएशन'ची स्थापना कोणी केली आणि 'दीनबंधू' साप्ताहिकाचे संपादन कोणी केले?"
+      },
+      "options": {
+        "en": [
+          "S.A. Dange",
+          "Dr. B.R. Ambedkar",
+          "N.M. Joshi",
+          "Narayan Meghaji Lokhande"
+        ],
+        "mr": [
+          "श्रीपाद अमृत डांगे",
+          "डॉ. बाबासाहेब आंबेडकर",
+          "नारायण मल्हार जोशी",
+          "नारायण मेघाजी लोखंडे"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Narayan Meghaji Lokhande, often regarded as the father of the Indian trade union movement, founded the Bombay Millhands' Association (1890) and took over editing Deenbandhu (started by Krishnarao Bhalekar in 1877).",
+        "mr": "भारतीय कामगार चळवळीचे जनक मानले जाणारे नारायण मेघाजी लोखंडे यांनी १८९० मध्ये 'बॉम्बे मिलहँड्स असोसिएशन' स्थापन केली व 'दीनबंधू'चे संपादन केले."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q013",
+      "section": "history",
+      "topic": "samyukta-maharashtra",
+      "topicName": {
+        "en": "Post-Independence & Samyukta Maharashtra",
+        "mr": "संयुक्त महाराष्ट्र चळवळ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2018-style",
+      "text": {
+        "en": "Consider the following statements about the Fazl Ali Commission (States Reorganisation Commission, 1953–1955):\n1. Its three members were Fazl Ali, K.M. Panikkar, and H.N. Kunzru.\n2. It recommended the immediate formation of a unilingual Maharashtra with Bombay as its capital.\nWhich statement(s) is/are correct?",
+        "mr": "फजल अली आयोगाबाबत (राज्य पुनर्रचना आयोग, १९५३–५५) खालील विधाने विचारात घ्या:\n१. फजल अली, के.एम. पन्नीकर व हृदयनाथ कुंझरू हे आयोगाचे तीन सदस्य होते.\n२. आयोगाने मुंबईसह एकभाषिक महाराष्ट्र राज्याच्या तात्काळ निर्मितीची शिफारस केली होती.\nवरीलपैकी कोणते विधान बरोबर आहे?"
+      },
+      "options": {
+        "en": [
+          "Only 1",
+          "Only 2",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "mr": [
+          "फक्त १",
+          "फक्त २",
+          "१ व २ दोन्ही",
+          "दोन्ही नाही"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Statement 1 is correct. Statement 2 is incorrect: the Fazl Ali Commission (1955) recommended a bilingual Bombay state (and a separate Vidarbha), not a unilingual Maharashtra with Bombay; unilingual Maharashtra was achieved later on 1 May 1960 after the Samyukta Maharashtra Movement.",
+        "mr": "विधान १ बरोबर आहे. विधान २ चूक आहे: आयोगाने मुंबईसह द्विभाषिक राज्य व स्वतंत्र विदर्भाची शिफारस केली होती; संयुक्त महाराष्ट्र चळवळीनंतर १ मे १९६० रोजी मुंबईसह महाराष्ट्र राज्य अस्तित्वात आले."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q014",
+      "section": "history",
+      "topic": "revolutionary-mh",
+      "topicName": {
+        "en": "Revolutionary Movement",
+        "mr": "क्रांतिकारी चळवळ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2019-style",
+      "text": {
+        "en": "Who edited the Marathi weekly 'Kal' from Pune, known for sharp nationalist criticism of British rule alongside Tilak's Kesari?",
+        "mr": "पुण्यातून ब्रिटिश सत्तेवर जहाल टीका करणारे 'काळ' हे साप्ताहिक कोणी चालवले?"
+      },
+      "options": {
+        "en": [
+          "Vishnushastri Chiplunkar",
+          "Shivram Mahadev Paranjape",
+          "Gopal Ganesh Agarkar",
+          "Vasudev Balwant Phadke"
+        ],
+        "mr": [
+          "विष्णुशास्त्री चिपळूणकर",
+          "शिवराम महादेव परांजपे",
+          "गोपाळ गणेश आगरकर",
+          "वासुदेव बळवंत फडके"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Shivram Mahadev Paranjape founded and edited the nationalist Marathi weekly 'Kal' (1898–1908) in Pune, known for satirical and fiery anti-colonial essays.",
+        "mr": "शिवराम महादेव परांजपे यांनी १८९८ मध्ये पुण्यातून 'काळ' हे प्रखर राष्ट्रवादी व ब्रिटिशविरोधी साप्ताहिक सुरू केले."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q015",
+      "section": "history",
+      "topic": "saka-era-culture",
+      "topicName": {
+        "en": "Art, Architecture & Scripts",
+        "mr": "कला, स्थापत्य व लिपी"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2023-style",
+      "text": {
+        "en": "Which of the following cave complexes in Maharashtra houses both Hinayana and Mahayana Buddhist caves along with the monumental Mahaparinirvana sculpture in Cave 26 and the painted Bodhisattva Padmapani in Cave 1?",
+        "mr": "महाराष्ट्रातील कोणत्या लेण्यांमध्ये हीनयान व महायान बौद्ध लेणी असून गुहा क्र. २६ मध्ये महापरिनिर्वाण शिल्प व गुहा क्र. १ मध्ये पद्मपाणी बोधिसत्त्वाचे चित्र आहे?"
+      },
+      "options": {
+        "en": [
+          "Ellora Caves",
+          "Elephanta Caves",
+          "Ajanta Caves",
+          "Kanheri Caves"
+        ],
+        "mr": [
+          "वेरूळ लेणी",
+          "घारापुरी (एलिफंटा) लेणी",
+          "अजिंठा लेणी",
+          "कान्हेरी लेणी"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The Ajanta Caves (Chhatrapati Sambhajinagar district, Waghora river horseshoe gorge) contain 30 rock-cut Buddhist caves spanning Hinayana (2nd–1st c. BCE) and Vakataka-period Mahayana (5th c. CE), including Cave 1 paintings (Padmapani/Vajrapani) and Cave 26 Chaityagriha's reclining Mahaparinirvana Buddha.",
+        "mr": "छत्रपती संभाजीनगर जिल्ह्यातील अजिंठा लेण्यांमध्ये (वाघोरा नदीकाठी) हीनयान व वाकाटककालीन महायान बौद्ध लेणी असून गुहा १ मध्ये पद्मपाणी व गुहा २६ मध्ये महापरिनिर्वाण शिल्प आहे."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q016",
+      "section": "geography",
+      "topic": "maharashtra-physiography",
+      "topicName": {
+        "en": "Geography of Maharashtra",
+        "mr": "महाराष्ट्राचा भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2020-style",
+      "text": {
+        "en": "Arrange the following mountain peaks of Maharashtra in descending order of elevation (highest to lowest):\n1. Salher\n2. Kalsubai\n3. Mahabaleshwar\n4. Harishchandragad",
+        "mr": "महाराष्ट्रातील खालील शिखरांचा उंचीनुसार उतरता क्रम लावा (सर्वात उंच ते कमी उंच):\n१. साल्हेर\n२. कळसूबाई\n३. महाबळेश्वर\n४. हरिश्चंद्रगड"
+      },
+      "options": {
+        "en": [
+          "2 - 1 - 4 - 3",
+          "2 - 3 - 1 - 4",
+          "1 - 2 - 3 - 4",
+          "2 - 1 - 3 - 4"
+        ],
+        "mr": [
+          "२ - १ - ४ - ३",
+          "२ - ३ - १ - ४",
+          "१ - २ - ३ - ४",
+          "२ - १ - ३ - ४"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Peak heights: Kalsubai (1,646 m, Ahilyanagar/Nashik border), Salher (1,567 m, Nashik), Mahabaleshwar (1,438 m, Satara), and Harishchandragad (1,424 m, Ahilyanagar). Hence 2 - 1 - 3 - 4.",
+        "mr": "उंची: कळसूबाई (१,६४६ मी.), साल्हेर (१,५६७ मी.), महाबळेश्वर (१,४३८ मी.), हरिश्चंद्रगड (१,४२४ मी.). म्हणून क्रम २ - १ - ३ - ४."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q017",
+      "section": "geography",
+      "topic": "mh-rivers",
+      "topicName": {
+        "en": "River Systems of Maharashtra",
+        "mr": "महाराष्ट्रातील नदीप्रणाली"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2022-style",
+      "text": {
+        "en": "Which of the following are right-bank tributaries of the Godavari river in Maharashtra?\n1. Pravara\n2. Mula\n3. Manjra\n4. Purna (Dudhana-Purna)",
+        "mr": "खालीलपैकी कोणत्या नद्या महाराष्ट्रातील गोदावरी नदीच्या उजव्या तीरावरील उपनद्या आहेत?\n१. प्रवरा\n२. मुळा\n३. मांजरा\n४. पूर्णा"
+      },
+      "options": {
+        "en": [
+          "Only 1, 2 and 3",
+          "Only 3 and 4",
+          "Only 1 and 4",
+          "1, 2, 3 and 4"
+        ],
+        "mr": [
+          "फक्त १, २ व ३",
+          "फक्त ३ व ४",
+          "फक्त १ व ४",
+          "१, २, ३ व ४"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Pravara (with its tributary Mula), Sindphana, Bindusara, and Manjra join Godavari from its right (southern) bank, whereas Kadva, Shivna, Purna, and Pranhita join from the left (northern) bank.",
+        "mr": "प्रवरा, मुळा, सिंदफणा व मांजरा या गोदावरीच्या उजव्या (दक्षिण) तीरावरील उपनद्या आहेत; तर कादवा, शिवना, पूर्णा व प्राणहिता या डाव्या (उत्तर) तीरावरील उपनद्या आहेत."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q018",
+      "section": "geography",
+      "topic": "mh-passes",
+      "topicName": {
+        "en": "Mountain Passes (Ghats)",
+        "mr": "सह्याद्रीतील घाट"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2019-style",
+      "text": {
+        "en": "Match the following Sahyadri passes (ghats) with the cities they connect:\n(A) Thal Ghat — 1. Pune–Mahad\n(B) Bhor Ghat — 2. Mumbai–Nashik\n(C) Kumbharli Ghat — 3. Karad–Chiplun\n(D) Varandha Ghat — 4. Mumbai–Pune",
+        "mr": "सह्याद्रीतील घाट व ते जोडणारे मार्ग यांच्या जोड्या लावा:\n(अ) थळ घाट — १. पुणे–महाड\n(ब) भोर घाट — २. मुंबई–नाशिक\n(क) कुंभार्ली घाट — ३. कराड–चिपळूण\n(ड) वरंधा घाट — ४. मुंबई–पुणे"
+      },
+      "options": {
+        "en": [
+          "A-4, B-2, C-3, D-1",
+          "A-2, B-4, C-3, D-1",
+          "A-2, B-3, C-4, D-1",
+          "A-1, B-4, C-3, D-2"
+        ],
+        "mr": [
+          "अ-४, ब-२, क-३, ड-१",
+          "अ-२, ब-४, क-३, ड-१",
+          "अ-२, ब-३, क-४, ड-१",
+          "अ-१, ब-४, क-३, ड-२"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Thal (Kasara) Ghat connects Mumbai–Nashik; Bhor (Khandala) Ghat connects Mumbai–Pune; Kumbharli Ghat connects Karad–Chiplun; Varandha Ghat connects Bhor/Pune–Mahad.",
+        "mr": "थळ घाट: मुंबई–नाशिक; भोर घाट: मुंबई–पुणे; कुंभार्ली घाट: कराड–चिपळूण; वरंधा घाट: पुणे/भोर–महाड."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q019",
+      "section": "geography",
+      "topic": "climatology",
+      "topicName": {
+        "en": "Indian Monsoon & Climatology",
+        "mr": "भारतीय मान्सून व हवामानशास्त्र"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2023-style",
+      "text": {
+        "en": "Consider the following statements regarding the Indian Summer Monsoon:\nI. Positive Indian Ocean Dipole (IOD) — warmer western Indian Ocean than eastern — generally strengthens the Indian southwest monsoon.\nII. El Nino events are always accompanied by severe drought in 100% of India without exception.\nWhich statement(s) is/are correct?",
+        "mr": "भारतीय नैऋत्य मान्सूनबाबत खालील विधाने विचारात घ्या:\nI. सकारात्मक इंडियन ओशन डायपोल (IOD — पूर्व हिंद महासागरापेक्षा पश्चिम भाग अधिक उबदार) साधारणपणे भारतीय मान्सूनला बळकटी देतो.\nII. एल निनोच्या प्रत्येक वर्षी अपवादाशिवाय भारतात सर्वत्र तीव्र दुष्काळच पडतो.\nवरीलपैकी कोणते विधान बरोबर आहे?"
+      },
+      "options": {
+        "en": [
+          "Both I and II",
+          "Only II",
+          "Only I",
+          "Neither I nor II"
+        ],
+        "mr": [
+          "I व II दोन्ही",
+          "फक्त II",
+          "फक्त I",
+          "दोन्ही नाही"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Statement I is correct: a positive IOD feeds moisture into the monsoon circulation and can offset moderate El Nino effects (as seen in 2019 and 2023). Statement II is incorrect due to the absolute claim: not every El Nino causes all-India drought.",
+        "mr": "विधान I बरोबर आहे: सकारात्मक IOD मान्सूनला पूरक ठरतो. विधान II चूक आहे कारण प्रत्येक एल निनो वर्षी भारतात सर्वत्र दुष्काळ पडतोच असे नाही."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q020",
+      "section": "geography",
+      "topic": "mh-soils-minerals",
+      "topicName": {
+        "en": "Soils & Minerals of Maharashtra",
+        "mr": "महाराष्ट्रातील मृदा व खनिजे"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2021-style",
+      "text": {
+        "en": "Consider the following statements about minerals in Maharashtra:\n1. Chromite, iron ore, and bauxite are concentrated in the Vidarbha and Konkan belts.\n2. Chandrapur, Nagpur, and Yavatmal districts hold Maharashtra's major coal reserves.\n3. Laterite soil dominates the Deccan Trap lava plains of Marathwada.\nWhich statements are correct?",
+        "mr": "महाराष्ट्रातील खनिजे व मृदेबाबत खालील विधाने विचारात घ्या:\n१. क्रोमाइट, लोहखनिज व बॉक्साइट हे प्रामुख्याने विदर्भ व कोकण पट्ट्यात आढळतात.\n२. चंद्रपूर, नागपूर व यवतमाळ जिल्ह्यांत राज्यातील प्रमुख दगडी कोळशाचे साठे आहेत.\n३. मराठवाड्यातील दख्खनच्या लाव्हा पठारावर प्रामुख्याने जांभी मृदा आढळते.\nवरीलपैकी कोणती विधाने बरोबर आहेत?"
+      },
+      "options": {
+        "en": [
+          "1, 2 and 3",
+          "Only 2 and 3",
+          "Only 1 and 3",
+          "Only 1 and 2"
+        ],
+        "mr": [
+          "१, २ व ३",
+          "फक्त २ व ३",
+          "फक्त १ व ३",
+          "फक्त १ व २"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Statements 1 and 2 are correct. Statement 3 is incorrect: Marathwada and the Deccan basaltic plateau have Deep/Medium Black Cotton soil (Regur), whereas Laterite (Jambhi) soil occurs mainly in Ratnagiri, Sindhudurg, and high-rainfall Sahyadri crests.",
+        "mr": "विधाने १ व २ बरोबर आहेत. विधान ३ चूक आहे: मराठवाडा पठारावर काळी कापसाची (रेगूर) मृदा आढळते; जांभी मृदा प्रामुख्याने रत्नागिरी, सिंधुदुर्ग व सह्याद्रीच्या अतिवृष्टी प्रदेशात आढळते."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q021",
+      "section": "geography",
+      "topic": "geomorphology",
+      "topicName": {
+        "en": "Geomorphology & Plate Tectonics",
+        "mr": "भूरूपशास्त्र व भूखंडवहन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2018-style",
+      "text": {
+        "en": "Which boundary/plate interaction is primarily responsible for the formation of the Himalayas?",
+        "mr": "हिमालय पर्वताची निर्मिती प्रामुख्याने कोणत्या भूखंडीय सीमेच्या क्रियेमुळे झाली?"
+      },
+      "options": {
+        "en": [
+          "Continental–Continental convergence (Indian and Eurasian plates)",
+          "Oceanic–Oceanic divergence",
+          "Transform fault sliding",
+          "Hotspot intraplate volcanism"
+        ],
+        "mr": [
+          "भूखंडीय–भूखंडीय अभिसरण (भारतीय व युरेशियन भूपट्ट)",
+          "महासागरी–महासागरी अपसरण",
+          "रूपांतरित प्रस्तरभंग",
+          "हॉटस्पॉट ज्वालामुखी"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The Himalayas formed along a continent–continent convergent boundary where the northward-drifting Indian plate collided with the Eurasian plate, uplifting Tethyan marine sediments.",
+        "mr": "भारतीय भूपट्ट उत्तरेकडे सरकून युरेशियन भूपट्टाला धडकल्याने (भूखंडीय–भूखंडीय अभिसरण) टेथिस सागरातील गाळाचे वलीकरण होऊन हिमालय निर्माण झाला."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q022",
+      "section": "geography",
+      "topic": "world-geography",
+      "topicName": {
+        "en": "World Physical Geography",
+        "mr": "जगाचा प्राकृतिक भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2022-style",
+      "text": {
+        "en": "Match the following ocean currents with their thermal nature & ocean basin:\n(A) Humboldt (Peru) Current — 1. Warm current, North Atlantic\n(B) Kuroshio Current — 2. Cold current, South Pacific\n(C) Gulf Stream — 3. Warm current, North Pacific\n(D) Benguela Current — 4. Cold current, South Atlantic",
+        "mr": "महासागरी प्रवाह आणि त्यांचे स्वरूप व स्थान यांच्या जोड्या लावा:\n(अ) हम्बोल्ट (पेरू) प्रवाह — १. उष्ण प्रवाह, उत्तर अटलांटिक\n(ब) कुरोशिओ प्रवाह — २. शीत प्रवाह, दक्षिण पॅसिफिक\n(क) गल्फ स्ट्रीम — ३. उष्ण प्रवाह, उत्तर पॅसिफिक\n(ड) बेंग्वेला प्रवाह — ४. शीत प्रवाह, दक्षिण अटलांटिक"
+      },
+      "options": {
+        "en": [
+          "A-3, B-2, C-1, D-4",
+          "A-2, B-3, C-1, D-4",
+          "A-2, B-1, C-3, D-4",
+          "A-4, B-3, C-1, D-2"
+        ],
+        "mr": [
+          "अ-३, ब-२, क-१, ड-४",
+          "अ-२, ब-३, क-१, ड-४",
+          "अ-२, ब-१, क-३, ड-४",
+          "अ-४, ब-३, क-१, ड-२"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Humboldt/Peru is a cold current off South America's west coast (South Pacific); Kuroshio is a warm North Pacific current off Japan; Gulf Stream is warm in the North Atlantic; Benguela is cold off southwest Africa (South Atlantic).",
+        "mr": "हम्बोल्ट (पेरू): शीत प्रवाह, दक्षिण पॅसिफिक; कुरोशिओ: उष्ण प्रवाह, उत्तर पॅसिफिक; गल्फ स्ट्रीम: उष्ण प्रवाह, उत्तर अटलांटिक; बेंग्वेला: शीत प्रवाह, दक्षिण अटलांटिक."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q023",
+      "section": "geography",
+      "topic": "india-physiography",
+      "topicName": {
+        "en": "Indian Physiography",
+        "mr": "भारताची प्राकृतिक रचना"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2020-style",
+      "text": {
+        "en": "The 'Nine Degree Channel' separates which two Indian island territories/islands?",
+        "mr": "'नऊ अंश जलवाहिनी' (Nine Degree Channel) खालीलपैकी कोणत्या दोन भारतीय बेटांना वेगळे करते?"
+      },
+      "options": {
+        "en": [
+          "South Andaman and Little Andaman",
+          "Little Andaman and Car Nicobar",
+          "Minicoy and main Lakshadweep (Suheli/Kalpeni)",
+          "Great Nicobar and Sumatra"
+        ],
+        "mr": [
+          "दक्षिण अंदमान व लिटिल अंदमान",
+          "लिटिल अंदमान व कार निकोबार",
+          "मिनिकॉय व मुख्य लक्षद्वीप बेटे",
+          "ग्रेट निकोबार व सुमात्रा"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The Nine Degree Channel separates Minicoy Island from the main Lakshadweep archipelago; the Eight Degree Channel separates Minicoy from the Maldives; the Ten Degree Channel separates Little Andaman from Car Nicobar.",
+        "mr": "नऊ अंश जलवाहिनी मिनिकॉय बेटाला मुख्य लक्षद्वीप समूहापासून वेगळे करते; ८° मिनिकॉय–मालदीव व १०° अंदमान–निकोबार वेगळे करते."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q024",
+      "section": "geography",
+      "topic": "mh-districts",
+      "topicName": {
+        "en": "Administrative Geography of Maharashtra",
+        "mr": "महाराष्ट्राचा प्रशासकीय भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2024-style",
+      "text": {
+        "en": "Which of the following pairs of Maharashtra administrative divisions and number of districts is INCORRECT?",
+        "mr": "महाराष्ट्रातील प्रशासकीय विभाग व त्यातील जिल्ह्यांची संख्या यांची कोणती जोडी चुकीची आहे?"
+      },
+      "options": {
+        "en": [
+          "Konkan Division — 7 districts",
+          "Pune Division — 5 districts",
+          "Chhatrapati Sambhajinagar Division — 8 districts",
+          "Nagpur Division — 5 districts"
+        ],
+        "mr": [
+          "कोकण विभाग — ७ जिल्हे",
+          "पुणे विभाग — ५ जिल्हे",
+          "छत्रपती संभाजीनगर विभाग — ८ जिल्हे",
+          "नागपूर विभाग — ५ जिल्हे"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Maharashtra's 36 districts fall into 6 divisions: Konkan (7), Chhatrapati Sambhajinagar/Aurangabad (8), Nagpur (6: Nagpur, Wardha, Bhandara, Gondia, Chandrapur, Gadchiroli), Pune (5), Nashik (5), and Amravati (5). Thus 'Nagpur Division — 5 districts' is incorrect.",
+        "mr": "नागपूर प्रशासकीय विभागात ५ नव्हे तर ६ जिल्हे (नागपूर, वर्धा, भंडारा, गोंदिया, चंद्रपूर, गडचिरोली) आहेत; कोकण ७, छ. संभाजीनगर ८, पुणे/नाशिक/अमरावती प्रत्येकी ५ जिल्हे."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q025",
+      "section": "geography",
+      "topic": "demographics-census",
+      "topicName": {
+        "en": "Population & Urbanization Geography",
+        "mr": "लोकसंख्या व नागरीकरण भूगोल"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2021-style",
+      "text": {
+        "en": "As per the 2011 Census of India, which statement about Maharashtra's demographic indicators is correct?",
+        "mr": "२०११ च्या जनगणनेनुसार महाराष्ट्राच्या लोकसंख्याविषयक निर्देशांकाबाबत कोणते विधान बरोबर आहे?"
+      },
+      "options": {
+        "en": [
+          "Maharashtra ranked second in total population in India after Uttar Pradesh, with a state sex ratio of 929.",
+          "Gadchiroli had the highest population density among Maharashtra districts.",
+          "Maharashtra's child sex ratio (0–6 years) increased sharply compared to 2001.",
+          "Maharashtra's urban population share was below 35%."
+        ],
+        "mr": [
+          "लोकसंख्येत महाराष्ट्र भारतात उत्तर प्रदेशनंतर दुसऱ्या क्रमांकावर असून राज्याचे लिंगगुणोत्तर ९२९ होते.",
+          "गडचिरोली जिल्ह्याची लोकसंख्येची घनता राज्यात सर्वाधिक होती.",
+          "२००१ च्या तुलनेत २०११ मध्ये महाराष्ट्राचे बाल लिंगगुणोत्तर (०–६ वर्षे) मोठ्या प्रमाणात वाढले.",
+          "महाराष्ट्रातील नागरी लोकसंख्येचे प्रमाण ३५% पेक्षा कमी होते."
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Per Census 2011, Maharashtra (11.24 crore, ~9.28% of India) ranked 2nd after UP, with overall sex ratio 929 (child sex ratio fell from 913 in 2001 to 894 in 2011), urbanization 45.2%, and Gadchiroli had the lowest density (74/sq km).",
+        "mr": "२०११ जनगणनेनुसार महाराष्ट्र लोकसंख्येत देशात दुसरा (११.२४ कोटी) व लिंगगुणोत्तर ९२९ होते. बाल लिंगगुणोत्तर घसरून ८९४ झाले, नागरीकरण ४५.२% व गडचिरोलीची घनता सर्वात कमी (७४) होती."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q026",
+      "section": "geography",
+      "topic": "india-agriculture",
+      "topicName": {
+        "en": "Agriculture & Cropping Patterns",
+        "mr": "कृषी व पीक पद्धती"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2020-style",
+      "text": {
+        "en": "Consider the following statements about agro-climatic features of Maharashtra:\nI. Around 80%+ of Maharashtra's net sown area depends primarily on monsoon rainfall rather than perennial canal irrigation.\nII. The eastern Vidarbha districts (Bhandara, Gondia, Chandrapur, Gadchiroli) are the major rice-producing belt of Maharashtra alongside Konkan.\nWhich statement(s) is/are correct?",
+        "mr": "महाराष्ट्राच्या कृषी-हवामान वैशिष्ट्यांबाबत खालील विधाने विचारात घ्या:\nI. महाराष्ट्रातील सुमारे ८०% पेक्षा अधिक निव्वळ लागवड क्षेत्र प्रामुख्याने मान्सूनच्या पावसावर अवलंबून आहे.\nII. कोकणासोबतच पूर्व विदर्भातील (भंडारा, गोंदिया, चंद्रपूर, गडचिरोली) जिल्हे राज्यातील प्रमुख भात उत्पादक पट्टा आहेत.\nवरीलपैकी कोणते विधान बरोबर आहे?"
+      },
+      "options": {
+        "en": [
+          "Only I",
+          "Both I and II",
+          "Only II",
+          "Neither I nor II"
+        ],
+        "mr": [
+          "फक्त I",
+          "I व II दोन्ही",
+          "फक्त II",
+          "दोन्ही नाही"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Both statements are accurate: over four-fifths of Maharashtra's cropped area is rainfed (subject to frequent Marathwada/rain-shadow drought), and Konkan + eastern Vidarbha (high rainfall, Wainganga basin) form Maharashtra's primary paddy belt.",
+        "mr": "दोन्ही विधाने बरोबर आहेत. राज्यातील निव्वळ पेरणी क्षेत्रापैकी ८०% पेक्षा अधिक क्षेत्र पावसावर (कोरडवाहू) अवलंबून असून कोकण व पूर्व विदर्भ हे प्रमुख भात उत्पादक पट्टे आहेत."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q027",
+      "section": "geography",
+      "topic": "indian-rivers",
+      "topicName": {
+        "en": "Indian Drainage System",
+        "mr": "भारतीय नदीप्रणाली"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2022-style",
+      "text": {
+        "en": "Which river cuts across the Tropic of Cancer twice in India?",
+        "mr": "भारतातील कोणती नदी कर्कवृत्ताला दोनदा ओलांडते?"
+      },
+      "options": {
+        "en": [
+          "Narmada River",
+          "Tapi River",
+          "Mahi River",
+          "Chambal River"
+        ],
+        "mr": [
+          "नर्मदा नदी",
+          "तापी नदी",
+          "माही नदी",
+          "चंबळ नदी"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Originating in Madhya Pradesh's Vindhyan range, the Mahi River flows northwards through Rajasthan (crossing the Tropic of Cancer) and turns southwards into Gujarat (crossing it a second time) before draining into the Gulf of Khambhat.",
+        "mr": "मध्य प्रदेशात उगम पावणारी माही नदी राजस्थानातून उत्तरेकडे जाताना व पुन्हा गुजरातमधून खंभातच्या आखाताकडे वळताना कर्कवृत्ताला दोन वेळा ओलांडते."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q028",
+      "section": "geography",
+      "topic": "solar-earth",
+      "topicName": {
+        "en": "Astronomical & Earth Geography",
+        "mr": "पृथ्वी व सौरमालेचा भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2019-style",
+      "text": {
+        "en": "Which of the following factors causes the apparent shift of the Overhead Sun between the Tropic of Cancer and the Tropic of Capricorn during a year?",
+        "mr": "वर्षभरात सूर्याचे भासमान उत्तरायण व दक्षिणायन कर्कवृत्त व मकरवृत्त दरम्यान कशामुळे घडते?"
+      },
+      "options": {
+        "en": [
+          "Earth's rotation on its axis from west to east",
+          "Atmospheric refraction at the poles",
+          "Eccentricity of the Moon's orbit",
+          "Tilt of Earth's rotational axis (23.5°) combined with its revolution around the Sun"
+        ],
+        "mr": [
+          "पृथ्वीचे स्वतःभोवती पश्चिमेकडून पूर्वेकडे परिवलन",
+          "ध्रुवांजवळील वातावरणीय अपवर्तन",
+          "चंद्राच्या कक्षेची लंबवर्तुळाकारता",
+          "पृथ्वीच्या अक्षाचा २३.५° कल आणि सूर्याभोवतीचे परिभ्रमण"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Seasons and the solstices (21 June / 22 December) arise because Earth's axis stays tilted at ~23.5° relative to the orbital plane throughout its annual revolution around the Sun.",
+        "mr": "पृथ्वीचा अक्ष कक्षा प्रतलाशी २३.५° कललेला राहून ती सूर्याभोवती परिभ्रमण करत असल्याने ऋतुचक्र व उत्तरायण-दक्षिणायन घडते."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q029",
+      "section": "geography",
+      "topic": "natural-resources-india",
+      "topicName": {
+        "en": "Minerals & Energy of India",
+        "mr": "भारतातील खनिज व ऊर्जासंपत्ती"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2021-style",
+      "text": {
+        "en": "Consider the following pairs of nuclear power stations and Indian states:\n1. Tarapur — Maharashtra\n2. Kaiga — Karnataka\n3. Kakrapar — Gujarat\n4. Kudankulam — Andhra Pradesh\nHow many of the above pairs are correctly matched?",
+        "mr": "भारतातील अणुऊर्जा केंद्रे व राज्ये यांच्या जोड्या विचारात घ्या:\n१. तारापूर — महाराष्ट्र\n२. कैगा — कर्नाटक\n३. काकरापार — गुजरात\n४. कुडनकुलम — आंध्र प्रदेश\nवरीलपैकी किती जोड्या बरोबर आहेत?"
+      },
+      "options": {
+        "en": [
+          "Only three pairs",
+          "Only two pairs",
+          "All four pairs",
+          "Only one pair"
+        ],
+        "mr": [
+          "फक्त तीन जोड्या",
+          "फक्त दोन जोड्या",
+          "सर्व चार जोड्या",
+          "फक्त एक जोडी"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Pairs 1, 2, and 3 are correct (Tarapur in Palghar/Maharashtra, Kaiga in Karnataka, Kakrapar in Gujarat). Pair 4 is incorrect: Kudankulam Nuclear Power Plant is in Tirunelveli district, Tamil Nadu (not Andhra Pradesh). Thus only three pairs are correct.",
+        "mr": "१, २ व ३ या तीन जोड्या बरोबर आहेत (तारापूर-महाराष्ट्र, कैगा-कर्नाटक, काकरापार-गुजरात). कुडनकुलम प्रकल्प तामिळनाडूमध्ये आहे (आंध्र प्रदेश नव्हे). म्हणून फक्त तीन जोड्या बरोबर."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q030",
+      "section": "geography",
+      "topic": "mh-transport-ports",
+      "topicName": {
+        "en": "Transport & Ports of Maharashtra",
+        "mr": "महाराष्ट्रातील वाहतूक व बंदरे"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2024-style",
+      "text": {
+        "en": "Which coastal site in Palghar district of Maharashtra has been approved by the Union Cabinet as India's major deep-draft all-weather greenfield port?",
+        "mr": "महाराष्ट्रातील पालघर जिल्ह्यातील कोणत्या किनारी ठिकाणी केंद्र सरकारने भारताचे नवीन प्रमुख खोल समुद्रातील बंदर (Major Greenfield Port) मंजूर केले आहे?"
+      },
+      "options": {
+        "en": [
+          "Dighi Port",
+          "Vadhavan Port",
+          "Jaigad Port",
+          "Redi Port"
+        ],
+        "mr": [
+          "दिघी बंदर",
+          "वाढवण बंदर",
+          "जयगड बंदर",
+          "रेडी बंदर"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Vadhavan Port (Dahanu taluka, Palghar district, Maharashtra) was approved as India's 13th major port (deep-draft ~20 m natural draft), developed as a JV between JNPA and Maharashtra Maritime Board.",
+        "mr": "पालघर जिल्ह्यातील डहाणू तालुक्यातील 'वाढवण बंदर' हे भारताचे प्रमुख खोल समुद्रातील ग्रीनफिल्ड बंदर म्हणून मंजूर झाले असून जेएनपीए आणि महाराष्ट्र सागरी मंडळ यांच्या संयुक्त विद्यमाने विकसित होत आहे."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q031",
+      "section": "polity",
+      "topic": "preamble-salient",
+      "topicName": {
+        "en": "Constitution & Preamble",
+        "mr": "राज्यघटना व सरनामा"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2020-style",
+      "text": {
+        "en": "In the Kesavananda Bharati case (1973), the Supreme Court overruled its earlier Golaknath verdict and held that:\nI. The Preamble is an integral part of the Constitution and can be amended under Article 368.\nII. Parliament cannot alter the 'Basic Structure' of the Constitution.\nWhich statement(s) is/are correct?",
+        "mr": "केशवानंद भारती खटल्यात (१९७३) सर्वोच्च न्यायालयाने गोलकनाथ निकाल रद्दबातल ठरवून खालीलपैकी कोणते तत्त्व मांडले?\nI. सरनामा (उद्देशिका) हा संविधानाचा अविभाज्य भाग असून कलम ३६८ अन्वये त्यात दुरुस्ती करता येते.\nII. संसद संविधानाच्या 'मूलभूत रचनेत' (Basic Structure) बदल करू शकत नाही.\nवरीलपैकी कोणते विधान बरोबर आहे?"
+      },
+      "options": {
+        "en": [
+          "Only I",
+          "Only II",
+          "Both I and II",
+          "Neither I nor II"
+        ],
+        "mr": [
+          "फक्त I",
+          "फक्त II",
+          "I व II दोन्ही",
+          "दोन्ही नाही"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "In Kesavananda Bharati v. State of Kerala (1973), a 13-judge bench held (7–6) that the Preamble is part of the Constitution and Parliament's amending power under Article 368 cannot destroy its Basic Structure.",
+        "mr": "१९७३ च्या केशवानंद भारती खटल्यात १३ न्यायाधीशांच्या पीठाने निर्णय दिला की उद्देशिका संविधानाचा भाग आहे आणि कलम ३६८ द्वारे संसद मूलभूत रचनेला धक्का लावू शकत नाही."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q032",
+      "section": "polity",
+      "topic": "fundamental-rights",
+      "topicName": {
+        "en": "Fundamental Rights",
+        "mr": "मूलभूत हक्क"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2022-style",
+      "text": {
+        "en": "Which of the following Fundamental Rights under the Indian Constitution are available ONLY to Indian citizens (and not to foreigners)?\n1. Article 15 (Prohibition of discrimination)\n2. Article 19 (Six freedoms)\n3. Article 21 (Protection of life and personal liberty)\n4. Article 29 (Protection of interests of minorities)",
+        "mr": "भारतीय संविधानातील खालीलपैकी कोणते मूलभूत हक्क केवळ भारतीय नागरिकांनाच उपलब्ध आहेत (परकीयांना नाहीत)?\n१. कलम १५ (भेदभाव प्रतिबंध)\n२. कलम १९ (सहा स्वातंत्र्ये)\n३. कलम २१ (जीवित व व्यक्तिगत स्वातंत्र्य)\n४. कलम २९ (अल्पसंख्याकांच्या हितांचे संरक्षण)"
+      },
+      "options": {
+        "en": [
+          "Only 1 and 2",
+          "1, 2, 3 and 4",
+          "Only 2, 3 and 4",
+          "Only 1, 2 and 4"
+        ],
+        "mr": [
+          "फक्त १ व २",
+          "१, २, ३ व ४",
+          "फक्त २, ३ व ४",
+          "फक्त १, २ व ४"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Articles 15, 16, 19, 29, and 30 belong exclusively to citizens of India. Articles 14, 20, 21, 21A, 22, 23, 24, 25, 26, 27, and 28 apply to all persons (citizens as well as foreigners except enemy aliens).",
+        "mr": "कलम १५, १६, १९, २९ व ३० हे मूलभूत हक्क केवळ भारतीय नागरिकांनाच आहेत; तर कलम १४, २०, २१, २१ए, २२–२८ हे सर्व व्यक्तींना (नागरिक व परकीय) उपलब्ध आहेत."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q033",
+      "section": "polity",
+      "topic": "dpsp-duties",
+      "topicName": {
+        "en": "DPSP & Fundamental Duties",
+        "mr": "मार्गदर्शक तत्त्वे व मूलभूत कर्तव्ये"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2021-style",
+      "text": {
+        "en": "Which Constitutional Amendment inserted Article 43B (Promotion of Co-operative Societies) in Part IV (Directive Principles of State Policy) and Part IXB?",
+        "mr": "कोणत्या घटनादुरुस्तीने मार्गदर्शक तत्त्वांमध्ये कलम ४३ब (सहकारी संस्थांना प्रोत्साहन) आणि भाग ९ब संविधानात समाविष्ट केला?"
+      },
+      "options": {
+        "en": [
+          "97th Amendment Act, 2011",
+          "73rd Amendment Act, 1992",
+          "86th Amendment Act, 2002",
+          "42nd Amendment Act, 1976"
+        ],
+        "mr": [
+          "९७ वी घटनादुरुस्ती, २०११",
+          "७३ वी घटनादुरुस्ती, १९९२",
+          "८६ वी घटनादुरुस्ती, २००२",
+          "४२ वी घटनादुरुस्ती, १९७६"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The 97th Constitutional Amendment Act, 2011 added cooperative societies to Article 19(1)(c), inserted Article 43B in DPSP, and added Part IXB (Articles 243ZH–243ZT).",
+        "mr": "९७ व्या घटनादुरुस्ती कायद्याने (२०११) कलम १९(१)(क) मध्ये सहकारी संस्थांचा समावेश केला, मार्गदर्शक तत्त्वांत कलम ४३ब आणि भाग ९ब जोडला."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q034",
+      "section": "polity",
+      "topic": "union-executive",
+      "topicName": {
+        "en": "President, PM & Parliament",
+        "mr": "राष्ट्रपती, पंतप्रधान व संसद"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2023-style",
+      "text": {
+        "en": "Consider the following statements regarding Money Bills under Article 110 of the Constitution of India:\nI. A Money Bill can only be introduced in the Lok Sabha with the prior recommendation of the President.\nII. The Rajya Sabha can amend or reject a Money Bill, triggering a joint sitting under Article 108.\nWhich statement(s) is/are correct?",
+        "mr": "कलम ११० अंतर्गत धनविधेयकाबाबत (Money Bill) खालील विधाने विचारात घ्या:\nI. धनविधेयक राष्ट्रपतींच्या पूर्वपरवानगीने केवळ लोकसभेतच मांडता येते.\nII. राज्यसभा धनविधेयकात दुरुस्ती किंवा ते नामंजूर करू शकते आणि त्यावरून कलम १०८ अन्वये संयुक्त बैठक बोलवली जाऊ शकते.\nवरीलपैकी कोणते विधान बरोबर आहे?"
+      },
+      "options": {
+        "en": [
+          "Only II",
+          "Only I",
+          "Both I and II",
+          "Neither I nor II"
+        ],
+        "mr": [
+          "फक्त II",
+          "फक्त I",
+          "I व II दोन्ही",
+          "दोन्ही नाही"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Statement I is correct. Statement II is incorrect: the Rajya Sabha cannot amend or reject a Money Bill (it must return it within 14 days with or without recommendations), and there is NO provision for a joint sitting under Article 108 for Money Bills or Constitutional Amendment Bills.",
+        "mr": "विधान I बरोबर आहे. विधान II चूक आहे कारण राज्यसभा धनविधेयक नाकारू किंवा त्यात दुरुस्ती करू शकत नाही (फक्त १४ दिवसांत शिफारशी देऊ शकते) आणि धनविधेयकावर कलम १०८ अन्वये संयुक्त बैठक होत नाही."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q035",
+      "section": "polity",
+      "topic": "judiciary",
+      "topicName": {
+        "en": "Supreme Court & High Courts",
+        "mr": "सर्वोच्च व उच्च न्यायालय"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2019-style",
+      "text": {
+        "en": "Under which Article of the Constitution can the Supreme Court issue writs (Habeas Corpus, Mandamus, Prohibition, Certiorari, Quo Warranto) for enforcement of Fundamental Rights?",
+        "mr": "मूलभूत हक्कांच्या अंमलबजावणीसाठी सर्वोच्च न्यायालय कोणत्या कलमान्वये पाच प्रकारचे प्राधिलेख (Writs) जारी करू शकते?"
+      },
+      "options": {
+        "en": [
+          "Article 136",
+          "Article 131",
+          "Article 32",
+          "Article 226"
+        ],
+        "mr": [
+          "कलम १३६",
+          "कलम १३१",
+          "कलम ३२",
+          "कलम २२६"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Article 32 empowers the Supreme Court to issue writs solely for Fundamental Rights (itself a Fundamental Right), whereas Article 226 empowers High Courts to issue writs for Fundamental Rights as well as ordinary legal rights.",
+        "mr": "सर्वोच्च न्यायालय कलम ३२ अन्वये केवळ मूलभूत हक्कांसाठी प्राधिलेख जारी करते; तर उच्च न्यायालय कलम २२६ अन्वये मूलभूत व इतर कायदेशीर हक्कांसाठीही प्राधिलेख जारी करू शकते."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q036",
+      "section": "polity",
+      "topic": "federalism-center-state",
+      "topicName": {
+        "en": "Centre–State Relations",
+        "mr": "केंद्र–राज्य संबंध"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2022-style",
+      "text": {
+        "en": "Which of the following subjects were transferred from the State List to the Concurrent List by the 42nd Constitutional Amendment Act, 1976?\n1. Education\n2. Forests\n3. Protection of wild animals and birds\n4. Police and Public Order",
+        "mr": "४२ व्या घटनादुरुस्तीने (१९७६) खालीलपैकी कोणते विषय राज्य सूचीतून समवर्ती सूचीत वर्ग केले?\n१. शिक्षण\n२. वने (जंगले)\n३. वन्य प्राणी व पक्षांचे संरक्षण\n४. पोलीस व कायदा-सुव्यवस्था"
+      },
+      "options": {
+        "en": [
+          "Only 1 and 2",
+          "1, 2, 3 and 4",
+          "Only 2, 3 and 4",
+          "Only 1, 2 and 3"
+        ],
+        "mr": [
+          "फक्त १ व २",
+          "१, २, ३ व ४",
+          "फक्त २, ३ व ४",
+          "फक्त १, २ व ३"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The 42nd Amendment moved five subjects from the State List to the Concurrent List: Education, Forests, Weights & Measures, Protection of wild animals and birds, and Administration of justice (below SC/HC). Police and Public Order remain in the State List.",
+        "mr": "४२ व्या घटनादुरुस्तीने शिक्षण, वने, वजन-मापे, वन्य प्राणी-पक्षी संरक्षण व न्यायप्रशासन हे ५ विषय समवर्ती सूचीत वर्ग केले. पोलीस व कायदा-सुव्यवस्था राज्य सूचीतच आहेत."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q037",
+      "section": "polity",
+      "topic": "state-legislature-mh",
+      "topicName": {
+        "en": "State Executive & Legislature",
+        "mr": "राज्य कार्यकारी व विधिमंडळ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2020-style",
+      "text": {
+        "en": "Regarding the Maharashtra Legislative Council (Vidhan Parishad), what fraction of its members is elected by local bodies such as Municipalities and Zilla Parishads under Article 171?",
+        "mr": "कलम १७१ नुसार महाराष्ट्र विधान परिषदेच्या एकूण सदस्यसंख्येपैकी किती सदस्य नगरपालिका व जिल्हा परिषदा यांसारख्या स्थानिक स्वराज्य संस्थांमधून निवडले जातात?"
+      },
+      "options": {
+        "en": [
+          "1/3rd of members",
+          "1/6th of members",
+          "1/12th of members",
+          "1/4th of members"
+        ],
+        "mr": [
+          "एकूण सदस्यांच्या १/३",
+          "एकूण सदस्यांच्या १/६",
+          "एकूण सदस्यांच्या १/१२",
+          "एकूण सदस्यांच्या १/४"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Under Article 171(3), Vidhan Parishad composition is: 1/3 elected by MLAs, 1/3 by local bodies (municipalities/district boards), 1/12 by graduates, 1/12 by teachers, and 1/6 nominated by the Governor.",
+        "mr": "कलम १७१(३) नुसार विधान परिषदेत १/३ आमदार, १/३ स्थानिक स्वराज्य संस्था, १/१२ पदवीधर, १/१२ शिक्षक मतदारसंघ व १/६ राज्यपालांद्वारे नामनिर्देशित सदस्य असतात."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q038",
+      "section": "polity",
+      "topic": "panchayati-raj",
+      "topicName": {
+        "en": "Panchayati Raj & Urban Governance",
+        "mr": "पंचायती राज व स्थानिक शासन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2024-style",
+      "text": {
+        "en": "In Maharashtra, which 1961 committee recommended the three-tier Panchayati Raj structure with the Zilla Parishad as the strongest executive tier instead of the Panchayat Samiti?",
+        "mr": "महाराष्ट्रात १९६१ मध्ये कोणत्या समितीने पंचायत समितीऐवजी 'जिल्हा परिषद' हा सर्वाधिक अधिकार असलेला मुख्य स्तर ठेवून त्रिस्तरीय पंचायत राजची शिफारस केली?"
+      },
+      "options": {
+        "en": [
+          "Balwant Rai Mehta Committee",
+          "Vasantrao Naik Committee",
+          "L.N. Bongirwar Committee",
+          "P.B. Patil Committee"
+        ],
+        "mr": [
+          "बलवंतराय मेहता समिती",
+          "वसंतराव नाईक समिती",
+          "ल.ना. बोंगिरवार समिती",
+          "पी.बी. पाटील समिती"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Appointed by the Government of Maharashtra in 1960 (report 1961), the Vasantrao Naik Committee placed executive strength in the Zilla Parishad under the Maharashtra Zilla Parishads and Panchayat Samitis Act, 1961 (effective 1 May 1962).",
+        "mr": "१९६० मध्ये नेमलेल्या वसंतराव नाईक समितीने (अहवाल १९६१) बलवंतराय मेहता मॉडेलपेक्षा वेगळेपण ठेवत जिल्हा परिषदेला मुख्य कार्यकारी व बलवान स्तर करण्याची शिफारस केली; त्यानुसार १ मे १९६२ ला महाराष्ट्र पंचायत राज सुरू झाले."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q039",
+      "section": "polity",
+      "topic": "constitutional-bodies",
+      "topicName": {
+        "en": "Constitutional & Statutory Bodies",
+        "mr": "घटनात्मक व वैधानिक आयोग"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2018-style",
+      "text": {
+        "en": "Consider the following pairs of Constitutional Articles and bodies:\n1. Article 280 — Finance Commission\n2. Article 315 — Public Service Commissions (UPSC & SPSCs)\n3. Article 324 — Election Commission of India\n4. Article 338 — National Commission for Scheduled Tribes\nWhich pair is INCORRECT?",
+        "mr": "संविधानातील कलमे व आयोग यांच्या जोड्यांपैकी कोणती जोडी चुकीची आहे?\n१. कलम २८० — वित्त आयोग\n२. कलम ३१५ — लोकसेवा आयोग (UPSC व MPSC)\n३. कलम ३२४ — भारतीय निवडणूक आयोग\n४. कलम ३३८ — राष्ट्रीय अनुसूचित जमाती आयोग"
+      },
+      "options": {
+        "en": [
+          "Pair 1",
+          "Pair 2",
+          "Pair 4",
+          "Pair 3"
+        ],
+        "mr": [
+          "जोडी १",
+          "जोडी २",
+          "जोडी ४",
+          "जोडी ३"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Article 338 deals with the National Commission for Scheduled Castes (NCSC); the National Commission for Scheduled Tribes (NCST) is under Article 338A (inserted by the 89th Amendment Act, 2003).",
+        "mr": "कलम ३३८ हे राष्ट्रीय अनुसूचित जाती आयोगाशी (NCSC) संबंधित आहे; अनुसूचित जमाती आयोगासाठी (NCST) कलम ३३८अ (८९ वी घटनादुरुस्ती, २००३) आहे."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q040",
+      "section": "polity",
+      "topic": "emergency-provisions",
+      "topicName": {
+        "en": "Emergency Provisions",
+        "mr": "आणीबाणीच्या तरतुदी"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2021-style",
+      "text": {
+        "en": "After the 44th Constitutional Amendment Act, 1978, which two Fundamental Rights CANNOT be suspended even during a National Emergency under Article 359?",
+        "mr": "४४ व्या घटनादुरुस्ती कायद्यानुसार (१९७८) कलम ३५९ अंतर्गत राष्ट्रीय आणीबाणीच्या काळातही कोणते दोन मूलभूत हक्क निलंबित करता येत नाहीत?"
+      },
+      "options": {
+        "en": [
+          "Articles 14 and 19",
+          "Articles 19 and 21",
+          "Articles 25 and 26",
+          "Articles 20 and 21"
+        ],
+        "mr": [
+          "कलम १४ व १९",
+          "कलम १९ व २१",
+          "कलम २५ व २६",
+          "कलम २० व २१"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The 44th Amendment amended Article 359 to bar suspension of Articles 20 (protection in respect of conviction for offences) and 21 (protection of life and personal liberty) during any Emergency; additionally, Article 19 can only be suspended when emergency is declared on war or external aggression, not armed rebellion.",
+        "mr": "४४ व्या घटनादुरुस्तीने कलम ३५९ मध्ये बदल करून आणीबाणीतही कलम २० (अपराधांबाबत दोषी ठरवण्यापासून संरक्षण) व कलम २१ (जीवित व व्यक्तिगत स्वातंत्र्य) निलंबित करता येणार नाहीत अशी तरतूद केली."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q041",
+      "section": "polity",
+      "topic": "public-policy-rights",
+      "topicName": {
+        "en": "Rights Issues & Governance",
+        "mr": "हक्कविषयक कायदे व सुशासन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2022-style",
+      "text": {
+        "en": "Under the Right to Information (RTI) Act, 2005, within how many hours must information concerning the 'life or liberty of a person' be supplied by the Public Information Officer?",
+        "mr": "माहितीचा अधिकार (RTI) कायदा, २००५ अंतर्गत एखाद्या व्यक्तीच्या 'जीविताशी किंवा स्वातंत्र्याशी' संबंधित माहिती जनमाहिती अधिकाऱ्याने किती तासांत देणे बंधनकारक आहे?"
+      },
+      "options": {
+        "en": [
+          "48 hours",
+          "24 hours",
+          "72 hours",
+          "7 days"
+        ],
+        "mr": [
+          "४८ तासांत",
+          "२४ तासांत",
+          "७२ तासांत",
+          "७ दिवसांत"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Section 7(1) of the RTI Act, 2005 stipulates a normal limit of 30 days, reduced to 48 hours where the information requested concerns the life or liberty of a person.",
+        "mr": "माहिती अधिकार कायदा, २००५ च्या कलम ७(१) नुसार सामान्य माहिती ३० दिवसांत, तर जीविताशी किंवा स्वातंत्र्याशी संबंधित माहिती ४८ तासांत देणे बंधनकारक आहे."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q042",
+      "section": "polity",
+      "topic": "schedules-constitution",
+      "topicName": {
+        "en": "Schedules & Amendments",
+        "mr": "परिशिष्टे व घटनादुरुस्त्या"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2019-style",
+      "text": {
+        "en": "Which Constitutional Amendment added the 10th Schedule (Anti-Defection Law) and which later Amendment removed the one-third split exemption?",
+        "mr": "कोणत्या घटनादुरुस्तीने १० वे परिशिष्ट (पक्षांतर बंदी कायदा) जोडले आणि कोणत्या नंतरच्या घटनादुरुस्तीने १/३ सदस्य फुटीचा अपवाद रद्द केला?"
+      },
+      "options": {
+        "en": [
+          "44th Amendment (1978) and 86th Amendment (2002)",
+          "52nd Amendment (1985) and 91st Amendment (2003)",
+          "52nd Amendment (1985) and 97th Amendment (2011)",
+          "61st Amendment (1989) and 91st Amendment (2003)"
+        ],
+        "mr": [
+          "४४ वी (१९७८) व ८६ वी घटनादुरुस्ती (२००२)",
+          "५२ वी (१९८५) व ९१ वी घटनादुरुस्ती (२००३)",
+          "५२ वी (१९८५) व ९७ वी घटनादुरुस्ती (२०११)",
+          "६१ वी (१९८९) व ९१ वी घटनादुरुस्ती (२००३)"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The 52nd Amendment Act, 1985 inserted the 10th Schedule; the 91st Amendment Act, 2003 deleted Paragraph 3 (which had protected one-third splits), leaving only two-thirds mergers protected.",
+        "mr": "५२ व्या घटनादुरुस्तीने (१९८५) १० वे परिशिष्ट जोडले, तर ९१ व्या घटनादुरुस्तीने (२००३) १/३ फुटीचे संरक्षण काढून केवळ २/३ विलीनीकरणास मान्यता ठेवली."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q043",
+      "section": "polity",
+      "topic": "parliamentary-committees",
+      "topicName": {
+        "en": "Parliamentary Procedures & Committees",
+        "mr": "संसदीय कार्यपद्धती व समित्या"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2023-style",
+      "text": {
+        "en": "Regarding the Public Accounts Committee (PAC) of Parliament:\n1. It comprises 22 members — 15 from Lok Sabha and 7 from Rajya Sabha.\n2. A Minister cannot be elected as a member of the committee.\n3. By convention since 1967, the Chairperson is appointed from the Opposition.\nWhich of the above statements are correct?",
+        "mr": "संसदेच्या लोकलेखा समितीबाबत (PAC) खालील विधाने विचारात घ्या:\n१. या समितीत २२ सदस्य (लोकसभेतून १५ व राज्यसभेतून ७) असतात.\n२. कोणताही मंत्री या समितीचा सदस्य होऊ शकत नाही.\n३. १९६७ पासूनच्या परंपरेनुसार समितीचा अध्यक्ष विरोधी पक्षातून नेमला जातो.\nवरीलपैकी कोणती विधाने बरोबर आहेत?"
+      },
+      "options": {
+        "en": [
+          "Only 1 and 2",
+          "Only 2 and 3",
+          "1, 2 and 3",
+          "Only 1"
+        ],
+        "mr": [
+          "फक्त १ व २",
+          "फक्त २ व ३",
+          "१, २ व ३",
+          "फक्त १"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "All three statements are correct. The PAC examines CAG audit reports on Union Government accounts; no minister can serve on it, and since 1967 its Chairperson is by convention from the Opposition.",
+        "mr": "तिन्ही विधाने बरोबर आहेत. लोकलेखा समितीत २२ सदस्य असतात, मंत्री सदस्य नसतात, आणि १९६७ पासून तिचा अध्यक्ष विरोधी पक्षातून निवडला जातो."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q044",
+      "section": "polity",
+      "topic": "women-reservation-amendment",
+      "topicName": {
+        "en": "Recent Constitutional Amendments",
+        "mr": "अलीकडील घटनादुरुस्त्या"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2024-style",
+      "text": {
+        "en": "The 106th Constitutional Amendment Act, 2023 (Nari Shakti Vandan Adhiniyam) provides 33% reservation for women in which bodies?",
+        "mr": "१०६ व्या घटनादुरुस्ती कायद्याने (२०२३ — नारी शक्ती वंदन अधिनियम) कोणत्या सभागृहांमध्ये महिलांसाठी ३३% आरक्षणाची तरतूद केली आहे?"
+      },
+      "options": {
+        "en": [
+          "Lok Sabha, Rajya Sabha, and State Legislative Councils",
+          "Panchayats and Municipalities only",
+          "Rajya Sabha and State Legislative Councils only",
+          "Lok Sabha, State Legislative Assemblies, and Delhi Legislative Assembly"
+        ],
+        "mr": [
+          "लोकसभा, राज्यसभा व राज्य विधान परिषदा",
+          "केवळ ग्रामपंचायती व नगरपालिका",
+          "केवळ राज्यसभा व विधान परिषदा",
+          "लोकसभा, राज्य विधानसभा व दिल्ली विधानसभा"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The 106th Amendment inserted Articles 330A, 332A, and amended 239AA to reserve one-third of seats for women in the Lok Sabha, State Legislative Assemblies, and the Legislative Assembly of NCT of Delhi (for 15 years after census & delimitation). It does not apply to Rajya Sabha or Vidhan Parishads.",
+        "mr": "१०६ व्या घटनादुरुस्तीने लोकसभा, सर्व राज्य विधानसभा व दिल्ली विधानसभेत महिलांसाठी १/३ जागा राखीव केल्या आहेत (राज्यसभा व विधान परिषदांना हे लागू नाही)."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q045",
+      "section": "polity",
+      "topic": "governance-mh",
+      "topicName": {
+        "en": "Maharashtra Governance & Lokayukta",
+        "mr": "महाराष्ट्र प्रशासन व लोकायुक्त"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2023-style",
+      "text": {
+        "en": "Which was the FIRST Indian state to establish the institution of Lokayukta through state legislation in 1971?",
+        "mr": "१९७१ मध्ये राज्याच्या कायद्याद्वारे 'लोकायुक्त' संस्था स्थापन करणारे भारतातील पहिले राज्य कोणते?"
+      },
+      "options": {
+        "en": [
+          "Maharashtra",
+          "Odisha",
+          "Rajasthan",
+          "Karnataka"
+        ],
+        "mr": [
+          "महाराष्ट्र",
+          "ओडिशा",
+          "राजस्थान",
+          "कर्नाटक"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Maharashtra was the first Indian state to establish the Lokayukta institution via the Maharashtra Lokayukta and Upa-Lokayuktas Act, 1971 (operational 1972; Odisha passed its Act in 1970 but implemented it later in 1983).",
+        "mr": "१९७१ मध्ये कायदा करून १९७२ मध्ये प्रत्यक्ष 'लोकायुक्त' संस्था स्थापन करणारे महाराष्ट्र हे भारतातील पहिले राज्य होते."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q046",
+      "section": "economy",
+      "topic": "national-income-gdp",
+      "topicName": {
+        "en": "National Income & Macro Indicators",
+        "mr": "राष्ट्रीय उत्पन्न व स्थूल निर्देशांक"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2020-style",
+      "text": {
+        "en": "Which of the following correctly describes the difference between Gross Domestic Product (GDP) at market prices and Net National Product (NNP) at factor cost?",
+        "mr": "बाजार भावावरील स्थूल देशांतर्गत उत्पादन (GDP at Market Price) आणि घटक खर्चावरील निव्वळ राष्ट्रीय उत्पादन (NNP at Factor Cost) यांच्यातील संबंध कोणता?"
+      },
+      "options": {
+        "en": [
+          "NNP at FC = GDP at MP − NFIA + Depreciation + Indirect Taxes",
+          "NNP at FC = GDP at MP + NFIA − Depreciation − Net Indirect Taxes",
+          "NNP at FC = GDP at MP + Subsidies − NFIA",
+          "NNP at FC = GDP at MP − Net Exports − Depreciation"
+        ],
+        "mr": [
+          "NNP (FC) = GDP (MP) − NFIA + घसारा + अप्रत्यक्ष कर",
+          "NNP (FC) = GDP (MP) + NFIA − घसारा − निव्वळ अप्रत्यक्ष कर",
+          "NNP (FC) = GDP (MP) + अनुदाने − NFIA",
+          "NNP (FC) = GDP (MP) − निव्वळ निर्यात − घसारा"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "To move from Gross to Net, subtract Depreciation; from Domestic to National, add Net Factor Income from Abroad (NFIA); and from Market Price to Factor Cost, subtract Net Indirect Taxes (Indirect Taxes − Subsidies).",
+        "mr": "स्थूलवरून निव्वळवर जाण्यासाठी घसारा वजा करावा; देशांतर्गतवरून राष्ट्रीयवर जाण्यासाठी NFIA मिळवावे; आणि बाजारभावावरून घटकखर्चावर जाण्यासाठी निव्वळ अप्रत्यक्ष कर वजा करावेत."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q047",
+      "section": "economy",
+      "topic": "monetary-policy-rbi",
+      "topicName": {
+        "en": "Monetary Policy & Banking",
+        "mr": "चलनविषयक धोरण व बँकिंग"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2022-style",
+      "text": {
+        "en": "Under the Liquidity Adjustment Facility (LAF) framework of the Reserve Bank of India:\nI. Repo Rate is the rate at which the RBI lends overnight/short-term funds to commercial banks against eligible collateral.\nII. Standing Deposit Facility (SDF), introduced in April 2022, serves as the floor of the LAF corridor WITHOUT requiring collateral from the RBI.\nWhich statement(s) is/are correct?",
+        "mr": "भारतीय रिझर्व्ह बँकेच्या तरलता समायोजन सुविधेबाबत (LAF) खालील विधाने विचारात घ्या:\nI. रेपो दर म्हणजे आरबीआय व्यापारी बँकांना पात्र तारणावर अल्पकालीन कर्ज ज्या दराने देते तो व्याजदर.\nII. एप्रिल २०२२ मध्ये सुरू झालेली स्टँडिंग डिपॉझिट फॅसिलिटी (SDF) आरबीआयकडून तारण न देताही LAF कॉरिडॉरचा तळ (Floor) म्हणून कार्य करते.\nवरीलपैकी कोणते विधान बरोबर आहे?"
+      },
+      "options": {
+        "en": [
+          "Only I",
+          "Only II",
+          "Both I and II",
+          "Neither I nor II"
+        ],
+        "mr": [
+          "फक्त I",
+          "फक्त II",
+          "I व II दोन्ही",
+          "दोन्ही नाही"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Both statements are correct. SDF allows banks to park excess liquidity with the RBI overnight without government securities collateral and replaced Fixed Rate Reverse Repo as the floor of the LAF corridor in April 2022.",
+        "mr": "दोन्ही विधाने बरोबर आहेत. एप्रिल २०२२ पासून तारणरहित स्टँडिंग डिपॉझिट फॅसिलिटी (SDF) हा LAF कॉरिडॉरचा तळ बनला असून रेपो दर धोरणात्मक दर आहे."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q048",
+      "section": "economy",
+      "topic": "fiscal-policy-frbm",
+      "topicName": {
+        "en": "Public Finance & Fiscal Deficit",
+        "mr": "सार्वजनिक वित्त व राजकोषीय तूट"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2021-style",
+      "text": {
+        "en": "In Union Budget accounting, what does 'Primary Deficit' represent?",
+        "mr": "केंद्रीय अर्थसंकल्पाच्या लेखांकनात 'प्राथमिक तूट' (Primary Deficit) म्हणजे काय?"
+      },
+      "options": {
+        "en": [
+          "Revenue Deficit minus Capital Expenditure",
+          "Budget Deficit minus Market Borrowings",
+          "Total Expenditure minus Tax Revenue",
+          "Fiscal Deficit minus Interest Payments on past debt"
+        ],
+        "mr": [
+          "महसुली तूट वजा भांडवली खर्च",
+          "अर्थसंकल्पीय तूट वजा बाजारी कर्जे",
+          "एकूण खर्च वजा कर महसूल",
+          "राजकोषीय तूट वजा मागील कर्जावरील व्याज देयके"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Primary Deficit = Fiscal Deficit − Interest Payments. A zero primary deficit indicates that government borrowing is solely required to service interest obligations on accumulated past debt.",
+        "mr": "प्राथमिक तूट = राजकोषीय तूट वजा व्याज देयके. सध्याच्या वर्षाचा खर्च भागवण्यासाठी किती निव्वळ कर्ज उचलावे लागते हे यातून स्पष्ट होते."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q049",
+      "section": "economy",
+      "topic": "finance-commission",
+      "topicName": {
+        "en": "16th Finance Commission",
+        "mr": "१६ वा वित्त आयोग"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2026-style",
+      "text": {
+        "en": "Who chairs the 16th Finance Commission of India constituted under Article 280 for the five-year award period beginning April 1, 2026?",
+        "mr": "१ एप्रिल २०२६ पासून पाच वर्षांच्या कालावधीसाठी कलम २८० अन्वये नेमलेल्या १६ व्या वित्त आयोगाचे अध्यक्ष कोण आहेत?"
+      },
+      "options": {
+        "en": [
+          "Dr. Arvind Panagariya",
+          "N.K. Singh",
+          "Dr. Y.V. Reddy",
+          "Bibek Debroy"
+        ],
+        "mr": [
+          "डॉ. अरविंद पनगडिया",
+          "एन.के. सिंग",
+          "डॉ. वाय.व्ही. रेड्डी",
+          "बिबेक देबरॉय"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Former NITI Aayog Vice Chairman Dr. Arvind Panagariya chairs the 16th Finance Commission (period 2026–2031), with Ritvik Ranjanam Pandey as Secretary.",
+        "mr": "नीती आयोगाचे माजी उपाध्यक्ष डॉ. अरविंद पनगडिया हे १६ व्या वित्त आयोगाचे (कालावधी २०२६–२०३१) अध्यक्ष आहेत."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q050",
+      "section": "economy",
+      "topic": "five-year-plans",
+      "topicName": {
+        "en": "Planning & Economic Reforms",
+        "mr": "नियोजन व आर्थिक सुधारणा"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2018-style",
+      "text": {
+        "en": "Consider the following pairs of Five-Year Plans and their primary growth models/architects:\n1. First Five-Year Plan (1951–56) — Harrod–Domar Model\n2. Second Five-Year Plan (1956–61) — P.C. Mahalanobis Model\n3. Fifth Five-Year Plan (1974–79) — D.D. Dhar / Garibi Hatao thrust\n4. Eighth Five-Year Plan (1992–97) — Rao–Manmohan Liberalisation era\nHow many pairs are correctly matched?",
+        "mr": "पंचवार्षिक योजना आणि त्यांचे प्रमुख आर्थिक प्रतिमान/वैशिष्ट्य यांच्या जोड्यांपैकी किती बरोबर आहेत?\n१. पहिली पंचवार्षिक योजना — हॅरॉड–डोमार प्रतिमान\n२. दुसरी पंचवार्षिक योजना — पी.सी. महालनोबिस प्रतिमान\n३. पाचवी पंचवार्षिक योजना — डी.डी. धर / गरिबी हटाव उद्देश\n४. आठवी पंचवार्षिक योजना — राव–मनमोहन उदारीकरण युग"
+      },
+      "options": {
+        "en": [
+          "Only two pairs",
+          "All four pairs",
+          "Only three pairs",
+          "Only one pair"
+        ],
+        "mr": [
+          "फक्त दोन जोड्या",
+          "सर्व चार जोड्या",
+          "फक्त तीन जोड्या",
+          "फक्त एक जोडी"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "All four pairs match standard Indian economic planning history: 1st (Harrod-Domar), 2nd (Mahalanobis heavy industry), 5th (D.D. Dhar, self-reliance & poverty eradication), 8th (indicative planning post-1991 LPG reforms).",
+        "mr": "चारही जोड्या बरोबर आहेत: पहिली (हॅरॉड-डोमार), दुसरी (महालनोबिस), पाचवी (डी.डी. धर व गरिबी निर्मूलन) आणि आठवी (१९९१ नंतरचे उदारीकरण व निर्देशात्मक नियोजन)."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q051",
+      "section": "economy",
+      "topic": "poverty-inequality",
+      "topicName": {
+        "en": "Poverty, Inclusion & Indices",
+        "mr": "दारिद्र्य, समावेशन व निर्देशांक"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2021-style",
+      "text": {
+        "en": "Which three equally weighted dimensions (measured via 10 indicators + 2 India-specific additions in NITI Aayog's National MPI) form the Multidimensional Poverty Index (MPI)?",
+        "mr": "बहुआयामी दारिद्र्य निर्देशांकात (MPI) समान भार असलेले कोणते तीन मुख्य आयाम (Dimensions) मोजले जातात?"
+      },
+      "options": {
+        "en": [
+          "Income, Employment, and Housing",
+          "Nutrition, Agricultural Output, and Trade",
+          "Health, Education, and Standard of Living",
+          "GDP per capita, Inflation, and Literacy"
+        ],
+        "mr": [
+          "उत्पन्न, रोजगार आणि निवास",
+          "पोषण, कृषी उत्पादन आणि व्यापार",
+          "आरोग्य, शिक्षण आणि राहणीमान स्तर",
+          "दरडोई उत्पन्न, महागाई आणि साक्षरता"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The global UNDP/OPHI MPI (and NITI Aayog's National MPI) covers three equal-weighted dimensions: Health (33.3%), Education (33.3%), and Standard of Living (33.3%).",
+        "mr": "MPI मध्ये आरोग्य (३३.३%), शिक्षण (३३.३%) आणि राहणीमान स्तर (३३.३%) हे तीन समान भार असलेले आयाम मोजले जातात."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q052",
+      "section": "economy",
+      "topic": "mh-economy-budget",
+      "topicName": {
+        "en": "Maharashtra Economy",
+        "mr": "महाराष्ट्राची अर्थव्यवस्था"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2024-style",
+      "text": {
+        "en": "Which sector contributes the LARGEST share (over 60%) to Maharashtra's Gross State Value Added (GSVA) according to recent Economic Surveys of Maharashtra?",
+        "mr": "महाराष्ट्राच्या आर्थिक पाहणी अहवालांनुसार राज्याच्या स्थूल राज्य मूल्यवर्धनात (GSVA) सर्वाधिक वाटा (६०% हून अधिक) कोणत्या क्षेत्राचा आहे?"
+      },
+      "options": {
+        "en": [
+          "Agriculture & Allied Activities",
+          "Industry (Manufacturing & Construction)",
+          "Mining & Quarrying",
+          "Services (Tertiary Sector)"
+        ],
+        "mr": [
+          "कृषी व संलग्न क्षेत्र",
+          "उद्योग क्षेत्र",
+          "खाणकाम क्षेत्र",
+          "सेवा क्षेत्र (तृतीयक क्षेत्र)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Maharashtra's Services sector consistently contributes around 61%–63% of GSVA (led by financial, real estate, IT, and trade services), followed by Industry (~25%–27%) and Agriculture & Allied (~11%–12%).",
+        "mr": "महाराष्ट्राच्या आर्थिक पाहणी अहवालात सेवा क्षेत्राचा वाटा सर्वाधिक (~६१%–६३%) आहे; त्याखालोखाल उद्योग (~२५%–२७%) व कृषी (~११%–१२%) क्षेत्रे आहेत."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q053",
+      "section": "economy",
+      "topic": "taxation-gst",
+      "topicName": {
+        "en": "Taxation & GST",
+        "mr": "करप्रणाली व वस्तू व सेवा कर"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2019-style",
+      "text": {
+        "en": "Which Constitutional Amendment created the Goods and Services Tax (GST) Council under Article 279A?",
+        "mr": "कोणत्या घटनादुरुस्ती कायद्यान्वये संविधानात कलम २७९अ अंतर्गत वस्तू व सेवा कर परिषद (GST Council) स्थापन केली?"
+      },
+      "options": {
+        "en": [
+          "101st Constitutional Amendment Act",
+          "100th Constitutional Amendment Act",
+          "99th Constitutional Amendment Act",
+          "103rd Constitutional Amendment Act"
+        ],
+        "mr": [
+          "१०१ वी घटनादुरुस्ती",
+          "१०० वी घटनादुरुस्ती",
+          "९९ वी घटनादुरुस्ती",
+          "१०३ वी घटनादुरुस्ती"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The 101st Constitutional Amendment Act, 2016 inserted Articles 246A, 269A, and 279A (GST Council, chaired by the Union Finance Minister). Note: 100th dealt with India–Bangladesh Land Boundary; 103rd added EWS reservation.",
+        "mr": "१०१ व्या घटनादुरुस्तीने (२०१६) कलम २४६अ, २६९अ व २७९अ (जीएसटी परिषद) संविधानात समाविष्ट केले."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q054",
+      "section": "economy",
+      "topic": "external-sector-bop",
+      "topicName": {
+        "en": "External Sector & BoP",
+        "mr": "बाह्य क्षेत्र व व्यवहारतोल"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2022-style",
+      "text": {
+        "en": "Consider the following items in India's Balance of Payments (BoP):\n1. Exports and imports of merchandise goods\n2. Net remittances by Indian diaspora abroad\n3. Foreign Direct Investment (FDI) equity inflows\nWhich of the above are recorded in the Current Account of BoP?",
+        "mr": "भारताच्या व्यवहारतोलातील (BoP) खालील घटकांचा विचार करा:\n१. वस्तूंची आयात आणि निर्यात\n२. अनिवासी भारतीयांकडून मायदेशी पाठवलेला पैसा (Remittances)\n३. थेट परकीय गुंतवणूक (FDI) समभाग प्रवाह\nवरीलपैकी कोणते घटक व्यवहारतोलाच्या 'चालू खात्यात' (Current Account) नोंदवले जातात?"
+      },
+      "options": {
+        "en": [
+          "Only 1",
+          "Only 1 and 2",
+          "Only 2 and 3",
+          "1, 2 and 3"
+        ],
+        "mr": [
+          "फक्त १",
+          "फक्त १ व २",
+          "फक्त २ व ३",
+          "१, २ व ३"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The Current Account records merchandise trade (visibles), services, and primary/secondary income transfers such as diaspora remittances. FDI, FPI, and ECB loans belong to the Capital Account.",
+        "mr": "वस्तूंचा व्यापार (१) व सेवा/रेमिटन्स (२) हे व्यवहारतोलाच्या चालू खात्यात (Current Account) येतात; तर FDI (३), FPI व परकीय कर्जे भांडवली खात्यात (Capital Account) नोंदवली जातात."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q055",
+      "section": "economy",
+      "topic": "sustainable-development",
+      "topicName": {
+        "en": "Sustainable Development Goals (SDGs)",
+        "mr": "शाश्वत विकास उद्दिष्टे"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2023-style",
+      "text": {
+        "en": "How many Sustainable Development Goals (SDGs) and targets were adopted by the UN General Assembly in the 2030 Agenda for Sustainable Development (2015)?",
+        "mr": "संयुक्त राष्ट्र आमसभेने २०१५ मध्ये स्वीकारलेल्या '२०३० शाश्वत विकास अजेंड्या'मध्ये एकूण किती शाश्वत विकास उद्दिष्टे (SDGs) व उप-उद्दिष्टे (Targets) आहेत?"
+      },
+      "options": {
+        "en": [
+          "8 Goals and 21 Targets",
+          "15 Goals and 120 Targets",
+          "17 Goals and 169 Targets",
+          "20 Goals and 200 Targets"
+        ],
+        "mr": [
+          "८ उद्दिष्टे व २१ उप-उद्दिष्टे",
+          "१५ उद्दिष्टे व १२० उप-उद्दिष्टे",
+          "१७ उद्दिष्टे व १६९ उप-उद्दिष्टे",
+          "२० उद्दिष्टे व २०० उप-उद्दिष्टे"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Transforming Our World: The 2030 Agenda (effective 1 January 2016) replaced the 8 MDGs with 17 SDGs and 169 targets.",
+        "mr": "२०१५ मध्ये स्वीकारलेल्या २०३० शाश्वत विकास कार्यक्रमात ८ MDGs ऐवजी १७ SDGs आणि १६९ उप-उद्दिष्टे निश्चित करण्यात आली आहेत."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q056",
+      "section": "economy",
+      "topic": "demographics-dividend",
+      "topicName": {
+        "en": "Employment & Demographic Dividend",
+        "mr": "रोजगार व लोकसंख्या लाभांश"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2020-style",
+      "text": {
+        "en": "What does 'Disguised Unemployment', widely observed in Indian subsistence agriculture, specifically mean?",
+        "mr": "भारतीय शेतीमध्ये मोठ्या प्रमाणावर आढळणाऱ्या 'प्रच्छन्न बेरोजगारी'चा (Disguised Unemployment) नेमका अर्थ काय?"
+      },
+      "options": {
+        "en": [
+          "Workers are unemployed only during monsoon offseason",
+          "Industrial automation replaces skilled engineers",
+          "Highly educated youth refuse manual jobs",
+          "More workers are engaged than actually required, so the marginal productivity of extra labour is zero"
+        ],
+        "mr": [
+          "कामगार केवळ पावसाळ्यानंतरच्या हंगामात बेरोजगार असतात",
+          "यांत्रिकीकरणामुळे अभियंते बेरोजगार होतात",
+          "उच्चशिक्षित तरुण शारीरिक श्रम नाकारतात",
+          "गरजेपेक्षा जास्त कामगार कामात गुंतलेले असल्याने अतिरिक्त श्रमाची सीमांत उत्पादकता शून्य असते"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Disguised (hidden) unemployment occurs when removing surplus workers from a task (like small family farms) does not reduce total output — marginal productivity of labour equals zero.",
+        "mr": "गरजेपेक्षा जास्त कामगार शेतीत गुंतलेले असल्यास काही कामगार काढून घेतले तरी एकूण उत्पादनात घट होत नाही (अतिरिक्त श्रमाची सीमांत उत्पादकता शून्य असते), याला प्रच्छन्न बेरोजगारी म्हणतात."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q057",
+      "section": "economy",
+      "topic": "social-schemes-india",
+      "topicName": {
+        "en": "Social Sector Initiatives",
+        "mr": "सामाजिक क्षेत्र योजना"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2023-style",
+      "text": {
+        "en": "Consider the following statements about the Pradhan Mantri Jan Dhan Yojana (PMJDY):\n1. It was launched nationwide in August 2014 to expand universal banking access.\n2. Eligible RuPay debit cardholders under PMJDY receive an accidental insurance cover (enhanced to ₹2 lakh for accounts opened after 28 Aug 2018).\nWhich statement(s) is/are correct?",
+        "mr": "प्रधानमंत्री जन धन योजनेबाबत (PMJDY) खालील विधाने विचारात घ्या:\n१. सर्वसमावेशक बँकिंग सुविधेसाठी ऑगस्ट २०१४ मध्ये ही योजना देशभरात सुरू करण्यात आली.\n२. पात्र रूपे (RuPay) कार्डधारकांना या अंतर्गत अपघात विमा संरक्षण मिळते (२८ ऑगस्ट २०१८ नंतरच्या खात्यांसाठी ₹२ लाखपर्यंत).\nवरीलपैकी कोणते विधान बरोबर आहे?"
+      },
+      "options": {
+        "en": [
+          "Both 1 and 2",
+          "Only 2",
+          "Only 1",
+          "Neither 1 nor 2"
+        ],
+        "mr": [
+          "१ व २ दोन्ही",
+          "फक्त २",
+          "फक्त १",
+          "दोन्ही नाही"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Both statements are accurate. Launched on 28 August 2014, PMJDY provides zero-balance BSBD accounts, overdraft facility (up to ₹10,000), and accidental insurance cover raised from ₹1 lakh to ₹2 lakh for post-28 Aug 2018 accounts.",
+        "mr": "दोन्ही विधाने बरोबर आहेत. २८ ऑगस्ट २०१४ रोजी सुरू झालेल्या जन धन योजनेतून शून्य शिल्लक खाते व रूपे कार्डावर अपघात विमा संरक्षण दिले जाते."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q058",
+      "section": "economy",
+      "topic": "international-institutions",
+      "topicName": {
+        "en": "International Economic Bodies",
+        "mr": "आंतरराष्ट्रीय आर्थिक संस्था"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2019-style",
+      "text": {
+        "en": "Which five currencies form the basket used by the International Monetary Fund (IMF) to determine the value of Special Drawing Rights (SDRs)?",
+        "mr": "आंतरराष्ट्रीय नाणेनिधीच्या (IMF) 'विशेष आहरण हक्क' (SDR) बास्केटमध्ये कोणत्या पाच चलनांचा समावेश होतो?"
+      },
+      "options": {
+        "en": [
+          "USD, Euro, Japanese Yen, British Pound, Swiss Franc",
+          "USD, Euro, Chinese Renminbi (Yuan), Japanese Yen, British Pound",
+          "USD, Euro, Indian Rupee, Chinese Yuan, Japanese Yen",
+          "USD, Euro, Russian Ruble, British Pound, Canadian Dollar"
+        ],
+        "mr": [
+          "अमेरिकन डॉलर, युरो, जपानी येन, ब्रिटिश पाउंड, स्विस फ्रँक",
+          "अमेरिकन डॉलर, युरो, चिनी रेन्मिन्बी (युआन), जपानी येन, ब्रिटिश पाउंड",
+          "अमेरिकन डॉलर, युरो, भारतीय रुपया, चिनी युआन, जपानी येन",
+          "अमेरिकन डॉलर, युरो, रशियन रुबल, ब्रिटिश पाउंड, कॅनेडियन डॉलर"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The IMF SDR valuation basket contains five currencies: US Dollar, Euro, Chinese Renminbi (added in 2016), Japanese Yen, and British Pound Sterling.",
+        "mr": "IMF च्या SDR चलन बास्केटमध्ये अमेरिकन डॉलर, युरो, चिनी युआन (२०१६ पासून), जपानी येन व ब्रिटिश पाउंड या पाच चलनांचा समावेश आहे."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q059",
+      "section": "economy",
+      "topic": "agriculture-msp",
+      "topicName": {
+        "en": "Agricultural Pricing & CACP",
+        "mr": "कृषी किंमत धोरण व एमएसपी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2021-style",
+      "text": {
+        "en": "Who recommends Minimum Support Prices (MSPs) for 22 mandated agricultural crops to the Cabinet Committee on Economic Affairs (CCEA)?",
+        "mr": "२२ अधिदेशित कृषी पिकांसाठी किमान आधारभूत किमतींची (MSP) शिफारस आर्थिक व्यवहारविषयक मंत्रिमंडळ समितीला (CCEA) कोण करते?"
+      },
+      "options": {
+        "en": [
+          "NITI Aayog",
+          "Food Corporation of India (FCI)",
+          "Commission for Agricultural Costs and Prices (CACP)",
+          "NABARD"
+        ],
+        "mr": [
+          "नीती आयोग",
+          "भारतीय अन्न महामंडळ (FCI)",
+          "कृषी खर्च आणि मूल्य आयोग (CACP)",
+          "नाबार्ड (NABARD)"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "CACP (Commission for Agricultural Costs and Prices, attached to Ministry of Agriculture & Farmers Welfare) recommends MSPs for 22 crops plus FRP for sugarcane; final approval rests with CCEA.",
+        "mr": "कृषी खर्च व मूल्य आयोग (CACP) २२ पिकांसाठी MSP (व उसासाठी FRP) ची शिफारस करते, आणि अंतिम मान्यता आर्थिक व्यवहारविषयक मंत्रिमंडळ समिती (CCEA) देते."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q060",
+      "section": "economy",
+      "topic": "inflation-indices",
+      "topicName": {
+        "en": "Inflation Measurement",
+        "mr": "महागाई निर्देशांक"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2022-style",
+      "text": {
+        "en": "Following the Urjit Patel Committee recommendations (2014), which index does the Reserve Bank of India (RBI) officially target for its 4% (+/- 2%) flexible inflation framework?",
+        "mr": "ऊर्जित पटेल समितीच्या (२०१४) शिफारशीनंतर आरबीआय ४% (+/- २%) महागाई उद्दिष्टासाठी अधिकृतपणे कोणता निर्देशांक वापरते?"
+      },
+      "options": {
+        "en": [
+          "Wholesale Price Index (WPI)",
+          "GDP Deflator",
+          "Consumer Price Index — Industrial Workers (CPI-IW)",
+          "Consumer Price Index — Combined (CPI-C)"
+        ],
+        "mr": [
+          "घाऊक किंमत निर्देशांक (WPI)",
+          "GDP डिफ्लेटर",
+          "औद्योगिक कामगार निर्देशांक (CPI-IW)",
+          "ग्राहक किंमत निर्देशांक — संयुक्त (CPI-Combined)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Under the 2016 Monetary Policy Framework Agreement, the Monetary Policy Committee targets CPI-Combined (headline retail inflation compiled by NSO, MoSPI) at 4% with a +/-2% tolerance band.",
+        "mr": "चलनविषयक धोरण समिती (MPC) ने ४% (±२%) महागाई नियंत्रणासाठी 'ग्राहक किंमत निर्देशांक — संयुक्त' (CPI-Combined) हा अधिकृत निकष स्वीकारला आहे."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q061",
+      "section": "environment",
+      "topic": "ramsar-wetlands-mh",
+      "topicName": {
+        "en": "Wetlands & Ramsar Sites",
+        "mr": "पाणथळ जागा व रामसर स्थळे"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2023-style",
+      "text": {
+        "en": "Consider the following pairs of Ramsar wetlands in Maharashtra and their districts:\n1. Nandur Madhameshwar — Nashik\n2. Lonar Lake — Buldhana\n3. Thane Creek Flamingo Sanctuary — Mumbai Suburban / Thane\nWhich of the above pairs is/are correctly matched?",
+        "mr": "महाराष्ट्रातील रामसर पाणथळ स्थळे आणि त्यांचे जिल्हे यांच्या जोड्या विचारात घ्या:\n१. नांदूर मधमेश्वर — नाशिक\n२. लोणार सरोवर — बुलढाणा\n३. ठाणे खाडी फ्लेमिंगो अभयारण्य — मुंबई उपनगर / ठाणे\nवरीलपैकी कोणती/कोणत्या जोडी/जोड्या बरोबर आहेत?"
+      },
+      "options": {
+        "en": [
+          "1, 2 and 3",
+          "Only 1 and 2",
+          "Only 2 and 3",
+          "Only 1"
+        ],
+        "mr": [
+          "१, २ व ३",
+          "फक्त १ व २",
+          "फक्त २ व ३",
+          "फक्त १"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Maharashtra hosts three Ramsar Wetlands of International Importance: Nandur Madhameshwar (Nashik, 2019), Lonar Crater Lake (Buldhana, 2020), and Thane Creek Flamingo Sanctuary (Mumbai Suburban/Thane, 2022).",
+        "mr": "तिन्ही जोड्या बरोबर आहेत: महाराष्ट्रात नांदूर मधमेश्वर (नाशिक), लोणार सरोवर (बुलढाणा) आणि ठाणे खाडी फ्लेमिंगो अभयारण्य अशी ३ रामसर स्थळे आहेत."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q062",
+      "section": "environment",
+      "topic": "climate-treaties",
+      "topicName": {
+        "en": "International Climate Conventions",
+        "mr": "आंतरराष्ट्रीय हवामान करार"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2021-style",
+      "text": {
+        "en": "Consider the following pairs of international environmental protocols/agreements and their core mandates:\n1. Montreal Protocol (1987) — Phase-out of Ozone Depleting Substances (ODS)\n2. Kigali Amendment (2016) — Phase-down of Hydrofluorocarbons (HFCs)\n3. Basel Convention (1989) — Control of transboundary movements of hazardous wastes\n4. Stockholm Convention (2001) — Elimination/restriction of Persistent Organic Pollutants (POPs)\nHow many pairs are correctly matched?",
+        "mr": "आंतरराष्ट्रीय पर्यावरण करार आणि त्यांचे उद्दिष्ट यांच्या जोड्यांपैकी किती बरोबर आहेत?\n१. मॉन्ट्रियल प्रोटोकॉल (१९८७) — ओझोन थरास घातक पदार्थांचे निर्मूलन\n२. किगाली दुरुस्ती (२०१६) — हायड्रोफ्लोरोकार्बन्सचा (HFCs) वापर कमी करणे\n३. बासेल करार (१९८९) — धोकादायक कचऱ्याच्या सीमापार वाहतुकीवर नियंत्रण\n४. स्टॉकहोम करार (२००१) — दीर्घकाळ टिकणाऱ्या सेंद्रिय प्रदूषकांवर (POPs) बंदी/नियंत्रण"
+      },
+      "options": {
+        "en": [
+          "Only two",
+          "All four",
+          "Only three",
+          "Only one"
+        ],
+        "mr": [
+          "फक्त दोन",
+          "सर्व चार",
+          "फक्त तीन",
+          "फक्त एक"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "All four foundational environmental treaty pairs are completely accurate.",
+        "mr": "चारही आंतरराष्ट्रीय पर्यावरण करारांच्या जोड्या अचूक आहेत."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q063",
+      "section": "environment",
+      "topic": "wildlife-laws-india",
+      "topicName": {
+        "en": "Indian Environmental Legislation",
+        "mr": "भारताचे पर्यावरण कायदे"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2022-style",
+      "text": {
+        "en": "Arrange the following major Indian environmental legislations in chronological order of their enactment:\n1. Wildlife (Protection) Act\n2. Water (Prevention and Control of Pollution) Act\n3. Forest (Conservation) Act\n4. Environment (Protection) Act",
+        "mr": "भारतातील खालील प्रमुख पर्यावरण कायद्यांचा त्यांच्या संमतीच्या वर्षानुसार कालानुक्रम लावा:\n१. वन्यजीव (संरक्षण) कायदा\n२. जल (प्रदूषण प्रतिबंध व नियंत्रण) कायदा\n३. वन (संवर्धन) कायदा\n४. पर्यावरण (संरक्षण) कायदा"
+      },
+      "options": {
+        "en": [
+          "1 - 3 - 2 - 4",
+          "2 - 1 - 3 - 4",
+          "1 - 2 - 3 - 4",
+          "4 - 1 - 2 - 3"
+        ],
+        "mr": [
+          "१ - ३ - २ - ४",
+          "२ - १ - ३ - ४",
+          "१ - २ - ३ - ४",
+          "४ - १ - २ - ३"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Enactment years: Wildlife (Protection) Act = 1972; Water Act = 1974; Forest (Conservation) Act = 1980; Environment (Protection) Act = 1986 (passed post-Bhopal tragedy). (Note: Air Act was 1981.)",
+        "mr": "कायद्यांची वर्षे: वन्यजीव संरक्षण कायदा (१९७२), जल प्रदूषण कायदा (१९७४), वन संवर्धन कायदा (१९८०) व पर्यावरण संरक्षण कायदा (१९८६)."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q064",
+      "section": "environment",
+      "topic": "biodiversity-hotspots",
+      "topicName": {
+        "en": "Biodiversity & Western Ghats",
+        "mr": "जैवविविधता व पश्चिम घाट"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2020-style",
+      "text": {
+        "en": "Which four Biodiversity Hotspots recognized globally overlap with the territory of India?",
+        "mr": "जगभरातील मान्यताप्राप्त जैवविविधता हॉटस्पॉट्सपैकी कोणते चार हॉटस्पॉट्स भारताच्या प्रदेशात पसरलेले आहेत?"
+      },
+      "options": {
+        "en": [
+          "Aravalli, Eastern Ghats, Himalaya, and Lakshadweep",
+          "Himalaya, Thar Desert, Eastern Ghats, and Gangetic Plains",
+          "Western Ghats, Deccan Plateau, Sundarbans, and Rann of Kutch",
+          "Himalaya, Western Ghats, Indo-Burma, and Sundaland (Nicobar Islands)"
+        ],
+        "mr": [
+          "अरावली, पूर्व घाट, हिमालय व लक्षद्वीप",
+          "हिमालय, थर वाळवंट, पूर्व घाट व गंगेचे मैदान",
+          "पश्चिम घाट, दख्खन पठार, सुंदरबन व कच्छचे रण",
+          "हिमालय, पश्चिम घाट, इंडो-बर्मा व सुंदालँड (निकोबार बेटे)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "India covers parts of four global Biodiversity Hotspots (Conservation International criteria: ≥1,500 endemic vascular plants and ≥70% habitat loss): Himalaya, Western Ghats (& Sri Lanka), Indo-Burma, and Sundaland (covering Nicobar Islands).",
+        "mr": "भारतात हिमालय, पश्चिम घाट, इंडो-बर्मा आणि सुंदालँड (निकोबार बेटांसह) हे चार जागतिक जैवविविधता हॉटस्पॉट्स येतात."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q065",
+      "section": "environment",
+      "topic": "ecological-concepts",
+      "topicName": {
+        "en": "Ecosystems & Trophic Pyramids",
+        "mr": "परिसंस्था व पोषण पिरॅमिड"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2019-style",
+      "text": {
+        "en": "In ecological studies, which ecological pyramid is ALWAYS upright in every stable natural ecosystem without any exception?",
+        "mr": "परिसंस्था अभ्यासात कोणत्या प्रकारचा पर्यावरणीय पिरॅमिड प्रत्येक नैसर्गिक परिसंस्थेत नेहमीच सरळ (Upright) असतो?"
+      },
+      "options": {
+        "en": [
+          "Pyramid of Energy",
+          "Pyramid of Biomass",
+          "Pyramid of Numbers",
+          "Pyramid of Species Richness"
+        ],
+        "mr": [
+          "ऊर्जेचा (Energy) पिरॅमिड",
+          "जैववस्तुमानाचा (Biomass) पिरॅमिड",
+          "संख्यांचा पिरॅमिड",
+          "प्रजाती विविधतेचा पिरॅमिड"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The Pyramid of Energy is always upright because energy flows unidirectionally from lower to higher trophic levels and ~90% is lost as metabolic heat at each transfer (Lindeman's 10% Law). Pyramids of numbers (tree ecosystem) or biomass (marine plankton-fish ecosystem) can be inverted.",
+        "mr": "ऊर्जेचा पिरॅमिड नेहमीच सरळ असतो कारण एका पोषण स्तरातून पुढील स्तरात जाताना उष्णतेच्या रूपात सुमारे ९०% ऊर्जा खर्च होते आणि केवळ ~१०% ऊर्जा पुढे जाते (लिंडमनचा १०% नियम)."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q066",
+      "section": "environment",
+      "topic": "tiger-reserves-mh",
+      "topicName": {
+        "en": "Protected Areas & Tiger Reserves",
+        "mr": "संरक्षित क्षेत्रे व व्याघ्र प्रकल्प"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2024-style",
+      "text": {
+        "en": "Maharashtra has 6 notified Tiger Reserves. Which of the following is NOT located in Maharashtra?",
+        "mr": "महाराष्ट्रात ६ अधिसूचित व्याघ्र प्रकल्प आहेत. खालीलपैकी कोणता व्याघ्र प्रकल्प महाराष्ट्रात नाही?"
+      },
+      "options": {
+        "en": [
+          "Melghat Tiger Reserve",
+          "Satpura Tiger Reserve",
+          "Navegaon–Nagzira Tiger Reserve",
+          "Tadoba–Andhari Tiger Reserve"
+        ],
+        "mr": [
+          "मेळघाट व्याघ्र प्रकल्प",
+          "सातपुडा व्याघ्र प्रकल्प",
+          "नवेगाव–नागझिरा व्याघ्र प्रकल्प",
+          "ताडोबा–अंधारी व्याघ्र प्रकल्प"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Maharashtra's 6 Tiger Reserves are Melghat (Amravati), Tadoba–Andhari (Chandrapur), Pench (Nagpur), Sahyadri (Satara/Sangli/Kolhapur/Ratnagiri), Navegaon–Nagzira (Gondia/Bhandara), and Bor (Wardha). Satpura Tiger Reserve is in Madhya Pradesh.",
+        "mr": "मेळघाट, ताडोबा-अंधारी, पेंच (नागपूर), सह्याद्री, नवेगाव-नागझिरा व बोर हे महाराष्ट्रातील ६ व्याघ्र प्रकल्प आहेत. सातपुडा व्याघ्र प्रकल्प मध्य प्रदेशात आहे."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q067",
+      "section": "environment",
+      "topic": "pollution-aqi",
+      "topicName": {
+        "en": "Air Quality & Pollutants",
+        "mr": "हवा गुणवत्ता व प्रदूषके"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2021-style",
+      "text": {
+        "en": "Under India's National Air Quality Index (NAQI — 'One Number-One Colour-One Description'), how many criteria pollutants are measured?",
+        "mr": "भारताच्या राष्ट्रीय हवा गुणवत्ता निर्देशांकामध्ये (National Air Quality Index) किती मुख्य प्रदूषकांचे मोजमाप केले जाते?"
+      },
+      "options": {
+        "en": [
+          "5 pollutants",
+          "6 pollutants",
+          "8 pollutants",
+          "12 pollutants"
+        ],
+        "mr": [
+          "५ प्रदूषके",
+          "६ प्रदूषके",
+          "८ प्रदूषके",
+          "१२ प्रदूषके"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "India's NAQI tracks 8 pollutants (for which short-term 24-hr/8-hr/1-hr standards exist): PM10, PM2.5, NO2, SO2, CO, O3 (Ozone), NH3 (Ammonia), and Pb (Lead). Notice CO2 is NOT among the 8 NAQI pollutants.",
+        "mr": "भारताच्या NAQI मध्ये ८ प्रदूषकांचा समावेश होतो: PM10, PM2.5, NO2, SO2, CO, O3, NH3 आणि Pb (शिसे). यात CO2 चा समावेश नसतो."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q068",
+      "section": "environment",
+      "topic": "climate-adaptation-cop",
+      "topicName": {
+        "en": "Climate Finance & Carbon Mechanisms",
+        "mr": "हवामान वित्त व कार्बन यंत्रणा"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2026-style",
+      "text": {
+        "en": "With reference to the Carbon Border Adjustment Mechanism (CBAM), which statement is correct?",
+        "mr": "कार्बन बॉर्डर ॲडजस्टमेंट मेकॅनिझम (CBAM) बाबत खालीलपैकी कोणते विधान बरोबर आहे?"
+      },
+      "options": {
+        "en": [
+          "It is a UN Fund compensating Small Island States directly from aviation levies.",
+          "It is a Kyoto-era subsidy given only to coal-exporting countries.",
+          "It is an RBI green-bond refinancing window for Indian MSMEs.",
+          "It is a European Union border tariff framework pricing embedded carbon emissions in imported goods like steel, cement, and aluminium."
+        ],
+        "mr": [
+          "हा लहान बेट राष्ट्रांना विमान वाहतूक करातून भरपाई देणारा संयुक्त राष्ट्रांचा निधी आहे.",
+          "हा क्योटो करारातील कोळसा निर्यातदार देशांसाठीचा निधी आहे.",
+          "ही भारतीय लघु उद्योगांसाठी आरबीआयची हरित कर्ज योजना आहे.",
+          "ही युरोपियन युनियनची सीमा-कर प्रणाली असून आयात पोलाद, सिमेंट, ॲल्युमिनियममधील अंतर्निहित कार्बन उत्सर्जनावर दर आकारते."
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The EU's Carbon Border Adjustment Mechanism (CBAM) imposes carbon pricing on energy-intensive imports (iron & steel, cement, aluminium, fertilisers, electricity, hydrogen) to prevent carbon leakage, with definitive financial obligations starting in 2026.",
+        "mr": "युरोपियन युनियनच्या CBAM अंतर्गत पोलाद, सिमेंट, ॲल्युमिनियम व खते यांसारख्या आयात उत्पादनांमधील कार्बन उत्सर्जनावर सीमा-शुल्क लागू होते (२०२६ पासून पूर्ण अंमलबजावणी)."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q069",
+      "section": "environment",
+      "topic": "mangroves-conservation",
+      "topicName": {
+        "en": "Coastal & Mangrove Ecology",
+        "mr": "किनारी व खारफुटी परिसंस्था"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2022-style",
+      "text": {
+        "en": "Which Union Budget scheme promotes mangrove plantation along India's coastline and salt-pan lands through convergence of MGNREGS and CAMPA funds?",
+        "mr": "भारताच्या किनारपट्टीवर व मिठागरांच्या जमिनीवर मनरेगा आणि CAMPA निधीच्या समन्वयातून खारफुटी (Mangroves) लागवड करणारी केंद्र सरकारची योजना कोणती?"
+      },
+      "options": {
+        "en": [
+          "MISHTI",
+          "Amrit Dharohar",
+          "Project Dolphin",
+          "PM-PRANAM"
+        ],
+        "mr": [
+          "मिष्टी (MISHTI)",
+          "अमृत धरोहर",
+          "प्रोजेक्ट डॉल्फिन",
+          "पीएम-प्रणाम (PM-PRANAM)"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "MISHTI (Mangrove Initiative for Shoreline Habitats & Tangible Incomes) targets mangrove plantation across coastal states/UTs, while Amrit Dharohar promotes Ramsar wetland conservation and PM-PRANAM reduces chemical fertiliser imbalance.",
+        "mr": "'मिष्टी' (MISHTI) योजना किनारपट्टीवरील खारफुटी वनसंवर्धनासाठी आहे; 'अमृत धरोहर' पाणथळ जागांसाठी व 'पीएम-प्रणाम' रासायनिक खतांचा समतोल राखण्यासाठी आहे."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q070",
+      "section": "environment",
+      "topic": "western-ghats-panels",
+      "topicName": {
+        "en": "Western Ghats Conservation",
+        "mr": "पश्चिम घाट संवर्धन समित्या"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2019-style",
+      "text": {
+        "en": "Which two expert panels submitted reports to the Ministry of Environment on delineating Ecologically Sensitive Areas (ESA) in the Western Ghats?",
+        "mr": "पश्चिम घाटातील संवेदनशील पर्यावरण क्षेत्र (ESA) निश्चित करण्यासाठी केंद्रीय पर्यावरण मंत्रालयाकडे अहवाल सादर करणाऱ्या दोन प्रमुख समित्या कोणत्या?"
+      },
+      "options": {
+        "en": [
+          "Rangarajan Panel and Kelkar Panel",
+          "Madhav Gadgil Committee (WGEEP) and K. Kasturirangan High Level Working Group",
+          "Swaminathan Panel and Subramanian Panel",
+          "B.N. Srikrishna Committee and Verma Committee"
+        ],
+        "mr": [
+          "रंगराजन व केळकर समिती",
+          "माधव गाडगीळ समिती (WGEEP) व के. कस्तुरीरंगन उच्चस्तरीय कार्यगट",
+          "स्वामिनाथन व सुब्रमण्यम समिती",
+          "बी.एन. श्रीकृष्ण व वर्मा समिती"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The Western Ghats Ecology Expert Panel (WGEEP) chaired by Dr. Madhav Gadgil submitted its report in 2011; the subsequent High Level Working Group headed by Dr. K. Kasturirangan submitted its report in 2013.",
+        "mr": "डॉ. माधव गाडगीळ यांच्या अध्यक्षतेखालील WGEEP (२०११) आणि डॉ. के. कस्तुरीरंगन कार्यगट (२०१३) या दोन समित्यांनी पश्चिम घाट ESA बाबत अहवाल दिले."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q071",
+      "section": "science",
+      "topic": "physics-optics",
+      "topicName": {
+        "en": "Physics: Optics & Sound",
+        "mr": "भौतिकशास्त्र: प्रकाश व ध्वनी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2020-style",
+      "text": {
+        "en": "Optical fibres widely used in high-speed telecommunications work on which physical principle?",
+        "mr": "द्रुतगती दूरसंचारात वापरले जाणारे ऑप्टिकल फायबर (Optical Fibres) कोणत्या भौतिक तत्त्वावर कार्य करतात?"
+      },
+      "options": {
+        "en": [
+          "Dispersion of light",
+          "Polarisation of light",
+          "Total Internal Reflection (TIR)",
+          "Doppler Effect"
+        ],
+        "mr": [
+          "प्रकाशाचे अपस्करण",
+          "प्रकाशाचे ध्रुवीकरण",
+          "पूर्ण आंतरिक परावर्तन (Total Internal Reflection)",
+          "डॉपलर परिणाम"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Light signals inside an optical fibre core (higher refractive index than cladding) strike the boundary above the critical angle and undergo repeated Total Internal Reflection (TIR) with minimal loss.",
+        "mr": "उच्च अपवर्तनांक असलेल्या गाभ्यातून (Core) प्रकाशाचे किरण क्रांतिक कोनापेक्षा जास्त कोनातून आपटल्याने पूर्ण आंतरिक परावर्तन (TIR) होऊन सिग्नल प्रवास करतात."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q072",
+      "section": "science",
+      "topic": "physics-electricity",
+      "topicName": {
+        "en": "Physics: Electricity & Nuclear",
+        "mr": "भौतिकशास्त्र: विद्युत व अणू"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2021-style",
+      "text": {
+        "en": "In a nuclear fission reactor, what are the distinct roles of Heavy Water (D2O) and Cadmium/Boron control rods?",
+        "mr": "अणुभट्टीमध्ये (Nuclear Fission Reactor) जड पाणी (D2O) आणि कॅडमियम/बोरॉनच्या कांड्यांचे कार्य अनुक्रमे कोणते?"
+      },
+      "options": {
+        "en": [
+          "Fuel and coolant only",
+          "Shielding and turbine condenser",
+          "Oxidiser and catalyst",
+          "Moderator (slows fast neutrons) and Neutron absorber (controls chain reaction rate)"
+        ],
+        "mr": [
+          "केवळ इंधन व शीतलक",
+          "किरणोत्सर्ग कवच व टर्बाइन",
+          "ऑक्सिडीकारक व उत्प्रेरक",
+          "मंदक (जलद न्यूट्रॉन्सचा वेग कमी करणे) व नियंत्रक (अतिरिक्त न्यूट्रॉन्स शोषून साखळी अभिक्रिया नियंत्रित ठेवणे)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "A moderator (Heavy water D2O or graphite) slows fast fission neutrons down to thermal speeds so they sustain U-235 fission; control rods (Cadmium or Boron) absorb excess neutrons to regulate or shut down the reaction.",
+        "mr": "जड पाणी (D2O) मंदक म्हणून न्यूट्रॉन्सचा वेग कमी करते, तर कॅडमियम किंवा बोरॉनच्या कांड्या अतिरिक्त न्यूट्रॉन्स शोषून साखळी अभिक्रिया नियंत्रित करतात."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q073",
+      "section": "science",
+      "topic": "chemistry-acids-metals",
+      "topicName": {
+        "en": "Chemistry: Matter & Everyday Science",
+        "mr": "रसायनशास्त्र: पदार्थ व दैनंदिन विज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2019-style",
+      "text": {
+        "en": "Match the following common compounds with their correct chemical names:\n(A) Baking Soda — 1. Calcium oxychloride\n(B) Washing Soda — 2. Sodium bicarbonate\n(C) Bleaching Powder — 3. Calcium sulphate hemihydrate\n(D) Plaster of Paris — 4. Sodium carbonate decahydrate",
+        "mr": "दैनंदिन वापरातील पदार्थ व त्यांची अचूक रासायनिक नावे यांच्या जोड्या लावा:\n(अ) खाण्याचा सोडा (Baking Soda) — १. कॅल्शियम ऑक्सिक्लोराइड\n(ब) धुण्याचा सोडा (Washing Soda) — २. सोडियम बायकार्बोनेट\n(क) विरंजक चूर्ण (Bleaching Powder) — ३. कॅल्शियम सल्फेट हेमीहायड्रेट\n(ड) प्लॅस्टर ऑफ पॅरिस (POP) — ४. सोडियम कार्बोनेट डेकाहायड्रेट"
+      },
+      "options": {
+        "en": [
+          "A-2, B-4, C-1, D-3",
+          "A-4, B-2, C-1, D-3",
+          "A-2, B-1, C-4, D-3",
+          "A-3, B-4, C-1, D-2"
+        ],
+        "mr": [
+          "अ-२, ब-४, क-१, ड-३",
+          "अ-४, ब-२, क-१, ड-३",
+          "अ-२, ब-१, क-४, ड-३",
+          "अ-३, ब-४, क-१, ड-२"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Baking soda: NaHCO3 (Sodium bicarbonate); Washing soda: Na2CO3·10H2O (Sodium carbonate decahydrate); Bleaching powder: CaOCl2 (Calcium oxychloride); Plaster of Paris: CaSO4·1/2H2O (Calcium sulphate hemihydrate).",
+        "mr": "खाण्याचा सोडा (NaHCO3), धुण्याचा सोडा (Na2CO3·10H2O), विरंजक चूर्ण (CaOCl2) आणि प्लॅस्टर ऑफ पॅरिस (CaSO4·½H2O)."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q074",
+      "section": "science",
+      "topic": "chemistry-alloys-polymers",
+      "topicName": {
+        "en": "Chemistry: Alloys & Polymers",
+        "mr": "संमिश्रे व बहुवारिके"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2022-style",
+      "text": {
+        "en": "Consider the following pairs of metal alloys and their principal constituents:\n1. Brass — Copper + Zinc\n2. Bronze — Copper + Tin\n3. Solder — Lead + Tin\nWhich of the above pairs are correctly matched?",
+        "mr": "संमिश्रे व त्यांचे मुख्य घटक यांच्या जोड्या विचारात घ्या:\n१. पितळ (Brass) — तांबे + जस्त\n२. कांस्य (Bronze) — तांबे + कथील (Tin)\n३. सोल्डर (Solder) — शिसे + कथील\nवरीलपैकी कोणती/कोणत्या जोड्या बरोबर आहेत?"
+      },
+      "options": {
+        "en": [
+          "Only 1 and 2",
+          "1, 2 and 3",
+          "Only 2 and 3",
+          "Only 1"
+        ],
+        "mr": [
+          "फक्त १ व २",
+          "१, २ व ३",
+          "फक्त २ व ३",
+          "फक्त १"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "All three classical alloy compositions are accurate: Brass (Cu+Zn), Bronze (Cu+Sn), and Solder (Pb+Sn, low melting point used in electrical joining).",
+        "mr": "तिन्ही जोड्या अचूक आहेत: पितळ (तांबे + जस्त), कांस्य (तांबे + कथील) व सोल्डर (शिसे + कथील)."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q075",
+      "section": "science",
+      "topic": "biology-vitamins",
+      "topicName": {
+        "en": "Biology: Nutrition & Diseases",
+        "mr": "जीवशास्त्र: पोषण व रोग"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2018-style",
+      "text": {
+        "en": "Match the following vitamins with their chemical names and primary deficiency conditions:\n(A) Vitamin B1 — 1. Ascorbic acid (Scurvy)\n(B) Vitamin B12 — 2. Thiamine (Beriberi)\n(C) Vitamin C — 3. Phylloquinone (Delayed clotting)\n(D) Vitamin K — 4. Cyanocobalamin (Pernicious anaemia)",
+        "mr": "जीवनसत्त्वे व त्यांचे रासायनिक नाव/कमतरतेचे विकार यांच्या जोड्या लावा:\n(अ) जीवनसत्त्व B1 — १. ॲस्कॉर्बिक आम्ल (स्कर्व्ही)\n(ब) जीवनसत्त्व B12 — २. थायमिन (बेरीबेरी)\n(क) जीवनसत्त्व C — ३. फायलोक्विनोन (रक्त न गोठणे)\n(ड) जीवनसत्त्व K — ४. सायनोकोबालामीन (रक्तक्षय)"
+      },
+      "options": {
+        "en": [
+          "A-2, B-1, C-4, D-3",
+          "A-4, B-2, C-1, D-3",
+          "A-2, B-4, C-1, D-3",
+          "A-1, B-4, C-2, D-3"
+        ],
+        "mr": [
+          "अ-२, ब-१, क-४, ड-३",
+          "अ-४, ब-२, क-१, ड-३",
+          "अ-२, ब-४, क-१, ड-३",
+          "अ-१, ब-४, क-२, ड-३"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Vitamin B1 = Thiamine (Beriberi); Vitamin B12 = Cyanocobalamin (contains Cobalt; megaloblastic/pernicious anaemia); Vitamin C = Ascorbic acid (Scurvy); Vitamin K = Phylloquinone (prothrombin blood clotting).",
+        "mr": "B1 (थायमिन — बेरीबेरी), B12 (सायनोकोबालामीन — कोबाल्टयुक्त, परनिशियस ॲनिमिया), C (ॲस्कॉर्बिक आम्ल — स्कर्व्ही) व K (फायलोक्विनोन — रक्त गोठणे)."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q076",
+      "section": "science",
+      "topic": "human-physiology",
+      "topicName": {
+        "en": "Biology: Human Systems",
+        "mr": "मानवी शरीरशास्त्र"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2023-style",
+      "text": {
+        "en": "Consider the following statements about human physiology:\nI. In the human eye, light is focused onto the retina mainly by the cornea and lens, and cone cells enable colour vision while rod cells enable dim-light (scotopic) vision.\nII. Bile juice secreted by the liver contains powerful lipid-digesting enzymes called lipases.\nWhich statement(s) is/are correct?",
+        "mr": "मानवी शरीरशास्त्राबाबत खालील विधाने विचारात घ्या:\nI. मानवी डोळ्यातील शंकू पेशी (Cones) रंग ओळखण्यासाठी, तर दंड पेशी (Rods) मंद प्रकाशात पाहण्यासाठी उपयुक्त असतात.\nII. यकृतामधून स्रवणाऱ्या पित्तरसामध्ये (Bile) स्निग्ध पदार्थ पचवणारी 'लायपेज' ही शक्तिशाली विकरे (Enzymes) असतात.\nवरीलपैकी कोणते विधान बरोबर आहे?"
+      },
+      "options": {
+        "en": [
+          "Neither I nor II",
+          "Only II",
+          "Both I and II",
+          "Only I"
+        ],
+        "mr": [
+          "दोन्ही नाही",
+          "फक्त II",
+          "I व II दोन्ही",
+          "फक्त I"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Statement I is correct. Statement II is incorrect: bile juice contains NO digestive enzymes (no lipase); instead, bile salts emulsify fats into tiny droplets so that pancreatic lipase can act efficiently.",
+        "mr": "विधान I बरोबर आहे. विधान II चूक आहे: पित्तरसामध्ये कोणतेही पाचक विकर (Enzyme) नसते; ते केवळ स्निग्ध पदार्थांचे पायसीकरण (Emulsification) करते जेणेकरून स्वादुपिंडातील लायपेज कार्य करू शकेल."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q077",
+      "section": "science",
+      "topic": "plant-biology",
+      "topicName": {
+        "en": "Biology: Botany & Plant Hormones",
+        "mr": "वनस्पतीशास्त्र व संप्रेरके"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2021-style",
+      "text": {
+        "en": "Which gaseous plant hormone (phytohormone) regulates fruit ripening and leaf senescence?",
+        "mr": "फळे पिकण्याची प्रक्रिया आणि पाने गळणे (Senescence) नियंत्रित करणारे वायुरूप वनस्पती संप्रेरक कोणते?"
+      },
+      "options": {
+        "en": [
+          "Ethylene",
+          "Gibberellin",
+          "Auxin",
+          "Abscisic acid"
+        ],
+        "mr": [
+          "इथिलीन (Ethylene)",
+          "जिबरेलिन",
+          "ऑक्झिन",
+          "ॲब्सिसिक आम्ल"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Ethylene (C2H4) is the gaseous plant hormone primarily responsible for natural fruit ripening, triple response in seedlings, and senescence/abscission.",
+        "mr": "इथिलीन (C2H4) हे एकमेव वायुरूप वनस्पती संप्रेरक असून ते नैसर्गिकरीत्या फळे पिकवण्यासाठी व वृद्धी नियंत्रणासाठी कारणीभूत असते."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q078",
+      "section": "science",
+      "topic": "biotech-crispr",
+      "topicName": {
+        "en": "Biotechnology & Genetics",
+        "mr": "जैवप्रौद्योगिकी व आनुवंशिकता"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2024-style",
+      "text": {
+        "en": "With reference to CRISPR-Cas9 gene-editing technology, what role does the Cas9 protein play?",
+        "mr": "CRISPR-Cas9 जनुक संपादन तंत्रज्ञानामध्ये 'Cas9' प्रथिनाची नेमकी भूमिका कोणती?"
+      },
+      "options": {
+        "en": [
+          "It converts RNA into single-stranded lipids inside mitochondria",
+          "It acts as 'molecular scissors' guided by gRNA to cut DNA at a targeted sequence",
+          "It supplies ATP directly to ribosomes during translation",
+          "It works only as an mRNA vaccine adjuvant"
+        ],
+        "mr": [
+          "ते मायटोकॉन्ड्रियात RNA चे मेदात रूपांतर करते",
+          "ते मार्गदर्शक RNA च्या मदतीने अचूक ठिकाणी DNA कापणारी 'आण्विक कात्री' म्हणून कार्य करते",
+          "ते रायबोसोमला ऊर्जा पुरवते",
+          "ते केवळ mRNA लसीचे साहाय्यक आहे"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "In CRISPR-Cas9, guide RNA (gRNA) locates the complementary target DNA sequence and the Cas9 endonuclease cuts both strands at that exact site (molecular scissors), enabling targeted gene deletion or correction.",
+        "mr": "CRISPR-Cas9 मध्ये guide-RNA लक्ष्य DNA क्रम शोधतो आणि Cas9 एन्डोन्युक्लिअस एंझाइम नेमक्या जागी DNA कापणारी 'आण्विक कात्री' म्हणून कार्य करते."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q079",
+      "section": "science",
+      "topic": "space-isro",
+      "topicName": {
+        "en": "Space Technology & ISRO",
+        "mr": "अंतराळ तंत्रज्ञान व इस्रो"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2024-style",
+      "text": {
+        "en": "Where is India's Aditya-L1 solar observatory stationed to maintain an uninterrupted view of the Sun?",
+        "mr": "सूर्याचे अखंड निरीक्षण करण्यासाठी भारताची 'आदित्य-L1' ही सौर वेधशाळा अंतराळात कोठे प्रस्थापित करण्यात आली आहे?"
+      },
+      "options": {
+        "en": [
+          "In a 400 km Low Earth Orbit (LEO)",
+          "On the lunar south pole surface",
+          "In a halo orbit around the Sun–Earth Lagrange Point L1 (~1.5 million km from Earth)",
+          "At Geostationary Transfer Orbit (36,000 km)"
+        ],
+        "mr": [
+          "४०० किमी लो अर्थ ऑर्बिट (LEO) मध्ये",
+          "चंद्राच्या दक्षिण ध्रुवावर",
+          "सूर्य–पृथ्वी लॅग्रांज बिंदू L1 भोवती हॅलो कक्षेत (पृथ्वीपासून ~१५ लाख किमी)",
+          "३६,००० किमी भूस्थिर कक्षेत"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Aditya-L1 was successfully inserted into a halo orbit around the Sun–Earth Lagrange Point 1 (L1), located roughly 1.5 million km towards the Sun, giving continuous solar observation without eclipses.",
+        "mr": "आदित्य-L1 वेधशाळा पृथ्वीपासून सुमारे १५ लाख किमी अंतरावर सूर्य–पृथ्वी लॅग्रांज बिंदू L1 भोवतीच्या हॅलो कक्षेत स्थिर आहे."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q080",
+      "section": "science",
+      "topic": "diseases-pathogens",
+      "topicName": {
+        "en": "Health & Communicable Diseases",
+        "mr": "आरोग्य व रोगजंतू"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2020-style",
+      "text": {
+        "en": "Which of the following pairs of diseases and their causative pathogens is INCORRECT?",
+        "mr": "रोग आणि त्यांचे कारणीभूत रोगजंतू यांच्या जोड्यांपैकी कोणती जोडी चुकीची आहे?"
+      },
+      "options": {
+        "en": [
+          "Tuberculosis — Bacterium (Mycobacterium tuberculosis)",
+          "Malaria — Protozoan (Plasmodium species)",
+          "Dengue — Virus (Flavivirus transmitted by Aedes aegypti)",
+          "Kala-azar (Visceral Leishmaniasis) — Fungus"
+        ],
+        "mr": [
+          "क्षयरोग — जिवाणू (Mycobacterium tuberculosis)",
+          "हिवताप (Malaria) — आदिजीव (Plasmodium)",
+          "डेंग्यू — विषाणू (एडिस इजिप्ती डासद्वारे)",
+          "काला-आजार — बुरशी (Fungus)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Kala-azar (Visceral Leishmaniasis) is caused by a protozoan parasite (Leishmania donovani) transmitted by sandflies (Phlebotomus argentipes), NOT by a fungus.",
+        "mr": "काला-आजार हा बुरशीमुळे नव्हे तर 'लिशमानिया डोनोव्हानी' या आदिजीवामुळे (Protozoa) होतो व त्याचा प्रसार वाळूमाशी (Sandfly) मार्फत होतो."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q081",
+      "section": "science",
+      "topic": "semiconductors-it",
+      "topicName": {
+        "en": "ICT, Quantum & Emerging Tech",
+        "mr": "माहिती तंत्रज्ञान व उदयोन्मुख तंत्रज्ञान"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2023-style",
+      "text": {
+        "en": "How does a quantum computer's 'qubit' fundamentally differ from a classical computer bit?",
+        "mr": "क्वांटम संगणकातील 'क्यूबिट' (Qubit) आणि पारंपरिक संगणकातील 'बिट' (Bit) यांच्यात मूलभूत फरक कोणता?"
+      },
+      "options": {
+        "en": [
+          "Because of superposition, a qubit can represent a linear combination of both 0 and 1 states simultaneously until measured",
+          "A qubit can only hold the value 1",
+          "A qubit eliminates the need for electricity completely",
+          "A qubit operates only on decimal digits 0–9"
+        ],
+        "mr": [
+          "सुपरपोझिशन (Superposition) गुणधर्मामुळे मोजमापापूर्वी क्यूबिट एकाच वेळी ० व १ दोन्ही अवस्थांच्या संयोगात राहू शकतो",
+          "क्यूबिट केवळ १ हे मूल्य साठवू शकतो",
+          "क्यूबिटला विजेची गरज नसते",
+          "क्यूबिट केवळ ० ते ९ या दशमान अंकांवर चालतो"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "While a classical bit exists strictly in state 0 or 1, a qubit leverages quantum superposition (and entanglement across multiple qubits) to exist in coherent combinations of 0 and 1 until measurement.",
+        "mr": "पारंपरिक बिट एकतर ० किंवा १ या स्थितीत असतो; मात्र क्यूबिट क्वांटम सुपरपोझिशनमुळे एकाच वेळी ० व १ च्या संयोगात राहू शकतो."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q082",
+      "section": "science",
+      "topic": "thermodynamics-heat",
+      "topicName": {
+        "en": "Physics: Heat & Thermodynamics",
+        "mr": "उष्णता व उष्मागतिकी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2019-style",
+      "text": {
+        "en": "Why do coastal cities like Mumbai experience a much smaller annual and diurnal temperature range than interior plateau cities like Nagpur or Solapur?",
+        "mr": "नागपूर किंवा सोलापूरसारख्या अंतर्गत शहरांपेक्षा मुंबईसारख्या किनारपट्टीच्या शहरांत वार्षिक व दैनिक तापमान कक्षा कमी का असते?"
+      },
+      "options": {
+        "en": [
+          "Low solar insolation at sea level",
+          "High specific heat capacity of water causes oceans to heat up and cool down slowly, moderating coastal air",
+          "Greater altitude of coastal plains",
+          "Absence of trade winds along Konkan"
+        ],
+        "mr": [
+          "समुद्रसपाटीवर सूर्यकिरण पोहोचत नाहीत",
+          "पाण्याची विशिष्ट उष्माधारकता जास्त असल्याने समुद्र हळू तापतो व हळू थंड होतो, त्यामुळे हवामान सम राहते",
+          "किनारपट्टीची उंची जास्त असते",
+          "कोकणात वाऱ्यांचा अभाव असतो"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Water has a very high specific heat capacity compared to continental rock/soil, so sea breezes moderate summer highs and winter lows along coastal regions (maritime climate vs continental extremes).",
+        "mr": "जमिनीपेक्षा पाण्याची विशिष्ट उष्माधारकता खूप जास्त असल्यामुळे समुद्र हळूहळू तापतो व थंड होतो; सागरी वाऱ्यांमुळे मुंबईत सम (Maritime) हवामान राहते."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q083",
+      "section": "science",
+      "topic": "blood-genetics",
+      "topicName": {
+        "en": "Biology: Blood & Immunity",
+        "mr": "रक्त व रोगप्रतिकारक शक्ती"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2021-style",
+      "text": {
+        "en": "Which cells of the human immune system are primarily targeted and destroyed by HIV, leading to acquired immunodeficiency?",
+        "mr": "एचआयव्ही (HIV) विषाणू मानवी रोगप्रतिकारक शक्तीतील प्रामुख्याने कोणत्या पेशींवर हल्ला करून त्यांचा नाश करतो?"
+      },
+      "options": {
+        "en": [
+          "Red Blood Corpuscles (Erythrocytes)",
+          "Platelets (Thrombocytes)",
+          "Helper T-lymphocytes (CD4+ T-cells)",
+          "Alpha cells of pancreas"
+        ],
+        "mr": [
+          "तांबड्या रक्तपेशी (RBC)",
+          "रक्तबिंबिका (Platelets)",
+          "हेल्पर टी-लिम्फोसाइट्स (CD4+ टी-पेशी)",
+          "स्वादुपिंडातील अल्फा पेशी"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "HIV selectively binds to and depletes Helper T-lymphocytes (CD4+ cells), severely weakening cell-mediated and humoral immunity.",
+        "mr": "HIV विषाणू मानवी शरीरातील 'हेल्पर टी-लिम्फोसाइट्स' (CD4+ T-cells) या पांढऱ्या रक्तपेशींवर हल्ला करून रोगप्रतिकारक शक्ती कमजोर करतो."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q084",
+      "section": "science",
+      "topic": "chemistry-isotopes",
+      "topicName": {
+        "en": "Nuclear Science & Isotopes",
+        "mr": "अणुविज्ञान व समस्थानिके"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2020-style",
+      "text": {
+        "en": "Which radioactive isotope is most commonly used in determining the age of archaeological organic remains (fossils/wood up to ~50,000 years)?",
+        "mr": "पुरातत्त्वीय सेंद्रिय अवशेषांचे (लाकूड, जीवाश्म इ. ~५०,००० वर्षांपर्यंत) वय ठरवण्यासाठी कोणते किरणोत्सारी समस्थानिक (Isotope) वापरतात?"
+      },
+      "options": {
+        "en": [
+          "Cobalt-60 (Co-60)",
+          "Iodine-131 (I-131)",
+          "Uranium-238 (U-238)",
+          "Carbon-14 (C-14)"
+        ],
+        "mr": [
+          "कोबाल्ट-६० (Co-60)",
+          "आयोडीन-१३१ (I-131)",
+          "युरेनियम-२३८ (U-238)",
+          "कार्बन-१४ (C-14)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Radiocarbon dating uses C-14 (half-life ~5,730 years) for organic material; U-238/Pb dating measures ancient rock ages (billions of years); I-131 treats thyroid disorders; Co-60 treats cancer.",
+        "mr": "सेंद्रिय पुरातत्त्वीय वस्तूंचे वय मोजण्यासाठी कार्बन-१४ (अर्धायुकाल ~५,७३० वर्षे) वापरतात; तर खडकांचे वय मोजण्यासाठी युरेनियम-२३८ पद्धत वापरतात."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q085",
+      "section": "science",
+      "topic": "nanotech-materials",
+      "topicName": {
+        "en": "Materials & Nanotech",
+        "mr": "पदार्थविज्ञान व नॅनोटेक"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2022-style",
+      "text": {
+        "en": "Graphene, a single-atom-thick two-dimensional sheet of carbon arranged in a honeycomb lattice, is known for:",
+        "mr": "मधाच्या पोळ्यासारख्या षटकोनी जाळीत एक-अणू जाडीच्या थरात असलेले कार्बनचे 'ग्राफीन' (Graphene) रूप कशासाठी ओळखले जाते?"
+      },
+      "options": {
+        "en": [
+          "Exceptional electrical conductivity, high thermal conductivity, and tensile strength far exceeding steel",
+          "Being completely non-conductive and brittle like chalk",
+          "Being a liquid alloy at room temperature",
+          "Emitting gamma rays spontaneously"
+        ],
+        "mr": [
+          "असामान्य विद्युत व उष्णता वाहकता तसेच पोलादापेक्षा अनेक पटींनी जास्त तन्य सामर्थ्य",
+          "विद्युत विरोधक व ठिसूळ असणे",
+          "सामान्य तापमानाला द्रवरूप संमिश्र असणे",
+          "स्वयंस्फूर्त गॅमा किरणे उत्सर्जित करणे"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Graphene (isolated from graphite by Geim and Novoselov, 2010 Nobel) exhibits extraordinary electron mobility, thermal conductivity, flexibility, and mechanical strength.",
+        "mr": "ग्राफीनमध्ये उच्च विद्युत व उष्णता वाहकता, पारदर्शकता आणि पोलादापेक्षा कितीतरी अधिक तन्य सामर्थ्य असते."
+      }
+    },
+    {
+      "id": "mpsc-rj1-q086",
+      "section": "current",
+      "topic": "mh-legislation-2026",
+      "topicName": {
+        "en": "Maharashtra Policy & Governance 2026",
+        "mr": "महाराष्ट्र कायदे व शासन २०२६"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2026-style",
+      "text": {
+        "en": "Which provision is included in Maharashtra's Anti-Paper Leak Bill (Prevention of Unfair Means in Public Examinations) passed in 2026 to deter examination malpractices?",
+        "mr": "सार्वजनिक परीक्षांमधील पेपरफुटी व गैरप्रकार रोखण्यासाठी महाराष्ट्राने २०२६ मध्ये मंजूर केलेल्या पेपरफुटी प्रतिबंधक विधेयकात कोणत्या कडक शिक्षेची तरतूद आहे?"
+      },
+      "options": {
+        "en": [
+          "Only a small administrative fine of ₹5,000",
+          "7 to 10 years imprisonment and minimum ₹10 crore fine for organised paper-leak rackets (and up to ₹50 lakh fine for individual offenders)",
+          "Mandatory cancellation of university charters only",
+          "Only warning notices for first-time racketeers"
+        ],
+        "mr": [
+          "केवळ ₹५,००० प्रशासकीय दंड",
+          "संघटित पेपरफुटी टोळ्यांना ७ ते १० वर्षे तुरुंगवास व किमान ₹१० कोटी दंड (व वैयक्तिक गुन्हेगारांना ₹५० लाखांपर्यंत दंड)",
+          "केवळ विद्यापीठ मान्यता रद्द करणे",
+          "पहिल्या गुन्ह्यासाठी केवळ ताकीद"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Passed by the Maharashtra Legislature in 2026, the stringent anti-paper leak law prescribes 7–10 years jail and at least ₹10 crore penalty for organised paper-leak groups, and strict prison/fine up to ₹50 lakh for individual offenders.",
+        "mr": "२०२६ मध्ये महाराष्ट्र विधिमंडळाने मंजूर केलेल्या पेपरफुटी प्रतिबंधक विधेयकात संघटित गुन्हेगारी टोळ्यांसाठी ७–१० वर्षे कैद व किमान ₹१० कोटी दंड, तसेच वैयक्तिक दोषींना ₹५० लाखांपर्यंत दंडाची तरतूद आहे."
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "mpsc-rj1-q087",
+      "section": "current",
+      "topic": "mh-budget-2026",
+      "topicName": {
+        "en": "Maharashtra Budget 2026–27",
+        "mr": "महाराष्ट्र अर्थसंकल्प २०२६–२७"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2026-style",
+      "text": {
+        "en": "Under the Maharashtra State Budget 2026–27 announced in March 2026, what crop-loan relief cap was unveiled under the Punyashlok Ahilyadevi Holkar Shetkari Karjamafi Yojana?",
+        "mr": "मार्च २०२६ मध्ये सादर झालेल्या महाराष्ट्र अर्थसंकल्प २०२६–२७ अंतर्गत 'पुण्यश्लोक अहिल्यादेवी होळकर शेतकरी कर्जमाफी योजने'त किती रुपयांपर्यंत पीककर्ज माफीची घोषणा करण्यात आली?"
+      },
+      "options": {
+        "en": [
+          "Up to ₹1 lakh",
+          "Up to ₹3.5 lakh",
+          "Up to ₹2 lakh",
+          "Up to ₹5 lakh"
+        ],
+        "mr": [
+          "₹१ लाखपर्यंत",
+          "₹३.५ लाखपर्यंत",
+          "₹२ लाखपर्यंत",
+          "₹५ लाखपर्यंत"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "In Maharashtra's FY 2026–27 Budget, the Punyashlok Ahilyadevi Holkar Shetkari Karjamafi Yojana announced crop-loan waivers up to ₹2 lakh for eligible distressed farmers.",
+        "mr": "महाराष्ट्र अर्थसंकल्प २०२६–२७ मध्ये पात्र थकीत शेतकऱ्यांसाठी 'पुण्यश्लोक अहिल्यादेवी होळकर शेतकरी कर्जमाफी योजने'अंतर्गत ₹२ लाखांपर्यंत पीककर्ज माफी घोषित करण्यात आली."
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "mpsc-rj1-q088",
+      "section": "current",
+      "topic": "union-budget-2026",
+      "topicName": {
+        "en": "Union Budget 2026–27",
+        "mr": "केंद्रीय अर्थसंकल्प २०२६–२७"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2026-style",
+      "text": {
+        "en": "In the Union Budget 2026–27 presented in February 2026, what is the Central Government's fiscal deficit target as a percentage of GDP?",
+        "mr": "फेब्रुवारी २०२६ मध्ये सादर झालेल्या केंद्रीय अर्थसंकल्प २०२६–२७ मध्ये केंद्र सरकारने राजकोषीय तुटीचे (Fiscal Deficit) उद्दिष्ट जीडीपीच्या किती टक्के ठेवले आहे?"
+      },
+      "options": {
+        "en": [
+          "4.9% of GDP",
+          "5.4% of GDP",
+          "3.5% of GDP",
+          "4.3% of GDP"
+        ],
+        "mr": [
+          "जीडीपीच्या ४.९%",
+          "जीडीपीच्या ५.४%",
+          "जीडीपीच्या ३.५%",
+          "जीडीपीच्या ४.३%"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Following the fiscal consolidation path below 4.5% in FY26 (RE 4.4%), the Union Budget 2026–27 targeted a fiscal deficit of 4.3% of GDP for FY 2026–27.",
+        "mr": "केंद्रीय अर्थसंकल्प २०२६–२७ मध्ये केंद्र सरकारने राजकोषीय तूट जीडीपीच्या ४.३% पर्यंत मर्यादित ठेवण्याचे उद्दिष्ट निर्धारित केले आहे."
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "mpsc-rj1-q089",
+      "section": "current",
+      "topic": "mh-governor-2026",
+      "topicName": {
+        "en": "Constitutional Appointments 2026",
+        "mr": "घटनात्मक नेमणुका २०२६"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2026-style",
+      "text": {
+        "en": "Who assumed office as the Governor of Maharashtra in March 2026?",
+        "mr": "मार्च २०२६ मध्ये महाराष्ट्राचे राज्यपाल म्हणून कोणी पदभार स्वीकारला?"
+      },
+      "options": {
+        "en": [
+          "Jishnu Dev Varma",
+          "Ramesh Bais",
+          "C.P. Radhakrishnan",
+          "Acharya Devvrat"
+        ],
+        "mr": [
+          "जिष्णू देव वर्मा",
+          "रमेश बैस",
+          "सी.पी. राधाकृष्णन",
+          "आचार्य देवव्रत"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Jishnu Dev Varma took oath as the Governor of Maharashtra in March 2026.",
+        "mr": "जिष्णू देव वर्मा यांनी मार्च २०२६ मध्ये महाराष्ट्राचे राज्यपाल म्हणून शपथ घेतली."
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "mpsc-rj1-q090",
+      "section": "current",
+      "topic": "bombay-hc-2026",
+      "topicName": {
+        "en": "Judiciary Appointments 2026",
+        "mr": "न्यायपालिका नेमणुका २०२६"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2026-style",
+      "text": {
+        "en": "Who took oath as Chief Justice of the Bombay High Court in September 2026?",
+        "mr": "सप्टेंबर २०२६ मध्ये मुंबई उच्च न्यायालयाचे मुख्य न्यायमूर्ती म्हणून कोणी शपथ घेतली?"
+      },
+      "options": {
+        "en": [
+          "Justice Devendra Kumar Upadhyaya",
+          "Justice Mahesh Chandra Tripathi",
+          "Justice Alok Aradhe",
+          "Justice Shree Chandrashekhar"
+        ],
+        "mr": [
+          "न्यायमूर्ती देवेंद्र कुमार उपाध्याय",
+          "न्यायमूर्ती महेश चंद्र त्रिपाठी",
+          "न्यायमूर्ती आलोक अराधे",
+          "न्यायमूर्ती श्री चंद्रशेखर"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Justice Mahesh Chandra Tripathi was sworn in as Chief Justice of the Bombay High Court in September 2026.",
+        "mr": "न्यायमूर्ती महेश चंद्र त्रिपाठी यांनी सप्टेंबर २०२६ मध्ये मुंबई उच्च न्यायालयाचे मुख्य न्यायमूर्ती म्हणून शपथ घेतली."
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "mpsc-rj1-q091",
+      "section": "current",
+      "topic": "nobel-2026",
+      "topicName": {
+        "en": "International Awards 2026",
+        "mr": "आंतरराष्ट्रीय पुरस्कार २०२६"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2026-style",
+      "text": {
+        "en": "With reference to the 2026 Nobel Prizes, consider the following pairs:\n1. Nobel Peace Prize 2026 — Navi Pillay\n2. Nobel Prize in Literature 2026 — Salman Rushdie\n3. Nobel Prize in Economics 2026 — Amartya Sen\nWhich of the above pairs is/are correctly matched?",
+        "mr": "२०२६ च्या नोबेल पुरस्कारांबाबत खालील जोड्या विचारात घ्या:\n१. शांततेचे नोबेल २०२६ — नवी पिल्ले (Navi Pillay)\n२. साहित्याचे नोबेल २०२६ — सलमान रश्दी\n३. अर्थशास्त्राचे नोबेल २०२६ — अमर्त्य सेन\nवरीलपैकी कोणती/कोणत्या जोडी/जोड्या बरोबर आहेत?"
+      },
+      "options": {
+        "en": [
+          "Only 2 and 3",
+          "Only 1 and 2",
+          "Only 1",
+          "1, 2 and 3"
+        ],
+        "mr": [
+          "फक्त २ व ३",
+          "फक्त १ व २",
+          "फक्त १",
+          "१, २ व ३"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Only Pair 1 is correct: South African jurist and former UN High Commissioner for Human Rights Navi Pillay won the 2026 Nobel Peace Prize.",
+        "mr": "केवळ जोडी १ बरोबर आहे: दक्षिण आफ्रिकेच्या न्यायशास्त्रज्ञ व संयुक्त राष्ट्रांच्या माजी मानवाधिकार उच्चायुक्त नवी पिल्ले यांना २०२६ चा शांततेचा नोबेल पुरस्कार प्रदान झाला."
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "mpsc-rj1-q092",
+      "section": "current",
+      "topic": "padma-awards-2026",
+      "topicName": {
+        "en": "National Honours 2026",
+        "mr": "राष्ट्रीय पुरस्कार २०२६"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2026-style",
+      "text": {
+        "en": "How many total Padma Awards (Padma Vibhushan, Padma Bhushan, and Padma Shri combined) were approved for announcement on Republic Day 2026?",
+        "mr": "प्रजासत्ताक दिन २०२६ निमित्त एकूण किती पद्म पुरस्कार (पद्मविभूषण, पद्मभूषण आणि पद्मश्री मिळून) जाहीर करण्यात आले?"
+      },
+      "options": {
+        "en": [
+          "112 Padma Awards",
+          "145 Padma Awards",
+          "139 Padma Awards",
+          "131 Padma Awards"
+        ],
+        "mr": [
+          "११२ पद्म पुरस्कार",
+          "१४५ पद्म पुरस्कार",
+          "१३९ पद्म पुरस्कार",
+          "१३१ पद्म पुरस्कार"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "A total of 131 Padma Awards were announced on Republic Day 2026 (5 Padma Vibhushan, 13 Padma Bhushan, and 113 Padma Shri).",
+        "mr": "प्रजासत्ताक दिन २०२६ साठी एकूण १३१ पद्म पुरस्कार (५ पद्मविभूषण, १३ पद्मभूषण व ११३ पद्मश्री) घोषित करण्यात आले."
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "mpsc-rj1-q093",
+      "section": "current",
+      "topic": "sports-ioa-2026",
+      "topicName": {
+        "en": "Sports Governance & Events 2026",
+        "mr": "क्रीडा घडामोडी २०२६"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2026-style",
+      "text": {
+        "en": "Who became the President of the Indian Olympic Association (IOA) in December 2026?",
+        "mr": "डिसेंबर २०२६ मध्ये भारतीय ऑलिम्पिक संघटनेचे (IOA) अध्यक्ष म्हणून कोणाची निवड झाली?"
+      },
+      "options": {
+        "en": [
+          "Gagan Narang",
+          "Abhinav Bindra",
+          "P.T. Usha",
+          "Anju Bobby George"
+        ],
+        "mr": [
+          "गगन नारंग",
+          "अभिनव बिंद्रा",
+          "पी.टी. उषा",
+          "अंजू बॉबी जॉर्ज"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Olympic shooting medallist Gagan Narang became President of the Indian Olympic Association (IOA) in December 2026.",
+        "mr": "ऑलिम्पिक पदकविजेते नेमबाज गगन नारंग डिसेंबर २०२६ मध्ये भारतीय ऑलिम्पिक संघटनेचे (IOA) अध्यक्ष झाले."
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "mpsc-rj1-q094",
+      "section": "current",
+      "topic": "khelo-india-2026",
+      "topicName": {
+        "en": "Khelo India 2026",
+        "mr": "खेलो इंडिया युवा स्पर्धा २०२६"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2026-style",
+      "text": {
+        "en": "Which state hosted the 8th Khelo India Youth Games in December 2026?",
+        "mr": "डिसेंबर २०२६ मध्ये पार पडलेल्या ८ व्या 'खेलो इंडिया युथ गेम्स'चे यजमानपद कोणत्या राज्याने भूषवले?"
+      },
+      "options": {
+        "en": [
+          "Maharashtra",
+          "Telangana",
+          "Tamil Nadu",
+          "Bihar"
+        ],
+        "mr": [
+          "महाराष्ट्र",
+          "तेलंगणा",
+          "तामिळनाडू",
+          "बिहार"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Telangana hosted the 8th edition of the Khelo India Youth Games in December 2026.",
+        "mr": "८ व्या खेलो इंडिया युथ गेम्स २०२६ चे यजमानपद तेलंगणा राज्याने भूषवले (डिसेंबर २०२६)."
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "mpsc-rj1-q095",
+      "section": "current",
+      "topic": "isro-navic-2026",
+      "topicName": {
+        "en": "Space & Science Events 2026",
+        "mr": "अंतराळ व विज्ञान घडामोडी २०२६"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2026-style",
+      "text": {
+        "en": "Which next-generation NavIC navigation satellite was launched by ISRO aboard GSLV-F18 in October 2026?",
+        "mr": "ऑक्टोबर २०२६ मध्ये इस्रोने (ISRO) GSLV-F18 प्रक्षेपकाद्वारे कोणता आधुनिक NavIC दिशादर्शक उपग्रह यशस्वीरित्या प्रक्षेपित केला?"
+      },
+      "options": {
+        "en": [
+          "NVS-01",
+          "EOS-09",
+          "NVS-03",
+          "GSAT-24"
+        ],
+        "mr": [
+          "NVS-01",
+          "EOS-09",
+          "NVS-03",
+          "GSAT-24"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "ISRO launched the NVS-03 second-generation NavIC satellite via GSLV-F18 from Sriharikota in October 2026 to strengthen India's regional navigation constellation.",
+        "mr": "ऑक्टोबर २०२६ मध्ये इस्रोने श्रीहरिकोटा येथून GSLV-F18 द्वारे NVS-03 हा दुसऱ्या पिढीतील NavIC उपग्रह प्रक्षेपित केला."
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "mpsc-rj1-q096",
+      "section": "current",
+      "topic": "chess-100gm-2026",
+      "topicName": {
+        "en": "Sports Milestones 2026",
+        "mr": "क्रीडा विक्रम २०२६"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2026-style",
+      "text": {
+        "en": "Who became India's 100th Chess Grandmaster (GM) in November 2026?",
+        "mr": "नोव्हेंबर २०२६ मध्ये भारताचा १०० वा बुद्धिबळ ग्रँडमास्टर (GM) होण्याचा मान कोणी मिळवला?"
+      },
+      "options": {
+        "en": [
+          "R. Praggnanandhaa",
+          "Raunak Sadhwani",
+          "Bharath Subramaniyam",
+          "Anuj Shrivatri"
+        ],
+        "mr": [
+          "आर. प्रज्ञानंद",
+          "रौनक साधवानी",
+          "भरत सुब्रमण्यम",
+          "अनुज श्रीवात्री"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Anuj Shrivatri became India's landmark 100th Chess Grandmaster in November 2026.",
+        "mr": "नोव्हेंबर २०२६ मध्ये अनुज श्रीवात्री हे भारताचे १०० वे बुद्धिबळ ग्रँडमास्टर ठरले."
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "mpsc-rj1-q097",
+      "section": "current",
+      "topic": "dadasaheb-phalke-2026",
+      "topicName": {
+        "en": "Art & Cinema Awards 2026",
+        "mr": "कला व चित्रपट पुरस्कार २०२६"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2026-style",
+      "text": {
+        "en": "At the 72nd National Film Awards (presented in September 2026), who received the prestigious Dadasaheb Phalke Award?",
+        "mr": "सप्टेंबर २०२६ मध्ये प्रदान झालेल्या ७२ व्या राष्ट्रीय चित्रपट पुरस्कारांमध्ये प्रतिष्ठित 'दादासाहेब फाळके पुरस्कार' कोणाला प्रदान करण्यात आला?"
+      },
+      "options": {
+        "en": [
+          "Anant Nag",
+          "Mithun Chakraborty",
+          "Waheeda Rehman",
+          "Mohanlal"
+        ],
+        "mr": [
+          "अनंत नाग",
+          "मिथुन चक्रवर्ती",
+          "वहीदा रहमान",
+          "मोहनलाल"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Veteran Kannada and Indian cinema actor Anant Nag was honoured with the Dadasaheb Phalke Award at the 72nd National Film Awards ceremony in September 2026.",
+        "mr": "सप्टेंबर २०२६ मधील ७२ व्या राष्ट्रीय चित्रपट पुरस्कार सोहळ्यात ज्येष्ठ अभिनेते अनंत नाग यांना दादासाहेब फाळके पुरस्काराने सन्मानित करण्यात आले."
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "mpsc-rj1-q098",
+      "section": "current",
+      "topic": "womens-hockey-2026",
+      "topicName": {
+        "en": "Hockey & Sports 2026",
+        "mr": "हॉकी व क्रीडा २०२६"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2026-style",
+      "text": {
+        "en": "Which national team won the 2026 Women's Asian Champions Trophy hockey tournament held in November 2026?",
+        "mr": "नोव्हेंबर २०२६ मध्ये झालेल्या २०२६ महिला आशियाई चॅम्पियन्स ट्रॉफी हॉकी स्पर्धेचे विजेतेपद कोणत्या संघाने पटकावले?"
+      },
+      "options": {
+        "en": [
+          "China",
+          "India",
+          "Japan",
+          "South Korea"
+        ],
+        "mr": [
+          "चीन",
+          "भारत",
+          "जपान",
+          "दक्षिण कोरिया"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "India won the 2026 Women's Asian Champions Trophy title in November 2026.",
+        "mr": "नोव्हेंबर २०२६ मध्ये भारताच्या महिला हॉकी संघाने २०२६ आशियाई चॅम्पियन्स ट्रॉफीचे विजेतेपद जिंकले."
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "mpsc-rj1-q099",
+      "section": "current",
+      "topic": "mpsc-group-c-dates",
+      "topicName": {
+        "en": "Maharashtra Public Administration 2026",
+        "mr": "महाराष्ट्र प्रशासन २०२६"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2026-style",
+      "text": {
+        "en": "Under MPSC's recent structural decision for Rajyaseva Mains announced in mid-2026 (to take effect from 2027 onwards), what notable exam-pattern modification was notified on mpsc.gov.in?",
+        "mr": "२०२६ च्या मध्यात एमपीएससीने राज्यसेवा मुख्य परीक्षा २०२७ पासूनच्या रचनेबाबत घेतलेल्या निर्णयात कोणता महत्त्वाचा बदल जाहीर केला?"
+      },
+      "options": {
+        "en": [
+          "Abolishing GS Prelims Paper 1 completely",
+          "Making Marathi compulsory in CSAT Paper 2 with 50% weight",
+          "Removing the optional subject component and revising interview marks for the revised scheme from 2027",
+          "Shifting Rajyaseva Mains to only 50 MCQs"
+        ],
+        "mr": [
+          "पूर्व परीक्षा पेपर १ पूर्णपणे रद्द करणे",
+          "CSAT मध्ये ५०% मराठी अनिवार्य करणे",
+          "२०२७ पासून सुधारित मुख्य परीक्षा पध्दतीतून वैकल्पिक विषय (Optional Subject) काढून मुलाखत गुणांत सुधारणा करणे",
+          "मुख्य परीक्षा केवळ ५० बहुपर्यायी प्रश्नांची करणे"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "As per official MPSC announcements issued in June–July 2026 on mpsc.gov.in, MPSC notified removal of the optional subject and revised interview marks scheme for the Rajyaseva examination cycle from 2027 onwards.",
+        "mr": "जून–जुलै २०२६ मधील mpsc.gov.in वरील अधिकृत अधिसूचनेनुसार एमपीएससीने २०२७ पासून राज्यसेवा मुख्य परीक्षेतून वैकल्पिक विषय रद्द करून मुलाखत गुणरचनेत सुधारणा जाहीर केली आहे."
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "mpsc-rj1-q100",
+      "section": "current",
+      "topic": "world-heritage-maratha",
+      "topicName": {
+        "en": "Heritage & Culture 2025–2026",
+        "mr": "सांस्कृतिक वारसा २०२५–२०२६"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2026-style",
+      "text": {
+        "en": "How many total UNESCO World Heritage entries does India hold following the July 2025 inscription of 'Maratha Military Landscapes of India'?",
+        "mr": "जुलै २०२५ मध्ये 'मराठा लष्करी भूप्रदेश' (Maratha Military Landscapes) च्या समावेशानंतर भारतातील युनेस्को जागतिक वारसा स्थळांची एकूण संख्या किती झाली?"
+      },
+      "options": {
+        "en": [
+          "40 sites",
+          "42 sites",
+          "47 sites",
+          "44 sites"
+        ],
+        "mr": [
+          "४० स्थळे",
+          "४२ स्थळे",
+          "४७ स्थळे",
+          "४४ स्थळे"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Inscribed at the 47th World Heritage Committee session in Paris (July 2025), the 12-fort Maratha Military Landscapes became India's 44th UNESCO World Heritage Site (following Moidams in Assam as the 43rd in 2024).",
+        "mr": "जुलै २०२५ मध्ये पॅरिस येथील ४७ व्या सत्रात 'मराठा लष्करी भूप्रदेश' हा भारताचा ४४ वा युनेस्को जागतिक वारसा ठरला."
+      },
+      "asOf": "2026-12"
+    }
+  ]
+}

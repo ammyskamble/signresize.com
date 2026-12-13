@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useRef } from 'react';
 import type {
   TestManifest,
   TestResultSummary,
@@ -6,6 +6,7 @@ import type {
   MockLang,
 } from '../../types/mockTest';
 import { tr, loc, locOptions, fmtMark, getCategories, hubHref } from './mockI18n';
+import { newFeedbackDraft, saveFeedback, type FeedbackDraft } from '../../utils/visitorFeedback';
 
 interface MockTestResultProps {
   manifest: TestManifest;
@@ -32,6 +33,33 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
   const [selectedCategory, setSelectedCategory] = useState<string>(categories[0]?.id ?? '');
   const [reviewFilter, setReviewFilter] = useState<'all' | 'incorrect' | 'unattempted' | 'marked' | 'saved'>('all');
   const missedCount = manifest.questions.filter((q) => responses[q.id]?.chosenOption !== q.answer).length;
+
+  // Honest post-test review prompt (writes real feedback to /api/feedback/; never fabricates ratings)
+  const feedbackDraftRef = useRef<FeedbackDraft | null>(null);
+  const [ratingChoice, setRatingChoice] = useState<'good' | 'okay' | 'difficult' | ''>('');
+  const [reviewText, setReviewText] = useState('');
+  const [reviewStatus, setReviewStatus] = useState<'idle' | 'saving' | 'saved' | 'error'>('idle');
+  const [reviewError, setReviewError] = useState('');
+
+  const handleSubmitReview = async (chosenRating: 'good' | 'okay' | 'difficult', withMessage = false) => {
+    setRatingChoice(chosenRating);
+    setReviewStatus('saving');
+    setReviewError('');
+    try {
+      feedbackDraftRef.current ??= newFeedbackDraft();
+      await saveFeedback(feedbackDraftRef.current, {
+        kind: chosenRating === 'difficult' ? 'problem' : 'experience',
+        rating: chosenRating,
+        message: withMessage ? reviewText.trim() : '',
+        tool: manifest.id,
+        source: 'widget',
+      });
+      setReviewStatus('saved');
+    } catch (err) {
+      setReviewStatus('error');
+      setReviewError(err instanceof Error ? err.message : 'Could not save feedback.');
+    }
+  };
 
   const activeCategory = categories.find((c) => c.id === selectedCategory) || categories[0];
   const categoryName = activeCategory ? loc(activeCategory.label, lang) : '';
@@ -545,6 +573,88 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
           )}
         </div>
       </div>
+      {/* Post-Test Honest Review Prompt */}
+      <div className="mt-8 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+        <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
+          <div>
+            <span className="text-[10px] font-bold uppercase tracking-wider text-sky-600 dark:text-sky-400">
+              {tr(lang, 'Quick Feedback', 'त्वरित प्रतिक्रिया', 'त्वरित अभिप्राय')}
+            </span>
+            <h3 className="mt-0.5 text-base font-bold text-slate-900 dark:text-white">
+              {tr(lang, 'How was this mock test?', 'यह मॉक टेस्ट कैसा रहा?', 'ही सराव चाचणी कशी वाटली?')}
+            </h3>
+            <p className="text-xs text-slate-500">
+              {tr(
+                lang,
+                'Your honest rating helps us fix tricky questions and improve explanations.',
+                'आपकी ईमानदार राय हमें प्रश्नों और व्याख्या को बेहतर बनाने में मदद करती है।',
+                'तुमच्या प्रामाणिक अभिप्रायामुळे आम्हाला प्रश्न व स्पष्टीकरणे अधिक अचूक करता येतात.'
+              )}
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            {(
+              [
+                { value: 'good', label: tr(lang, '👍 Good', '👍 अच्छा', '👍 उत्तम') },
+                { value: 'okay', label: tr(lang, '👌 Okay', '👌 ठीक', '👌 ठीक') },
+                { value: 'difficult', label: tr(lang, '⚠️ Needs Fix', '⚠️ सुधार जरूरी', '⚠️ सुधारणा हवी') },
+              ] as const
+            ).map((opt) => (
+              <button
+                key={opt.value}
+                type="button"
+                disabled={reviewStatus === 'saving'}
+                onClick={() => handleSubmitReview(opt.value, false)}
+                className={`rounded-xl border px-4 py-2 text-xs font-bold transition ${
+                  ratingChoice === opt.value
+                    ? 'border-sky-600 bg-sky-600 text-white shadow-sm'
+                    : 'border-slate-200 bg-slate-50 text-slate-700 hover:border-sky-400 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200'
+                }`}
+              >
+                {opt.label}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        {ratingChoice && (
+          <div className="mt-4 flex flex-col gap-2 sm:flex-row sm:items-center">
+            <input
+              type="text"
+              maxLength={500}
+              value={reviewText}
+              onChange={(e) => setReviewText(e.target.value)}
+              placeholder={tr(
+                lang,
+                'Optional: mention a question number, typo, or suggestion…',
+                'वैकल्पिक: किसी प्रश्न संख्या या सुधार के बारे में लिखें…',
+                'ऐच्छिक: एखादा प्रश्न क्र., दुरुस्ती किंवा सूचना लिहा…'
+              )}
+              className="flex-1 rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2 text-xs text-slate-800 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+            />
+            <button
+              type="button"
+              disabled={reviewStatus === 'saving' || !reviewText.trim()}
+              onClick={() => handleSubmitReview(ratingChoice, true)}
+              className="rounded-xl bg-slate-900 px-4 py-2 text-xs font-bold text-white hover:bg-slate-800 disabled:opacity-50 dark:bg-sky-600 dark:hover:bg-sky-700"
+            >
+              {tr(lang, 'Send Note', 'संदेश भेजें', 'नोंद पाठवा')}
+            </button>
+          </div>
+        )}
+
+        {reviewStatus === 'saved' && (
+          <p className="mt-2 text-xs font-semibold text-emerald-600 dark:text-emerald-400">
+            ✓ {tr(lang, 'Thank you! Your feedback has been recorded.', 'धन्यवाद! आपकी प्रतिक्रिया दर्ज हो गई है।', 'धन्यवाद! तुमचा अभिप्राय नोंदवला आहे.')}
+          </p>
+        )}
+        {reviewStatus === 'error' && (
+          <p className="mt-2 text-xs font-semibold text-rose-600 dark:text-rose-400">
+            {reviewError}
+          </p>
+        )}
+      </div>
+
       {/* Document Prep Cross-Link */}
       <div className="mt-8 flex flex-col items-start justify-between gap-4 rounded-2xl border border-indigo-200 bg-indigo-50/70 p-6 sm:flex-row sm:items-center dark:border-indigo-900/40 dark:bg-indigo-950/20">
         <div>

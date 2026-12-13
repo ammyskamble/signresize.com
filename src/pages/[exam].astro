@@ -85,6 +85,8 @@ const isTnpsc = examData.slug.includes('tnpsc');
 const isBanking = examData.slug.includes('sbi') || examData.slug.includes('ibps');
 const isJee = examData.slug.includes('jee-main');
 const isMaharashtraPolice = examData.slug === 'maharashtra-police-signature-resize';
+const isMpsc = examData.slug === 'mpsc-signature-resize';
+const isUpscCse = examData.slug === 'upsc-photo-resize' || examData.slug === 'upsc-signature-resize';
 const isWbPolice = examData.slug === 'wb-police-signature-resize' || examData.slug === 'wb-police-photo-resize';
 const isGujaratPolice = examData.slug === 'gujarat-police-photo-signature-resize';
 const isRssbJe = examData.slug === 'rssb-je-photo-signature-resize';
@@ -1504,6 +1506,82 @@ const bottomBlogPosts = (!isCoastGuard && !isTnpsc) ? relevantBlogPosts.slice(1)
         </aside>
       )}
 
+      {isMpsc && (
+        <aside class="rounded-2xl border-2 border-orange-500/30 bg-gradient-to-r from-orange-500/10 via-card to-card p-4 sm:p-5 shadow-sm space-y-3" aria-label="MPSC Combined Prelims Free Mock Tests">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="space-y-1">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="text-lg">📝</span>
+                <span class="font-bold text-sm sm:text-base text-foreground">MPSC Combined Prelims Free Mock Tests (मराठी + English, No Login)</span>
+                <span class="px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 text-[10px] font-bold uppercase tracking-wider border border-emerald-500/20">400-Question Bank · CA Dec 2026</span>
+              </div>
+              <p class="text-xs text-muted-foreground leading-relaxed">
+                Preparing for MPSC Group B &amp; Group C Prelims (Group C Exam: <strong>24 Jan 2027</strong>, 16,717 posts, Advt. 017/2026)? Practice 3 full 100-question mocks + 5 sectional speed tests (60 min, −0.25 negative marking) with topic weakness reports and bilingual solutions — zero login required.
+              </p>
+            </div>
+            <div class="flex items-center gap-2 flex-wrap shrink-0">
+              <a
+                href="/mock-test/mpsc-combined/"
+                class="px-4 py-2 rounded-xl text-xs font-bold transition inline-flex items-center gap-1.5 bg-orange-600 text-white shadow-xs hover:bg-orange-700"
+              >
+                <span>Combined Group B/C Hub</span>
+                <span>→</span>
+              </a>
+              <a
+                href="/mock-test/mpsc-rajyaseva/"
+                class="px-3.5 py-2 rounded-xl text-xs font-bold transition inline-flex items-center gap-1.5 bg-amber-600 text-white shadow-xs hover:bg-amber-700"
+              >
+                <span>Rajyaseva Paper 1 (200M) →</span>
+              </a>
+              <a
+                href="/mock-test/mpsc-combined/prelims-mock-test-1/"
+                class="px-3.5 py-2 rounded-xl text-xs font-bold transition inline-flex items-center gap-1.5 bg-card text-foreground border border-border hover:border-orange-500/50 shadow-2xs"
+              >
+                <span>सराव चाचणी १ सुरू करा →</span>
+              </a>
+            </div>
+          </div>
+        </aside>
+      )}
+
+      {isUpscCse && (
+        <aside class="rounded-2xl border-2 border-violet-500/30 bg-gradient-to-r from-violet-500/10 via-card to-card p-4 sm:p-5 shadow-sm space-y-3" aria-label="UPSC CSE Prelims Free Mock Tests">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="space-y-1">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="text-lg">🏛️</span>
+                <span class="font-bold text-sm sm:text-base text-foreground">UPSC CSE Prelims 2027 Free Mock Tests (EN + हिंदी, No Login)</span>
+                <span class="px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 text-[10px] font-bold uppercase tracking-wider border border-emerald-500/20">375-Q GS Bank · CA Dec 2026</span>
+              </div>
+              <p class="text-xs text-muted-foreground leading-relaxed">
+                Targeting UPSC Prelims on <strong>Sunday, 23 May 2027</strong> (notification 13 Jan – 2 Feb 2027)? Practice 3 full 100-Q GS Paper I mocks (+2 / −0.67), 3 subject sectionals, and CSAT Paper-II mini-mock with official CSE 2025 cut-offs (92.66 Gen) and worked solutions.
+              </p>
+            </div>
+            <div class="flex items-center gap-2 flex-wrap shrink-0">
+              <a
+                href="/mock-test/upsc-prelims/"
+                class="px-4 py-2 rounded-xl text-xs font-bold transition inline-flex items-center gap-1.5 bg-violet-600 text-white shadow-xs hover:bg-violet-700"
+              >
+                <span>Open UPSC Prelims Hub</span>
+                <span>→</span>
+              </a>
+              <a
+                href="/mock-test/upsc-prelims/gs-paper-1-mock-test-1/"
+                class="px-3.5 py-2 rounded-xl text-xs font-bold transition inline-flex items-center gap-1.5 bg-card text-foreground border border-border hover:border-violet-500/50 shadow-2xs"
+              >
+                <span>Start GS Mock 1 →</span>
+              </a>
+              <a
+                href="/mock-test/upsc-prelims/csat-paper-2-mock-test-1/"
+                class="px-3.5 py-2 rounded-xl text-xs font-bold transition inline-flex items-center gap-1.5 bg-card text-foreground border border-border hover:border-indigo-500/50 shadow-2xs"
+              >
+                <span>CSAT Mini-Mock (20Q) →</span>
+              </a>
+            </div>
+          </div>
+        </aside>
+      )}
+
       {isMaharashtraPolice && (
         <aside class="rounded-2xl border-2 border-primary/30 bg-gradient-to-r from-primary/10 via-card to-card p-4 sm:p-5 shadow-sm space-y-3" aria-label="Maharashtra Police Recruitment Candidate Suite">
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
@@ -1514,7 +1592,7 @@ const bottomBlogPosts = (!isCoastGuard && !isTnpsc) ? relevantBlogPosts.slice(1)
                 <span class="px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 text-[10px] font-bold uppercase tracking-wider border border-emerald-500/20">Official 4-Page Master PDF</span>
               </div>
               <p class="text-xs text-muted-foreground leading-relaxed">
-                Official specifications for mahapolice.gov.in &amp; MahaIT portal: 160×200 px photo (5–20 KB) and 256×64 px signature (5–20 KB, black ink, no CAPITAL letters). Download the updated 4-page handbook covering PET, SRPF, Driver test, syllabus &amp; document checklist:
+                Official specifications for mahapolice.gov.in &amp; MahaIT portal: 160×212 px photo (5–20 KB) and 256×64 px signature (5–20 KB, black ink, no CAPITAL letters). Working reference handbook covering Police Constable PET, Driver &amp; SRPF rules, syllabus &amp; document checklist:
               </p>
             </div>
             <div class="flex items-center gap-2 flex-wrap shrink-0">

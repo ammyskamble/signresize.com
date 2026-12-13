@@ -2876,38 +2876,38 @@
     {
       "id": "mpsc-c1-q076",
       "section": "current",
-      "topic": "ca-national",
+      "topic": "ca-maharashtra",
       "topicName": {
-        "en": "Current Affairs: National, Polity & Space",
-        "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+        "en": "Current Affairs: Maharashtra",
+        "mr": "चालू घडामोडी: महाराष्ट्र"
       },
-      "difficulty": "easy",
+      "difficulty": "moderate",
       "pyqStyle": "MPSC Combined Prelims style",
       "text": {
-        "en": "The point where Chandrayaan-3’s Vikram lander touched down near the Moon’s south pole on 23 August 2023 has been named:",
-        "mr": "चांद्रयान-३ चे विक्रम लँडर २३ ऑगस्ट २०२३ रोजी चंद्राच्या दक्षिण ध्रुवाजवळ ज्या ठिकाणी उतरले, त्या ठिकाणाला कोणते नाव देण्यात आले?"
+        "en": "The Maharashtra Competitive Examination (Prevention of Unfair Activities) Amendment Bill, 2026, passed during the Nagpur Winter Session, proposes what minimum fine for organised question-paper leak fraud?",
+        "mr": "नागपूर हिवाळी अधिवेशनात संमत झालेल्या महाराष्ट्र स्पर्धा परीक्षा (अनुचित प्रकारांना प्रतिबंध) सुधारणा विधेयक, २०२६ नुसार संघटित पेपरफुटी गुन्ह्यासाठी किमान किती दंडाची तरतूद आहे?"
       },
       "image": null,
       "options": {
         "en": [
-          "Tiranga Point",
-          "Jawahar Point",
-          "Vikram Point",
-          "Shiv Shakti Point"
+          "₹50 lakh",
+          "₹1 crore",
+          "₹5 crore",
+          "₹10 crore"
         ],
         "mr": [
-          "तिरंगा पॉइंट",
-          "जवाहर पॉइंट",
-          "विक्रम पॉइंट",
-          "शिवशक्ती पॉइंट"
+          "₹५० लाख",
+          "₹१ कोटी",
+          "₹५ कोटी",
+          "₹१० कोटी"
         ]
       },
       "answer": 3,
       "solution": {
-        "en": "The Chandrayaan-3 landing site was named “Shiv Shakti Point”, and 23 August is now observed as National Space Day. “Tiranga Point” is the spot where Chandrayaan-2’s lander crashed, and “Jawahar Point” is where Chandrayaan-1’s Moon Impact Probe hit the surface.",
-        "mr": "चांद्रयान-३ च्या उतरण्याच्या ठिकाणाला ‘शिवशक्ती पॉइंट’ नाव दिले असून २३ ऑगस्ट हा राष्ट्रीय अंतराळ दिन म्हणून साजरा होतो. ‘तिरंगा पॉइंट’ हे चांद्रयान-२ चे लँडर कोसळले ते ठिकाण, तर ‘जवाहर पॉइंट’ हे चांद्रयान-१ चा मून इम्पॅक्ट प्रोब आदळला ते ठिकाण आहे."
+        "en": "The 2026 Amendment Bill classifies organised exam paper leaks as organised crime, prescribing 7 to 10 years’ imprisonment and a minimum fine of ₹10 crore (with up to ₹50 lakh fine for individual unfair means), along with asset confiscation powers.",
+        "mr": "२०२६ च्या सुधारणा विधेयकात संघटित पेपरफुटीला संघटित गुन्हा ठरवून ७ ते १० वर्षांच्या तुरुंगवासासह किमान ₹१० कोटी दंडाची (वैयक्तिक अनुचित प्रकारांसाठी ₹५० लाखांपर्यंत दंड) आणि मालमत्ता जप्तीच्या अधिकारांची तरतूद आहे."
       },
-      "asOf": "2023-08"
+      "asOf": "2026-12"
     },
     {
       "id": "mpsc-c1-q077",
@@ -3061,33 +3061,33 @@
         "en": "Current Affairs: Maharashtra",
         "mr": "चालू घडामोडी: महाराष्ट्र"
       },
-      "difficulty": "easy",
+      "difficulty": "moderate",
       "pyqStyle": "MPSC Combined Prelims style",
       "text": {
-        "en": "The Atal Bihari Vajpayee Sewri–Nhava Sheva Atal Setu (Mumbai Trans Harbour Link), opened in January 2024, connects Mumbai with:",
-        "mr": "जानेवारी २०२४ मध्ये खुला झालेला अटल बिहारी वाजपेयी शिवडी–न्हावा शेवा अटल सेतू (मुंबई ट्रान्स हार्बर लिंक) मुंबईला कोणाशी जोडतो?"
+        "en": "In the Maharashtra Budget 2026–27, under the Punyashlok Ahilyabai Holkar Farmer Loan Waiver Scheme, overdue crop loans up to what amount were announced to be waived?",
+        "mr": "महाराष्ट्र अर्थसंकल्प २०२६–२७ मध्ये पुण्यश्लोक अहिल्यादेवी होळकर शेतकरी कर्जमाफी योजनेंतर्गत किती रकमेपर्यंतचे थकीत पीककर्ज माफ करण्याची घोषणा करण्यात आली?"
       },
       "image": null,
       "options": {
         "en": [
-          "Thane",
-          "Vasai-Virar",
-          "Alibag",
-          "Navi Mumbai"
+          "₹50,000",
+          "₹1 lakh",
+          "₹1.5 lakh",
+          "₹2 lakh"
         ],
         "mr": [
-          "ठाणे",
-          "वसई-विरार",
-          "अलिबाग",
-          "नवी मुंबई"
+          "₹५०,०००",
+          "₹१ लाख",
+          "₹१.५ लाख",
+          "₹२ लाख"
         ]
       },
       "answer": 3,
       "solution": {
-        "en": "Atal Setu runs about 21.8 km from Sewri in Mumbai to Nhava Sheva on the Navi Mumbai side, making it India’s longest sea bridge. It was inaugurated on 12 January 2024.",
-        "mr": "अटल सेतू मुंबईतील शिवडीपासून नवी मुंबईकडील न्हावा शेवापर्यंत सुमारे २१.८ किमी लांब असून तो भारतातील सर्वात लांब सागरी पूल आहे. त्याचे उद्घाटन १२ जानेवारी २०२४ रोजी झाले."
+        "en": "The Maharashtra Budget 2026–27 announced a crop loan waiver up to ₹2 lakh for overdue loans (as of 3 September 2025) under the Punyashlok Ahilyabai Holkar scheme, plus an incentive of up to ₹50,000 for farmers who repay regularly.",
+        "mr": "महाराष्ट्र अर्थसंकल्प २०२६–२७ मध्ये पुण्यश्लोक अहिल्यादेवी होळकर योजनेंतर्गत (३ सप्टेंबर २०२५ पर्यंतच्या) ₹२ लाखांपर्यंतच्या थकीत पीककर्जाची माफी आणि नियमित परतफेड करणाऱ्या शेतकऱ्यांना ₹५०,००० पर्यंत प्रोत्साहनपर लाभाची घोषणा करण्यात आली."
       },
-      "asOf": "2024-01"
+      "asOf": "2026-03"
     },
     {
       "id": "mpsc-c1-q082",
@@ -3128,38 +3128,38 @@
     {
       "id": "mpsc-c1-q083",
       "section": "current",
-      "topic": "ca-national",
+      "topic": "ca-maharashtra",
       "topicName": {
-        "en": "Current Affairs: National, Polity & Space",
-        "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+        "en": "Current Affairs: Maharashtra",
+        "mr": "चालू घडामोडी: महाराष्ट्र"
       },
-      "difficulty": "moderate",
+      "difficulty": "easy",
       "pyqStyle": "MPSC Combined Prelims style",
       "text": {
-        "en": "The Nari Shakti Vandan Adhiniyam, 2023 (Women’s Reservation Act) is which Constitutional Amendment, and what does it provide?",
-        "mr": "नारी शक्ती वंदन अधिनियम, २०२३ (महिला आरक्षण कायदा) ही कितवी घटनादुरुस्ती आहे व त्यात काय तरतूद आहे?"
+        "en": "Who was sworn in as the Governor of Maharashtra in March 2026?",
+        "mr": "मार्च २०२६ मध्ये महाराष्ट्राच्या राज्यपालपदाची शपथ कोणी घेतली?"
       },
       "image": null,
       "options": {
         "en": [
-          "106th Amendment; one-third of seats in the Lok Sabha and State Assemblies reserved for women",
-          "104th Amendment; one-third of seats in Panchayats reserved for women",
-          "106th Amendment; 50% of seats in the Rajya Sabha reserved for women",
-          "105th Amendment; one-third of Union Cabinet posts reserved for women"
+          "Jishnu Dev Varma",
+          "C. P. Radhakrishnan",
+          "Ramesh Bais",
+          "Acharya Devvrat"
         ],
         "mr": [
-          "१०६ वी घटनादुरुस्ती; लोकसभा व राज्य विधानसभांमध्ये एक-तृतीयांश जागा महिलांसाठी राखीव",
-          "१०४ वी घटनादुरुस्ती; पंचायतींमध्ये एक-तृतीयांश जागा महिलांसाठी राखीव",
-          "१०६ वी घटनादुरुस्ती; राज्यसभेत ५०% जागा महिलांसाठी राखीव",
-          "१०५ वी घटनादुरुस्ती; केंद्रीय मंत्रिमंडळात एक-तृतीयांश पदे महिलांसाठी राखीव"
+          "जिष्णू देव वर्मा",
+          "सी. पी. राधाकृष्णन",
+          "रमेश बैस",
+          "आचार्य देवव्रत"
         ]
       },
       "answer": 0,
       "solution": {
-        "en": "The Constitution (106th Amendment) Act, 2023 reserves one-third of seats in the Lok Sabha, State Legislative Assemblies and the Delhi Assembly for women. It takes effect after the next census and delimitation. Reservation for women in Panchayats already exists under the 73rd Amendment.",
-        "mr": "राज्यघटना (१०६ वी दुरुस्ती) अधिनियम, २०२३ नुसार लोकसभा, राज्य विधानसभा व दिल्ली विधानसभेत एक-तृतीयांश जागा महिलांसाठी राखीव आहेत. पुढील जनगणना व मतदारसंघ पुनर्रचनेनंतर ती अंमलात येईल. पंचायतींमधील महिला आरक्षण ७३ व्या घटनादुरुस्तीअंतर्गत आधीपासून आहे."
+        "en": "Jishnu Dev Varma took oath as the Governor of Maharashtra on 10 March 2026. Earlier, C. P. Radhakrishnan served as Governor before being elected Vice-President of India in September 2025.",
+        "mr": "जिष्णू देव वर्मा यांनी १० मार्च २०२६ रोजी महाराष्ट्राच्या राज्यपालपदाची शपथ घेतली. यापूर्वी सप्टेंबर २०२५ मध्ये भारताच्या उपराष्ट्रपतीपदी निवड होण्याआधी सी. पी. राधाकृष्णन महाराष्ट्राचे राज्यपाल होते."
       },
-      "asOf": "2023-09"
+      "asOf": "2026-03"
     },
     {
       "id": "mpsc-c1-q084",
@@ -3208,30 +3208,30 @@
       "difficulty": "moderate",
       "pyqStyle": "MPSC Combined Prelims style",
       "text": {
-        "en": "Which organisation was admitted as a permanent member of the G20 at the New Delhi Summit in September 2023?",
-        "mr": "सप्टेंबर २०२३ मधील नवी दिल्ली शिखर परिषदेत कोणत्या संघटनेला G20 चे स्थायी सदस्यत्व देण्यात आले?"
+        "en": "Who was awarded the 2026 Nobel Peace Prize for promoting international law, human rights and accountability?",
+        "mr": "आंतरराष्ट्रीय कायदा, मानवाधिकार आणि उत्तरदायित्व मजबूत करण्याच्या कार्याबद्दल २०२६ चा नोबेल शांतता पुरस्कार कोणाला प्रदान करण्यात आला?"
       },
       "image": null,
       "options": {
         "en": [
-          "ASEAN",
-          "European Union",
-          "African Union",
-          "SAARC"
+          "María Corina Machado",
+          "Nihon Hidankyo",
+          "Navanethem (Navi) Pillay",
+          "Anne Carson"
         ],
         "mr": [
-          "आसियान",
-          "युरोपियन युनियन",
-          "आफ्रिकन युनियन",
-          "सार्क"
+          "मारिया कोरिना मचाडो",
+          "निहोन हिदांक्यो",
+          "नवनेथम (नवी) पिल्लै",
+          "ॲन कार्सन"
         ]
       },
       "answer": 2,
       "solution": {
-        "en": "Under India’s presidency (theme “Vasudhaiva Kutumbakam – One Earth, One Family, One Future”), the African Union joined the G20 as a permanent member. The European Union was already a member.",
-        "mr": "भारताच्या अध्यक्षतेखाली (संकल्पना ‘वसुधैव कुटुंबकम् – एक पृथ्वी, एक कुटुंब, एक भविष्य’) आफ्रिकन युनियन G20 चा स्थायी सदस्य झाला. युरोपियन युनियन आधीपासूनच सदस्य होता."
+        "en": "South African jurist Navanethem “Navi” Pillay (of Indian Tamil origin, former UN High Commissioner for Human Rights) won the 2026 Nobel Peace Prize. Anne Carson won the 2026 Literature Nobel, and María Corina Machado won Peace in 2025.",
+        "mr": "दक्षिण आफ्रिकेच्या न्यायविद नवनेथम ‘नवी’ पिल्लै (भारतीय तमिळ वंशाच्या, माजी संयुक्त राष्ट्र मानवाधिकार उच्चायुक्त) यांना २०२६ चा नोबेल शांतता पुरस्कार मिळाला. ॲन कार्सन यांना २०२६ चा साहित्य नोबेल, तर मारिया कोरिना मचाडो यांना २०२५ चा शांतता पुरस्कार मिळाला होता."
       },
-      "asOf": "2023-09"
+      "asOf": "2026-10"
     },
     {
       "id": "mpsc-c1-q086",
@@ -3344,38 +3344,38 @@
     {
       "id": "mpsc-c1-q089",
       "section": "current",
-      "topic": "ca-national",
+      "topic": "ca-sports-world",
       "topicName": {
-        "en": "Current Affairs: National, Polity & Space",
-        "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
+        "en": "Current Affairs: Sports & World",
+        "mr": "चालू घडामोडी: क्रीडा व जग"
       },
-      "difficulty": "moderate",
+      "difficulty": "easy",
       "pyqStyle": "MPSC Combined Prelims style",
       "text": {
-        "en": "Who was appointed Chairman of the Sixteenth Finance Commission?",
-        "mr": "सोळाव्या वित्त आयोगाचे अध्यक्ष म्हणून कोणाची नियुक्ती झाली?"
+        "en": "Who was elected unopposed as the President of the Indian Olympic Association (IOA) in December 2026, becoming the first Olympic medallist to head the body?",
+        "mr": "डिसेंबर २०२६ मध्ये भारतीय ऑलिम्पिक संघटनेच्या (IOA) अध्यक्षपदी बिनविरोध निवड होणारे पहिले ऑलिम्पिक पदकविजेते कोण ठरले?"
       },
       "image": null,
       "options": {
         "en": [
-          "N. K. Singh",
-          "Arvind Panagariya",
-          "Y. V. Reddy",
-          "Raghuram Rajan"
+          "Abhinav Bindra",
+          "Gagan Narang",
+          "Rajyavardhan Singh Rathore",
+          "Yogeshwar Dutt"
         ],
         "mr": [
-          "एन. के. सिंह",
-          "अरविंद पनगढिया",
-          "वाय. व्ही. रेड्डी",
-          "रघुराम राजन"
+          "अभिनव बिंद्रा",
+          "गगन नारंग",
+          "राज्यवर्धन सिंह राठोड",
+          "योगेश्वर दत्त"
         ]
       },
       "answer": 1,
       "solution": {
-        "en": "Economist Arvind Panagariya, former Vice-Chairman of NITI Aayog, heads the 16th Finance Commission, constituted in December 2023 for the period 2026–31. N. K. Singh chaired the 15th and Y. V. Reddy the 14th Finance Commission.",
-        "mr": "नीती आयोगाचे माजी उपाध्यक्ष अर्थतज्ज्ञ अरविंद पनगढिया डिसेंबर २०२३ मध्ये २०२६–३१ कालावधीसाठी स्थापन झालेल्या १६ व्या वित्त आयोगाचे अध्यक्ष आहेत. एन. के. सिंह १५ व्या, तर वाय. व्ही. रेड्डी १४ व्या वित्त आयोगाचे अध्यक्ष होते."
+        "en": "Olympic bronze-medallist shooter Gagan Narang was elected unopposed as IOA President on 5 December 2026 for the 2026–2030 term, succeeding P. T. Usha.",
+        "mr": "ऑलिम्पिक कांस्यपदक विजेते नेमबाज गगन नारंग यांची ५ डिसेंबर २०२६ रोजी २०२६–२०३० या कालावधीसाठी IOA अध्यक्षपदी बिनविरोध निवड झाली; त्यांनी पी. टी. उषा यांची जागा घेतली."
       },
-      "asOf": "2023-12"
+      "asOf": "2026-12"
     },
     {
       "id": "mpsc-c1-q090",

@@ -10,6 +10,7 @@ import { getTestsByExam, getExamById } from '../../../data/mock-tests';
 import MockHubSyllabusFaq from '../../../components/mock-test/MockHubSyllabusFaq.astro';
 import MockHubSectionals from '../../../components/mock-test/MockHubSectionals.astro';
 import { MOCK_HUB_SEO_DATA, buildLearningResourceSchema } from '../../../data/mockHubSeoData';
+import type { Question } from '../../../types/mockTest';
 
 const seoEntry = MOCK_HUB_SEO_DATA['upsc-prelims'];
 
@@ -19,33 +20,97 @@ const fullMocks = tests.filter((t) => t.type === 'full');
 const sectionals = tests.filter((t) => t.type === 'sectional');
 const categories = exam.categories ?? [];
 
-const caMonths = tests.flatMap((t) => t.questions.map((q) => q.asOf).filter(Boolean)) as string[];
+// Deduplicate the GS Paper I pool (3 full mocks + 3 GS sectionals = 375 unique GS questions)
+const gsTests = tests.filter((t) => t.id !== 'upsc-prelims-csat-mock-1');
+const csatTest = tests.find((t) => t.id === 'upsc-prelims-csat-mock-1');
+const gsPoolMap = new Map<string, Question>();
+for (const q of gsTests.flatMap((t) => t.questions)) {
+  if (!gsPoolMap.has(q.id)) gsPoolMap.set(q.id, q);
+}
+const uniqueGsPool = Array.from(gsPoolMap.values());
+const gsBankTotal = uniqueGsPool.length;
+const csatCount = csatTest?.questions.length ?? 20;
+
+const SECTION_ORDER: Array<{ id: string; en: string; hi: string }> = [
+  { id: 'history', en: 'History & Culture', hi: 'इतिहास एवं संस्कृति' },
+  { id: 'geography', en: 'Geography', hi: 'भूगोल' },
+  { id: 'polity', en: 'Polity & Governance', hi: 'राजव्यवस्था एवं शासन' },
+  { id: 'economy', en: 'Economy', hi: 'अर्थव्यवस्था' },
+  { id: 'environment', en: 'Environment & Ecology', hi: 'पर्यावरण एवं पारिस्थितिकी' },
+  { id: 'science', en: 'Science & Technology', hi: 'विज्ञान एवं प्रौद्योगिकी' },
+  { id: 'current', en: 'Current Affairs & IR', hi: 'समसामयिकी एवं अंतरराष्ट्रीय संबंध' },
+];
+
+const topicBreakdown = SECTION_ORDER.map((sec) => {
+  const secQs = uniqueGsPool.filter((q) => q.section === sec.id);
+  const topicCounts = new Map<string, { en: string; hi: string; count: number }>();
+  for (const q of secQs) {
+    const existing = topicCounts.get(q.topic);
+    if (existing) {
+      existing.count += 1;
+    } else {
+      topicCounts.set(q.topic, {
+        en: q.topicName.en,
+        hi: q.topicName.hi || q.topicName.en,
+        count: 1,
+      });
+    }
+  }
+  const topics = Array.from(topicCounts.values()).sort((a, b) => b.count - a.count);
+  return { ...sec, total: secQs.length, topics };
+});
+
+// 5 diverse bilingual sample questions with options & full worked solutions
+const sampleIds = [
+  'upsc-gs1-m2-q002',
+  'upsc-gs1-m2-q032',
+  'upsc-gs1-m2-q051',
+  'upsc-gs1-m2-q070',
+  'upsc-gs1-m1-q087',
+];
+const sampleQuestions = sampleIds
+  .map((id) => gsPoolMap.get(id))
+  .filter((q): q is Question => Boolean(q));
+
+const caMonths = uniqueGsPool.map((q) => q.asOf).filter(Boolean) as string[];
 const latestCa = caMonths.sort().at(-1);
 const latestCaText = latestCa
   ? new Date(`${latestCa}-01T00:00:00Z`).toLocaleDateString('en-IN', { month: 'long', year: 'numeric', timeZone: 'UTC' })
-  : null;
+  : 'December 2026';
 
-const pageTitle = 'UPSC Prelims Mock Test Free (No Login) — GS Paper 1 in English & Hindi | SignResize';
+const pageTitle = `UPSC Prelims Mock Test 2027 Free (No Login, ${gsBankTotal}Q Bank) — GS Paper 1 & CSAT | SignResize`;
 const pageDescription =
-  'Free UPSC Civil Services Prelims GS Paper I mock test: 100 questions, 200 marks, 2 hours, −0.67 negative marking, English and Hindi, with official 2024 cut-off comparison, topic-wise weakness report and detailed solutions. No login.';
+  `Free UPSC Civil Services Prelims 2027 mock tests in English & Hindi (${gsBankTotal} GS Qs + ${csatCount} CSAT Qs): 3 full GS Paper I mocks (+2 / −0.67), 3 GS sectionals, CSAT mini-mock, Current Affairs to ${latestCaText}, official 2025 cut-offs (92.66 Gen) & 23 May 2027 dates. No login.`;
 const canonicalUrl = 'https://signresize.in/mock-test/upsc-prelims/';
 
 const faqs = [
   {
-    q: 'What is the UPSC Prelims exam pattern?',
-    a: 'The Civil Services Preliminary Examination has two objective papers of 200 marks each. General Studies Paper I has 100 questions in 2 hours and decides who qualifies for Mains. CSAT (Paper II) has 80 questions in 2 hours and is only qualifying, with a minimum of 33%. A wrong answer costs one-third of the marks for that question.',
+    q: 'When is the UPSC CSE Prelims 2027 exam and notification date?',
+    a: 'Per the official UPSC Annual Calendar 2027 PDF (released 20 May 2026 on upsc.gov.in), the CSE 2027 notification releases on 13 January 2027, applications close on 2 February 2027, Civil Services & IFoS (Preliminary) Examination is scheduled on Sunday, 23 May 2027, and CSE Mains begins 20 August 2027. Vacancies for 2027 remain unannounced until the 13 Jan 2027 notification.',
   },
   {
-    q: 'How much is deducted for a wrong answer in GS Paper I?',
-    a: 'Each GS Paper I question carries 2 marks, so a wrong answer costs one-third of 2, about 0.67 marks. Unanswered questions carry no penalty.',
+    q: 'How many free UPSC Prelims mock tests are available, and is it really free with no login?',
+    a: `All ${fullMocks.length} full-length 100-question GS Paper I mocks (Mock Test 1, Mock Test 2, and PYQ-Pattern Mock), ${sectionals.length - 1} subject-wise GS sectional tests (Polity, Economy, Environment & Geography), and the CSAT Paper-II qualifying mini-mock draw from our ${gsBankTotal}-question GS bank (plus ${csatCount} CSAT questions) — fresh unseen questions first on every attempt. 100% free with zero login or OTP.`,
   },
   {
-    q: 'Which cut-offs does the result compare against?',
-    a: 'The official UPSC CSE 2024 Prelims GS Paper I cut-offs (out of 200): General 87.98, EWS 85.92, OBC 87.28, SC 79.03 and ST 74.23. Cut-offs change every year.',
+    q: 'How is negative marking calculated in GS Paper I vs CSAT Paper II?',
+    a: 'Both objective papers deduct one-third (1/3) of the marks assigned to a question for each wrong answer. In GS Paper I (100 Qs / 200 marks / 2 hrs), each right answer earns +2 and a wrong answer loses 0.67. In CSAT Paper II (80 Qs / 200 marks / 2 hrs), each right answer earns +2.5 and a wrong answer loses 0.83. CSAT is qualifying at 33% (66.67 / 200).',
   },
   {
-    q: 'Is this UPSC mock test free and without login?',
-    a: 'Yes. It starts in one click without any mobile number, email or OTP, and your answers are saved only in your own browser.',
+    q: 'Which official UPSC cut-offs does the result screen compare against?',
+    a: 'Your GS Paper I score is compared against the official UPSC CSE 2025 Prelims minimum qualifying marks (uploaded 9 March 2026 on upsc.gov.in, out of 200): General 92.66, EWS 89.34, OBC 92.00, SC 84.00, and ST 82.66.',
+  },
+  {
+    q: 'What does the result screen show after submitting a test?',
+    a: 'After submitting, you immediately see your Net Score (+2 / −0.67 in GS or +2.5 / −0.83 in CSAT), Accuracy %, Attempted/Skipped count, Total Time Taken, comparison against official CSE 2025 cut-offs, Section-Wise Marks, a Topic-Wise Weakness Report (sorted weakest-first), per-question seconds spent, full worked solutions (in English or Hindi), and a one-click Re-attempt Wrong/Skipped drill.',
+  },
+  {
+    q: 'Are these questions copied verbatim from official UPSC past papers?',
+    a: 'No. Every question in our 375-question GS pool is originally authored in bilingual English + Hindi UPSC statement, assertion, and pairs style. Official UPSC previous year question papers (GS and CSAT) are linked separately on upsc.gov.in/exam-documents/question-papers/.',
+  },
+  {
+    q: 'Which UPSC mock test should I take first?',
+    a: 'Take GS Paper I Mock Test 1 first under the full 120-minute timer to benchmark against the 92.66 General cut-off, use your Topic-Wise Weakness Report to drill weak sections (Polity, Economy, Environment & Geography sectionals) plus the CSAT Paper-II mini-mock, and then attempt Mock Test 2 and the harder PYQ-Pattern Mock.',
   },
 ];
 ---
@@ -111,37 +176,125 @@ const faqs = [
         <span>/</span>
         <a href="/mock-test/" class="hover:text-sky-600">Mock Tests</a>
         <span>/</span>
-        <span class="font-semibold text-slate-700 dark:text-slate-300">UPSC Prelims</span>
+        <span class="font-semibold text-slate-700 dark:text-slate-300">UPSC Prelims 2027</span>
       </nav>
 
       {/* Header Banner */}
       <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8 dark:border-slate-800 dark:bg-slate-900">
         <div class="flex flex-col justify-between gap-4 md:flex-row md:items-center">
           <div>
-            <div class="inline-flex items-center gap-2 rounded-full bg-violet-100 px-3 py-1 text-xs font-bold text-violet-800 dark:bg-violet-950 dark:text-violet-300">
-              <span>{exam.authority}</span>
-              <span>·</span>
-              <span>English + हिंदी</span>
+            <div class="flex flex-wrap items-center gap-2">
+              <div class="inline-flex items-center gap-2 rounded-full bg-violet-100 px-3 py-1 text-xs font-bold text-violet-800 dark:bg-violet-950 dark:text-violet-300">
+                <span>{exam.authority}</span>
+                <span>·</span>
+                <span>English + हिंदी</span>
+              </div>
+              <span class="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-3 py-1 text-xs font-bold text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">
+                🔄 {gsBankTotal} GS Questions (+ {csatCount} CSAT) — Fresh Draw Every Attempt
+              </span>
+              <span class="inline-flex items-center gap-1 rounded-full bg-sky-100 px-3 py-1 text-xs font-bold text-sky-800 dark:bg-sky-950 dark:text-sky-300">
+                📅 CA Updated: {latestCaText}
+              </span>
             </div>
             <h1 class="mt-3 text-2xl font-black text-slate-900 sm:text-4xl dark:text-white">
-              UPSC Prelims Mock Tests (GS Paper I)
+              UPSC Prelims Mock Tests 2027 (GS Paper I &amp; CSAT)
             </h1>
             <p class="mt-1 text-base font-bold text-slate-700 sm:text-lg dark:text-slate-300">
-              यूपीएससी प्रारंभिक परीक्षा मॉक टेस्ट — सामान्य अध्ययन प्रश्नपत्र-I
+              यूपीएससी प्रारंभिक परीक्षा मॉक टेस्ट 2027 — {gsBankTotal} प्रश्न बैंक (बिना लॉगिन, निःशुल्क)
             </p>
             <p class="mt-2 text-xs leading-relaxed text-slate-600 sm:text-sm dark:text-slate-400">
-              100 Questions · 200 Marks · 2 Hours · −0.67 per wrong answer · Free, no login, solutions in English and Hindi.
+              100 Questions · 200 Marks · 2 Hours · −0.67 (1/3 of 2 marks) per wrong answer · {fullMocks.length} Full GS Mocks + {sectionals.length - 1} GS Sectionals + CSAT Paper-II Mini-Mock · Bilingual EN+HI, official CSE 2025 cut-offs, zero login.
             </p>
           </div>
 
           {fullMocks[0] && (
-            <a
-              href={`/mock-test/upsc-prelims/${fullMocks[0].slug}/`}
-              class="inline-flex items-center justify-center rounded-xl bg-violet-600 px-6 py-3.5 text-sm font-bold text-white shadow-lg transition hover:bg-violet-500 active:scale-95"
-            >
-              Start GS Mock Test 1 →
-            </a>
+            <div class="flex shrink-0 flex-col gap-2">
+              <a
+                href={`/mock-test/upsc-prelims/${fullMocks[0].slug}/`}
+                class="inline-flex items-center justify-center rounded-xl bg-violet-600 px-6 py-3.5 text-sm font-bold text-white shadow-lg transition hover:bg-violet-500 active:scale-95"
+              >
+                Start GS Mock Test 1 →
+              </a>
+              {fullMocks[1] && (
+                <a
+                  href={`/mock-test/upsc-prelims/${fullMocks[1].slug}/`}
+                  class="inline-flex items-center justify-center rounded-xl border border-violet-300 bg-violet-50 px-5 py-2 text-xs font-bold text-violet-900 transition hover:bg-violet-100 dark:border-violet-800 dark:bg-violet-950/40 dark:text-violet-200"
+                >
+                  GS Mock Test 2 (New 2026 CA) →
+                </a>
+              )}
+              {csatTest && (
+                <a
+                  href={`/mock-test/upsc-prelims/${csatTest.slug}/`}
+                  class="inline-flex items-center justify-center rounded-xl border border-slate-300 bg-slate-50 px-5 py-2 text-xs font-bold text-slate-800 transition hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
+                >
+                  CSAT Paper-II Mini-Mock (20Q) →
+                </a>
+              )}
+            </div>
           )}
+        </div>
+
+        {/* Verified Official Dates Box */}
+        <div class="mt-6 rounded-2xl border border-emerald-200 bg-emerald-50/70 p-4 sm:p-5 dark:border-emerald-900/50 dark:bg-emerald-950/20">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h2 class="text-sm font-extrabold text-emerald-950 dark:text-emerald-200">
+              📌 UPSC CSE 2027 — Key Dates · यूपीएससी सिविल सेवा (CSE) 2027 — प्रमुख तिथियां
+            </h2>
+            <span class="rounded-full bg-emerald-600 px-2.5 py-0.5 text-[10px] font-bold text-white">
+              Verified Official PDF · upsc.gov.in · 13 Dec 2026
+            </span>
+          </div>
+
+          <div class="mt-3 overflow-hidden rounded-xl border border-emerald-200/80 bg-white dark:border-emerald-900/40 dark:bg-slate-900">
+            <table class="w-full text-left text-xs">
+              <tbody class="divide-y divide-emerald-100 dark:divide-slate-800">
+                <tr>
+                  <td class="p-2.5 font-semibold text-slate-600 dark:text-slate-300">
+                    Prelims (GS Paper I + CSAT) <span class="text-slate-400">/ प्रारंभिक परीक्षा</span>
+                  </td>
+                  <td class="p-2.5 font-black text-emerald-700 dark:text-emerald-400">Sunday, 23 May 2027 (1 day)</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold text-slate-600 dark:text-slate-300">
+                    Notification <span class="text-slate-400">/ अधिसूचना तिथि</span>
+                  </td>
+                  <td class="p-2.5 font-bold text-slate-900 dark:text-white">13 January 2027</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold text-slate-600 dark:text-slate-300">
+                    Last date to apply <span class="text-slate-400">/ आवेदन की अंतिम तिथि</span>
+                  </td>
+                  <td class="p-2.5 font-bold text-slate-900 dark:text-white">2 February 2027</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold text-slate-600 dark:text-slate-300">
+                    Mains begins <span class="text-slate-400">/ मुख्य परीक्षा</span>
+                  </td>
+                  <td class="p-2.5 font-bold text-slate-900 dark:text-white">Friday, 20 August 2027 (5 days)</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-semibold text-slate-600 dark:text-slate-300">
+                    IFoS Prelims <span class="text-slate-400">/ भारतीय वन सेवा प्रारंभिक</span>
+                  </td>
+                  <td class="p-2.5 font-semibold text-slate-800 dark:text-slate-200">
+                    Same day as CSE Prelims (23 May 2027) — through the CS(P) exam
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p class="mt-2.5 text-[11px] leading-relaxed text-slate-600 dark:text-slate-400">
+            Source: UPSC Annual Calendar 2027 (<a href="https://www.upsc.gov.in/examination-calendar/" target="_blank" rel="noopener nofollow" class="font-semibold underline">Programme of Examinations/RTs</a>, as on 20 May 2026) —{' '}
+            <a href="https://www.upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf" target="_blank" rel="noopener nofollow" class="font-bold text-violet-600 underline dark:text-violet-400">
+              official calendar PDF (upsc.gov.in) ↗
+            </a>
+            . &ldquo;The dates of notification, commencement and duration of Examinations/ RTs are liable to alteration, if the circumstances so warrant.&rdquo;
+          </p>
+          <p class="mt-1 text-[11px] font-semibold text-emerald-900 dark:text-emerald-300">
+            Vacancies for 2027 are not announced yet — they come with the 13 January 2027 notification.
+          </p>
         </div>
 
         {/* Pattern Table */}
@@ -170,7 +323,7 @@ const faqs = [
                 </tr>
               ))}
               <tr class="bg-slate-50 font-bold dark:bg-slate-800/60">
-                <td class="p-3 text-slate-900 dark:text-white">Total / कुल</td>
+                <td class="p-3 text-slate-900 dark:text-white">Total / कुल (Merit Paper I)</td>
                 <td class="p-3 text-center">{exam.patternSummary.totalQuestions}</td>
                 <td class="p-3 text-center">{exam.patternSummary.totalMarks}</td>
                 <td class="p-3 text-center text-violet-600 dark:text-violet-400">{exam.patternSummary.durationMin} Minutes</td>
@@ -178,35 +331,66 @@ const faqs = [
             </tbody>
           </table>
         </div>
-        <p class="mt-3 text-xs text-slate-500">
-          CSAT (Paper II) is a separate qualifying paper: 80 questions, 200 marks, 2 hours, minimum 33% (66.67 marks).
-        </p>
+
+        {/* CSAT Pattern Clarification Box */}
+        <div class="mt-4 flex flex-col justify-between gap-3 rounded-2xl border border-indigo-200 bg-indigo-50/70 p-4 text-xs sm:flex-row sm:items-center dark:border-indigo-900/50 dark:bg-indigo-950/20">
+          <div>
+            <div class="font-extrabold text-indigo-950 dark:text-indigo-200">
+              CSAT (Paper II) Separate Qualifying Paper — 33% Minimum (66.67 / 200 Marks)
+            </div>
+            <p class="mt-0.5 text-indigo-900/85 dark:text-indigo-300">
+              Official Paper II sets <strong>80 questions</strong> for <strong>200 marks</strong> in <strong>2 hours</strong> (<strong>+2.5</strong> per right answer, <strong>−0.83</strong> / 1/3rd negative mark). Below you can practice our free 20-question (30-min, 50-mark) CSAT Numeracy &amp; Reasoning qualifying mini-mock directly with zero login.
+            </p>
+          </div>
+          {csatTest && (
+            <a
+              href={`/mock-test/upsc-prelims/${csatTest.slug}/`}
+              class="shrink-0 rounded-xl bg-indigo-600 px-4 py-2 text-center font-bold text-white transition hover:bg-indigo-500"
+            >
+              Launch CSAT Mini-Mock (20Q) →
+            </a>
+          )}
+        </div>
       </div>
 
       {/* Full Mock Tests */}
       <div class="mt-12">
-        <h2 class="text-xl font-black text-slate-900 dark:text-white">Full-Length GS Paper I Mock Tests</h2>
-        <p class="mt-1 text-xs text-slate-500">
-          Original questions in the style of recent UPSC papers, including “How many of the above are correct?” statement questions.
-          {latestCaText && <> Current affairs covered up to <strong>{latestCaText}</strong>.</>}
-        </p>
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-xl font-black text-slate-900 dark:text-white">
+              Full-Length GS Paper I Mock Tests ({fullMocks.length} Free Tests)
+            </h2>
+            <p class="mt-1 text-xs text-slate-500">
+              Original bilingual questions from our <strong>{gsBankTotal}-question GS pool</strong> (fresh unseen questions first on every attempt).
+              {latestCaText && <> Current affairs updated up to <strong>{latestCaText}</strong>.</>}
+            </p>
+          </div>
+          <a
+            href="https://www.upsc.gov.in/exam-documents/question-papers/"
+            target="_blank"
+            rel="noopener nofollow"
+            class="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-bold text-slate-700 shadow-2xs hover:border-violet-400 hover:text-violet-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
+          >
+            <span>📄</span>
+            <span>Official UPSC Past Papers (upsc.gov.in) ↗</span>
+          </a>
+        </div>
 
-        <div class="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
-          {fullMocks.map((test) => (
+        <div class="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {fullMocks.map((test, idx) => (
             <div class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-violet-500/50 hover:shadow-md dark:border-slate-800 dark:bg-slate-900">
               <div>
-                <div class="flex items-center justify-between">
+                <div class="flex flex-wrap items-center justify-between gap-2">
                   <span class="rounded-full bg-emerald-100 px-2.5 py-0.5 text-[10px] font-bold uppercase text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">
-                    Full Test
+                    {test.preferHarder ? 'PYQ Pattern · Harder' : `Full Test ${idx + 1} · 100 Qs`}
                   </span>
                   <span class="text-xs font-semibold text-slate-400">⏱️ {test.durationMin} min</span>
                 </div>
-                <h3 class="mt-2 text-lg font-bold text-slate-900 dark:text-white">{test.title.en}</h3>
-                <p class="text-xs text-slate-500">{test.title.hi}</p>
-                <div class="mt-4 space-y-1 text-xs text-slate-600 dark:text-slate-400">
-                  <p>• {test.sections.map((s) => `${s.name.en} ${s.questionCount}`).join(' · ')}</p>
+                <h3 class="mt-2 text-base font-bold text-slate-900 dark:text-white">{test.title.en}</h3>
+                <p class="mt-0.5 text-xs text-slate-500">{test.title.hi}</p>
+                <div class="mt-3 space-y-1 text-xs text-slate-600 dark:text-slate-400">
                   <p>• +{test.marksPerCorrect} / −0.67 · {test.questions.length} Qs · {test.questions.length * test.marksPerCorrect} marks</p>
-                  <p>• Detailed solutions in English and Hindi</p>
+                  <p>• Detailed solutions in English &amp; Hindi</p>
                 </div>
               </div>
               <div class="mt-6 border-t border-slate-100 pt-4 dark:border-slate-800">
@@ -222,16 +406,154 @@ const faqs = [
         </div>
       </div>
 
-      {/* Cut-off Reference */}
+      {/* Sectional Speed Tests + CSAT Mini-Mock */}
+      <MockHubSectionals examId="upsc-prelims" sectionals={sectionals} />
+
+      {/* Topic-Wise Question Bank Map */}
+      <section class="mt-12 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h2 class="text-lg font-black text-slate-900 dark:text-white">
+              Topic-Wise GS Question Bank Map ({gsBankTotal} Questions + {csatCount} CSAT)
+            </h2>
+            <p class="mt-1 text-xs text-slate-500">
+              Every attempt draws fresh questions first across all 7 GS Paper I subjects from the shared {gsBankTotal}-question EN+HI bank.
+            </p>
+          </div>
+          <span class="rounded-full bg-slate-100 px-3 py-1 text-xs font-bold text-slate-700 dark:bg-slate-800 dark:text-slate-300">
+            Total GS Pool: {gsBankTotal} Qs
+          </span>
+        </div>
+
+        <div class="mt-4 overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-800">
+          <table class="w-full text-left text-xs">
+            <thead class="bg-slate-100 text-slate-600 uppercase dark:bg-slate-800/80 dark:text-slate-300">
+              <tr>
+                <th class="px-4 py-2.5 font-bold">Subject · विषय</th>
+                <th class="px-4 py-2.5 text-center font-bold">Bank Qs</th>
+                <th class="px-4 py-2.5 font-bold">Sub-Topics Covered (with Q Count)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-200 dark:divide-slate-800">
+              {topicBreakdown.map((sec) => (
+                <tr>
+                  <td class="px-4 py-3 font-bold text-slate-900 dark:text-white">
+                    {sec.en}
+                    <div class="text-[11px] font-normal text-slate-500">{sec.hi}</div>
+                  </td>
+                  <td class="px-4 py-3 text-center font-mono font-black text-violet-600 dark:text-violet-400">
+                    {sec.total} Qs
+                  </td>
+                  <td class="px-4 py-3 text-slate-600 dark:text-slate-400">
+                    <div class="flex flex-wrap gap-1.5">
+                      {sec.topics.map((t) => (
+                        <span class="inline-flex items-center gap-1 rounded-md border border-slate-200 bg-slate-50 px-2 py-0.5 text-[11px] dark:border-slate-700 dark:bg-slate-800/60">
+                          <span>{t.en}</span>
+                          <strong class="text-slate-800 dark:text-slate-200">({t.count})</strong>
+                        </span>
+                      ))}
+                    </div>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      {/* Try 5 Sample Questions With Full Bilingual Worked Solutions */}
+      {sampleQuestions.length > 0 && (
+        <section class="mt-12 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2 class="text-lg font-black text-slate-900 dark:text-white">
+                Try 5 UPSC Sample Questions With Full Solutions (EN + हिंदी)
+              </h2>
+              <p class="mt-1 text-xs text-slate-500">
+                Sample questions from Ancient History, Fundamental Rights (Article 21), RBI Monetary Policy, Photochemical Smog, and NISAR (2025–26 Current Science) before starting the 2-hour timer.
+              </p>
+            </div>
+            <a
+              href="/mock-test/upsc-prelims/gs-paper-1-mock-test-1/"
+              class="rounded-xl bg-violet-600 px-4 py-2 text-xs font-bold text-white hover:bg-violet-500"
+            >
+              Start Full 100-Q Mock →
+            </a>
+          </div>
+
+          <div class="mt-5 space-y-5">
+            {sampleQuestions.map((q, idx) => (
+              <article class="rounded-xl border border-slate-200 bg-slate-50/70 p-4 sm:p-5 dark:border-slate-800 dark:bg-slate-800/40">
+                <div class="flex flex-wrap items-center justify-between gap-2 text-[11px] font-bold text-slate-500">
+                  <span>Q.{idx + 1} · {q.topicName.en} ({q.topicName.hi})</span>
+                  <span class="uppercase text-violet-600 dark:text-violet-400">{q.difficulty}</span>
+                </div>
+                <p class="mt-2 whitespace-pre-line text-sm font-bold text-slate-900 dark:text-white">{q.text.en}</p>
+                {q.text.hi && <p class="mt-1 whitespace-pre-line text-xs font-medium text-slate-600 dark:text-slate-300">{q.text.hi}</p>}
+
+                <div class="mt-3 grid grid-cols-1 gap-2 text-xs sm:grid-cols-2">
+                  {q.options.en.map((optEn, oIdx) => {
+                    const optHi = q.options.hi?.[oIdx] ?? optEn;
+                    const isAns = oIdx === q.answer;
+                    return (
+                      <div
+                        class={`rounded-lg border px-3 py-2 ${
+                          isAns
+                            ? 'border-emerald-400 bg-emerald-50 font-bold text-emerald-900 dark:border-emerald-700 dark:bg-emerald-950/50 dark:text-emerald-200'
+                            : 'border-slate-200 bg-white text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300'
+                        }`}
+                      >
+                        <span>({String.fromCharCode(65 + oIdx)}) {optEn} / {optHi}</span>
+                        {isAns && <span class="ml-1.5 text-emerald-700 dark:text-emerald-300">✓</span>}
+                      </div>
+                    );
+                  })}
+                </div>
+
+                <div class="mt-3 rounded-lg border border-sky-100 bg-sky-50/70 p-3 text-xs leading-relaxed text-sky-950 dark:border-sky-900/40 dark:bg-sky-950/20 dark:text-sky-200">
+                  <p class="font-bold">💡 Answer &amp; Worked Solution: ({String.fromCharCode(65 + q.answer)}) {q.options.en[q.answer]}</p>
+                  <p class="mt-1">{q.solution.en}</p>
+                  {q.solution.hi && <p class="mt-1 text-slate-700 dark:text-slate-300">{q.solution.hi}</p>}
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* What Your Result Screen Shows (Verified Features Only) */}
+      <section class="mt-12 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+        <h2 class="text-lg font-black text-slate-900 dark:text-white">
+          What Your Result Screen Shows After Submitting (Instant, No Login)
+        </h2>
+        <p class="mt-1 text-xs text-slate-500">
+          Verified live in the UPSC Prelims test app — your diagnostic scorecard generates locally in English or Hindi right after submission:
+        </p>
+        <div class="mt-4 grid grid-cols-1 gap-3 text-xs sm:grid-cols-2 lg:grid-cols-3">
+          <div class="rounded-xl border border-slate-100 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-800/40">
+            <div class="font-bold text-slate-900 dark:text-white">📊 +2 / −0.67 Net Score &amp; CSE 2025 Benchmark</div>
+            <p class="mt-1 text-slate-600 dark:text-slate-400">Net score out of 200, positive vs. negative penalty split, accuracy %, attempted/skipped counts, total time, and exact marks gap vs. UPSC CSE 2025 category cut-offs.</p>
+          </div>
+          <div class="rounded-xl border border-slate-100 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-800/40">
+            <div class="font-bold text-slate-900 dark:text-white">🎯 Section-Wise &amp; Topic-Wise Weakness Report</div>
+            <p class="mt-1 text-slate-600 dark:text-slate-400">7-subject scorecard plus every sub-topic ranked weakest-first (<em>Needs Practice</em>, <em>Moderate</em>, <em>Strong</em>) so your revision targets weak areas first.</p>
+          </div>
+          <div class="rounded-xl border border-slate-100 bg-slate-50 p-4 dark:border-slate-800 dark:bg-slate-800/40">
+            <div class="font-bold text-slate-900 dark:text-white">⏱️ Per-Question Time, Solutions &amp; Retry</div>
+            <p class="mt-1 text-slate-600 dark:text-slate-400">Filter by Incorrect, Unattempted, Marked, or Saved; inspect seconds spent per visited question, worked solutions (EN or HI matching selected language), and re-attempt missed Qs in one click.</p>
+          </div>
+        </div>
+      </section>
+
+      {/* Official CSE 2025 Cut-off Reference */}
       {categories.length > 0 && (
         <div class="mt-12 rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
           <h3 class="text-sm font-bold text-slate-900 dark:text-white">
-            Official CSE 2024 Prelims Cut-offs (GS Paper I, out of 200)
+            Official UPSC CSE 2025 Prelims Cut-offs (GS Paper I, out of 200)
           </h3>
           <p class="mt-1 text-xs text-slate-500">
-            Released by UPSC in April 2025. Your result is compared with these. See
-            <a href="https://upsc.gov.in/" rel="noopener nofollow" target="_blank" class="font-semibold text-violet-600 hover:underline">upsc.gov.in</a>
-            for the official document.
+            Verified from UPSC&apos;s official minimum qualifying marks PDF (uploaded 9 March 2026). Your GS result is compared against these. See the
+            <a href="https://www.upsc.gov.in/uploads/2026/07/civil-services-examination-2025-1.pdf" rel="noopener nofollow" target="_blank" class="font-semibold text-violet-600 hover:underline"> official CSE 2025 Cut-off PDF ↗</a> on <a href="https://www.upsc.gov.in/previous-exam-details/" rel="noopener nofollow" target="_blank" class="font-semibold text-violet-600 hover:underline">upsc.gov.in</a>.
           </p>
           <div class="mt-4 grid grid-cols-2 gap-3 text-center text-xs sm:grid-cols-5">
             {categories.map((c) => (
@@ -244,10 +566,10 @@ const faqs = [
         </div>
       )}
 
-      {/* FAQ + document tool */}
+      {/* FAQ + Tools & Official PYQs */}
       <div class="mt-12 grid grid-cols-1 gap-4 lg:grid-cols-3">
         <div class="rounded-2xl border border-slate-200 bg-white p-6 lg:col-span-2 dark:border-slate-800 dark:bg-slate-900">
-          <h3 class="text-sm font-bold text-slate-900 dark:text-white">Frequently Asked Questions</h3>
+          <h3 class="text-sm font-bold text-slate-900 dark:text-white">Frequently Asked Questions ({faqs.length})</h3>
           <div class="mt-3 space-y-4 text-xs leading-relaxed text-slate-600 dark:text-slate-400">
             {faqs.map((f) => (
               <div>
@@ -257,18 +579,40 @@ const faqs = [
             ))}
           </div>
         </div>
-        <div class="rounded-2xl border border-violet-200 bg-violet-50 p-6 dark:border-violet-900/40 dark:bg-violet-950/20">
-          <h3 class="text-sm font-bold text-violet-900 dark:text-violet-200">Filling the UPSC form?</h3>
-          <p class="mt-1 text-xs text-violet-800 dark:text-violet-300">
-            Resize your photo and signature to the UPSC online application size for free.
-          </p>
-          <a href={exam.documentToolUrl} class="mt-4 inline-flex rounded-xl bg-violet-600 px-4 py-2 text-xs font-bold text-white hover:bg-violet-700">
-            {exam.documentToolLabel} →
-          </a>
+        <div class="space-y-4">
+          <div class="rounded-2xl border border-violet-200 bg-violet-50 p-6 dark:border-violet-900/40 dark:bg-violet-950/20">
+            <h3 class="text-sm font-bold text-violet-900 dark:text-violet-200">Filling the UPSC CSE 2027 Form?</h3>
+            <p class="mt-1 text-xs text-violet-800 dark:text-violet-300">
+              Format your UPSC OTR photo (20–300 KB) and signature locally in your browser before the 13 Jan – 2 Feb 2027 window.
+            </p>
+            <div class="mt-4 flex flex-col gap-2">
+              <a href="/upsc-photo-resize/" class="inline-flex justify-center rounded-xl bg-violet-600 px-4 py-2 text-xs font-bold text-white hover:bg-violet-700">
+                Resize UPSC Photo &amp; Signature →
+              </a>
+              <a href="/upsc-signature-resize/" class="inline-flex justify-center rounded-xl border border-violet-300 bg-white px-4 py-2 text-xs font-bold text-violet-900 hover:bg-violet-100 dark:border-violet-800 dark:bg-slate-900 dark:text-violet-200">
+                UPSC Signature Resizer →
+              </a>
+            </div>
+          </div>
+          <div class="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+            <h3 class="text-sm font-bold text-slate-900 dark:text-white">Official UPSC PYQs &amp; Strategy Guide</h3>
+            <p class="mt-1 text-xs text-slate-600 dark:text-slate-400">
+              Download official UPSC previous year question papers (GS + CSAT) directly from upsc.gov.in or practice our original PYQ-pattern mock.
+            </p>
+            <div class="mt-3 flex flex-col gap-2 text-xs font-bold">
+              <a href="https://www.upsc.gov.in/exam-documents/question-papers/" target="_blank" rel="noopener nofollow" class="text-sky-600 hover:underline dark:text-sky-400">
+                Official UPSC PYQ Papers (upsc.gov.in) ↗
+              </a>
+              <a href="/mock-test/upsc-prelims/gs-paper-1-pyq-pattern-mock-test/" class="text-violet-600 hover:underline dark:text-violet-400">
+                Start PYQ-Pattern GS Mock Test →
+              </a>
+              <a href="/blog/upsc-cse-2026-preparation-roadmap-daily-study-plan/" class="text-slate-700 hover:underline dark:text-slate-300">
+                UPSC CSE Study Roadmap &amp; Booklist Guide →
+              </a>
+            </div>
+          </div>
         </div>
       </div>
-
-      <MockHubSectionals examId="upsc-prelims" sectionals={sectionals} />
 
       <MockHubSyllabusFaq examId="upsc-prelims" renderFaqs={false} />
     </main>

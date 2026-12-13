@@ -1,0 +1,991 @@
+{
+  "id": "mpsc-rajyaseva-environment-sectional-test",
+  "slug": "environment-ecology-sectional-test",
+  "exam": "mpsc-rajyaseva",
+  "examTitle": {
+    "en": "MPSC Rajyaseva Prelims (GS Paper 1)",
+    "mr": "एमपीएससी राज्यसेवा पूर्व परीक्षा (सामान्य अध्ययन पेपर १)"
+  },
+  "title": {
+    "en": "Rajyaseva Environment, Biodiversity & Climate Sectional Test (25 Qs)",
+    "mr": "राज्यसेवा पर्यावरण, जैवविविधता व हवामान बदल सराव चाचणी (२५ प्रश्न)"
+  },
+  "subtitle": {
+    "en": "25 questions · 50 marks · 30 minutes · +2 / −0.50 per wrong answer · Marathi & English",
+    "mr": "२५ प्रश्न · ५० गुण · ३० मिनिटे · बरोबर +२, चुकीस −०.५० · मराठी व इंग्रजी"
+  },
+  "type": "sectional",
+  "durationMin": 30,
+  "marksPerCorrect": 2,
+  "negativeMark": 0.5,
+  "languages": [
+    "mr",
+    "en"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "MPSC",
+  "sections": [
+    {
+      "id": "environment",
+      "name": {
+        "en": "Environment, Biodiversity & Climate",
+        "mr": "पर्यावरण, जैवविविधता व हवामान बदल"
+      },
+      "questionCount": 25
+    }
+  ],
+  "categories": [
+    {
+      "id": "OPEN",
+      "label": {
+        "en": "Open (General)",
+        "mr": "खुला (सर्वसाधारण)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "OPEN-F",
+      "label": {
+        "en": "Open (Female)",
+        "mr": "खुला (महिला)"
+      },
+      "cutoff": 23.0
+    },
+    {
+      "id": "OBC",
+      "label": {
+        "en": "OBC",
+        "mr": "इतर मागास वर्ग (OBC)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "SEBC",
+      "label": {
+        "en": "SEBC",
+        "mr": "सामाजिक व शैक्षणिक मागास (SEBC)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "VJ-A",
+      "label": {
+        "en": "VJ (A) / DT (A)",
+        "mr": "विमुक्त जाती (अ)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "NT-B",
+      "label": {
+        "en": "NT (B)",
+        "mr": "भटक्या जमाती (ब)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "NT-C",
+      "label": {
+        "en": "NT (C)",
+        "mr": "भटक्या जमाती (क)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "NT-D",
+      "label": {
+        "en": "NT (D)",
+        "mr": "भटक्या जमाती (ड)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "SBC",
+      "label": {
+        "en": "SBC",
+        "mr": "विशेष मागास प्रवर्ग (SBC)"
+      },
+      "cutoff": 23.38
+    },
+    {
+      "id": "SC",
+      "label": {
+        "en": "SC",
+        "mr": "अनुसूचित जाती (SC)"
+      },
+      "cutoff": 23.5
+    },
+    {
+      "id": "ST",
+      "label": {
+        "en": "ST",
+        "mr": "अनुसूचित जमाती (ST)"
+      },
+      "cutoff": 21.62
+    },
+    {
+      "id": "EWS",
+      "label": {
+        "en": "EWS",
+        "mr": "आर्थिकदृष्ट्या दुर्बल घटक (EWS)"
+      },
+      "cutoff": 21.38
+    }
+  ],
+  "cutoffNote": {
+    "en": "Proportionally scaled target (out of 50) for this 25-question sectional test, derived from the 2026 Rajyaseva Paper 1 (/200) benchmark. Check official PDFs on mpsc.gov.in.",
+    "mr": "२५ प्रश्नांच्या (५० गुण) घटक चाचणीसाठी २०२६ राज्यसेवा पेपर १ (२०० पैकी) कट-ऑफनुसार प्रमाणबद्ध लक्ष्य. अधिकृत कट-ऑफसाठी mpsc.gov.in तपासा."
+  },
+  "questions": [
+    {
+      "id": "mpsc-rje-q001",
+      "section": "environment",
+      "topic": "biosphere-reserves",
+      "topicName": {
+        "en": "Biosphere Reserves & Protected Areas",
+        "mr": "जीवावरण राखीव क्षेत्रे"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2020-style",
+      "text": {
+        "en": "Which of the following pairs of Indian Biosphere Reserves and states is INCORRECT?",
+        "mr": "भारतातील जीवावरण राखीव क्षेत्रे (Biosphere Reserves) व राज्ये यांच्यातील कोणती जोडी चुकीची आहे?"
+      },
+      "options": {
+        "en": [
+          "Pachmarhi — Chhattisgarh",
+          "Similipal — Odisha",
+          "Nokrek — Meghalaya",
+          "Nilgiri — Tamil Nadu, Kerala, Karnataka"
+        ],
+        "mr": [
+          "पचमढी — छत्तीसगड",
+          "सिमिलीपाल — ओडिशा",
+          "नोक्रेक — मेघालय",
+          "नीलगिरी — तामिळनाडू, केरळ, कर्नाटक"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Pachmarhi Biosphere Reserve is located in Madhya Pradesh (Satpura range), while Achanakmar–Amarkantak spans Madhya Pradesh and Chhattisgarh.",
+        "mr": "पचमढी जीवावरण राखीव क्षेत्र मध्य प्रदेशात (सातपुडा रांग) आहे, छत्तीसगडमध्ये नाही."
+      }
+    },
+    {
+      "id": "mpsc-rje-q002",
+      "section": "environment",
+      "topic": "wpa-schedules",
+      "topicName": {
+        "en": "Wildlife Protection Act Schedules",
+        "mr": "वन्यजीव संरक्षण कायदा परिशिष्टे"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2023-style",
+      "text": {
+        "en": "After the Wild Life (Protection) Amendment Act, 2022, how many schedules are structured under the Act?",
+        "mr": "वन्यजीव (संरक्षण) सुधारणा कायदा, २०२२ नंतर या कायद्यात एकूण किती परिशिष्टे (Schedules) ठेवण्यात आली आहेत?"
+      },
+      "options": {
+        "en": [
+          "Six Schedules",
+          "Four Schedules",
+          "Five Schedules",
+          "Three Schedules"
+        ],
+        "mr": [
+          "सहा परिशिष्टे",
+          "चार परिशिष्टे",
+          "पाच परिशिष्टे",
+          "तीन परिशिष्टे"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The 2022 Amendment rationalised the Act from 6 schedules to 4 schedules: Schedule I (highest protection for animals), Schedule II (lesser-protected animals), Schedule III (protected plants), and Schedule IV (CITES Appendix specimens).",
+        "mr": "२०२२ च्या सुधारणेने पूर्वीची ६ परिशिष्टे कमी करून ४ परिशिष्टे ठेवली: परिशिष्ट I, II (प्राणी), III (वनस्पती), आणि IV (CITES प्रजाती)."
+      }
+    },
+    {
+      "id": "mpsc-rje-q003",
+      "section": "environment",
+      "topic": "biogeochemical-cycles",
+      "topicName": {
+        "en": "Biogeochemical Cycles",
+        "mr": "जैव-भूरासायनिक चक्रे"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2019-style",
+      "text": {
+        "en": "Which of the following biogeochemical cycles is classified as a sedimentary cycle rather than a gaseous cycle?",
+        "mr": "खालीलपैकी कोणते जैव-भूरासायनिक चक्र वायुरूप (Gaseous) नसून अवसादी (Sedimentary) चक्र मानले जाते?"
+      },
+      "options": {
+        "en": [
+          "Carbon cycle",
+          "Nitrogen cycle",
+          "Phosphorus cycle",
+          "Water cycle"
+        ],
+        "mr": [
+          "कार्बन चक्र",
+          "नायट्रोजन चक्र",
+          "फॉस्फरस चक्र",
+          "जलचक्र"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Phosphorus and Sulphur cycles have Earth's crust/rocks as their main reservoir (sedimentary cycles), whereas Carbon, Nitrogen, and Oxygen are gaseous cycles.",
+        "mr": "फॉस्फरस व सल्फर चक्रे प्रामुख्याने भूकवचातील खडकांमधून (अवसादी) चालतात; कार्बन व नायट्रोजन ही वायुरूप चक्रे आहेत."
+      }
+    },
+    {
+      "id": "mpsc-rje-q004",
+      "section": "environment",
+      "topic": "eutrophication-bod",
+      "topicName": {
+        "en": "Water Pollution & BOD",
+        "mr": "जलप्रदूषण व जैविक ऑक्सिजन मागणी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2021-style",
+      "text": {
+        "en": "A sharp rise in the Biochemical Oxygen Demand (BOD) of a river stretch directly indicates:",
+        "mr": "एखाद्या नदीच्या पाण्यातील जैविक ऑक्सिजन मागणी (BOD) अचानक खूप वाढणे कशाचे द्योतक आहे?"
+      },
+      "options": {
+        "en": [
+          "Very pure mountain spring water",
+          "Lower water salinity",
+          "Complete absence of aquatic bacteria",
+          "High biodegradable organic matter pollution consuming dissolved oxygen"
+        ],
+        "mr": [
+          "अत्यंत शुद्ध पर्वतीय झऱ्याचे पाणी",
+          "क्षारता कमी झाल्याचे",
+          "जिवाणूंचा पूर्ण अभाव",
+          "पाण्यात मोठ्या प्रमाणावर विघटनशील सेंद्रिय प्रदूषण असल्याने विरघळलेला ऑक्सिजन झपाट्याने कमी होत असल्याचे"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Higher BOD means aerobic decomposers need more oxygen to break down organic sewage/waste, depleting dissolved oxygen (DO) for fish.",
+        "mr": "BOD जास्त असणे म्हणजे पाण्यात सेंद्रिय कचरा अधिक असून सूक्ष्मजीवांकडून विघटनासाठी जास्त ऑक्सिजन वापरला जात आहे."
+      }
+    },
+    {
+      "id": "mpsc-rje-q005",
+      "section": "environment",
+      "topic": "biodiversity-act-2002",
+      "topicName": {
+        "en": "Biodiversity Governance",
+        "mr": "जैवविविधता कायदा व प्रशासन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2022-style",
+      "text": {
+        "en": "Under India's Biological Diversity Act, 2002, what is the local grassroots body constituted at Panchayat/Municipality level to document People's Biodiversity Registers (PBRs)?",
+        "mr": "भारताच्या जैविक विविधता कायदा, २००२ अंतर्गत लोक जैवविविधता नोंदवही (PBR) तयार करणारी स्थानिक पातळीवरील संस्था कोणती?"
+      },
+      "options": {
+        "en": [
+          "Biodiversity Management Committee (BMC)",
+          "State Biodiversity Board (SBB)",
+          "National Biodiversity Authority (NBA)",
+          "Forest Rights Committee"
+        ],
+        "mr": [
+          "जैवविविधता व्यवस्थापन समिती (BMC)",
+          "राज्य जैवविविधता मंडळ (SBB)",
+          "राष्ट्रीय जैवविविधता प्राधिकरण (NBA)",
+          "वन हक्क समिती"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The Act creates a three-tier structure: NBA (National, Chennai), SBBs (State), and BMCs (local body level, preparing PBRs and levying collection fees).",
+        "mr": "जैवविविधता कायद्यांतर्गत त्रिस्तरीय रचना आहे: राष्ट्रीय (NBA), राज्य (SBB) व स्थानिक स्वराज्य पातळीवर 'जैवविविधता व्यवस्थापन समिती' (BMC)."
+      }
+    },
+    {
+      "id": "mpsc-rje-q006",
+      "section": "environment",
+      "topic": "iucn-red-list",
+      "topicName": {
+        "en": "Species Conservation & IUCN",
+        "mr": "प्रजाती संवर्धन व IUCN"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2020-style",
+      "text": {
+        "en": "Which Indian bustard species, native to grassland habitats including Nannaj (Solapur, Maharashtra), is listed as 'Critically Endangered' on the IUCN Red List?",
+        "mr": "महाराष्ट्रातील नान्नज (सोलापूर) सारख्या गवताळ प्रदेशात आढळणारा कोणता पक्षी IUCN च्या लाल यादीत 'अती-संकटग्रस्त' (Critically Endangered) श्रेणीत आहे?"
+      },
+      "options": {
+        "en": [
+          "Sarus Crane",
+          "Great Indian Bustard (Mal-dhok)",
+          "Greater Flamingo",
+          "Bar-headed Goose"
+        ],
+        "mr": [
+          "सारस क्रौंच",
+          "माळढोक (Great Indian Bustard)",
+          "रोहित पक्षी (फ्लेमिंगो)",
+          "पट्टेरी हंस"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The Great Indian Bustard (Ardeotis nigriceps, locally Maldhok) is Critically Endangered, protected at Nannaj Wildlife Sanctuary (Solapur) and Desert National Park (Rajasthan).",
+        "mr": "माळढोक (Great Indian Bustard) हा अती-संकटग्रस्त (CR) पक्षी असून महाराष्ट्रात नान्नज (सोलापूर) येथे त्याचे अभयारण्य आहे."
+      }
+    },
+    {
+      "id": "mpsc-rje-q007",
+      "section": "environment",
+      "topic": "cites-traffic",
+      "topicName": {
+        "en": "Wildlife Trade & CITES",
+        "mr": "वन्यजीव व्यापार व CITES"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2019-style",
+      "text": {
+        "en": "In international wildlife conservation, what is TRAFFIC?",
+        "mr": "आंतरराष्ट्रीय वन्यजीव संवर्धनामध्ये 'ट्रॅफिक' (TRAFFIC) ही संस्था काय आहे?"
+      },
+      "options": {
+        "en": [
+          "A UN Security Council peacekeeping division",
+          "A satellite tracking marine ship ballast",
+          "A joint wildlife trade monitoring network of WWF and IUCN",
+          "An international highway toll agency"
+        ],
+        "mr": [
+          "संयुक्त राष्ट्र सुरक्षा परिषदेचा विभाग",
+          "सागरी जहाजांचे उपग्रह नियंत्रण",
+          "WWF आणि IUCN यांची संयुक्त वन्यजीव व्यापार देखरेख संस्था",
+          "आंतरराष्ट्रीय महामार्ग प्राधिकरण"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Founded in 1976 by WWF and IUCN (headquartered in Cambridge, UK), TRAFFIC monitors wild animal and plant trade globally alongside CITES.",
+        "mr": "१९७६ मध्ये WWF आणि IUCN ने स्थापन केलेली TRAFFIC ही जगभरातील बेकायदेशीर वन्यजीव व्यापारावर लक्ष ठेवणारी संस्था आहे."
+      }
+    },
+    {
+      "id": "mpsc-rje-q008",
+      "section": "environment",
+      "topic": "ozone-depletion",
+      "topicName": {
+        "en": "Ozone Layer & Stratospheric Chemistry",
+        "mr": "ओझोन थर व संरक्षण"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2018-style",
+      "text": {
+        "en": "Why do Chlorofluorocarbons (CFCs) destroy stratospheric ozone efficiently even in small concentrations?",
+        "mr": "क्लोरोफ्लोरोकार्बन्स (CFCs) अल्प प्रमाणात असूनही समतापांबरातील ओझोन थराचा मोठ्या प्रमाणावर ऱ्हास का करतात?"
+      },
+      "options": {
+        "en": [
+          "They react once and immediately settle on ocean floors",
+          "They absorb infrared radiation only in Antarctica",
+          "They freeze atmospheric nitrogen",
+          "Ultraviolet radiation releases chlorine radicals that catalytically destroy thousands of ozone molecules repeatedly"
+        ],
+        "mr": [
+          "ते एकदाच अभिक्रिया करून समुद्रावर साचतात",
+          "ते केवळ अंटार्क्टिकात अवरक्त किरणे शोषतात",
+          "ते वातावरणातील नायट्रोजन गोठवतात",
+          "अतिनील किरणांमुळे मुक्त झालेले क्लोरीन अणू उत्प्रेरकाप्रमाणे कार्य करून एकाच वेळी हजारो ओझोन रेणूंचे विभाजन करतात"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Each chlorine radical regenerated in the catalytic cycle (Cl + O3 -> ClO + O2; ClO + O -> Cl + O2) destroys thousands of O3 molecules before removal.",
+        "mr": "UV किरणांमुळे मुक्त होणारे क्लोरीन रॅडिकल्स साखळी अभिक्रियेत पुन्हा-पुन्हा मुक्त होऊन हजारो ओझोन रेणू नष्ट करतात."
+      }
+    },
+    {
+      "id": "mpsc-rje-q009",
+      "section": "environment",
+      "topic": "kyoto-paris",
+      "topicName": {
+        "en": "Global Climate Agreements",
+        "mr": "जागतिक हवामान करार"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2023-style",
+      "text": {
+        "en": "Consider the following statements comparing the Kyoto Protocol (1997) and the Paris Agreement (2015):\n1. Kyoto imposed legally binding emission-reduction targets only on developed (Annex-I) countries under Common But Differentiated Responsibilities.\n2. The Paris Agreement relies on Nationally Determined Contributions (NDCs) submitted by all Parties to keep warming well below 2°C and pursue 1.5°C.\nWhich statement(s) is/are correct?",
+        "mr": "क्योटो करार (१९९७) व पॅरिस करार (२०१५) यांच्या तुलनेबाबत खालील विधाने विचारात घ्या:\n१. क्योटो करारात केवळ विकसित देशांवर (Annex-I) कायदेशीर बंधनकारक उत्सर्जन कपात उद्दिष्टे होती.\n२. पॅरिस करारात सर्वच देशांनी आपापली राष्ट्रीय योगदान उद्दिष्टे (NDCs) सादर करून तापमानवाढ २°C खाली व १.५°C पर्यंत मर्यादित ठेवण्याचे उद्दिष्ट आहे.\nवरीलपैकी कोणते विधान बरोबर आहे?"
+      },
+      "options": {
+        "en": [
+          "Both 1 and 2",
+          "Only 2",
+          "Only 1",
+          "Neither 1 nor 2"
+        ],
+        "mr": [
+          "१ व २ दोन्ही",
+          "फक्त २",
+          "फक्त १",
+          "दोन्ही नाही"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Both statements accurately summarise the structural evolution from Kyoto's top-down Annex-I approach to Paris's bottom-up universal NDC framework.",
+        "mr": "दोन्ही विधाने बरोबर आहेत: क्योटो करारात विकसित देशांवर बंधन होते, तर पॅरिस करार सर्व देशांसाठी ऐच्छिक-पण-पारदर्शक NDC वर आधारित आहे."
+      }
+    },
+    {
+      "id": "mpsc-rje-q010",
+      "section": "environment",
+      "topic": "project-tiger-cheetah",
+      "topicName": {
+        "en": "Species Recovery Projects in India",
+        "mr": "भारतातील प्रजाती संवर्धन प्रकल्प"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2021-style",
+      "text": {
+        "en": "Match India's wildlife conservation initiatives with their launch years:\n(A) Project Tiger — 1. 1992\n(B) Project Elephant — 2. 1973\n(C) Project Crocodile (Gharial) — 3. 2009\n(D) Project Snow Leopard — 4. 1975",
+        "mr": "भारतातील वन्यजीव संवर्धन प्रकल्प व त्यांची सुरुवात यांच्या जोड्या लावा:\n(अ) व्याघ्र प्रकल्प (Project Tiger) — १. १९९२\n(ब) हत्ती प्रकल्प (Project Elephant) — २. १९७३\n(क) मगर प्रकल्प — ३. २००९\n(ड) हिमबिबट्या प्रकल्प (Snow Leopard) — ४. १९७५"
+      },
+      "options": {
+        "en": [
+          "A-1, B-2, C-4, D-3",
+          "A-2, B-1, C-4, D-3",
+          "A-2, B-4, C-1, D-3",
+          "A-4, B-1, C-2, D-3"
+        ],
+        "mr": [
+          "अ-१, ब-२, क-४, ड-३",
+          "अ-२, ब-१, क-४, ड-३",
+          "अ-२, ब-४, क-१, ड-३",
+          "अ-४, ब-१, क-२, ड-३"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Project Tiger (1973, Jim Corbett); Project Crocodile (1975); Project Elephant (1992); Project Snow Leopard (2009).",
+        "mr": "व्याघ्र प्रकल्प (१९७३), हत्ती प्रकल्प (१९९२), मगर प्रकल्प (१९७५), हिमबिबट्या प्रकल्प (२००९)."
+      }
+    },
+    {
+      "id": "mpsc-rje-q011",
+      "section": "environment",
+      "topic": "forest-survey-india",
+      "topicName": {
+        "en": "India State of Forest Report & Carbon Stock",
+        "mr": "वन स्थिती अहवाल व कार्बन साठा"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2022-style",
+      "text": {
+        "en": "Under the Forest Survey of India (FSI) classification, a 'Very Dense Forest' (VDF) has a tree canopy density of:",
+        "mr": "भारतीय वन सर्वेक्षण (FSI) च्या वर्गीकरणानुसार 'अतिघनदाट वने' (Very Dense Forest) म्हणजे ज्यांची वृक्षच्छादन घनता:"
+      },
+      "options": {
+        "en": [
+          "Between 10% and 40%",
+          "Between 40% and 70%",
+          "70% and above",
+          "Below 10%"
+        ],
+        "mr": [
+          "१०% ते ४०% दरम्यान",
+          "४०% ते ७०% दरम्यान",
+          "७०% किंवा त्याहून अधिक",
+          "१०% पेक्षा कमी"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "FSI canopy classes: Very Dense Forest >=70%; Moderately Dense Forest 40%–70%; Open Forest 10%–40%; Scrub <10%.",
+        "mr": "FSI नुसार: अतिघनदाट वने (>=७०%), मध्यम दाट वने (४०–७०%), खुली वने (१०–४०%) व झुडपी क्षेत्र (<१०%)."
+      }
+    },
+    {
+      "id": "mpsc-rje-q012",
+      "section": "environment",
+      "topic": "ewaste-solid-waste",
+      "topicName": {
+        "en": "Waste Management Rules",
+        "mr": "कचरा व्यवस्थापन नियम"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2023-style",
+      "text": {
+        "en": "What does 'Extended Producer Responsibility (EPR)' mean under India's E-Waste and Plastic Waste Management Rules?",
+        "mr": "ई-कचरा आणि प्लास्टिक कचरा व्यवस्थापन नियमांतील 'विस्तारित उत्पादक जबाबदारी' (EPR) म्हणजे काय?"
+      },
+      "options": {
+        "en": [
+          "Consumers pay local municipal fines for retail packaging",
+          "Municipalities must export all plastics abroad",
+          "Only NGOs are allowed to dismantle electronics",
+          "Manufacturers and importers bear environmental responsibility for collecting and recycling post-consumer waste of their products"
+        ],
+        "mr": [
+          "ग्राहकांनी पॅकेजिंगसाठी नगरपालिकांना दंड भरणे",
+          "सर्व प्लास्टिक परदेशात निर्यात करणे",
+          "केवळ स्वयंसेवी संस्थांनी ई-कचरा हाताळणे",
+          "उत्पादक व आयातदार यांनी त्यांच्या उत्पादनातून निर्माण झालेल्या कचऱ्याचे संकलन व पुनर्वापराची जबाबदारी घेणे"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "EPR shifts end-of-life management costs and recycling targets onto producers, importers, and brand owners (PIBOs).",
+        "mr": "EPR अंतर्गत उत्पादक व आयातदारांवर त्यांच्या उत्पादनांच्या आयुष्यमानानंतर कचरा संकलन व पुनर्वापराची कायदेशीर जबाबदारी असते."
+      }
+    },
+    {
+      "id": "mpsc-rje-q013",
+      "section": "environment",
+      "topic": "greenhouse-gases-gwp",
+      "topicName": {
+        "en": "Greenhouse Gases & GWP",
+        "mr": "हरितगृह वायू व GWP"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2020-style",
+      "text": {
+        "en": "Arrange the following greenhouse gases in ASCENDING order of their 100-year Global Warming Potential (GWP) per unit mass:\n1. Carbon dioxide (CO2)\n2. Methane (CH4)\n3. Nitrous oxide (N2O)\n4. Sulphur hexafluoride (SF6)",
+        "mr": "खालील हरितगृह वायूंचा प्रति एकक वस्तुमान १००-वर्षीय जागतिक तापमानवाढ क्षमतेनुसार (GWP) चढता क्रम लावा:\n१. कार्बन डायऑक्साइड (CO2)\n२. मिथेन (CH4)\n३. नायट्रस ऑक्साइड (N2O)\n४. सल्फर हेक्झाफ्लोराइड (SF6)"
+      },
+      "options": {
+        "en": [
+          "1 - 2 - 3 - 4",
+          "2 - 1 - 3 - 4",
+          "1 - 3 - 2 - 4",
+          "4 - 3 - 2 - 1"
+        ],
+        "mr": [
+          "१ - २ - ३ - ४",
+          "२ - १ - ३ - ४",
+          "१ - ३ - २ - ४",
+          "४ - ३ - २ - १"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "100-yr GWP (IPCC): CO2 = 1; CH4 ~ 27–30; N2O ~ 273; SF6 ~ 24,300 (potent electrical insulator gas). Hence 1 < 2 < 3 < 4.",
+        "mr": "GWP (१०० वर्षे): CO2 (१) < मिथेन (~२८) < N2O (~२७३) < SF6 (~२४,३००). म्हणून क्रम १ - २ - ३ - ४."
+      }
+    },
+    {
+      "id": "mpsc-rje-q014",
+      "section": "environment",
+      "topic": "ecological-succession",
+      "topicName": {
+        "en": "Ecological Succession",
+        "mr": "पर्यावरणीय अनुक्रमण"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2019-style",
+      "text": {
+        "en": "In primary terrestrial ecological succession on bare rock (Lithosere), which pioneer organisms typically establish first?",
+        "mr": "उघड्या खडकावरील प्राथमिक पर्यावरणीय अनुक्रमणात (Lithosere) सर्वप्रथम कोणते आद्य जीव (Pioneer Species) वाढतात?"
+      },
+      "options": {
+        "en": [
+          "Tall conifers",
+          "Crustose lichens (followed by mosses)",
+          "Shrubs and perennial grasses",
+          "Deciduous broadleaf trees"
+        ],
+        "mr": [
+          "उंच सुचीपर्णी वृक्ष",
+          "लायकेन्स (दगडफूल) व त्यानंतर मॉस",
+          "झुडपे व गवत",
+          "पानझडी वृक्ष"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Crustose lichens secrete weak organic acids that weather rock into thin mineral soil, enabling mosses, herbs, shrubs, and eventually climax forest.",
+        "mr": "लायकेन्स खडकांवर सेंद्रिय आम्लांद्वारे विदारण घडवून मातीची निर्मिती सुरू करतात; त्यानंतर मॉस, गवत, झुडपे व कळस वनसमुदाय येतो."
+      }
+    },
+    {
+      "id": "mpsc-rje-q015",
+      "section": "environment",
+      "topic": "ecotone-edge-effect",
+      "topicName": {
+        "en": "Ecosystem Terms: Ecotone & Niche",
+        "mr": "इकोटोन व परिसंस्था निश"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2021-style",
+      "text": {
+        "en": "What is the 'Edge Effect' frequently observed in an Ecotone (transition zone between two adjacent biomes, such as grassland and forest or mangrove and estuary)?",
+        "mr": "दोन परिसंस्थांच्या संक्रमण क्षेत्रात (Ecotone — जसे जंगल व गवताळ प्रदेशाची सीमा किंवा खारफुटी) आढळणारा 'एज इफेक्ट' (Edge Effect) म्हणजे काय?"
+      },
+      "options": {
+        "en": [
+          "Total extinction of native plants along borders",
+          "Drop in sunlight reaching the canopy",
+          "Higher species richness and population density of certain organisms at the boundary zone than in either adjoining ecosystem",
+          "Reversal of river delta flow"
+        ],
+        "mr": [
+          "सीमेवर सर्व स्थानिक वनस्पती नष्ट होणे",
+          "सूर्यप्रकाश कमी होणे",
+          "दोन्ही शेजारील परिसंस्थांपेक्षा सीमेच्या पट्ट्यात काही प्रजातींची संख्या व विविधता अधिक असणे",
+          "नदीचा प्रवाह उलटा होणे"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Ecotones blend resources of both communities and attract edge species (creating greater biodiversity/density — the Edge Effect).",
+        "mr": "दोन परिसंस्थांच्या सीमेवरील इकोटोनमध्ये दोन्ही क्षेत्रांची वैशिष्ट्ये असल्याने तेथे प्रजातींची संख्या व घनता अधिक आढळते; यालाच Edge Effect म्हणतात."
+      }
+    },
+    {
+      "id": "mpsc-rje-q016",
+      "section": "environment",
+      "topic": "coral-bleaching",
+      "topicName": {
+        "en": "Marine & Coral Ecosystems",
+        "mr": "सागरी व प्रवाळ परिसंस्था"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2024-style",
+      "text": {
+        "en": "Coral bleaching occurs primarily because heat-stressed coral polyps expel which photosynthetic symbiotic microalgae living in their tissues?",
+        "mr": "समुद्राच्या तापमानात वाढ झाल्यावर प्रवाळ विरंजन (Coral Bleaching) प्रामुख्याने प्रवाळांनी आपल्या ऊतींमधून कोणते सहजीवी शैवाल बाहेर टाकल्यामुळे होते?"
+      },
+      "options": {
+        "en": [
+          "Blue-green spirulina",
+          "Eichhornia water hyacinth",
+          "Sargassum kelp",
+          "Zooxanthellae (dinoflagellates)"
+        ],
+        "mr": [
+          "स्पिरुलिना शैवाल",
+          "जलपर्णी",
+          "सरगॅसम शैवाल",
+          "झूझँथेली (Zooxanthellae)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Zooxanthellae provide corals with up to 90% of their energy and vivid colours; thermal stress/acidification causes corals to expel them, turning skeletons white.",
+        "mr": "झूझँथेली हे प्रकाशसंश्लेषी सूक्ष्म शैवाल प्रवाळांना रंग व अन्न पुरवतात; तापमान वाढल्यास प्रवाळ त्यांना बाहेर टाकतात आणि पांढरे (विरंजन) पडतात."
+      }
+    },
+    {
+      "id": "mpsc-rje-q017",
+      "section": "environment",
+      "topic": "soil-salinity-eutrophy",
+      "topicName": {
+        "en": "Invasive Species & Ecology",
+        "mr": "आक्रमक परकीय प्रजाती"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2022-style",
+      "text": {
+        "en": "Which aggressive invasive alien weed is known as the 'Terror of Bengal' because it spreads rapidly across stagnant water bodies and drains dissolved oxygen?",
+        "mr": "साचलेल्या पाण्यावर वेगाने पसरून पाण्यातील ऑक्सिजन संपवणारी कोणती आक्रमक वनस्पती 'बंगालची दहशत' (Terror of Bengal) म्हणून ओळखली जाते?"
+      },
+      "options": {
+        "en": [
+          "Eichhornia crassipes (Water hyacinth / Jalparni)",
+          "Parthenium hysterophorus (Congress grass)",
+          "Lantana camara",
+          "Prosopis juliflora"
+        ],
+        "mr": [
+          "आयकोर्निया क्रॅसिप्स (जलपर्णी / Water Hyacinth)",
+          "पार्थेनियम (गाजर गवत)",
+          "लांटाना कॅमारा (घाणेरी)",
+          "प्रोसोपिस ज्युलिफ्लोरा (वेडी बाभूळ)"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Introduced as an ornamental aquatic plant, Water Hyacinth (Eichhornia crassipes) reproduces vegetatively via offsets at explosive speed, blocking sunlight and choking wetlands.",
+        "mr": "जलपर्णी (Eichhornia crassipes) वेगाने पसरून पाण्यातील ऑक्सिजन व सूर्यप्रकाश अडवते, त्यामुळे तिला 'बंगालची दहशत' म्हणतात."
+      }
+    },
+    {
+      "id": "mpsc-rje-q018",
+      "section": "environment",
+      "topic": "international-env-orgs",
+      "topicName": {
+        "en": "Global Conservation Bodies",
+        "mr": "जागतिक पर्यावरण संस्था"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2019-style",
+      "text": {
+        "en": "Where is the Secretariat of the Convention on Biological Diversity (CBD) headquartered?",
+        "mr": "जैविक विविधता कराराचे (Convention on Biological Diversity — CBD) सचिवालय कोठे स्थित आहे?"
+      },
+      "options": {
+        "en": [
+          "Nairobi, Kenya",
+          "Montreal, Canada",
+          "Gland, Switzerland",
+          "Bonn, Germany"
+        ],
+        "mr": [
+          "नैरोबी, केनिया",
+          "माँट्रियल, कॅनडा",
+          "ग्लँड, स्वित्झर्लंड",
+          "बॉन, जर्मनी"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "CBD Secretariat is in Montreal, Canada (whereas UNEP is in Nairobi, IUCN/WWF/Ramsar are in Gland, and UNFCCC/CMS are in Bonn).",
+        "mr": "CBD चे सचिवालय माँट्रियल (कॅनडा) येथे आहे (UNEP नैरोबी, तर IUCN व रामसर ग्लँड येथे आहेत)."
+      }
+    },
+    {
+      "id": "mpsc-rje-q019",
+      "section": "environment",
+      "topic": "eia-notification",
+      "topicName": {
+        "en": "Environmental Impact Assessment",
+        "mr": "पर्यावरणीय परिणाम मूल्यांकन"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2023-style",
+      "text": {
+        "en": "In India, Environmental Impact Assessment (EIA) is legally mandated under which parent statute via the EIA Notification?",
+        "mr": "भारतात पर्यावरणीय परिणाम मूल्यांकन (EIA) कोणत्या मूळ कायद्याच्या अंतर्गत जारी अधिसूचनेद्वारे कायदेशीररीत्या बंधनकारक आहे?"
+      },
+      "options": {
+        "en": [
+          "Forest (Conservation) Act, 1980",
+          "Wildlife (Protection) Act, 1972",
+          "Environment (Protection) Act, 1986",
+          "Air (Prevention and Control of Pollution) Act, 1981"
+        ],
+        "mr": [
+          "वन संवर्धन कायदा, १९८०",
+          "वन्यजीव संरक्षण कायदा, १९७२",
+          "पर्यावरण (संरक्षण) कायदा, १९८६",
+          "वायू प्रदूषण कायदा, १९८१"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The EIA Notification (originally 1994, revised 2006) derives statutory authority from Section 3 of the Environment (Protection) Act, 1986.",
+        "mr": "EIA अधिसूचना ही पर्यावरण (संरक्षण) कायदा, १९८६ च्या कलम ३ अंतर्गत कायदेशीररीत्या बंधनकारक आहे."
+      }
+    },
+    {
+      "id": "mpsc-rje-q020",
+      "section": "environment",
+      "topic": "acid-rain-sox-nox",
+      "topicName": {
+        "en": "Acid Rain & Smog",
+        "mr": "आम्लपर्जन्य व धुके"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2018-style",
+      "text": {
+        "en": "Acid rain (pH below 5.6) is mainly caused by atmospheric oxidation and hydrolysis of emissions of:",
+        "mr": "आम्लपर्जन्य (Acid Rain — pH ५.६ पेक्षा कमी) प्रामुख्याने वातावरणातील कोणत्या प्रदूषकांच्या संयोगामुळे पडतो?"
+      },
+      "options": {
+        "en": [
+          "Methane and Argon",
+          "Radon and Krypton",
+          "Carbon monoxide and Helium",
+          "Sulphur dioxide (SO2) and Nitrogen oxides (NOx)"
+        ],
+        "mr": [
+          "मिथेन व आर्गॉन",
+          "रेडॉन व क्रिप्टॉन",
+          "कार्बन मोनॉक्साइड व हेलियम",
+          "सल्फर डायऑक्साइड (SO2) व नायट्रोजन ऑक्साइड्स (NOx)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "SO2 and NOx react with atmospheric water vapour and oxygen to form dilute sulphuric acid (H2SO4) and nitric acid (HNO3), damaging monuments (stone leprosy on Taj Mahal) and soil fertility.",
+        "mr": "SO2 व NOx पाण्याच्या वाफेशी संयोग पावून अनुक्रमे सल्फ्युरिक आम्ल व नायट्रिक आम्ल तयार करतात, ज्यामुळे आम्लपर्जन्य पडतो."
+      }
+    },
+    {
+      "id": "mpsc-rje-q021",
+      "section": "environment",
+      "topic": "kunming-montreal-gbf",
+      "topicName": {
+        "en": "Global Biodiversity Framework",
+        "mr": "जागतिक जैवविविधता आराखडा"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "MPSC Rajyaseva 2024-style",
+      "text": {
+        "en": "The Kunming–Montreal Global Biodiversity Framework (COP15) features the headline '30 by 30' target. What does it call upon countries to conserve by 2030?",
+        "mr": "कुनमिंग–माँट्रियल जागतिक जैवविविधता आराखड्यातील (COP15) '३० बाय ३०' (30 by 30) लक्ष्य कशाशी संबंधित आहे?"
+      },
+      "options": {
+        "en": [
+          "Effectively conserving and managing at least 30% of the world's terrestrial, inland water, coastal, and marine areas by 2030",
+          "Cutting plastic production by 30% in 30 countries",
+          "Raising global renewable energy share strictly to 30%",
+          "Relocating 30 endangered mammal species"
+        ],
+        "mr": [
+          "२०३० पर्यंत जगातील किमान ३०% भूभाग, गोड्या पाण्याची क्षेत्रे व सागरी-किनारी क्षेत्रांचे प्रभावी संवर्धन करणे",
+          "३० देशांत प्लास्टिक ३०% कमी करणे",
+          "केवळ सौरऊर्जा ३०% पर्यंत नेणे",
+          "३० सस्तन प्राण्यांचे स्थलांतर करणे"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Target 3 of the 2022 Kunming–Montreal Global Biodiversity Framework commits the world to conserving at least 30% of land, waters, and seas by 2030 alongside restoring degraded ecosystems.",
+        "mr": "कुनमिंग–माँट्रियल आराखड्यातील लक्ष्य ३ नुसार २०३० पर्यंत किमान ३०% जमीन व सागरी-किनारी क्षेत्रे संरक्षित करण्याचा जागतिक संकल्प आहे."
+      }
+    },
+    {
+      "id": "mpsc-rje-q022",
+      "section": "environment",
+      "topic": "endemic-western-ghats",
+      "topicName": {
+        "en": "Maharashtra Endemic Wildlife",
+        "mr": "महाराष्ट्रातील स्थानिक वन्यजीव"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2021-style",
+      "text": {
+        "en": "Which arboreal rodent is the State Animal of Maharashtra, famously found in Bhimashankar Wildlife Sanctuary?",
+        "mr": "भीमाशंकर अभयारण्यात मोठ्या प्रमाणावर आढळणारा महाराष्ट्राचा राज्यप्राणी कोणता?"
+      },
+      "options": {
+        "en": [
+          "Blackbuck",
+          "Indian Giant Squirrel (Shekru)",
+          "Sloth Bear",
+          "Indian Pangolin"
+        ],
+        "mr": [
+          "काळवीट",
+          "शेकरू (भीमाशंकरची मोठी खार)",
+          "अस्वल",
+          "खवले मांजर"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The Indian Giant Squirrel (Ratufa indica elphinstoni), locally called Shekru, is Maharashtra's State Animal; Bhimashankar Wildlife Sanctuary (Pune district) was notified largely for its protection.",
+        "mr": "'शेकरू' (Indian Giant Squirrel) हा महाराष्ट्राचा राज्यप्राणी असून पुणे जिल्ह्यातील भीमाशंकर अभयारण्य शेकरूसाठी विशेष प्रसिद्ध आहे."
+      }
+    },
+    {
+      "id": "mpsc-rje-q023",
+      "section": "environment",
+      "topic": "india-net-zero-panchamrit",
+      "topicName": {
+        "en": "India's Climate Targets (Panchamrit)",
+        "mr": "भारताचे पंचामृत हवामान उद्दिष्ट"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2024-style",
+      "text": {
+        "en": "As declared under India's 'Panchamrit' climate commitments, by which year has India pledged to achieve Net Zero carbon emissions?",
+        "mr": "भारताच्या 'पंचामृत' हवामान संकल्पांतर्गत भारताने कोणत्या वर्षापर्यंत 'निव्वळ शून्य' (Net Zero) कार्बन उत्सर्जनाचे लक्ष्य ठेवले आहे?"
+      },
+      "options": {
+        "en": [
+          "2047",
+          "2050",
+          "2070",
+          "2060"
+        ],
+        "mr": [
+          "२०४७",
+          "२०५०",
+          "२०७०",
+          "२०६०"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "At COP26 (Glasgow) India pledged five Panchamrit targets, culminating in achieving Net Zero emissions by 2070 (alongside 500 GW non-fossil capacity and 45% GDP emissions intensity reduction by 2030).",
+        "mr": "पंचामृत वचनबद्धतेनुसार भारताने २०७० पर्यंत निव्वळ शून्य (Net Zero) कार्बन उत्सर्जनाचे दीर्घकालीन लक्ष्य ठेवले आहे."
+      }
+    },
+    {
+      "id": "mpsc-rje-q024",
+      "section": "environment",
+      "topic": "national-green-tribunal",
+      "topicName": {
+        "en": "Environmental Institutions in India",
+        "mr": "भारतातील पर्यावरण संस्था"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2020-style",
+      "text": {
+        "en": "In which year was the National Green Tribunal (NGT) established in India under the NGT Act for expeditious disposal of environmental cases?",
+        "mr": "पर्यावरणविषयक खटल्यांच्या जलद निपटाऱ्यासाठी 'राष्ट्रीय हरित न्यायाधिकरण' (NGT) कोणत्या वर्षी स्थापन करण्यात आले?"
+      },
+      "options": {
+        "en": [
+          "2002",
+          "2006",
+          "2014",
+          "2010"
+        ],
+        "mr": [
+          "२००२",
+          "२००६",
+          "२०१४",
+          "२०१०"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The National Green Tribunal was established on 18 October 2010 under the NGT Act, 2010 (principal bench in New Delhi; western zonal bench in Pune for Maharashtra/Gujarat/Goa).",
+        "mr": "राष्ट्रीय हरित न्यायाधिकरण कायदा, २०१० अन्वये १८ ऑक्टोबर २०१० रोजी NGT ची स्थापना झाली; महाराष्ट्रासाठी पश्चिम विभागीय खंडपीठ पुण्यात आहे."
+      }
+    },
+    {
+      "id": "mpsc-rje-q025",
+      "section": "environment",
+      "topic": "bioremediation-phytoremediation",
+      "topicName": {
+        "en": "Environmental Remediation",
+        "mr": "जैवोपचार तंत्रज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Rajyaseva 2022-style",
+      "text": {
+        "en": "The use of living plants (like sunflowers or mustards) to absorb, concentrate, and detoxify heavy metals or contaminants from soil is termed:",
+        "mr": "मातीतील जड धातू किंवा प्रदूषके शोषून घेऊन जमीन स्वच्छ करण्यासाठी वनस्पतींचा वापर करण्याच्या तंत्रास काय म्हणतात?"
+      },
+      "options": {
+        "en": [
+          "Phytoremediation",
+          "Bioaccumulation",
+          "Biomagnification",
+          "Eutrophication"
+        ],
+        "mr": [
+          "फायटोरेमेडिएशन (Phytoremediation)",
+          "जैवसंचायान (Bioaccumulation)",
+          "जैविक विशालन (Biomagnification)",
+          "यूट्रोफिकेशन"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Phytoremediation uses specific hyperaccumulator plants to extract or break down toxic contaminants from soils and groundwater.",
+        "mr": "वनस्पतींच्या मदतीने माती व पाण्यातील प्रदूषके दूर करण्याच्या तंत्राला 'फायटोरेमेडिएशन' (Phytoremediation) म्हणतात."
+      }
+    }
+  ]
+}

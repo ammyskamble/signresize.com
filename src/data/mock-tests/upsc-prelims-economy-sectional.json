@@ -1,0 +1,935 @@
+{
+  "id": "upsc-prelims-economy-sectional-test",
+  "slug": "economy-development-sectional-test",
+  "exam": "upsc-prelims",
+  "examTitle": {
+    "en": "UPSC Civil Services Prelims",
+    "hi": "यूपीएससी सिविल सेवा प्रारंभिक परीक्षा"
+  },
+  "title": {
+    "en": "UPSC Prelims Economy & Banking Sectional Test (25 Qs)",
+    "hi": "यूपीएससी प्रारंभिक परीक्षा अर्थव्यवस्था एवं बैंकिंग सेक्शनल टेस्ट (25 प्रश्न)"
+  },
+  "subtitle": {
+    "en": "25 questions · 50 marks · 30 minutes · +2 / −0.67 per wrong answer · EN & HI",
+    "hi": "25 प्रश्न · 50 अंक · 30 मिनट · प्रत्येक गलत उत्तर पर −0.67 · अंग्रेज़ी व हिंदी"
+  },
+  "type": "sectional",
+  "durationMin": 30,
+  "marksPerCorrect": 2,
+  "negativeMark": 0.6666666666666666,
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "UPSC",
+  "sections": [
+    {
+      "id": "economy",
+      "name": {
+        "en": "Economy",
+        "hi": "अर्थव्यवस्था"
+      },
+      "questionCount": 25
+    }
+  ],
+  "categories": [
+    {
+      "id": "GEN",
+      "label": {
+        "en": "General",
+        "hi": "सामान्य"
+      },
+      "cutoff": 23.16
+    },
+    {
+      "id": "EWS",
+      "label": {
+        "en": "EWS",
+        "hi": "आर्थिक रूप से कमज़ोर वर्ग (EWS)"
+      },
+      "cutoff": 22.34
+    },
+    {
+      "id": "OBC",
+      "label": {
+        "en": "OBC",
+        "hi": "अन्य पिछड़ा वर्ग (OBC)"
+      },
+      "cutoff": 23.0
+    },
+    {
+      "id": "SC",
+      "label": {
+        "en": "SC",
+        "hi": "अनुसूचित जाति (SC)"
+      },
+      "cutoff": 21.0
+    },
+    {
+      "id": "ST",
+      "label": {
+        "en": "ST",
+        "hi": "अनुसूचित जनजाति (ST)"
+      },
+      "cutoff": 20.66
+    }
+  ],
+  "cutoffNote": {
+    "en": "Proportionally scaled target (out of 50) for a 25-question sectional test, derived from official UPSC CSE 2025 GS Paper I cut-offs (/200). Verify PDFs on upsc.gov.in.",
+    "hi": "25 प्रश्नों (50 अंक) के सेक्शनल टेस्ट हेतु UPSC CSE 2025 GS पेपर-I कट-ऑफ़ (200 में से) का आनुपातिक लक्ष्य। आधिकारिक PDF upsc.gov.in पर देखें।"
+  },
+  "questions": [
+    {
+      "id": "upsc-eco-s01",
+      "section": "economy",
+      "topic": "monetary-tools-mpc",
+      "topicName": {
+        "en": "RBI Monetary Policy Instruments",
+        "hi": "RBI मौद्रिक नीति उपकरण"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "When the Reserve Bank of India conducts Open Market Operations (OMO) by SELLING government securities to commercial banks, what is the immediate impact?",
+        "hi": "जब भारतीय रिझर्व बैंक खुले बाजार की क्रियाओं (OMO) के अंतर्गत वाणिज्यिक बैंकों को सरकारी प्रतिभूतियां बेचता है, तो इसका तात्कालिक प्रभाव क्या होता है?"
+      },
+      "options": {
+        "en": [
+          "Liquidity in the banking system is absorbed (tightens money supply)",
+          "Liquidity in the banking system increases (expands money supply)",
+          "Cash Reserve Ratio automatically drops to zero",
+          "Fiscal deficit turns into fiscal surplus immediately"
+        ],
+        "hi": [
+          "बैंकिंग प्रणाली से अतिरिक्त तरलता अवशोषित (कम) होती है",
+          "बैंकिंग प्रणाली में तरलता बढ़ती है",
+          "CRR स्वतः शून्य हो जाता है",
+          "राजकोषीय घाटा तुरंत समाप्त हो जाता है"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Selling G-secs drains cash reserves from commercial banks into the RBI, absorbing systemic liquidity to curb inflationary pressures.",
+        "hi": "सरकारी प्रतिभूतियां बेचने से बैंकों की नकदी RBI के पास चली जाती है, जिससे बाजार में तरलता कम होती है।"
+      }
+    },
+    {
+      "id": "upsc-eco-s02",
+      "section": "economy",
+      "topic": "rbi-money-measures",
+      "topicName": {
+        "en": "Money Supply Aggregates",
+        "hi": "मुद्रा आपूर्ति के माप"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Among RBI's monetary aggregates (M1, M2, M3, M4), which aggregate is termed 'Broad Money' and most closely watched as a macroeconomic liquidity measure?",
+        "hi": "RBI के मुद्रा आपूर्ति मापों (M1, M2, M3, M4) में किसे 'व्यापक मुद्रा' (Broad Money) कहा जाता है?"
+      },
+      "options": {
+        "en": [
+          "M1 (Currency + Demand deposits + Other deposits with RBI)",
+          "M3 (M1 + Time deposits with banks)",
+          "M2 (M1 + Post Office savings deposits)",
+          "Reserve Money (M0) alone"
+        ],
+        "hi": [
+          "M1 (मुद्रा + मांग जमा)",
+          "M3 (M1 + बैंकों में सावधि जमा / Time Deposits)",
+          "M2",
+          "आरक्षित मुद्रा (M0)"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "M3 = Currency with public + Demand deposits + Other deposits with RBI + Time deposits with banks; it represents Broad Money (most liquid is M1 — Narrow Money).",
+        "hi": "M3 (M1 + बैंकों की सावधि जमा) को व्यापक मुद्रा (Broad Money) कहा जाता है; M1 संकीर्ण मुद्रा (Narrow Money) है।"
+      }
+    },
+    {
+      "id": "upsc-eco-s03",
+      "section": "economy",
+      "topic": "phillips-gini-curves",
+      "topicName": {
+        "en": "Macroeconomic Curves",
+        "hi": "अर्थशास्त्र के प्रमुख वक्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Match the following economic curves with the relationship they measure:\n(A) Lorenz Curve — 1. Tax rate vs Tax revenue\n(B) Laffer Curve — 2. Inflation vs Unemployment (short run)\n(C) Phillips Curve — 3. Income/Wealth inequality distribution\n(D) Kuznets Curve — 4. Per capita income vs Inequality / Environment (inverted-U)",
+        "hi": "प्रमुख आर्थिक वक्रों को उनके द्वारा मापे जाने वाले संबंधों से मिलाएं:\n(A) लॉरेंज वक्र — 1. कर दर बनाम कर राजस्व\n(B) लैफर वक्र — 2. मुद्रास्फीति बनाम बेरोजगारी\n(C) फिलिप्स वक्र — 3. आय/संपत्ति असमानता\n(D) कुजनेट्स वक्र — 4. प्रति व्यक्ति आय बनाम असमानता (उल्टा-U)"
+      },
+      "options": {
+        "en": [
+          "A-3, B-2, C-1, D-4",
+          "A-1, B-3, C-2, D-4",
+          "A-3, B-1, C-2, D-4",
+          "A-4, B-1, C-2, D-3"
+        ],
+        "hi": [
+          "A-3, B-2, C-1, D-4",
+          "A-1, B-3, C-2, D-4",
+          "A-3, B-1, C-2, D-4",
+          "A-4, B-1, C-2, D-3"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Lorenz/Gini measures inequality; Laffer shows tax revenue rises then falls above an optimal tax rate; Phillips relates short-run inflation & unemployment; Kuznets proposes an inverted-U trajectory of inequality as growth advances.",
+        "hi": "लॉरेंज वक्र (असमानता), लैफर वक्र (कर दर व कर राजस्व), फिलिप्स वक्र (मुद्रास्फीति-बेरोजगारी) व कुजनेट्स वक्र (आय-असमानता संबंध)।"
+      }
+    },
+    {
+      "id": "upsc-eco-s04",
+      "section": "economy",
+      "topic": "reer-neer-forex",
+      "topicName": {
+        "en": "Exchange Rate: NEER & REER",
+        "hi": "विनिमय दर: NEER एवं REER"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "If India's Real Effective Exchange Rate (REER) index rises above 100 compared to its base year, what does it indicate about Indian exports?",
+        "hi": "यदि आधार वर्ष की तुलना में भारत का वास्तविक प्रभावी विनिमय दर सूचकांक (REER) 100 से ऊपर बढ़ता है, तो यह भारतीय निर्यात के संदर्भ में क्या दर्शाता है?"
+      },
+      "options": {
+        "en": [
+          "The rupee is effectively undervalued in real terms, making exports cheaper",
+          "Current account deficit turns automatically positive",
+          "Foreign exchange reserves have dropped to zero",
+          "The rupee is effectively overvalued in real inflation-adjusted terms against trading partners, reducing export price competitiveness"
+        ],
+        "hi": [
+          "रुपया वास्तविक रूप से अवमूल्यित है और निर्यात सस्ता हो गया है",
+          "चालू खाता स्वतः अधिशेष में है",
+          "विदेशी मुद्रा भंडार शून्य है",
+          "व्यापारिक साझेदारों की तुलना में रुपया मुद्रास्फीति-समायोजित रूप से अधिमूल्यित है, जिससे निर्यात प्रतिस्पर्धात्मकता घटती है"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "REER adjusts the trade-weighted Nominal Effective Exchange Rate (NEER) by relative inflation. A rising REER (>100) indicates real rupee appreciation, making imports cheaper and exports less competitive.",
+        "hi": "REER मुद्रास्फीति-समायोजित सूचकांक है; इसका बढ़ना रुपये की वास्तविक मजबूती (अधिमूल्यन) को दर्शाता है, जिससे निर्यात अपेक्षाकृत महंगा होता है।"
+      }
+    },
+    {
+      "id": "upsc-eco-s05",
+      "section": "economy",
+      "topic": "basel-iii-capital",
+      "topicName": {
+        "en": "Banking Regulation & Basel III",
+        "hi": "बैंकिंग विनियमन एवं बेसल-III"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Under the Basel III international banking norms, Capital Adequacy Ratio (CRAR) compares a bank's qualifying Tier-1 & Tier-2 capital against its:",
+        "hi": "बेसल-III मानकों के तहत पूंजी पर्याप्तता अनुपात (CAR / CRAR) किसी बैंक की Tier-1 व Tier-2 पूंजी की तुलना किससे करता है?"
+      },
+      "options": {
+        "en": [
+          "Risk-Weighted Assets (RWA)",
+          "Total Demand Deposits",
+          "Gross Non-Performing Assets only",
+          "Statutory Liquidity Ratio holdings"
+        ],
+        "hi": [
+          "जोखिम-भारित संपत्तियां (Risk-Weighted Assets)",
+          "कुल मांग जमा",
+          "केवल सकल NPA",
+          "SLR होल्डिंग्स"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "CRAR = (Tier 1 Capital + Tier 2 Capital) / Risk-Weighted Assets (RWA). RBI requires scheduled commercial banks to maintain higher Tier-1 & CCB cushions.",
+        "hi": "CRAR बैंक की कुल पूंजी और उसकी जोखिम-भारित संपत्तियों (RWA) का अनुपात है।"
+      }
+    },
+    {
+      "id": "upsc-eco-s06",
+      "section": "economy",
+      "topic": "sterilisation-rbi",
+      "topicName": {
+        "en": "Capital Inflows & Sterilisation",
+        "hi": "पूंजी प्रवाह एवं निष्प्रभावीकरण"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "When the RBI buys foreign currency (say USD) to prevent sharp rupee appreciation and simultaneously sells government bonds/MSS securities to mop up excess rupee liquidity, this operation is known as:",
+        "hi": "जब आरबीआई रुपये को अत्यधिक मजबूत होने से रोकने के लिए विदेशी मुद्रा खरीदता है और साथ ही बाजार में बढ़ी रुपया तरलता को सोखने के लिए सरकारी बॉन्ड बेचता है, तो इस प्रक्रिया को क्या कहते हैं?"
+      },
+      "options": {
+        "en": [
+          "Currency Debasement",
+          "Monetary Sterilisation",
+          "Monetisation of Deficit",
+          "Helicopter Money"
+        ],
+        "hi": [
+          "मुद्रा अवमूल्यन",
+          "मौद्रिक निष्प्रभावीकरण (Sterilisation)",
+          "घाटे का मौद्रीकरण",
+          "हेलीकॉप्टर मनी"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Market Stabilisation Scheme (MSS) / OMO bond sales offset the domestic liquidity expansion triggered by RBI's forex intervention — called Sterilisation.",
+        "hi": "विदेशी मुद्रा खरीद से बढ़ी रुपया तरलता को बॉन्ड बिक्री (OMO/MSS) द्वारा संतुलित करना 'निष्प्रभावीकरण' (Sterilisation) कहलाता है।"
+      }
+    },
+    {
+      "id": "upsc-eco-s07",
+      "section": "economy",
+      "topic": "bond-yield-price",
+      "topicName": {
+        "en": "Bond Markets & Yields",
+        "hi": "बॉन्ड बाजार एवं प्रतिफल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "In secondary debt markets, what relationship normally holds between market interest rates (bond yields) and the market price of an existing fixed-coupon government bond?",
+        "hi": "द्वितीयक ऋण बाजार में प्रचलित ब्याज दर (बॉन्ड यील्ड) और मौजूदा निश्चित-कूपन सरकारी बॉन्ड के बाजार मूल्य के बीच सामान्यतः कैसा संबंध होता है?"
+      },
+      "options": {
+        "en": [
+          "Direct positive relationship — prices rise when yields rise",
+          "Zero correlation",
+          "Inverse relationship — when market yields rise, existing bond prices fall (and vice versa)",
+          "Prices stay permanently equal to face value"
+        ],
+        "hi": [
+          "प्रत्यक्ष धनात्मक संबंध",
+          "कोई संबंध नहीं",
+          "विपरीत (व्युत्क्रमानुपाती) संबंध — जब बाजार में यील्ड बढ़ती है तो पुराने बॉन्ड की कीमत गिरती है",
+          "कीमत सदैव अंकित मूल्य के बराबर रहती है"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Because an existing bond pays a fixed coupon, higher prevailing interest rates reduce the attractiveness and price of that fixed coupon bond, and falling yields lift its price.",
+        "hi": "बॉन्ड मूल्य और बॉन्ड यील्ड में विपरीत संबंध होता है: ब्याज दरें/यील्ड बढ़ने पर पुराने निश्चित-ब्याज बॉन्ड का बाजार मूल्य घटता है।"
+      }
+    },
+    {
+      "id": "upsc-eco-s08",
+      "section": "economy",
+      "topic": "tax-buoyancy-elasticity",
+      "topicName": {
+        "en": "Public Finance Terminology",
+        "hi": "लोक वित्त शब्दावली"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "What does 'Tax Buoyancy' measure in government fiscal analysis?",
+        "hi": "राजकोषीय विश्लेषण में 'कर उछाल' (Tax Buoyancy) क्या मापता है?"
+      },
+      "options": {
+        "en": [
+          "Delay in taxpayer refund disbursements",
+          "Ratio of indirect taxes strictly to customs duties",
+          "Share of fiscal deficit financed by foreign loans",
+          "Percentage change in tax revenue in response to a 1% change in GDP (including impact of discretionary tax rate/base changes)"
+        ],
+        "hi": [
+          "कर वापसी में देरी",
+          "केवल सीमा शुल्क अनुपात",
+          "विदेशी ऋण हिस्सा",
+          "जीडीपी में 1% परिवर्तन के सापेक्ष कुल कर राजस्व में प्रतिशत परिवर्तन (कर दर/आधार बदलावों सहित)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Tax Buoyancy captures % change in tax revenue relative to % GDP growth including policy changes; Tax Elasticity removes discretionary rate/policy changes.",
+        "hi": "कर उछाल (Tax Buoyancy) जीडीपी वृद्धि के सापेक्ष कर राजस्व में कुल प्रतिशत वृद्धि (नीतिगत बदलावों सहित) को मापता है।"
+      }
+    },
+    {
+      "id": "upsc-eco-s09",
+      "section": "economy",
+      "topic": "wto-boxes-subsidies",
+      "topicName": {
+        "en": "WTO & Agricultural Subsidies",
+        "hi": "WTO एवं कृषि सब्सिडी बॉक्स"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Under the World Trade Organization (WTO) Agreement on Agriculture, which category of subsidies includes non-trade-distorting or minimally trade-distorting public spending (such as R&D, pest control, and decoupled income support) with NO reduction ceiling?",
+        "hi": "WTO के कृषि समझौते के तहत किस श्रेणी की सब्सिडी व्यापार-विकृति रहित मानी जाती है (जैसे कृषि अनुसंधान, कीट नियंत्रण, आपदा राहत) जिस पर कोई कटौती सीमा नहीं होती?"
+      },
+      "options": {
+        "en": [
+          "Green Box",
+          "Blue Box",
+          "Amber Box",
+          "Red Box"
+        ],
+        "hi": [
+          "ग्रीन बॉक्स",
+          "ब्लू बॉक्स",
+          "एम्बर बॉक्स",
+          "रेड बॉक्स"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Green Box subsidies are non-distorting and unrestricted; Amber Box contains price/input distorting subsidies subject to de minimis caps; Blue Box covers production-limiting programmes.",
+        "hi": "ग्रीन बॉक्स सब्सिडी व्यापार में न्यूनतम या शून्य विकृति लाती है और इस पर कोई सीमा नहीं होती; एम्बर बॉक्स में MSP व उर्वरक जैसी सब्सिडी आती है।"
+      }
+    },
+    {
+      "id": "upsc-eco-s10",
+      "section": "economy",
+      "topic": "priority-sector-rbi",
+      "topicName": {
+        "en": "Priority Sector Lending (PSL)",
+        "hi": "प्राथमिकता क्षेत्र ऋण (PSL)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Under RBI Priority Sector Lending (PSL) norms, domestic scheduled commercial banks are mandated to lend what percentage of their Adjusted Net Bank Credit (ANBC) to priority sectors?",
+        "hi": "RBI के प्राथमिकता क्षेत्र ऋण (PSL) मानकों के तहत घरेलू अनुसूचित वाणिज्यिक बैंकों को अपने समायोजित निवल बैंक ऋण (ANBC) का कितने प्रतिशत प्राथमिकता क्षेत्रों को देना अनिवार्य है?"
+      },
+      "options": {
+        "en": [
+          "25%",
+          "40%",
+          "50%",
+          "75%"
+        ],
+        "hi": [
+          "25%",
+          "40%",
+          "50%",
+          "75%"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Domestic SCBs (and foreign banks with >=20 branches) must allocate 40% of ANBC/CEOBE to Priority Sectors (18% Agriculture, 7.5% Micro Enterprises, 12% Weaker Sections; note Regional Rural Banks & SFBs have 75%).",
+        "hi": "घरेलू वाणिज्यिक बैंकों के लिए PSL लक्ष्य ANBC का 40% है (जिसमें 18% कृषि व 12% कमजोर वर्ग शामिल हैं; RRB व SFB हेतु 75%)।"
+      }
+    },
+    {
+      "id": "upsc-eco-s11",
+      "section": "economy",
+      "topic": "angel-tax-capital-gains",
+      "topicName": {
+        "en": "Capital Formation & Investment",
+        "hi": "पूंजी निर्माण एवं निवेश"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "In the Union Budget 2024–25, which controversial tax levy (Section 56(2)(viib) of the Income-tax Act) imposed on unlisted start-ups issuing shares above fair market value was ABOLISHED across all investor classes?",
+        "hi": "केंद्रीय बजट 2024–25 में गैर-सूचीबद्ध स्टार्टअप्स द्वारा उचित बाजार मूल्य से अधिक पर शेयर जारी करने पर लगने वाले किस कर को सभी निवेशकों के लिए समाप्त कर दिया गया?"
+      },
+      "options": {
+        "en": [
+          "Securities Transaction Tax (STT)",
+          "Minimum Alternate Tax (MAT)",
+          "Angel Tax",
+          "Equalisation Levy on E-commerce only"
+        ],
+        "hi": [
+          "प्रतिभूति लेनदेन कर (STT)",
+          "न्यूनतम वैकल्पिक कर (MAT)",
+          "एंजेल टैक्स (Angel Tax)",
+          "समतुल्यीकरण लेवी"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The Union Budget 2024–25 completely abolished Angel Tax (Section 56(2)(viib)) to promote domestic startup fundraising and ecosystem innovation.",
+        "hi": "स्टार्टअप पारिस्थितिकी तंत्र को बढ़ावा देने के लिए बजट 2024–25 में एंजेल टैक्स (धारा 56(2)(viib)) पूरी तरह समाप्त कर दिया गया।"
+      }
+    },
+    {
+      "id": "upsc-eco-s12",
+      "section": "economy",
+      "topic": "pli-manufacturing",
+      "topicName": {
+        "en": "Industrial Policy & PLI",
+        "hi": "औद्योगिक नीति एवं PLI"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "What is the core incentive mechanism under India's Production Linked Incentive (PLI) schemes across 14 key manufacturing sectors?",
+        "hi": "भारत की 14 प्रमुख क्षेत्रों की 'उत्पादन से जुड़ी प्रोत्साहन (PLI)' योजनाओं की मुख्य प्रोत्साहन व्यवस्था क्या है?"
+      },
+      "options": {
+        "en": [
+          "Upfront interest-free capital grants regardless of output",
+          "Direct consumer cashback coupons",
+          "Exemption from corporate income tax forever",
+          "Financial incentives calculated as a percentage of incremental sales of domestically manufactured goods over a base year upon meeting investment thresholds"
+        ],
+        "hi": [
+          "उत्पादन के बिना अग्रिम अनुदान",
+          "ग्राहकों को नकद वाउचर",
+          "स्थायी आयकर छूट",
+          "निवेश मानकों को पूरा करने पर आधार वर्ष की तुलना में भारत में निर्मित वस्तुओं की 'बढ़ी हुई बिक्री' (Incremental Sales) पर प्रतिशत प्रोत्साहन"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "PLI rewards verifiable outcomes: companies receive payouts strictly on incremental domestic sales above the base year, ensuring scale and export competitiveness.",
+        "hi": "PLI योजना में प्रोत्साहन केवल आधार वर्ष से अधिक घरेलू विनिर्माण बिक्री व निवेश लक्ष्य पूरा करने पर ही दिया जाता है।"
+      }
+    },
+    {
+      "id": "upsc-eco-s13",
+      "section": "economy",
+      "topic": "pm-gatishakti-infra",
+      "topicName": {
+        "en": "Infrastructure & Logistics",
+        "hi": "अवसंरचना एवं लॉजिस्टिक्स"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "PM GatiShakti National Master Plan uses a GIS-enabled digital platform developed with BISAG-N primarily to achieve:",
+        "hi": "पीएम गतिशक्ति राष्ट्रीय मास्टर प्लान (GIS आधारित डिजिटल प्लेटफॉर्म) का मुख्य उद्देश्य क्या है?"
+      },
+      "options": {
+        "en": [
+          "Integrated multi-modal connectivity infrastructure planning across 16+ ministries (railways, roads, ports, waterways, aviation) to eliminate silos and cut logistics cost",
+          "Centralised retail e-commerce pricing",
+          "Direct crop procurement in mandis",
+          "Issuing municipal building permits"
+        ],
+        "hi": [
+          "16+ मंत्रालयों के समन्वय से मल्टी-मॉडल बुनियादी ढांचे की समेकित योजना बनाकर लॉजिस्टिक्स लागत घटाना",
+          "खुदरा ई-कॉमर्स मूल्य नियंत्रण",
+          "मंडियों में अनाज खरीद",
+          "नगरपालिका भवन नक्शा मंजूरी"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Launched in 2021, PM GatiShakti integrates spatial layers across rail, highways, ports, telecom, gas grids, and industrial corridors to synchronize project clearances.",
+        "hi": "पीएम गतिशक्ति विभिन्न मंत्रालयों को एक साझा GIS प्लेटफॉर्म पर लाकर मल्टी-मॉडल कनेक्टिविटी व लॉजिस्टिक्स दक्षता सुनिश्चित करता है।"
+      }
+    },
+    {
+      "id": "upsc-eco-s14",
+      "section": "economy",
+      "topic": "vostro-rupee-trade",
+      "topicName": {
+        "en": "External Trade & Internationalisation",
+        "hi": "बाह्य व्यापार एवं रुपया अंतर्राष्ट्रीयकरण"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "In cross-border trade settlement in Indian Rupees (INR), what is a 'Special Rupee Vostro Account (SRVA)'?",
+        "hi": "भारतीय रुपये (INR) में सीमा-पार व्यापार निपटान व्यवस्था में 'स्पेशल रुपया वोस्ट्रो खाता (SRVA)' क्या है?"
+      },
+      "options": {
+        "en": [
+          "An account held by an Indian student abroad in USD",
+          "An account opened in India by an Indian Authorised Dealer (AD) bank on behalf of a foreign correspondent bank to hold and settle rupee balances from exports/imports",
+          "A tax-free FPI account in Mauritius",
+          "An RBI sovereign gold vault"
+        ],
+        "hi": [
+          "विदेश में भारतीय छात्र का डॉलर खाता",
+          "विदेशी संवाददाता बैंक की ओर से भारतीय प्राधिकृत डीलर बैंक के पास भारत में खोला गया रुपया खाता, जिससे रुपये में आयात-निर्यात भुगतान होता है",
+          "मॉरीशस का कर-मुक्त खाता",
+          "RBI का स्वर्ण कोष"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "'Vostro' means 'yours' — a foreign bank's INR account kept with an Indian AD bank to facilitate rupee-denominated bilateral trade settlements.",
+        "hi": "वोस्ट्रो ('आपका खाता') वह खाता है जिसे किसी विदेशी बैंक के लिए भारतीय बैंक भारत में रुपये के लेन-देन निपटाने हेतु खोलता है।"
+      }
+    },
+    {
+      "id": "upsc-eco-s15",
+      "section": "economy",
+      "topic": "gig-workers-social-security",
+      "topicName": {
+        "en": "Labour & Social Security Codes",
+        "hi": "श्रम एवं सामाजिक सुरक्षा संहिता"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Which of the four consolidated Indian Labour Codes (2019–2020) formally defined and extended social security provisions (life/disability cover, health, maternity, old-age) to 'gig workers' and 'platform workers' for the first time?",
+        "hi": "भारत की चार श्रम संहिताओं में से किसमें पहली बार 'गिग वर्कर्स' और 'प्लेटफॉर्म वर्कर्स' को औपचारिक रूप से परिभाषित कर सामाजिक सुरक्षा दायरे में लाया गया?"
+      },
+      "options": {
+        "en": [
+          "Code on Wages, 2019",
+          "Industrial Relations Code, 2020",
+          "Code on Social Security, 2020",
+          "Occupational Safety, Health and Working Conditions Code, 2020"
+        ],
+        "hi": [
+          "वेतन संहिता, 2019",
+          "औद्योगिक संबंध संहिता, 2020",
+          "सामाजिक सुरक्षा संहिता, 2020",
+          "व्यावसायिक सुरक्षा, स्वास्थ्य व कार्यदशा संहिता, 2020"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The Code on Social Security, 2020 introduced statutory definitions and welfare fund frameworks for unorganised, gig, and platform workers.",
+        "hi": "सामाजिक सुरक्षा संहिता, 2020 में पहली बार गिग और प्लेटफॉर्म कामगारों को परिभाषित कर सामाजिक सुरक्षा योजनाओं का प्रावधान किया गया।"
+      }
+    },
+    {
+      "id": "upsc-eco-s16",
+      "section": "economy",
+      "topic": "sovereign-green-bonds",
+      "topicName": {
+        "en": "Green Finance & ESG",
+        "hi": "हरित वित्त एवं ग्रीन बॉन्ड"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Proceeds raised by the Government of India through Sovereign Green Bonds (SGrBs) are strictly earmarked for:",
+        "hi": "भारत सरकार द्वारा 'सॉवरेन ग्रीन बॉन्ड' (Sovereign Green Bonds) से जुटाई गई राशि किस उद्देश्य के लिए निर्धारित होती है?"
+      },
+      "options": {
+        "en": [
+          "Funding coal-fired thermal plant expansion",
+          "Military weapons procurement",
+          "Paying routine civil service salaries",
+          "Public sector projects that reduce carbon intensity and promote clean energy, green transport, water, and climate resilience (excluding fossil-fuel extraction and large hydro >25 MW / nuclear per framework)"
+        ],
+        "hi": [
+          "कोयला आधारित तापीय संयंत्रों के विस्तार हेतु",
+          "सैन्य हथियार खरीद हेतु",
+          "वेतन भुगतान हेतु",
+          "कार्बन तीव्रता घटाने वाली हरित अवसंरचना जैसे नवीकरणीय ऊर्जा, स्वच्छ परिवहन व जल प्रबंधन की सार्वजनिक परियोजनाओं हेतु"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "India's Sovereign Green Bond Framework dedicates SGrB proceeds to green public projects (solar/wind/grid, clean urban mass transit, afforestation), excluding fossil projects and nuclear.",
+        "hi": "भारत के ग्रीन बॉन्ड ढांचे के अंतर्गत यह राशि केवल कम-कार्बन वाली हरित सार्वजनिक परियोजनाओं पर ही व्यय की जाती है।"
+      }
+    },
+    {
+      "id": "upsc-eco-s17",
+      "section": "economy",
+      "topic": "microfinance-shg-nabard",
+      "topicName": {
+        "en": "Financial Inclusion & SHGs",
+        "hi": "वित्तीय समावेशन एवं स्वयं सहायता समूह"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Which institution pioneered the Self-Help Group (SHG)–Bank Linkage Programme in India as a pilot in 1992?",
+        "hi": "भारत में वर्ष 1992 में पायलट आधार पर 'स्वयं सहायता समूह (SHG)–बैंक लिंकेज कार्यक्रम' की शुरुआत किस संस्था ने की थी?"
+      },
+      "options": {
+        "en": [
+          "NABARD",
+          "SEBI",
+          "EXIM Bank",
+          "SIDBI"
+        ],
+        "hi": [
+          "नाबार्ड (NABARD)",
+          "सेबी",
+          "एक्ज़िम बैंक",
+          "सिडबी"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "NABARD launched the SHG–Bank Linkage pilot in 1992 with RBI policy backing, becoming the world's largest microfinance outreach initiative.",
+        "hi": "नाबार्ड ने 1992 में SHG–बैंक लिंकेज कार्यक्रम शुरू किया, जो आज विश्व का सबसे बड़ा सूक्ष्म-वित्त मॉडल है।"
+      }
+    },
+    {
+      "id": "upsc-eco-s18",
+      "section": "economy",
+      "topic": "core-industries-iip",
+      "topicName": {
+        "en": "Index of Industrial Production",
+        "hi": "औद्योगिक उत्पादन सूचकांक (IIP)"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "In the Index of Eight Core Industries (accounting for 40.27% weight in India's IIP), which single industry holds the HIGHEST weightage?",
+        "hi": "औद्योगिक उत्पादन सूचकांक (IIP) में 40.27% भारांश वाले आठ प्रमुख (Core) उद्योगों में सर्वाधिक भारांश किस एक उद्योग का है?"
+      },
+      "options": {
+        "en": [
+          "Coal",
+          "Refinery Products",
+          "Electricity",
+          "Steel"
+        ],
+        "hi": [
+          "कोयला",
+          "रिफाइनरी उत्पाद",
+          "विद्युत (बिजली)",
+          "इस्पात"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Within the 8 Core Industries (Base 2011–12), weights are: Refinery Products (~28.04%) > Electricity (~19.85%) > Steel (~17.92%) > Coal (~10.33%) > Crude Oil > Natural Gas > Cement > Fertilisers.",
+        "hi": "आठ कोर उद्योगों में सर्वाधिक भारांश रिफाइनरी उत्पादों (~28.04%) का है, उसके बाद विद्युत (~19.85%) और इस्पात (~17.92%) आते हैं।"
+      }
+    },
+    {
+      "id": "upsc-eco-s19",
+      "section": "economy",
+      "topic": "upi-npci-digital-payments",
+      "topicName": {
+        "en": "Digital Public Infrastructure",
+        "hi": "डिजिटल सार्वजनिक अवसंरचना"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Unified Payments Interface (UPI) and RuPay operate under which non-profit umbrella organisation established by the RBI and Indian Banks' Association (IBA)?",
+        "hi": "UPI और RuPay किस गैर-लाभकारी शीर्ष संस्था के अंतर्गत संचालित होते हैं, जिसे RBI और भारतीय बैंक संघ (IBA) ने स्थापित किया?"
+      },
+      "options": {
+        "en": [
+          "CCIL",
+          "UIDAI",
+          "NPCI (National Payments Corporation of India)",
+          "BHEL"
+        ],
+        "hi": [
+          "CCIL",
+          "UIDAI",
+          "NPCI (भारतीय राष्ट्रीय भुगतान निगम)",
+          "BHEL"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Incorporated in 2008 under Section 25 of the Companies Act (now Sec 8), NPCI operates UPI, IMPS, RuPay, AePS, FASTag, and Bharat BillPay.",
+        "hi": "भारतीय राष्ट्रीय भुगतान निगम (NPCI) UPI, RuPay, AePS और FASTag जैसी प्रमुख डिजिटल भुगतान प्रणालियों का संचालन करता है।"
+      }
+    },
+    {
+      "id": "upsc-eco-s20",
+      "section": "economy",
+      "topic": "k-shaped-recovery-gdp",
+      "topicName": {
+        "en": "Growth Patterns & Fiscal Policy",
+        "hi": "विकास प्रतिरूप एवं राजकोषीय नीति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "What does a 'K-shaped economic recovery' describe following an economic downturn?",
+        "hi": "किसी आर्थिक मंदी के बाद 'K-आकार की आर्थिक रिकवरी' (K-shaped Recovery) क्या दर्शाती है?"
+      },
+      "options": {
+        "en": [
+          "Every single sector recovers at an identical rapid pace",
+          "Only agricultural output rises without services",
+          "GDP doubles and returns to 0% growth cleanly",
+          "Different sectors, firms, or income groups diverge sharply — some rebound strongly upward while others stagnate or decline downward"
+        ],
+        "hi": [
+          "सभी क्षेत्र समान गति से सुधार करते हैं",
+          "केवल कृषि बढ़ती है",
+          "जीडीपी स्थिर शून्य हो जाती है",
+          "अर्थव्यवस्था के कुछ क्षेत्र/आय वर्ग तेजी से ऊपर उबरते हैं जबकि अन्य क्षेत्र या निचले आय वर्ग नीचे/स्थिर बने रहते हैं (असमान पुनरुद्धार)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "A K-shaped recovery mimics the two diverging arms of the letter K: formal/tech/large-cap segments grow rapidly while informal/contact-intensive MSMEs lag.",
+        "hi": "K-आकार की रिकवरी में अर्थव्यवस्था के अलग-अलग हिस्से विपरीत दिशाओं में (कुछ ऊपर, कुछ नीचे) जाते हैं, जिससे असमानता बढ़ सकती है।"
+      }
+    },
+    {
+      "id": "upsc-eco-s21",
+      "section": "economy",
+      "topic": "wages-core-inflation",
+      "topicName": {
+        "en": "Headline vs Core Inflation",
+        "hi": "मुख्य बनाम कोर मुद्रास्फीति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "What items are excluded from Headline CPI Inflation to compute 'Core Inflation'?",
+        "hi": "हेडलाइन उपभोक्ता मुद्रास्फीति से किन अस्थिर घटकों को हटाकर 'कोर मुद्रास्फीति' (Core Inflation) निकाली जाती है?"
+      },
+      "options": {
+        "en": [
+          "Volatile Food and Fuel/Energy prices",
+          "Housing and Education",
+          "Banking and Telecom charges",
+          "Textiles and Footwear"
+        ],
+        "hi": [
+          "अस्थिर खाद्य (Food) और ईंधन/ऊर्जा (Fuel) की कीमतें",
+          "आवास और शिक्षा",
+          "बैंकिंग व दूरसंचार शुल्क",
+          "वस्त्र व जूते"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Core inflation strips out volatile food and energy/fuel components to reflect underlying persistent demand-side price pressures.",
+        "hi": "अंतर्निहित दीर्घकालिक महंगाई दबाव को समझने हेतु हेडलाइन CPI से खाद्य और ईंधन कीमतों को हटाकर कोर मुद्रास्फीति आंकी जाती है।"
+      }
+    },
+    {
+      "id": "upsc-eco-s22",
+      "section": "economy",
+      "topic": "dti-fdi-vs-fpi",
+      "topicName": {
+        "en": "Foreign Capital: FDI vs FPI",
+        "hi": "विदेशी पूंजी: FDI बनाम FPI"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "As per India's Mayaram Committee distinction adopted for regulatory clarity, equity ownership in a LISTED Indian company is classified as Foreign Direct Investment (FDI) when a foreign investor holds at least:",
+        "hi": "भारत के मायाराम समिति मानदंड के अनुसार किसी सूचीबद्ध (Listed) भारतीय कंपनी में किसी विदेशी निवेशक की कम से कम कितने प्रतिशत हिस्सेदारी होने पर उसे FDI (न कि FPI) माना जाता है?"
+      },
+      "options": {
+        "en": [
+          "5% or more",
+          "10% or more",
+          "25% or more",
+          "51% or more"
+        ],
+        "hi": [
+          "5% या अधिक",
+          "10% या अधिक",
+          "25% या अधिक",
+          "51% या अधिक"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "An equity stake of 10% or more in a listed company is classified as FDI (enduring, strategic management interest), whereas below 10% is treated as Foreign Portfolio Investment (FPI).",
+        "hi": "सूचीबद्ध कंपनी में 10% या उससे अधिक हिस्सेदारी को दीर्घकालिक FDI माना जाता है, जबकि 10% से कम को FPI (पोर्टफोलियो निवेश) कहा जाता है।"
+      }
+    },
+    {
+      "id": "upsc-eco-s23",
+      "section": "economy",
+      "topic": "revenue-capital-receipts",
+      "topicName": {
+        "en": "Government Budgeting",
+        "hi": "सरकारी बजट एवं प्राप्तियां"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Which of the following is classified as a 'Capital Receipt' rather than a 'Revenue Receipt' in the Union Budget?",
+        "hi": "केंद्रीय बजट में निम्नलिखित में से किसे 'राजस्व प्राप्ति' नहीं बल्कि 'पूंजीगत प्राप्ति' (Capital Receipt) के रूप में वर्गीकृत किया जाता है?"
+      },
+      "options": {
+        "en": [
+          "Income Tax and GST collections",
+          "Dividends transferred by Public Sector Enterprises and RBI",
+          "Proceeds from disinvestment (sale of PSU equity) and net market borrowings",
+          "Interest received on loans given to States"
+        ],
+        "hi": [
+          "आयकर एवं जीएसटी संग्रह",
+          "RBI व सार्वजनिक उपक्रमों से प्राप्त लाभांश",
+          "विनिवेश (PSU शेयर बिक्री) से प्राप्त आय और शुद्ध बाजार उधारी",
+          "राज्यों को दिए कर्ज पर मिला ब्याज"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Capital Receipts either create a government liability (market loans/small savings) or reduce government assets (PSU disinvestment, loan recoveries). Taxes, dividends, and interest earned are Revenue Receipts.",
+        "hi": "पूंजीगत प्राप्तियां या तो देयता बढ़ाती हैं (बाजार उधारी) या सरकारी संपत्ति कम करती हैं (विनिवेश, ऋण वसूली)। कर व लाभांश राजस्व प्राप्तियां हैं।"
+      }
+    },
+    {
+      "id": "upsc-eco-s24",
+      "section": "economy",
+      "topic": "s-curve-demographic",
+      "topicName": {
+        "en": "Human Capital & Education",
+        "hi": "मानव पूंजी एवं शिक्षा"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "According to Economic Surveys, 'Demographic Dividend' occurs in an economy primarily when:",
+        "hi": "आर्थिक सर्वेक्षणों के अनुसार किसी अर्थव्यवस्था को 'जनसांख्यिकीय लाभांश' (Demographic Dividend) मुख्यतः कब प्राप्त होता है?"
+      },
+      "options": {
+        "en": [
+          "Infant mortality rises rapidly",
+          "Retirement age is lowered to 45",
+          "Total fertility rate crosses 5.0",
+          "The working-age population (15–64 years) grows significantly larger than the dependent child & elderly share, supported by health, education, and job creation"
+        ],
+        "hi": [
+          "शिशु मृत्यु दर बढ़ती है",
+          "सेवानिवृत्ति आयु 45 वर्ष हो जाए",
+          "प्रजनन दर 5.0 से ऊपर जाए",
+          "आश्रित आबादी की तुलना में कार्यशील आयु वर्ग (15–64 वर्ष) का अनुपात बढ़ता है और उसे कौशल व रोजगार से जोड़ा जाता है"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Demographic dividend is a window of potential accelerated growth caused by falling fertility and rising working-age share — realised only via investments in skilling, health, and formal jobs.",
+        "hi": "जब कार्यशील आयु वर्ग (15–64 वर्ष) का हिस्सा आश्रित वर्ग से अधिक हो और कौशल/रोजगार उपलब्ध हों, तब जनसांख्यिकीय लाभांश मिलता है।"
+      }
+    },
+    {
+      "id": "upsc-eco-s25",
+      "section": "economy",
+      "topic": "rbi-cbdc-erupi",
+      "topicName": {
+        "en": "Central Bank Digital Currency",
+        "hi": "डिजिटल रुपया (e₹)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "How does RBI's Digital Rupee (e₹ / Central Bank Digital Currency) fundamentally differ from decentralised cryptocurrencies like Bitcoin?",
+        "hi": "भारतीय रिझर्व बैंक द्वारा पायलट किया गया डिजिटल रुपया (CBDC / e₹) बिटकॉइन जैसी निजी क्रिप्टोकरेंसी से मूल रूप से कैसे भिन्न है?"
+      },
+      "options": {
+        "en": [
+          "e₹ is sovereign legal tender backed as a direct liability on the RBI balance sheet, interchangeable 1:1 with physical fiat currency",
+          "e₹ has unlimited mining by private individuals",
+          "e₹ can only buy foreign gold",
+          "e₹ fluctuates wildly against ₹100 bank notes"
+        ],
+        "hi": [
+          "e₹ एक संप्रभु वैध मुद्रा (Legal Tender) है जो RBI की देयता है और भौतिक रुपये से 1:1 विनिमेय है",
+          "e₹ का खनन कोई भी निजी व्यक्ति कर सकता है",
+          "इससे केवल विदेशी सोना खरीदा जा सकता है",
+          "इसका मूल्य कागजी नोट से अलग अस्थिर होता है"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "CBDC (e₹-Wholesale & e₹-Retail) is sovereign digital fiat currency backed 1:1 by RBI, unlike unbacked volatile private crypto-assets.",
+        "hi": "CBDC (e₹) आरबीआई द्वारा जारी वैध संप्रभु डिजिटल मुद्रा है जो भौतिक रुपये के ठीक बराबर (1:1) मूल्य रखती है।"
+      }
+    }
+  ]
+}

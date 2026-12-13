@@ -1,0 +1,3549 @@
+{
+  "id": "upsc-prelims-pyq-pattern-mock-test",
+  "slug": "gs-paper-1-pyq-pattern-mock-test",
+  "exam": "upsc-prelims",
+  "examTitle": {
+    "en": "UPSC Civil Services Prelims",
+    "hi": "यूपीएससी सिविल सेवा प्रारंभिक परीक्षा"
+  },
+  "title": {
+    "en": "UPSC Prelims GS Paper I — PYQ-Pattern Mock Test (Harder Statements)",
+    "hi": "यूपीएससी प्रारंभिक परीक्षा सामान्य अध्ययन पेपर-I — PYQ पैटर्न मॉक टेस्ट (कठिन कथन)"
+  },
+  "subtitle": {
+    "en": "100 questions · 200 marks · 2 hours · −1/3 of marks (−0.67) for each wrong answer · English & Hindi",
+    "hi": "100 प्रश्न · 200 अंक · 2 घंटे · प्रत्येक गलत उत्तर पर 1/3 अंक (−0.67) की कटौती · अंग्रेज़ी व हिंदी"
+  },
+  "type": "full",
+  "durationMin": 120,
+  "marksPerCorrect": 2,
+  "negativeMark": 0.6666666666666666,
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "UPSC",
+  "preferHarder": true,
+  "sections": [
+    {
+      "id": "history",
+      "name": {
+        "en": "History & Culture",
+        "hi": "इतिहास एवं संस्कृति"
+      },
+      "questionCount": 15
+    },
+    {
+      "id": "geography",
+      "name": {
+        "en": "Geography",
+        "hi": "भूगोल"
+      },
+      "questionCount": 15
+    },
+    {
+      "id": "polity",
+      "name": {
+        "en": "Polity & Governance",
+        "hi": "राजव्यवस्था एवं शासन"
+      },
+      "questionCount": 15
+    },
+    {
+      "id": "economy",
+      "name": {
+        "en": "Economy",
+        "hi": "अर्थव्यवस्था"
+      },
+      "questionCount": 15
+    },
+    {
+      "id": "environment",
+      "name": {
+        "en": "Environment & Ecology",
+        "hi": "पर्यावरण एवं पारिस्थितिकी"
+      },
+      "questionCount": 15
+    },
+    {
+      "id": "science",
+      "name": {
+        "en": "Science & Technology",
+        "hi": "विज्ञान एवं प्रौद्योगिकी"
+      },
+      "questionCount": 10
+    },
+    {
+      "id": "current",
+      "name": {
+        "en": "Current Affairs & IR",
+        "hi": "समसामयिकी एवं अंतरराष्ट्रीय संबंध"
+      },
+      "questionCount": 15
+    }
+  ],
+  "categories": [
+    {
+      "id": "GEN",
+      "label": {
+        "en": "General",
+        "hi": "सामान्य"
+      },
+      "cutoff": 92.66
+    },
+    {
+      "id": "EWS",
+      "label": {
+        "en": "EWS",
+        "hi": "आर्थिक रूप से कमज़ोर वर्ग (EWS)"
+      },
+      "cutoff": 89.34
+    },
+    {
+      "id": "OBC",
+      "label": {
+        "en": "OBC",
+        "hi": "अन्य पिछड़ा वर्ग (OBC)"
+      },
+      "cutoff": 92.0
+    },
+    {
+      "id": "SC",
+      "label": {
+        "en": "SC",
+        "hi": "अनुसूचित जाति (SC)"
+      },
+      "cutoff": 84.0
+    },
+    {
+      "id": "ST",
+      "label": {
+        "en": "ST",
+        "hi": "अनुसूचित जनजाति (ST)"
+      },
+      "cutoff": 82.66
+    }
+  ],
+  "cutoffNote": {
+    "en": "Official UPSC CSE 2025 Prelims cut-offs for GS Paper I (out of 200), uploaded by UPSC on 9 March 2026 (upsc.gov.in). Cut-offs change every year; CSAT Paper II must also clear 33%.",
+    "hi": "UPSC द्वारा 9 मार्च 2026 को जारी CSE 2025 प्रारंभिक परीक्षा सामान्य अध्ययन प्रश्नपत्र-I के आधिकारिक कट-ऑफ़ (200 में से, upsc.gov.in)। CSAT पेपर-II में भी 33% आवश्यक हैं।"
+  },
+  "questions": [
+    {
+      "id": "upsc-gs1-pyq-q001",
+      "section": "history",
+      "topic": "vedic-texts-terms",
+      "topicName": {
+        "en": "Vedic Literature & Terminology",
+        "hi": "वैदिक साहित्य एवं शब्दावली"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "Consider the following pairs of ancient Indian texts and their subject domains:\n1. Sulbasutras — Geometry and altar construction measurements\n2. Grihyasutras — Domestic rituals and household samskaras\n3. Dharmasutras — Sacred law, duties of varnas, and judicial norms\nHow many of the above pairs are correctly matched?",
+        "hi": "प्राचीन भारतीय ग्रंथों व उनके विषय-क्षेत्रों के निम्नलिखित युग्मों पर विचार करें:\n1. शुल्बसूत्र — ज्यामिति एवं यज्ञवेदी निर्माण की माप\n2. गृह्यसूत्र — पारिवारिक अनुष्ठान व गृहस्थ संस्कार\n3. धर्मसूत्र — सामाजिक कर्तव्य, विधि एवं आचार संहिता\nकितने युग्म सही सुमेलित हैं?"
+      },
+      "options": {
+        "en": [
+          "All three",
+          "Only two",
+          "Only one",
+          "None"
+        ],
+        "hi": [
+          "तीनों",
+          "केवल दो",
+          "केवल एक",
+          "कोई नहीं"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "All three Kalpasutra divisions (Srauta, Grihya, Dharma, plus Sulbasutra geometric manuals attached to Srautasutras) are correctly matched.",
+        "hi": "तीनों युग्म सही सुमेलित हैं: शुल्बसूत्र (ज्यामिति), गृह्यसूत्र (घरेलू संस्कार) और धर्मसूत्र (विधि एवं कर्तव्य)।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q002",
+      "section": "history",
+      "topic": "jain-tirthankaras-councils",
+      "topicName": {
+        "en": "Jain Councils & Canon",
+        "hi": "जैन संगीतियां एवं आगम"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "With reference to the two major historical Jain Councils, consider the following statements:\nI. The First Jain Council was held at Pataliputra under the leadership of Sthulabhadra around the 3rd century BCE.\nII. The Second Jain Council at Vallabhi (Gujarat, c. 512 CE) under Devardhi Kshamashramana completed the final written compilation of the twelve Angas.\nWhich of the following applies?",
+        "hi": "दो प्रमुख ऐतिहासिक जैन संगीतियों के संदर्भ में विचार करें:\nI. प्रथम जैन संगीति पाटलिपुत्र में स्थूलभद्र के नेतृत्व में लगभग तीसरी शताब्दी ईसा पूर्व में हुई।\nII. वल्लभी (गुजरात, लगभग 512 ई.) में देवर्धि क्षमाश्रमण की अध्यक्षता में द्वितीय संगीति ने द्वादश अंगों का अंतिम लिखित संकलन किया।\nसही विकल्प चुनें:"
+      },
+      "options": {
+        "en": [
+          "Only I is correct",
+          "Both I and II are correct",
+          "Only II is correct",
+          "Neither I nor II is correct"
+        ],
+        "hi": [
+          "केवल I सही है",
+          "I और II दोनों सही हैं",
+          "केवल II सही है",
+          "न तो I और न ही II सही है"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Both statements match Jain canonical history: Pataliputra (First Council, 12 Angas compiled orally) and Vallabhi (Second Council, final redaction into Ardhamagadhi texts).",
+        "hi": "दोनों कथन सही हैं: पाटलिपुत्र में प्रथम संगीति (स्थूलभद्र) तथा वल्लभी में द्वितीय संगीति (देवर्धि क्षमाश्रमण) हुई थी।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q003",
+      "section": "history",
+      "topic": "guptas-travellers",
+      "topicName": {
+        "en": "Foreign Travellers to India",
+        "hi": "भारत आने वाले विदेशी यात्री"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2022-pattern",
+      "text": {
+        "en": "Match the following foreign travellers with the Indian rulers/eras during whose reign they visited:\n1. Megasthenes — Chandragupta Maurya\n2. Fa-Hien (Faxian) — Chandragupta II Vikramaditya\n3. Xuanzang (Hiuen Tsang) — Harshavardhana\n4. Al-Biruni — Accompanied Mahmud of Ghazni's campaigns\nHow many pairs are correctly matched?",
+        "hi": "विदेशी यात्रियों और उनके आगमन काल के शासकों के युग्मों पर विचार करें:\n1. मेगस्थनीज — चंद्रगुप्त मौर्य\n2. फाह्यान — चंद्रगुप्त द्वितीय विक्रमादित्य\n3. ह्वेन त्सांग — हर्षवर्धन\n4. अल-बरूनी — महमूद गजनवी के अभियान काल में\nकितने युग्म सही सुमेलित हैं?"
+      },
+      "options": {
+        "en": [
+          "Only two pairs",
+          "Only three pairs",
+          "All four pairs",
+          "Only one pair"
+        ],
+        "hi": [
+          "केवल दो युग्म",
+          "केवल तीन युग्म",
+          "सभी चार युग्म",
+          "केवल एक युग्म"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "All four classical traveller–chronology matches are exact (Indica; Fo-Kuo-Ki; Si-Yu-Ki; Kitab-ul-Hind).",
+        "hi": "चारों युग्म पूर्णतः सही सुमेलित हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q004",
+      "section": "history",
+      "topic": "vijayanagara-nayankara",
+      "topicName": {
+        "en": "Vijayanagara Empire",
+        "hi": "विजयनगर साम्राज्य"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "Under the Vijayanagara Empire's provincial 'Amara-nayaka' military-feudal system, what were Amara-nayakas obligated to maintain in exchange for revenue-yielding territories (Amaram)?",
+        "hi": "विजयनगर साम्राज्य की 'अमर-नायक' (Amara-nayaka) प्रणाली में राजस्व-उपज वाले क्षेत्र ('अमरम') के बदले नायकों का मुख्य दायित्व क्या होता था?"
+      },
+      "options": {
+        "en": [
+          "Sail exclusively to Europe",
+          "Convert all temple lands into Buddhist stupas",
+          "Abolish internal trade guilds completely",
+          "Maintain stipulated contingents of foot soldiers, horses, and elephants for the Raya's army and remit annual tribute"
+        ],
+        "hi": [
+          "केवल यूरोप यात्रा करना",
+          "मंदिर भूमि समाप्त करना",
+          "व्यापारिक श्रेणियां बंद करना",
+          "राजा की सेना के लिए निर्धारित पैदल, अश्व व हाथी सैन्य दल रखना तथा वार्षिक नजराना भेजना"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Detailed by Fernao Nuniz and Domingo Paes, the Amara-nayaka system resembles the Delhi Sultanate's Iqta model: Nayakas collected agrarian revenue to sustain military contingents and irrigation works.",
+        "hi": "अमर-नायकों को आवंटित क्षेत्रों की आय से सम्राट की सहायता हेतु सैन्य टुकड़ियां रखनी होती थीं तथा वार्षिक भेंट देनी होती थी।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q005",
+      "section": "history",
+      "topic": "paintings-schools",
+      "topicName": {
+        "en": "Indian Miniature Painting Schools",
+        "hi": "भारतीय लघु चित्रकला शैलियां"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2022-pattern",
+      "text": {
+        "en": "The celebrated 'Bani Thani' painting (often compared to Mona Lisa for its elongated arched eyes and serene poise) was created under Raja Savant Singh (Nagari Das) by artist Nihal Chand in which Rajasthani school?",
+        "hi": "नागरीदास (राजा सावंत सिंह) के संरक्षण में चित्रकार निहाल चंद द्वारा निर्मित विश्वप्रसिद्ध 'बणी-ठणी' चित्र किस राजस्थानी चित्रकला शैली से संबंधित है?"
+      },
+      "options": {
+        "en": [
+          "Kishangarh School",
+          "Mewar School",
+          "Bundi School",
+          "Kangra Pahari School"
+        ],
+        "hi": [
+          "किशनगढ़ शैली",
+          "मेवाड़ शैली",
+          "बूंदी शैली",
+          "कांगड़ा पहाड़ी शैली"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Nihal Chand painted Bani Thani (symbolising Radha) around 1750 CE in the Kishangarh School of Rajasthan.",
+        "hi": "निहाल चंद ने किशनगढ़ शैली (राजस्थान) में बणी-ठणी की प्रसिद्ध कृति बनाई थी।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q006",
+      "section": "history",
+      "topic": "medieval-ports-konkan",
+      "topicName": {
+        "en": "Medieval Maritime Trade",
+        "hi": "मध्यकालीन सागरी व्यापार"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "During the 15th–17th centuries on India's western coast, which three were major international maritime ports known across Persian, Arab, and European accounts?",
+        "hi": "15वीं–17वीं सदी में भारत के पश्चिमी तट पर कौन-से तीन बंदरगाह अंतरराष्ट्रीय सागरी व्यापार के प्रमुख केंद्र थे?"
+      },
+      "options": {
+        "en": [
+          "Tamralipti, Sonargaon, and Saptagram",
+          "Surat, Chaul, and Dabhol (with Calicut/Kozhikode farther south)",
+          "Kaveripattinam, Korkai, and Arikamedu",
+          "Masulipatnam, Pulicat, and Balasore"
+        ],
+        "hi": [
+          "ताम्रलिप्ति, सोनारगांव व सप्तग्राम",
+          "सूरत, चौल और दाभोल (तथा दक्षिण में कालीकट)",
+          "कावेरीपट्टनम व अरिकमेडु",
+          "मसूलीपट्टनम व पुलीकट"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Surat (Gujarat), Chaul, and Dabhol (Konkan/Bijapur/Ahmadnagar trade links) plus Calicut on Malabar anchored western Indian Ocean spice & textile commerce (the others were on eastern coast).",
+        "hi": "सूरत, चौल और दाभोल (कोकण) पश्चिमी तट के प्रमुख मध्यकालीन बंदरगाह थे; शेष विकल्प पूर्वी तट के प्राचीन/मध्यकालीन पत्तन हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q007",
+      "section": "history",
+      "topic": "charter-acts-1813-33",
+      "topicName": {
+        "en": "British Parliamentary Acts",
+        "hi": "ब्रिटिश संसदीय चार्टर अधिनियम"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "Consider the following statements regarding the Charter Act of 1833:\n1. It ended all commercial trading functions of the East India Company (even in tea and China trade), making it a purely administrative trust for the Crown.\n2. It designated the Governor-General of Bengal as the 'Governor-General of India' (first: Lord William Bentinck).\nWhich statement(s) is/are correct?",
+        "hi": "1833 के चार्टर अधिनियम के संदर्भ में विचार करें:\n1. इसने चाय व चीन व्यापार सहित ईस्ट इंडिया कंपनी के सभी वाणिज्यिक अधिकार समाप्त कर उसे विशुद्ध प्रशासनिक निकाय बना दिया।\n2. इसने बंगाल के गवर्नर-जनरल को 'भारत का गवर्नर-जनरल' (प्रथम: लॉर्ड विलियम बेंटिंक) बनाया।\nकौन-सा कथन सही है?"
+      },
+      "options": {
+        "en": [
+          "Only 1",
+          "Only 2",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "hi": [
+          "केवल 1",
+          "केवल 2",
+          "1 और 2 दोनों",
+          "कोई नहीं"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Charter Act 1813 ended trade monopoly EXCEPT tea and China; Charter Act 1833 abolished the remaining commercial activities completely and centralised legislation under the Governor-General of India.",
+        "hi": "दोनों कथन सही हैं: 1813 में चाय/चीन को छोड़कर एकाधिकार हटा और 1833 में कंपनी के सभी व्यापारिक अधिकार समाप्त कर केंद्रीकरण किया गया।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q008",
+      "section": "history",
+      "topic": "reformers-societies-19c",
+      "topicName": {
+        "en": "Socio-Religious Reform Movements",
+        "hi": "सामाजिक-धार्मिक सुधार आंदोलन"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2022-pattern",
+      "text": {
+        "en": "Which of the following pairs of 19th–20th century social reform organisations and their founders are matched correctly?\n1. Tattvabodhini Sabha (1839) — Debendranath Tagore\n2. Servants of India Society (1905) — Gopal Krishna Gokhale\n3. Seva Sadan (1908) — Behramji Malabari & Diwan Dayaram Gidumal\n4. Self-Respect Movement (1925) — E.V. Ramasamy ('Periyar')",
+        "hi": "सुधार संगठनों व उनके संस्थापकों के युग्मों पर विचार करें:\n1. तत्वबोधिनी सभा (1839) — देवेंद्रनाथ टैगोर\n2. सर्वेंट्स ऑफ इंडिया सोसाइटी (1905) — गोपाल कृष्ण गोखले\n3. सेवा सदन (1908) — बेहरामजी मालाबारी व दीवान दयाराम गिदुमल\n4. आत्म-सम्मान आंदोलन (1925) — ई.वी. रामास्वामी ('पेरियार')\nकितने युग्म सही हैं?"
+      },
+      "options": {
+        "en": [
+          "Only two pairs",
+          "Only three pairs",
+          "Only one pair",
+          "All four pairs"
+        ],
+        "hi": [
+          "केवल दो",
+          "केवल तीन",
+          "केवल एक",
+          "सभी चार"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "All four reform movements and founders match Indian modern history precisely.",
+        "hi": "चारों युग्म पूर्णतः सही सुमेलित हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q009",
+      "section": "history",
+      "topic": "congress-split-lucknow",
+      "topicName": {
+        "en": "Extremists, Moderates & 1916 Pact",
+        "hi": "सूरत विभाजन व लखनऊ समझौता"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2021-pattern",
+      "text": {
+        "en": "Presided over by Ambica Charan Mazumdar, the 1916 Lucknow Session of the Indian National Congress was historically decisive for two major reconciliations. Which were they?",
+        "hi": "अंबिका चरण मजूमदार की अध्यक्षता में 1916 का लखनऊ कांग्रेस अधिवेशन किन दो प्रमुख राजनीतिक समझौतों के लिए ऐतिहासिक था?"
+      },
+      "options": {
+        "en": [
+          "Re-admission of Extremists led by Tilak into the Congress AND the Congress–Muslim League Lucknow Pact",
+          "Partition of Bengal and Partition of Punjab",
+          "Gandhi–Irwin Pact and Poona Pact",
+          "Merger of Swaraj Party and Forward Bloc"
+        ],
+        "hi": [
+          "तिलक के नेतृत्व वाले गरम दल का कांग्रेस में पुनः प्रवेश तथा कांग्रेस–मुस्लिम लीग लखनऊ समझौता",
+          "बंगाल विभाजन",
+          "गांधी-इर्विन व पूना पैक्ट",
+          "स्वराज पार्टी व फॉरवर्ड ब्लॉक विलय"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "At Lucknow (Dec 1916), Annie Besant & Tilak facilitated Moderate–Extremist reunion alongside the Congress–League constitutional scheme (though accepting separate electorates).",
+        "hi": "लखनऊ अधिवेशन (1916) में नरम दल–गरम दल एकजुट हुए और कांग्रेस–मुस्लिम लीग के बीच लखनऊ पैक्ट हुआ।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q010",
+      "section": "history",
+      "topic": "swarajists-pro-no-changers",
+      "topicName": {
+        "en": "Swaraj Party & Interwar Politics",
+        "hi": "स्वराज पार्टी एवं अंतर-युद्ध राजनीति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2022-pattern",
+      "text": {
+        "en": "After the withdrawal of Non-Cooperation in 1922, who led the 'Pro-Changers' forming the Congress–Khilafat Swarajya Party (1923) advocating council entry to wreck reforms from within?",
+        "hi": "1922 में असहयोग आंदोलन वापसी के बाद विधान परिषदों में प्रवेश कर भीतर से विरोध करने हेतु 'कांग्रेस-खिलाफत स्वराज पार्टी' (1923) की स्थापना किसने की?"
+      },
+      "options": {
+        "en": [
+          "Rajendra Prasad and C. Rajagopalachari",
+          "C.R. Das (President) and Motilal Nehru (Secretary)",
+          "Jawaharlal Nehru and Subhas Chandra Bose",
+          "Vallabhbhai Patel and M.A. Ansari"
+        ],
+        "hi": [
+          "राजेंद्र प्रसाद व सी. राजगोपालाचारी",
+          "सी.आर. दास (अध्यक्ष) और मोतीलाल नेहरू (सचिव)",
+          "जवाहरलाल नेहरू व सुभाष बोस",
+          "वल्लभभाई पटेल व अंसारी"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "At Gaya (Dec 1922) Congress rejected council entry, prompting C.R. Das and Motilal Nehru to launch the Swaraj Party on 1 Jan 1923 (later winning significant seats and Vithalbhai Patel's Speakership in 1925).",
+        "hi": "सी.आर. दास और मोतीलाल नेहरू ने 1923 में स्वराज पार्टी बनाई (जबकि राजेंद्र प्रसाद, पटेल और राजाजी 'नो-चेंजर्स' थे)।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q011",
+      "section": "history",
+      "topic": "c-r-formula-desai-liaquat",
+      "topicName": {
+        "en": "1940s Constitutional Proposals",
+        "hi": "1940 के दशक के प्रस्ताव"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2021-pattern",
+      "text": {
+        "en": "Why was the 'C. Rajagopalachari Formula (1944)' rejected by Muhammad Ali Jinnah during Gandhi–Jinnah talks?",
+        "hi": "गांधी–जिन्ना वार्ता (1944) के दौरान मुहम्मद अली जिन्ना ने 'सी. राजगोपालाचारी फॉर्मूले' को मुख्यतः किस कारण अस्वीकार कर दिया?"
+      },
+      "options": {
+        "en": [
+          "Because it demanded joining World War II immediately without talks",
+          "Because it proposed immediate single-party monarchy",
+          "Because it provided for a plebiscite of ALL inhabitants (not just Muslims) in Muslim-majority NW and East districts after independence and offered a 'moth-eaten' truncated Pakistan with joint defence/commerce links",
+          "Because the British Cabinet had enacted it into law first"
+        ],
+        "hi": [
+          "तुरंत विश्व युद्ध में शामिल होने के कारण",
+          "राजशाही प्रस्ताव के कारण",
+          "क्योंकि इसमें स्वतंत्रता के बाद उत्तर-पश्चिम व पूर्वी मुस्लिम-बहुल जिलों के सभी निवासियों (न कि केवल मुसलमानों) से जनमत-संग्रह व साझा रक्षा/संचार की शर्त थी, जिसे जिन्ना ने 'कटा-छंटा पाकिस्तान' कहकर नकारा",
+          "ब्रिटिश कानून के कारण"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "CR Formula sought League cooperation for an interim government in return for a post-war boundary commission + plebiscite of all residents in contiguous Muslim-majority areas — Jinnah insisted on full 6 provinces under two-nation theory with Muslim-only vote.",
+        "hi": "जिन्ना संपूर्ण 6 प्रांत और केवल मुस्लिम मतदाताओं के आधार पर विभाजन चाहते थे, न कि संपूर्ण आबादी के जनमत संग्रह वाला सीमित पाकिस्तान।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q012",
+      "section": "history",
+      "topic": "subhas-ina-provisional",
+      "topicName": {
+        "en": "INA & Azad Hind",
+        "hi": "आजाद हिंद फौज"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2021-pattern",
+      "text": {
+        "en": "When Netaji Subhas Chandra Bose established the Provisional Government of Free India (Arzi Hukumat-e-Azad Hind) in October 1943, where was its headquarters proclaimed before shifting forward to Rangoon in 1944?",
+        "hi": "अक्टूबर 1943 में नेताजी सुभाष चंद्र बोस ने 'स्वतंत्र भारत की अस्थायी सरकार' (आर्ज़ी हुकूमत-ए-आजाद हिंद) की स्थापना की घोषणा कहां की थी?"
+      },
+      "options": {
+        "en": [
+          "Tokyo",
+          "Berlin",
+          "Bangkok",
+          "Singapore"
+        ],
+        "hi": [
+          "टोक्यो",
+          "बर्लिन",
+          "बैंकॉक",
+          "सिंगापुर"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "On 21 October 1943 in Singapore (Cathay Cinema Hall), Bose announced the Provisional Government of Free India with brigades named after Gandhi, Nehru, Azad, Subhas, and the Rani of Jhansi Regiment (Capt. Lakshmi Sahgal).",
+        "hi": "21 अक्टूबर 1943 को सिंगापुर में नेताजी ने अस्थायी आज़ाद हिंद सरकार की स्थापना की घोषणा की (बाद में मुख्यालय रंगून स्थानांतरित हुआ)।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q013",
+      "section": "history",
+      "topic": "unesco-intangible-india",
+      "topicName": {
+        "en": "UNESCO Intangible Heritage",
+        "hi": "युनेस्को अमूर्त सांस्कृतिक धरोहर"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2024-pattern",
+      "text": {
+        "en": "Which festive Gujarati folk dance tradition was inscribed in December 2023 on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity (India's 15th intangible element)?",
+        "hi": "दिसंबर 2023 में युनेस्को की 'मानवता की अमूर्त सांस्कृतिक धरोहर' सूची में शामिल भारत की 15वीं धरोहर कौन-सी लोक नृत्य परंपरा है?"
+      },
+      "options": {
+        "en": [
+          "Garba of Gujarat",
+          "Bihu of Assam",
+          "Chhau of Eastern India",
+          "Lavani of Maharashtra"
+        ],
+        "hi": [
+          "गुजरात का गरबा",
+          "असम का बिहू",
+          "पूर्वी भारत का छऊ",
+          "महाराष्ट्र की लावणी"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Garba of Gujarat joined Kumbh Mela, Durga Puja (Kolkata), Ramlila, Chhau, Sankirtana, Kalbelia, etc. on UNESCO's Intangible Cultural Heritage list in December 2023.",
+        "hi": "दिसंबर 2023 में गुजरात का पारंपरिक 'गरबा' नृत्य युनेस्को की अमूर्त सांस्कृतिक धरोहर सूची में भारत की 15वीं प्रविष्टि बना।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q014",
+      "section": "history",
+      "topic": "saka-era-calendars",
+      "topicName": {
+        "en": "Ancient Indian Eras & Calendars",
+        "hi": "प्राचीन भारतीय संवत्"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2021-pattern",
+      "text": {
+        "en": "India's National Calendar (adopting Chaitra as its first month) is based on the Saka Era traditionally attributed to the accession of Kushan emperor Kanishka in:",
+        "hi": "भारत का राष्ट्रीय पंचांग (प्रथम माह चैत्र) किस वर्ष में कुषाण सम्राट कनिष्क के राज्यारोहण से संबद्ध 'शक संवत्' पर आधारित है?"
+      },
+      "options": {
+        "en": [
+          "57 BCE (Vikram Samvat)",
+          "78 CE",
+          "319 CE (Gupta Era)",
+          "622 CE"
+        ],
+        "hi": [
+          "57 ईसा पूर्व",
+          "78 ईस्वी",
+          "319 ईस्वी",
+          "622 ईस्वी"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Shaka Era begins in 78 CE (adopted alongside Gregorian calendar as India's official civil calendar in March 1957 on Meghnad Saha Calendar Reform Committee's recommendation).",
+        "hi": "शक संवत् 78 ई. से प्रारंभ होता है (मेघनाद साहा समिति की सिफारिश पर 1957 में राष्ट्रीय पंचांग के रूप में अपनाया गया)।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q015",
+      "section": "history",
+      "topic": "bardoli-champaran-kheda",
+      "topicName": {
+        "en": "Early Gandhian Satyagrahas",
+        "hi": "प्रारंभिक गांधीवादी सत्याग्रह"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2022-pattern",
+      "text": {
+        "en": "Consider the following pairs of Gandhian-era peasants/workers Satyagrahas and their primary causes:\n1. Champaran (1917) — Tinkathia forced indigo cultivation system (3/20th of land)\n2. Kheda (1918) — Land revenue remission demand following crop failure (<25% yield)\n3. Ahmedabad Mill Strike (1918) — Plague Bonus dispute & first hunger strike by Gandhi\n4. Bardoli (1928) — 22%–30% arbitrary land revenue hike in Surat district\nHow many pairs are correctly matched?",
+        "hi": "निम्नलिखित सत्याग्रहों व उनके मुख्य कारणों के युग्मों पर विचार करें:\n1. चंपारण (1917) — तिनकठिया नील खेती प्रणाली\n2. खेड़ा (1918) — फसल बर्बादी के बावजूद लगान वसूली के विरुद्ध\n3. अहमदाबाद मिल हड़ताल (1918) — प्लेग बोनस विवाद व गांधीजी की पहली भूख हड़ताल\n4. बारदोली (1928) — सूरत जिले में मनमानी लगान वृद्धि के विरुद्ध\nकितने युग्म सही हैं?"
+      },
+      "options": {
+        "en": [
+          "Only two",
+          "Only three",
+          "All four",
+          "Only one"
+        ],
+        "hi": [
+          "केवल दो",
+          "केवल तीन",
+          "सभी चार",
+          "केवल एक"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "All four landmark Satyagrahas (Champaran-Kheda-Ahmedabad 1917–18, and Bardoli 1928 led by Vallabhbhai Patel) are accurately paired.",
+        "hi": "चारों युग्म पूर्णतः सही सुमेलित हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q016",
+      "section": "geography",
+      "topic": "lakes-india-brackish",
+      "topicName": {
+        "en": "Lakes & Wetlands of India",
+        "hi": "भारत की झीलें एवं आर्द्रभूमियां"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "Consider the following pairs of Indian lakes and their origin/salinity characteristics:\n1. Wular Lake (J&K) — Tectonic freshwater lake fed by the Jhelum river\n2. Sambhar Lake (Rajasthan) — India's largest inland saline wetland lake\n3. Chilika Lake (Odisha) — Largest coastal brackish-water lagoon on the east coast\n4. Lonar Lake (Maharashtra) — Impact crater lake in Deccan Basalt\nHow many pairs are correct?",
+        "hi": "भारत की झीलों और उनकी उत्पत्ति/प्रकृति के युग्मों पर विचार करें:\n1. वूलर झील (जम्मू-कश्मीर) — झेलम द्वारा पोषित विवर्तनिक मीठे पानी की झील\n2. सांभर झील (राजस्थान) — भारत की सबसे बड़ी अंतःस्थलीय खारे पानी की झील\n3. चिलका झील (ओडिशा) — सबसे बड़ा तटीय खारे पानी का लैगून\n4. लोणार झील (महाराष्ट्र) — दख्खन बेसाल्ट में उल्कापिंड क्रेटर झील\nकितने युग्म सही हैं?"
+      },
+      "options": {
+        "en": [
+          "Only two",
+          "Only three",
+          "Only one",
+          "All four"
+        ],
+        "hi": [
+          "केवल दो",
+          "केवल तीन",
+          "केवल एक",
+          "सभी चार"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "All four classification pairs match Indian physiography accurately.",
+        "hi": "चारों युग्म पूर्णतः सही सुमेलित हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q017",
+      "section": "geography",
+      "topic": "indus-water-treaty-tribs",
+      "topicName": {
+        "en": "Indus River System",
+        "hi": "सिंधु नदी प्रणाली"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2022-pattern",
+      "text": {
+        "en": "Arrange the five tributaries of the Indus (Panjnad) from NORTH to SOUTH across Punjab:",
+        "hi": "सिंधु की पांच प्रमुख सहायक नदियों को उत्तर से दक्षिण (North to South) सही क्रम में व्यवस्थित करें:"
+      },
+      "options": {
+        "en": [
+          "Jhelum – Chenab – Ravi – Beas – Sutlej",
+          "Chenab – Jhelum – Ravi – Sutlej – Beas",
+          "Jhelum – Ravi – Chenab – Beas – Sutlej",
+          "Sutlej – Beas – Ravi – Chenab – Jhelum"
+        ],
+        "hi": [
+          "झेलम – चिनाब – रावी – ब्यास – सतलज",
+          "चिनाब – झेलम – रावी – सतलज – ब्यास",
+          "झेलम – रावी – चिनाब – ब्यास – सतलज",
+          "सतलज – ब्यास – रावी – चिनाब – झेलम"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "North to South order: Indus -> Jhelum (Vitasta) -> Chenab (Askini, largest tributary) -> Ravi (Parushni) -> Beas (Vipasa, merges with Sutlej at Harike inside India) -> Sutlej (Shutudri).",
+        "hi": "उत्तर से दक्षिण सही क्रम: झेलम – चिनाब – रावी – ब्यास – सतलज।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q018",
+      "section": "geography",
+      "topic": "red-sea-bab-mandeb",
+      "topicName": {
+        "en": "World Straits & Chokepoints",
+        "hi": "विश्व जलसंधियां एवं सागर"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "Which of the following countries have a coastline along the RED SEA?\n1. Saudi Arabia\n2. Egypt\n3. Eritrea\n4. Jordan\nSelect the correct answer:",
+        "hi": "निम्नलिखित में से किन देशों की तटीय सीमा लाल सागर (Red Sea) से लगती है?\n1. सऊदी अरब\n2. मिस्र\n3. इरिट्रिया\n4. जॉर्डन\nसही उत्तर चुनें:"
+      },
+      "options": {
+        "en": [
+          "Only 1, 2 and 3",
+          "1, 2, 3 and 4",
+          "Only 2, 3 and 4",
+          "Only 1 and 2"
+        ],
+        "hi": [
+          "केवल 1, 2 और 3",
+          "1, 2, 3 और 4",
+          "केवल 2, 3 और 4",
+          "केवल 1 और 2"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Six countries border the Red Sea proper/Gulf of Aqaba: Egypt, Sudan, Eritrea, Djibouti, Saudi Arabia, and Yemen — plus Israel and Jordan via the Gulf of Aqaba (Red Sea's northeastern arm at Aqaba/Eilat).",
+        "hi": "मिस्र, सूडान, इरिट्रिया, जिबूती, सऊदी अरब, यमन (तथा अकाबा की खाड़ी के माध्यम से जॉर्डन व इज़राइल) की सीमा लाल सागर से लगती है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q019",
+      "section": "geography",
+      "topic": "isotherms-continentality",
+      "topicName": {
+        "en": "Atmospheric Temperature & Isotherms",
+        "hi": "समताप रेखाएं एवं जलवायु"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2021-pattern",
+      "text": {
+        "en": "Why do winter isotherms (e.g., January) bend sharply toward the SOUTH over Eurasia/North America and toward the NORTH over the warm North Atlantic?",
+        "hi": "जनवरी (शीतकाल) की समताप रेखाएं उत्तरी गोलार्ध में महाद्वीपों के ऊपर दक्षिण की ओर तथा गर्म उत्तरी अटलांटिक महासागर के ऊपर उत्तर की ओर क्यों मुड़ जाती हैं?"
+      },
+      "options": {
+        "en": [
+          "Atlantic Ocean freezes before Russia",
+          "Mountains block every winter wind",
+          "Landmasses lose heat far more rapidly than oceans in winter (continentality), while warm North Atlantic Drift keeps coastal waters milder than the same latitude on land",
+          "Southern hemisphere winds stop north of Equator"
+        ],
+        "hi": [
+          "अटलांटिक महासागर जम जाता है",
+          "पहाड़ पवनें रोकते हैं",
+          "शीतकाल में महाद्वीप समुद्रों की तुलना में बहुत तेजी से ठंडे होते हैं, जबकि गर्म उत्तरी अटलांटिक प्रवाह उच्च अक्षांश पर भी समुद्री तापमान अपेक्षाकृत अधिक रखता है",
+          "दक्षिणी पवनें रुक जाती हैं"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Because water cools slowly and warm North Atlantic Drift transports poleward heat, January isotherms dip equatorward over intensely cold continental interiors and poleward over ocean currents.",
+        "hi": "थल भाग जल्दी ठंडा होने के कारण महाद्वीपों पर तापमान गिरता है (रेखा दक्षिण झुकती है), जबकि गर्म सागरीय धारा के ऊपर तापमान अधिक होने से रेखा उत्तर को मुड़ती है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q020",
+      "section": "geography",
+      "topic": "el-nino-la-nina",
+      "topicName": {
+        "en": "ENSO: El Nino & La Nina",
+        "hi": "अल नीनो एवं ला नीना"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2022-pattern",
+      "text": {
+        "en": "During a typical La Nina phase (opposite of El Nino), what happens in the equatorial Pacific Ocean and over India's southwest monsoon?",
+        "hi": "सामान्य 'ला नीना' (La Nina) चरण के दौरान विषुवतीय प्रशांत महासागर और भारत के दक्षिण-पश्चिम मानसून पर क्या प्रभाव पड़ता है?"
+      },
+      "options": {
+        "en": [
+          "Trade winds weaken across the Pacific and India faces severe drought",
+          "Trade winds reverse eastward permanently",
+          "Arctic glaciers melt in 2 days",
+          "Pacific Trade Winds intensify, pushing warm surface water west toward Indonesia/Australia and cooling the eastern Pacific off Peru — generally favouring stronger Indian monsoon rainfall"
+        ],
+        "hi": [
+          "व्यापारिक पवनें कमजोर होती हैं और भारत में अकाल पड़ता है",
+          "पवनें पूर्व दिशा में उलट जाती हैं",
+          "आर्कटिक तुरंत पिघलता है",
+          "प्रशांत व्यापारिक पवनें प्रबल होकर गर्म जल को इंडोनेशिया/ऑस्ट्रेलिया की ओर धकेलती हैं और पेरू तट पर ठंडा जल ऊपर आता है — जिससे सामान्यतः भारतीय मानसून मजबूत होता है"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "La Nina intensifies the Walker Circulation, deepening warm pools near Australia/Indonesia and supporting enhanced moisture flux into South Asia.",
+        "hi": "ला नीना में प्रशांत व्यापारिक पवनें प्रबल होती हैं, वॉकर परिसंचरण मजबूत होता है और भारतीय मानसून सामान्यतः अच्छा रहता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q021",
+      "section": "geography",
+      "topic": "earth-magnetic-aurora",
+      "topicName": {
+        "en": "Earth Atmosphere & Ionosphere",
+        "hi": "वायुमंडल की परतें व अरोरा"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2021-pattern",
+      "text": {
+        "en": "In which atmospheric layer are radio waves reflected back to Earth enabling long-distance AM radio communication, and where do Auroras (Aurora Borealis / Australis) occur?",
+        "hi": "वायुमंडल की किस परत से रेडियो तरंगें परावर्तित होकर पृथ्वी पर लौटती हैं और उच्च अक्षांशों में ध्रुवीय ज्योति (Aurora) दिखाई देती है?"
+      },
+      "options": {
+        "en": [
+          "Thermosphere (specifically Ionosphere)",
+          "Stratosphere",
+          "Troposphere",
+          "Exosphere vacuum alone"
+        ],
+        "hi": [
+          "तापमंडल / आयनमंडल (Thermosphere / Ionosphere)",
+          "समतापमंडल",
+          "क्षोभमंडल",
+          "बहिर्मंडल"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Solar UV/X-rays ionise gases in the Thermosphere (~80–400 km, forming the Ionosphere D/E/F layers), bouncing HF/AM skywaves back to Earth and glowing as Auroras along magnetic poles.",
+        "hi": "आयनमंडल (तापमंडल का भाग) से रेडियो तरंगें परावर्तित होती हैं और सौर पवन कणों के कारण ध्रुवों पर अरोरा उत्पन्न होता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q022",
+      "section": "geography",
+      "topic": "himalayan-passes-east",
+      "topicName": {
+        "en": "Mountain Passes of India",
+        "hi": "भारत के प्रमुख पर्वतीय दर्रे"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "Match the following Himalayan mountain passes with their states/UTs:\n1. Zoji La — Ladakh (connecting Srinagar to Leh)\n2. Shipki La — Himachal Pradesh (Sutlej entry)\n3. Nathu La — Sikkim\n4. Bomdi La — Arunachal Pradesh\nHow many pairs are correctly matched?",
+        "hi": "हिमालयी दर्रों व संबंधित राज्यों/केंद्रशासित प्रदेशों के युग्मों पर विचार करें:\n1. जोजी ला — लद्दाख (श्रीनगर–लेह मार्ग)\n2. शिपकी ला — हिमाचल प्रदेश (सतलज प्रवेश)\n3. नाथू ला — सिक्किम\n4. बोमडी ला — अरुणाचल प्रदेश\nकितने युग्म सही हैं?"
+      },
+      "options": {
+        "en": [
+          "Only two",
+          "All four",
+          "Only three",
+          "Only one"
+        ],
+        "hi": [
+          "केवल दो",
+          "सभी चार",
+          "केवल तीन",
+          "केवल एक"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "All four Himalayan pass locations match India's geography accurately.",
+        "hi": "चारों हिमालयी दर्रों के स्थान पूर्णतः सही सुमेलित हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q023",
+      "section": "geography",
+      "topic": "mangrove-states-india",
+      "topicName": {
+        "en": "India's Coastal & Forest Cover",
+        "hi": "भारत का मैंग्रोव व वन आवरण"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2022-pattern",
+      "text": {
+        "en": "Which Indian state holds the LARGEST share (over 40%) of India's total mangrove cover?",
+        "hi": "भारत के कुल मैंग्रोव वन क्षेत्र का सर्वाधिक हिस्सा (40% से अधिक) किस राज्य में स्थित है?"
+      },
+      "options": {
+        "en": [
+          "Gujarat",
+          "Odisha",
+          "West Bengal (Sundarbans)",
+          "Andhra Pradesh"
+        ],
+        "hi": [
+          "गुजरात",
+          "ओडिशा",
+          "पश्चिम बंगाल (सुंदरबन)",
+          "आंध्र प्रदेश"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Per India State of Forest Report (FSI), West Bengal holds ~42% of India's mangroves (Sundarbans), followed by Gujarat (~23%, Kutch/Khambhat) and Andaman & Nicobar Islands (~12%).",
+        "hi": "भारत में सर्वाधिक मैंग्रोव आवरण पश्चिम बंगाल (सुंदरबन) में है, जिसके बाद गुजरात का स्थान है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q024",
+      "section": "geography",
+      "topic": "kaveri-tributaries",
+      "topicName": {
+        "en": "Southern River Tributaries",
+        "hi": "दक्षिण भारत की नदियां"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "Consider the following rivers: Kabini, Bhavani, Hemavati, Amaravati. All four are tributaries of which major peninsular river?",
+        "hi": "काबिनी, भवानी, हेमावती और अमरावती — ये चारों नदियां दक्षिण भारत की किस प्रमुख नदी की सहायक नदियां हैं?"
+      },
+      "options": {
+        "en": [
+          "Godavari",
+          "Krishna",
+          "Mahanadi",
+          "Kaveri"
+        ],
+        "hi": [
+          "गोदावरी",
+          "कृष्णा",
+          "महानदी",
+          "कावेरी"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Harangi, Hemavati, Shimsha, Arkavathi (left) and Lakshmana Tirtha, Kabini, Bhavani, Noyyal, Amaravati (right) are classic tributaries of the Kaveri (rising in Brahmagiri hills, Kodagu).",
+        "hi": "काबिनी, भवानी, हेमावती व अमरावती सभी कावेरी नदी की प्रमुख सहायक नदियां हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q025",
+      "section": "geography",
+      "topic": "savanna-tropical-grasslands",
+      "topicName": {
+        "en": "World Grasslands Mapping",
+        "hi": "विश्व के घास के मैदान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2021-pattern",
+      "text": {
+        "en": "Which of the following pairs of regional grasslands and their continents/countries is INCORRECT?",
+        "hi": "विश्व के घास के मैदानों व क्षेत्रों के निम्नलिखित युग्मों में से कौन-सा गलत है?"
+      },
+      "options": {
+        "en": [
+          "Downs — Canada",
+          "Pampas — Argentina / Uruguay",
+          "Velds — South Africa",
+          "Steppes — Eurasia (Ukraine to Central Asia)"
+        ],
+        "hi": [
+          "डाउन्स — कनाडा",
+          "पम्पास — अर्जेंटीना / उरुग्वे",
+          "वेल्ड्स — दक्षिण अफ्रीका",
+          "स्टेपीज — यूरेशिया"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Downs are temperate grasslands in Australia (Murray–Darling basin); Canada/USA temperate grasslands are Prairies (Canterbury in New Zealand, Pustaz in Hungary).",
+        "hi": "डाउन्स (Downs) ऑस्ट्रेलिया के शीतोष्ण घास के मैदान हैं, कनाडा के नहीं (उत्तरी अमेरिका के मैदान 'प्रेयरी' कहलाते हैं)।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q026",
+      "section": "geography",
+      "topic": "ring-of-fire-subduction",
+      "topicName": {
+        "en": "Plate Tectonics & Volcanism",
+        "hi": "प्लेट विवर्तनिकी एवं ज्वालामुखी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2022-pattern",
+      "text": {
+        "en": "Why is the 'Pacific Ring of Fire' prone to the vast majority of the world's explosive composite volcanoes and megathrust earthquakes (>8.0 magnitude)?",
+        "hi": "'प्रशांत अग्नि वलय' (Pacific Ring of Fire) विश्व के अधिकांश विस्फोटक ज्वालामुखियों और महाभूकंपों के प्रति अत्यधिक संवेदनशील क्यों है?"
+      },
+      "options": {
+        "en": [
+          "Because the Pacific ocean sits solely on a mid-ocean spreading ridge",
+          "Because the Pacific rim is dominated by active oceanic–oceanic and oceanic–continental SUBDUCTION zones where dense oceanic lithosphere sinks into the mantle",
+          "Because the Equator passes vertically across Japan",
+          "Because polar icebergs weigh down Peru"
+        ],
+        "hi": [
+          "केवल मध्य-महासागरीय कटक के कारण",
+          "क्योंकि प्रशांत के किनारों पर सक्रिय 'सबडक्शन जोन' (अधःक्षेपण क्षेत्र) हैं जहां सघन महासागरीय प्लेटें मेंटल में धंसती हैं",
+          "भूमध्य रेखा के कारण",
+          "हिमखंडों के भार से"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Subduction along trenches (Japan, Aleutian, Tonga, Peru-Chile, Cascadia) drives deep-focus Benioff-zone quakes and flux-melting silica-rich explosive volcanism.",
+        "hi": "प्रशांत महासागर के चारों ओर सक्रिय सबडक्शन क्षेत्रों में प्लेटों के टकराने व नीचे धंसने से सर्वाधिक भूकंप और विस्फोटक ज्वालामुखी आते हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q027",
+      "section": "geography",
+      "topic": "solar-equinox-dates",
+      "topicName": {
+        "en": "Seasons & Equinoxes",
+        "hi": "विषुव एवं अयनांत"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2021-pattern",
+      "text": {
+        "en": "On which two dates of the year do Equal Day and Night (12 hours each) occur everywhere on Earth as the Sun shines vertically over the Equator?",
+        "hi": "वर्ष की किन दो तिथियों को सूर्य भूमध्य रेखा पर ठीक लंबवत चमकता है और पूरी पृथ्वी पर दिन व रात लगभग बराबर (12–12 घंटे) होते हैं?"
+      },
+      "options": {
+        "en": [
+          "21 June and 22 December",
+          "3 January and 4 July",
+          "21 March (Vernal Equinox) and 23 September (Autumnal Equinox)",
+          "1 May and 15 August"
+        ],
+        "hi": [
+          "21 जून व 22 दिसंबर",
+          "3 जनवरी व 4 जुलाई",
+          "21 मार्च (वसंत विषुव) और 23 सितंबर (शरद विषुव)",
+          "1 मई व 15 अगस्त"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Equinoxes occur around 20–21 March and 22–23 September; 21 June (Summer Solstice) and 21–22 December (Winter Solstice) mark extreme tilt toward/away from the Sun (while Jan 3 & July 4 are Perihelion/Aphelion orbital distances).",
+        "hi": "21 मार्च और 23 सितंबर को विषुव (Equinox) पर पूरी पृथ्वी पर दिन और रात बराबर होते हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q028",
+      "section": "geography",
+      "topic": "rare-earths-critical-minerals",
+      "topicName": {
+        "en": "Critical Minerals & Geography",
+        "hi": "महत्वपूर्ण खनिज (Critical Minerals)"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2024-pattern",
+      "text": {
+        "en": "India joined which US-led multilateral initiative alongside Australia, Japan, UK, and EU partners to build resilient, diversified supply chains for Critical Minerals (lithium, cobalt, rare earths)?",
+        "hi": "लिथियम, कोबाल्ट व दुर्लभ मृदा तत्वों जैसे क्रिटिकल मिनरल्स की सुरक्षित आपूर्ति श्रृंखला बनाने हेतु भारत किस बहुपक्षीय पहल में शामिल हुआ है?"
+      },
+      "options": {
+        "en": [
+          "North Sea Oil Forum",
+          "Arctic Council Coal Compact",
+          "OPEC+ Uranium Cartel",
+          "Minerals Security Partnership (MSP)"
+        ],
+        "hi": [
+          "उत्तरी सागर तेल मंच",
+          "आर्कटिक कोयला संधि",
+          "ओपेक+ कार्टेल",
+          "मिनरल्स सिक्योरिटी पार्टनरशिप (MSP)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "India joined the Minerals Security Partnership (MSP) in 2023 alongside founding KABIL joint ventures for overseas lithium/cobalt blocks in Argentina and Australia.",
+        "hi": "भारत ने क्रिटिकल मिनरल्स आपूर्ति श्रृंखला सुदृढ़ करने हेतु मिनरल्स सिक्योरिटी पार्टनरशिप (MSP) की सदस्यता ली है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q029",
+      "section": "geography",
+      "topic": "tropic-of-cancer-states",
+      "topicName": {
+        "en": "Political Geography of India",
+        "hi": "भारत का राजनीतिक भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2022-pattern",
+      "text": {
+        "en": "Through how many Indian States does the Tropic of Cancer (23°30' N) pass from Gujarat in the west to Mizoram in the east?",
+        "hi": "कर्क रेखा (23°30' उत्तरी अक्षांश) पश्चिम में गुजरात से पूर्व में मिजोरम तक भारत के कुल कितने राज्यों से होकर गुजरती है?"
+      },
+      "options": {
+        "en": [
+          "8 States (Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram)",
+          "6 States",
+          "10 States",
+          "7 States including Odisha"
+        ],
+        "hi": [
+          "8 राज्य (गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा, मिजोरम)",
+          "6 राज्य",
+          "10 राज्य",
+          "ओडिशा सहित 7 राज्य"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Eight States: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, and Mizoram. It does NOT pass through Odisha, Bihar, or UP.",
+        "hi": "कर्क रेखा भारत के 8 राज्यों से गुजरती है: गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा और मिजोरम।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q030",
+      "section": "geography",
+      "topic": "koeppen-climate-india",
+      "topicName": {
+        "en": "Climate Classification of India",
+        "hi": "भारत का जलवायु वर्गीकरण"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2021-pattern",
+      "text": {
+        "en": "In Koeppen's climatic classification applied to India, the 'Cwg' climate type (monsoon with dry winter) covers which vast region?",
+        "hi": "कोपेन के जलवायु वर्गीकरण में भारत के किस विशाल क्षेत्र को 'Cwg' (शुष्क शीत वाला मानसूनी प्रदेश) के अंतर्गत रखा जाता है?"
+      },
+      "options": {
+        "en": [
+          "Western Rajasthan Thar Desert (BWhw)",
+          "Northern Ganga Plains, eastern Rajasthan, northern MP, and most of Northeast India (excluding Arunachal mountains)",
+          "Coromandel Coast of Tamil Nadu (As)",
+          "High Ladakh Mountains (E)"
+        ],
+        "hi": [
+          "थार मरुस्थल (BWhw)",
+          "उत्तरी गंगा का मैदान, पूर्वी राजस्थान, उत्तरी मध्य प्रदेश व पूर्वोत्तर के अधिकांश मैदान",
+          "तमिलनाडु का कोरोमंडल तट (As)",
+          "लद्दाख पर्वत (E)"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Koeppen India codes: Amw (Malabar/Konkan coast), As (Coromandel coast dry summer), Aw (Peninsular plateau), BShw (Semi-arid steppe), BWhw (Thar desert), Cwg (Northern Ganga Plain), Dfc (Arunachal), E/Et (Himalayas).",
+        "hi": "कोपेन वर्गीकरण में 'Cwg' उत्तरी गंगा मैदान व आसपास के विशाल समतल क्षेत्र को दर्शाता है (कोरोमंडल तट = As; थार = BWhw)।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q031",
+      "section": "polity",
+      "topic": "charter-constitutionalism",
+      "topicName": {
+        "en": "Concept of Constitutionalism",
+        "hi": "संविधानवाद की अवधारणा"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "Which phrase best captures the core essence of 'Constitutionalism' in modern political philosophy?",
+        "hi": "आधुनिक राजनीतिक दर्शन में 'संविधानवाद' (Constitutionalism) के मूल सार को कौन-सा कथन सबसे सटीक रूप से व्यक्त करता है?"
+      },
+      "options": {
+        "en": [
+          "Merely having a long written book regardless of state power limits",
+          "A system where Parliament's simple act overrides every court and election forever",
+          "A 'limited government' in which state authority itself is bound, checked, and restrained by fundamental legal limits and separated powers",
+          "Centralisation of legislative, executive, and judicial roles in one council"
+        ],
+        "hi": [
+          "केवल एक लंबा लिखित दस्तावेज होना",
+          "संसद की असीमित निरंकुशता",
+          "एक 'सीमित सरकार' जिसमें राज्य की शक्ति स्वयं मौलिक संवैधानिक सीमाओं, शक्ति पृथक्करण और विधि के शासन से मर्यादित रहती है",
+          "सभी शक्तियों का एक व्यक्ति में केंद्रीकरण"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "A Constitution merely describes power; Constitutionalism ensures government is LIMITED by enforceable rights, separation of powers, independent judiciary, and rule of law.",
+        "hi": "संविधानवाद का मूल सिद्धांत 'सीमित सरकार' है, जहां शासन भी संवैधानिक नियमों व नियंत्रण-संतुलन के अधीन रहता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q032",
+      "section": "polity",
+      "topic": "due-process-art21",
+      "topicName": {
+        "en": "Procedure Established by Law vs Due Process",
+        "hi": "विधि द्वारा स्थापित प्रक्रिया व सम्यक प्रक्रिया"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2022-pattern",
+      "text": {
+        "en": "In Maneka Gandhi vs Union of India (1978), how did the Supreme Court transform the meaning of 'procedure established by law' in Article 21?",
+        "hi": "मेनका गांधी बनाम भारत संघ (1978) निर्णय में सर्वोच्च न्यायालय ने अनुच्छेद 21 के वाक्यांश 'विधि द्वारा स्थापित प्रक्रिया' की व्याख्या कैसे बदली?"
+      },
+      "options": {
+        "en": [
+          "Held any arbitrary procedure passed by Parliament is valid so long as form exists",
+          "Abolished passport laws forever",
+          "Restricted Article 21 exclusively to detention indoors",
+          "Ruled that procedure depriving life or personal liberty must be 'fair, just, and reasonable' — not fanciful, oppressive, or arbitrary — effectively reading substantive Due Process into Article 21 and linking Articles 14, 19, and 21 (Golden Triangle)"
+        ],
+        "hi": [
+          "किसी भी मनमानी संसदीय प्रक्रिया को वैध माना",
+          "पासपोर्ट रद्द किया",
+          "अनुच्छेद 21 को सीमित किया",
+          "निर्णय दिया कि प्रक्रिया मनमानी व दमनकारी न होकर 'न्यायपूर्ण, उचित व तर्कसंगत' होनी चाहिए, जिससे अनुच्छेद 14, 19 व 21 का स्वर्णिम त्रिकोण बना और 'सम्यक प्रक्रिया' (Due Process) का सार जुड़ा"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Overturning A.K. Gopalan (1950), Maneka Gandhi (1978) established the interconnectedness of Articles 14, 19, and 21 and ensured both procedural and substantive fairness.",
+        "hi": "मेनका गांधी (1978) ने ए.के. गोपालन (1950) को पलटते हुए अनुच्छेद 21 में निष्पक्ष व युक्तियुक्त प्रक्रिया (Due Process की भावना) स्थापित की।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q033",
+      "section": "polity",
+      "topic": "money-bill-speaker-cert",
+      "topicName": {
+        "en": "Money Bills & Judicial Review",
+        "hi": "धन विधेयक एवं अध्यक्ष प्रमाणन"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2021-pattern",
+      "text": {
+        "en": "Consider the following statements regarding Money Bills under Article 110:\n1. Whether a Bill is a Money Bill or not is decided and certified by the Speaker of the Lok Sabha when transmitted to Rajya Sabha.\n2. Every Financial Bill under Article 117(1) is automatically a Money Bill under Article 110.\nWhich statement(s) is/are correct?",
+        "hi": "अनुच्छेद 110 के तहत धन विधेयक के संदर्भ में विचार करें:\n1. कोई विधेयक धन विधेयक है या नहीं, इसका प्रमाणन राज्यसभा को भेजते समय लोकसभा अध्यक्ष करते हैं।\n2. अनुच्छेद 117(1) के अंतर्गत प्रत्येक वित्त विधेयक स्वतः अनुच्छेद 110 का धन विधेयक होता है।\nकौन-सा कथन सही है?"
+      },
+      "options": {
+        "en": [
+          "Only 1",
+          "Only 2",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "hi": [
+          "केवल 1",
+          "केवल 2",
+          "1 और 2 दोनों",
+          "कोई नहीं"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Statement 1 is true (Art. 110(3)-(4)). Statement 2 is false: All Money Bills are Financial Bills, but NOT all Financial Bills under Art. 117(1) or 117(3) are Money Bills (Art. 117(1)/(3) allow Rajya Sabha rejection/amendment and joint sitting).",
+        "hi": "कथन 1 सही है। कथन 2 गलत है: सभी धन विधेयक वित्त विधेयक होते हैं, लेकिन अनुच्छेद 117(1) व (3) के सभी वित्त विधेयक धन विधेयक नहीं होते।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q034",
+      "section": "polity",
+      "topic": "presidential-electoral-college",
+      "topicName": {
+        "en": "Presidential Election Mechanics",
+        "hi": "राष्ट्रपति निर्वाचन मंडल"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2022-pattern",
+      "text": {
+        "en": "Who among the following does NOT participate in the Electoral College voting for the election of the President of India under Article 54, EVEN THOUGH they vote when removing the President under Article 61?",
+        "hi": "अनुच्छेद 54 के तहत राष्ट्रपति के चुनाव के निर्वाचक मंडल में निम्नलिखित में से कौन भाग नहीं लेता, यद्यपि अनुच्छेद 61 के महाभियोग में वे मतदान करते हैं?"
+      },
+      "options": {
+        "en": [
+          "Elected MPs of Lok Sabha",
+          "NOMINATED members of Lok Sabha / Rajya Sabha (e.g., 12 Rajya Sabha nominated members)",
+          "Elected MLAs of Delhi and Puducherry",
+          "Elected MPs of Rajya Sabha"
+        ],
+        "hi": [
+          "लोकसभा के निर्वाचित सदस्य",
+          "संसद के मनोनीत (Nominated) सदस्य (जैसे राज्यसभा के 12 मनोनीत सदस्य)",
+          "दिल्ली व पुडुचेरी के निर्वाचित विधायक",
+          "राज्यसभा के निर्वाचित सदस्य"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Article 54 Electoral College includes ONLY ELECTED members of both Houses of Parliament and ELECTED MLAs of States/Delhi/Puducherry (leaving out nominated MPs & all MLCs). Article 61 impeachment includes ALL members (elected + nominated) of Parliament, while MLAs take no part in impeachment.",
+        "hi": "अनुच्छेद 54 के चुनाव में केवल निर्वाचित सांसद व निर्वाचित विधायक वोट देते हैं (मनोनीत सांसद व विधान परिषद सदस्य नहीं), जबकि महाभियोग (अनु. 61) में मनोनीत सांसद भी मतदान करते हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q035",
+      "section": "polity",
+      "topic": "judicial-committees-collegium",
+      "topicName": {
+        "en": "Judiciary &NJAC / Collegium",
+        "hi": "न्यायपालिका एवं कॉलेजियम प्रणाली"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2021-pattern",
+      "text": {
+        "en": "In the Fourth Judges Case (Supreme Court Advocates-on-Record Association vs Union of India, 2015), why did a five-judge Constitution Bench strike down the 99th Constitutional Amendment Act and the NJAC Act?",
+        "hi": "चतुर्थ न्यायाधीश वाद (2015) में सर्वोच्च न्यायालय की पांच-न्यायाधीशों की पीठ ने 99वें संविधान संशोधन व NJAC अधिनियम को क्यों निरस्त किया?"
+      },
+      "options": {
+        "en": [
+          "Because States failed to pass it",
+          "Because NJAC banned High Courts",
+          "Because inclusion of the Union Law Minister and two 'eminent persons' inside judicial appointments compromised judicial independence — a pillar of Basic Structure",
+          "Because President rejected assent"
+        ],
+        "hi": [
+          "राज्यों के अनुसमर्थन की कमी से",
+          "NJAC ने उच्च न्यायालय बंद किए",
+          "क्योंकि नियुक्ति पैनल में केंद्रीय विधि मंत्री और दो अन्य सदस्यों की उपस्थिति न्यायपालिका की स्वतंत्रता (मूल ढांचे) को प्रभावित करती थी",
+          "राष्ट्रपति ने हस्ताक्षर नहीं किए"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "By a 4–1 majority, the Bench held judicial primacy in appointments protects judicial independence under the Basic Structure doctrine and revived the Collegium system.",
+        "hi": "4–1 के बहुमत से पीठ ने माना कि कॉलेजियम व्यवस्था में न्यायिक प्रधानता का हनन न्यायपालिका की स्वतंत्रता (Basic Structure) के विरुद्ध था।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q036",
+      "section": "polity",
+      "topic": "rajya-sabha-exclusive-powers",
+      "topicName": {
+        "en": "Bicameralism: Rajya Sabha Special Powers",
+        "hi": "राज्यसभा की विशेष शक्तियां"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "Which two exclusive powers are granted by the Constitution ONLY to the Rajya Sabha (and NOT to the Lok Sabha)?",
+        "hi": "भारतीय संविधान द्वारा निम्नलिखित में से कौन-सी दो विशेष शक्तियां केवल राज्यसभा (लोकसभा को नहीं) को प्रदान की गई हैं?"
+      },
+      "options": {
+        "en": [
+          "Introduction of Money Bills and passing No-Confidence Motion",
+          "Electing the Prime Minister exclusively",
+          "Controlling Consolidated Fund Demands for Grants directly",
+          "Authorising Parliament to legislate on a State List subject in national interest (Art. 249) and creating a new All-India Service (Art. 312)"
+        ],
+        "hi": [
+          "धन विधेयक व अविश्वास प्रस्ताव",
+          "केवल प्रधानमंत्री का चयन",
+          "अनुदान मांगों पर मतदान",
+          "राष्ट्रीय हित में राज्य सूची के विषय पर संसद को कानून बनाने का अधिकार देना (अनुच्छेद 249) व नई अखिल भारतीय सेवा सृजित करना (अनुच्छेद 312)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Articles 249 (2/3 majority resolution enabling Union law on State List for 1 yr), 312 (new AIS), and initiating Vice-President removal (Art. 67) are special Rajya Sabha prerogatives reflecting federalism.",
+        "hi": "अनुच्छेद 249 और अनुच्छेद 312 राज्यसभा की दो अद्वितीय संघीय शक्तियां हैं (तथा उपराष्ट्रपति को हटाने की पहल अनु. 67 में राज्यसभा से होती है)।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q037",
+      "section": "polity",
+      "topic": "speaker-disqualification-resign",
+      "topicName": {
+        "en": "Resignation & Speaker Removal",
+        "hi": "अध्यक्ष एवं त्यागपत्र प्रावधान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2021-pattern",
+      "text": {
+        "en": "Under Article 94 of the Constitution, to whom does the Speaker of the Lok Sabha address their written resignation, and vice versa?",
+        "hi": "संविधान के अनुच्छेद 94 के अनुसार लोकसभा अध्यक्ष अपना लिखित त्यागपत्र किसे सौंपते हैं?"
+      },
+      "options": {
+        "en": [
+          "To the Deputy Speaker of the Lok Sabha (and Deputy Speaker resigns to the Speaker)",
+          "To the Prime Minister",
+          "To the President of India",
+          "To the Chief Justice of India"
+        ],
+        "hi": [
+          "लोकसभा उपाध्यक्ष को (और उपाध्यक्ष अपना त्यागपत्र अध्यक्ष को देते हैं)",
+          "प्रधानमंत्री को",
+          "भारत के राष्ट्रपति को",
+          "मुख्य न्यायाधीश को"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Art. 94(b): Speaker resigns by writing addressed to the Deputy Speaker, and Deputy Speaker resigns to the Speaker (similarly Chairman of Rajya Sabha resigns to President, Deputy Chairman to Chairman).",
+        "hi": "अनुच्छेद 94(b) के तहत लोकसभा अध्यक्ष अपना त्यागपत्र उपाध्यक्ष को और उपाध्यक्ष अपना त्यागपत्र अध्यक्ष को देते हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q038",
+      "section": "polity",
+      "topic": "parliament-dissolution-lapse",
+      "topicName": {
+        "en": "Lapsing of Bills on Dissolution",
+        "hi": "लोकसभा भंग होने पर विधेयकों का व्यपगत होना"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "Under Article 107(5) of the Constitution, which ONE of the following Bills DOES NOT LAPSE upon the dissolution of the Lok Sabha?",
+        "hi": "संविधान के अनुच्छेद 107 के अंतर्गत लोकसभा भंग (Dissolution) होने पर निम्नलिखित में से कौन-सा विधेयक व्यपगत (Lapse) नहीं होता?"
+      },
+      "options": {
+        "en": [
+          "A Bill pending in the Lok Sabha (whether originated there or transmitted from Rajya Sabha)",
+          "A Bill pending in the Rajya Sabha which has NOT yet been passed by the Lok Sabha",
+          "A Bill passed by Lok Sabha but pending in Rajya Sabha",
+          "Every Bill unconditionally lapses"
+        ],
+        "hi": [
+          "लोकसभा में लंबित कोई भी विधेयक",
+          "राज्यसभा में लंबित ऐसा विधेयक जिसे अभी तक लोकसभा ने पारित न किया हो",
+          "लोकसभा द्वारा पारित किंतु राज्यसभा में लंबित विधेयक",
+          "प्रत्येक विधेयक समाप्त हो जाता है"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "A Bill pending in Rajya Sabha not yet passed by Lok Sabha (plus a Bill passed by both Houses awaiting Presidential assent/reconsideration under Art. 111) survives Lok Sabha dissolution.",
+        "hi": "राज्यसभा में लंबित विधेयक जिसे लोकसभा ने अभी पारित नहीं किया हो (और राष्ट्रपति की स्वीकृति हेतु लंबित विधेयक) लोकसभा भंग होने पर भी व्यपगत नहीं होता।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q039",
+      "section": "polity",
+      "topic": "panchayats-mandatory-voluntary",
+      "topicName": {
+        "en": "73rd Amendment Compulsory vs Voluntary",
+        "hi": "73वां संशोधन: अनिवार्य बनाम स्वैच्छिक"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2022-pattern",
+      "text": {
+        "en": "Under Part IX (73rd Amendment), which of the following is a VOLUNTARY (discretionary) provision left to State Legislatures rather than a mandatory requirement across all states?",
+        "hi": "संविधान के भाग IX (73वां संशोधन) के अंतर्गत निम्नलिखित में से कौन-सा प्रावधान राज्यों के लिए अनिवार्य न होकर 'स्वैच्छिक' (Voluntary) रखा गया है?"
+      },
+      "options": {
+        "en": [
+          "Direct elections to all seats in Panchayats at village, intermediate, and district levels",
+          "Minimum 1/3rd reservation of seats for women in Panchayats",
+          "Giving representation to MPs and MLAs in Panchayats at intermediate/district levels and reserving seats for Backward Classes (OBCs)",
+          "Five-year fixed tenure and State Election Commission"
+        ],
+        "hi": [
+          "तीनों स्तरों पर प्रत्यक्ष चुनाव",
+          "महिलाओं के लिए कम से कम 1/3 आरक्षण",
+          "मध्यवर्ती व जिला पंचायतों में सांसदों/विधायकों को प्रतिनिधित्व देना और पिछड़े वर्गों (OBC) को आरक्षण प्रदान करना",
+          "5-वर्षीय कार्यकाल व राज्य चुनाव आयोग"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "SC/ST seats, min 1/3 women reservation, direct seat elections, 21 yr age, 5-yr term, SEC, and SFC are COMPULSORY; OBC reservation and MP/MLA/Sarpanch membership in higher tiers are VOLUNTARY (left to State law).",
+        "hi": "SC/ST व महिलाओं का 1/3 आरक्षण, प्रत्यक्ष चुनाव व 5-वर्षीय कार्यकाल अनिवार्य हैं, जबकि OBC आरक्षण और सांसदों/विधायकों का प्रतिनिधित्व स्वैच्छिक प्रावधान हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q040",
+      "section": "polity",
+      "topic": "niti-vs-planning-comm",
+      "topicName": {
+        "en": "Planning Commission vs NITI Aayog",
+        "hi": "नीति आयोग एवं सहकारी संघवाद"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2021-pattern",
+      "text": {
+        "en": "Unlike the erstwhile Planning Commission, what power does NITI Aayog NOT exercise?",
+        "hi": "पूर्ववर्ती योजना आयोग के विपरीत 'नीति आयोग' (NITI Aayog) के पास कौन-सी शक्ति नहीं है?"
+      },
+      "options": {
+        "en": [
+          "Acting as a policy think tank",
+          "Governing Council inclusion of all Chief Ministers and LG/Administrators",
+          "Encouraging competitive federalism among States via Aspirational Districts and SDGs index",
+          "Allocating Union Plan funds/discretionary grants directly to States"
+        ],
+        "hi": [
+          "नीतिगत थिंक टैंक के रूप में कार्य करना",
+          "सभी मुख्यमंत्रियों को शासी परिषद में शामिल करना",
+          "प्रतिस्पर्धी संघवाद को बढ़ावा देना",
+          "राज्यों व मंत्रालयों को सीधे वित्तीय योजना निधि/अनुदान आवंटित करना"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Set up on 1 Jan 2015 by Cabinet resolution, NITI Aayog acts purely as an advisory think tank while fund devolution rests strictly with the Finance Commission and Union Finance Ministry.",
+        "hi": "नीति आयोग के पास राज्यों को धन आवंटन करने का अधिकार नहीं है (यह कार्य वित्त आयोग व वित्त मंत्रालय करते हैं)।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q041",
+      "section": "polity",
+      "topic": "art-300a-property-right",
+      "topicName": {
+        "en": "Right to Property (Art 300A)",
+        "hi": "संपत्ति का अधिकार (अनु. 300A)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2021-pattern",
+      "text": {
+        "en": "Following the 44th Constitutional Amendment Act, 1978, what is the current constitutional status of the Right to Property in India?",
+        "hi": "44वें संविधान संशोधन अधिनियम, 1978 के बाद भारत में 'संपत्ति के अधिकार' (Right to Property) की वर्तमान संवैधानिक स्थिति क्या है?"
+      },
+      "options": {
+        "en": [
+          "A Constitutional / Legal Right under Article 300A (stating no person shall be deprived of property save by authority of law), no longer a Fundamental Right enforceable directly via Article 32",
+          "Still a Fundamental Right under Article 31",
+          "An absolute right immune from Land Acquisition Acts",
+          "Only a Directive Principle"
+        ],
+        "hi": [
+          "अनुच्छेद 300A के तहत एक संवैधानिक/विधिक अधिकार (मौलिक अधिकार नहीं, अतः सीधे अनुच्छेद 32 में रिट योग्य नहीं)",
+          "अभी भी अनुच्छेद 31 के तहत मौलिक अधिकार",
+          "भूमि अधिग्रहण से मुक्त पूर्ण अधिकार",
+          "केवल नीति निदेशक तत्व"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The 44th Amendment repealed Articles 19(1)(f) and 31 and inserted Article 300A in Part XII — still binding against arbitrary executive taking without legislative authority (enforceable via Art. 226).",
+        "hi": "44वें संशोधन ने संपत्ति के अधिकार को मौलिक अधिकार से हटाकर भाग XII में अनुच्छेद 300A के तहत संवैधानिक/विधिक अधिकार बनाया।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q042",
+      "section": "polity",
+      "topic": "president-veto-pocket",
+      "topicName": {
+        "en": "Presidential Veto Powers",
+        "hi": "राष्ट्रपति की वीटो शक्तियां"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2021-pattern",
+      "text": {
+        "en": "Which type of Presidential Veto has NO time-limit prescribed in Article 111 of the Indian Constitution, allowing the President (as Giani Zail Singh did on the 1986 Indian Post Office Bill) to neither sign nor return a Bill?",
+        "hi": "अनुच्छेद 111 के तहत राष्ट्रपति की किस वीटो शक्ति के लिए संविधान में कोई समय-सीमा निर्धारित नहीं है (जैसा 1986 के भारतीय डाक विधेयक पर ज्ञानी जैल सिंह ने किया था)?"
+      },
+      "options": {
+        "en": [
+          "Qualified Veto",
+          "Pocket Veto",
+          "Suspensive Veto (requiring 14-day return)",
+          "Absolute Veto on Constitutional Amendment Bills"
+        ],
+        "hi": [
+          "योग्यता प्राप्त वीटो (Qualified Veto)",
+          "पॉकेट वीटो (जेबी वीटो / Pocket Veto)",
+          "निलंबनकारी वीटो",
+          "संविधान संशोधन विधेयक पर पूर्ण वीटो"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Article 111 says the President may withhold or return 'as soon as possible', leaving Pocket Veto indefinite (unlike US President's 10-day limit). Note: 24th Amendment 1971 made assent mandatory on Constitutional Amendment Bills.",
+        "hi": "अनुच्छेद 111 में कोई समयसीमा न होने से राष्ट्रपति अनिश्चितकाल तक विधेयक को अपने पास रोक सकते हैं (पॉकेट वीटो)। संविधान संशोधन विधेयक पर वीटो नहीं है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q043",
+      "section": "polity",
+      "topic": "parliament-privileges-105",
+      "topicName": {
+        "en": "Parliamentary Privileges (Art 105)",
+        "hi": "संसदीय विशेषाधिकार (अनु. 105)"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2024-pattern",
+      "text": {
+        "en": "In the seven-judge Constitution Bench ruling in Sita Soren vs Union of India (March 2024), what did the Supreme Court hold regarding MPs/MLAs accepting bribes for votes or speeches in the House?",
+        "hi": "सीता सोरेन बनाम भारत संघ (मार्च 2024) निर्णय में 7-न्यायाधीशों की संविधान पीठ ने सदन में वोट/भाषण के बदले रिश्वत लेने वाले सांसदों/विधायकों के विशेषाधिकार पर क्या फैसला दिया?"
+      },
+      "options": {
+        "en": [
+          "Bribe-taking for a House vote is permanently shielded by Article 105(2) and 194(2)",
+          "Courts cannot try corruption by MPs ever",
+          "Articles 105(2) and 194(2) do NOT grant immunity from criminal bribery prosecution to MPs/MLAs (overruling P.V. Narasimha Rao, 1998), as bribery is complete the moment illegal gratification is accepted",
+          "Only the Speaker can try criminal IPC offences"
+        ],
+        "hi": [
+          "सदन में वोट हेतु रिश्वत को अनुच्छेद 105(2) से पूर्ण संरक्षण प्राप्त है",
+          "अदालतें सांसदों पर मुकदमा नहीं चला सकतीं",
+          "अनुच्छेद 105(2) व 194(2) सांसदों/विधायकों को रिश्वतखोरी के आपराधिक मुकदमे से उन्मुक्ति नहीं देते (1998 का नरसिम्हा राव निर्णय पलटा गया)",
+          "केवल अध्यक्ष मुकदमा चला सकते हैं"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Unanimously overruling the 1998 P.V. Narasimha Rao majority, the 7-judge Bench held parliamentary privilege covers legitimate legislative speech/votes, NOT bribery/corruption.",
+        "hi": "7-न्यायाधीशों की पीठ ने 1998 के पी.वी. नरसिम्हा राव निर्णय को पलटते हुए स्पष्ट किया कि रिश्वत लेने का अपराध वोट देने से अलग है और अनुच्छेद 105/194 इसकी रक्षा नहीं करते।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q044",
+      "section": "polity",
+      "topic": "cbi-delhi-special-police",
+      "topicName": {
+        "en": "Statutory Agencies: CBI & ED",
+        "hi": "सीबीआई एवं प्रवर्तन निदेशालय"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2022-pattern",
+      "text": {
+        "en": "From which statute does the Central Bureau of Investigation (CBI) derive its legal powers of investigation?",
+        "hi": "केंद्रीय अन्वेषण ब्यूरो (CBI) अपनी जांच की वैधानिक शक्तियां किस अधिनियम से प्राप्त करता है?"
+      },
+      "options": {
+        "en": [
+          "Directly from Article 315 of the Constitution",
+          "Unlawful Activities (Prevention) Act solely",
+          "Lokpal Act only",
+          "Delhi Special Police Establishment (DSPE) Act, 1946"
+        ],
+        "hi": [
+          "संविधान के अनुच्छेद 315 से",
+          "केवल UAPA",
+          "केवल लोकपाल अधिनियम",
+          "दिल्ली विशेष पुलिस स्थापना (DSPE) अधिनियम, 1946"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Established by MHA executive resolution in 1963 following Santhanam Committee recommendations, CBI exercises police investigation powers under the DSPE Act, 1946 (requiring State consent under Section 6 for state-jurisdiction probes).",
+        "hi": "CBI को संवैधानिक दर्जा नहीं है; यह दिल्ली विशेष पुलिस स्थापना (DSPE) अधिनियम, 1946 से शक्तियां प्राप्त करता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q045",
+      "section": "polity",
+      "topic": "zero-balance-lok-adalat",
+      "topicName": {
+        "en": "NALSA & Lok Adalats",
+        "hi": "लोक अदालत एवं नालसा"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2022-pattern",
+      "text": {
+        "en": "Consider the following statements regarding awards passed by a Statutory Lok Adalat under the Legal Services Authorities Act, 1987:\n1. Every award made by a Lok Adalat is deemed to be a decree of a civil court and is final and binding on all parties.\n2. An appeal against a Lok Adalat award lies routinely as a matter of right before the High Court within 30 days.\nWhich statement(s) is/are correct?",
+        "hi": "विधिक सेवा प्राधिकरण अधिनियम, 1987 के तहत लोक अदालत के निर्णय (Award) के संदर्भ में विचार करें:\n1. लोक अदालत का प्रत्येक निर्णय दीवानी न्यायालय की डिक्री के समान अंतिम व सभी पक्षों पर बाध्यकारी होता है।\n2. इसके निर्णय के विरुद्ध 30 दिनों के भीतर उच्च न्यायालय में सामान्य अपील का अधिकार उपलब्ध होता है।\nकौन-सा कथन सही है?"
+      },
+      "options": {
+        "en": [
+          "Only 1",
+          "Only 2",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ],
+        "hi": [
+          "केवल 1",
+          "केवल 2",
+          "1 और 2 दोनों",
+          "कोई नहीं"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Statement 1 is true. Statement 2 is false: NO appeal lies to any court against an award of a Lok Adalat (since it rests on mutual compromise/settlement), saving time and court fees.",
+        "hi": "कथन 1 सही है। कथन 2 गलत है क्योंकि आपसी समझौते पर आधारित होने से लोक अदालत के निर्णय के विरुद्ध किसी न्यायालय में अपील नहीं होती।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q046",
+      "section": "science",
+      "topic": "pslv-vs-gslv-cryogenic",
+      "topicName": {
+        "en": "ISRO Launch Vehicles",
+        "hi": "इसरो के प्रक्षेपण यान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2022-pattern",
+      "text": {
+        "en": "What propellant combination fuels the upper Cryogenic stage (CUS / C25) of ISRO's GSLV Mk-II and LVM3 rockets?",
+        "hi": "इसरो के GSLV Mk-II और LVM3 रॉकेटों के ऊपरी क्रायोजेनिक चरण (Cryogenic Stage) में किस प्रणोदक संयोजन का उपयोग होता है?"
+      },
+      "options": {
+        "en": [
+          "Solid HTPB and Ammonium Perchlorate",
+          "Liquid Hydrogen (LH2 fuel at ~−253°C) and Liquid Oxygen (LOX oxidiser at ~−183°C)",
+          "Kerosene and Nitric Acid only",
+          "Enriched Uranium pellets"
+        ],
+        "hi": [
+          "ठोस HTPB व अमोनियम परक्लोरेट",
+          "तरल हाइड्रोजन (~−253°C ईंधन) व तरल ऑक्सीजन (~−183°C ऑक्सीकारक)",
+          "मिट्टी का तेल व नाइट्रिक अम्ल",
+          "यूरेनियम"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Cryogenic engines burn ultra-cold Liquid Hydrogen and Liquid Oxygen (yielding highest specific impulse ~450 seconds), powering heavier GTO and lunar payloads (Chandrayaan-3 on LVM3).",
+        "hi": "क्रायोजेनिक चरण अत्यंत निम्न तापमान पर तरल हाइड्रोजन (LH2) व तरल ऑक्सीजन (LOX) का उपयोग कर सर्वाधिक प्रणोदन दक्षता देता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q047",
+      "section": "science",
+      "topic": "genome-india-project",
+      "topicName": {
+        "en": "Genomics & Biotech India",
+        "hi": "जीनोम इंडिया एवं जैवप्रौद्योगिकी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2024-pattern",
+      "text": {
+        "en": "The 'GenomeIndia Project', led by DBT and 20 national research institutes (including IISc Bengaluru and CSIR-IGIB), successfully achieved what milestone?",
+        "hi": "जैव प्रौद्योगिकी विभाग (DBT) व IISc सहित 20 संस्थानों के नेतृत्व वाली 'जीनोम इंडिया परियोजना' (GenomeIndia) की प्रमुख उपलब्धि क्या रही?"
+      },
+      "options": {
+        "en": [
+          "Cloning 10,000 Himalayan tigers",
+          "Replacing Aadhaar with blood groups",
+          "Whole-genome sequencing of 10,000 diverse healthy Indian individuals to build an indigenous population-specific genetic reference database for precision medicine",
+          "Growing wheat in Antarctica"
+        ],
+        "hi": [
+          "10,000 बाघों की क्लोनिंग",
+          "रक्त समूह से आधार बदलना",
+          "विविध भारतीय आबादी के 10,000 स्वस्थ नागरिकों का संपूर्ण जीनोम अनुक्रमण (Sequencing) कर सटीक चिकित्सा हेतु स्वदेशी आनुवंशिक डेटाबेस तैयार करना",
+          "अंटार्क्टिका में गेहूं उगाना"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "GenomeIndia captures genetic diversity across India's 4,600+ population groups to map rare hereditary disorders, drug-metabolism variants, and precision healthcare.",
+        "hi": "जीनोम इंडिया के अंतर्गत 10,000 भारतीयों की जीनोम सीक्वेंसिंग से स्वदेशी आनुवंशिक विविधता डेटाबेस तैयार किया गया है, जो सटीक चिकित्सा (Precision Medicine) में सहायक है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q048",
+      "section": "science",
+      "topic": "small-modular-reactors",
+      "topicName": {
+        "en": "Small Modular Reactors (SMRs)",
+        "hi": "लघु मॉड्यूलर रिएक्टर (SMRs)"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2024-pattern",
+      "text": {
+        "en": "Why are Small Modular Reactors (SMRs, typically up to 300 MWe per unit) gaining policy support globally and in India's Bharat Small Reactor roadmap?",
+        "hi": "लघु मॉड्यूलर रिएक्टर (SMRs — सामान्यतः <=300 MWe प्रति इकाई) वैश्विक स्तर पर और भारत के 'भारत स्मॉल रिएक्टर' रोडमैप में क्यों प्रमुखता पा रहे हैं?"
+      },
+      "options": {
+        "en": [
+          "They operate with zero uranium/thorium at 0°C",
+          "They explode safely like firecrackers",
+          "They float exclusively in mid-Pacific oceans without containment",
+          "Factory-prefabricated modular design reduces construction timelines/upfront capital, allows passive safety shutdowns without external power, and fits retiring coal-plant sites or industrial clusters"
+        ],
+        "hi": [
+          "ये बिना परमाणु ईंधन के चलते हैं",
+          "इन्हें किसी नियंत्रण कक्ष की जरूरत नहीं",
+          "ये केवल समुद्र में तैरते हैं",
+          "फैक्ट्री में निर्मित मॉड्यूलर डिजाइन से निर्माण समय व पूंजी घटती है, इनमें निष्क्रिय (Passive) सुरक्षा प्रणाली होती है और इन्हें पुराने कोयला संयंत्रों या औद्योगिक क्लस्टरों के पास स्थापित किया जा सकता है"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "SMRs combine lower unit output (<=300 MWe) with modular assembly, passive natural-circulation decay heat cooling, and brownfield coal-site grid reuse.",
+        "hi": "SMRs फैक्ट्री-मॉड्यूलर निर्माण, निष्क्रिय सुरक्षा प्रणालियों और कम स्थान आवश्यकता के कारण औद्योगिक डीकार्बोनाइजेशन व पुराने थर्मल स्थलों के लिए उपयुक्त हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q049",
+      "section": "science",
+      "topic": "wolbachia-dengue-control",
+      "topicName": {
+        "en": "Biocontrol & Public Health Tech",
+        "hi": "जैव-नियंत्रण एवं जन स्वास्थ्य"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "How does the 'Wolbachia method', deployed in global public health trials, suppress the transmission of Dengue, Zika, and Chikungunya?",
+        "hi": "वैश्विक जन-स्वास्थ्य परीक्षणों में प्रयुक्त 'वोलबाचिया विधि' (Wolbachia Method) डेंगू, जीका और चिकनगुनिया के प्रसार को कैसे नियंत्रित करती है?"
+      },
+      "options": {
+        "en": [
+          "A harmless naturally occurring insect bacterium (Wolbachia) introduced into Aedes aegypti mosquitoes blocks viral replication inside the mosquito without harming humans or ecosystems",
+          "Wolbachia sprays toxic mercury over lakes",
+          "It edits human lung chromosomes",
+          "It eliminates rainstorms"
+        ],
+        "hi": [
+          "Aedes aegypti मच्छरों में प्राकृतिक रूप से पाया जाने वाला हानिरहित जीवाणु 'वोलबाचिया' प्रवेशित करने पर मच्छर के भीतर डेंगू/जीका वायरस का गुणन अवरुद्ध हो जाता है",
+          "तालाबों में पारा छिड़कती है",
+          "मानव जीन बदलती है",
+          "बारिश रोकती है"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Wolbachia-carrying Aedes aegypti mosquitoes outcompete viruses inside mosquito vectors and pass the harmless endosymbiont maternally to offspring.",
+        "hi": "मच्छरों में वोलबाचिया जीवाणु की उपस्थिति डेंगू और चिकनगुनिया विषाणुओं को पनपने से रोकती है, जिससे बिना रासायनिक कीटनाशक छिड़के रोग संचरण घटता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q050",
+      "section": "science",
+      "topic": "blue-led-solar-perovskite",
+      "topicName": {
+        "en": "Semiconductors & Optoelectronics",
+        "hi": "अर्धचालक एवं ऑप्टोइलेक्ट्रॉनिक्स"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2022-pattern",
+      "text": {
+        "en": "Which semiconductor material innovation unlocked bright, energy-efficient white LED lighting worldwide (earning the 2014 Nobel Prize in Physics)?",
+        "hi": "किस अर्धचालक तकनीक के आविष्कार ने विश्वभर में ऊर्जा-दक्ष सफेद LED प्रकाश व्यवस्था को संभव बनाया (2014 भौतिकी नोबेल पुरस्कार)?"
+      },
+      "options": {
+        "en": [
+          "Silicon Carbide brown bulbs",
+          "Gallium Nitride (GaN) efficient Blue LED",
+          "Liquid Mercury filaments",
+          "Vacuum Tungsten tubes"
+        ],
+        "hi": [
+          "सिलिकॉन कार्बाइड",
+          "गैलियम नाइट्राइड (GaN) आधारित कुशल नीली LED",
+          "पारा तंतु",
+          "वैक्यूम टंगस्टन ट्यूब"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Akasaki, Amano, and Nakamura created high-efficiency blue LEDs using Gallium Nitride (GaN), which combined with phosphor (or red+green LEDs) enabled white LEDs.",
+        "hi": "गैलियम नाइट्राइड (GaN) आधारित कुशल नीली (Blue) LED के विकास ने ऊर्जा-बचत वाले सफेद LED बल्बों का मार्ग खोला।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q051",
+      "section": "economy",
+      "topic": "liquidity-trap-keynes",
+      "topicName": {
+        "en": "Monetary Economics Concepts",
+        "hi": "मौद्रिक अर्थशास्त्र की अवधारणाएं"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "In Keynesian macroeconomics, what happens inside a 'Liquidity Trap'?",
+        "hi": "केन्सियन समष्टि अर्थशास्त्र में 'तरलता जाल' (Liquidity Trap) की स्थिति में क्या होता है?"
+      },
+      "options": {
+        "en": [
+          "Hyperinflation forces interest rates above 30%",
+          "Commercial banks refuse all gold deposits",
+          "Short-term nominal interest rates are near zero, so further central bank money-supply expansion is simply hoarded as idle cash/liquidity rather than lowering rates or stimulating borrowing/investment",
+          "Tax revenues exceed GDP"
+        ],
+        "hi": [
+          "ब्याज दरें 30% से ऊपर चली जाती हैं",
+          "बैंक सोना अस्वीकार करते हैं",
+          "ब्याज दरें लगभग शून्य के निकट पहुंच जाती हैं, जिससे केंद्रीय बैंक द्वारा मुद्रा आपूर्ति बढ़ाने पर भी लोग/बैंक निवेश करने के बजाय नकदी अपने पास दबा लेते हैं और मौद्रिक नीति निष्प्रभावी हो जाती है",
+          "कर राजस्व जीडीपी से अधिक होता है"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "When yields hit rock-bottom (~0%), bond prices cannot rise further (capital loss risk rises), so money and bonds become near substitutes and monetary easing loses traction.",
+        "hi": "तरलता जाल में ब्याज दरें शून्य के करीब होती हैं, जिससे अतिरिक्त मुद्रा आपूर्ति भी ऋण या निवेश में नहीं बदलती और राजकोषीय नीति अधिक कारगर होती है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q052",
+      "section": "economy",
+      "topic": "crowding-out-effect",
+      "topicName": {
+        "en": "Fiscal Policy & Crowding Out",
+        "hi": "राजकोषीय नीति एवं क्राउडिंग आउट"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2022-pattern",
+      "text": {
+        "en": "What does 'Crowding Out' mean when a government significantly expands deficit-financed market borrowing in an economy operating near full capacity?",
+        "hi": "लगभग पूर्ण क्षमता पर चल रही अर्थव्यवस्था में जब सरकार घाटे को पूरा करने हेतु भारी बाजार उधारी लेती है, तो 'क्राउडिंग आउट' (Crowding Out) प्रभाव क्या होता है?"
+      },
+      "options": {
+        "en": [
+          "Private investment rises exponentially",
+          "Commercial banks stop charging interest",
+          "Exports double immediately",
+          "Heavy government borrowing absorbs finite loanable funds and pushes up market interest rates, squeezing out private corporate investment"
+        ],
+        "hi": [
+          "निजी निवेश तेजी से बढ़ता है",
+          "ब्याज दर शून्य हो जाती है",
+          "निर्यात दोगुना होता है",
+          "सरकार की भारी उधारी से उपलब्ध ऋण निधि सिमटती है और बाजार ब्याज दरें बढ़ती हैं, जिससे निजी कॉर्पोरेट निवेश हतोत्साहित/बाहर हो जाता है"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "High fiscal deficits absorb domestic financial savings, raising G-sec benchmark yields and borrowing costs for private firms ('financial crowding out').",
+        "hi": "अत्यधिक सरकारी उधारी से बाजार में ब्याज दरें बढ़ जाती हैं, जिससे निजी क्षेत्र के लिए कर्ज महंगा हो जाता है और निजी निवेश घटता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q053",
+      "section": "economy",
+      "topic": "swift-vs-sfms",
+      "topicName": {
+        "en": "Financial Messaging Systems",
+        "hi": "वित्तीय संदेश प्रणाली (SWIFT/SFMS)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2021-pattern",
+      "text": {
+        "en": "Consider the following statements regarding SWIFT (Society for Worldwide Interbank Financial Telecommunication):\n1. SWIFT is a Belgium-headquartered cooperative messaging network carrying authenticated cross-border financial instructions — it does NOT hold funds or clear/settle accounts itself.\n2. Inside India, domestic RTGS and NEFT transactions run over the Structured Financial Messaging System (SFMS) / RBI infrastructure.\nWhich statement(s) is/are correct?",
+        "hi": "SWIFT प्रणाली के संदर्भ में निम्नलिखित कथनों पर विचार करें:\n1. SWIFT बेल्जियम स्थित एक सहकारी वित्तीय संदेश नेटवर्क है जो सीमा-पार बैंकिंग संदेश भेजता है — यह स्वयं धनराशि नहीं रखता या निपटान नहीं करता।\n2. भारत के भीतर घरेलू RTGS/NEFT लेनदेन SFMS और RBI अवसंरचना पर चलते हैं।\nकौन-सा कथन सही है?"
+      },
+      "options": {
+        "en": [
+          "Both 1 and 2",
+          "Only 2",
+          "Only 1",
+          "Neither 1 nor 2"
+        ],
+        "hi": [
+          "1 और 2 दोनों",
+          "केवल 2",
+          "केवल 1",
+          "कोई नहीं"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Both statements correctly distinguish financial messaging protocols (SWIFT globally, SFMS domestically) from actual settlement accounts held at correspondent/central banks.",
+        "hi": "दोनों कथन सही हैं: SWIFT केवल सुरक्षित संदेश नेटवर्क है (न कि धन-हस्तांतरण बैंक) तथा भारत में घरेलू RTGS/NEFT के लिए SFMS प्रयुक्त होता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q054",
+      "section": "economy",
+      "topic": "narcl-idrbcl-badbank",
+      "topicName": {
+        "en": "Banking Resolution & NARCL",
+        "hi": "बैड बैंक: NARCL एवं IDRCL"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "How do NARCL (National Asset Reconstruction Company Limited) and IDRCL function together as India's 'Bad Bank' architecture for legacy large NPAs (>₹500 crore)?",
+        "hi": "बड़े फंसे कर्जों (NPAs) के समाधान हेतु स्थापित 'बैड बैंक' ढांचे में NARCL और IDRCL मिलकर कैसे कार्य करते हैं?"
+      },
+      "options": {
+        "en": [
+          "Both lend solely to college students",
+          "NARCL (majority PSU-owned) acquires stressed legacy loans from banks via 15% cash + 85% Government-guaranteed Security Receipts, while IDRCL acts as the operational asset-management/turnaround agent",
+          "IDRCL prints sovereign currency",
+          "NARCL fixes repo rates"
+        ],
+        "hi": [
+          "दोनों केवल छात्र ऋण देते हैं",
+          "NARCL (सरकारी बैंक बहुमत) 15% नकद व 85% सरकारी गारंटी वाले सिक्योरिटी रिसीट्स देकर बैंकों से फंसा कर्ज खरीदती है, जबकि IDRCL पेशेवर परिसंपत्ति प्रबंधन/वसूली एजेंट के रूप में कार्य करती है",
+          "IDRCL मुद्रा छापती है",
+          "NARCL रेपो दर तय करती है"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Public-sector banks hold 51%+ in NARCL (which buys NPAs), whereas IDRCL (with stronger private/PSB operational agility) focuses on turnaround and market resolution.",
+        "hi": "NARCL बैंकों के बड़े NPA 15% नकद + 85% सरकारी-गारंटीड SR स्ट्रक्चर से खरीदती है और IDRCL समाधान व वसूली का प्रबंधन करती है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q055",
+      "section": "economy",
+      "topic": "fpo-agr-collectives",
+      "topicName": {
+        "en": "Agricultural Institutions: FPOs",
+        "hi": "कृषक उत्पादक संगठन (FPOs)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2022-pattern",
+      "text": {
+        "en": "What structural advantage does forming a Farmer Producer Organisation (FPO — registered as Producer Company or Cooperative) give smallholder Indian farmers (~86% holding <2 ha)?",
+        "hi": "भारत के छोटे एवं सीमांत किसानों (लगभग 86% हिस्सेदारी) को कृषक उत्पादक संगठन (FPO) बनाने से मुख्य संरचनात्मक लाभ क्या मिलता है?"
+      },
+      "options": {
+        "en": [
+          "Mandatory migration to mega cities",
+          "Exemption from needing irrigation water",
+          "Aggregation of input purchases (seeds/fertilisers) and collective grading/storage/marketing of output to boost bargaining power and cut middlemen margins",
+          "Transfer of farmland ownership abroad"
+        ],
+        "hi": [
+          "शहरों में अनिवार्य पलायन",
+          "सिंचाई से मुक्ति",
+          "बीज/खाद की सामूहिक खरीद व उपज के एकत्रीकरण, ग्रेडिंग व विपणन से मोलभाव की क्षमता बढ़ना तथा बिचौलियों की लागत कम होना",
+          "भूमि का विदेशी स्वामित्व"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Under the Central Sector Scheme for 10,000 FPOs (implemented via NABARD, SFAC, NCDC), aggregation brings economies of scale to small and marginal farmers.",
+        "hi": "FPO के माध्यम से छोटे किसान सामूहिक रूप से सस्ती इनपुट खरीद व बेहतर मूल्य पर उपज बिक्री कर पाते हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q056",
+      "section": "economy",
+      "topic": "non-tax-revenue-budget",
+      "topicName": {
+        "en": "Budget Revenue Components",
+        "hi": "बजट राजस्व के घटक"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "Which of the following items fall under NON-TAX REVENUE RECEIPTS of the Central Government?\n1. Interest receipts on loans advanced to States/PSUs\n2. RBI surplus transfer and PSU dividends\n3. Spectrum auction usage charges and passport/visa fees\n4. Customs and Excise duties",
+        "hi": "केंद्र सरकार की 'गैर-कर राजस्व प्राप्तियों' (Non-Tax Revenue Receipts) में निम्नलिखित में से कौन-से मद शामिल हैं?\n1. राज्यों/PSU को दिए कर्ज पर ब्याज प्राप्तियां\n2. RBI अधिशेष व सार्वजनिक उपक्रमों का लाभांश\n3. स्पेक्ट्रम नीलामी उपयोग शुल्क व पासपोर्ट शुल्क\n4. सीमा शुल्क और उत्पाद शुल्क"
+      },
+      "options": {
+        "en": [
+          "Only 1 and 2",
+          "1, 2, 3 and 4",
+          "Only 2, 3 and 4",
+          "Only 1, 2 and 3"
+        ],
+        "hi": [
+          "केवल 1 व 2",
+          "1, 2, 3 और 4",
+          "केवल 2, 3 और 4",
+          "केवल 1, 2 और 3"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "1, 2, and 3 are Non-Tax Revenue Receipts; Customs and Union Excise duties (4) are Indirect Tax Revenues.",
+        "hi": "ब्याज प्राप्तियां, लाभांश व स्पेक्ट्रम/फीस गैर-कर राजस्व हैं, जबकि सीमा शुल्क व उत्पाद शुल्क (4) कर राजस्व के भाग हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q057",
+      "section": "economy",
+      "topic": "inverted-duty-structure",
+      "topicName": {
+        "en": "Trade Policy: Inverted Duty",
+        "hi": "व्यापार नीति: उलटा शुल्क ढांचा"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "In customs tariff policy, what problem arises from an 'Inverted Duty Structure'?",
+        "hi": "सीमा शुल्क (Customs Tariff) नीति में 'उलटा शुल्क ढांचा' (Inverted Duty Structure) किस समस्या को जन्म देता है?"
+      },
+      "options": {
+        "en": [
+          "Finished imported goods attract LOWER customs duty than raw materials/intermediate inputs needed to manufacture them domestically, hurting local value-addition",
+          "Exports pay 100% penalty tax",
+          "Consumers get zero imported choices",
+          "Agricultural output freezes"
+        ],
+        "hi": [
+          "जब घरेलू निर्माण में प्रयुक्त कच्चे माल/मध्यवर्ती वस्तुओं पर आयात शुल्क तैयार आयातित अंतिम उत्पाद की तुलना में अधिक हो, जिससे घरेलू विनिर्माण हतोत्साहित होता है",
+          "निर्यात पर 100% दंड लगता है",
+          "आयात पूरी तरह रुक जाता है",
+          "कृषि रुक जाती है"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "High import tariffs on inputs/components paired with lower/FTA duties on finished electronics/chemicals make importing final products cheaper than making them in India.",
+        "hi": "उलटे शुल्क ढांचे में कच्चे माल पर अधिक और तैयार उत्पाद पर कम आयात शुल्क होने से 'मेक इन इंडिया' विनिर्माण की प्रतिस्पर्धात्मकता घटती है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q058",
+      "section": "economy",
+      "topic": "gini-coefficient-bounds",
+      "topicName": {
+        "en": "Inequality Measurement: Gini",
+        "hi": "असमानता मापन: गिनी गुणांक"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2021-pattern",
+      "text": {
+        "en": "What do the two boundary values 0 and 1 (or 0 and 100) represent in the Gini Coefficient of income/wealth inequality?",
+        "hi": "आय/संपत्ति असमानता मापने वाले 'गिनी गुणांक' (Gini Coefficient) में 0 और 1 के मान क्रमशः क्या दर्शाते हैं?"
+      },
+      "options": {
+        "en": [
+          "0 = Complete inequality; 1 = Complete equality",
+          "0 = Perfect equality (everyone earns the exact same share); 1 = Maximum/total inequality (one entity holds all income)",
+          "0 = Zero GDP; 1 = Zero inflation",
+          "Both represent unemployment rates"
+        ],
+        "hi": [
+          "0 = पूर्ण असमानता; 1 = पूर्ण समानता",
+          "0 = पूर्ण समानता (सभी की आय बराबर); 1 = पूर्ण असमानता (संपूर्ण आय एक ही व्यक्ति के पास)",
+          "0 = शून्य जीडीपी",
+          "बेरोजगारी दर"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Derived from the area between the Lorenz Curve and the 45° Line of Equality, Gini = 0 represents perfect equality and Gini = 1 represents total inequality.",
+        "hi": "गिनी गुणांक में 0 का अर्थ पूर्ण समानता और 1 का अर्थ चरम/पूर्ण असमानता होता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q059",
+      "section": "economy",
+      "topic": "lenders-last-resort-rbi",
+      "topicName": {
+        "en": "Central Banking Functions",
+        "hi": "केंद्रीय बैंक के कार्य"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2021-pattern",
+      "text": {
+        "en": "When RBI acts as the 'Lender of Last Resort (LoLR)' to a solvent but temporarily illiquid commercial bank, what core risk is it preventing?",
+        "hi": "जब आरबीआई किसी अस्थायी नकदी संकट से जूझ रहे किंतु सक्षम (Solvent) वाणिज्यिक बैंक के लिए 'अंतिम ऋणदाता' (Lender of Last Resort) के रूप में कार्य करता है, तो वह मुख्यतः किस जोखिम को रोकता है?"
+      },
+      "options": {
+        "en": [
+          "Import of crude oil",
+          "Crop pest attacks",
+          "Contagious bank runs and systemic financial panic across the wider banking system",
+          "Exchange rate printing errors"
+        ],
+        "hi": [
+          "तेल आयात",
+          "फसल कीट हमला",
+          "बैंकिंग प्रणाली में 'बैंक रन' (जमाकर्ताओं द्वारा घबराहट में पैसा निकालना) और प्रणालीगत वित्तीय संकट को फैलने से रोकना",
+          "छपाई त्रुटि"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "By extending emergency liquidity against sound collateral to solvent banks facing temporary deposit runs, LoLR preserves depositor confidence and systemic stability.",
+        "hi": "अंतिम ऋणदाता की भूमिका घबराहट के कारण होने वाले 'बैंक रन' व व्यापक बैंकिंग अस्थिरता को रोकती है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q060",
+      "section": "economy",
+      "topic": "dtas-beps-oecd",
+      "topicName": {
+        "en": "International Taxation & BEPS",
+        "hi": "अंतरराष्ट्रीय कराधान एवं BEPS"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2022-pattern",
+      "text": {
+        "en": "What does the OECD/G20 'Base Erosion and Profit Shifting (BEPS) Two-Pillar Solution' (including Pillar Two Global Minimum Tax of 15%) primarily aim to prevent?",
+        "hi": "OECD/G20 की 'आधार क्षरण और लाभ स्थानांतरण (BEPS) दो-स्तंभ समाधान' (जिसमें 15% वैश्विक न्यूनतम कर शामिल है) मुख्यतः किसे रोकने के लिए है?"
+      },
+      "options": {
+        "en": [
+          "Domestic state electricity subsidies",
+          "Small farmers selling vegetables in weekly haats",
+          "Retail UPI micro-payments under ₹500",
+          "Multinational enterprises artificially shifting profits to ultra-low-tax jurisdictions ('tax havens') to erode domestic corporate tax bases"
+        ],
+        "hi": [
+          "बिजली सब्सिडी",
+          "साप्ताहिक हाट में सब्जी बिक्री",
+          "छोटे UPI भुगतान",
+          "बहुराष्ट्रीय कंपनियों द्वारा कर से बचने हेतु अपने मुनाफे को कृत्रिम रूप से 'टैक्स हेवन' (शून्य/अति-न्यून कर देशों) में स्थानांतरित करना"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "BEPS Pillar One reallocates taxing rights toward market jurisdictions where users/customers sit, while Pillar Two establishes a 15% Global Minimum Corporate Tax for large MNEs (>€750M revenue).",
+        "hi": "BEPS दो-स्तंभ समझौता बहुराष्ट्रीय दिग्गजों द्वारा टैक्स हेवन्स में मुनाफा छिपाकर कर आधार क्षरण करने की प्रवृत्ति रोकने हेतु 15% वैश्विक न्यूनतम कर तय करता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q061",
+      "section": "economy",
+      "topic": "priority-sector-priority-certs",
+      "topicName": {
+        "en": "PSL Certificates & Market Tool",
+        "hi": "PSLC एवं बैंकिंग नवाचार"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2021-pattern",
+      "text": {
+        "en": "How do Priority Sector Lending Certificates (PSLCs), traded on RBI's e-Kuber portal, assist commercial banks?",
+        "hi": "RBI के ई-कुबेर (e-Kuber) पोर्टल पर कारोबार होने वाले 'प्राथमिकता क्षेत्र ऋण प्रमाणपत्र' (PSLCs) वाणिज्यिक बैंकों की कैसे सहायता करते हैं?"
+      },
+      "options": {
+        "en": [
+          "They allow banks that over-achieve PSL targets to sell shortfall-covering certificates to banks that fell short — WITHOUT transferring the actual underlying loan assets/credit risk",
+          "They convert equity shares into farm tractors",
+          "They abolish KYC requirements completely",
+          "They insure gold mines abroad"
+        ],
+        "hi": [
+          "जिन बैंकों ने PSL लक्ष्य से अधिक ऋण दिया है, वे कम ऋण वाले बैंकों को बिना मूल ऋण/जोखिम हस्तांतरित किए प्रमाणपत्र बेचकर लक्ष्य पूर्ति में मदद करते हैं",
+          "इक्विटी को ट्रैक्टर में बदलते हैं",
+          "KYC हटाते हैं",
+          "सोने की खदान का बीमा"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Introduced by RBI in 2016, PSLCs (PSLC-Agriculture, SF/MF, Micro, General) create a market incentive for specialist rural banks without moving loan risk off their books.",
+        "hi": "PSLCs बैंकों को वास्तविक ऋण हस्तांतरित किए बिना बाजार आधारित प्रमाणपत्रों के जरिए प्राथमिकता क्षेत्र लक्ष्य पूरा करने की सुविधा देते हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q062",
+      "section": "economy",
+      "topic": "account-aggregator-dpi",
+      "topicName": {
+        "en": "Financial DPI: Account Aggregator",
+        "hi": "अकाउंट एग्रीगेटर ढांचा"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2024-pattern",
+      "text": {
+        "en": "In India's RBI-regulated 'Account Aggregator (AA)' ecosystem, what role does an Account Aggregator NBFC-AA perform?",
+        "hi": "आरबीआई द्वारा विनियमित भारत के 'अकाउंट एग्रीगेटर (AA)' पारिस्थितिकी तंत्र में एक NBFC-AA की मुख्य भूमिका क्या है?"
+      },
+      "options": {
+        "en": [
+          "Provides high-interest unsecured payday loans directly",
+          "Acts as a consent-based encrypted 'data blind' conduit enabling individuals/MSMEs to securely share verified financial data from banks/GST/tax to lenders for fast cash-flow underwriting without storing or reading the data",
+          "Prints physical cheque books",
+          "Regulates mutual fund IPO pricing"
+        ],
+        "hi": [
+          "उच्च ब्याज पर असुरक्षित कर्ज देना",
+          "उपयोगकर्ता की स्पष्ट सहमति (Consent) पर आधारित एन्क्रिप्टेड डिजिटल डेटा मध्यस्थ के रूप में सुरक्षित वित्तीय डेटा साझा करना (बिना डेटा पढ़े या संग्रहित किए)",
+          "चेक बुक छापना",
+          "म्यूचुअल फंड IPO तय करना"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Account Aggregators are NBFC-AA consent managers enabling cash-flow lending for MSMEs & individuals while remaining cryptographically 'data-blind'.",
+        "hi": "अकाउंट एग्रीगेटर एक सहमति-आधारित डेटा-ब्लाइंड मध्यस्थ के रूप में बैंक व GST डेटा सुरक्षित साझा कर MSME ऋण को सुगम बनाता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q063",
+      "section": "economy",
+      "topic": "fiscal-monetary-mix",
+      "topicName": {
+        "en": "Inflation-Growth Trade-offs",
+        "hi": "मुद्रास्फीति व वृद्धि संतुलन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2022-pattern",
+      "text": {
+        "en": "What macroeconomic condition is termed 'Stagflation'?",
+        "hi": "अर्थशास्त्र में 'स्टैगफ्लेशन' (Stagflation / मुद्रास्फीतिजनित मंदी) की स्थिति क्या होती है?"
+      },
+      "options": {
+        "en": [
+          "High growth with falling prices (deflation)",
+          "Zero inflation with 12% GDP growth",
+          "Persistent high inflation occurring SIMULTANEOUSLY with stagnant/slow economic growth and high unemployment",
+          "Pure agricultural surplus"
+        ],
+        "hi": [
+          "तेज विकास के साथ कीमतों में गिरावट",
+          "शून्य मुद्रास्फीति के साथ 12% वृद्धि",
+          "धीमी/स्थिर आर्थिक वृद्धि और उच्च बेरोजगारी के साथ-साथ लगातार उच्च मुद्रास्फीति बने रहना",
+          "अतिरिक्त कृषि उपज"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Classic stagflation (e.g., 1970s oil shocks) creates a policy dilemma where tightening rates curbs inflation at the risk of deepening stagnation.",
+        "hi": "स्टैगफ्लेशन में एक ओर आर्थिक वृद्धि मंद व बेरोजगारी उच्च होती है और दूसरी ओर महंगाई भी अधिक बनी रहती है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q064",
+      "section": "economy",
+      "topic": "miga-icsid-wb-group",
+      "topicName": {
+        "en": "World Bank Group Institutions",
+        "hi": "विश्व बैंक समूह की संस्थाएं"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "Which of the five World Bank Group affiliates — aimed at settling investment disputes between foreign investors and host states — has India NOT joined as a member?",
+        "hi": "विश्व बैंक समूह के पांच अंगों में से कौन-सी एक संस्था — जो विदेशी निवेशकों व मेजबान देशों के बीच विवाद सुलझाती है — भारत की सदस्यता से बाहर है?"
+      },
+      "options": {
+        "en": [
+          "IBRD (International Bank for Reconstruction and Development)",
+          "IDA (International Development Association)",
+          "IFC (International Finance Corporation)",
+          "ICSID (International Centre for Settlement of Investment Disputes)"
+        ],
+        "hi": [
+          "IBRD",
+          "IDA",
+          "IFC",
+          "ICSID (अंतरराष्ट्रीय निवेश विवाद निपटान केंद्र)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "India is a member of IBRD, IDA, IFC, and MIGA, but is NOT a member of ICSID (viewing ICSID arbitration conventions as tilted in favour of developed-country investors).",
+        "hi": "भारत IBRD, IDA, IFC और MIGA का सदस्य है, किंतु निवेश विवाद निपटान केंद्र (ICSID) का सदस्य नहीं है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q065",
+      "section": "economy",
+      "topic": "small-savings-npsf",
+      "topicName": {
+        "en": "Public Account of India",
+        "hi": "भारत का लोक लेखा (Public Account)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2022-pattern",
+      "text": {
+        "en": "Deposits collected under Public Provident Fund (PPF), Sukanya Samriddhi Yojana, and National Savings Certificates flow into which Constitutional fund of the Union Government?",
+        "hi": "लोक भविष्य निधि (PPF), सुकन्या समृद्धि योजना और राष्ट्रीय बचत पत्रों के तहत जमा धनराशि भारत सरकार के किस संवैधानिक खाते में जाती है?"
+      },
+      "options": {
+        "en": [
+          "Public Account of India (Art. 266(2))",
+          "Consolidated Fund of India (Art. 266(1))",
+          "Contingency Fund of India (Art. 267)",
+          "RBI Currency Issue Reserve"
+        ],
+        "hi": [
+          "भारत का लोक लेखा (Public Account of India — अनु. 266(2))",
+          "भारत की संचित निधि (अनु. 266(1))",
+          "भारत की आकस्मिकता निधि",
+          "RBI नोट निर्गम कोष"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Small savings, provident funds, and reserve deposits act as government trust liabilities credited into the Public Account of India (Art. 266(2)) via NSSF, where government acts as a banker repaying depositors.",
+        "hi": "PPF, सुकन्या व लघु बचत जमा राशियां अनुच्छेद 266(2) के तहत 'भारत के लोक लेखा' (Public Account) में जाती हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q066",
+      "section": "environment",
+      "topic": "iucn-cheetah-translocation",
+      "topicName": {
+        "en": "Wildlife Reintroduction: Cheetah",
+        "hi": "चीता पुनर्वास परियोजना"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "Why was the Asiatic Cheetah classified separately from the African Cheetah, and from which African countries were cheetahs translocated under Project Cheetah (starting 2022) to Kuno & Gandhi Sagar sanctuaries in MP?",
+        "hi": "प्रोजेक्ट चीता के तहत भारत (कुनो व गांधी सागर अभयारण्य, मध्य प्रदेश) में किन दो अफ्रीकी देशों से चीतों को लाया गया?"
+      },
+      "options": {
+        "en": [
+          "Kenya and Tanzania",
+          "Namibia and South Africa",
+          "Ethiopia and Egypt",
+          "Morocco and Botswana"
+        ],
+        "hi": [
+          "केन्या व तंजानिया",
+          "नामीबिया और दक्षिण अफ्रीका",
+          "इथियोपिया व मिस्र",
+          "मोरक्को व बोत्सवाना"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Cheetahs were declared extinct in India in 1952; while the surviving Asiatic Cheetah subspecies (Critically Endangered, tiny population in Iran) could not be sourced, African Cheetahs were brought from Namibia (2022) and South Africa (2023).",
+        "hi": "भारत में 1952 में विलुप्त हुए चीते के पुनर्वास हेतु नामीबिया व दक्षिण अफ्रीका से अफ्रीकी चीते लाए गए।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q067",
+      "section": "environment",
+      "topic": "e-flow-ganga-rivers",
+      "topicName": {
+        "en": "River Ecology & Environmental Flows",
+        "hi": "नदी पारिस्थितिकी एवं ई-फ्लो"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2022-pattern",
+      "text": {
+        "en": "What does specifying statutory 'Environmental Flows (E-Flows)' downstream of hydroelectric/irrigation dams on rivers like the Ganga legally ensure?",
+        "hi": "गंगा जैसी नदियों पर बने बांधों के निचले हिस्से में वैधानिक 'पर्यावरणीय प्रवाह' (E-Flows) निर्धारित करने से क्या सुनिश्चित होता है?"
+      },
+      "options": {
+        "en": [
+          "Stopping all fish migration downstream permanently",
+          "Diverting 100% of river flow into coal mines",
+          "A minimum continuous quantity and seasonal regime of water release necessary to sustain aquatic biodiversity, river morphology, self-purification, and downstream ecosystems",
+          "Replacing freshwater with brackish seawater"
+        ],
+        "hi": [
+          "मछली प्रवास पूर्णतः रोकना",
+          "कोयला खदानों को सारा जल देना",
+          "जलीय जैवविविधता, नदी की आकृति, स्व-शुद्धीकरण क्षमता और नदी पारिस्थितिकी को जीवित रखने हेतु बांध से न्यूनतम निरंतर जल प्रवाह जारी रखना",
+          "मीठे जल को खारा बनाना"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "MoJS/NMCG notified mandatory minimum E-Flows for Upper Ganga stretches so river ecosystems retain ecological continuity across lean and monsoon seasons.",
+        "hi": "ई-फ्लो मानक बांधों के नीचे नदी के जलीय जीवन व पारिस्थितिक निरंतरता को बनाए रखने हेतु न्यूनतम जल प्रवाह सुनिश्चित करते हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q068",
+      "section": "environment",
+      "topic": "species-great-hornbill",
+      "topicName": {
+        "en": "Indian Avian & Forest Indicator Species",
+        "hi": "जैव-संकेतक पक्षी प्रजातियां"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "Why is the Great Hornbill (Buceros bicornis — cultural icon of Nagaland's Hornbill Festival and Kerala/Arunachal state bird) considered a vital 'Farmer of the Forest' and indicator of primary rainforest health?",
+        "hi": "ग्रेट हॉर्नबिल (धनेश पक्षी) को 'वन का किसान' (Farmer of the Forest) और स्वस्थ प्राचीन वर्षावन का संकेतक क्यों माना जाता है?"
+      },
+      "options": {
+        "en": [
+          "It pollinates cactus flowers exclusively in Thar Desert",
+          "It survives only inside eucalyptus monocultures",
+          "It nests solely in urban concrete rooftops",
+          "It feeds on large canopy fruits (wild figs/nutmegs) and disperses viable intact seeds across kilometres while requiring giant mature old-growth hollow trees for cavity nesting"
+        ],
+        "hi": [
+          "यह थार मरुस्थल में कैक्टस उगाता है",
+          "यह केवल यूकेलिप्टस बागानों में रहता है",
+          "यह शहरी छतों पर घोंसला बनाता है",
+          "यह बड़े जंगली फलों के बीजों का मीलों दूर प्रसार करता है और घोंसले बनाने के लिए केवल विशाल परिपक्व प्राचीन वृक्षों के कोटरों पर निर्भर रहता है"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Great Hornbills regenerate large-seeded tropical forest trees across the Western Ghats and Northeast, making old-growth tree loss immediately visible in their decline.",
+        "hi": "ग्रेट हॉर्नबिल बड़े बीजों के मुख्य प्रकीर्णक हैं और घोंसले के लिए परिपक्व विशाल वृक्षों पर निर्भर होने से स्वस्थ प्राथमिक वनों के संकेतक हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q069",
+      "section": "environment",
+      "topic": "wetlands-rules-2017",
+      "topicName": {
+        "en": "Wetlands Conservation Rules",
+        "hi": "आर्द्रभूमि संरक्षण नियम"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2022-pattern",
+      "text": {
+        "en": "Under India's Wetlands (Conservation and Management) Rules, 2017, which bodies prepare site lists, prohibit solid waste/encroachment/untreated sewage inside notified wetlands, and govern them in each State?",
+        "hi": "आर्द्रभूमि (संरक्षण व प्रबंधन) नियम, 2017 के तहत प्रत्येक राज्य में आर्द्रभूमियों की पहचान, नियमन और अपशिष्ट/अतिक्रमण रोकने का मुख्य दायित्व किस निकाय का है?"
+      },
+      "options": {
+        "en": [
+          "State Wetland Authority (chaired by State Environment Minister)",
+          "Securities and Exchange Board of India",
+          "National Highways Authority of India",
+          "Comptroller and Auditor General"
+        ],
+        "hi": [
+          "राज्य आर्द्रभूमि प्राधिकरण (State Wetland Authority — राज्य पर्यावरण मंत्री की अध्यक्षता में)",
+          "सेबी",
+          "NHAI",
+          "CAG"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The 2017 Rules decentralised wetland governance from the Central regulatory board to State/UT Wetland Authorities (note: human-made drinking/salt-pan tanks are excluded unless specifically included).",
+        "hi": "2017 के नियमों ने राज्यों में राज्य आर्द्रभूमि प्राधिकरणों (SWAs) का गठन कर आर्द्रभूमि संरक्षण व निषिद्ध गतिविधियों की निगरानी को विकेंद्रीकृत किया।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q070",
+      "section": "environment",
+      "topic": "ocean-acidification-aragonite",
+      "topicName": {
+        "en": "Ocean Acidification",
+        "hi": "महासागरीय अम्लीकरण"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "What chemical consequence occurs when oceans absorb roughly 25%–30% of excess anthropogenic CO2 emissions from the atmosphere?",
+        "hi": "जब महासागर वायुमंडल से मानवजनित अतिरिक्त CO2 का लगभग 25%–30% हिस्सा अवशोषित कर लेते हैं, तो कौन-सा रासायनिक प्रभाव उत्पन्न होता है?"
+      },
+      "options": {
+        "en": [
+          "Seawater becomes strongly alkaline (pH jumps to 11)",
+          "CO2 reacts with water to form carbonic acid (lowering ocean pH) and consumes carbonate ions (CO3^2-), making it harder for corals, oysters, and pteropods to build calcium carbonate shells",
+          "Ocean water freezes into methane crystals",
+          "Dissolved nitrogen triples"
+        ],
+        "hi": [
+          "समुद्री जल अत्यधिक क्षारीय हो जाता है",
+          "CO2 जल से मिलकर कार्बोनिक अम्ल बनाता है (pH घटता है) और कार्बोनेट आयनों की उपलब्धता घटती है, जिससे प्रवाळ व शंख-सीप जीवों के कैल्शियम कार्बोनेट कवच निर्माण में बाधा आती है",
+          "समुद्र जम जाता है",
+          "नाइट्रोजन तिगुनी होती है"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Ocean acidification (~0.1 pH unit drop = ~30% rise in acidity since pre-industrial times) depletes carbonate ions essential for aragonite/calcite calcifiers.",
+        "hi": "महासागरीय अम्लीकरण से समुद्री जल का pH गिरता है और कार्बोनेट आयन घटते हैं, जिससे प्रवालों व कवचधारी जीवों के अस्तित्व पर संकट आता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q071",
+      "section": "environment",
+      "topic": "carbon-pricing-ets-cts",
+      "topicName": {
+        "en": "Carbon Markets: India CCTS",
+        "hi": "कार्बन बाजार: भारत CCTS योजना"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2024-pattern",
+      "text": {
+        "en": "Under the Energy Conservation (Amendment) Act, 2022, India is operationalising the 'Carbon Credit Trading Scheme (CCTS)' combining compliance obligations for energy-intensive sectors with an offset mechanism. Which statutory bureau acts as its Administrator?",
+        "hi": "ऊर्जा संरक्षण (संशोधन) अधिनियम, 2022 के तहत भारत की 'कार्बन क्रेडिट ट्रेडिंग स्कीम (CCTS)' का प्रशासनिक निकाय कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "ISRO",
+          "Reserve Bank of India",
+          "Bureau of Energy Efficiency (BEE)",
+          "Food Safety and Standards Authority (FSSAI)"
+        ],
+        "hi": [
+          "ISRO",
+          "भारतीय रिझर्व बैंक",
+          "ऊर्जा दक्षता ब्यूरो (BEE)",
+          "FSSAI"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "BEE serves as administrator of the Indian Carbon Market (CCTS), setting emission-intensity targets for notified sectors while Grid Controller of India operates registry and CERC oversees trading.",
+        "hi": "ऊर्जा दक्षता ब्यूरो (BEE) भारतीय कार्बन बाजार (CCTS) के प्रशासक के रूप में कार्य करता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q072",
+      "section": "environment",
+      "topic": "in-situ-vs-ex-situ",
+      "topicName": {
+        "en": "Conservation Strategies: In-situ vs Ex-situ",
+        "hi": "स्व-स्थाने बनाम बाह्य-स्थाने संरक्षण"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2021-pattern",
+      "text": {
+        "en": "Consider the following pairs of biodiversity conservation methods:\n1. Biosphere Reserves, National Parks, Sacred Groves — In-situ (on-site) conservation\n2. Botanical Gardens, Seed Banks, Cryopreservation in Liquid Nitrogen (−196°C) — Ex-situ (off-site) conservation\nWhich statement(s) is/are correctly matched?",
+        "hi": "जैवविविधता संरक्षण पद्धतियों के युग्मों पर विचार करें:\n1. जीवमंडल आरक्षित क्षेत्र, राष्ट्रीय उद्यान व पवित्र उपवन (Sacred Groves) — स्व-स्थाने (In-situ) संरक्षण\n2. वनस्पति उद्यान, बीज बैंक व तरल नाइट्रोजन (−196°C) में क्रायोप्रेजर्वेशन — बाह्य-स्थाने (Ex-situ) संरक्षण\nकौन-सा युग्म सही है?"
+      },
+      "options": {
+        "en": [
+          "Only 1",
+          "Only 2",
+          "Neither 1 nor 2",
+          "Both 1 and 2"
+        ],
+        "hi": [
+          "केवल 1",
+          "केवल 2",
+          "कोई नहीं",
+          "1 और 2 दोनों"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Both classifications correctly distinguish protecting species in natural habitats (in-situ) vs specialised off-site repositories (ex-situ).",
+        "hi": "दोनों युग्म सही हैं: प्राकृतिक आवास में संरक्षण In-situ तथा बाहर प्रयोगशाला/उद्यान/जीन बैंक में संरक्षण Ex-situ कहलाता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q073",
+      "section": "environment",
+      "topic": "biodiversity-loss-evil-quartet",
+      "topicName": {
+        "en": "Drivers of Biodiversity Loss",
+        "hi": "जैवविविधता ह्रास के कारण (Evil Quartet)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2021-pattern",
+      "text": {
+        "en": "In ecology, what are the four primary threats collectively called the 'Evil Quartet' accelerating global species extinction?",
+        "hi": "पारिस्थितिकी में प्रजातियों के विलुप्तिकरण को तेज करने वाले चार प्रमुख कारण, जिन्हें 'एविल क्वार्टेट' (Evil Quartet) कहा जाता है, कौन-से हैं?"
+      },
+      "options": {
+        "en": [
+          "Habitat loss & fragmentation, Over-exploitation, Invasive alien species, and Co-extinctions",
+          "Solar eclipses, tides, winds, and frost",
+          "Earthquakes, tornadoes, asteroids, and auroras",
+          "Rainforests, rivers, estuaries, and reefs"
+        ],
+        "hi": [
+          "आवास क्षति एवं विखंडन, अति-दोहन, आक्रामक विदेशी प्रजातियां और सह-विलुप्तिकरण (Co-extinctions)",
+          "सूर्य ग्रहण, ज्वार, पवनें और पाला",
+          "भूकंप, बवंडर व उल्का",
+          "वर्षावन व नदियां"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Jared Diamond / textbook ecology summarises biodiversity loss drivers as: (1) Habitat loss/fragmentation, (2) Over-exploitation, (3) Alien species invasions, (4) Co-extinctions (like host fish & obligatory parasite).",
+        "hi": "जैवविविधता ह्रास के चार मुख्य कारण (Evil Quartet): आवास विनाश व विखंडन, अति-दोहन, विदेशी आक्रामक प्रजातियां व सह-विलुप्तिकरण हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q074",
+      "section": "environment",
+      "topic": "lichens-bioindicators",
+      "topicName": {
+        "en": "Bioindicators & Lichens",
+        "hi": "जैव-संकेतक (Bioindicators)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2021-pattern",
+      "text": {
+        "en": "Why are Lichens — sensitive symbiotic associations of an alga (or cyanobacterium) and a fungus — considered classic biological indicators of clean air?",
+        "hi": "शैवाल व कवक के सहजीवी रूप 'लाइकेन' (Lichens) को स्वच्छ वायु का उत्कृष्ट जैव-संकेतक (Bioindicator) क्यों माना जाता है?"
+      },
+      "options": {
+        "en": [
+          "They grow fastest inside petrol exhaust pipes",
+          "They absorb Sulphur Dioxide (SO2) and heavy metals directly across their thallus without protective cuticles, dying out quickly in SO2-polluted cities",
+          "They eat particulate plastic daily",
+          "They only live indoors"
+        ],
+        "hi": [
+          "पेट्रोल धुएं में बढ़ते हैं",
+          "इनमें सुरक्षात्मक आवरण न होने से ये सीधे वायु से सल्फर डाइऑक्साइड (SO2) सोख लेते हैं और SO2-प्रदूषित क्षेत्रों में तेजी से समाप्त हो जाते हैं",
+          "प्लास्टिक खाते हैं",
+          "केवल घरों में उगते हैं"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Because lichens lack roots or waxy cuticles and take nutrients/water directly from the atmosphere, high SO2 pollution zones become 'lichen deserts'.",
+        "hi": "लाइकेन SO2 प्रदूषण के प्रति अत्यंत संवेदनशील होते हैं, इसलिए प्रदूषित शहरों में वे नहीं उग पाते और स्वच्छ हवा के संकेतक माने जाते हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q075",
+      "section": "environment",
+      "topic": "seaweed-kappaphycus-benefits",
+      "topicName": {
+        "en": "Coastal Bioeconomy & Seaweed",
+        "hi": "समुद्री शैवाल एवं नीली अर्थव्यवस्था"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "Seaweed farming (such as Kappaphycus alvarezii and Gracilaria along Tamil Nadu and Gujarat coasts) delivers multiple ecological & economic co-benefits. Which is NOT one of them?",
+        "hi": "तटीय भारत में समुद्री शैवाल (Seaweed) की खेती से अनेक पारिस्थितिक व आर्थिक लाभ मिलते हैं। निम्नलिखित में से कौन-सा इसका लाभ नहीं है?"
+      },
+      "options": {
+        "en": [
+          "Extracting carrageenan and agar for food/pharma and bio-stimulants for crops",
+          "Sequestering coastal carbon and absorbing excess nitrogen/phosphorus runoff",
+          "Requiring massive freshwater river irrigation and synthetic urea",
+          "Providing resilient non-capture livelihood for coastal fisherwomen"
+        ],
+        "hi": [
+          "कैरागीनन/अगर और फसल जैव-उत्तेजक प्राप्त करना",
+          "तटीय कार्बन अवशोषण व अतिरिक्त नाइट्रोजन/फॉस्फोरस सोखना",
+          "भारी मात्रा में मीठे नदी जल व सिंथेटिक यूरिया की आवश्यकता होना",
+          "तटीय महिलाओं को वैकल्पिक आजीविका देना"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Marine seaweed requires NO freshwater, NO arable land, and NO synthetic fertiliser — growing directly on seawater nutrients (India even set up a Multipurpose Seaweed Park in Tamil Nadu).",
+        "hi": "समुद्री शैवाल की खेती में मीठे जल, कृषि भूमि या रासायनिक उर्वरक की कोई आवश्यकता नहीं होती।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q076",
+      "section": "environment",
+      "topic": "pm-surya-ghar-rooftop",
+      "topicName": {
+        "en": "Renewable Energy Policy",
+        "hi": "नवीकरणीय ऊर्जा नीति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2024-pattern",
+      "text": {
+        "en": "Under the 'PM Surya Ghar: Muft Bijli Yojana' targeting 1 crore households in India, residential rooftop solar adopters benefit directly from:",
+        "hi": "भारत के 1 करोड़ घरों को लक्षित 'पीएम सूर्य घर: मुफ्त बिजली योजना' के तहत आवासीय छत सौर संयंत्र अपनाने वालों को मुख्यतः क्या लाभ मिलता है?"
+      },
+      "options": {
+        "en": [
+          "Coal stove distribution",
+          "Mandatory disconnection from electricity DISCOM grid forever",
+          "Diesel generator rebates",
+          "Central capital subsidy up to ₹78,000 for 3 kW+ rooftop solar (via National Portal) paired with up to 300 units free monthly power generation and net-metering surplus feed-in"
+        ],
+        "hi": [
+          "कोयला चूल्हा वितरण",
+          "ग्रिड से स्थायी विच्छेदन",
+          "डीजल जनरेटर छूट",
+          "3 kW+ तक ₹78,000 तक केंद्रीय सब्सिडी, प्रतिमाह 300 यूनिट तक मुफ्त बिजली का लाभ और अतिरिक्त बिजली ग्रिड में बेचने की सुविधा"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Launched in 2024 with ₹75,021 crore outlay, the scheme grants CFA of ₹30,000 (1 kW), ₹60,000 (2 kW), and ₹78,000 (3 kW+) directly into beneficiaries' bank accounts.",
+        "hi": "इस योजना में 1 से 3 kW+ रूफटॉप सोलर पर ₹30,000 से ₹78,000 तक की सीधी सब्सिडी और 300 यूनिट तक मुफ्त बिजली का लाभ मिलता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q077",
+      "section": "environment",
+      "topic": "high-seas-bbnj-treaty",
+      "topicName": {
+        "en": "Ocean Governance: BBNJ Treaty",
+        "hi": "उच्च सागर संधि (BBNJ Treaty)"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2024-pattern",
+      "text": {
+        "en": "The landmark UN 'High Seas Treaty' (BBNJ Agreement under UNCLOS, adopted 2023 and signed by India in 2024) specifically governs:",
+        "hi": "UNCLOS के अंतर्गत ऐतिहासिक 'हाई सीज़ संधि' (BBNJ समझौता, जिस पर भारत ने 2024 में हस्ताक्षर किए) किस क्षेत्र के संरक्षण व टिकाऊ उपयोग को विनियमित करती है?"
+      },
+      "options": {
+        "en": [
+          "Conservation and sustainable use of Marine Biological Diversity of Areas Beyond National Jurisdiction (BBNJ — international high seas ~64% of global oceans)",
+          "Private river canals inside cities",
+          "Territorial airspace above capitals",
+          "Articulating Exclusive Economic Zones solely for submarines"
+        ],
+        "hi": [
+          "राष्ट्रीय अधिकार क्षेत्र से परे के क्षेत्रों (High Seas — वैश्विक महासागर का ~64%) की समुद्री जैवविविधता का संरक्षण, समुद्री आनुवंशिक संसाधनों का न्यायसंगत साझाकरण व समुद्री संरक्षित क्षेत्र",
+          "शहरी नहरें",
+          "वायु क्षेत्र",
+          "केवल पनडुब्बी मार्ग"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "BBNJ establishes mechanisms for Area-Based Management Tools (Marine Protected Areas on the High Seas), EIAs beyond 200 nautical miles, and fair benefit-sharing of Marine Genetic Resources.",
+        "hi": "BBNJ संधि राष्ट्रीय सीमाओं (EEZ) से बाहर के अंतरराष्ट्रीय खुले समुद्रों में समुद्री जैवविविधता संरक्षण व आनुवंशिक संसाधनों के नियमन का पहला कानूनी ढांचा है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q078",
+      "section": "environment",
+      "topic": "sacred-groves-names",
+      "topicName": {
+        "en": "Community Conservation: Sacred Groves",
+        "hi": "पवित्र उपवन (Sacred Groves)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2021-pattern",
+      "text": {
+        "en": "In India's traditional biodiversity conservation heritage, what are 'Devrais' in Maharashtra, 'Orans' in Rajasthan, 'Kavu' in Kerala, and 'Law Kyntang' in Meghalaya?",
+        "hi": "महाराष्ट्र में 'देवराई', राजस्थान में 'ओरण', केरल में 'कावु' और मेघालय में 'लॉ किन्टांग' (Law Kyntang) किस परंपरा के स्थानीय नाम हैं?"
+      },
+      "options": {
+        "en": [
+          "Gold coinage weights",
+          "Community-protected Sacred Groves preserving relict endemic flora/fauna out of spiritual reverence",
+          "Terrace rice varieties",
+          "Ancient bronze weapons"
+        ],
+        "hi": [
+          "सोने के सिक्कों का वजन",
+          "धार्मिक व सांस्कृतिक आस्था से समुदायों द्वारा संरक्षित 'पवित्र उपवन' (Sacred Groves)",
+          "चावल की किस्में",
+          "कांस्य हथियार"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Sacred groves (Devrai/Deorai, Oran, Sarna, Kavu, Law Kyntang) act as biodiversity refugia protected by village communities and listed under Community Reserves in WPA.",
+        "hi": "ये सभी भारत के विभिन्न राज्यों में सामुदायिक रूप से संरक्षित 'पवित्र उपवनों' (Sacred Groves) के क्षेत्रीय नाम हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q079",
+      "section": "environment",
+      "topic": "nitrogen-cycle-anammox",
+      "topicName": {
+        "en": "Microbial Nitrogen Transformations",
+        "hi": "नाइट्रोजन चक्र के सूक्ष्मजीव"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2022-pattern",
+      "text": {
+        "en": "Consider the following biological processes in the terrestrial & aquatic Nitrogen Cycle:\n1. Ammonification — Decomposers convert organic nitrogen (proteins/urea) into ammonium (NH4+)\n2. Nitrification — Aerobic bacteria (Nitrosomonas -> Nitrobacter) oxidise ammonia to nitrite (NO2-) and nitrate (NO3-)\n3. Denitrification — Anaerobic bacteria (like Pseudomonas/Thiobacillus) convert nitrates back to N2 gas\nHow many pairs are accurate?",
+        "hi": "नाइट्रोजन चक्र की जैविक प्रक्रियाओं के युग्मों पर विचार करें:\n1. अमोनीकरण — अपघटक जैविक नाइट्रोजन को अमोनिया/अमोनियम में बदलते हैं\n2. नाइट्रीकरण — नाइट्रोसोमोनास व नाइट्रोबैक्टर अमोनिया को नाइट्राइट व नाइट्रेट में ऑक्सीकृत करते हैं\n3. विनाइट्रीकरण — स्यूडोमोनास जैसे अवायवीय जीवाणु नाइट्रेट को वापस नाइट्रोजन गैस (N2) में बदलते हैं\nकितने युग्म सही हैं?"
+      },
+      "options": {
+        "en": [
+          "Only one",
+          "Only two",
+          "All three",
+          "None"
+        ],
+        "hi": [
+          "केवल एक",
+          "केवल दो",
+          "तीनों",
+          "कोई नहीं"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "All three microbial steps accurately represent the classic ecological nitrogen cycle.",
+        "hi": "तीनों सूक्ष्मजीवी चरण नाइट्रोजन चक्र का सटीक वर्णन करते हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q080",
+      "section": "environment",
+      "topic": "loss-and-damage-fund",
+      "topicName": {
+        "en": "UNFCCC Climate Funds",
+        "hi": "UNFCCC जलवायु कोष"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2024-pattern",
+      "text": {
+        "en": "The Loss and Damage Fund, operationalised at COP28 and hosted initially as a Financial Intermediary Fund by the World Bank (with Manila, Philippines chosen as Host Country of its Board), exists to:",
+        "hi": "UNFCCC के तहत स्थापित 'हानि और क्षति कोष' (Loss and Damage Fund — बोर्ड मुख्यालय मनीला) का मुख्य उद्देश्य क्या है?"
+      },
+      "options": {
+        "en": [
+          "Insure private fossil-fuel oil tankers",
+          "Fund Antarctic mineral drilling",
+          "Replace all domestic agriculture subsidies",
+          "Provide financial assistance to developing countries particularly vulnerable to irreversible climate-change harms (both extreme disasters and slow-onset sea-level rise/desertification)"
+        ],
+        "hi": [
+          "तेल टैंकरों का बीमा करना",
+          "अंटार्क्टिक खनन",
+          "कृषि सब्सिडी समाप्त करना",
+          "जलवायु परिवर्तन के अपरिवर्तनीय दुष्प्रभावों (चरम आपदाओं व समुद्र स्तर वृद्धि) से सर्वाधिक प्रभावित विकासशील देशों को वित्तीय सहायता देना"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Loss & Damage addresses unavoidable impacts beyond adaptation limits in vulnerable nations (distinct from mitigation or routine adaptation).",
+        "hi": "हानि और क्षति कोष कमजोर विकासशील देशों को जलवायु आपदाओं से होने वाले वास्तविक व अपरिवर्तनीय नुकसान की भरपाई व पुनर्निर्माण में सहायता देता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q081",
+      "section": "science",
+      "topic": "satellite-webb-infrared",
+      "topicName": {
+        "en": "Space Telescopes & Astronomy",
+        "hi": "अंतरिक्ष दूरबीन एवं खगोल विज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "Why does the James Webb Space Telescope (JWST) observe the earliest distant galaxies primarily in the INFRARED wavelength range rather than visible light?",
+        "hi": "जेम्स वेब स्पेस टेलीस्कोप (JWST) सबसे प्राचीन व दूरस्थ आकाशगंगाओं का निरीक्षण मुख्यतः दृश्य प्रकाश के बजाय अवरक्त (Infrared) तरंगों में क्यों करता है?"
+      },
+      "options": {
+        "en": [
+          "Because cosmic expansion stretches (cosmologically redshifts) ancient ultraviolet/visible light from the early universe into infrared wavelengths, AND infrared penetrates dense cosmic dust clouds",
+          "Infrared passes cleanly through Earth's core",
+          "Visible light does not exist in space",
+          "Infrared travels faster than light"
+        ],
+        "hi": [
+          "क्योंकि ब्रह्मांड के विस्तार (Cosmological Redshift) से प्राचीन आकाशगंगाओं का प्रकाश अवरक्त तरंगों में खिंच जाता है और अवरक्त किरणें घने ब्रह्मांडीय धूल के बादलों को भेद पाती हैं",
+          "अवरक्त किरणें पृथ्वी के आर-पार जाती हैं",
+          "अंतरिक्ष में दृश्य प्रकाश नहीं होता",
+          "अवरक्त तेज चलता है"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Cosmological redshift elongates early starlight into the mid/near-infrared, while longer IR waves pierce opaque interstellar dust around stellar nurseries.",
+        "hi": "ब्रह्मांडीय रेडशिफ्ट के कारण दूरस्थ प्राचीन प्रकाश अवरक्त में बदल जाता है और अवरक्त तरंगें तारों के चारों ओर की धूल को भेद सकती हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q082",
+      "section": "science",
+      "topic": "three-parent-ivf-mt",
+      "topicName": {
+        "en": "Mitochondrial Replacement Therapy",
+        "hi": "माइटोकॉन्ड्रियल रिप्लेसमेंट थेरेपी"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2021-pattern",
+      "text": {
+        "en": "In Mitochondrial Replacement Therapy ('three-parent baby' IVF), why does genetic material from a healthy donor egg remain strictly tiny (~0.1% of total DNA) while eliminating maternal mitochondrial disorders?",
+        "hi": "माइटोकॉन्ड्रियल रिप्लेसमेंट थेरेपी ('तीन-माता-पिता शिशु') में स्वस्थ दाता अंडे से आने वाला डीएनए कुल डीएनए का मात्र ~0.1% होते हुए भी गंभीर आनुवंशिक रोग कैसे रोकता है?"
+      },
+      "options": {
+        "en": [
+          "The donor supplies 99% of nuclear chromosomes",
+          "Nuclear chromosomes (99.9% traits: appearance, height, intellect) come solely from the intended parents, while only the defective cytoplasmic mitochondria (inherited solely via the mother) are replaced with healthy donor mitochondria",
+          "Bacteria replace cell nuclei",
+          "Mitochondria reside inside fathers' blood plasma only"
+        ],
+        "hi": [
+          "दाता 99% गुणसूत्र देता है",
+          "शिशु के 99.9% नाभिकीय गुणसूत्र (रूप, कद आदि) माता-पिता से आते हैं; केवल माता से संचरित होने वाले दोषपूर्ण कोशिकाद्रव्यी माइटोकॉन्ड्रिया को स्वस्थ दाता माइटोकॉन्ड्रिया से बदला जाता है",
+          "जीवाणु नाभिक बदलते हैं",
+          "माइटोकॉन्ड्रिया केवल पिता से आते हैं"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Mitochondria carry 37 maternally inherited genes solely for cellular respiration; replacing defective maternal mitochondria spares the child fatal metabolic disorders while keeping 99.9% nuclear DNA from parents.",
+        "hi": "नाभिकीय DNA (99.9%) जैविक माता-पिता का ही रहता है; केवल ऊर्जा केंद्र माइटोकॉन्ड्रिया (जो सदैव माता से आता है) का स्वस्थ प्रतिस्थापन किया जाता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q083",
+      "section": "science",
+      "topic": "quantum-key-distribution",
+      "topicName": {
+        "en": "Quantum Cryptography (QKD)",
+        "hi": "क्वांटम क्रिप्टोग्राफी (QKD)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2022-pattern",
+      "text": {
+        "en": "Why is Quantum Key Distribution (QKD) — demonstrated by ISRO & DRDO over free space and optical fibre — considered unconditionally tamper-evident against eavesdroppers?",
+        "hi": "ISRO व DRDO द्वारा प्रदर्शित 'क्वांटम की डिस्ट्रीब्यूशन' (QKD) को गुप्त जासूसी के विरुद्ध अभेद्य व छेड़छाड़-पहचानने योग्य क्यों माना जाता है?"
+      },
+      "options": {
+        "en": [
+          "Because photons carry steel locks",
+          "Because fibre cables burn intruders",
+          "Under quantum mechanics, any unauthorised measurement/interception of quantum photon states inevitably disturbs their state (No-Cloning & Wavefunction Collapse), immediately alerting sender and receiver",
+          "Because messages have zero encryption keys"
+        ],
+        "hi": [
+          "फोटॉन में लोहे के ताले होते हैं",
+          "केबल जल जाते हैं",
+          "क्वांटम यांत्रिकी के अनुसार किसी फोटॉन की अनधिकृत माप/ताकझांक उसकी क्वांटम अवस्था को तुरंत विकृत कर देती है, जिससे प्रेषक व प्राप्तकर्ता को जासूसी की तत्काल भनक लग जाती है",
+          "कोई कुंजी नहीं होती"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Unlike classical mathematical encryption vulnerable to future Shor's quantum algorithms, QKD derives security from physics laws (measurement disturbance alerts parties before key use).",
+        "hi": "क्वांटम मापन सिद्धांत (हस्तक्षेप करते ही अवस्था बदल जाना) किसी भी ईव्सड्रॉपर द्वारा कुंजी चुराने के प्रयास को तुरंत उजागर कर देता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q084",
+      "section": "science",
+      "topic": "antimicrobial-bacteriophage",
+      "topicName": {
+        "en": "Bacteriophages & Phage Therapy",
+        "hi": "बैक्टीरियोफेज थेरेपी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "What are 'Bacteriophages' being studied globally (and famously present naturally in Ganga water samples) as targeted allies against antibiotic-resistant bacterial infections?",
+        "hi": "एंटीबायोटिक-प्रतिरोधी जीवाणु संक्रमणों से लड़ने के लिए अध्ययन किए जा रहे 'बैक्टीरियोफेज' (Bacteriophages) वास्तव में क्या होते हैं?"
+      },
+      "options": {
+        "en": [
+          "Beneficial marine seaweeds",
+          "Fungus-killing chemical sprays",
+          "Synthetic heavy metal nanoparticles",
+          "Viruses that specifically infect, replicate inside, and lyse target bacteria without infecting human cells or wiping out beneficial gut flora indiscriminately"
+        ],
+        "hi": [
+          "समुद्री शैवाल",
+          "फफूंदनाशक रसायन",
+          "धातु नैनोकण",
+          "ऐसे विषाणु (Viruses) जो मानव कोशिकाओं या लाभदायक आंत जीवाणुओं को नुकसान पहुंचाए बिना विशिष्ट रोगजनक जीवाणुओं को संक्रमित कर नष्ट करते हैं"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Bacteriophages ('bacteria eaters') are host-specific viruses that target pathogenic bacteria including MDR strains (a rising frontier against AMR).",
+        "hi": "बैक्टीरियोफेज विशेष रूप से केवल विशिष्ट बैक्टीरिया को नष्ट करने वाले विषाणु हैं, जो सुपरबग्स से लड़ने में आशाजनक हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q085",
+      "section": "science",
+      "topic": "lidar-remote-sensing",
+      "topicName": {
+        "en": "LiDAR Technology Applications",
+        "hi": "LiDAR तकनीक के अनुप्रयोग"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2021-pattern",
+      "text": {
+        "en": "How does airborne LiDAR (Light Detection and Ranging) outperform passive optical satellite photography when mapping archaeology or terrain beneath dense tropical forest canopies?",
+        "hi": "घने उष्णकटिबंधीय वनों की छतरी के नीचे भू-आकृति व पुरातात्विक अवशेषों का मानचित्रण करने में LiDAR तकनीक सामान्य ऑप्टिकल उपग्रह तस्वीरों से बेहतर क्यों है?"
+      },
+      "options": {
+        "en": [
+          "LiDAR emits rapid laser pulses whose later returns penetrate tiny gaps between leaves, accurately separating canopy height from bare-earth 3D elevation models even below dense jungle",
+          "LiDAR uses loud sonar waves in outer space",
+          "LiDAR dissolves forest leaves chemically",
+          "LiDAR only works underground in mines"
+        ],
+        "hi": [
+          "LiDAR तेज लेजर स्पंद भेजती है जो पत्तों के सूक्ष्म अंतरालों से गुजरकर वन छतरी व नीचे की वास्तविक 3D भूमि सतह का सटीक मॉडल बनाती है",
+          "सोनार का उपयोग करती है",
+          "पत्ते हटा देती है",
+          "केवल खदान में चलती है"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Multiple-return laser ranging maps both forest vertical biomass structure and micro-topography hidden beneath canopies (widely used in river basin, highway, and heritage surveys).",
+        "hi": "LiDAR के लेजर स्पंद घने वृक्षों की पत्तियों के बीच से भूमि तक पहुंचकर अत्यंत सटीक 3D धरातल मानचित्र (DEM) तैयार करते हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q086",
+      "section": "current",
+      "topic": "ca-constitution-106-womens",
+      "topicName": {
+        "en": "106th Amendment & Governance",
+        "hi": "106वां संशोधन एवं महिला आरक्षण"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "Consider the following statements regarding the 106th Constitutional Amendment Act (Nari Shakti Vandan Adhiniyam):\n1. One-third (33%) horizontal reservation applies to Lok Sabha, State Legislative Assemblies, and the Legislative Assembly of NCT of Delhi.\n2. Its implementation is linked to the delimitation exercise undertaken after the relevant census figures are published, for an initial 15-year period.\nWhich statement(s) is/are correct?",
+        "hi": "106वें संविधान संशोधन अधिनियम (नारी शक्ति वंदन अधिनियम) के संदर्भ में विचार करें:\n1. एक-तिहाई (33%) आरक्षण लोकसभा, राज्य विधानसभाओं व दिल्ली विधानसभा में लागू होगा।\n2. इसका कार्यान्वयन संबंधित जनगणना के आंकड़ों के बाद होने वाले परिसीमन से जुड़ा है व प्रारंभिक अवधि 15 वर्ष निर्धारित है।\nकौन-सा कथन सही है?"
+      },
+      "options": {
+        "en": [
+          "Only 1",
+          "Both 1 and 2",
+          "Only 2",
+          "Neither 1 nor 2"
+        ],
+        "hi": [
+          "केवल 1",
+          "1 और 2 दोनों",
+          "केवल 2",
+          "कोई नहीं"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Both statements match Articles 330A, 332A, 334A, and 239AA (remember it does NOT cover Rajya Sabha or State Legislative Councils).",
+        "hi": "दोनों कथन सही हैं (ध्यान रहे यह राज्यसभा व राज्य विधान परिषदों पर लागू नहीं होता)।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-pyq-q087",
+      "section": "current",
+      "topic": "ca-brics-members-2025",
+      "topicName": {
+        "en": "BRICS Membership Expansion",
+        "hi": "ब्रिक्स सदस्यता विस्तार 2025–26"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "Counting Brazil, Russia, India, China, and South Africa alongside Egypt, Ethiopia, Iran, the UAE (joined Jan 2024), and Indonesia (inducted at Rio Summit July 2025), how many FULL member countries currently belong to BRICS as of India's 18th BRICS Summit (2026)?",
+        "hi": "ब्राजील, रूस, भारत, चीन, दक्षिण अफ्रीका तथा मिस्र, इथियोपिया, ईरान, UAE और इंडोनेशिया (जुलाई 2025 में शामिल) को मिलाकर 2026 के 18वें ब्रिक्स शिखर सम्मेलन तक ब्रिक्स में कुल कितने पूर्ण सदस्य देश हैं?"
+      },
+      "options": {
+        "en": [
+          "6 full members",
+          "8 full members",
+          "10 full members",
+          "15 full members"
+        ],
+        "hi": [
+          "6 पूर्ण सदस्य",
+          "8 पूर्ण सदस्य",
+          "10 पूर्ण सदस्य",
+          "15 पूर्ण सदस्य"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "BRICS grew from 5 to 9 in Jan 2024 (Egypt, Ethiopia, Iran, UAE; Saudi Arabia stayed invited pending confirmation/Brazil 2025 welcomed Indonesia officially as 10th member).",
+        "hi": "इंडोनेशिया के 10वें पूर्ण सदस्य बनने के बाद (ब्राजील, रूस, भारत, चीन, द. अफ्रीका, मिस्र, इथियोपिया, ईरान, UAE, इंडोनेशिया) कुल 10 पूर्ण सदस्य देश हैं।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-pyq-q088",
+      "section": "current",
+      "topic": "ca-union-budget-2026-debt",
+      "topicName": {
+        "en": "Fiscal Path & Debt Anchor 2026",
+        "hi": "केंद्रीय बजट 2026–27 एवं ऋण नीति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "Alongside the 4.3% of GDP fiscal deficit target in Union Budget 2026–27, India's medium-term fiscal strategy pivoted to anchor fiscal policy primarily around reducing:",
+        "hi": "केंद्रीय बजट 2026–27 में 4.3% राजकोषीय घाटे के साथ भारत की मध्यम-अवधि राजकोषीय नीति ने मुख्य रूप से किसे क्रमशः घटाने को प्रमुख मानक (Anchor) बनाया?"
+      },
+      "options": {
+        "en": [
+          "All indirect tax collections to zero",
+          "Agricultural exports to zero",
+          "Foreign tourist arrivals",
+          "Central Government Debt-to-GDP ratio over a multi-year glide path toward ~50%±1% by FY 2030–31"
+        ],
+        "hi": [
+          "अप्रत्यक्ष कर समाप्त करने पर",
+          "कृषि निर्यात शून्य करने पर",
+          "विदेशी पर्यटन रोकने पर",
+          "2030–31 तक केंद्र सरकार के ऋण-जीडीपी अनुपात (Debt-to-GDP) को क्रमिक रूप से लगभग 50%±1% तक लाने पर"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Moving from a rigid single-number annual deficit target toward a multi-year Central Debt-to-GDP glide path (~50% +/- 1% by March 2031) gives cyclical flexibility while anchoring debt sustainability.",
+        "hi": "बजट ढांचे ने 2030–31 तक केंद्र के ऋण-से-जीडीपी अनुपात को लगभग 50±1% तक घटाने के राजकोषीय लक्ष्य को आधार बनाया है।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-pyq-q089",
+      "section": "current",
+      "topic": "ca-upsc-2027-calendar",
+      "topicName": {
+        "en": "National Constitutional Exams",
+        "hi": "संघ लोक सेवा आयोग चक्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "Under Article 316 and Article 320 of the Constitution of India, the Union Public Service Commission (which notified its 2027 Annual Calendar on 20 May 2026) submits its annual report on work done directly to:",
+        "hi": "संविधान के अनुच्छेद 323 के अंतर्गत संघ लोक सेवा आयोग (UPSC) अपने कार्यों की वार्षिक रिपोर्ट सीधे किसे प्रस्तुत करता है?"
+      },
+      "options": {
+        "en": [
+          "The President of India, who causes it (with a memorandum explaining any non-acceptance of advice) to be laid before each House of Parliament",
+          "The Prime Minister's Office",
+          "The Chief Justice of India",
+          "The Speaker of Lok Sabha directly"
+        ],
+        "hi": [
+          "भारत के राष्ट्रपति को, जो सलाह न मानने के कारणों के ज्ञापन सहित इसे संसद के दोनों सदनों के समक्ष रखवाते हैं",
+          "प्रधानमंत्री कार्यालय को",
+          "मुख्य न्यायाधीश को",
+          "सीधे लोकसभा अध्यक्ष को"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Under Article 323(1), UPSC presents its annual report to the President (State PSCs submit to the Governor under Art. 323(2)), reinforcing independent oversight.",
+        "hi": "अनुच्छेद 323(1) के अनुसार UPSC अपना वार्षिक प्रतिवेदन राष्ट्रपति को सौंपता है, जिसे वे संसद के दोनों सदनों के समक्ष रखवाते हैं।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-pyq-q090",
+      "section": "current",
+      "topic": "ca-climate-finance-cop",
+      "topicName": {
+        "en": "International Climate Conferences 2026",
+        "hi": "अंतरराष्ट्रीय जलवायु वार्ता 2026"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "Türkiye assumed the Presidency and hosted the UNFCCC COP31 climate summit in November 2026 at Antalya after extensive diplomatic deadlock-resolution involving which fellow co-bidding country?",
+        "hi": "नवंबर 2026 में अंतालिया (तुर्किये) में आयोजित UNFCCC COP31 की मेजबानी किस अन्य प्रमुख दावेदार देश के साथ कूटनीतिक सहमति के बाद तुर्किये ने संभाली?"
+      },
+      "options": {
+        "en": [
+          "Canada",
+          "Australia (leading the Pacific Island co-bid arrangement)",
+          "Norway",
+          "South Africa"
+        ],
+        "hi": [
+          "कनाडा",
+          "ऑस्ट्रेलिया (प्रशांत द्वीप सह-दावेदारी के संदर्भ में)",
+          "नॉर्वे",
+          "दक्षिण अफ्रीका"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Both Türkiye and Australia had sought the COP31 WEOG presidency slot before Antalya hosted COP31 in November 2026.",
+        "hi": "WEOG क्षेत्रीय समूह की दावेदारी में ऑस्ट्रेलिया के साथ लंबी कूटनीतिक प्रक्रिया के बाद तुर्किये (अंतालिया) ने नवंबर 2026 में COP31 की मेजबानी की।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-pyq-q091",
+      "section": "current",
+      "topic": "ca-atomic-aerb-statutory",
+      "topicName": {
+        "en": "Nuclear Safety & Statutory Status 2025",
+        "hi": "परमाणु सुरक्षा एवं AERB वैधानिकता"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "Historically constituted in November 1983 under an executive notification under the Atomic Energy Act, 1962, which national nuclear safety watchdog was granted explicit independent statutory status by India's 2025 nuclear sector legislative overhaul (SHANTI)?",
+        "hi": "1962 के परमाणु ऊर्जा अधिनियम की अधिसूचना से 1983 में गठित किस परमाणु सुरक्षा नियामक संस्था को 2025 के SHANTI अधिनियम द्वारा स्पष्ट स्वतंत्र वैधानिक दर्जा दिया गया?"
+      },
+      "options": {
+        "en": [
+          "NPCIL",
+          "BARC",
+          "Atomic Energy Regulatory Board (AERB)",
+          "UCIL"
+        ],
+        "hi": [
+          "NPCIL",
+          "BARC",
+          "परमाणु ऊर्जा नियामक बोर्ड (AERB)",
+          "UCIL"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Granting statutory independence to AERB satisfies long-standing CAG/IAEA governance recommendations while facilitating private/JV nuclear expansion.",
+        "hi": "AERB को स्वतंत्र वैधानिक दर्जा मिलने से परमाणु सुरक्षा विनियमन की पारदर्शिता व विश्वसनीयता सुदृढ़ हुई है।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-pyq-q092",
+      "section": "current",
+      "topic": "ca-bioe3-biomanufacturing",
+      "topicName": {
+        "en": "Biotechnology & BioE3 2025–26",
+        "hi": "जैव-विनिर्माण एवं BioE3"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "Which of the following thematic verticals are explicitly prioritised under India's BioE3 (Biotechnology for Economy, Environment, and Employment) policy?\n1. Bio-based chemicals, polymers, and enzymes\n2. Smart proteins and functional foods\n3. Precision biotherapeutics and climate-resilient agriculture\n4. Deep-ocean and space biomanufacturing",
+        "hi": "भारत की BioE3 नीति के अंतर्गत निम्नलिखित में से किन क्षेत्रों को प्राथमिकता दी गई है?\n1. जैव-आधारित रसायन, पॉलीमर और एंजाइम\n2. स्मार्ट प्रोटीन एवं कार्यात्मक खाद्य पदार्थ\n3. सटीक जैव-चिकित्सा और जलवायु-लचीली कृषि\n4. गहरे समुद्र एवं अंतरिक्ष जैव-विनिर्माण\nसही उत्तर चुनें:"
+      },
+      "options": {
+        "en": [
+          "Only 1 and 2",
+          "Only 1, 2 and 3",
+          "Only 2, 3 and 4",
+          "1, 2, 3 and 4"
+        ],
+        "hi": [
+          "केवल 1 और 2",
+          "केवल 1, 2 और 3",
+          "केवल 2, 3 और 4",
+          "1, 2, 3 और 4"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "All four clusters — spanning bio-chemicals, smart proteins, precision therapeutics, climate agriculture, marine & space biomanufacturing — are official DBT BioE3 thematic sectors.",
+        "hi": "DBT की BioE3 नीति के तहत ये सभी चार विषयगत क्षेत्र (जैव-रसायन, स्मार्ट प्रोटीन, प्रिसिजन थेरेपी, जलवायु-अनुकूल कृषि व समुद्री/अंतरिक्ष जैव-विनिर्माण) शामिल हैं।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-pyq-q093",
+      "section": "current",
+      "topic": "ca-nisar-orbit-facts",
+      "topicName": {
+        "en": "ISRO–NASA Cooperation 2025–26",
+        "hi": "ISRO–NASA सहयोग 2025–26"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "From which Indian spaceport and aboard which launch vehicle was the NASA–ISRO NISAR satellite injected into Sun-synchronous orbit on July 30, 2025?",
+        "hi": "30 जुलाई 2025 को NASA–ISRO का निसार (NISAR) उपग्रह भारत के किस प्रक्षेपण केंद्र से और किस रॉकेट द्वारा प्रक्षेपित किया गया?"
+      },
+      "options": {
+        "en": [
+          "Satish Dhawan Space Centre, Sriharikota — GSLV-F16",
+          "Thumba — PSLV-C58",
+          "Chandipur — Agni-V",
+          "Mahendragiri — SSLV-D3"
+        ],
+        "hi": [
+          "सतीश धवन अंतरिक्ष केंद्र, श्रीहरिकोटा — GSLV-F16",
+          "थुम्बा — PSLV-C58",
+          "चांदीपुर — अग्नि-V",
+          "महेंद्रगिरि — SSLV-D3"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "ISRO's GSLV-F16 launched the ~2.4-tonne NISAR Earth-observation satellite from Sriharikota (SHAR) on 30 July 2025.",
+        "hi": "30 जुलाई 2025 को श्रीहरिकोटा के सतीश धवन अंतरिक्ष केंद्र से GSLV-F16 द्वारा निसार (NISAR) का सफल प्रक्षेपण हुआ।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-pyq-q094",
+      "section": "current",
+      "topic": "ca-unesco-india-43-44",
+      "topicName": {
+        "en": "UNESCO India Entries 2024–2025",
+        "hi": "भारत की 43वीं व 44वीं युनेस्को धरोहर"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "Which Indian properties were inscribed sequentially as India's 43rd (July 2024) and 44th (July 2025) UNESCO World Heritage Sites?",
+        "hi": "जुलाई 2024 और जुलाई 2025 में क्रमशः भारत के 43वें और 44वें युनेस्को विश्व धरोहर स्थल के रूप में किन्हें सूचीबद्ध किया गया?"
+      },
+      "options": {
+        "en": [
+          "Santiniketan (43rd) and Nalanda (44th)",
+          "Moidams — Mound-Burial System of Ahom Dynasty in Assam (43rd) and Maratha Military Landscapes of India (44th)",
+          "Dholavira (43rd) and Ramappa Temple (44th)",
+          "Hoysala Temples (43rd) and Ajanta Caves (44th)"
+        ],
+        "hi": [
+          "शांतिनिकेतन व नालंदा",
+          "असम के अहोम राजवंश के मोइदम्स (43वां) और भारत के मराठा सैन्य भूप्रदेश (44वां)",
+          "धोलावीरा व रामप्पा",
+          "होयसल व अजिंठा"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Assam's Moidams became the 43rd site (New Delhi WHC 2024) and the 12-fort Maratha Military Landscapes became the 44th site (Paris WHC 2025).",
+        "hi": "2024 में असम के मोइदम्स (43वां) और 2025 में भारत के मराठा सैन्य भूप्रदेश (44वां) को युनेस्को सूची में शामिल किया गया।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-pyq-q095",
+      "section": "current",
+      "topic": "ca-16th-finance-comm-terms",
+      "topicName": {
+        "en": "16th Finance Commission Timeline",
+        "hi": "16वां वित्त आयोग समयरेखा"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "The recommendations of the 16th Finance Commission (chaired by Dr. Arvind Panagariya under Article 280) apply to which five-year fiscal period?",
+        "hi": "डॉ. अरविंद पनगड़िया की अध्यक्षता वाले 16वें वित्त आयोग की सिफारिशें किस पांच-वर्षीय अवधि के लिए लागू हैं?"
+      },
+      "options": {
+        "en": [
+          "1 April 2021 to 31 March 2026",
+          "1 April 2025 to 31 March 2030",
+          "1 April 2026 to 31 March 2031",
+          "1 April 2027 to 31 March 2032"
+        ],
+        "hi": [
+          "1 अप्रैल 2021 से 31 मार्च 2026",
+          "1 अप्रैल 2025 से 31 मार्च 2030",
+          "1 अप्रैल 2026 से 31 मार्च 2031",
+          "1 अप्रैल 2027 से 31 मार्च 2032"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Following the 15th FC (extended through 2021–2026), the 16th FC award spans 1 April 2026 – 31 March 2031.",
+        "hi": "16वें वित्त आयोग की सिफारिशों की अवधि 1 अप्रैल 2026 से 31 मार्च 2031 तक पांच वर्ष है।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-pyq-q096",
+      "section": "current",
+      "topic": "ca-sabka-bima-statutes",
+      "topicName": {
+        "en": "Insurance Laws Consolidation 2025",
+        "hi": "बीमा कानून संशोधन 2025"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "The Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025 amended which THREE principal statutes simultaneously?",
+        "hi": "सबका बीमा सबकी रक्षा (बीमा कानून संशोधन) अधिनियम, 2025 ने एक साथ किन तीन प्रमुख बीमा कानूनों में संशोधन किया?"
+      },
+      "options": {
+        "en": [
+          "SEBI Act 1992, FEMA 1999, RBI Act 1934",
+          "Customs Act 1962, GST Act 2017, FRBM Act 2003",
+          "Companies Act 2013, Banking Regulation Act 1949, DICGC Act 1961",
+          "Insurance Act 1938, Life Insurance Corporation (LIC) Act 1956, and IRDAI Act 1999"
+        ],
+        "hi": [
+          "SEBI, FEMA और RBI अधिनियम",
+          "सीमा शुल्क व जीएसटी अधिनियम",
+          "कंपनी व बैंकिंग अधिनियम",
+          "बीमा अधिनियम 1938, LIC अधिनियम 1956 और IRDAI अधिनियम 1999"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Enacted in Dec 2025, the Act amended the Insurance Act 1938, LIC Act 1956, and IRDAI Act 1999 to usher in 100% FDI and enhanced policyholder protection.",
+        "hi": "2025 के इस संशोधन अधिनियम ने बीमा अधिनियम 1938, LIC अधिनियम 1956 और IRDAI अधिनियम 1999 तीनों को संशोधित किया।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-pyq-q097",
+      "section": "current",
+      "topic": "ca-mh-karjamafi-agri-2026",
+      "topicName": {
+        "en": "Rural Credit & State Budgets 2026",
+        "hi": "कृषि ऋण एवं राज्य बजट 2026"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "Which state unveiled the Punyashlok Ahilyadevi Holkar Shetkari Karjamafi Yojana offering up to ₹2 lakh crop-loan relief in its FY 2026–27 Budget (March 2026)?",
+        "hi": "मार्च 2026 में अपने 2026–27 बजट में ₹2 लाख तक फसल ऋण राहत देने वाली 'पुण्यश्लोक अहिल्यादेवी होलकर शेतकरी कर्जमाफी योजना' किस राज्य ने घोषित की?"
+      },
+      "options": {
+        "en": [
+          "Maharashtra",
+          "Madhya Pradesh",
+          "Karnataka",
+          "Rajasthan"
+        ],
+        "hi": [
+          "महाराष्ट्र",
+          "मध्य प्रदेश",
+          "कर्नाटक",
+          "राजस्थान"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Maharashtra's FY 2026–27 State Budget announced the Punyashlok Ahilyadevi Holkar Shetkari Karjamafi Yojana (up to ₹2 lakh crop loan relief).",
+        "hi": "महाराष्ट्र सरकार ने मार्च 2026 के बजट में इस ₹2 लाख तक की किसान कर्जमाफी योजना की घोषणा की।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-pyq-q098",
+      "section": "current",
+      "topic": "ca-nobel-peace-unhchr",
+      "topicName": {
+        "en": "Global Human Rights Recognition 2026",
+        "hi": "वैश्विक मानवाधिकार पुरस्कार 2026"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "Navi Pillay, awarded the 2026 Nobel Peace Prize, previously served globally in which prominent UN and international judicial positions?",
+        "hi": "2026 के नोबेल शांति पुरस्कार से सम्मानित नवी पिल्ले (Navi Pillay) पूर्व में किन प्रमुख अंतरराष्ट्रीय न्यायिक व संयुक्त राष्ट्र पदों पर रह चुकी हैं?"
+      },
+      "options": {
+        "en": [
+          "IMF Managing Director and WTO Chair",
+          "UN High Commissioner for Human Rights (2008–2014) and Judge/President of the International Criminal Tribunal for Rwanda (plus ICJ ad-hoc judge)",
+          "NATO Secretary-General",
+          "OPEC Executive Secretary"
+        ],
+        "hi": [
+          "IMF प्रबंध निदेशक",
+          "संयुक्त राष्ट्र मानवाधिकार उच्चायुक्त (UNHCHR, 2008–14) तथा रवांडा हेतु अंतरराष्ट्रीय आपराधिक न्यायाधिकरण की न्यायाधीश/अध्यक्ष",
+          "नाटो महासचिव",
+          "ओपेक सचिव"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "South African jurist Navi Pillay served on South Africa's High Court, led the ICTR, served on the ICC, and was UN High Commissioner for Human Rights (2008–2014) before receiving the 2026 Nobel Peace Prize.",
+        "hi": "दक्षिण अफ्रीकी न्यायविद नवी पिल्ले UN मानवाधिकार उच्चायुक्त और रवांडा अंतरराष्ट्रीय न्यायाधिकरण की अध्यक्ष रह चुकी हैं।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-pyq-q099",
+      "section": "current",
+      "topic": "ca-nvs03-gslv-oct2026",
+      "topicName": {
+        "en": "Indian Navigation Launches 2026",
+        "hi": "भारतीय नौवहन उपग्रह प्रक्षेपण 2026"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "What technical improvement distinguishes India's second-generation NavIC satellites (such as NVS-01 and NVS-03 launched Oct 2026) compared to the original IRNSS-1 series?",
+        "hi": "मूल IRNSS-1 श्रृंखला की तुलना में भारत के दूसरी पीढ़ी के NavIC उपग्रहों (जैसे NVS-01 व अक्टूबर 2026 में प्रक्षेपित NVS-03) की प्रमुख तकनीकी विशेषता क्या है?"
+      },
+      "options": {
+        "en": [
+          "Orbiting the planet Mars",
+          "Operating strictly without atomic clocks",
+          "Addition of a new civilian L1 navigation signal band (improving smartphone & wearable compatibility) alongside an indigenous Rubidium atomic clock",
+          "Broadcasting commercial television channels only"
+        ],
+        "hi": [
+          "मंगल ग्रह की कक्षा",
+          "बिना परमाणु घड़ी के संचालन",
+          "स्मार्टफोन व वियरेबल्स के अनुकूल नया सिविलियन L1 सिग्नल बैंड तथा स्वदेशी रुबिडियम परमाणु घड़ी का समावेश",
+          "केवल टीवी प्रसारण"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Second-generation NVS series adds civilian L1 frequency compatibility (widely supported in consumer chipsets alongside L5/S bands) and indigenous Rubidium atomic clocks developed by SAC Ahmedabad.",
+        "hi": "दूसरी पीढ़ी के NVS उपग्रहों में L1 सिविलियन सिग्नल (स्मार्टफोन उपयोग हेतु) और स्वदेशी रुबिडियम परमाणु घड़ी जोड़ी गई है।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-pyq-q100",
+      "section": "current",
+      "topic": "ca-classical-languages-oct24",
+      "topicName": {
+        "en": "Cultural Policy & Classical Languages",
+        "hi": "सांस्कृतिक नीति व शास्त्रीय भाषाएं"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "Following the Union Cabinet's October 2024 expansion adding Marathi, Pali, Prakrit, Assamese, and Bengali, how many languages in India hold official 'Classical Language' status?",
+        "hi": "अक्टूबर 2024 में मराठी, पाली, प्राकृत, असमिया और बंगाली को जोड़े जाने के बाद भारत में अब कुल कितनी भाषाओं को 'शास्त्रीय भाषा' (Classical Language) का आधिकारिक दर्जा प्राप्त है?"
+      },
+      "options": {
+        "en": [
+          "6 languages",
+          "9 languages",
+          "22 languages",
+          "11 languages"
+        ],
+        "hi": [
+          "6 भाषाएं",
+          "9 भाषाएं",
+          "22 भाषाएं",
+          "11 भाषाएं"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Adding 5 languages in Oct 2024 to the existing 6 (Tamil, Sanskrit, Kannada, Telugu, Malayalam, Odia) took India's Classical Languages count to 11.",
+        "hi": "6 पुरानी शास्त्रीय भाषाओं में अक्टूबर 2024 की 5 नई भाषाएं जुड़ने से कुल संख्या 11 हो गई है (जबकि 8वीं अनुसूची में 22 भाषाएं हैं)।"
+      },
+      "asOf": "2026-12"
+    }
+  ]
+}

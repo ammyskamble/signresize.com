@@ -1,0 +1,935 @@
+{
+  "id": "upsc-prelims-polity-sectional-test",
+  "slug": "polity-governance-sectional-test",
+  "exam": "upsc-prelims",
+  "examTitle": {
+    "en": "UPSC Civil Services Prelims",
+    "hi": "यूपीएससी सिविल सेवा प्रारंभिक परीक्षा"
+  },
+  "title": {
+    "en": "UPSC Prelims Polity & Governance Sectional Test (25 Qs)",
+    "hi": "यूपीएससी प्रारंभिक परीक्षा राजव्यवस्था एवं शासन सेक्शनल टेस्ट (25 प्रश्न)"
+  },
+  "subtitle": {
+    "en": "25 questions · 50 marks · 30 minutes · +2 / −0.67 per wrong answer · EN & HI",
+    "hi": "25 प्रश्न · 50 अंक · 30 मिनट · प्रत्येक गलत उत्तर पर −0.67 · अंग्रेज़ी व हिंदी"
+  },
+  "type": "sectional",
+  "durationMin": 30,
+  "marksPerCorrect": 2,
+  "negativeMark": 0.6666666666666666,
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "UPSC",
+  "sections": [
+    {
+      "id": "polity",
+      "name": {
+        "en": "Polity & Governance",
+        "hi": "राजव्यवस्था एवं शासन"
+      },
+      "questionCount": 25
+    }
+  ],
+  "categories": [
+    {
+      "id": "GEN",
+      "label": {
+        "en": "General",
+        "hi": "सामान्य"
+      },
+      "cutoff": 23.16
+    },
+    {
+      "id": "EWS",
+      "label": {
+        "en": "EWS",
+        "hi": "आर्थिक रूप से कमज़ोर वर्ग (EWS)"
+      },
+      "cutoff": 22.34
+    },
+    {
+      "id": "OBC",
+      "label": {
+        "en": "OBC",
+        "hi": "अन्य पिछड़ा वर्ग (OBC)"
+      },
+      "cutoff": 23.0
+    },
+    {
+      "id": "SC",
+      "label": {
+        "en": "SC",
+        "hi": "अनुसूचित जाति (SC)"
+      },
+      "cutoff": 21.0
+    },
+    {
+      "id": "ST",
+      "label": {
+        "en": "ST",
+        "hi": "अनुसूचित जनजाति (ST)"
+      },
+      "cutoff": 20.66
+    }
+  ],
+  "cutoffNote": {
+    "en": "Proportionally scaled target (out of 50) for a 25-question sectional test, derived from official UPSC CSE 2025 GS Paper I cut-offs (/200). Verify PDFs on upsc.gov.in.",
+    "hi": "25 प्रश्नों (50 अंक) के सेक्शनल टेस्ट हेतु UPSC CSE 2025 GS पेपर-I कट-ऑफ़ (200 में से) का आनुपातिक लक्ष्य। आधिकारिक PDF upsc.gov.in पर देखें।"
+  },
+  "questions": [
+    {
+      "id": "upsc-pol-s01",
+      "section": "polity",
+      "topic": "preamble-basic-structure",
+      "topicName": {
+        "en": "Constitution & Basic Structure",
+        "hi": "संविधान एवं मूल ढांचा"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Which phrase was added to the Preamble of the Indian Constitution by the 42nd Constitutional Amendment Act, 1976 alongside 'Socialist' and 'Integrity'?",
+        "hi": "42वें संविधान संशोधन अधिनियम, 1976 द्वारा 'समाजवादी' और 'अखंडता' के साथ प्रस्तावना में कौन-सा शब्द जोड़ा गया?"
+      },
+      "options": {
+        "en": [
+          "Secular",
+          "Democratic",
+          "Republic",
+          "Federal"
+        ],
+        "hi": [
+          "पंथनिरपेक्ष",
+          "लोकतांत्रिक",
+          "गणराज्य",
+          "संघीय"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The 42nd Amendment (1976) inserted three words into the Preamble: Socialist, Secular, and Integrity.",
+        "hi": "42वें संशोधन (1976) द्वारा प्रस्तावना में समाजवादी, पंथनिरपेक्ष और अखंडता तीन शब्द जोड़े गए।"
+      }
+    },
+    {
+      "id": "upsc-pol-s02",
+      "section": "polity",
+      "topic": "parliament-privileges",
+      "topicName": {
+        "en": "Parliament & Procedures",
+        "hi": "संसद एवं कार्यप्रणाली"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "With reference to No-Confidence Motion in the Indian Parliament:\n1. There is no explicit mention of 'No-Confidence Motion' in the Constitution; its procedure flows from Rule 198 of the Rules of Procedure and Conduct of Business in Lok Sabha.\n2. It requires the support of at least 50 members to be admitted and can ONLY be moved in the Lok Sabha.\nWhich statement(s) is/are correct?",
+        "hi": "संसद में अविश्वास प्रस्ताव (No-Confidence Motion) के संदर्भ में:\n1. संविधान में 'अविश्वास प्रस्ताव' शब्द का स्पष्ट उल्लेख नहीं है; यह लोकसभा नियम 198 के तहत चलता है।\n2. इसे स्वीकार करने हेतु कम से कम 50 सदस्यों का समर्थन आवश्यक है और इसे केवल लोकसभा में ही लाया जा सकता है।\nकौन-सा कथन सही है?"
+      },
+      "options": {
+        "en": [
+          "Only 1",
+          "Both 1 and 2",
+          "Only 2",
+          "Neither 1 nor 2"
+        ],
+        "hi": [
+          "केवल 1",
+          "1 और 2 दोनों",
+          "केवल 2",
+          "कोई नहीं"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Article 75(3) establishes collective responsibility to the Lok Sabha; Rule 198 specifies the 50-member admission threshold for No-Confidence Motions strictly in Lok Sabha.",
+        "hi": "दोनों कथन सही हैं: अनुच्छेद 75(3) सामूहिक उत्तरदायित्व तय करता है और नियम 198 लोकसभा में 50 सदस्यों के समर्थन से अविश्वास प्रस्ताव की प्रक्रिया तय करता है।"
+      }
+    },
+    {
+      "id": "upsc-pol-s03",
+      "section": "polity",
+      "topic": "fundamental-rights-writs",
+      "topicName": {
+        "en": "Fundamental Rights & Writs",
+        "hi": "मौलिक अधिकार एवं रिट"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Which writ literally means 'by what authority' and is issued by a court to enquire into the legality of a person's claim to a public office?",
+        "hi": "कौन-सी रिट का शाब्दिक अर्थ 'किस प्राधिकार से' है और किसी सार्वजनिक पद पर व्यक्ति के दावे की वैधता जांचने हेतु जारी की जाती है?"
+      },
+      "options": {
+        "en": [
+          "Certiorari",
+          "Prohibition",
+          "Quo-Warranto",
+          "Mandamus"
+        ],
+        "hi": [
+          "उत्प्रेषण",
+          "प्रतिषेध",
+          "अधिकार-पृच्छा (Quo-Warranto)",
+          "परमादेश"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Quo-Warranto prevents illegal usurpation of a substantive public office of permanent character.",
+        "hi": "अधिकार-पृच्छा (Quo-Warranto) सार्वजनिक पद पर अवैध कब्जे की जांच हेतु जारी की जाती है।"
+      }
+    },
+    {
+      "id": "upsc-pol-s04",
+      "section": "polity",
+      "topic": "emergency-356",
+      "topicName": {
+        "en": "Emergency Provisions",
+        "hi": "आपातकालीन प्रावधान"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "In S.R. Bommai vs Union of India (1994), what key doctrine did the Supreme Court lay down regarding President's Rule under Article 356?",
+        "hi": "एस.आर. बोम्मई बनाम भारत संघ (1994) वाद में अनुच्छेद 356 के तहत राष्ट्रपति शासन पर सर्वोच्च न्यायालय ने क्या सिद्धांत दिया?"
+      },
+      "options": {
+        "en": [
+          "Presidential satisfaction is beyond judicial review",
+          "Article 356 can run indefinitely without Parliament approval",
+          "Governors may dismiss Chief Ministers without a floor test in any circumstance",
+          "Proclamation under Article 356 is subject to judicial review, and the Assembly should not be dissolved until Parliament approves the proclamation"
+        ],
+        "hi": [
+          "राष्ट्रपति की संतुष्टि न्यायिक समीक्षा से परे है",
+          "संसद मंजूरी के बिना यह अनिश्चितकाल तक लागू रह सकता है",
+          "राज्यपाल बहुमत परीक्षण के बिना मुख्यमंत्री को हटा सकते हैं",
+          "अनुच्छेद 356 की उद्घोषणा न्यायिक समीक्षा के अधीन है और संसद की मंजूरी से पहले विधानसभा भंग नहीं की जानी चाहिए"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "S.R. Bommai established strict judicial review over Art. 356 and mandated the floor test in the Legislative Assembly.",
+        "hi": "एस.आर. बोम्मई निर्णय ने अनुच्छेद 356 पर न्यायिक समीक्षा और सदन के पटल पर बहुमत परीक्षण अनिवार्य ठहराया।"
+      }
+    },
+    {
+      "id": "upsc-pol-s05",
+      "section": "polity",
+      "topic": "dpsp-amendments",
+      "topicName": {
+        "en": "Directive Principles (DPSP)",
+        "hi": "नीति निदेशक तत्व"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Which Article of the Directive Principles of State Policy directs the State to endeavour to secure a Uniform Civil Code (UCC) throughout India?",
+        "hi": "राज्य के नीति निदेशक तत्वों का कौन-सा अनुच्छेद पूरे भारत में एकसमान नागरिक संहिता (UCC) लागू करने का प्रयास करने का निर्देश देता है?"
+      },
+      "options": {
+        "en": [
+          "Article 44",
+          "Article 40",
+          "Article 48",
+          "Article 51"
+        ],
+        "hi": [
+          "अनुच्छेद 44",
+          "अनुच्छेद 40",
+          "अनुच्छेद 48",
+          "अनुच्छेद 51"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Article 44 directs the State to endeavour to secure for citizens a Uniform Civil Code throughout the territory of India.",
+        "hi": "अनुच्छेद 44 पूरे भारत में समान नागरिक संहिता (UCC) से संबंधित है।"
+      }
+    },
+    {
+      "id": "upsc-pol-s06",
+      "section": "polity",
+      "topic": "governor-clemency",
+      "topicName": {
+        "en": "Executive & Pardoning Powers",
+        "hi": "कार्यपालिका एवं क्षमादान शक्ति"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Comparing Article 72 (President) and Article 161 (Governor) on pardoning powers, which statement is accurate?",
+        "hi": "अनुच्छेद 72 (राष्ट्रपति) और अनुच्छेद 161 (राज्यपाल) की क्षमादान शक्तियों की तुलना में कौन-सा कथन सही है?"
+      },
+      "options": {
+        "en": [
+          "Both the President and Governor can pardon death sentences and court-martial sentences",
+          "Only the President can pardon sentences inflicted by a Court Martial and completely pardon a death sentence (while a Governor can suspend/remit/commute a death sentence on a State law)",
+          "Governors can pardon offences against Union laws unilaterally",
+          "Neither can commute rigorous imprisonment"
+        ],
+        "hi": [
+          "राष्ट्रपति और राज्यपाल दोनों मृत्युदंड व कोर्ट मार्शल की सजा क्षमा कर सकते हैं",
+          "केवल राष्ट्रपति कोर्ट मार्शल की सजा व मृत्युदंड को पूर्णतः क्षमा कर सकते हैं (राज्यपाल राज्य विधि के अंतर्गत मृत्युदंड को निलंबित/परिहार/लघुकरण कर सकते हैं, पूर्ण क्षमा नहीं)",
+          "राज्यपाल संघ सूची के अपराध भी क्षमा कर सकते हैं",
+          "दोनों सजा कम नहीं कर सकते"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Governor under Art. 161 has no power over Court Martial sentences and cannot grant complete pardon for death sentence, though suspension/remission/commutation apply to State law sentences.",
+        "hi": "केवल राष्ट्रपति को कोर्ट मार्शल व मृत्युदंड की पूर्ण क्षमा का अधिकार है; राज्यपाल राज्य कानून के तहत मृत्युदंड में लघुकरण/परिहार/निलंबन कर सकते हैं।"
+      }
+    },
+    {
+      "id": "upsc-pol-s07",
+      "section": "polity",
+      "topic": "speaker-protem",
+      "topicName": {
+        "en": "Lok Sabha Presiding Officers",
+        "hi": "लोकसभा पीठासीन अधिकारी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "What is the primary constitutional duty of the Speaker Pro Tem appointed at the start of a newly elected Lok Sabha?",
+        "hi": "नवनिर्वाचित लोकसभा के प्रारंभ में नियुक्त प्रोटेम स्पीकर (अस्थायी अध्यक्ष) का मुख्य कार्य क्या होता है?"
+      },
+      "options": {
+        "en": [
+          "Drafting the Union Budget",
+          "Chairing the Public Accounts Committee",
+          "Administering the oath/affirmation to newly elected MPs and conducting the election of the regular Speaker",
+          "Recommending dissolution to the EC"
+        ],
+        "hi": [
+          "केंद्रीय बजट तैयार करना",
+          "लोक लेखा समिति की अध्यक्षता करना",
+          "नवनिर्वाचित सांसदों को शपथ दिलाना और नियमित अध्यक्ष (Speaker) के चुनाव का संचालन करना",
+          "चुनाव आयोग को भंग करने की सिफारिश करना"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Usually the senior-most Lok Sabha member is appointed Speaker Pro Tem by the President to swear in new MPs and preside over the Speaker's election.",
+        "hi": "राष्ट्रपति द्वारा नियुक्त प्रोटेम स्पीकर नए सांसदों को शपथ दिलाते हैं और नए अध्यक्ष का चुनाव कराते हैं।"
+      }
+    },
+    {
+      "id": "upsc-pol-s08",
+      "section": "polity",
+      "topic": "schedule-five-six",
+      "topicName": {
+        "en": "Fifth & Sixth Schedules",
+        "hi": "पांचवीं एवं छठी अनुसूची"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "The Sixth Schedule of the Indian Constitution deals with the administration of Autonomous District Councils in which group of states?",
+        "hi": "भारतीय संविधान की छठी अनुसूची किन चार पूर्वोत्तर राज्यों में स्वायत्त जिला परिषदों के प्रशासन से संबंधित है?"
+      },
+      "options": {
+        "en": [
+          "Mizoram, Nagaland, Sikkim, and Assam",
+          "Assam, Nagaland, Manipur, and Arunachal Pradesh",
+          "Sikkim, Tripura, Manipur, and Meghalaya",
+          "Assam, Meghalaya, Tripura, and Mizoram"
+        ],
+        "hi": [
+          "मिजोरम, नागालैंड, सिक्किम और असम",
+          "असम, नागालैंड, मणिपुर और अरुणाचल प्रदेश",
+          "सिक्किम, त्रिपुरा, मणिपुर और मेघालय",
+          "असम, मेघालय, त्रिपुरा और मिजोरम"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Sixth Schedule covers tribal areas in four states: Assam, Meghalaya, Tripura, and Mizoram (mnemonic: AMTM).",
+        "hi": "छठी अनुसूची असम, मेघालय, त्रिपुरा और मिजोरम (AMTM) राज्यों के जनजातीय क्षेत्रों पर लागू होती है।"
+      }
+    },
+    {
+      "id": "upsc-pol-s09",
+      "section": "polity",
+      "topic": "supreme-court-collegium",
+      "topicName": {
+        "en": "Supreme Court Jurisdiction",
+        "hi": "सर्वोच्च न्यायालय का क्षेत्राधिकार"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Under Article 143 of the Constitution, what advisory jurisdiction does the Supreme Court exercise?",
+        "hi": "संविधान के अनुच्छेद 143 के अंतर्गत सर्वोच्च न्यायालय के परामर्शदात्री क्षेत्राधिकार का क्या स्वरूप है?"
+      },
+      "options": {
+        "en": [
+          "Advisory opinion tendered to the President upon reference of a question of law/fact of public importance (not binding on the President)",
+          "Binding advice triggered by any State Governor",
+          "Mandatory clearance of every Private Member Bill",
+          "Automatic review of High Court Bar elections"
+        ],
+        "hi": [
+          "लोक महत्व के विधि/तथ्य प्रश्न पर राष्ट्रपति को दिया गया परामर्श (जो राष्ट्रपति पर बाध्यकारी नहीं होता)",
+          "किसी भी राज्यपाल द्वारा मांगा गया बाध्यकारी परामर्श",
+          "हर निजी विधेयक की अनिवार्य जांच",
+          "उच्च न्यायालय चुनावों की समीक्षा"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Under Article 143, the President may refer questions of public importance or pre-Constitution treaties to the SC; the Court's opinion is advisory, not binding.",
+        "hi": "अनुच्छेद 143 के तहत राष्ट्रपति लोक महत्व के प्रश्न पर सर्वोच्च न्यायालय से परामर्श मांग सकते हैं; यह राय बाध्यकारी नहीं होती।"
+      }
+    },
+    {
+      "id": "upsc-pol-s10",
+      "section": "polity",
+      "topic": "cag-independence",
+      "topicName": {
+        "en": "Constitutional Functionaries",
+        "hi": "संवैधानिक पदाधिकारी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Once the Comptroller and Auditor General (CAG) leaves office, what constitutional restriction applies under Article 148(4)?",
+        "hi": "नियंत्रक एवं महालेखापरीक्षक (CAG) के पदमुक्त होने के बाद अनुच्छेद 148(4) के तहत कौन-सा संवैधानिक प्रतिबंध लागू होता है?"
+      },
+      "options": {
+        "en": [
+          "They must join the Rajya Sabha within 6 months",
+          "They are NOT eligible for further office either under the Government of India or under the Government of any State",
+          "They cannot write academic books",
+          "They automatically chair the Finance Commission"
+        ],
+        "hi": [
+          "उन्हें 6 माह में राज्यसभा सदस्य बनना होगा",
+          "वे भारत सरकार या किसी राज्य सरकार के अधीन किसी अन्य पद के पात्र नहीं होते",
+          "वे पुस्तक नहीं लिख सकते",
+          "वे स्वतः वित्त आयोग के अध्यक्ष बनते हैं"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Article 148(4) bars a retired CAG from any subsequent Union or State government office to safeguard audit independence.",
+        "hi": "लेखापरीक्षा की स्वतंत्रता बनाए रखने हेतु अनुच्छेद 148(4) सेवानिवृत्त CAG को केंद्र या राज्य सरकार के अधीन किसी अन्य पद से रोकता है।"
+      }
+    },
+    {
+      "id": "upsc-pol-s11",
+      "section": "polity",
+      "topic": "eleventh-twelfth-schedules",
+      "topicName": {
+        "en": "Local Self-Government",
+        "hi": "स्थानीय स्वशासन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "How many functional subjects are listed in the Eleventh Schedule (Panchayats, 73rd Amendment) and Twelfth Schedule (Municipalities, 74th Amendment) respectively?",
+        "hi": "संविधान की ग्यारहवीं अनुसूची (पंचायतें) और बारहवीं अनुसूची (नगरपालिकाएं) में क्रमशः कितने कार्यविषय (Subjects) सूचीबद्ध हैं?"
+      },
+      "options": {
+        "en": [
+          "22 and 14",
+          "18 and 29",
+          "29 and 18",
+          "30 and 20"
+        ],
+        "hi": [
+          "22 और 14",
+          "18 और 29",
+          "29 और 18",
+          "30 और 20"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "73rd Amendment added the 11th Schedule with 29 subjects (Art. 243G); 74th Amendment added the 12th Schedule with 18 subjects (Art. 243W).",
+        "hi": "ग्यारहवीं अनुसूची में 29 विषय (अनुच्छेद 243G) तथा बारहवीं अनुसूची में 18 विषय (अनुच्छेद 243W) हैं।"
+      }
+    },
+    {
+      "id": "upsc-pol-s12",
+      "section": "polity",
+      "topic": "anti-defection-whip",
+      "topicName": {
+        "en": "Tenth Schedule & Anti-Defection",
+        "hi": "दसवीं अनुसूची एवं दल-बदल कानून"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Under the Tenth Schedule, a nominated member of Parliament becomes disqualified if they join any political party AFTER the expiry of:",
+        "hi": "दसवीं अनुसूची के अंतर्गत संसद का कोई मनोनीत सदस्य शपथ ग्रहण की तारीख से कितने समय बाद किसी राजनीतिक दल में शामिल होने पर अयोग्य हो जाता है?"
+      },
+      "options": {
+        "en": [
+          "One month from taking seat",
+          "Immediately on taking oath without any grace window",
+          "Twelve months from nomination",
+          "Six months from the date on which they take their seat"
+        ],
+        "hi": [
+          "सीट ग्रहण करने के 1 माह बाद",
+          "बिना किसी अवधि के तुरंत",
+          "नामांकन से 12 महीने बाद",
+          "सीट ग्रहण करने की तारीख से 6 महीने बीतने के बाद"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Under Para 2(3) of the Tenth Schedule, a nominated member may join a party within 6 months of taking seat, after which joining any party incurs disqualification.",
+        "hi": "दसवीं अनुसूची के अनुसार मनोनीत सदस्य सीट ग्रहण करने के 6 महीने के भीतर किसी दल में शामिल हो सकते हैं; 6 महीने बाद शामिल होने पर अयोग्यता लागू होती है।"
+      }
+    },
+    {
+      "id": "upsc-pol-s13",
+      "section": "polity",
+      "topic": "article-312-ais",
+      "topicName": {
+        "en": "All India Services",
+        "hi": "अखिल भारतीय सेवाएं"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Under Article 312, Parliament can create a new All-India Service (common to the Union and the States) ONLY after a resolution is passed by:",
+        "hi": "अनुच्छेद 312 के अंतर्गत संसद नई अखिल भारतीय सेवा का सृजन किसके द्वारा विशेष बहुमत से संकल्प पारित होने पर ही कर सकती है?"
+      },
+      "options": {
+        "en": [
+          "Rajya Sabha supported by not less than two-thirds of members present and voting",
+          "Lok Sabha by simple majority",
+          "All State Assemblies unanimously",
+          "NITI Aayog Governing Council"
+        ],
+        "hi": [
+          "राज्यसभा द्वारा उपस्थित और मतदान करने वाले कम से कम दो-तिहाई (2/3) सदस्यों के बहुमत से",
+          "लोकसभा के साधारण बहुमत से",
+          "सभी विधानसभाओं द्वारा सर्वसम्मति से",
+          "नीति आयोग द्वारा"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Article 312 assigns this exclusive federal power to the Rajya Sabha (>=2/3 present and voting) to protect State interests.",
+        "hi": "अनुच्छेद 312 में नई अखिल भारतीय सेवा के सृजन का विशेष अधिकार राज्यसभा (उपस्थित व मतदान के 2/3 बहुमत) को दिया गया है।"
+      }
+    },
+    {
+      "id": "upsc-pol-s14",
+      "section": "polity",
+      "topic": "const-amendment-types",
+      "topicName": {
+        "en": "Amending the Constitution",
+        "hi": "संविधान संशोधन प्रक्रिया"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Which of the following matters requires ratification by NOT less than half of the State Legislatures in addition to a special majority of Parliament under Article 368?",
+        "hi": "अनुच्छेद 368 के तहत निम्नलिखित में से किस विषय में संसद के विशेष बहुमत के साथ कम से कम आधे राज्यों की विधानसभाओं का अनुसमर्थन (Ratification) आवश्यक है?"
+      },
+      "options": {
+        "en": [
+          "Creation of a new State under Article 3",
+          "Manner of election of the President or representation of States in Parliament (4th Schedule)",
+          "Changes in Fundamental Rights (Part III) alone",
+          "Official language regulations under Part XVII"
+        ],
+        "hi": [
+          "अनुच्छेद 3 के तहत नए राज्य का निर्माण",
+          "राष्ट्रपति के निर्वाचन की रीति या संसद में राज्यों के प्रतिनिधित्व (चौथी अनुसूची) में बदलाव",
+          "केवल भाग III के मौलिक अधिकारों में संशोधन",
+          "राजभाषा नियम"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Federal provisions listed in the proviso to Article 368(2) — Presidential election, executive power extent, SC/HCs, 7th Schedule Lists, State representation in Parliament, and Art. 368 itself — need >=50% State ratification.",
+        "hi": "अनुच्छेद 368(2) के परंतुक के तहत राष्ट्रपति चुनाव रीति, सर्वोच्च/उच्च न्यायालय, 7वीं अनुसूची व संसद में राज्यों के प्रतिनिधित्व हेतु आधे राज्यों का अनुसमर्थन आवश्यक है।"
+      }
+    },
+    {
+      "id": "upsc-pol-s15",
+      "section": "polity",
+      "topic": "interstate-water-262",
+      "topicName": {
+        "en": "Inter-State Water Disputes",
+        "hi": "अंतरराज्यीय जल विवाद"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Under Article 262 of the Constitution, Parliament may by law bar the jurisdiction of the Supreme Court and all other courts in respect of:",
+        "hi": "संविधान के अनुच्छेद 262 के अंतर्गत संसद कानून बनाकर किस विषय में सर्वोच्च न्यायालय सहित सभी न्यायालयों के अधिकार क्षेत्र को वर्जित कर सकती है?"
+      },
+      "options": {
+        "en": [
+          "Boundary demarcation of Union Territories",
+          "Election petitions of Governors",
+          "Any dispute or complaint with respect to the use, distribution, or control of waters of any inter-State river or river valley",
+          "Disputes between municipalities"
+        ],
+        "hi": [
+          "केंद्रशासित प्रदेशों की सीमा निर्धारण",
+          "राज्यपालों की चुनाव याचिकाएं",
+          "अंतरराज्यीय नदी या नदी घाटी के जल के उपयोग, वितरण या नियंत्रण से जुड़े किसी भी विवाद में",
+          "नगरपालिका विवाद"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Article 262 enables the Inter-State River Water Disputes Act, 1956, creating water tribunals outside ordinary court jurisdiction.",
+        "hi": "अनुच्छेद 262 अंतरराज्यीय नदी जल विवादों (Inter-State Water Disputes Act, 1956) के न्यायनिर्णयन से संबंधित है।"
+      }
+    },
+    {
+      "id": "upsc-pol-s16",
+      "section": "polity",
+      "topic": "rti-cic-status",
+      "topicName": {
+        "en": "Statutory & Regulatory Bodies",
+        "hi": "वैधानिक एवं नियामक संस्थाएं"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "The Central Vigilance Commission (CVC), established on the recommendations of the Santhanam Committee (1964), was conferred statutory status in which year?",
+        "hi": "संथानम समिति (1964) की सिफारिश पर गठित केंद्रीय सतर्कता आयोग (CVC) को किस वर्ष वैधानिक दर्जा प्रदान किया गया?"
+      },
+      "options": {
+        "en": [
+          "1964",
+          "1988",
+          "2013",
+          "2003"
+        ],
+        "hi": [
+          "1964",
+          "1988",
+          "2013",
+          "2003"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Created by executive resolution in 1964, CVC received statutory status through the CVC Act, 2003.",
+        "hi": "1964 में कार्यकारी प्रस्ताव से गठित CVC को वर्ष 2003 में 'केंद्रीय सतर्कता आयोग अधिनियम, 2003' द्वारा वैधानिक दर्जा मिला।"
+      }
+    },
+    {
+      "id": "upsc-pol-s17",
+      "section": "polity",
+      "topic": "public-interest-litigation",
+      "topicName": {
+        "en": "Judicial Review & PIL",
+        "hi": "न्यायिक समीक्षा एवं जनहित याचिका"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Who among the following former Chief Justices of India are most prominently credited as pioneers of Public Interest Litigation (PIL) in the late 1970s–1980s?",
+        "hi": "1970–80 के दशक में भारत में जनहित याचिका (PIL) के अग्रदूत के रूप में किन पूर्व न्यायाधीशों को प्रमुख श्रेय दिया जाता है?"
+      },
+      "options": {
+        "en": [
+          "Justice P.N. Bhagwati and Justice V.R. Krishna Iyer",
+          "Justice H.R. Khanna and Justice A.N. Ray",
+          "Justice B.N. Rau and Justice M. Hidayatullah",
+          "Justice K. Subba Rao and Justice Y.V. Chandrachud"
+        ],
+        "hi": [
+          "न्यायमूर्ति पी.एन. भगवती और न्यायमूर्ति वी.आर. कृष्ण अय्यर",
+          "न्यायमूर्ति एच.आर. खन्ना व ए.एन. रे",
+          "न्यायमूर्ति बी.एन. राउ व एम. हिदायतुल्ला",
+          "न्यायमूर्ति के. सुब्बा राव व वाई.वी. चंद्रचूड़"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Justices P.N. Bhagwati and V.R. Krishna Iyer relaxed locus standi to usher in PIL/epistolary jurisdiction in India (Hussainara Khatoon, S.P. Gupta).",
+        "hi": "न्यायमूर्ति पी.एन. भगवती व न्यायमूर्ति वी.आर. कृष्ण अय्यर ने 'लोकस स्टैंडाई' में ढील देकर जनहित याचिका (PIL) की नींव रखी।"
+      }
+    },
+    {
+      "id": "upsc-pol-s18",
+      "section": "polity",
+      "topic": "consol-contingency-funds",
+      "topicName": {
+        "en": "Public Funds of India",
+        "hi": "भारत की संचित व आकस्मिकता निधि"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "In the Constitution of India, the 'Contingency Fund of India' (Article 267) is placed at the disposal of whom to meet unforeseen urgent expenditure pending Parliamentary authorisation?",
+        "hi": "संविधान के अनुच्छेद 267 के तहत संसद की पूर्व अनुमति के बिना आकस्मिक व्यय हेतु 'भारत की आकस्मिकता निधि' किसके अधीन रखी गई है?"
+      },
+      "options": {
+        "en": [
+          "The Comptroller and Auditor General",
+          "The President of India (held on his behalf by the Finance Secretary)",
+          "The Prime Minister's Office directly",
+          "The Rajya Sabha Chairman"
+        ],
+        "hi": [
+          "भारत के CAG",
+          "भारत के राष्ट्रपति (वित्त सचिव द्वारा संचालित)",
+          "सीधे प्रधानमंत्री कार्यालय",
+          "राज्यसभा सभापति"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Contingency Fund (Art. 267) is an imprest placed at the disposal of the President for urgent unforeseen expenses, whereas any withdrawal from Consolidated Fund of India (Art. 266) needs prior Parliamentary Appropriation Act.",
+        "hi": "अनुच्छेद 267 के तहत आकस्मिकता निधि राष्ट्रपति के अधीन होती है, जबकि संचित निधि (266) से निकासी के लिए संसद की विनियोग स्वीकृति अनिवार्य है।"
+      }
+    },
+    {
+      "id": "upsc-pol-s19",
+      "section": "polity",
+      "topic": "nhrc-amendment-2019",
+      "topicName": {
+        "en": "Human Rights Commissions",
+        "hi": "मानवाधिकार आयोग"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Under the Protection of Human Rights (Amendment) Act, 2019, what is the revised term of office for the Chairperson and Members of the NHRC?",
+        "hi": "मानवाधिकार संरक्षण (संशोधन) अधिनियम, 2019 के बाद राष्ट्रीय मानवाधिकार आयोग (NHRC) के अध्यक्ष व सदस्यों का कार्यकाल कितना कर दिया गया है?"
+      },
+      "options": {
+        "en": [
+          "5 years or 70 years of age",
+          "6 years or 65 years of age",
+          "3 years or until the age of 70 years (eligible for reappointment)",
+          "4 years fixed"
+        ],
+        "hi": [
+          "5 वर्ष या 70 वर्ष आयु",
+          "6 वर्ष या 65 वर्ष आयु",
+          "3 वर्ष या 70 वर्ष की आयु (पुनर्नियुक्ति के पात्र)",
+          "4 वर्ष निश्चित"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The 2019 amendment shortened NHRC/SHRC tenure from 5 years to 3 years (or age 70, whichever is earlier) and made former SC Judges also eligible for Chairpersonship.",
+        "hi": "2019 के संशोधन ने NHRC अध्यक्ष/सदस्यों का कार्यकाल 5 वर्ष से घटाकर 3 वर्ष (या 70 वर्ष की आयु) कर दिया।"
+      }
+    },
+    {
+      "id": "upsc-pol-s20",
+      "section": "polity",
+      "topic": "ec-powers-329",
+      "topicName": {
+        "en": "Election Commission & Delimitation",
+        "hi": "चुनाव आयोग एवं परिसीमन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Consider the following statements regarding the Delimitation Commission in India:\n1. Orders of the Delimitation Commission have the force of law and cannot be challenged before any court under Article 329.\n2. Currently, Lok Sabha and Assembly seat counts remain frozen based on the 1971 Census until the first census taken after 2026 under the 84th Constitutional Amendment.\nWhich statement(s) is/are correct?",
+        "hi": "भारत में परिसीमन आयोग के संदर्भ में कथनों पर विचार करें:\n1. परिसीमन आयोग के आदेशों को अनुच्छेद 329 के तहत किसी भी न्यायालय में चुनौती नहीं दी जा सकती।\n2. 84वें संशोधन के तहत लोकसभा व विधानसभा सीटों की कुल संख्या 2026 के बाद होने वाली पहली जनगणना तक 1971 की जनगणना पर स्थिर है।\nकौन-सा कथन सही है?"
+      },
+      "options": {
+        "en": [
+          "Only 1",
+          "Only 2",
+          "Neither 1 nor 2",
+          "Both 1 and 2"
+        ],
+        "hi": [
+          "केवल 1",
+          "केवल 2",
+          "कोई नहीं",
+          "1 और 2 दोनों"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Both statements reflect Article 329 and the 84th/87th Constitutional Amendments (total seats frozen at 1971 census; internal territorial readjustment done per 2001 census).",
+        "hi": "दोनों कथन सही हैं: परिसीमन आदेश न्यायिक चुनौती से परे हैं (अनुच्छेद 329) और कुल सीटों का फ्रीज 2026 के बाद पहली जनगणना तक लागू है।"
+      }
+    },
+    {
+      "id": "upsc-pol-s21",
+      "section": "polity",
+      "topic": "special-majority-types",
+      "topicName": {
+        "en": "Parliamentary Majorities",
+        "hi": "संसदीय बहुमत के प्रकार"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Removal of the Vice-President of India from office under Article 67(b) requires a resolution passed by:",
+        "hi": "संविधान के अनुच्छेद 67(b) के तहत भारत के उपराष्ट्रपति को पद से हटाने हेतु किस प्रकार का प्रस्ताव आवश्यक है?"
+      },
+      "options": {
+        "en": [
+          "An Effective Majority (majority of all then members) of Rajya Sabha, agreed to by Lok Sabha (simple majority)",
+          "A Special Majority (2/3 present and voting) in Lok Sabha first",
+          "Impeachment identical to Article 61 by 2/3 of total strength of both Houses",
+          "Advice of Chief Justice alone"
+        ],
+        "hi": [
+          "राज्यसभा के तत्कालीन समस्त सदस्यों के बहुमत (Effective Majority) से पारित व लोकसभा द्वारा सहमत संकल्प",
+          "पहले लोकसभा में 2/3 बहुमत",
+          "अनुच्छेद 61 जैसी महाभियोग प्रक्रिया",
+          "केवल मुख्य न्यायाधीश की सलाह"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Unlike the President (Art. 61 impeachment requiring 2/3 of total membership in both Houses), the Vice-President is removed by an Effective Majority in Rajya Sabha agreed to by Lok Sabha after 14 days' notice.",
+        "hi": "उपराष्ट्रपति को हटाने का संकल्प केवल राज्यसभा में (तत्कालीन सदस्यों के बहुमत से) शुरू होता है तथा उस पर लोकसभा की सहमति आवश्यक है।"
+      }
+    },
+    {
+      "id": "upsc-pol-s22",
+      "section": "polity",
+      "topic": "art-22-preventive-detention",
+      "topicName": {
+        "en": "Preventive Detention Safeguards",
+        "hi": "निवारक निरोध से संरक्षण"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Under Article 22(4) of the Constitution, no law providing for preventive detention can authorise detention of a person for a period LONGER than _____ unless an Advisory Board (High Court judge-qualified persons) reports sufficient cause.",
+        "hi": "अनुच्छेद 22(4) के अंतर्गत किसी निवारक निरोध कानून में सलाहकार बोर्ड की रिपोर्ट के बिना किसी व्यक्ति को अधिकतम कितने समय से अधिक हिरासत में नहीं रखा जा सकता?"
+      },
+      "options": {
+        "en": [
+          "One month",
+          "Three months",
+          "Two months",
+          "Six months"
+        ],
+        "hi": [
+          "एक माह",
+          "तीन माह",
+          "दो माह",
+          "छह माह"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Article 22(4) prescribes a 3-month ceiling unless an Advisory Board reports sufficient cause (the 44th Amendment proposed 2 months, which was never notified into force).",
+        "hi": "वर्तमान लागू प्रावधान (अनुच्छेद 22(4)) के तहत सलाहकार बोर्ड की राय के बिना अधिकतम निरोध अवधि तीन माह है।"
+      }
+    },
+    {
+      "id": "upsc-pol-s23",
+      "section": "polity",
+      "topic": "official-language-343",
+      "topicName": {
+        "en": "Official Languages (Part XVII)",
+        "hi": "राजभाषा प्रावधान (भाग XVII)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "Which Eighth Schedule language group received Classical Language status from the Union Cabinet in October 2024 (taking the total Classical Languages of India to 11)?",
+        "hi": "अक्टूबर 2024 में केंद्रीय मंत्रिमंडल द्वारा किन पांच नई भाषाओं को शास्त्रीय भाषा (Classical Language) का दर्जा दिया गया (जिससे कुल संख्या 11 हो गई)?"
+      },
+      "options": {
+        "en": [
+          "Marathi, Hindi, Gujarati, Sindhi, and Urdu",
+          "Bhojpuri, Maithili, Konkani, Dogri, and Manipuri",
+          "Marathi, Pali, Prakrit, Assamese, and Bengali",
+          "Punjabi, Kashmiri, Assamese, Santhali, and Bodo"
+        ],
+        "hi": [
+          "मराठी, हिंदी, गुजराती, सिंधी और उर्दू",
+          "भोजपुरी, मैथिली, कोंकणी, डोगरी और मणिपुरी",
+          "मराठी, पाली, प्राकृत, असमिया और बंगाली",
+          "पंजाबी, कश्मीरी, असमिया, संथाली और बोडो"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "On 3 October 2024, the Union Cabinet approved Classical Language status for Marathi, Pali, Prakrit, Assamese, and Bengali — joining Tamil (2004), Sanskrit (2005), Kannada (2008), Telugu (2008), Malayalam (2013), and Odia (2014).",
+        "hi": "अक्टूबर 2024 में मराठी, पाली, प्राकृत, असमिया व बंगाली को शामिल करने के बाद भारत में कुल 11 शास्त्रीय भाषाएं हो गई हैं।"
+      }
+    },
+    {
+      "id": "upsc-pol-s24",
+      "section": "polity",
+      "topic": "cut-motions-budget",
+      "topicName": {
+        "en": "Parliamentary Financial Control",
+        "hi": "संसदीय वित्तीय नियंत्रण"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "During Demands for Grants in Lok Sabha, what does a 'Token Cut Motion' specifically propose?",
+        "hi": "लोकसभा में अनुदान की मांगों पर बहस के दौरान 'सांकेतिक कटौती प्रस्ताव' (Token Cut Motion) का विशिष्ट उद्देश्य क्या होता है?"
+      },
+      "options": {
+        "en": [
+          "Reduce the demand to Re 1 to express complete disapproval of policy",
+          "Abolish all capital outlays permanently",
+          "Reduce the demand by a fixed lump sum for economy",
+          "Reduce the demand by ₹100 to ventilate a specific grievance within the responsibility of the Government"
+        ],
+        "hi": [
+          "नीति से पूर्ण असहमति हेतु मांग को ₹1 करना",
+          "सभी पूंजीगत व्यय समाप्त करना",
+          "मितव्ययिता हेतु बड़ी राशि कम करना",
+          "सरकार की जिम्मेदारी से जुड़ी किसी विशिष्ट शिकायत को उठाने हेतु मांग में ₹100 की कटौती प्रस्तावित करना"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Policy Cut reduces demand to Re 1; Economy Cut reduces by a specified amount; Token Cut reduces by ₹100 to raise a specific grievance.",
+        "hi": "सांकेतिक कटौती प्रस्ताव में किसी विशिष्ट शिकायत को उठाने के लिए मांग की राशि में ₹100 की कमी का प्रस्ताव रखा जाता है।"
+      }
+    },
+    {
+      "id": "upsc-pol-s25",
+      "section": "polity",
+      "topic": "cooperative-federalism-gst",
+      "topicName": {
+        "en": "Federalism & S.Ct Judgements",
+        "hi": "सहकारी संघवाद एवं निर्णय"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC PYQ-style",
+      "text": {
+        "en": "In Union of India vs Mohit Minerals (2022), what did the Supreme Court rule regarding the recommendations of the GST Council under Article 279A?",
+        "hi": "भारत संघ बनाम मोहित मिनरल्स (2022) निर्णय में सर्वोच्च न्यायालय ने अनुच्छेद 279A के अंतर्गत जीएसटी परिषद (GST Council) की सिफारिशों की प्रकृति के बारे में क्या कहा?"
+      },
+      "options": {
+        "en": [
+          "GST Council recommendations have persuasive value in cooperative federalism and do not bind Parliament or State Legislatures mechanically under Article 246A",
+          "Recommendations of the GST Council are unconditionally binding as primary legislation on States",
+          "States have no taxing power under Article 246A",
+          "The GST Council can amend the Constitution directly"
+        ],
+        "hi": [
+          "सहकारी संघवाद में जीएसटी परिषद की सिफारिशें केवल अनुनयकारी (Persuasive) हैं; अनुच्छेद 246A के तहत संसद व राज्यों को समान विधायी शक्ति प्राप्त है",
+          "जीएसटी परिषद की सिफारिशें राज्यों पर पूर्णतः बाध्यकारी कानून हैं",
+          "अनुच्छेद 246A में राज्यों को कोई कर शक्ति नहीं",
+          "जीएसटी परिषद संविधान संशोधन कर सकती है"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The SC held that Art. 246A confers simultaneous lawmaking powers on Union and States; GST Council recommendations are products of collaborative dialogue with persuasive weight rather than mandatory edicts.",
+        "hi": "सर्वोच्च न्यायालय ने स्पष्ट किया कि अनुच्छेद 246A संसद और राज्यों को समवर्ती कर शक्ति देता है तथा जीएसटी परिषद की सिफारिशें बाध्यकारी न होकर अनुनयकारी (Persuasive) हैं।"
+      }
+    }
+  ]
+}

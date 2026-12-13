@@ -1,0 +1,1198 @@
+{
+  "id": "mpsc-combined-science-sectional",
+  "slug": "science-sectional-test",
+  "exam": "mpsc-combined",
+  "examTitle": {
+    "en": "MPSC Combined Prelims (Group B & C)",
+    "mr": "एमपीएससी संयुक्त पूर्व परीक्षा (गट ब व क)"
+  },
+  "title": {
+    "en": "MPSC Combined Prelims General Science Sectional Test (MR/EN)",
+    "mr": "एमपीएससी संयुक्त पूर्व परीक्षा सामान्य विज्ञान घटक चाचणी"
+  },
+  "subtitle": {
+    "en": "30 Bilingual Questions, 18 Minutes, −0.25 Negative Marking",
+    "mr": "३० द्विभाषिक प्रश्न, १८ मिनिटे, −०.२५ नकारात्मक गुण"
+  },
+  "type": "sectional",
+  "durationMin": 18,
+  "marksPerCorrect": 1,
+  "negativeMark": 0.25,
+  "languages": [
+    "mr",
+    "en"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "MPSC",
+  "preferHarder": true,
+  "sections": [
+    {
+      "id": "science",
+      "name": {
+        "en": "General Science",
+        "mr": "सामान्य विज्ञान"
+      },
+      "questionCount": 30
+    }
+  ],
+  "categories": [
+    {
+      "id": "OPEN",
+      "label": {
+        "en": "Open (General)",
+        "mr": "खुला (सर्वसाधारण)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "OPEN-F",
+      "label": {
+        "en": "Open (Female)",
+        "mr": "खुला (महिला)"
+      },
+      "cutoff": 14.47
+    },
+    {
+      "id": "OBC",
+      "label": {
+        "en": "OBC",
+        "mr": "इतर मागास वर्ग (OBC)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "SEBC",
+      "label": {
+        "en": "SEBC",
+        "mr": "सामाजिक व शैक्षणिक मागास (SEBC)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "VJ-A",
+      "label": {
+        "en": "VJ (A) / DT (A)",
+        "mr": "विमुक्त जाती (अ)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "NT-B",
+      "label": {
+        "en": "NT (B)",
+        "mr": "भटक्या जमाती (ब)"
+      },
+      "cutoff": 15.15
+    },
+    {
+      "id": "NT-C",
+      "label": {
+        "en": "NT (C)",
+        "mr": "भटक्या जमाती (क)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "NT-D",
+      "label": {
+        "en": "NT (D)",
+        "mr": "भटक्या जमाती (ड)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "SBC",
+      "label": {
+        "en": "SBC",
+        "mr": "विशेष मागास प्रवर्ग (SBC)"
+      },
+      "cutoff": 15
+    },
+    {
+      "id": "SC",
+      "label": {
+        "en": "SC",
+        "mr": "अनुसूचित जाती (SC)"
+      },
+      "cutoff": 14.32
+    },
+    {
+      "id": "ST",
+      "label": {
+        "en": "ST",
+        "mr": "अनुसूचित जमाती (ST)"
+      },
+      "cutoff": 13.57
+    },
+    {
+      "id": "EWS",
+      "label": {
+        "en": "EWS",
+        "mr": "आर्थिकदृष्ट्या दुर्बल घटक (EWS)"
+      },
+      "cutoff": 13.5
+    }
+  ],
+  "cutoffNote": {
+    "en": "Indicative benchmark: latest MPSC Group B Combined Prelims general cut-offs as reported by coaching sites (out of 100). Always check the official cut-off PDF on mpsc.gov.in.",
+    "mr": "अंदाजे तुलना: नुकत्याच झालेल्या एमपीएससी गट-ब संयुक्त पूर्व परीक्षेचे (१०० पैकी) सर्वसाधारण कट-ऑफ, कोचिंग संकेतस्थळांनी दिल्याप्रमाणे. अधिकृत कट-ऑफ PDF नेहमी mpsc.gov.in वर तपासा."
+  },
+  "syllabusTopics": [
+    {
+      "en": "General Science",
+      "mr": "सामान्य विज्ञान"
+    }
+  ],
+  "questions": [
+    {
+      "id": "mpsc-bank-science-001",
+      "section": "science",
+      "topic": "biology-health",
+      "topicName": {
+        "en": "Biology & Health",
+        "mr": "जीवशास्त्र व आरोग्य"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Rickets in children is caused by the deficiency of which vitamin?",
+        "mr": "मुलांमध्ये मुडदूस (रिकेट्स) हा रोग कोणत्या जीवनसत्त्वाच्या कमतरतेमुळे होतो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Vitamin A",
+          "Vitamin B1",
+          "Vitamin D",
+          "Vitamin K"
+        ],
+        "mr": [
+          "जीवनसत्त्व अ",
+          "जीवनसत्त्व ब१",
+          "जीवनसत्त्व ड",
+          "जीवनसत्त्व के"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Vitamin D helps the body absorb calcium and phosphorus; its deficiency causes soft, bent bones (rickets) in children. Skin makes vitamin D in sunlight.",
+        "mr": "जीवनसत्त्व ड शरीराला कॅल्शियम व फॉस्फरस शोषण्यास मदत करते; त्याच्या कमतरतेमुळे मुलांची हाडे मऊ व वाकडी होतात (मुडदूस). सूर्यप्रकाशात त्वचा जीवनसत्त्व ड तयार करते."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-002",
+      "section": "science",
+      "topic": "biology-health",
+      "topicName": {
+        "en": "Biology & Health",
+        "mr": "जीवशास्त्र व आरोग्य"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Night blindness is caused by the deficiency of which vitamin?",
+        "mr": "रातांधळेपणा कोणत्या जीवनसत्त्वाच्या कमतरतेमुळे होतो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Vitamin A",
+          "Vitamin C",
+          "Vitamin E",
+          "Vitamin B12"
+        ],
+        "mr": [
+          "जीवनसत्त्व अ",
+          "जीवनसत्त्व क",
+          "जीवनसत्त्व ई",
+          "जीवनसत्त्व ब१२"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Vitamin A is needed to make rhodopsin, the pigment that lets the eye see in dim light. Carrots, green leafy vegetables and milk are good sources.",
+        "mr": "मंद प्रकाशात पाहण्यासाठी लागणारे र्‍होडॉप्सिन हे रंगद्रव्य तयार होण्यासाठी जीवनसत्त्व अ आवश्यक असते. गाजर, हिरव्या पालेभाज्या व दूध हे त्याचे चांगले स्रोत आहेत."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-003",
+      "section": "science",
+      "topic": "biology-health",
+      "topicName": {
+        "en": "Biology & Health",
+        "mr": "जीवशास्त्र व आरोग्य"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Haemoglobin in red blood cells contains which metal?",
+        "mr": "तांबड्या रक्तपेशींतील हिमोग्लोबिनमध्ये कोणता धातू असतो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Magnesium",
+          "Iron",
+          "Copper",
+          "Zinc"
+        ],
+        "mr": [
+          "मॅग्नेशियम",
+          "लोह",
+          "तांबे",
+          "जस्त"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Haemoglobin contains iron, which binds oxygen and carries it to the tissues. Iron deficiency causes anaemia. Magnesium is found in chlorophyll.",
+        "mr": "हिमोग्लोबिनमध्ये लोह असते; ते ऑक्सिजनशी जोडले जाऊन तो ऊतींपर्यंत पोहोचवते. लोहाच्या कमतरतेमुळे पंडुरोग (ॲनिमिया) होतो. मॅग्नेशियम हरितद्रव्यात असते."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-004",
+      "section": "science",
+      "topic": "biology-health",
+      "topicName": {
+        "en": "Biology & Health",
+        "mr": "जीवशास्त्र व आरोग्य"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which is the smallest bone in the human body?",
+        "mr": "मानवी शरीरातील सर्वात लहान हाड कोणते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Femur",
+          "Tibia",
+          "Incus",
+          "Stapes"
+        ],
+        "mr": [
+          "मांडीचे हाड (फीमर)",
+          "नडगीचे हाड (टिबिया)",
+          "ऐरण (इन्कस)",
+          "रिकिब (स्टेपीज)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The stapes, one of the three tiny bones of the middle ear, is the smallest bone. The femur (thigh bone) is the longest and strongest.",
+        "mr": "मध्यकर्णातील तीन लहान हाडांपैकी रिकिब (स्टेपीज) हे सर्वात लहान हाड आहे. मांडीचे हाड (फीमर) सर्वात लांब व मजबूत आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-005",
+      "section": "science",
+      "topic": "biology-health",
+      "topicName": {
+        "en": "Biology & Health",
+        "mr": "जीवशास्त्र व आरोग्य"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "What is the normal body temperature of a healthy human being?",
+        "mr": "निरोगी माणसाचे सामान्य शरीर तापमान किती असते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "37 °C (98.6 °F)",
+          "35 °C (95 °F)",
+          "39 °C (102.2 °F)",
+          "40 °C (104 °F)"
+        ],
+        "mr": [
+          "३७ °C (९८.६ °F)",
+          "३५ °C (९५ °F)",
+          "३९ °C (१०२.२ °F)",
+          "४० °C (१०४ °F)"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Normal human body temperature is about 37 °C, or 98.6 °F. A temperature above about 38 °C is generally treated as fever.",
+        "mr": "माणसाचे सामान्य शरीर तापमान सुमारे ३७ °C म्हणजे ९८.६ °F असते. साधारणतः ३८ °C पेक्षा जास्त तापमानाला ताप मानले जाते."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-006",
+      "section": "science",
+      "topic": "biology-health",
+      "topicName": {
+        "en": "Biology & Health",
+        "mr": "जीवशास्त्र व आरोग्य"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "In adults, red blood cells are produced mainly in the:",
+        "mr": "प्रौढांमध्ये तांबड्या रक्तपेशी प्रामुख्याने कोठे तयार होतात?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Liver",
+          "Spleen",
+          "Bone marrow",
+          "Kidneys"
+        ],
+        "mr": [
+          "यकृत",
+          "प्लीहा",
+          "अस्थिमज्जा",
+          "मूत्रपिंड"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Red blood cells are made in the red bone marrow. They live about 120 days, after which old cells are broken down mainly in the spleen and liver.",
+        "mr": "तांबड्या रक्तपेशी तांबड्या अस्थिमज्जेत तयार होतात. त्यांचे आयुष्य सुमारे १२० दिवस असते; त्यानंतर जुन्या पेशी प्रामुख्याने प्लीहा व यकृतात नष्ट होतात."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-007",
+      "section": "science",
+      "topic": "biology-health",
+      "topicName": {
+        "en": "Biology & Health",
+        "mr": "जीवशास्त्र व आरोग्य"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Tuberculosis is caused by a:",
+        "mr": "क्षयरोग (टीबी) कशामुळे होतो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Virus",
+          "Bacterium",
+          "Fungus",
+          "Protozoan"
+        ],
+        "mr": [
+          "विषाणू",
+          "जीवाणू",
+          "बुरशी",
+          "आदिजीव"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Tuberculosis is caused by the bacterium Mycobacterium tuberculosis, discovered by Robert Koch in 1882. It spreads through the air when an infected person coughs or sneezes.",
+        "mr": "क्षयरोग मायकोबॅक्टेरियम ट्युबरक्युलोसिस या जीवाणूमुळे होतो; त्याचा शोध रॉबर्ट कॉख यांनी १८८२ मध्ये लावला. बाधित व्यक्ती खोकल्यास किंवा शिंकल्यास तो हवेतून पसरतो."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-008",
+      "section": "science",
+      "topic": "biology-health",
+      "topicName": {
+        "en": "Biology & Health",
+        "mr": "जीवशास्त्र व आरोग्य"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The BCG vaccine given to newborns protects against:",
+        "mr": "नवजात बालकांना दिली जाणारी बीसीजी लस कोणत्या रोगापासून संरक्षण देते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Polio",
+          "Measles",
+          "Tetanus",
+          "Tuberculosis"
+        ],
+        "mr": [
+          "पोलिओ",
+          "गोवर",
+          "धनुर्वात",
+          "क्षयरोग"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "BCG (Bacillus Calmette–Guérin) vaccine protects children against severe forms of tuberculosis. It is given at birth under the Universal Immunisation Programme.",
+        "mr": "बीसीजी (बॅसिलस कॅल्मेट-गेरिन) लस मुलांना क्षयरोगाच्या गंभीर प्रकारांपासून संरक्षण देते. सार्वत्रिक लसीकरण कार्यक्रमात ती जन्मतःच दिली जाते."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-009",
+      "section": "science",
+      "topic": "biology-health",
+      "topicName": {
+        "en": "Biology & Health",
+        "mr": "जीवशास्त्र व आरोग्य"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which cell organelle is known as the “powerhouse of the cell”?",
+        "mr": "पेशीचे “ऊर्जाकेंद्र” म्हणून कोणते पेशीअंगक ओळखले जाते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Mitochondria",
+          "Ribosome",
+          "Golgi body",
+          "Nucleus"
+        ],
+        "mr": [
+          "तंतुकणिका (मायटोकॉन्ड्रिया)",
+          "रायबोसोम",
+          "गॉल्गी काय",
+          "केंद्रक"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Mitochondria carry out cellular respiration and produce ATP, the cell’s energy currency. Ribosomes make proteins and the nucleus holds the genetic material.",
+        "mr": "तंतुकणिका पेशीय श्वसन करून ATP तयार करतात, जे पेशीचे ऊर्जा-चलन आहे. रायबोसोम प्रथिने तयार करतात आणि केंद्रकात जनुकीय द्रव्य असते."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-010",
+      "section": "science",
+      "topic": "biology-health",
+      "topicName": {
+        "en": "Biology & Health",
+        "mr": "जीवशास्त्र व आरोग्य"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which gas do green plants release during photosynthesis?",
+        "mr": "प्रकाशसंश्लेषणादरम्यान हिरव्या वनस्पती कोणता वायू बाहेर सोडतात?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Carbon dioxide",
+          "Nitrogen",
+          "Oxygen",
+          "Hydrogen"
+        ],
+        "mr": [
+          "कार्बन डायऑक्साइड",
+          "नायट्रोजन",
+          "ऑक्सिजन",
+          "हायड्रोजन"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "In photosynthesis, plants use carbon dioxide and water in sunlight to make glucose and release oxygen. The oxygen comes from the splitting of water molecules.",
+        "mr": "प्रकाशसंश्लेषणात वनस्पती सूर्यप्रकाशात कार्बन डायऑक्साइड व पाणी वापरून ग्लुकोज तयार करतात आणि ऑक्सिजन बाहेर सोडतात. हा ऑक्सिजन पाण्याच्या रेणूंच्या विघटनातून मिळतो."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-011",
+      "section": "science",
+      "topic": "physics",
+      "topicName": {
+        "en": "Physics",
+        "mr": "भौतिकशास्त्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "What is the SI unit of power?",
+        "mr": "शक्तीचे (power) SI एकक कोणते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Joule",
+          "Watt",
+          "Pascal",
+          "Newton"
+        ],
+        "mr": [
+          "ज्यूल",
+          "वॅट",
+          "पास्कल",
+          "न्यूटन"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Power is the rate of doing work; its SI unit is the watt (1 W = 1 joule per second). The joule is the unit of work/energy and the pascal of pressure.",
+        "mr": "कार्य करण्याचा दर म्हणजे शक्ती; तिचे SI एकक वॅट आहे (१ W = १ ज्यूल प्रति सेकंद). ज्यूल हे कार्य/ऊर्जेचे तर पास्कल दाबाचे एकक आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-012",
+      "section": "science",
+      "topic": "physics",
+      "topicName": {
+        "en": "Physics",
+        "mr": "भौतिकशास्त्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "What is the approximate speed of light in a vacuum?",
+        "mr": "निर्वातातील प्रकाशाचा वेग सुमारे किती असतो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "3 × 10⁶ m/s",
+          "3 × 10⁵ m/s",
+          "340 m/s",
+          "3 × 10⁸ m/s"
+        ],
+        "mr": [
+          "३ × १०⁶ मी/से",
+          "३ × १०⁵ मी/से",
+          "३४० मी/से",
+          "३ × १०⁸ मी/से"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Light travels at about 3 × 10⁸ m/s (about 3 lakh km per second) in a vacuum. About 340 m/s is the speed of sound in air.",
+        "mr": "निर्वातात प्रकाश सुमारे ३ × १०⁸ मी/से (सेकंदाला सुमारे ३ लाख किमी) वेगाने प्रवास करतो. सुमारे ३४० मी/से हा हवेतील ध्वनीचा वेग आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-013",
+      "section": "science",
+      "topic": "physics",
+      "topicName": {
+        "en": "Physics",
+        "mr": "भौतिकशास्त्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The kilowatt-hour (kWh), the “unit” on an electricity bill, is a unit of:",
+        "mr": "वीजबिलावरील “युनिट” म्हणजे किलोवॅट-तास (kWh) हे कशाचे एकक आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Energy",
+          "Power",
+          "Current",
+          "Voltage"
+        ],
+        "mr": [
+          "ऊर्जा",
+          "शक्ती",
+          "विद्युतधारा",
+          "विभवांतर"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "A kilowatt-hour is the energy used by a 1 kW appliance running for one hour; 1 kWh = 3.6 × 10⁶ joules. Power is measured in watts.",
+        "mr": "एक किलोवॅट-तास म्हणजे १ kW चे उपकरण एक तास चालल्यास वापरली जाणारी ऊर्जा; १ kWh = ३.६ × १०⁶ ज्यूल. शक्ती वॅटमध्ये मोजली जाते."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-014",
+      "section": "science",
+      "topic": "physics",
+      "topicName": {
+        "en": "Physics",
+        "mr": "भौतिकशास्त्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The splitting of white light into seven colours by a glass prism is called:",
+        "mr": "काचेच्या लोलकामुळे पांढऱ्या प्रकाशाचे सात रंगांत विभाजन होणे याला काय म्हणतात?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Reflection",
+          "Diffraction",
+          "Dispersion",
+          "Polarisation"
+        ],
+        "mr": [
+          "परावर्तन",
+          "विवर्तन",
+          "अपस्करण",
+          "ध्रुवीकरण"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Dispersion happens because each colour bends by a different amount in glass; violet bends the most and red the least. A rainbow forms by dispersion of sunlight in raindrops.",
+        "mr": "काचेत प्रत्येक रंग वेगवेगळ्या प्रमाणात वळतो म्हणून अपस्करण होते; जांभळा रंग सर्वात जास्त तर तांबडा सर्वात कमी वळतो. पावसाच्या थेंबांत सूर्यप्रकाशाच्या अपस्करणाने इंद्रधनुष्य तयार होते."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-015",
+      "section": "science",
+      "topic": "physics",
+      "topicName": {
+        "en": "Physics",
+        "mr": "भौतिकशास्त्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Newton’s first law of motion is also known as the law of:",
+        "mr": "न्यूटनच्या गतीविषयक पहिल्या नियमाला कोणता नियम असेही म्हणतात?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Action and reaction",
+          "Inertia",
+          "Gravitation",
+          "Momentum"
+        ],
+        "mr": [
+          "क्रिया-प्रतिक्रिया",
+          "जडत्व",
+          "गुरुत्वाकर्षण",
+          "संवेग"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The first law says a body stays at rest or in uniform motion unless an external force acts on it; this property is inertia. The third law is about action and reaction.",
+        "mr": "पहिला नियम सांगतो की बाह्य बल लागेपर्यंत वस्तू विरामावस्थेत किंवा एकसमान गतीत राहते; या गुणधर्माला जडत्व म्हणतात. तिसरा नियम क्रिया-प्रतिक्रियेचा आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-016",
+      "section": "science",
+      "topic": "physics",
+      "topicName": {
+        "en": "Physics",
+        "mr": "भौतिकशास्त्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The acceleration due to gravity (g) near the Earth’s surface is about:",
+        "mr": "पृथ्वीच्या पृष्ठभागाजवळ गुरुत्वीय त्वरण (g) सुमारे किती असते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "9.8 m/s²",
+          "6.67 m/s²",
+          "1.6 m/s²",
+          "98 m/s²"
+        ],
+        "mr": [
+          "९.८ मी/से²",
+          "६.६७ मी/से²",
+          "१.६ मी/से²",
+          "९८ मी/से²"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "g is about 9.8 m/s² on Earth. On the Moon it is about 1.6 m/s², roughly one-sixth. 6.67 × 10⁻¹¹ N·m²/kg² is the universal gravitational constant G.",
+        "mr": "पृथ्वीवर g सुमारे ९.८ मी/से² असते. चंद्रावर ते सुमारे १.६ मी/से² म्हणजे सुमारे एक-षष्ठांश असते. ६.६७ × १०⁻¹¹ N·m²/kg² हा सार्वत्रिक गुरुत्व स्थिरांक G आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-017",
+      "section": "science",
+      "topic": "chemistry",
+      "topicName": {
+        "en": "Chemistry",
+        "mr": "रसायनशास्त्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "What is the chemical name of common salt?",
+        "mr": "मिठाचे रासायनिक नाव काय आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Sodium carbonate",
+          "Potassium chloride",
+          "Calcium chloride",
+          "Sodium chloride"
+        ],
+        "mr": [
+          "सोडियम कार्बोनेट",
+          "पोटॅशियम क्लोराइड",
+          "कॅल्शियम क्लोराइड",
+          "सोडियम क्लोराइड"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Common salt is sodium chloride (NaCl). Sodium carbonate is washing soda.",
+        "mr": "मीठ म्हणजे सोडियम क्लोराइड (NaCl). सोडियम कार्बोनेट म्हणजे धुण्याचा सोडा."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-018",
+      "section": "science",
+      "topic": "chemistry",
+      "topicName": {
+        "en": "Chemistry",
+        "mr": "रसायनशास्त्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "What is the chemical name of baking soda?",
+        "mr": "खाण्याच्या सोड्याचे (बेकिंग सोडा) रासायनिक नाव काय आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Sodium carbonate",
+          "Sodium hydrogen carbonate",
+          "Calcium carbonate",
+          "Sodium hydroxide"
+        ],
+        "mr": [
+          "सोडियम कार्बोनेट",
+          "सोडियम हायड्रोजन कार्बोनेट",
+          "कॅल्शियम कार्बोनेट",
+          "सोडियम हायड्रॉक्साइड"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Baking soda is sodium hydrogen carbonate (sodium bicarbonate, NaHCO₃). On heating it releases carbon dioxide, which makes dough rise. Washing soda is sodium carbonate.",
+        "mr": "खाण्याचा सोडा म्हणजे सोडियम हायड्रोजन कार्बोनेट (सोडियम बायकार्बोनेट, NaHCO₃). तापवल्यावर तो कार्बन डायऑक्साइड सोडतो, त्यामुळे पीठ फुगते. धुण्याचा सोडा म्हणजे सोडियम कार्बोनेट."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-019",
+      "section": "science",
+      "topic": "chemistry",
+      "topicName": {
+        "en": "Chemistry",
+        "mr": "रसायनशास्त्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Liquefied petroleum gas (LPG) used for cooking consists mainly of:",
+        "mr": "स्वयंपाकासाठी वापरला जाणारा द्रवरूप पेट्रोलियम वायू (LPG) मुख्यतः कशाचा बनलेला असतो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Methane and ethane",
+          "Hydrogen and carbon monoxide",
+          "Propane and butane",
+          "Nitrogen and oxygen"
+        ],
+        "mr": [
+          "मिथेन व इथेन",
+          "हायड्रोजन व कार्बन मोनॉक्साइड",
+          "प्रोपेन व ब्युटेन",
+          "नायट्रोजन व ऑक्सिजन"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "LPG is mainly butane and propane. A strong-smelling compound (ethyl mercaptan) is added so leaks can be detected. CNG is mainly methane.",
+        "mr": "LPG मुख्यतः ब्युटेन व प्रोपेन यांचे मिश्रण असते. गळती ओळखता यावी म्हणून त्यात तीव्र वासाचे संयुग (इथाइल मरकॅप्टन) मिसळले जाते. CNG मुख्यतः मिथेन असते."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-020",
+      "section": "science",
+      "topic": "chemistry",
+      "topicName": {
+        "en": "Chemistry",
+        "mr": "रसायनशास्त्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which gas makes up the largest part of the Earth’s atmosphere?",
+        "mr": "पृथ्वीच्या वातावरणात सर्वाधिक प्रमाण कोणत्या वायूचे आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Nitrogen",
+          "Oxygen",
+          "Carbon dioxide",
+          "Argon"
+        ],
+        "mr": [
+          "नायट्रोजन",
+          "ऑक्सिजन",
+          "कार्बन डायऑक्साइड",
+          "आरगॉन"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Dry air is about 78% nitrogen, 21% oxygen and about 0.9% argon; carbon dioxide is only about 0.04%.",
+        "mr": "कोरड्या हवेत सुमारे ७८% नायट्रोजन, २१% ऑक्सिजन व सुमारे ०.९% आरगॉन असतो; कार्बन डायऑक्साइड फक्त सुमारे ०.०४% असतो."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-021",
+      "section": "science",
+      "topic": "chemistry",
+      "topicName": {
+        "en": "Chemistry",
+        "mr": "रसायनशास्त्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which element has the chemical symbol “Na”?",
+        "mr": "“Na” ही रासायनिक संज्ञा कोणत्या मूलद्रव्याची आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Nitrogen",
+          "Nickel",
+          "Neon",
+          "Sodium"
+        ],
+        "mr": [
+          "नायट्रोजन",
+          "निकेल",
+          "निऑन",
+          "सोडियम"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "“Na” comes from natrium, the Latin name for sodium. Nitrogen is N, nickel Ni and neon Ne.",
+        "mr": "“Na” ही संज्ञा सोडियमच्या लॅटिन नावावरून (नॅट्रियम) आली आहे. नायट्रोजनची संज्ञा N, निकेलची Ni व निऑनची Ne आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-022",
+      "section": "science",
+      "topic": "chemistry",
+      "topicName": {
+        "en": "Chemistry",
+        "mr": "रसायनशास्त्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Rusting of iron requires the presence of:",
+        "mr": "लोखंड गंजण्यासाठी कशाची उपस्थिती आवश्यक असते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Oxygen only",
+          "Both oxygen and water (moisture)",
+          "Water only",
+          "Carbon dioxide only"
+        ],
+        "mr": [
+          "फक्त ऑक्सिजन",
+          "ऑक्सिजन व पाणी (आर्द्रता) दोन्ही",
+          "फक्त पाणी",
+          "फक्त कार्बन डायऑक्साइड"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Iron rusts when it reacts with oxygen in the presence of water, forming hydrated iron oxide. Painting, oiling and galvanising (zinc coating) prevent rusting.",
+        "mr": "पाण्याच्या उपस्थितीत लोखंडाची ऑक्सिजनशी अभिक्रिया होऊन जलयुक्त आयर्न ऑक्साइड तयार होते, तोच गंज. रंग देणे, तेल लावणे व जस्तलेपन (गॅल्व्हनायझेशन) यांमुळे गंज टळतो."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-023",
+      "section": "science",
+      "topic": "chemistry",
+      "topicName": {
+        "en": "Chemistry",
+        "mr": "रसायनशास्त्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which gas is known as “laughing gas”?",
+        "mr": "“हास्यवायू” म्हणून कोणता वायू ओळखला जातो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Nitrogen dioxide",
+          "Carbon monoxide",
+          "Nitrous oxide",
+          "Sulphur dioxide"
+        ],
+        "mr": [
+          "नायट्रोजन डायऑक्साइड",
+          "कार्बन मोनॉक्साइड",
+          "नायट्रस ऑक्साइड",
+          "सल्फर डायऑक्साइड"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Nitrous oxide (N₂O) is called laughing gas because inhaling it can cause euphoria. It is used as a mild anaesthetic, especially in dentistry.",
+        "mr": "नायट्रस ऑक्साइड (N₂O) श्वासात घेतल्यावर आनंदी भावना येते म्हणून त्याला हास्यवायू म्हणतात. तो सौम्य भूल देण्यासाठी, विशेषतः दंतचिकित्सेत, वापरला जातो."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-024",
+      "section": "science",
+      "topic": "chemistry",
+      "topicName": {
+        "en": "Chemistry",
+        "mr": "रसायनशास्त्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which is the hardest naturally occurring substance?",
+        "mr": "निसर्गात आढळणारा सर्वात कठीण पदार्थ कोणता?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Diamond",
+          "Graphite",
+          "Quartz",
+          "Iron"
+        ],
+        "mr": [
+          "हिरा",
+          "ग्रॅफाइट",
+          "क्वार्ट्झ",
+          "लोह"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Diamond is the hardest natural substance (10 on the Mohs scale). Both diamond and graphite are forms (allotropes) of carbon, but graphite is soft and slippery.",
+        "mr": "हिरा हा निसर्गातील सर्वात कठीण पदार्थ आहे (मोह्स श्रेणीवर १०). हिरा व ग्रॅफाइट ही दोन्ही कार्बनची अपरूपे आहेत, पण ग्रॅफाइट मऊ व गुळगुळीत असते."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-025",
+      "section": "science",
+      "topic": "environment",
+      "topicName": {
+        "en": "Environment",
+        "mr": "पर्यावरण"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Kyoto Protocol (1997) is an international agreement concerned with:",
+        "mr": "क्योटो करार (१९९७) हा कोणत्या विषयाशी संबंधित आंतरराष्ट्रीय करार आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Protection of the ozone layer",
+          "Conservation of biodiversity",
+          "Protection of wetlands",
+          "Reducing greenhouse gas emissions"
+        ],
+        "mr": [
+          "ओझोन थराचे संरक्षण",
+          "जैवविविधतेचे संवर्धन",
+          "पाणथळ जागांचे संरक्षण",
+          "हरितगृह वायू उत्सर्जन कमी करणे"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The Kyoto Protocol under the UN climate convention set binding emission-reduction targets for developed countries. The Montreal Protocol deals with ozone and the Ramsar Convention with wetlands.",
+        "mr": "संयुक्त राष्ट्रांच्या हवामान करारांतर्गत क्योटो कराराने विकसित देशांसाठी उत्सर्जन कपातीची बंधनकारक उद्दिष्टे ठरवली. मॉन्ट्रियल करार ओझोनशी आणि रामसर करार पाणथळ जागांशी संबंधित आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-026",
+      "section": "science",
+      "topic": "environment",
+      "topicName": {
+        "en": "Environment",
+        "mr": "पर्यावरण"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Montreal Protocol (1987) aims to:",
+        "mr": "मॉन्ट्रियल कराराचा (१९८७) उद्देश काय आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Limit the global temperature rise to 1.5 °C",
+          "Phase out substances that deplete the ozone layer",
+          "Protect migratory species",
+          "Control trade in hazardous waste"
+        ],
+        "mr": [
+          "जागतिक तापमानवाढ १.५ °C पर्यंत मर्यादित ठेवणे",
+          "ओझोन थराचा ऱ्हास करणारे पदार्थ टप्प्याटप्प्याने बंद करणे",
+          "स्थलांतरित प्रजातींचे संरक्षण",
+          "घातक कचऱ्याच्या व्यापारावर नियंत्रण"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The Montreal Protocol phases out ozone-depleting substances such as CFCs. 16 September is World Ozone Day. The 1.5 °C goal belongs to the Paris Agreement (2015).",
+        "mr": "मॉन्ट्रियल करार CFC सारखे ओझोनचा ऱ्हास करणारे पदार्थ टप्प्याटप्प्याने बंद करतो. १६ सप्टेंबर हा जागतिक ओझोन दिन आहे. १.५ °C चे उद्दिष्ट पॅरिस कराराचे (२०१५) आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-027",
+      "section": "science",
+      "topic": "biology-health",
+      "topicName": {
+        "en": "Biology & Health",
+        "mr": "जीवशास्त्र व आरोग्य"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Dengue is spread by which mosquito?",
+        "mr": "डेंग्यूचा प्रसार कोणत्या डासामुळे होतो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Anopheles",
+          "Culex",
+          "Aedes",
+          "Mansonia"
+        ],
+        "mr": [
+          "ॲनॉफिलिस",
+          "क्युलेक्स",
+          "एडिस",
+          "मॅन्सोनिया"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Dengue, a viral disease, is spread by the Aedes aegypti mosquito, which bites in the daytime and breeds in clean stored water. Anopheles spreads malaria and Culex spreads filaria.",
+        "mr": "डेंग्यू हा विषाणूजन्य रोग एडिस इजिप्ती डासामुळे पसरतो; हा डास दिवसा चावतो व साठवलेल्या स्वच्छ पाण्यात वाढतो. ॲनॉफिलिस मलेरिया तर क्युलेक्स हत्तीरोग पसरवतो."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-028",
+      "section": "science",
+      "topic": "biology-health",
+      "topicName": {
+        "en": "Biology & Health",
+        "mr": "जीवशास्त्र व आरोग्य"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "How many chromosomes are normally present in a human body cell?",
+        "mr": "मानवी शरीरपेशीत सामान्यतः किती गुणसूत्रे असतात?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "46",
+          "23",
+          "44",
+          "48"
+        ],
+        "mr": [
+          "४६",
+          "२३",
+          "४४",
+          "४८"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Human body cells have 46 chromosomes in 23 pairs: 22 pairs of autosomes and one pair of sex chromosomes (XX or XY). Egg and sperm cells carry 23.",
+        "mr": "मानवी शरीरपेशीत २३ जोड्यांत ४६ गुणसूत्रे असतात: २२ जोड्या अलिंगी गुणसूत्रे व एक जोडी लिंग गुणसूत्रे (XX किंवा XY). अंडपेशी व शुक्रपेशीत २३ गुणसूत्रे असतात."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-029",
+      "section": "science",
+      "topic": "physics",
+      "topicName": {
+        "en": "Physics",
+        "mr": "भौतिकशास्त्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which type of mirror is used as a rear-view mirror in vehicles?",
+        "mr": "वाहनांमध्ये मागील दृश्य दाखवणारा आरसा म्हणून कोणता आरसा वापरतात?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Plane mirror",
+          "Concave mirror",
+          "Cylindrical mirror",
+          "Convex mirror"
+        ],
+        "mr": [
+          "सपाट आरसा",
+          "अंतर्गोल आरसा",
+          "दंडगोलाकार आरसा",
+          "बहिर्गोल आरसा"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "A convex mirror always forms a small, upright image and covers a wider field of view, so drivers can see more of the traffic behind. Concave mirrors are used in torches and by dentists.",
+        "mr": "बहिर्गोल आरसा नेहमी लहान, सुलट प्रतिमा देतो व विस्तृत दृश्य दाखवतो, त्यामुळे चालकाला मागील वाहतूक जास्त दिसते. अंतर्गोल आरसे विजेरी व दंतवैद्यांकडून वापरले जातात."
+      }
+    },
+    {
+      "id": "mpsc-bank-science-030",
+      "section": "science",
+      "topic": "chemistry",
+      "topicName": {
+        "en": "Chemistry",
+        "mr": "रसायनशास्त्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The pH of human blood is about:",
+        "mr": "मानवी रक्ताचा pH सुमारे किती असतो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "6.4",
+          "7.4",
+          "8.4",
+          "5.5"
+        ],
+        "mr": [
+          "६.४",
+          "७.४",
+          "८.४",
+          "५.५"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Blood is slightly alkaline, with a pH of about 7.35–7.45. Buffer systems such as bicarbonate keep it within this narrow range.",
+        "mr": "रक्त किंचित आम्लारीधर्मी असून त्याचा pH सुमारे ७.३५–७.४५ असतो. बायकार्बोनेटसारख्या बफर प्रणाली तो या मर्यादेत ठेवतात."
+      }
+    }
+  ]
+}

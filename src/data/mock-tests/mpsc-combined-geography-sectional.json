@@ -1,0 +1,1198 @@
+{
+  "id": "mpsc-combined-geography-sectional",
+  "slug": "geography-sectional-test",
+  "exam": "mpsc-combined",
+  "examTitle": {
+    "en": "MPSC Combined Prelims (Group B & C)",
+    "mr": "एमपीएससी संयुक्त पूर्व परीक्षा (गट ब व क)"
+  },
+  "title": {
+    "en": "MPSC Combined Prelims Geography Sectional Test (MR/EN)",
+    "mr": "एमपीएससी संयुक्त पूर्व परीक्षा भूगोल घटक चाचणी"
+  },
+  "subtitle": {
+    "en": "30 Bilingual Questions, 18 Minutes, −0.25 Negative Marking",
+    "mr": "३० द्विभाषिक प्रश्न, १८ मिनिटे, −०.२५ नकारात्मक गुण"
+  },
+  "type": "sectional",
+  "durationMin": 18,
+  "marksPerCorrect": 1,
+  "negativeMark": 0.25,
+  "languages": [
+    "mr",
+    "en"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "MPSC",
+  "preferHarder": true,
+  "sections": [
+    {
+      "id": "geography",
+      "name": {
+        "en": "Geography",
+        "mr": "भूगोल"
+      },
+      "questionCount": 30
+    }
+  ],
+  "categories": [
+    {
+      "id": "OPEN",
+      "label": {
+        "en": "Open (General)",
+        "mr": "खुला (सर्वसाधारण)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "OPEN-F",
+      "label": {
+        "en": "Open (Female)",
+        "mr": "खुला (महिला)"
+      },
+      "cutoff": 14.47
+    },
+    {
+      "id": "OBC",
+      "label": {
+        "en": "OBC",
+        "mr": "इतर मागास वर्ग (OBC)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "SEBC",
+      "label": {
+        "en": "SEBC",
+        "mr": "सामाजिक व शैक्षणिक मागास (SEBC)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "VJ-A",
+      "label": {
+        "en": "VJ (A) / DT (A)",
+        "mr": "विमुक्त जाती (अ)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "NT-B",
+      "label": {
+        "en": "NT (B)",
+        "mr": "भटक्या जमाती (ब)"
+      },
+      "cutoff": 15.15
+    },
+    {
+      "id": "NT-C",
+      "label": {
+        "en": "NT (C)",
+        "mr": "भटक्या जमाती (क)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "NT-D",
+      "label": {
+        "en": "NT (D)",
+        "mr": "भटक्या जमाती (ड)"
+      },
+      "cutoff": 15.38
+    },
+    {
+      "id": "SBC",
+      "label": {
+        "en": "SBC",
+        "mr": "विशेष मागास प्रवर्ग (SBC)"
+      },
+      "cutoff": 15
+    },
+    {
+      "id": "SC",
+      "label": {
+        "en": "SC",
+        "mr": "अनुसूचित जाती (SC)"
+      },
+      "cutoff": 14.32
+    },
+    {
+      "id": "ST",
+      "label": {
+        "en": "ST",
+        "mr": "अनुसूचित जमाती (ST)"
+      },
+      "cutoff": 13.57
+    },
+    {
+      "id": "EWS",
+      "label": {
+        "en": "EWS",
+        "mr": "आर्थिकदृष्ट्या दुर्बल घटक (EWS)"
+      },
+      "cutoff": 13.5
+    }
+  ],
+  "cutoffNote": {
+    "en": "Indicative benchmark: latest MPSC Group B Combined Prelims general cut-offs as reported by coaching sites (out of 100). Always check the official cut-off PDF on mpsc.gov.in.",
+    "mr": "अंदाजे तुलना: नुकत्याच झालेल्या एमपीएससी गट-ब संयुक्त पूर्व परीक्षेचे (१०० पैकी) सर्वसाधारण कट-ऑफ, कोचिंग संकेतस्थळांनी दिल्याप्रमाणे. अधिकृत कट-ऑफ PDF नेहमी mpsc.gov.in वर तपासा."
+  },
+  "syllabusTopics": [
+    {
+      "en": "Geography",
+      "mr": "भूगोल"
+    }
+  ],
+  "questions": [
+    {
+      "id": "mpsc-bank-geography-001",
+      "section": "geography",
+      "topic": "maha-physical-geo",
+      "topicName": {
+        "en": "Physical & Administrative Geography of Maharashtra",
+        "mr": "महाराष्ट्राचा प्राकृतिक व प्रशासकीय भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which is the largest district of Maharashtra by area?",
+        "mr": "क्षेत्रफळाच्या दृष्टीने महाराष्ट्रातील सर्वात मोठा जिल्हा कोणता?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Pune",
+          "Nashik",
+          "Ahilyanagar (Ahmednagar)",
+          "Solapur"
+        ],
+        "mr": [
+          "पुणे",
+          "नाशिक",
+          "अहिल्यानगर (अहमदनगर)",
+          "सोलापूर"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Ahilyanagar (formerly Ahmednagar) is Maharashtra’s largest district, at about 17,000 sq km. Mumbai City is the smallest.",
+        "mr": "अहिल्यानगर (पूर्वीचे अहमदनगर) हा सुमारे १७,००० चौ. किमी क्षेत्रफळाचा महाराष्ट्रातील सर्वात मोठा जिल्हा आहे. मुंबई शहर हा सर्वात लहान जिल्हा आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-002",
+      "section": "geography",
+      "topic": "maha-physical-geo",
+      "topicName": {
+        "en": "Physical & Administrative Geography of Maharashtra",
+        "mr": "महाराष्ट्राचा प्राकृतिक व प्रशासकीय भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "How many districts does Maharashtra have?",
+        "mr": "महाराष्ट्रात एकूण किती जिल्हे आहेत?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "35",
+          "36",
+          "38",
+          "34"
+        ],
+        "mr": [
+          "३५",
+          "३६",
+          "३८",
+          "३४"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Maharashtra has 36 districts grouped into 6 revenue divisions. Palghar (carved out of Thane in 2014) was the latest district to be created.",
+        "mr": "महाराष्ट्रात ३६ जिल्हे असून ते ६ महसूल विभागांत विभागलेले आहेत. २०१४ मध्ये ठाण्यातून निर्माण झालेला पालघर हा सर्वात नवा जिल्हा आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-003",
+      "section": "geography",
+      "topic": "rivers-dams",
+      "topicName": {
+        "en": "Rivers & Dams",
+        "mr": "नद्या व धरणे"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Krishna river originates at:",
+        "mr": "कृष्णा नदीचा उगम कोठे होतो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Mahabaleshwar",
+          "Trimbakeshwar",
+          "Bhimashankar",
+          "Amarkantak"
+        ],
+        "mr": [
+          "महाबळेश्वर",
+          "त्र्यंबकेश्वर",
+          "भीमाशंकर",
+          "अमरकंटक"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The Krishna rises at Mahabaleshwar (Satara district) and flows east through Maharashtra, Karnataka, Telangana and Andhra Pradesh to the Bay of Bengal. Trimbakeshwar is the source of the Godavari.",
+        "mr": "कृष्णा नदी महाबळेश्वर (सातारा जिल्हा) येथे उगम पावते आणि महाराष्ट्र, कर्नाटक, तेलंगणा व आंध्र प्रदेशातून वाहत बंगालच्या उपसागराला मिळते. त्र्यंबकेश्वर हा गोदावरीचा उगम आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-004",
+      "section": "geography",
+      "topic": "rivers-dams",
+      "topicName": {
+        "en": "Rivers & Dams",
+        "mr": "नद्या व धरणे"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Bhima river, a tributary of the Krishna, originates at:",
+        "mr": "कृष्णेची उपनदी असलेल्या भीमा नदीचा उगम कोठे होतो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Mahabaleshwar",
+          "Kalsubai",
+          "Trimbakeshwar",
+          "Bhimashankar"
+        ],
+        "mr": [
+          "महाबळेश्वर",
+          "कळसूबाई",
+          "त्र्यंबकेश्वर",
+          "भीमाशंकर"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The Bhima rises at Bhimashankar in the Sahyadri (Pune district), flows south-east past Pandharpur (where it is called Chandrabhaga) and joins the Krishna in Karnataka.",
+        "mr": "भीमा नदी सह्याद्रीतील भीमाशंकर (पुणे जिल्हा) येथे उगम पावते, आग्नेयेकडे पंढरपूरवरून (येथे तिला चंद्रभागा म्हणतात) वाहत जाऊन कर्नाटकात कृष्णेला मिळते."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-005",
+      "section": "geography",
+      "topic": "maha-physical-geo",
+      "topicName": {
+        "en": "Physical & Administrative Geography of Maharashtra",
+        "mr": "महाराष्ट्राचा प्राकृतिक व प्रशासकीय भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Matheran, Asia’s only automobile-free hill station, is in which district?",
+        "mr": "आशियातील एकमेव वाहनमुक्त थंड हवेचे ठिकाण माथेरान कोणत्या जिल्ह्यात आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Thane",
+          "Raigad",
+          "Pune",
+          "Palghar"
+        ],
+        "mr": [
+          "ठाणे",
+          "रायगड",
+          "पुणे",
+          "पालघर"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Matheran in Raigad district bans motor vehicles; visitors walk or use horses and hand-pulled rickshaws. It is linked to Neral by a narrow-gauge toy train.",
+        "mr": "रायगड जिल्ह्यातील माथेरानमध्ये मोटार वाहनांना बंदी आहे; पर्यटक पायी, घोड्यावरून किंवा हाताने ओढल्या जाणाऱ्या रिक्षाने फिरतात. नेरळहून येथे अरुंदमापी “टॉय ट्रेन” जाते."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-006",
+      "section": "geography",
+      "topic": "rivers-dams",
+      "topicName": {
+        "en": "Rivers & Dams",
+        "mr": "नद्या व धरणे"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Ujani dam in Solapur district is built on which river?",
+        "mr": "सोलापूर जिल्ह्यातील उजनी धरण कोणत्या नदीवर आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Krishna",
+          "Godavari",
+          "Bhima",
+          "Nira"
+        ],
+        "mr": [
+          "कृष्णा",
+          "गोदावरी",
+          "भीमा",
+          "नीरा"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Ujani dam is on the Bhima river near Ujani village (Madha taluka, Solapur). Its large reservoir supports irrigation in Solapur and is known for migratory birds such as flamingos.",
+        "mr": "उजनी धरण भीमा नदीवर उजनी (माढा तालुका, सोलापूर) गावाजवळ आहे. त्याचा मोठा जलाशय सोलापूरमधील सिंचनाला आधार देतो आणि फ्लेमिंगोसारख्या स्थलांतरित पक्ष्यांसाठी प्रसिद्ध आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-007",
+      "section": "geography",
+      "topic": "rivers-dams",
+      "topicName": {
+        "en": "Rivers & Dams",
+        "mr": "नद्या व धरणे"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Bhandardara (Wilson) dam in Ahilyanagar district is built on which river?",
+        "mr": "अहिल्यानगर जिल्ह्यातील भंडारदरा (विल्सन) धरण कोणत्या नदीवर आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Pravara",
+          "Mula",
+          "Ghod",
+          "Sina"
+        ],
+        "mr": [
+          "प्रवरा",
+          "मुळा",
+          "घोड",
+          "सीना"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Bhandardara (Wilson) dam, completed in 1926, is on the Pravara river near Kalsubai and Randha falls. Its reservoir is called Arthur Lake.",
+        "mr": "१९२६ मध्ये पूर्ण झालेले भंडारदरा (विल्सन) धरण प्रवरा नदीवर कळसूबाई व रंधा धबधब्याजवळ आहे. त्याच्या जलाशयाला आर्थर तलाव म्हणतात."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-008",
+      "section": "geography",
+      "topic": "maha-physical-geo",
+      "topicName": {
+        "en": "Physical & Administrative Geography of Maharashtra",
+        "mr": "महाराष्ट्राचा प्राकृतिक व प्रशासकीय भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Mahabaleshwar and Panchgani, famous for strawberries, are in which district?",
+        "mr": "स्ट्रॉबेरीसाठी प्रसिद्ध असलेली महाबळेश्वर व पाचगणी ही ठिकाणे कोणत्या जिल्ह्यात आहेत?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Pune",
+          "Raigad",
+          "Kolhapur",
+          "Satara"
+        ],
+        "mr": [
+          "पुणे",
+          "रायगड",
+          "कोल्हापूर",
+          "सातारा"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Mahabaleshwar and Panchgani are hill stations in Satara district. Mahabaleshwar strawberries received a GI tag in 2010.",
+        "mr": "महाबळेश्वर व पाचगणी ही सातारा जिल्ह्यातील थंड हवेची ठिकाणे आहेत. महाबळेश्वर स्ट्रॉबेरीला २०१० मध्ये भौगोलिक मानांकन (GI) मिळाले."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-009",
+      "section": "geography",
+      "topic": "rivers-dams",
+      "topicName": {
+        "en": "Rivers & Dams",
+        "mr": "नद्या व धरणे"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Wainganga river of Vidarbha ultimately drains into which river system?",
+        "mr": "विदर्भातील वैनगंगा नदी शेवटी कोणत्या नदीप्रणालीला मिळते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Krishna",
+          "Godavari",
+          "Tapi",
+          "Narmada"
+        ],
+        "mr": [
+          "कृष्णा",
+          "गोदावरी",
+          "तापी",
+          "नर्मदा"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The Wainganga joins the Wardha to form the Pranhita, which flows into the Godavari. So the Wainganga is part of the Godavari basin.",
+        "mr": "वैनगंगा व वर्धा यांच्या संगमातून प्राणहिता नदी बनते आणि ती गोदावरीला मिळते. त्यामुळे वैनगंगा गोदावरी खोऱ्याचा भाग आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-010",
+      "section": "geography",
+      "topic": "maha-physical-geo",
+      "topicName": {
+        "en": "Physical & Administrative Geography of Maharashtra",
+        "mr": "महाराष्ट्राचा प्राकृतिक व प्रशासकीय भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Toranmal, a hill station in Nandurbar district, lies in which mountain range?",
+        "mr": "नंदुरबार जिल्ह्यातील तोरणमाळ हे थंड हवेचे ठिकाण कोणत्या पर्वतरांगेत आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Satpura",
+          "Sahyadri",
+          "Ajanta (Satmala)",
+          "Balaghat"
+        ],
+        "mr": [
+          "सातपुडा",
+          "सह्याद्री",
+          "अजिंठा (सातमाळा)",
+          "बालाघाट"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Toranmal is on a plateau of the Satpura range in north Maharashtra, near the Madhya Pradesh border. The Satpura separates the Narmada and Tapi valleys.",
+        "mr": "तोरणमाळ उत्तर महाराष्ट्रात मध्य प्रदेश सीमेजवळ सातपुडा पर्वतरांगेतील पठारावर आहे. सातपुडा नर्मदा व तापी खोऱ्यांना वेगळे करतो."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-011",
+      "section": "geography",
+      "topic": "forests-wildlife",
+      "topicName": {
+        "en": "Forests, Wildlife & Hydro Projects",
+        "mr": "वने, वन्यजीव व जलविद्युत प्रकल्प"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which national park lies within the city limits of Mumbai?",
+        "mr": "मुंबई शहराच्या हद्दीत कोणते राष्ट्रीय उद्यान आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Chandoli National Park",
+          "Navegaon National Park",
+          "Sanjay Gandhi National Park",
+          "Gugamal National Park"
+        ],
+        "mr": [
+          "चांदोली राष्ट्रीय उद्यान",
+          "नवेगाव राष्ट्रीय उद्यान",
+          "संजय गांधी राष्ट्रीय उद्यान",
+          "गुगामल राष्ट्रीय उद्यान"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Sanjay Gandhi National Park (Borivali) lies within Mumbai and is home to the Kanheri caves and leopards. Gugamal is in Melghat (Amravati), Chandoli in Sangli and Navegaon in Gondia.",
+        "mr": "संजय गांधी राष्ट्रीय उद्यान (बोरिवली) मुंबईच्या हद्दीत असून येथे कान्हेरी लेणी व बिबटे आहेत. गुगामल मेळघाट (अमरावती), चांदोली सांगली तर नवेगाव गोंदिया जिल्ह्यात आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-012",
+      "section": "geography",
+      "topic": "forests-wildlife",
+      "topicName": {
+        "en": "Forests, Wildlife & Hydro Projects",
+        "mr": "वने, वन्यजीव व जलविद्युत प्रकल्प"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which was the first wetland in Maharashtra to be declared a Ramsar site (2020)?",
+        "mr": "रामसर स्थळ म्हणून घोषित झालेली महाराष्ट्रातील पहिली पाणथळ जागा (२०२०) कोणती?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Lonar Lake",
+          "Thane Creek",
+          "Jayakwadi",
+          "Nandur Madhmeshwar"
+        ],
+        "mr": [
+          "लोणार सरोवर",
+          "ठाणे खाडी",
+          "जायकवाडी",
+          "नांदूर मधमेश्वर"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Nandur Madhmeshwar bird sanctuary (Niphad, Nashik) became Maharashtra’s first Ramsar site in January 2020. Lonar Lake followed in November 2020 and Thane Creek in 2022.",
+        "mr": "नांदूर मधमेश्वर पक्षी अभयारण्य (निफाड, नाशिक) जानेवारी २०२० मध्ये महाराष्ट्रातील पहिले रामसर स्थळ बनले. त्यानंतर नोव्हेंबर २०२० मध्ये लोणार सरोवर आणि २०२२ मध्ये ठाणे खाडी."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-013",
+      "section": "geography",
+      "topic": "forests-wildlife",
+      "topicName": {
+        "en": "Forests, Wildlife & Hydro Projects",
+        "mr": "वने, वन्यजीव व जलविद्युत प्रकल्प"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "What is the state animal of Maharashtra?",
+        "mr": "महाराष्ट्राचा राज्य प्राणी कोणता?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Indian giant squirrel (Shekru)",
+          "Tiger",
+          "Blackbuck",
+          "Indian bison (Gaur)"
+        ],
+        "mr": [
+          "शेकरू (भारतीय महाकाय खार)",
+          "वाघ",
+          "काळवीट",
+          "गवा"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The Indian giant squirrel, locally called Shekru, is Maharashtra’s state animal. Bhimashankar Wildlife Sanctuary (Pune) is known for protecting it.",
+        "mr": "शेकरू (भारतीय महाकाय खार) हा महाराष्ट्राचा राज्य प्राणी आहे. भीमाशंकर वन्यजीव अभयारण्य (पुणे) शेकरूच्या संरक्षणासाठी ओळखले जाते."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-014",
+      "section": "geography",
+      "topic": "forests-wildlife",
+      "topicName": {
+        "en": "Forests, Wildlife & Hydro Projects",
+        "mr": "वने, वन्यजीव व जलविद्युत प्रकल्प"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "What is the state bird of Maharashtra?",
+        "mr": "महाराष्ट्राचा राज्य पक्षी कोणता?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Indian peafowl",
+          "Great Indian Bustard",
+          "Yellow-footed green pigeon (Harial)",
+          "Indian roller"
+        ],
+        "mr": [
+          "मोर",
+          "माळढोक",
+          "हरियाल (पिवळ्या पायांचा हिरवा कबूतर)",
+          "नीलपंख (चास)"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The yellow-footed green pigeon, called Harial in Marathi, is Maharashtra’s state bird. The peafowl is India’s national bird.",
+        "mr": "पिवळ्या पायांचा हिरवा कबूतर म्हणजे हरियाल हा महाराष्ट्राचा राज्य पक्षी आहे. मोर हा भारताचा राष्ट्रीय पक्षी आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-015",
+      "section": "geography",
+      "topic": "forests-wildlife",
+      "topicName": {
+        "en": "Forests, Wildlife & Hydro Projects",
+        "mr": "वने, वन्यजीव व जलविद्युत प्रकल्प"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "What is the state flower of Maharashtra?",
+        "mr": "महाराष्ट्राचे राज्य फूल कोणते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Lotus",
+          "Jarul (Pride of India)",
+          "Palash",
+          "Marigold"
+        ],
+        "mr": [
+          "कमळ",
+          "ताम्हण (जारुल)",
+          "पळस",
+          "झेंडू"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Jarul (Lagerstroemia speciosa), called Tamhan in Marathi and also known as Pride of India, is the state flower. The mango is the state tree and the Blue Mormon the state butterfly.",
+        "mr": "ताम्हण (जारुल, Lagerstroemia speciosa) हे महाराष्ट्राचे राज्य फूल आहे. आंबा हा राज्य वृक्ष आणि ब्लू मॉरमॉन हे राज्य फुलपाखरू आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-016",
+      "section": "geography",
+      "topic": "forests-wildlife",
+      "topicName": {
+        "en": "Forests, Wildlife & Hydro Projects",
+        "mr": "वने, वन्यजीव व जलविद्युत प्रकल्प"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Great Indian Bustard sanctuary at Nannaj is in which district?",
+        "mr": "नान्नज येथील माळढोक पक्षी अभयारण्य कोणत्या जिल्ह्यात आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Pune",
+          "Ahilyanagar",
+          "Beed",
+          "Solapur"
+        ],
+        "mr": [
+          "पुणे",
+          "अहिल्यानगर",
+          "बीड",
+          "सोलापूर"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The Great Indian Bustard Sanctuary (Jawaharlal Nehru Bustard Sanctuary) is centred on Nannaj in Solapur district and extends into Ahilyanagar district. The bird is critically endangered.",
+        "mr": "माळढोक पक्षी अभयारण्य (जवाहरलाल नेहरू माळढोक अभयारण्य) सोलापूर जिल्ह्यातील नान्नज येथे असून ते अहिल्यानगर जिल्ह्यातही पसरले आहे. हा पक्षी अतिसंकटग्रस्त आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-017",
+      "section": "geography",
+      "topic": "india-geography",
+      "topicName": {
+        "en": "Geography of India",
+        "mr": "भारताचा भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which is the highest peak in India south of the Himalayas?",
+        "mr": "हिमालयाच्या दक्षिणेकडील भारतातील सर्वोच्च शिखर कोणते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Doddabetta",
+          "Kalsubai",
+          "Anamudi",
+          "Mahendragiri"
+        ],
+        "mr": [
+          "दोड्डाबेट्टा",
+          "कळसूबाई",
+          "अनाईमुडी",
+          "महेंद्रगिरी"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Anamudi (2,695 m) in the Anaimalai hills of Kerala is the highest peak of the Western Ghats and of peninsular India. Doddabetta is the highest in the Nilgiris; Kalsubai is Maharashtra’s highest.",
+        "mr": "केरळमधील अनाईमलाई डोंगरातील अनाईमुडी (२,६९५ मी) हे पश्चिम घाट व द्वीपकल्पीय भारतातील सर्वोच्च शिखर आहे. दोड्डाबेट्टा निलगिरीतील तर कळसूबाई महाराष्ट्रातील सर्वोच्च शिखर आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-018",
+      "section": "geography",
+      "topic": "india-geography",
+      "topicName": {
+        "en": "Geography of India",
+        "mr": "भारताचा भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which is the longest river of peninsular India?",
+        "mr": "द्वीपकल्पीय भारतातील सर्वात लांब नदी कोणती?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Krishna",
+          "Godavari",
+          "Narmada",
+          "Kaveri"
+        ],
+        "mr": [
+          "कृष्णा",
+          "गोदावरी",
+          "नर्मदा",
+          "कावेरी"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The Godavari (about 1,465 km) is the longest river of peninsular India and is often called the “Dakshin Ganga”. It rises at Trimbakeshwar and enters the Bay of Bengal in Andhra Pradesh.",
+        "mr": "सुमारे १,४६५ किमी लांबीची गोदावरी ही द्वीपकल्पीय भारतातील सर्वात लांब नदी असून तिला “दक्षिण गंगा” म्हणतात. ती त्र्यंबकेश्वर येथे उगम पावून आंध्र प्रदेशात बंगालच्या उपसागराला मिळते."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-019",
+      "section": "geography",
+      "topic": "india-geography",
+      "topicName": {
+        "en": "Geography of India",
+        "mr": "भारताचा भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which river flows westward through a rift valley between the Vindhya and Satpura ranges?",
+        "mr": "विंध्य व सातपुडा पर्वतरांगांच्या दरम्यानच्या खचदरीतून पश्चिमेकडे कोणती नदी वाहते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Narmada",
+          "Godavari",
+          "Mahanadi",
+          "Chambal"
+        ],
+        "mr": [
+          "नर्मदा",
+          "गोदावरी",
+          "महानदी",
+          "चंबळ"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The Narmada rises at Amarkantak and flows west through a rift valley between the Vindhyas and the Satpuras into the Gulf of Khambhat. It forms part of Maharashtra’s border in Nandurbar district.",
+        "mr": "नर्मदा अमरकंटक येथे उगम पावून विंध्य व सातपुडा यांच्या दरम्यानच्या खचदरीतून पश्चिमेकडे वाहत खंबातच्या आखाताला मिळते. नंदुरबार जिल्ह्यात ती महाराष्ट्राची सीमा बनवते."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-020",
+      "section": "geography",
+      "topic": "maha-physical-geo",
+      "topicName": {
+        "en": "Physical & Administrative Geography of Maharashtra",
+        "mr": "महाराष्ट्राचा प्राकृतिक व प्रशासकीय भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Laterite soil in Maharashtra is found mainly in:",
+        "mr": "महाराष्ट्रात जांभी (लॅटेराइट) मृदा प्रामुख्याने कोठे आढळते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Vidarbha",
+          "Marathwada",
+          "Khandesh",
+          "South Konkan (Ratnagiri, Sindhudurg)"
+        ],
+        "mr": [
+          "विदर्भ",
+          "मराठवाडा",
+          "खानदेश",
+          "दक्षिण कोकण (रत्नागिरी, सिंधुदुर्ग)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Laterite soil forms where heavy rain leaches the soil, as in Ratnagiri and Sindhudurg and parts of Kolhapur. It suits crops like cashew, mango and coconut.",
+        "mr": "जोरदार पावसामुळे मृदेतील द्रव्ये वाहून गेल्याने जांभी मृदा तयार होते; ती रत्नागिरी, सिंधुदुर्ग व कोल्हापूरच्या काही भागांत आढळते. काजू, आंबा व नारळासाठी ती उपयुक्त आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-021",
+      "section": "geography",
+      "topic": "maha-physical-geo",
+      "topicName": {
+        "en": "Physical & Administrative Geography of Maharashtra",
+        "mr": "महाराष्ट्राचा प्राकृतिक व प्रशासकीय भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Why do Marathwada and the region just east of the Sahyadri receive much less rainfall than the Konkan?",
+        "mr": "कोकणच्या तुलनेत मराठवाडा व सह्याद्रीच्या पूर्वेकडील प्रदेशात खूप कमी पाऊस का पडतो?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "They are closer to the equator",
+          "They receive the retreating monsoon only",
+          "They lie in the rain-shadow of the Western Ghats",
+          "They are at a higher altitude than the Konkan"
+        ],
+        "mr": [
+          "ते विषुववृत्ताच्या जवळ आहेत",
+          "तेथे फक्त परतीचा मान्सून येतो",
+          "ते पश्चिम घाटाच्या पर्जन्यछायेत येतात",
+          "ते कोकणपेक्षा जास्त उंचीवर आहेत"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "South-west monsoon winds shed most of their moisture on the windward (western) slopes of the Sahyadri. The air descending on the leeward side is dry, creating a rain-shadow zone.",
+        "mr": "नैऋत्य मोसमी वारे आपली बहुतेक बाष्प सह्याद्रीच्या वाताभिमुख (पश्चिम) उतारावर रिती करतात. वातविमुख बाजूला उतरणारी हवा कोरडी असल्याने तेथे पर्जन्यछायेचा प्रदेश तयार होतो."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-022",
+      "section": "geography",
+      "topic": "maha-physical-geo",
+      "topicName": {
+        "en": "Physical & Administrative Geography of Maharashtra",
+        "mr": "महाराष्ट्राचा प्राकृतिक व प्रशासकीय भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Which district of Maharashtra is best known for banana cultivation?",
+        "mr": "केळी उत्पादनासाठी महाराष्ट्रातील कोणता जिल्हा प्रसिद्ध आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Nashik",
+          "Jalgaon",
+          "Solapur",
+          "Sangli"
+        ],
+        "mr": [
+          "नाशिक",
+          "जळगाव",
+          "सोलापूर",
+          "सांगली"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Jalgaon in Khandesh is one of India’s leading banana-growing districts, and Jalgaon banana has a GI tag. Nashik is known for grapes and onions, Solapur for pomegranates.",
+        "mr": "खानदेशातील जळगाव हा देशातील आघाडीचा केळी उत्पादक जिल्हा असून जळगाव केळीला GI मानांकन आहे. नाशिक द्राक्षे व कांद्यासाठी, तर सोलापूर डाळिंबासाठी प्रसिद्ध आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-023",
+      "section": "geography",
+      "topic": "maha-physical-geo",
+      "topicName": {
+        "en": "Physical & Administrative Geography of Maharashtra",
+        "mr": "महाराष्ट्राचा प्राकृतिक व प्रशासकीय भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Sangli is especially known for its market in:",
+        "mr": "सांगली कोणत्या मालाच्या बाजारपेठेसाठी विशेष प्रसिद्ध आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Turmeric",
+          "Cashew",
+          "Oranges",
+          "Cotton"
+        ],
+        "mr": [
+          "हळद",
+          "काजू",
+          "संत्री",
+          "कापूस"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Sangli is one of the largest turmeric trading centres in India, and Sangli turmeric has a GI tag. Cashew is associated with Sindhudurg and oranges with Nagpur.",
+        "mr": "सांगली हे भारतातील हळदीच्या सर्वात मोठ्या व्यापार केंद्रांपैकी एक असून सांगली हळदीला GI मानांकन आहे. काजू सिंधुदुर्गाशी तर संत्री नागपूरशी संबंधित आहेत."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-024",
+      "section": "geography",
+      "topic": "maha-physical-geo",
+      "topicName": {
+        "en": "Physical & Administrative Geography of Maharashtra",
+        "mr": "महाराष्ट्राचा प्राकृतिक व प्रशासकीय भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Asia’s largest onion market is at:",
+        "mr": "आशियातील सर्वात मोठी कांदा बाजारपेठ कोठे आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Vashi (Navi Mumbai)",
+          "Manchar",
+          "Rahuri",
+          "Lasalgaon"
+        ],
+        "mr": [
+          "वाशी (नवी मुंबई)",
+          "मंचर",
+          "राहुरी",
+          "लासलगाव"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The Agricultural Produce Market Committee (APMC) at Lasalgaon in Niphad taluka of Nashik district is regarded as Asia’s largest onion market, and its prices influence onion rates across India.",
+        "mr": "नाशिक जिल्ह्यातील निफाड तालुक्यातील लासलगाव कृषी उत्पन्न बाजार समिती ही आशियातील सर्वात मोठी कांदा बाजारपेठ मानली जाते; येथील दरांचा देशभरातील कांद्याच्या भावावर परिणाम होतो."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-025",
+      "section": "geography",
+      "topic": "maha-physical-geo",
+      "topicName": {
+        "en": "Physical & Administrative Geography of Maharashtra",
+        "mr": "महाराष्ट्राचा प्राकृतिक व प्रशासकीय भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Alphonso (Hapus) mango with a GI tag is associated mainly with which region?",
+        "mr": "GI मानांकन असलेला हापूस आंबा प्रामुख्याने कोणत्या प्रदेशाशी संबंधित आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Khandesh",
+          "Vidarbha",
+          "Konkan (Ratnagiri, Sindhudurg)",
+          "Marathwada"
+        ],
+        "mr": [
+          "खानदेश",
+          "विदर्भ",
+          "कोकण (रत्नागिरी, सिंधुदुर्ग)",
+          "मराठवाडा"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Alphonso mangoes from Ratnagiri, Sindhudurg and nearby coastal areas received a GI tag in 2018. The laterite soil and coastal climate of the Konkan suit the crop.",
+        "mr": "रत्नागिरी, सिंधुदुर्ग व जवळच्या किनारी भागातील हापूस आंब्याला २०१८ मध्ये GI मानांकन मिळाले. कोकणातील जांभी मृदा व किनारी हवामान या पिकासाठी अनुकूल आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-026",
+      "section": "geography",
+      "topic": "maha-physical-geo",
+      "topicName": {
+        "en": "Physical & Administrative Geography of Maharashtra",
+        "mr": "महाराष्ट्राचा प्राकृतिक व प्रशासकीय भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Most of Maharashtra’s coal comes from the Wardha valley coalfield, located mainly in which district?",
+        "mr": "महाराष्ट्रातील बहुतांश कोळसा वर्धा खोऱ्यातील कोळसा क्षेत्रातून मिळतो; हे क्षेत्र प्रामुख्याने कोणत्या जिल्ह्यात आहे?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Raigad",
+          "Chandrapur",
+          "Kolhapur",
+          "Nanded"
+        ],
+        "mr": [
+          "रायगड",
+          "चंद्रपूर",
+          "कोल्हापूर",
+          "नांदेड"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The Wardha valley coalfield lies mainly in Chandrapur district (with parts in Yavatmal and Nagpur). Coal from here feeds the Chandrapur Super Thermal Power Station, one of the largest in the state.",
+        "mr": "वर्धा खोऱ्यातील कोळसा क्षेत्र प्रामुख्याने चंद्रपूर जिल्ह्यात (काही भाग यवतमाळ व नागपूरमध्ये) आहे. येथील कोळसा राज्यातील सर्वात मोठ्या औष्णिक केंद्रांपैकी एक असलेल्या चंद्रपूर महाऔष्णिक विद्युत केंद्राला पुरवला जातो."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-027",
+      "section": "geography",
+      "topic": "maha-physical-geo",
+      "topicName": {
+        "en": "Physical & Administrative Geography of Maharashtra",
+        "mr": "महाराष्ट्राचा प्राकृतिक व प्रशासकीय भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "Manganese ore in Maharashtra is found mainly in which districts?",
+        "mr": "महाराष्ट्रात मँगनीज खनिज प्रामुख्याने कोणत्या जिल्ह्यांत आढळते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Nagpur and Bhandara",
+          "Ratnagiri and Sindhudurg",
+          "Pune and Satara",
+          "Jalna and Beed"
+        ],
+        "mr": [
+          "नागपूर व भंडारा",
+          "रत्नागिरी व सिंधुदुर्ग",
+          "पुणे व सातारा",
+          "जालना व बीड"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Maharashtra’s manganese deposits lie mainly in Nagpur and Bhandara districts of Vidarbha. Bauxite is found mainly in Kolhapur and the Konkan districts.",
+        "mr": "महाराष्ट्रातील मँगनीजचे साठे प्रामुख्याने विदर्भातील नागपूर व भंडारा जिल्ह्यांत आहेत. बॉक्साइट प्रामुख्याने कोल्हापूर व कोकणातील जिल्ह्यांत आढळते."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-028",
+      "section": "geography",
+      "topic": "india-geography",
+      "topicName": {
+        "en": "Geography of India",
+        "mr": "भारताचा भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Palk Strait separates India from:",
+        "mr": "पाल्कची सामुद्रधुनी भारताला कोणत्या देशापासून वेगळे करते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Maldives",
+          "Myanmar",
+          "Indonesia",
+          "Sri Lanka"
+        ],
+        "mr": [
+          "मालदीव",
+          "म्यानमार",
+          "इंडोनेशिया",
+          "श्रीलंका"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The Palk Strait lies between Tamil Nadu and northern Sri Lanka. The chain of shoals called Adam’s Bridge (Ram Setu) lies at its southern end.",
+        "mr": "पाल्कची सामुद्रधुनी तमिळनाडू व उत्तर श्रीलंका यांच्या दरम्यान आहे. तिच्या दक्षिण टोकाला ॲडम्स ब्रिज (रामसेतू) ही उथळ खडकांची रांग आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-029",
+      "section": "geography",
+      "topic": "india-geography",
+      "topicName": {
+        "en": "Geography of India",
+        "mr": "भारताचा भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "How many States share a land border with Maharashtra?",
+        "mr": "किती राज्यांच्या सीमा महाराष्ट्राला लागून आहेत?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "5",
+          "6",
+          "7",
+          "4"
+        ],
+        "mr": [
+          "५",
+          "६",
+          "७",
+          "४"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Six States border Maharashtra: Gujarat, Madhya Pradesh, Chhattisgarh, Telangana, Karnataka and Goa. It also borders the Union Territory of Dadra and Nagar Haveli and Daman and Diu.",
+        "mr": "महाराष्ट्राच्या सीमेला सहा राज्ये लागून आहेत: गुजरात, मध्य प्रदेश, छत्तीसगड, तेलंगणा, कर्नाटक व गोवा. याशिवाय दादरा व नगर हवेली आणि दमण व दीव हा केंद्रशासित प्रदेशही लागून आहे."
+      }
+    },
+    {
+      "id": "mpsc-bank-geography-030",
+      "section": "geography",
+      "topic": "india-geography",
+      "topicName": {
+        "en": "Geography of India",
+        "mr": "भारताचा भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "MPSC Combined Prelims style",
+      "text": {
+        "en": "The Konkan Railway runs along the west coast between Roha in Maharashtra and:",
+        "mr": "कोकण रेल्वे पश्चिम किनारपट्टीने महाराष्ट्रातील रोहा ते कोणत्या ठिकाणापर्यंत धावते?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Panaji (Goa)",
+          "Karwar (Karnataka)",
+          "Thokur near Mangaluru (Karnataka)",
+          "Kochi (Kerala)"
+        ],
+        "mr": [
+          "पणजी (गोवा)",
+          "कारवार (कर्नाटक)",
+          "मंगळुरूजवळील ठोकूर (कर्नाटक)",
+          "कोची (केरळ)"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The roughly 740 km Konkan Railway, opened in 1998, runs from Roha (Raigad district) through Maharashtra and Goa to Thokur near Mangaluru in Karnataka. It was a pioneering project of E. Sreedharan.",
+        "mr": "सुमारे ७४० किमी लांबीची कोकण रेल्वे १९९८ मध्ये सुरू झाली; ती रोहा (रायगड जिल्हा) पासून महाराष्ट्र व गोव्यामार्गे कर्नाटकातील मंगळुरूजवळील ठोकूरपर्यंत धावते. ई. श्रीधरन यांचा हा अग्रणी प्रकल्प होता."
+      }
+    }
+  ]
+}

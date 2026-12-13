@@ -1057,33 +1057,33 @@
       "en": "Current Affairs: National, Polity & Space",
       "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
     },
-    "difficulty": "easy",
+    "difficulty": "moderate",
     "pyqStyle": "MPSC Combined Prelims style",
     "text": {
-      "en": "ISRO’s Aditya-L1 mission, placed in a halo orbit around the L1 point in January 2024, studies:",
-      "mr": "जानेवारी २०२४ मध्ये L1 बिंदूभोवती हॅलो कक्षेत स्थापन झालेली इस्रोची आदित्य-L1 मोहीम कशाचा अभ्यास करते?"
+      "en": "ISRO’s GSLV-F18 mission in October 2026 placed which second-generation navigation satellite into orbit for India’s NavIC system?",
+      "mr": "ऑक्टोबर २०२६ मधील इस्रोच्या GSLV-F18 मोहिमेद्वारे भारताच्या NavIC प्रणालीसाठी कोणता दुसऱ्या पिढीचा दिशादर्शन उपग्रह कक्षेत प्रक्षेपित करण्यात आला?"
     },
     "image": null,
     "options": {
       "en": [
-        "The Moon",
-        "Mars",
-        "The Sun",
-        "Venus"
+        "NVS-01",
+        "NVS-02",
+        "NVS-03",
+        "EOS-05"
       ],
       "mr": [
-        "चंद्र",
-        "मंगळ",
-        "सूर्य",
-        "शुक्र"
+        "NVS-01",
+        "NVS-02",
+        "NVS-03",
+        "EOS-05"
       ]
     },
     "answer": 2,
     "solution": {
-      "en": "Aditya-L1, India’s first solar observatory in space, was launched on 2 September 2023 and reached its halo orbit around Lagrange point L1, about 15 lakh km from Earth, on 6 January 2024.",
-      "mr": "आदित्य-L1 ही भारताची अवकाशातील पहिली सौर वेधशाळा २ सप्टेंबर २०२३ रोजी प्रक्षेपित झाली आणि ६ जानेवारी २०२४ रोजी पृथ्वीपासून सुमारे १५ लाख किमी अंतरावरील लाग्रांज बिंदू L1 भोवतीच्या हॅलो कक्षेत पोहोचली."
+      "en": "ISRO launched NVS-03 aboard GSLV-F18 in October 2026 to strengthen the NavIC regional navigation constellation. EOS-05 (GISAT-1A) was launched earlier in September 2026 via GSLV-F17.",
+      "mr": "भारताच्या NavIC प्रादेशिक दिशादर्शन प्रणालीला बळकटी देण्यासाठी इस्रोने ऑक्टोबर २०२६ मध्ये GSLV-F18 द्वारे NVS-03 प्रक्षेपित केला. यापूर्वी सप्टेंबर २०२६ मध्ये GSLV-F17 द्वारे EOS-05 (GISAT-1A) प्रक्षेपित झाला होता."
     },
-    "asOf": "2024-01"
+    "asOf": "2026-10"
   },
   {
     "id": "mpsc-bank-current-002",
@@ -1096,30 +1096,30 @@
     "difficulty": "easy",
     "pyqStyle": "MPSC Combined Prelims style",
     "text": {
-      "en": "Which medal did Neeraj Chopra win in men’s javelin at the Paris 2024 Olympics?",
-      "mr": "पॅरिस २०२४ ऑलिम्पिकमध्ये पुरुष भालाफेकीत नीरज चोप्राने कोणते पदक जिंकले?"
+      "en": "Which State is hosting the 8th Khelo India Youth Games in December 2026, whose official mascot is “Neelamani”?",
+      "mr": "डिसेंबर २०२६ मधील ८ व्या खेलो इंडिया युथ गेम्सचे यजमान राज्य कोणते, ज्याचा अधिकृत शुभंकर ‘नीलमणी’ आहे?"
     },
     "image": null,
     "options": {
       "en": [
-        "Gold",
-        "Silver",
-        "Bronze",
-        "No medal (4th place)"
+        "Maharashtra",
+        "Telangana",
+        "Bihar",
+        "Tamil Nadu"
       ],
       "mr": [
-        "सुवर्ण",
-        "रौप्य",
-        "कांस्य",
-        "पदक नाही (चौथे स्थान)"
+        "महाराष्ट्र",
+        "तेलंगणा",
+        "बिहार",
+        "तमिळनाडू"
       ]
     },
     "answer": 1,
     "solution": {
-      "en": "Neeraj Chopra won silver at Paris 2024 with a throw of 89.45 m; Pakistan’s Arshad Nadeem took gold. Chopra had won gold at Tokyo 2020.",
-      "mr": "नीरज चोप्राने पॅरिस २०२४ मध्ये ८९.४५ मी फेकीसह रौप्यपदक जिंकले; पाकिस्तानच्या अर्शद नदीमला सुवर्ण मिळाले. चोप्राने टोकियो २०२० मध्ये सुवर्ण जिंकले होते."
+      "en": "The 8th Khelo India Youth Games (11–22 December 2026) are hosted across six cities in Telangana with Hyderabad as the main hub, and “Neelamani” as the official mascot.",
+      "mr": "८ वे खेलो इंडिया युथ गेम्स (११–२२ डिसेंबर २०२६) तेलंगणातील सहा शहरांत (मुख्य केंद्र हैदराबाद) आयोजित करण्यात आले असून ‘नीलमणी’ हा अधिकृत शुभंकर आहे."
     },
-    "asOf": "2024-08"
+    "asOf": "2026-12"
   },
   {
     "id": "mpsc-bank-current-003",
@@ -1132,30 +1132,30 @@
     "difficulty": "moderate",
     "pyqStyle": "MPSC Combined Prelims style",
     "text": {
-      "en": "How many medals did India win in total at the Paris 2024 Olympics?",
-      "mr": "पॅरिस २०२४ ऑलिम्पिकमध्ये भारताने एकूण किती पदके जिंकली?"
+      "en": "Who became India’s 100th Chess Grandmaster in November 2026?",
+      "mr": "नोव्हेंबर २०२६ मध्ये भारताचा १०० वा बुद्धिबळ ग्रँडमास्टर कोण ठरला?"
     },
     "image": null,
     "options": {
       "en": [
-        "6",
-        "7",
-        "5",
-        "8"
+        "Anuj Shrivatri",
+        "Divya Deshmukh",
+        "Raunak Sadhwani",
+        "Aarit Kapil"
       ],
       "mr": [
-        "६",
-        "७",
-        "५",
-        "८"
+        "अनुज श्रीवात्री",
+        "दिव्या देशमुख",
+        "रौनक साधवानी",
+        "आरित कपिल"
       ]
     },
     "answer": 0,
     "solution": {
-      "en": "India won 6 medals at Paris 2024: 1 silver (Neeraj Chopra) and 5 bronze, one fewer than the record 7 at Tokyo 2020.",
-      "mr": "भारताने पॅरिस २०२४ मध्ये ६ पदके जिंकली: १ रौप्य (नीरज चोप्रा) व ५ कांस्य; टोकियो २०२० मधील विक्रमी ७ पदकांपेक्षा एक कमी."
+      "en": "22-year-old Anuj Shrivatri from Katni became India’s 100th Chess Grandmaster (and the first GM from Madhya Pradesh) in November 2026 by winning the 7th ASEAN+ Open Chess Championship.",
+      "mr": "कटनी येथील २२ वर्षीय अनुज श्रीवात्री नोव्हेंबर २०२६ मध्ये ७ वी ASEAN+ खुली बुद्धिबळ स्पर्धा जिंकून भारताचा १०० वा ग्रँडमास्टर (आणि मध्य प्रदेशचा पहिला ग्रँडमास्टर) ठरला."
     },
-    "asOf": "2024-08"
+    "asOf": "2026-11"
   },
   {
     "id": "mpsc-bank-current-004",
@@ -1168,30 +1168,30 @@
     "difficulty": "easy",
     "pyqStyle": "MPSC Combined Prelims style",
     "text": {
-      "en": "Which shooter became the first Indian since independence to win two medals at a single Olympics (Paris 2024)?",
-      "mr": "स्वातंत्र्यानंतर एकाच ऑलिम्पिकमध्ये (पॅरिस २०२४) दोन पदके जिंकणारी पहिली भारतीय नेमबाज कोण?"
+      "en": "Which team did the Indian women’s hockey team defeat 3–1 in November 2026 to win its fourth Women’s Asian Champions Trophy title?",
+      "mr": "नोव्हेंबर २०२६ मध्ये भारतीय महिला हॉकी संघाने अंतिम सामन्यात कोणत्या संघाला ३–१ असे हरवून चौथ्यांदा महिला आशियाई चॅम्पियन्स ट्रॉफीचे विजेतेपद पटकावले?"
     },
     "image": null,
     "options": {
       "en": [
-        "Sift Kaur Samra",
-        "Mehuli Ghosh",
-        "Avani Lekhara",
-        "Manu Bhaker"
+        "Japan",
+        "South Korea",
+        "Malaysia",
+        "China"
       ],
       "mr": [
-        "सिफ्त कौर समरा",
-        "मेहुली घोष",
-        "अवनी लेखरा",
-        "मनू भाकर"
+        "जपान",
+        "दक्षिण कोरिया",
+        "मलेशिया",
+        "चीन"
       ]
     },
     "answer": 3,
     "solution": {
-      "en": "Manu Bhaker won bronze in the women’s 10 m air pistol and another bronze with Sarabjot Singh in the 10 m air pistol mixed team event.",
-      "mr": "मनू भाकरने महिलांच्या १० मी एअर पिस्तूलमध्ये कांस्य आणि सरबजोत सिंगसोबत १० मी एअर पिस्तूल मिश्र सांघिक प्रकारात आणखी एक कांस्यपदक जिंकले."
+      "en": "India beat China 3–1 in late November 2026 to claim its fourth Women’s Asian Champions Trophy hockey title.",
+      "mr": "नोव्हेंबर २०२६ अखेर भारतीय महिला हॉकी संघाने चीनला ३–१ ने पराभूत करून चौथ्यांदा महिला आशियाई चॅम्पियन्स ट्रॉफी जिंकली."
     },
-    "asOf": "2024-08"
+    "asOf": "2026-11"
   },
   {
     "id": "mpsc-bank-current-005",
@@ -1312,30 +1312,30 @@
     "difficulty": "moderate",
     "pyqStyle": "MPSC Combined Prelims style",
     "text": {
-      "en": "Which of the following was NOT among those announced for the Bharat Ratna in 2024?",
-      "mr": "२०२४ मध्ये भारतरत्न जाहीर झालेल्यांमध्ये खालीलपैकी कोणाचा समावेश नव्हता?"
+      "en": "In the Union Budget 2026–27 (presented on 1 February 2026), public capital expenditure was set at ₹12.2 lakh crore and the fiscal deficit target was fixed at what percentage of GDP?",
+      "mr": "१ फेब्रुवारी २०२६ रोजी सादर झालेल्या केंद्रीय अर्थसंकल्प २०२६–२७ मध्ये सार्वजनिक भांडवली खर्च ₹१२.२ लाख कोटी ठेवला असून वित्तीय तुटीचे लक्ष्य GDP च्या किती टक्के ठेवण्यात आले आहे?"
     },
     "image": null,
     "options": {
       "en": [
-        "Karpoori Thakur",
-        "L. K. Advani",
-        "Chaudhary Charan Singh",
-        "Pranab Mukherjee"
+        "4.9%",
+        "4.6%",
+        "4.5%",
+        "4.3%"
       ],
       "mr": [
-        "कर्पूरी ठाकूर",
-        "लालकृष्ण अडवाणी",
-        "चौधरी चरणसिंह",
-        "प्रणव मुखर्जी"
+        "४.९%",
+        "४.६%",
+        "४.५%",
+        "४.३%"
       ]
     },
     "answer": 3,
     "solution": {
-      "en": "The Bharat Ratna for 2024 was announced for Karpoori Thakur, L. K. Advani, P. V. Narasimha Rao, Chaudhary Charan Singh and M. S. Swaminathan. Pranab Mukherjee received it in 2019.",
-      "mr": "२०२४ साठी कर्पूरी ठाकूर, लालकृष्ण अडवाणी, पी. व्ही. नरसिंह राव, चौधरी चरणसिंह व एम. एस. स्वामीनाथन यांना भारतरत्न जाहीर झाला. प्रणव मुखर्जी यांना तो २०१९ मध्ये मिळाला."
+      "en": "The Union Budget 2026–27 targeted a fiscal deficit of 4.3% of GDP (down from 4.4% in FY 2025–26 RE) while raising capital expenditure to ₹12.2 lakh crore.",
+      "mr": "केंद्रीय अर्थसंकल्प २०२६–२७ मध्ये वित्तीय तुटीचे लक्ष्य GDP च्या ४.३% (२०२५–२६ च्या ४.४% सुधारित अंदाजापेक्षा कमी) ठेवण्यात आले, तर भांडवली खर्च ₹१२.२ लाख कोटी केला."
     },
-    "asOf": "2024-02"
+    "asOf": "2026-02"
   },
   {
     "id": "mpsc-bank-current-009",
@@ -1348,30 +1348,30 @@
     "difficulty": "easy",
     "pyqStyle": "MPSC Combined Prelims style",
     "text": {
-      "en": "The Pran Pratishtha (consecration) ceremony at the Shri Ram Janmabhoomi temple, Ayodhya, was held on:",
-      "mr": "अयोध्येतील श्रीराम जन्मभूमी मंदिरातील प्राणप्रतिष्ठा सोहळा कोणत्या दिवशी झाला?"
+      "en": "How many Padma Awards in total were conferred for the year 2026 (including cricketer Rohit Sharma and tennis player Vijay Amritraj)?",
+      "mr": "२०२६ या वर्षासाठी (क्रिकेटपटू रोहित शर्मा व टेनिसपटू विजय अमृतराज यांच्यासह) एकूण किती पद्म पुरस्कार जाहीर करण्यात आले?"
     },
     "image": null,
     "options": {
       "en": [
-        "22 January 2024",
-        "5 August 2020",
-        "26 January 2024",
-        "9 November 2019"
+        "131",
+        "113",
+        "139",
+        "125"
       ],
       "mr": [
-        "२२ जानेवारी २०२४",
-        "५ ऑगस्ट २०२०",
-        "२६ जानेवारी २०२४",
-        "९ नोव्हेंबर २०१९"
+        "१३१",
+        "११३",
+        "१३९",
+        "१२५"
       ]
     },
     "answer": 0,
     "solution": {
-      "en": "The consecration took place on 22 January 2024. The foundation-laying (bhoomi pujan) was on 5 August 2020, and the Supreme Court verdict on 9 November 2019.",
-      "mr": "प्राणप्रतिष्ठा २२ जानेवारी २०२४ रोजी झाली. भूमिपूजन ५ ऑगस्ट २०२० रोजी आणि सर्वोच्च न्यायालयाचा निकाल ९ नोव्हेंबर २०१९ रोजी झाला होता."
+      "en": "A total of 131 Padma Awards were announced for 2026: 5 Padma Vibhushan, 13 Padma Bhushan and 113 Padma Shri awards.",
+      "mr": "२०२६ साठी एकूण १३१ पद्म पुरस्कार जाहीर झाले: ५ पद्मविभूषण, १३ पद्मभूषण आणि ११३ पद्मश्री पुरस्कार."
     },
-    "asOf": "2024-01"
+    "asOf": "2026-01"
   },
   {
     "id": "mpsc-bank-current-010",
@@ -1952,38 +1952,38 @@
   {
     "id": "mpsc-bank-current-026",
     "section": "current",
-    "topic": "ca-sports-world",
+    "topic": "ca-maharashtra",
     "topicName": {
-      "en": "Current Affairs: Sports & World",
-      "mr": "चालू घडामोडी: क्रीडा व जग"
+      "en": "Current Affairs: Maharashtra",
+      "mr": "चालू घडामोडी: महाराष्ट्र"
     },
     "difficulty": "moderate",
     "pyqStyle": "MPSC Combined Prelims style",
     "text": {
-      "en": "What was the theme of India’s G20 Presidency (2023)?",
-      "mr": "भारताच्या G20 अध्यक्षपदाची (२०२३) संकल्पना (थीम) काय होती?"
+      "en": "Who took oath as the Chief Justice of the Bombay High Court in September 2026?",
+      "mr": "सप्टेंबर २०२६ मध्ये मुंबई उच्च न्यायालयाच्या मुख्य न्यायाधीशपदाची शपथ कोणी घेतली?"
     },
     "image": null,
     "options": {
       "en": [
-        "Vasudhaiva Kutumbakam — One Earth, One Family, One Future",
-        "Recover Together, Recover Stronger",
-        "Building a Just World and a Sustainable Planet",
-        "Sabka Saath, Sabka Vikas"
+        "Justice Mahesh Chandra Tripathi",
+        "Justice Devendra Kumar Upadhyaya",
+        "Justice Alok Aradhe",
+        "Justice Bhushan R. Gavai"
       ],
       "mr": [
-        "वसुधैव कुटुंबकम् — एक पृथ्वी, एक कुटुंब, एक भविष्य",
-        "एकत्र सावरूया, अधिक मजबूत होऊया",
-        "न्याय्य जग व शाश्वत पृथ्वीची उभारणी",
-        "सबका साथ, सबका विकास"
+        "न्यायमूर्ती महेश चंद्र त्रिपाठी",
+        "न्यायमूर्ती देवेंद्र कुमार उपाध्याय",
+        "न्यायमूर्ती आलोक अराधे",
+        "न्यायमूर्ती भूषण रा. गवई"
       ]
     },
     "answer": 0,
     "solution": {
-      "en": "India’s G20 theme was “Vasudhaiva Kutumbakam — One Earth, One Family, One Future”. “Recover Together, Recover Stronger” was Indonesia’s (2022) and “Building a Just World and a Sustainable Planet” Brazil’s (2024).",
-      "mr": "भारताची G20 संकल्पना “वसुधैव कुटुंबकम् — एक पृथ्वी, एक कुटुंब, एक भविष्य” होती. “रिकव्हर टुगेदर, रिकव्हर स्ट्राँगर” ही इंडोनेशियाची (२०२२) व “न्याय्य जग व शाश्वत पृथ्वीची उभारणी” ही ब्राझीलची (२०२४) संकल्पना होती."
+      "en": "Justice Mahesh Chandra Tripathi was sworn in as Chief Justice of the Bombay High Court on 9 September 2026.",
+      "mr": "न्यायमूर्ती महेश चंद्र त्रिपाठी यांनी ९ सप्टेंबर २०२६ रोजी मुंबई उच्च न्यायालयाच्या मुख्य न्यायाधीशपदाची शपथ घेतली."
     },
-    "asOf": "2023-09"
+    "asOf": "2026-09"
   },
   {
     "id": "mpsc-bank-current-027",
@@ -2024,38 +2024,38 @@
   {
     "id": "mpsc-bank-current-028",
     "section": "current",
-    "topic": "ca-maharashtra",
+    "topic": "ca-national",
     "topicName": {
-      "en": "Current Affairs: Maharashtra",
-      "mr": "चालू घडामोडी: महाराष्ट्र"
+      "en": "Current Affairs: National, Polity & Space",
+      "mr": "चालू घडामोडी: राष्ट्रीय, राज्यव्यवस्था व अंतराळ"
     },
-    "difficulty": "easy",
+    "difficulty": "moderate",
     "pyqStyle": "MPSC Combined Prelims style",
     "text": {
-      "en": "Osmanabad city and district in Marathwada have been renamed as:",
-      "mr": "मराठवाड्यातील उस्मानाबाद शहर व जिल्ह्याचे नवे नाव काय आहे?"
+      "en": "At the 72nd National Film Awards held at Ekta Nagar (Kevadia), Gujarat in September 2026, who was conferred the Dadasaheb Phalke Award?",
+      "mr": "सप्टेंबर २०२६ मध्ये एकता नगर (केवडिया), गुजरात येथे झालेल्या ७२ व्या राष्ट्रीय चित्रपट पुरस्कार सोहळ्यात दादासाहेब फाळके पुरस्कार कोणाला प्रदान करण्यात आला?"
     },
     "image": null,
     "options": {
       "en": [
-        "Tuljapur",
-        "Dharashiv",
-        "Chhatrapati Sambhajinagar",
-        "Ahilyanagar"
+        "Mithun Chakraborty",
+        "Anant Nag",
+        "Mammootty",
+        "Waheeda Rehman"
       ],
       "mr": [
-        "तुळजापूर",
-        "धाराशिव",
-        "छत्रपती संभाजीनगर",
-        "अहिल्यानगर"
+        "मिथुन चक्रवर्ती",
+        "अनंत नाग",
+        "मम्मूटी",
+        "वहीदा रहमान"
       ]
     },
     "answer": 1,
     "solution": {
-      "en": "The Centre approved renaming Osmanabad as Dharashiv in 2023, along with Aurangabad as Chhatrapati Sambhajinagar. Dharashiv is an old name of the area, linked to the nearby Dharashiv caves.",
-      "mr": "२०२३ मध्ये केंद्राने उस्मानाबादचे धाराशिव आणि औरंगाबादचे छत्रपती संभाजीनगर असे नामांतर मंजूर केले. धाराशिव हे या भागाचे जुने नाव असून जवळच्या धाराशिव लेण्यांशी संबंधित आहे."
+      "en": "Veteran actor Anant Nag was honoured with the Dadasaheb Phalke Award (for 2024) by President Droupadi Murmu on 22 September 2026 at Ekta Nagar, the first time the National Film Awards ceremony was held outside New Delhi.",
+      "mr": "ज्येष्ठ अभिनेते अनंत नाग यांना राष्ट्रपती द्रौपदी मुर्मू यांच्या हस्ते २२ सप्टेंबर २०२६ रोजी एकता नगर येथे दादासाहेब फाळके पुरस्काराने (२०२४ साठी) सन्मानित करण्यात आले; राष्ट्रीय चित्रपट पुरस्कार सोहळा नवी दिल्लीबाहेर होण्याची ही पहिलीच वेळ होती."
     },
-    "asOf": "2023-02"
+    "asOf": "2026-09"
   },
   {
     "id": "mpsc-bank-current-029",
