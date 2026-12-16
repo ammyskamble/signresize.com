@@ -54,6 +54,8 @@ export interface Question {
    * drawn together and kept in their authored order when a paper is shuffled.
    */
   group?: string;
+  /** Optional variant tag for elective language sections (e.g. English OR Hindi grammar). */
+  langVariant?: 'en' | 'hi';
 }
 
 export interface TestSection {
@@ -61,6 +63,8 @@ export interface TestSection {
   name: LocalizedString;
   questionCount: number;
   timeLimitMin?: number;
+  marksPerCorrect?: number;
+  negativeMark?: number;
 }
 
 export interface TestManifest {
@@ -103,6 +107,10 @@ export interface TestManifest {
     q: LocalizedString;
     a: LocalizedString;
   }[];
+  /** When true, candidate selects English OR Hindi before starting the language section. */
+  hasElectiveLanguage?: boolean;
+  /** When true, omit previous-year cut-off benchmark box in result view. */
+  omitCutoffComparison?: boolean;
 }
 
 export interface CandidateResponse {
@@ -187,6 +195,10 @@ export interface AttemptState {
   isSubmitted: boolean;
   submittedAt?: number;
   result?: TestResultSummary;
+  /** Chosen language ('en' | 'hi') for elective language section tests. */
+  electiveLang?: 'en' | 'hi';
+  /** Total active elapsed seconds across sections (used with sectionalTiming). */
+  elapsedSec?: number;
 }
 
 export interface ExamInfo {

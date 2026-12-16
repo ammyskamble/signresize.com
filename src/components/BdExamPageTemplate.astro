@@ -1,0 +1,327 @@
+---
+// src/components/BdExamPageTemplate.astro
+import '../styles/global.css';
+import Header from './Header.astro';
+import { SignatureTool } from './SignatureTool';
+import FaqSection, { type FaqItem } from './FaqSection.astro';
+import ExamSpecsTable from './ExamSpecsTable.astro';
+import CountryBlogSection from './CountryBlogSection.astro';
+import Footer from './Footer.astro';
+import GoogleAnalytics from './GoogleAnalytics.astro';
+import GoogleFonts from './GoogleFonts.astro';
+import ThemeScript from './ThemeScript.astro';
+
+export interface ScheduleCard {
+  label: string;
+  value: string;
+  note: string;
+  tone?: 'emerald' | 'indigo' | 'amber' | 'muted';
+}
+
+export interface SpecTableRow {
+  file: string;
+  dimensions: string;
+  sizeLimit: string;
+  rules: string;
+}
+
+export interface Props {
+  pageTitle: string;
+  pageDescription: string;
+  canonicalUrl: string;
+  keywordsContent: string;
+  currentPath: string;
+  badgeAuthority: string;
+  windowBadge: string;
+  verifiedBadge: string;
+  isVerifiedSpecs: boolean;
+  h1Title: string;
+  h1Accent: string;
+  bnSubtitle: string;
+  heroLead: string;
+  scheduleEyebrow: string;
+  scheduleHeading: string;
+  ctaLabel?: string;
+  cards: ScheduleCard[];
+  specCaption: string;
+  specRows: SpecTableRow[];
+  disclosureTitle?: string;
+  disclosureText?: string;
+  initialPresetId: string;
+  initialMode?: 'photo' | 'signature';
+  quickPresets: Array<{ label: string; presetId: string }>;
+  faqs: FaqItem[];
+  faqTitle: string;
+  webAppName: string;
+  featureList: string[];
+  howToName: string;
+  howToDescription: string;
+  howToSteps: Array<{ name: string; text: string }>;
+  relatedLinks?: Array<{ label: string; href: string }>;
+}
+
+const {
+  pageTitle,
+  pageDescription,
+  canonicalUrl,
+  keywordsContent,
+  currentPath,
+  badgeAuthority,
+  windowBadge,
+  verifiedBadge,
+  isVerifiedSpecs,
+  h1Title,
+  h1Accent,
+  bnSubtitle,
+  heroLead,
+  scheduleEyebrow,
+  scheduleHeading,
+  ctaLabel = 'Resize Photo & Signature ↓',
+  cards,
+  specCaption,
+  specRows,
+  disclosureTitle,
+  disclosureText,
+  initialPresetId,
+  initialMode = 'photo',
+  quickPresets,
+  faqs,
+  faqTitle,
+  webAppName,
+  featureList,
+  howToName,
+  howToDescription,
+  howToSteps,
+  relatedLinks = [],
+} = Astro.props;
+
+const ogImageUrl = 'https://signresize.in/og-image.png';
+
+const dropdownOptions = [
+  { href: '/bd/', label: 'Bangladesh Main Hub' },
+  { href: '/bd/gst-admission-photo-resizer/', label: 'GST Cluster 23 Univ (300×300 · Closes 15 Jan)' },
+  { href: '/bd/police-si-photo-signature-resizer/', label: 'Bangladesh Police Cadet SI (Closes 26 Dec)' },
+  { href: '/bd/nsi-photo-signature-resizer/', label: 'NSI Recruitment 746 Posts (Closes 23 Dec)' },
+  { href: '/bd/ruet-admission-photo-signature-resizer/', label: 'RUET Admission 1,235 Seats (Closes 7 Jan)' },
+  { href: '/bd/butex-admission-photo-signature-resizer/', label: 'BUTEX Admission 630 Seats (Closes 10 Jan)' },
+  { href: '/bd/mist-admission-photo-signature-resizer/', label: 'MIST Admission 2026–27 (Opens 21 Dec)' },
+  { href: '/bd/lged-photo-signature-resizer/', label: 'LGED Recruitment 263 Posts (Closes 14 Jan)' },
+  { href: '/bd/minland-surveyor-photo-signature-resizer/', label: 'Ministry of Land Surveyor 302 Posts (Closes 12 Jan)' },
+  { href: '/bd/cu-admission-photo-signature-resizer/', label: 'Chittagong University (CU 500×500 / 300×80)' },
+  { href: '/bd/buet-admission-photo-signature-resizer/', label: 'BUET Admission (350×450 / 300×80)' },
+  { href: '/bd/kuet-admission-photo-signature-resizer/', label: 'KUET Admission (300×300 / 300×80)' },
+  { href: '/bd/agri-cluster-photo-resizer/', label: 'Agri Cluster ACAS (≤50 KB JPG)' },
+  { href: '/teletalk-photo-signature-resize/', label: 'Teletalk Master (300×300 / 300×80)' },
+];
+
+const cardClassMap: Record<NonNullable<ScheduleCard['tone']>, string> = {
+  emerald: 'border-emerald-500/30 bg-emerald-500/10',
+  indigo: 'border-indigo-500/30 bg-indigo-500/10',
+  amber: 'border-amber-500/30 bg-amber-500/10',
+  muted: 'border-border bg-muted/40',
+};
+---
+
+<!doctype html>
+<html lang="en-BD" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <meta name="author" content="SignResize.in" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+
+    <link rel="alternate" hreflang="en-BD" href={canonicalUrl} />
+    <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:locale" content="en_BD" />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#059669" />
+
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": webAppName,
+      "url": canonicalUrl,
+      "image": ogImageUrl,
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "description": pageDescription,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BDT" },
+      "featureList": featureList,
+    })} />
+
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": howToName,
+      "description": howToDescription,
+      "step": howToSteps.map((s) => ({
+        "@type": "HowToStep",
+        "name": s.name,
+        "text": s.text,
+        "url": canonicalUrl,
+      })),
+    })} />
+  </head>
+
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased selection:bg-primary/20 selection:text-primary">
+    <Header />
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <section class="space-y-4">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="space-y-2">
+            <div class="flex flex-wrap items-center gap-2">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20">
+                <svg class="w-4 h-2.5 rounded-xs shadow-2xs shrink-0 inline-block" viewBox="0 0 20 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="20" height="12" fill="#006a4e" rx="1" />
+                  <circle cx="9" cy="6" r="4" fill="#f42a41" />
+                </svg>
+                <span>{badgeAuthority}</span>
+              </div>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/25">
+                {windowBadge}
+              </span>
+              <span class={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold border ${isVerifiedSpecs ? 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border-emerald-500/25' : 'bg-amber-500/10 text-amber-800 dark:text-amber-300 border-amber-500/25'}`}>
+                {verifiedBadge}
+              </span>
+            </div>
+            <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-foreground">
+              {h1Title} <span class="text-primary">{h1Accent}</span>
+            </h1>
+            <div class="text-xs font-semibold text-amber-700 dark:text-amber-400">
+              {bnSubtitle}
+            </div>
+            <p class="text-muted-foreground text-sm sm:text-base max-w-3xl">
+              {heroLead}
+            </p>
+          </div>
+
+          <div class="w-full md:w-auto min-w-[280px] bg-card p-3 rounded-xl border border-border shadow-sm">
+            <label for="bd-tool-select" class="block text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-1.5">
+              Select Bangladesh Portal Tool:
+            </label>
+            <select
+              id="bd-tool-select"
+              class="w-full bg-background border border-input text-foreground rounded-lg px-3 py-2 text-sm font-medium focus:ring-2 focus:ring-primary focus:outline-none cursor-pointer"
+              onchange="if(this.value) window.location.href=this.value;"
+            >
+              {dropdownOptions.map((opt) => (
+                <option value={opt.href} selected={opt.href === currentPath}>{opt.label}</option>
+              ))}
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="schedule-heading" class="rounded-2xl border border-primary/25 bg-card p-4 sm:p-6 shadow-sm space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="space-y-1">
+            <p class="text-xs font-bold uppercase tracking-wider text-primary">{scheduleEyebrow}</p>
+            <h2 id="schedule-heading" class="text-lg sm:text-xl font-bold text-foreground">
+              {scheduleHeading}
+            </h2>
+          </div>
+          <a href="#tool-workspace" class="inline-flex min-h-11 items-center justify-center rounded-xl bg-primary px-4 py-2 text-xs sm:text-sm font-bold text-primary-foreground hover:opacity-90 transition shrink-0">
+            {ctaLabel}
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs sm:text-sm">
+          {cards.map((c) => (
+            <div class={`rounded-xl border p-3 space-y-0.5 ${cardClassMap[c.tone || 'muted']}`}>
+              <div class="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">{c.label}</div>
+              <div class="font-bold text-foreground">{c.value}</div>
+              <div class="text-xs text-muted-foreground">{c.note}</div>
+            </div>
+          ))}
+        </div>
+
+        <div class="overflow-x-auto rounded-xl border border-border">
+          <table class="w-full text-left text-xs sm:text-sm">
+            <caption class="sr-only">{specCaption}</caption>
+            <thead class="bg-muted text-foreground font-semibold">
+              <tr>
+                <th scope="col" class="p-3">Upload File</th>
+                <th scope="col" class="p-3">Dimensions</th>
+                <th scope="col" class="p-3">File Size Limit</th>
+                <th scope="col" class="p-3">Format &amp; Portal Rules</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border">
+              {specRows.map((row) => (
+                <tr>
+                  <th scope="row" class="p-3 font-bold text-foreground">{row.file}</th>
+                  <td class="p-3 font-mono font-bold text-primary">{row.dimensions}</td>
+                  <td class="p-3 font-mono font-semibold text-emerald-700 dark:text-emerald-400">{row.sizeLimit}</td>
+                  <td class="p-3 text-muted-foreground">{row.rules}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        {disclosureText && (
+          <div class="p-3.5 rounded-xl border border-amber-500/30 bg-amber-500/10 text-xs text-muted-foreground leading-relaxed">
+            <strong class="text-amber-900 dark:text-amber-200">{disclosureTitle || 'Verification Disclosure:'}</strong> {disclosureText}
+          </div>
+        )}
+      </section>
+
+      <section id="tool-workspace" class="scroll-mt-20 bg-card rounded-2xl p-4 sm:p-6 border border-border shadow-sm">
+        <SignatureTool
+          client:idle
+          initialPresetId={initialPresetId}
+          initialMode={initialMode}
+          quickPresets={quickPresets}
+        />
+      </section>
+
+      {relatedLinks.length > 0 && (
+        <div class="p-4 rounded-xl border border-primary/20 bg-primary/5 text-xs sm:text-sm flex flex-wrap items-center gap-2">
+          <span class="font-bold text-foreground">Other Active Bangladesh Portals:</span>
+          {relatedLinks.map((lnk, idx) => (
+            <>
+              {idx > 0 && <span class="text-muted-foreground">·</span>}
+              <a href={lnk.href} class="text-primary underline font-semibold">{lnk.label}</a>
+            </>
+          ))}
+        </div>
+      )}
+
+      <section class="space-y-6">
+        <ExamSpecsTable country="BD" />
+        <CountryBlogSection country="BD" />
+        <FaqSection faqs={faqs} title={faqTitle} />
+      </section>
+    </main>
+
+    <Footer />
+  </body>
+</html>

@@ -98,7 +98,8 @@ const relatedPosts = scoredPosts.slice(0, 3).map(s => s.post);
 function toIsoDate(dateStr?: string): string {
   if (!dateStr) return "2026-09-20";
   try {
-    const parsed = new Date(dateStr);
+    if (/^\d{4}-\d{2}-\d{2}$/.test(dateStr.trim())) return dateStr.trim();
+    const parsed = new Date(`${dateStr} UTC`);
     if (!isNaN(parsed.getTime())) {
       return parsed.toISOString().split('T')[0];
     }
@@ -563,6 +564,30 @@ const faqSchema = (post.faqs && post.faqs.length > 0) ? {
         </section>
       )}
 
+      <!-- Key Dates Verification Box (Directly below Official Benchmarks & Eligibility Summary) -->
+      {post.keyDatesBox && (
+        <section aria-labelledby="key-dates-heading" class="rounded-2xl border border-emerald-500/30 bg-emerald-500/5 p-4 sm:p-5 shadow-xs space-y-2.5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h2 id="key-dates-heading" class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-emerald-800 dark:text-emerald-300">
+              {post.keyDatesBox.title}
+            </h2>
+            {post.keyDatesBox.checkedBadge && (
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/30">
+                {post.keyDatesBox.checkedBadge}
+              </span>
+            )}
+          </div>
+          <dl class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2 text-xs">
+            {post.keyDatesBox.items.map((item) => (
+              <div class="p-2.5 rounded-xl bg-card border border-border flex flex-col gap-0.5">
+                <dt class="text-[10px] font-bold uppercase tracking-wider text-muted-foreground">{item.label}</dt>
+                <dd class="font-bold text-foreground" set:html={item.valueHtml} />
+              </div>
+            ))}
+          </dl>
+        </section>
+      )}
+
       <!-- Above-the-fold Quick Tool Conversion Card -->
       {(!post.quickTools && (post.guideTool || relatedPreset)) && (
         <section class="rounded-2xl border-2 border-primary/30 bg-gradient-to-r from-primary/10 via-card to-primary/5 p-4 sm:p-5 shadow-xs flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
@@ -575,10 +600,19 @@ const faqSchema = (post.faqs && post.faqs.length > 0) ? {
               {post.guideTool?.label || (relatedPreset ? `${relatedPreset.name} (${relatedPreset.minKb}–${relatedPreset.maxKb} KB)` : 'Universal Photo & Signature Resizer')}
             </h3>
             <p class="text-xs text-muted-foreground leading-relaxed">
-              {post.country === 'BR'
-                ? 'Crie sua assinatura digitalizada com fundo transparente e redimensione para 300×100 px abaixo de 50 KB sem distorção.'
-                : (relatedPreset ? `Pre-calibrated to official ${relatedPreset.widthPx}×${relatedPreset.heightPx} px & ${relatedPreset.minKb}–${relatedPreset.maxKb} KB bounds. Zero-upload, client-side processing.` : 'Format your signature and photograph to official government portal specifications in 10–20 KB instantly.')}
+              {post.guideTool?.description
+                ? post.guideTool.description
+                : post.country === 'BR'
+                  ? 'Crie sua assinatura digitalizada com fundo transparente e redimensione para 300×100 px abaixo de 50 KB sem distorção.'
+                  : (relatedPreset ? `Pre-calibrated to official ${relatedPreset.widthPx}×${relatedPreset.heightPx} px & ${relatedPreset.minKb}–${relatedPreset.maxKb} KB bounds. Zero-upload, client-side processing.` : 'Format your signature and photograph to official government portal specifications in 10–20 KB instantly.')}
             </p>
+            {post.guideTool?.secondaryHref && post.guideTool?.secondaryLabel && (
+              <p class="pt-0.5 text-xs">
+                <a href={post.guideTool.secondaryHref} class="font-semibold text-primary hover:underline">
+                  {post.guideTool.secondaryLabel}
+                </a>
+              </p>
+            )}
           </div>
           <a
             href={post.guideTool?.href || (relatedPreset ? getExamPageUrl(relatedExamSlug) : `/${relatedExamSlug}/`)}

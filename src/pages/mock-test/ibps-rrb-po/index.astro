@@ -1,0 +1,574 @@
+---
+// src/pages/mock-test/ibps-rrb-po/index.astro
+import '../../../styles/global.css';
+import '../../../styles/minimal-borders.css';
+import Header from '../../../components/Header.astro';
+import Footer from '../../../components/Footer.astro';
+import GoogleAnalytics from '../../../components/GoogleAnalytics.astro';
+import ThemeScript from '../../../components/ThemeScript.astro';
+import { getTestsByExam, getExamById } from '../../../data/mock-tests';
+import { MOCK_HUB_SEO_DATA } from '../../../data/mockHubSeoData';
+import type { Question } from '../../../types/mockTest';
+
+const exam = getExamById('ibps-rrb-po')!;
+const tests = getTestsByExam('ibps-rrb-po');
+const mainsMock = tests.find((t) => t.id === 'ibps-rrb-po-mains-mock-1')!;
+const prelimsMock = tests.find((t) => t.id === 'ibps-rrb-po-prelims-mock-1')!;
+const seoEntry = MOCK_HUB_SEO_DATA['ibps-rrb-po'];
+
+// 5 Sample Questions (1 Reasoning, 1 Quant, 1 GA, 1 Computer, 1 English) with full EN/HI solutions
+const sampleIds = [
+  'rrb-po-m1-r-16',
+  'rrb-po-m1-q-16',
+  'rrb-po-m1-g-1',
+  'rrb-po-m1-c-1',
+  'rrb-po-m1-e-17',
+];
+const mainsQMap = new Map<string, Question>(mainsMock.questions.map((q) => [q.id, q]));
+const sampleQuestions = sampleIds
+  .map((id) => mainsQMap.get(id))
+  .filter((q): q is Question => Boolean(q));
+
+// Build exact Topic-Wise Blueprint maps dynamically from the authored manifests
+function buildBlueprintRows(
+  questions: Question[],
+  sectionOrder: Array<{ id: string; label: string; note?: string }>
+) {
+  return sectionOrder.map((sec) => {
+    const secQs = questions.filter((q) => q.section === sec.id);
+    const topicCounts = new Map<string, { label: string; count: number }>();
+    for (const q of secQs) {
+      const prev = topicCounts.get(q.topic);
+      if (prev) prev.count += 1;
+      else topicCounts.set(q.topic, { label: q.topicName.en, count: 1 });
+    }
+    return {
+      section: sec.label,
+      note: sec.note,
+      total: secQs.length,
+      topics: Array.from(topicCounts.values()),
+    };
+  });
+}
+
+const mainsBlueprint = buildBlueprintRows(
+  mainsMock.questions.filter((q) => !q.langVariant || q.langVariant === 'en'),
+  [
+    { id: 'reasoning', label: 'Reasoning (30m · +1.25 / -0.3125)' },
+    { id: 'computer', label: 'Computer Knowledge (15m · +0.5 / -0.125)' },
+    { id: 'ga', label: 'General Awareness (15m · +1.0 / -0.25)' },
+    { id: 'language', label: 'English OR Hindi Language (30m · +1.0 / -0.25)', note: 'Hindi option loads an independent 40Q Hindi grammar & comprehension set (not translated English).' },
+    { id: 'quant', label: 'Quantitative Aptitude (30m · +1.25 / -0.3125)' },
+  ]
+);
+
+const prelimsBlueprint = buildBlueprintRows(prelimsMock.questions, [
+  { id: 'reasoning', label: 'Reasoning (25m · +1.0 / -0.25)' },
+  { id: 'quant', label: 'Quantitative Aptitude (20m · +1.0 / -0.25)' },
+]);
+
+const pageTitle = 'IBPS RRB PO Mock Test — Prelims & Mains, Free, No Login (EN/HI) | SignResize';
+const pageDescription =
+  'Free IBPS RRB Officer Scale-I mock tests on the official CRP RRBs-XV pattern. Prelims 80 questions in 45 minutes (Reasoning + Quant, no English), Mains 200 questions, 200 marks, sectional timers and -1/4 negative marking. No login.';
+const canonicalUrl = 'https://signresize.in/mock-test/ibps-rrb-po/';
+
+const faqs = seoEntry.faqs;
+---
+
+<!doctype html>
+<html lang="en-IN" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:locale" content="en_IN" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+
+    {/* B1 Section 10 Schema: WebPage + FAQPage + BreadcrumbList (NO AggregateRating, NO Review) */}
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'WebPage',
+      name: pageTitle,
+      url: canonicalUrl,
+      description: pageDescription,
+      inLanguage: ['en-IN', 'hi-IN'],
+      isPartOf: {
+        '@type': 'WebSite',
+        name: 'SignResize',
+        url: 'https://signresize.in/',
+      },
+    })} />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://signresize.in/' },
+        { '@type': 'ListItem', position: 2, name: 'Mock Test', item: 'https://signresize.in/mock-test/' },
+        { '@type': 'ListItem', position: 3, name: 'IBPS RRB PO', item: canonicalUrl },
+      ],
+    })} />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: faqs.map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: { '@type': 'Answer', text: f.a },
+      })),
+    })} />
+  </head>
+  <body class="min-h-screen bg-slate-50 text-slate-800 antialiased dark:bg-slate-950 dark:text-slate-100">
+    <Header />
+
+    <main class="mx-auto max-w-6xl px-4 py-8 sm:py-12">
+      {/* Breadcrumb Nav */}
+      <nav class="mb-6 flex items-center gap-2 text-xs text-slate-500">
+        <a href="/" class="hover:text-sky-600">Home</a>
+        <span>/</span>
+        <a href="/mock-test/" class="hover:text-sky-600">Mock Test</a>
+        <span>/</span>
+        <span class="font-semibold text-slate-700 dark:text-slate-300">IBPS RRB PO</span>
+      </nav>
+
+      {/* Header & H1 */}
+      <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8 dark:border-slate-800 dark:bg-slate-900">
+        <div class="flex flex-wrap items-center gap-2">
+          <div class="inline-flex items-center gap-2 rounded-full bg-indigo-100 px-3 py-1 text-xs font-bold text-indigo-800 dark:bg-indigo-950 dark:text-indigo-300">
+            <span>{exam.authority}</span>
+            <span>·</span>
+            <span>CRP RRBs-XV (Officer Scale-I)</span>
+          </div>
+          <span class="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-3 py-1 text-xs font-bold text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">
+            🔓 Free · No Login · Sectional Timers
+          </span>
+          <span class="inline-flex items-center gap-1 rounded-full bg-sky-100 px-3 py-1 text-xs font-bold text-sky-800 dark:bg-sky-950 dark:text-sky-300">
+            📅 GA Covered: Sep–Dec 2026
+          </span>
+        </div>
+
+        <h1 class="mt-3 text-2xl font-black text-slate-900 sm:text-4xl dark:text-white">
+          IBPS RRB PO Mock Test — Prelims &amp; Mains (Free, No Login)
+        </h1>
+        <p class="mt-2 max-w-3xl text-sm text-slate-600 dark:text-slate-300">
+          Practice IBPS RRB Officer Scale-I Prelims (80 Qs, 45 mins, Reasoning + Quant only, no English section) and Mains (200 Qs, 200 marks, 120 mins with strict sectional timer locks and choice of English or genuine Hindi language section).
+        </p>
+      </div>
+
+      {/* SECTION 1: Dates Box (Exact A2 Copy, Checked 2026-12-16) */}
+      <section class="mt-8 rounded-2xl border border-emerald-300 bg-emerald-50/70 p-6 shadow-sm dark:border-emerald-800/60 dark:bg-emerald-950/20">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-emerald-200 pb-3 dark:border-emerald-800/60">
+          <h2 class="text-base font-black text-emerald-950 dark:text-emerald-200">
+            CRP RRBs-XV (2026) — Key Dates · Checked 2026-12-16
+          </h2>
+          <a
+            href="https://www.ibps.in/index.php/rural-bank-xv/"
+            target="_blank"
+            rel="noopener nofollow"
+            class="text-xs font-bold text-emerald-800 underline hover:text-emerald-950 dark:text-emerald-300"
+          >
+            Official IBPS CRP RRBs-XV Portal (ibps.in) ↗
+          </a>
+        </div>
+        <div class="mt-3 grid grid-cols-1 gap-2 text-xs sm:grid-cols-2 lg:grid-cols-5">
+          <div class="rounded-xl bg-white/90 p-3 dark:bg-slate-900/80">
+            <span class="font-semibold text-slate-500">Prelims</span>
+            <p class="mt-0.5 font-extrabold text-slate-900 dark:text-white">Held 21–22 November 2026</p>
+          </div>
+          <div class="rounded-xl bg-white/90 p-3 dark:bg-slate-900/80">
+            <span class="font-semibold text-slate-500">Mains (Officer Scale-I)</span>
+            <p class="mt-0.5 font-extrabold text-indigo-700 dark:text-indigo-300">Sunday, 20 December 2026</p>
+          </div>
+          <div class="rounded-xl bg-white/90 p-3 dark:bg-slate-900/80">
+            <span class="font-semibold text-slate-500">Mains Call Letter</span>
+            <p class="mt-0.5 font-extrabold text-slate-900 dark:text-white">
+              Downloadable 15–20 Dec 2026 on{' '}
+              <a href="https://www.ibps.in/index.php/rural-bank-xv/" target="_blank" rel="noopener nofollow" class="underline text-sky-700 dark:text-sky-400">ibps.in</a>
+            </p>
+          </div>
+          <div class="rounded-xl bg-white/90 p-3 dark:bg-slate-900/80">
+            <span class="font-semibold text-slate-500">Interview</span>
+            <p class="mt-0.5 font-extrabold text-slate-900 dark:text-white">January/February 2027 (tentative)</p>
+          </div>
+          <div class="rounded-xl bg-white/90 p-3 dark:bg-slate-900/80">
+            <span class="font-semibold text-slate-500">Final Merit Weightage</span>
+            <p class="mt-0.5 font-extrabold text-slate-900 dark:text-white">Mains : Interview = 80 : 20</p>
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 2: Pattern Tables (Prelims & Mains) */}
+      <section class="mt-8 space-y-6">
+        <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <h2 class="text-lg font-black text-slate-900 dark:text-white">
+            IBPS RRB PO Mains Exam Pattern (200 Questions · 200 Marks · 120 Min Sectional Timers)
+          </h2>
+          <p class="mt-1 text-xs text-slate-500">
+            Each Mains section is locked by an independent countdown timer with one-fourth (1/4) negative marking based on each section&apos;s marks per question.
+          </p>
+          <div class="mt-4 overflow-x-auto">
+            <table class="w-full text-left text-xs">
+              <thead class="border-b bg-slate-50 text-slate-600 dark:border-slate-800 dark:bg-slate-800 dark:text-slate-300">
+                <tr>
+                  <th class="p-3 font-bold">Section</th>
+                  <th class="p-3 text-center font-bold">Questions</th>
+                  <th class="p-3 text-center font-bold">Marks</th>
+                  <th class="p-3 text-center font-bold">Time</th>
+                  <th class="p-3 text-center font-bold">Marks per question</th>
+                  <th class="p-3 text-center font-bold">Negative</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+                <tr>
+                  <td class="p-3 font-bold text-slate-900 dark:text-white">1. Reasoning</td>
+                  <td class="p-3 text-center">40</td>
+                  <td class="p-3 text-center">50</td>
+                  <td class="p-3 text-center">30 min</td>
+                  <td class="p-3 text-center text-emerald-700 dark:text-emerald-400 font-bold">+1.25</td>
+                  <td class="p-3 text-center text-rose-600 font-bold">−0.3125</td>
+                </tr>
+                <tr>
+                  <td class="p-3 font-bold text-slate-900 dark:text-white">2. Computer Knowledge</td>
+                  <td class="p-3 text-center">40</td>
+                  <td class="p-3 text-center">20</td>
+                  <td class="p-3 text-center">15 min</td>
+                  <td class="p-3 text-center text-emerald-700 dark:text-emerald-400 font-bold">+0.50</td>
+                  <td class="p-3 text-center text-rose-600 font-bold">−0.125</td>
+                </tr>
+                <tr>
+                  <td class="p-3 font-bold text-slate-900 dark:text-white">3. General Awareness</td>
+                  <td class="p-3 text-center">40</td>
+                  <td class="p-3 text-center">40</td>
+                  <td class="p-3 text-center">15 min</td>
+                  <td class="p-3 text-center text-emerald-700 dark:text-emerald-400 font-bold">+1.00</td>
+                  <td class="p-3 text-center text-rose-600 font-bold">−0.25</td>
+                </tr>
+                <tr>
+                  <td class="p-3 font-bold text-slate-900 dark:text-white">4. English OR Hindi Language (Elective)</td>
+                  <td class="p-3 text-center">40</td>
+                  <td class="p-3 text-center">40</td>
+                  <td class="p-3 text-center">30 min</td>
+                  <td class="p-3 text-center text-emerald-700 dark:text-emerald-400 font-bold">+1.00</td>
+                  <td class="p-3 text-center text-rose-600 font-bold">−0.25</td>
+                </tr>
+                <tr>
+                  <td class="p-3 font-bold text-slate-900 dark:text-white">5. Quantitative Aptitude</td>
+                  <td class="p-3 text-center">40</td>
+                  <td class="p-3 text-center">50</td>
+                  <td class="p-3 text-center">30 min</td>
+                  <td class="p-3 text-center text-emerald-700 dark:text-emerald-400 font-bold">+1.25</td>
+                  <td class="p-3 text-center text-rose-600 font-bold">−0.3125</td>
+                </tr>
+                <tr class="bg-slate-50 font-black dark:bg-slate-800/60">
+                  <td class="p-3">Total (Mains)</td>
+                  <td class="p-3 text-center">200</td>
+                  <td class="p-3 text-center">200</td>
+                  <td class="p-3 text-center">120 min</td>
+                  <td class="p-3 text-center" colspan="2">Sectional Timers · Interview 100 Marks (80:20 Weightage)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <h2 class="text-lg font-black text-slate-900 dark:text-white">
+            IBPS RRB PO Prelims Exam Pattern (80 Questions · 80 Marks · 45 Min · No English)
+          </h2>
+          <p class="mt-1 text-xs text-slate-500">
+            No English section — this is the RRB PO pattern, unlike IBPS Clerk. Both sections have fixed sectional timers with no carry-over.
+          </p>
+          <div class="mt-4 overflow-x-auto">
+            <table class="w-full text-left text-xs">
+              <thead class="border-b bg-slate-50 text-slate-600 dark:border-slate-800 dark:bg-slate-800 dark:text-slate-300">
+                <tr>
+                  <th class="p-3 font-bold">Section</th>
+                  <th class="p-3 text-center font-bold">Questions</th>
+                  <th class="p-3 text-center font-bold">Marks</th>
+                  <th class="p-3 text-center font-bold">Time</th>
+                  <th class="p-3 text-center font-bold">Marks per question</th>
+                  <th class="p-3 text-center font-bold">Negative</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+                <tr>
+                  <td class="p-3 font-bold text-slate-900 dark:text-white">1. Reasoning</td>
+                  <td class="p-3 text-center">40</td>
+                  <td class="p-3 text-center">40</td>
+                  <td class="p-3 text-center">25 min</td>
+                  <td class="p-3 text-center text-emerald-700 dark:text-emerald-400 font-bold">+1.00</td>
+                  <td class="p-3 text-center text-rose-600 font-bold">−0.25</td>
+                </tr>
+                <tr>
+                  <td class="p-3 font-bold text-slate-900 dark:text-white">2. Quantitative Aptitude</td>
+                  <td class="p-3 text-center">40</td>
+                  <td class="p-3 text-center">40</td>
+                  <td class="p-3 text-center">20 min</td>
+                  <td class="p-3 text-center text-emerald-700 dark:text-emerald-400 font-bold">+1.00</td>
+                  <td class="p-3 text-center text-rose-600 font-bold">−0.25</td>
+                </tr>
+                <tr class="bg-slate-50 font-black dark:bg-slate-800/60">
+                  <td class="p-3">Total (Prelims)</td>
+                  <td class="p-3 text-center">80</td>
+                  <td class="p-3 text-center">80</td>
+                  <td class="p-3 text-center">45 min</td>
+                  <td class="p-3 text-center" colspan="2">Sectional Timers · No English Section</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 3: Live Test Cards (Both Shipped) */}
+      <section class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
+        <div class="flex flex-col justify-between rounded-3xl border-2 border-indigo-500/40 bg-white p-6 shadow-md dark:border-indigo-500/30 dark:bg-slate-900">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="rounded-full bg-indigo-100 px-3 py-1 text-xs font-bold text-indigo-800 dark:bg-indigo-950 dark:text-indigo-300">
+                Mains Exam · Sun 20 Dec 2026
+              </span>
+              <span class="text-xs font-bold text-emerald-600">Free · No Login</span>
+            </div>
+            <h2 class="mt-3 text-xl font-black text-slate-900 dark:text-white">
+              IBPS RRB PO Mains Mock Test 1 — 200 Questions, 200 Marks, 120 Minutes
+            </h2>
+            <p class="mt-2 text-xs leading-relaxed text-slate-600 dark:text-slate-400">
+              Full 5-section CBT simulation with sequential sectional timer locks (30m → 15m → 15m → 30m → 30m), elective English or authentic Hindi Language choice before start, Sep–Dec 2026 Current Affairs, and exact per-section marking (+1.25 / +1 / +0.5).
+            </p>
+          </div>
+          <div class="mt-5 border-t border-slate-100 pt-4 dark:border-slate-800">
+            <a
+              href="/mock-test/ibps-rrb-po/mains-mock-test-1/"
+              class="flex w-full items-center justify-center rounded-xl bg-indigo-600 py-3 text-sm font-bold text-white shadow transition hover:bg-indigo-700"
+            >
+              Start Mains Mock Test 1 (200 Qs) →
+            </a>
+          </div>
+        </div>
+
+        <div class="flex flex-col justify-between rounded-3xl border-2 border-sky-500/40 bg-white p-6 shadow-md dark:border-sky-500/30 dark:bg-slate-900">
+          <div>
+            <div class="flex items-center justify-between gap-2">
+              <span class="rounded-full bg-sky-100 px-3 py-1 text-xs font-bold text-sky-800 dark:bg-sky-950 dark:text-sky-300">
+                Prelims Exam · No English
+              </span>
+              <span class="text-xs font-bold text-emerald-600">Free · No Login</span>
+            </div>
+            <h2 class="mt-3 text-xl font-black text-slate-900 dark:text-white">
+              IBPS RRB PO Prelims Mock Test 1 — 80 Questions, 45 Minutes (No English)
+            </h2>
+            <p class="mt-2 text-xs leading-relaxed text-slate-600 dark:text-slate-400">
+              No English section — this is the RRB PO pattern, unlike IBPS Clerk. Features Reasoning (40 Qs, 25m lock) followed by Quantitative Aptitude (40 Qs, 20m lock) with +1 / −0.25 marking and bilingual EN/HI toggle.
+            </p>
+          </div>
+          <div class="mt-5 border-t border-slate-100 pt-4 dark:border-slate-800">
+            <a
+              href="/mock-test/ibps-rrb-po/prelims-mock-test-1/"
+              class="flex w-full items-center justify-center rounded-xl bg-sky-600 py-3 text-sm font-bold text-white shadow transition hover:bg-sky-700"
+            >
+              Start Prelims Mock Test 1 (80 Qs) →
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 4: Try 5 Sample Questions (1 Reasoning, 1 Quant, 1 GA, 1 Computer, 1 English) */}
+      <section class="mt-10 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+        <h2 class="text-lg font-black text-slate-900 dark:text-white">
+          Try 5 Sample Questions (With Options &amp; Bilingual EN/HI Solutions)
+        </h2>
+        <p class="mt-1 text-xs text-slate-500">
+          Preview one question each from Reasoning, Quantitative Aptitude, General Awareness, Computer Knowledge, and English Language before starting the full mock.
+        </p>
+        <div class="mt-4 space-y-4">
+          {sampleQuestions.map((q, idx) => (
+            <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-4 text-xs dark:border-slate-800 dark:bg-slate-800/40">
+              <div class="font-bold text-indigo-700 dark:text-indigo-300">
+                Sample Q.{idx + 1} · {q.topicName.en}
+              </div>
+              <p class="mt-1 whitespace-pre-line text-sm font-bold text-slate-900 dark:text-white">{q.text.en}</p>
+              {q.text.hi && <p class="mt-0.5 whitespace-pre-line font-semibold text-slate-600 dark:text-slate-300">{q.text.hi}</p>}
+              <div class="mt-2.5 grid grid-cols-1 gap-1.5 sm:grid-cols-2">
+                {q.options.en.map((optEn, oIdx) => {
+                  const optHi = q.options.hi?.[oIdx];
+                  const isAns = oIdx === q.answer;
+                  return (
+                    <div
+                      class={`rounded-lg border px-3 py-1.5 ${
+                        isAns
+                          ? 'border-emerald-400 bg-emerald-50 font-bold text-emerald-900 dark:border-emerald-700 dark:bg-emerald-950/50 dark:text-emerald-200'
+                          : 'border-slate-200 bg-white text-slate-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300'
+                      }`}
+                    >
+                      ({String.fromCharCode(65 + oIdx)}) {optEn}{optHi && optHi !== optEn ? ` / ${optHi}` : ''}{isAns ? ' ✓' : ''}
+                    </div>
+                  );
+                })}
+              </div>
+              <div class="mt-2.5 rounded-lg border border-sky-100 bg-sky-50/70 p-3 leading-relaxed text-sky-950 dark:border-sky-900/40 dark:bg-sky-950/20 dark:text-sky-200">
+                <p class="font-bold">💡 Answer: ({String.fromCharCode(65 + q.answer)}) {q.options.en[q.answer]}</p>
+                <p class="mt-1">{q.solution.en}</p>
+                {q.solution.hi && <p class="mt-0.5 text-slate-700 dark:text-slate-300">{q.solution.hi}</p>}
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* SECTION 5: Topic-Wise Question Map (Blueprints for Mains & Prelims) */}
+      <section class="mt-10 grid grid-cols-1 gap-6 lg:grid-cols-2">
+        <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <h2 class="text-base font-black text-slate-900 dark:text-white">
+            Topic-Wise Question Map — Mains Mock Test 1 (200 Qs)
+          </h2>
+          <div class="mt-3 space-y-3 text-xs">
+            {mainsBlueprint.map((sec) => (
+              <div class="rounded-xl border border-slate-100 bg-slate-50/70 p-3.5 dark:border-slate-800 dark:bg-slate-800/40">
+                <div class="flex items-center justify-between font-bold text-slate-900 dark:text-white">
+                  <span>{sec.section}</span>
+                  <span class="text-indigo-600 dark:text-indigo-400">{sec.total} Qs</span>
+                </div>
+                {sec.note && <p class="mt-1 text-[11px] text-slate-500">{sec.note}</p>}
+                <div class="mt-2 flex flex-wrap gap-1.5">
+                  {sec.topics.map((t) => (
+                    <span class="rounded bg-white px-2 py-0.5 font-semibold text-slate-700 ring-1 ring-slate-200 dark:bg-slate-900 dark:text-slate-300 dark:ring-slate-700">
+                      {t.label}: {t.count}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <h2 class="text-base font-black text-slate-900 dark:text-white">
+            Topic-Wise Question Map — Prelims Mock Test 1 (80 Qs, No English)
+          </h2>
+          <div class="mt-3 space-y-3 text-xs">
+            {prelimsBlueprint.map((sec) => (
+              <div class="rounded-xl border border-slate-100 bg-slate-50/70 p-3.5 dark:border-slate-800 dark:bg-slate-800/40">
+                <div class="flex items-center justify-between font-bold text-slate-900 dark:text-white">
+                  <span>{sec.section}</span>
+                  <span class="text-sky-600 dark:text-sky-400">{sec.total} Qs</span>
+                </div>
+                <div class="mt-2 flex flex-wrap gap-1.5">
+                  {sec.topics.map((t) => (
+                    <span class="rounded bg-white px-2 py-0.5 font-semibold text-slate-700 ring-1 ring-slate-200 dark:bg-slate-900 dark:text-slate-300 dark:ring-slate-700">
+                      {t.label}: {t.count}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 6: How Your Result Is Calculated */}
+      <section class="mt-10 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+        <h2 class="text-lg font-black text-slate-900 dark:text-white">
+          How Your Result Is Calculated
+        </h2>
+        <p class="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+          Immediately after finishing or auto-submission, your browser computes your scorecard locally with zero login:
+        </p>
+        <ul class="mt-3 grid grid-cols-1 gap-2 text-xs text-slate-700 sm:grid-cols-2 lg:grid-cols-3 dark:text-slate-300">
+          <li class="rounded-lg bg-slate-50 p-3 dark:bg-slate-800/40"><strong>Sectional &amp; Total Score:</strong> Exact marks per section (+1.25/−0.3125, +1/−0.25, +0.5/−0.125 in Mains; +1/−0.25 in Prelims) and net total.</li>
+          <li class="rounded-lg bg-slate-50 p-3 dark:bg-slate-800/40"><strong>Accuracy &amp; Counts:</strong> Attempted, correct, wrong, skipped counts and accuracy percentage.</li>
+          <li class="rounded-lg bg-slate-50 p-3 dark:bg-slate-800/40"><strong>Time Per Question &amp; Solutions:</strong> Seconds spent per question plus full bilingual EN/HI solutions and one-click retry on missed questions.</li>
+        </ul>
+        <p class="mt-3 rounded-lg border border-amber-200 bg-amber-50/70 px-3.5 py-2 text-xs font-semibold text-amber-900 dark:border-amber-800/50 dark:bg-amber-950/20 dark:text-amber-200">
+          This is a practice score. SignResize does not publish an All-India Rank or an official cut-off.
+        </p>
+      </section>
+
+      {/* SECTION 7 & 8: Preset Card (A4 Primary) & Strategy Link */}
+      <section class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2">
+        <div class="rounded-2xl border border-indigo-200 bg-indigo-50/70 p-6 dark:border-indigo-900/40 dark:bg-indigo-950/20">
+          <h2 class="text-base font-black text-indigo-950 dark:text-indigo-200">
+            IBPS Photo, Signature, Thumb &amp; Declaration Resizer
+          </h2>
+          <p class="mt-2 text-xs leading-relaxed text-indigo-900 dark:text-indigo-300">
+            All 4 IBPS uploads in one workspace: Photo 200x230 px (20-50 KB), Signature 140x60 px (10-20 KB), Left Thumb 240x240 px (20-50 KB), Declaration 800x400 px (50-100 KB). Zero-upload, client-side processing.
+          </p>
+          <div class="mt-4 flex flex-col gap-2">
+            <a
+              href="/ibps-photo-signature-resize/"
+              class="inline-flex justify-center rounded-xl bg-indigo-600 px-4 py-2.5 text-xs font-bold text-white hover:bg-indigo-700"
+            >
+              Open All-in-One IBPS Photo &amp; Signature Resizer →
+            </a>
+            <a
+              href="/ibps-signature-resize/"
+              class="text-center text-xs font-semibold text-indigo-700 underline hover:text-indigo-900 dark:text-indigo-300"
+            >
+              Signature only? Open the IBPS Signature Resizer →
+            </a>
+          </div>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+          <h2 class="text-base font-black text-slate-900 dark:text-white">
+            Preparation Strategy &amp; Official IBPS Links
+          </h2>
+          <p class="mt-2 text-xs leading-relaxed text-slate-600 dark:text-slate-400">
+            Read the updated CRP RRBs-XV strategy guide covering sectional time management, Mains weightage, 80:20 merit rules, and interview prep.
+          </p>
+          <div class="mt-4 flex flex-col gap-2.5 text-xs font-bold">
+            <a
+              href="/blog/ibps-rrb-po-prelims-mains-preparation-strategy-interview-guide/"
+              class="text-indigo-600 hover:underline dark:text-indigo-400"
+            >
+              IBPS RRB PO preparation strategy: Prelims, Mains &amp; Interview guide →
+            </a>
+            <a
+              href="https://www.ibps.in/index.php/rural-bank-xv/"
+              target="_blank"
+              rel="noopener nofollow"
+              class="text-sky-600 hover:underline dark:text-sky-400"
+            >
+              Official IBPS CRP RRBs-XV Information &amp; Call Letters (ibps.in) ↗
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 9: FAQs (7, matching FAQPage JSON-LD) */}
+      <section class="mt-10 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+        <h2 class="text-lg font-black text-slate-900 dark:text-white">
+          Frequently Asked Questions ({faqs.length})
+        </h2>
+        <div class="mt-4 space-y-4 text-xs leading-relaxed text-slate-600 dark:text-slate-400">
+          {faqs.map((f) => (
+            <div class="border-b border-slate-100 pb-3 last:border-b-0 last:pb-0 dark:border-slate-800">
+              <h3 class="text-sm font-bold text-slate-900 dark:text-white">{f.q}</h3>
+              <p class="mt-1">{f.a}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+    </main>
+
+    <Footer />
+  </body>
+</html>

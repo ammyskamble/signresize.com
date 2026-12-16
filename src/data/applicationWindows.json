@@ -305,12 +305,12 @@
     "title": "Sri Lanka Common Competitive Exam 2026 · 974 Posts (Grade III All-Island Services)",
     "label": "Sri Lanka Common Exam (LK)",
     "opensOn": "2026-11-11",
-    "closesOn": "2026-12-11",
-    "closingTime": "21:00:00",
+    "closesOn": "2026-12-18",
+    "closingTime": "23:59:00",
     "toolUrl": "/lk/common-competitive-exam-photo-signature-resize/",
     "sourceUrl": "https://applications.doenets.lk/",
-    "verifiedOn": "2026-12-09",
-    "verification": "974 posts across 8 services (SLEngS 201, SLEAS 168, SLAS 153, SLAgS 135, SLSS 128, SLAcS 105, SLPS 74, SLArcS 10); closes 11 Dec 2026 (9:00 PM) on applications.doenets.lk; exam Feb 2027. Photo/sign sizes unverified in Gazette (editable prep defaults)."
+    "verifiedOn": "2026-12-16",
+    "verification": "974 posts across 8 services (SLEngS 201, SLEAS 168, SLAS 153, SLAgS 135, SLSS 128, SLAcS 105, SLPS 74, SLArcS 10); closes 18 Dec 2026 (11:59 PM) on applications.doenets.lk (extended per PSC/APP/10/8/10/2026); exam Feb 2027. Photo/sign sizes unverified in Gazette (editable prep defaults)."
   },
   {
     "id": "pk-lums-fall-2027",
@@ -389,11 +389,11 @@
     "title": "IAF AFCAT 01/2027",
     "label": "AFCAT 01/2027",
     "opensOn": "2026-11-12",
-    "closesOn": "2026-12-11",
+    "closesOn": "2026-12-18",
     "closingTime": "23:30",
     "toolUrl": "/afcat-photo-signature-resize/",
     "sourceUrl": "https://afcat.edcil.co.in/",
-    "verifiedOn": "2026-11-27",
+    "verifiedOn": "2026-12-16",
     "verification": "AFCAT 01/2027 Notification Para 7.3 & 7.9 (exam 31 Jan 2027)"
   },
   {
@@ -401,11 +401,11 @@
     "title": "APPSC Group-II Services (Notification No. 37/2026)",
     "label": "APPSC Group 2",
     "opensOn": "2026-11-10",
-    "closesOn": "2026-12-11",
+    "closesOn": "2026-12-21",
     "closingTime": "23:59",
     "toolUrl": "/appsc-photo-signature-resize/",
     "sourceUrl": "https://psc.ap.gov.in/",
-    "verifiedOn": "2026-12-07",
+    "verifiedOn": "2026-12-16",
     "verification": "APPSC Notification No. 37/2026, 720 posts (471 Executive + 249 Non-Executive; screening test 21 Feb 2027)"
   },
   {
@@ -553,6 +553,18 @@
     "verification": "UP Police Recruitment notice PRPB-B-25/2026 (1,668 posts: SI Civil Police 115, Platoon Commander PAC 1,513, SSF 40; opens 5 Dec 2026, closes 4 Jan 2027, fee reconciliation to 7 Jan 2027; signature 140×60 px, 30–50 KB JPG; photo is live capture)"
   },
   {
+    "id": "up-police-constable-2026",
+    "title": "UP Police Constable (Civil Police 2,060 · SSF 894 — 2,954 posts)",
+    "label": "UP Police Constable",
+    "opensOn": "2026-12-11",
+    "closesOn": "2027-01-10",
+    "closingTime": "23:59",
+    "toolUrl": "/up-police-constable-photo-signature-resize/",
+    "sourceUrl": "https://uppbpb.gov.in/",
+    "verifiedOn": "2026-12-15",
+    "verification": "UP Police Recruitment notice PRPB-B (Constable Cadre)-18/2026 (2,954 posts: Constable Civil Police 2,060, Constable SSF 894; opens 11 Dec 2026, closes 10 Jan 2027, fee adjustment to 13 Jan 2027; signature 140×60 px, 30–50 KB JPG in black ink; photo is live capture)"
+  },
+  {
     "id": "bd-cou-admission-2026",
     "title": "Comilla University (CoU) Admission 2026–27",
     "label": "CoU Admission (BD)",
@@ -577,6 +589,102 @@
     "verification": "University of Chittagong (admission.cu.ac.bd) 2026-27: opened 10 Dec 2026, closes 10 Jan 2027 (fee by 12 Jan 2027); photo 500×500 px ≤200 KB, signature 300×80 px ≤150 KB"
   },
   {
+    "id": "bd-gst-cluster-2026",
+    "title": "GST Integrated Admission 2026–27 (23 Universities · ~16,093+ seats)",
+    "label": "GST Cluster (BD)",
+    "opensOn": "2026-12-15",
+    "closesOn": "2027-01-15",
+    "closingTime": "23:59:00",
+    "toolUrl": "/bd/gst-admission-photo-resizer/",
+    "sourceUrl": "https://gstadmission.ac.bd/",
+    "verifiedOn": "2026-12-15",
+    "verification": "GST Prospectus & Guideline 2026-27 checked live on gstadmission.ac.bd (15 Dec 2026): 23 universities (25 exam centres), revised window 15 Dec 2026 12:00 PM – 15 Jan 2027 11:59 PM, fee Tk 1,600 (+Tk 600 Arch), Unit C 19 Mar / B 20 Mar / A 27 Mar 2027; portal saves cropped JPG/PNG at 300×300 px + mandatory live selfie (no public KB cap published; ~16,093 prior 20-univ UGC figure via Dhaka Tribune)"
+  },
+  {
+    "id": "bd-police-cadet-si-2026",
+    "title": "Bangladesh Police Cadet Sub-Inspector (SI Unarmed) 2026",
+    "label": "BD Police Cadet SI",
+    "opensOn": "2026-12-06",
+    "closesOn": "2026-12-26",
+    "closingTime": "23:59:00",
+    "toolUrl": "/bd/police-si-photo-signature-resizer/",
+    "sourceUrl": "https://police.teletalk.com.bd/",
+    "verifiedOn": "2026-12-15",
+    "verification": "Bangladesh Police Cadet SI (Unarmed) 2026 window 6 Dec (10 AM) – 26 Dec 2026 (11:59 PM), fee Tk 98 via Teletalk SMS; police.teletalk.com.bd unreachable in browser check on 15 Dec 2026 (Teletalk 300×300 ≤100 KB & 300×80 ≤60 KB defaults applied)"
+  },
+  {
+    "id": "bd-nsi-recruitment-2026",
+    "title": "NSI Recruitment 2026 · 746 Posts (Grades 9–20 across 17 Categories)",
+    "label": "NSI 746 Posts (BD)",
+    "opensOn": "2026-12-03",
+    "closesOn": "2026-12-23",
+    "closingTime": "20:00:00",
+    "toolUrl": "/bd/nsi-photo-signature-resizer/",
+    "sourceUrl": "https://ndr.teletalk.com.bd/",
+    "verifiedOn": "2026-12-15",
+    "verification": "Verified live on ndr.teletalk.com.bd (NDR20261127.pdf & ndr_general_instructions.pdf §5–6): 746 posts, opens 3 Dec (8:00 AM) – closes 23 Dec 2026 (8:00 PM; SMS fee till 26 Dec 8:00 PM); photo exact 300×300 px ≤100 KB JPG, sign 300×80 px ≤60 KB JPG"
+  },
+  {
+    "id": "bd-ruet-admission-2026",
+    "title": "RUET Undergraduate Admission 2026–27 · 1,235 Seats",
+    "label": "RUET Admission (BD)",
+    "opensOn": "2026-12-12",
+    "closesOn": "2027-01-07",
+    "closingTime": "17:00:00",
+    "toolUrl": "/bd/ruet-admission-photo-signature-resizer/",
+    "sourceUrl": "https://admission.ruet.ac.bd/",
+    "verifiedOn": "2026-12-15",
+    "verification": "Verified live on admission.ruet.ac.bd (Notice PDF & faq.php Q1): 1,235 seats (1,230 general + 5 reserved), 12 Dec 2026 (10 AM) – 7 Jan 2027 (5:00 PM), fee till 10 Jan 12 PM (Tk 1,500/1,700), test 28 Jan 2027; photo 300×350 px ≤75 KB, sign 300×80 px ≤20 KB"
+  },
+  {
+    "id": "bd-butex-admission-2026",
+    "title": "BUTEX Undergraduate Admission 2026–27 · 630 Seats",
+    "label": "BUTEX Admission (BD)",
+    "opensOn": "2026-12-10",
+    "closesOn": "2027-01-10",
+    "closingTime": "23:59:00",
+    "toolUrl": "/bd/butex-admission-photo-signature-resizer/",
+    "sourceUrl": "https://www.butex.edu.bd/admissions/",
+    "verifiedOn": "2026-12-15",
+    "verification": "Verified live on butex.edu.bd (Circular 20261119 PDF p. 3 + 30 Nov revision notice): 630 seats, opens 10 Dec – closes 10 Jan 2027 (23:59), admit card & photo/sign upload 17–24 Jan, test 29 Jan 2027; photo 300×300 px ≤100 KB, sign 300×80 px ≤60 KB"
+  },
+  {
+    "id": "bd-mist-admission-2026",
+    "title": "MIST Undergraduate Admission 2026–27 (Units A, B, C & MIST–Deakin D)",
+    "label": "MIST Admission (BD)",
+    "opensOn": "2026-12-21",
+    "closesOn": "2027-01-14",
+    "closingTime": "23:59:00",
+    "toolUrl": "/bd/mist-admission-photo-signature-resizer/",
+    "sourceUrl": "https://mist.ac.bd/study-with-us/menu/apply-online",
+    "verifiedOn": "2026-12-15",
+    "verification": "Verified live against controlling 03 Dec 2026 MIST Circular PDF & apply-online page: opens 21 Dec 2026 (10 AM) – closes 14 Jan 2027 (23:59), Unit C 5 Feb / Units A, B, D 6 Feb 2027; photo ≤100 KB JPG & sign ≤50 KB JPG confirmed (exact pixel dims not published)"
+  },
+  {
+    "id": "bd-lged-recruitment-2026",
+    "title": "LGED Recruitment 2026 · 263 Posts (Surveyor 223 · Accountant 20 · UDA 20)",
+    "label": "LGED 263 Posts (BD)",
+    "opensOn": "2026-12-15",
+    "closesOn": "2027-01-14",
+    "closingTime": "17:00:00",
+    "toolUrl": "/bd/lged-photo-signature-resizer/",
+    "sourceUrl": "https://lged.teletalk.com.bd/",
+    "verifiedOn": "2026-12-15",
+    "verification": "LGED 263 revenue-structured posts (15 Dec 2026 10 AM – 14 Jan 2027 5:00 PM, fee Tk 112/56); lged.teletalk.com.bd client-blocked on 15 Dec 2026 check (Teletalk 300×300 ≤100 KB & 300×80 ≤60 KB working defaults applied)"
+  },
+  {
+    "id": "bd-minland-surveyor-2026",
+    "title": "Ministry of Land Surveyor Recruitment · 302 Posts (Grade-14)",
+    "label": "Land Surveyor 302 (BD)",
+    "opensOn": "2026-12-13",
+    "closesOn": "2027-01-12",
+    "closingTime": "17:00:00",
+    "toolUrl": "/bd/minland-surveyor-photo-signature-resizer/",
+    "sourceUrl": "https://minlandir.teletalk.com.bd/",
+    "verifiedOn": "2026-12-15",
+    "verification": "Verified live on minlandir.teletalk.com.bd (Circular PDF 20261213.pdf, Memo ...26.794 §21(b)): 302 Grade-14 Surveyor posts, 13 Dec 2026 (10 AM) – 12 Jan 2027 (5:00 PM), fee Tk 112; photo 300×300 px ≤100 KB, sign 300×80 px ≤60 KB JPG"
+  },
+  {
     "id": "rrc-nr-apprentice-2026",
     "title": "Northern Railway Act Apprentice (RRC/NR/03/2026 · 4,651 slots)",
     "label": "RRC NR Apprentice",
@@ -587,6 +695,30 @@
     "sourceUrl": "https://www.rrcnr.org/",
     "verifiedOn": "2026-12-10",
     "verification": "Notification No. RRC/NR/03/2026/Act Apprentice (4,651 training slots across LKO, DLI, UMB, FZR, MB, Jammu; closes 11 Dec 2026, 23:59; photo/sign/LTI 10–50 KB JPG)"
+  },
+  {
+    "id": "rrc-er-apprentice-2026-27",
+    "title": "RRC Eastern Railway Act Apprentices (RRC/ER/Act Apprentices/2026-27 · 3,304 posts)",
+    "label": "RRC ER Apprentice",
+    "opensOn": "2026-12-22",
+    "closesOn": "2027-01-21",
+    "closingTime": "18:00",
+    "toolUrl": "/rrc-er-apprentice-photo-signature-resize/",
+    "sourceUrl": "https://rrcer.org/",
+    "verifiedOn": "2026-12-15",
+    "verification": "Advt. No. RRC/ER/Act Apprentices/2026-27 (3,304 posts across Howrah, Jamalpur, Liluah, Sealdah, Asansol, Kanchrapara, Malda & workshops; opens 22 Dec 2026 10:00 AM, closes 21 Jan 2027 6:00 PM; photo 3.5×3.5 cm 20–50 KB JPG, sign & LTI 10–40 KB JPG, PDFs 100–300 KB per rrcrecruit/portal instructions; exact pixels editable)"
+  },
+  {
+    "id": "goa-ssc-group-c-2026",
+    "title": "Goa SSC Group C (Advt. No. 5/2026 · 676 posts — MTS 507, Driver 52, Sailor 42)",
+    "label": "Goa SSC Group C",
+    "opensOn": "2026-12-14",
+    "closesOn": "2027-01-04",
+    "closingTime": "23:59",
+    "toolUrl": "/goa-ssc-group-c-photo-signature-resize/",
+    "sourceUrl": "https://gssc.goa.gov.in/",
+    "verifiedOn": "2026-12-15",
+    "verification": "Goa Staff Selection Commission Advt. No. 5 of Year 2026 (676 posts across 26 Group C categories; Advt. 4/2026 withdrawn; opens 14 Dec 2026, closes 4 Jan 2027; gssc.goa.gov.in general instructions set JPG < 1 MB; exact pixels editable)"
   },
   {
     "id": "asrb-t3-t4-2026",

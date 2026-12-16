@@ -271,6 +271,36 @@ export const MOCK_HUB_SEO_DATA: Record<string, MockHubSeoEntry> = {
       { q: 'Does SignResize support SBI/IBPS Clerk document resizing too?', a: 'Yes — resize SBI Clerk Photo (20–50 KB), Signature (10–20 KB), Left Thumb Impression, and Handwritten Declaration locally in your browser.' },
     ],
   },
+  'ibps-rrb-po': {
+    id: 'ibps-rrb-po',
+    name: 'IBPS RRB PO Mock Test — Prelims & Mains, Free, No Login (EN/HI) | SignResize',
+    url: 'https://signresize.in/mock-test/ibps-rrb-po/',
+    ogImage: 'https://signresize.in/mock-ibps-rrb-po-preview.jpg',
+    providerName: 'SignResize',
+    audience: 'IBPS RRB Officer Scale-I Aspirants',
+    educationalLevel: 'Banking Officer Competitive Exam Preparation',
+    teaches: ['CRP RRBs-XV Mains Sectional Timers', 'Reasoning Puzzles & Critical Reasoning', 'Sep–Dec 2026 Current Affairs & Banking/NABARD', 'English & Hindi Grammar + Quantitative DI'],
+    syllabusTitle: 'IBPS RRB Officer Scale-I Pattern (CRP RRBs-XV)',
+    syllabusNote: 'Prelims has 80 Qs in 45 min (Reasoning 25m + Quant 20m, NO English). Mains has 200 Qs for 200 marks in 120 min with sectional timers and elective English or Hindi.',
+    syllabusRows: [
+      { subject: 'Prelims (80 Qs · 80 Marks · 45m)', questionsOrWeight: 'Reasoning 40Q/25m + Quant 40Q/20m', keyTopics: 'No English section; +1 / -0.25 per question; sectional lock' },
+      { subject: 'Mains: Reasoning & Quant', questionsOrWeight: '40 Qs · 50 Marks each (30m each)', keyTopics: '+1.25 / -0.3125 per question; Puzzles, Critical Reasoning, DI, Arithmetic, DS' },
+      { subject: 'Mains: GA & English/Hindi', questionsOrWeight: '40 Qs · 40 Marks each (15m GA / 30m Lang)', keyTopics: '+1.0 / -0.25 per question; Banking/RBI/NABARD, Sep–Dec 2026 CA, RC & Grammar' },
+      { subject: 'Mains: Computer Knowledge', questionsOrWeight: '40 Qs · 20 Marks (15m)', keyTopics: '+0.5 / -0.125 per question; MS Office, Hardware/OS, Networking, DBMS' },
+    ],
+    cutoffsTitle: 'Practice Score Notice',
+    cutoffsNote: 'SignResize does not publish an All-India Rank or an official cut-off for IBPS RRB PO.',
+    cutoffs: [],
+    faqs: [
+      { q: 'Is there an English section in IBPS RRB PO Prelims?', a: 'No. In CRP RRBs-XV Prelims, there are only two sections—Reasoning (40 Qs, 25 minutes) and Quantitative Aptitude (40 Qs, 20 minutes)—for 80 questions and 80 marks in 45 minutes total, with no English Language section.' },
+      { q: 'Is IBPS RRB PO sectionally timed in 2026?', a: 'Yes. In CRP RRBs-XV, Prelims gives 25 minutes for Reasoning and 20 minutes for Quantitative Aptitude. Mains gives 30 minutes each for Reasoning, English/Hindi and Quant, and 15 minutes each for Computer Knowledge and General Awareness. Unused time in one section cannot be used in another.' },
+      { q: 'How does negative marking work in IBPS RRB PO Mains?', a: 'Negative marking is one-fourth of the question’s marks: -0.3125 in Reasoning and Quant, -0.25 in General Awareness and English/Hindi, and -0.125 in Computer Knowledge. In Prelims it is -0.25 per question.' },
+      { q: 'Can I choose English or Hindi in IBPS RRB PO Mains?', a: 'Yes. Before starting Mains Mock Test 1, select English Language (40 Qs) or Hindi Language (40 authentic Hindi grammar and comprehension questions) for Section 4.' },
+      { q: 'Are these IBPS RRB PO mock tests free with no login?', a: 'Yes. Both Mains Mock Test 1 and Prelims Mock Test 1 are completely free with instant scoring and bilingual solutions, requiring no account, phone number, or login.' },
+      { q: 'Which months does General Awareness cover in Mains Mock Test 1?', a: 'Current Affairs questions in Mains Mock Test 1 cover September–December 2026 (including the December 2026 RBI MPC policy review, NABARD updates, and 2026 Nobel awards), alongside Banking/RRB awareness and rural schemes.' },
+      { q: 'What are the IBPS RRB PO photo, signature, thumb, and declaration sizes?', a: 'Photo: 200x230 px (20–50 KB); Signature: 140x60 px (10–20 KB, black ink, NO capital letters); Left Thumb: 240x240 px (20–50 KB); Handwritten Declaration: 800x400 px (50–100 KB).' },
+    ],
+  },
 };
 
 export function buildLearningResourceSchema(entry: MockHubSeoEntry) {

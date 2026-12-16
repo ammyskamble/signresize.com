@@ -910,7 +910,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     targetExams: 'UP Police Sub-Inspector (SI) 2026 — 1,668 posts, closes 4 Jan 2027 (PRPB-B-25/2026)',
     verifiedOn: '2026-12-09',
     sources: [{ label: 'UP Police Recruitment notice PRPB-B-25/2026, paras 5.7–5.8 (uppbpb.gov.in)', url: 'https://uppbpb.gov.in' }],
-    relatedTools: ['up-police-si-photo-signature-resize', 'live-webcam-photo-checker', 'make-signature-background-white'],
+    relatedTools: ['up-police-constable-photo-signature-resize', 'up-police-si-photo-signature-resize', 'live-webcam-photo-checker', 'make-signature-background-white'],
     widthPx: 140,
     heightPx: 60,
     widthCm: 3.5,

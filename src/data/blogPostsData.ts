@@ -52,7 +52,20 @@ export interface BlogPost {
   featured?: boolean;
   relatedExamPreset?: string;
   quickTools?: QuickToolLink[];
-  guideTool?: { href: string; label: string; buttonText?: string; stickyButtonText?: string };
+  guideTool?: {
+    href: string;
+    label: string;
+    buttonText?: string;
+    stickyButtonText?: string;
+    description?: string;
+    secondaryHref?: string;
+    secondaryLabel?: string;
+  };
+  keyDatesBox?: {
+    title: string;
+    checkedBadge?: string;
+    items: { label: string; valueHtml: string }[];
+  };
   quickFacts?: QuickFact[];
   quickFacts_hi?: QuickFact[];
   quickFacts_mr?: QuickFact[];
@@ -93,6 +106,382 @@ const redirectedBlogPostSlugs = new Set([
 ]);
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "bd-police-si-nsi-746-lged-263-minland-302-photo-signature-guide",
+    title: "Bangladesh Govt Jobs Dec 2026: NSI 746, Police Cadet SI, Land Surveyor 302 & LGED 263 Photo Guide",
+    metaTitle: "NSI 746, Police Cadet SI, MinLand 302 & LGED 263 Photo & Signature Specs (Dec 2026)",
+    metaDescription: "Official Teletalk photo (300x300 px <=100 KB) & signature (300x80 px <=60 KB) guide for NSI 746 posts (23 Dec), Bangladesh Police Cadet SI (26 Dec), Ministry of Land Surveyor 302 (12 Jan), and LGED 263 (14 Jan).",
+    excerpt: "Deadline & upload checklist across Bangladesh's four biggest Dec 2026–Jan 2027 government drives: NSI 746 posts on ndr.teletalk.com.bd (23 Dec), Police Cadet SI (26 Dec), Land Surveyor 302 on minlandir.teletalk.com.bd (12 Jan), and LGED 263 (14 Jan).",
+    category: "Exam Alerts",
+    country: "BD",
+    publishDate: "Dec 15, 2026",
+    publishTime: "11:45 PM IST",
+    lastUpdated: "Dec 15, 2026",
+    deployedAt: "Dec 15, 2026 • 11:45 PM IST",
+    author: "SignResize Bangladesh Desk",
+    authorRole: "Bangladesh Teletalk & Govt Job Upload Compliance Team",
+    readTime: "4 min read",
+    featured: true,
+    tags: [
+      "NSI 746 Posts ndr.teletalk.com.bd",
+      "Police Cadet SI 2026",
+      "Ministry of Land Surveyor 302",
+      "LGED 263 Posts",
+      "Teletalk 300x300 Photo 300x80 Sign"
+    ],
+    relatedExamPreset: "nsi-bd-photo",
+    guideTool: {
+      href: "/bd/nsi-photo-signature-resizer/",
+      label: "NSI 746 Posts Photo & Signature Resizer (300×300 / 300×80)",
+      buttonText: "Open NSI Resizer",
+      stickyButtonText: "Resize BD Govt Files"
+    },
+    quickFacts: [
+      { label: "NSI (746 Posts)", value: "ndr.teletalk.com.bd · Closes 23 Dec 2026 (8 PM) · Exact 300×300 (≤100 KB) & 300×80 (≤60 KB)" },
+      { label: "Police Cadet SI", value: "police.teletalk.com.bd · Closes 26 Dec 2026 (23:59) · Fee Tk 98 · Standard Teletalk defaults" },
+      { label: "MinLand Surveyor (302)", value: "minlandir.teletalk.com.bd · Closes 12 Jan 2027 (5 PM) · §21(b) verified 300×300 & 300×80" },
+      { label: "LGED (263 Posts)", value: "lged.teletalk.com.bd · 15 Dec 2026 – 14 Jan 2027 (5 PM) · Surveyor 223, Acct 20, UDA 20" }
+    ],
+    faqs: [
+      {
+        question: "Why is NSI hosted on ndr.teletalk.com.bd instead of cnsi.teletalk.com.bd?",
+        answer: "Checked live on 15 Dec 2026: cnsi.teletalk.com.bd does not resolve in DNS, while ndr.teletalk.com.bd actively hosts Circular NDR20261127.pdf (746 posts, Grades 9–20, closes 23 Dec 8:00 PM) and ndr_general_instructions.pdf (§5–6: 300×300 px ≤100 KB photo, 300×80 px ≤60 KB signature)."
+      },
+      {
+        question: "Are the photo & signature sizes identical across NSI, MinLand 302, Police Cadet SI, and LGED 263?",
+        answer: "Yes — NSI §5–6 and MINLANDIR §21(b) explicitly verify 300×300 px colour JPG (≤100 KB) and 300×80 px JPG (≤60 KB), while Police Cadet SI and LGED 263 use editable Teletalk defaults matching the same dimensions (confirm live validator when those two portals load)."
+      }
+    ],
+    contentHtml: `
+      <p>Four major Bangladesh government recruitments run back-to-back from <strong>23 December 2026 to 14 January 2027</strong>. Use our verified portal tools to prepare clean <strong>300 × 300 px</strong> colour JPG photos and <strong>300 × 80 px</strong> white-paper JPG signatures without triggering Teletalk rejections.</p>
+      <ul>
+        <li><strong>NSI 746 Posts (Closes 23 Dec, 8:00 PM · SMS Fee till 26 Dec):</strong> Verified live on <code>ndr.teletalk.com.bd</code> (§5–6) — <a href="/bd/nsi-photo-signature-resizer/">NSI Photo &amp; Signature Resizer</a>.</li>
+        <li><strong>Bangladesh Police Cadet SI Unarmed (Closes 26 Dec, 11:59 PM · Fee Tk 98):</strong> Editable Teletalk defaults — <a href="/bd/police-si-photo-signature-resizer/">Police Cadet SI Resizer</a>.</li>
+        <li><strong>Ministry of Land Grade-14 Surveyor 302 Posts (Closes 12 Jan, 5:00 PM · Fee Tk 112):</strong> Verified live on <code>minlandir.teletalk.com.bd</code> (§21(b)) — <a href="/bd/minland-surveyor-photo-signature-resizer/">MinLand Surveyor Resizer</a>.</li>
+        <li><strong>LGED 263 Posts — Surveyor 223, Accountant 20, UDA 20 (Closes 14 Jan, 5:00 PM):</strong> Editable Teletalk defaults — <a href="/bd/lged-photo-signature-resizer/">LGED Resizer</a>.</li>
+      </ul>
+    `
+  },
+  {
+    slug: "bd-ruet-butex-mist-2026-27-admission-photo-signature-guide",
+    title: "RUET (1,235 Seats), BUTEX (630 Seats) & MIST 2026–27 Admission Photo, Signature & Date Guide",
+    metaTitle: "RUET 1,235, BUTEX 630 & MIST 2026-27 Admission Photo Signature Resizer Guide",
+    metaDescription: "Verified Dec 15 live specs: RUET 300x350 (<=75 KB) & sign <=20 KB (closes 7 Jan), BUTEX 300x300 (<=100 KB) & sign <=60 KB (closes 10 Jan), MIST <=100 KB photo & <=50 KB sign (opens 21 Dec).",
+    excerpt: "Compare exact live circular specs across RUET (1,235 seats · closes 7 Jan), BUTEX (630 seats · closes 10 Jan), and MIST (opens 21 Dec · controlling 03 Dec circular) so a wrong 20 KB or 50 KB signature cap never blocks your upload.",
+    category: "Exam Alerts",
+    country: "BD",
+    publishDate: "Dec 15, 2026",
+    publishTime: "11:40 PM IST",
+    lastUpdated: "Dec 15, 2026",
+    deployedAt: "Dec 15, 2026 • 11:40 PM IST",
+    author: "SignResize Bangladesh Desk",
+    authorRole: "Bangladesh Engineering University Upload Compliance Team",
+    readTime: "4 min read",
+    featured: true,
+    tags: [
+      "RUET 1235 Seats Photo 300x350",
+      "BUTEX 630 Seats Admission 2026-27",
+      "MIST 21 Dec Admission 50 KB Sign",
+      "Bangladesh Engineering Admission 2026-27"
+    ],
+    relatedExamPreset: "ruet-admission-photo-bd",
+    guideTool: {
+      href: "/bd/ruet-admission-photo-signature-resizer/",
+      label: "RUET Admission 2026–27 Photo & Signature Resizer (300×350 / ≤20 KB)",
+      buttonText: "Open RUET Resizer",
+      stickyButtonText: "Resize Engineering Files"
+    },
+    quickFacts: [
+      { label: "RUET (1,235 Seats)", value: "12 Dec – 7 Jan (5 PM) · Test 28 Jan · Photo 300×350 (≤75 KB) & Sign 300×80 (≤20 KB)" },
+      { label: "BUTEX (630 Seats)", value: "Apply 10 Dec – 10 Jan · Upload 17–24 Jan · Test 29 Jan · 300×300 (≤100 KB) & 300×80 (≤60 KB)" },
+      { label: "MIST (03 Dec Circular)", value: "Opens 21 Dec (10 AM) – 14 Jan · Photo ≤100 KB & Sign ≤50 KB JPG (no pixels printed)" }
+    ],
+    faqs: [
+      {
+        question: "Which engineering portals impose tighter signature KB caps than Teletalk's 60 KB?",
+        answer: "RUET caps signatures strictly at 20 KB (at 300×80 px), and MIST's apply-online table caps signatures at 50 KB — both reject standard 55–60 KB files."
+      },
+      {
+        question: "Did MIST 2026–27 change from 20 Dec to 21 Dec?",
+        answer: "Yes — the controlling 03 Dec 2026 MIST circular (adding MIST–Deakin Dual Degree Unit D) opens applications on 21 Dec 2026 at 10:00 AM and closes on 14 Jan 2027 at 11:59 PM."
+      }
+    ],
+    contentHtml: `
+      <p>Each Bangladeshi engineering university uses distinct upload limits verified directly on its admission portal on <strong>15 December 2026</strong>:</p>
+      <ul>
+        <li><strong>RUET (1,235 Seats · Closes 7 Jan 2027, 5:00 PM · Test 28 Jan):</strong> Verified on <code>admission.ruet.ac.bd/faq.php</code> — <strong>300 × 350 px (≤75 KB)</strong> photo &amp; <strong>300 × 80 px (≤20 KB)</strong> signature. <a href="/bd/ruet-admission-photo-signature-resizer/">Open RUET Resizer</a>.</li>
+        <li><strong>BUTEX (630 Seats · Apply 10 Dec – 10 Jan · Upload 17–24 Jan · Test 29 Jan):</strong> Circular PDF p. 3 specifies <strong>300 × 300 px colour photo (≤100 KB)</strong> &amp; <strong>300 × 80 px signature (≤60 KB)</strong>. <a href="/bd/butex-admission-photo-signature-resizer/">Open BUTEX Resizer</a>.</li>
+        <li><strong>MIST (03 Dec Circular · Opens 21 Dec 10 AM – 14 Jan 23:59):</strong> Sets <strong>≤100 KB photo</strong> &amp; <strong>≤50 KB signature</strong> in JPG on <code>mist.ac.bd</code> without fixed pixel dimensions (editable 300×300 / 300×80 defaults). <a href="/bd/mist-admission-photo-signature-resizer/">Open MIST Resizer</a>.</li>
+      </ul>
+    `
+  },
+  {
+    slug: "bd-gst-cluster-2026-27-admission-photo-live-selfie-guide",
+    title: "GST Cluster Admission 2026–27 (23 Universities): Revised Dates, 300×300 Photo & Live Selfie Guide",
+    metaTitle: "GST Admission 2026-27 Photo Size 300x300, Revised Dates (15 Dec–15 Jan) & Selfie Rules",
+    metaDescription: "Checked live on gstadmission.ac.bd (15 Dec 2026): GST 2026-27 revised window runs 15 Dec noon – 15 Jan 2027 across 23 public universities (~16,093+ seats). Photo saves 300x300 px JPG/PNG + mandatory live selfie; fee Tk 1,600.",
+    excerpt: "Direct from the live gstadmission.ac.bd 2026–27 Prospectus & Guideline PDFs: revised 15 Dec 2026 (12 PM) – 15 Jan 2027 (11:59 PM) window, 23 participating universities, Tk 1,600 fee, 300×300 px photo & no-uniform rule, live selfie, and GCE transcript limits.",
+    category: "Exam Alerts",
+    country: "BD",
+    publishDate: "Dec 15, 2026",
+    publishTime: "11:25 PM IST",
+    lastUpdated: "Dec 15, 2026",
+    deployedAt: "Dec 15, 2026 • 11:25 PM IST",
+    author: "SignResize Bangladesh Desk",
+    authorRole: "Bangladesh Public University Admission Compliance Team",
+    readTime: "4 min read",
+    featured: true,
+    tags: [
+      "GST Admission 2026-27",
+      "gstadmission.ac.bd",
+      "GST Cluster Photo 300x300",
+      "GST Live Selfie Rules",
+      "GST 23 Universities Bangladesh"
+    ],
+    relatedExamPreset: "gst-cluster-photo-bd",
+    guideTool: {
+      href: "/bd/gst-admission-photo-resizer/",
+      label: "GST Cluster Admission 2026–27 Photo Resizer (300×300 px)",
+      buttonText: "Open GST Admission Resizer",
+      stickyButtonText: "Resize GST Photo"
+    },
+    quickFacts: [
+      { label: "Revised Apply Window", value: "15 Dec 2026 (12:00 PM) – 15 Jan 2027 (11:59 PM) on gstadmission.ac.bd" },
+      { label: "Participating Cluster", value: "23 Public Universities · 25 Exam Centres (~16,093 prior 20-univ seats per UGC reports)" },
+      { label: "Unit Test Dates", value: "Unit C: 19 Mar · Unit B: 20 Mar · Unit A: 27 Mar 2027 (11 AM–12 PM; Arch 3–4 PM)" },
+      { label: "Application Fee", value: "৳1,600 via SSLCommerz (+৳600 for Architecture practical drawing)" },
+      { label: "Photo & Biometric Rules", value: "JPG/PNG saves 300×300 px (white bg, both ears visible, NO uniform; no KB cap printed) + Live Selfie" }
+    ],
+    faqs: [
+      {
+        question: "Did the official GST 2026–27 window open on 15 December instead of 9 December?",
+        answer: "Yes — confirmed live on gstadmission.ac.bd on 15 December 2026: the active 2026–27 application window runs from 15 December 2026 (12:00 PM noon) to 15 January 2027 (11:59 PM), superseding earlier 9 Dec–10 Jan proposals. Note also a scheduled maintenance pause on 16 December from 12:01 AM to 2:00 AM."
+      },
+      {
+        question: "Why does gstadmission.ac.bd reject my photo or ask for a live selfie?",
+        answer: "Per the official Photo Guideline (/site/photo-guideline) and Guideline PDF (pp. 5–8), the portal accepts any JPG/PNG and automatically crops/saves at 300×300 px (no KB limit is printed). However, it rejects school/college uniforms, sunglasses, filters, patterned walls, and covered ears because the photo is matched against a mandatory live selfie in Step 4."
+      },
+      {
+        question: "Do I need a 300×80 px signature file for GST 2026–27?",
+        answer: "No — all 7 steps illustrated in the official 2026–27 GST Admission Guideline PDF go from Login -> OTP -> Photo -> Live Selfie -> Centre & Info -> Confirm -> Payment, with no signature upload step."
+      }
+    ],
+    contentHtml: `
+      <p>The <strong>General, Science &amp; Technology (GST) Integrated Admission 2026–27</strong> portal is officially live at <strong><code>gstadmission.ac.bd</code></strong> (note: use the root domain without <code>www.</code>, as <code>www.gstadmission.ac.bd</code> does not resolve in DNS). Verified directly against the 4-page <em>GST Admission Prospectus 2026–27</em>, the 12-page <em>GST Admission Guideline 2026–2027</em>, and <code>/site/photo-guideline</code> on <strong>15 December 2026</strong>, applications opened today at <strong>12:00 PM noon</strong> and close on <strong>15 January 2027 at 11:59 PM</strong> — superseding earlier December draft dates.</p>
+
+      <div class="my-5 p-4 rounded-xl bg-amber-500/10 border border-amber-500/30 text-sm">
+        <strong>Urgent Notice &amp; Spec Reality Check:</strong> Scheduled maintenance on <code>gstadmission.ac.bd</code> runs <strong>16 December from 12:01 AM to 2:00 AM</strong>. Additionally, unlike Teletalk recruitments, the 2026–27 GST cluster has <strong>23 universities</strong> (adding Thakurgaon, Bogura, and Meherpur to the previous 20, across 25 exam centres), collects <strong>৳1,600</strong> (+৳600 for Architecture practical), publishes <strong>no KB ceiling</strong> for photos, and replaces manual signature uploads with a <strong>mandatory live biometric selfie</strong>.
+      </div>
+
+      <h2>1. Revised GST 2026–27 Schedule &amp; Admission Tests</h2>
+      <ul>
+        <li><strong>Online Application:</strong> 15 December 2026 (12:00 PM) – 15 January 2027 (11:59 PM).</li>
+        <li><strong>Unit C (Business Studies):</strong> Friday, 19 March 2027 (11:00 AM – 12:00 PM).</li>
+        <li><strong>Unit B (Humanities):</strong> Saturday, 20 March 2027 (11:00 AM – 12:00 PM).</li>
+        <li><strong>Unit A (Science):</strong> Saturday, 27 March 2027 (11:00 AM – 12:00 PM), plus Architecture Practical (3:00–4:00 PM).</li>
+        <li><strong>Format &amp; Seats:</strong> 100-mark 1-hour MCQ (−0.25 negative marking, pass mark 30). Note that while media/UGC coverage (<em>Dhaka Tribune</em>) cited ~<strong>16,093 seats</strong> across the prior 20 universities, the official 2026–27 Prospectus does not yet print the updated 23-university seat distribution table.</li>
+      </ul>
+
+      <h2>2. Official Photo, Live Selfie &amp; GCE Transcript Rules</h2>
+      <ul>
+        <li><strong>Applicant Photograph (Step 3):</strong> Upload JPG or PNG — the portal cropper saves automatically at <strong>300 × 300 px</strong> (working 20–100 KB white-background JPG via our <a href="/bd/gst-admission-photo-resizer/">GST 2026–27 Photo Resizer</a> keeps it fast and crisp). Strictly use a plain white background, show both ears, keep face at ~2/3 frame height, and wear casual attire (<strong>school/college uniform is prohibited</strong>).</li>
+        <li><strong>Live Selfie (Step 4):</strong> Captured via webcam or QR smartphone link right inside <code>gstadmission.ac.bd</code> (say &ldquo;বাংলাদেশ&rdquo; when the oval turns green).</li>
+        <li><strong>GCE / Foreign Board Transcripts (Guideline p. 2):</strong> Candidates absent from the board DB must upload transcripts in <strong>JPG or PDF (20 KB – 2 MB)</strong> — prepare files cleanly with our <a href="/document-resizer/">PDF &amp; Document Resizer</a>.</li>
+      </ul>
+    `
+  },
+  {
+    slug: "goa-ssc-group-c-advt-5-2026-676-posts-photo-signature-pdf-guide",
+    title: "Goa SSC Group C 2026 (Advt. 5/2026 · 676 Posts) Photo, Signature & PDF Upload Guide",
+    metaTitle: "Goa SSC Group C Advt 5/2026 (676 Posts) Photo, Signature & Document Size Guide",
+    metaDescription: "Goa SSC Group C Advt. No. 5 of Year 2026 (676 posts: MTS 507, LVD 52, Sailor 42 · closes 4 Jan 2027 on gssc.goa.gov.in): editable photo & signature JPG specs (< 1 MB) + certificate PDF guide.",
+    excerpt: "Complete guide for Goa Staff Selection Commission Group C Recruitment 2026 (Advt. No. 5/2026 · 676 posts, closes 4 Jan 2027): vacancy breakdown, Advt 4 withdrawal notice, photo/signature guidelines, and PDF checklist.",
+    category: "Exam Alerts",
+    country: "IN",
+    ogImage: "https://signresize.in/og-image.png",
+    publishDate: "Dec 15, 2026",
+    publishTime: "11:02 PM IST",
+    lastUpdated: "Dec 15, 2026",
+    deployedAt: "Dec 15, 2026 • 11:02 PM IST",
+    author: "SignResize Technical Editorial Desk",
+    authorRole: "State PSC & Group C Compliance Team",
+    readTime: "4 min read",
+    featured: true,
+    tags: [
+      "Goa SSC Group C 2026",
+      "Advt 5/2026 Goa SSC",
+      "gssc.goa.gov.in",
+      "Goa SSC 676 Posts",
+      "Goa SSC MTS Photo Resize"
+    ],
+    relatedExamPreset: "goa-ssc-group-c-photo",
+    guideTool: {
+      href: "/goa-ssc-group-c-photo-signature-resize/",
+      label: "Goa SSC Group C Photo & Signature Resizer (676 Posts)",
+      buttonText: "Open Goa SSC Resizer",
+      stickyButtonText: "Resize Goa SSC Files"
+    },
+    quickFacts: [
+      { label: "Advertisement", value: "Advt. No. 5 of Year 2026 (gssc.goa.gov.in; Advt. 4 withdrawn)" },
+      { label: "Vacancies", value: "676 Group C Posts (MTS 507, LVD 52, Sailor 42, etc.)" },
+      { label: "Apply Window", value: "14 Dec 2026 – 4 Jan 2027 (Midnight)" },
+      { label: "Photo & Signature", value: "JPG/JPEG < 1 MB (editable 200×250 & 140×80 px working defaults)" },
+      { label: "Eligibility & Fee", value: "15-yr Goa Residence + Emp. Exchange · UR ₹200 / OBC-EWS ₹100 / SC-ST ₹50 / PwD Nil" }
+    ],
+    faqs: [
+      {
+        question: "Why was Advt. No. 4/2026 replaced and which Goa SSC advertisement has 676 posts?",
+        answer: "Goa SSC withdrew Advertisement No. 4 of Year 2026 (32 posts) and released the 676-vacancy Group C recruitment under Advertisement No. 5 of Year 2026 (dated 14 Dec 2026, closing 4 Jan 2027) on gssc.goa.gov.in."
+      },
+      {
+        question: "What photo and signature format does gssc.goa.gov.in require?",
+        answer: "General Goa SSC portal guidelines mandate JPEG/JPG under 1 MB each (plain light/white background for the photograph, dark ink signature on white paper without capital letters). Secondary guides cite 200×250 px and 140×80 px (10–500 KB) — check the exact Advt. 5/2026 upload prompt before final submit."
+      }
+    ],
+    contentHtml: `
+      <p>The <strong>Goa Staff Selection Commission (GSSC)</strong> has invited online applications under <strong>Advertisement No. 5 of Year 2026</strong> (dated <strong>14 December 2026</strong>, closing <strong>4 January 2027</strong>) for <strong>676 Group 'C' vacancies</strong> across 26 post categories on <a href="https://gssc.goa.gov.in/" target="_blank" rel="noopener noreferrer">gssc.goa.gov.in</a>. Note that earlier Advt. No. 4 of Year 2026 stands withdrawn.</p>
+
+      <h2>1. Major Vacancy Breakdown (676 Posts)</h2>
+      <ul>
+        <li><strong>Multi-Tasking Staff (MTS):</strong> 507 posts</li>
+        <li><strong>Light Vehicle Driver:</strong> 52 posts · <strong>Heavy Vehicle Driver:</strong> 5 posts</li>
+        <li><strong>Sailor:</strong> 42 posts · <strong>Milkman:</strong> 23 posts · <strong>Mess Servant:</strong> 8 posts · <strong>Police Constable (Band):</strong> 5 posts</li>
+        <li>Other posts include Library Attendant, Court Master, Bailiff, Field Worker, Barber, and Dhobi.</li>
+      </ul>
+
+      <h2>2. Photo, Signature &amp; Certificate PDF Prep</h2>
+      <p>Official GSSC instructions specify <strong>JPEG/JPG under 1 MB</strong> for photo and signature uploads, while third-party portal guides commonly suggest <strong>200×250 px (Photo)</strong> and <strong>140×80 px (Signature)</strong> within <strong>10–500 KB</strong>. Use our <a href="/goa-ssc-group-c-photo-signature-resize/">Goa SSC Group C Photo &amp; Signature Resizer</a> (set with editable safe defaults inside both bounds) and compress your 15-year Goa Residence / Employment Exchange / academic PDFs using the <a href="/document-resizer/">Document &amp; Certificate PDF Resizer</a>.</p>
+    `
+  },
+  {
+    slug: "rrc-er-act-apprentice-2026-27-3304-posts-photo-sign-lti-pdf-guide",
+    title: "RRC Eastern Railway Act Apprentices 2026–27 (3,304 Posts) Photo, Sign, LTI & PDF Guide",
+    metaTitle: "RRC Eastern Railway Act Apprentice 2026–27 Photo (20-50 KB), Sign & LTI Guide",
+    metaDescription: "RRC Eastern Railway Act Apprentice (RRC/ER/Act Apprentices/2026-27 · 3,304 posts, 22 Dec 2026–21 Jan 2027 on rrcer.org): resize photo 20-50 KB (3.5×3.5 cm), signature & LTI 10-40 KB JPG, certificates 100-300 KB PDF.",
+    excerpt: "Complete upload checklist & unit-wise vacancy breakdown for RRC Eastern Railway Act Apprentices 2026–27 (3,304 posts, 22 Dec 2026–21 Jan 2027): 20–50 KB photo, 10–40 KB signature & LTI, and 100–300 KB PDF documents.",
+    category: "Exam Alerts",
+    country: "IN",
+    ogImage: "https://signresize.in/og-image.png",
+    publishDate: "Dec 15, 2026",
+    publishTime: "10:50 PM IST",
+    lastUpdated: "Dec 15, 2026",
+    deployedAt: "Dec 15, 2026 • 10:50 PM IST",
+    author: "SignResize Technical Editorial Desk",
+    authorRole: "Indian Railways & RRC Document Compliance Team",
+    readTime: "5 min read",
+    featured: true,
+    tags: [
+      "RRC Eastern Railway Act Apprentice",
+      "RRC/ER/Act Apprentices/2026-27",
+      "rrcer.org Photo Resize",
+      "RRC ER 3304 Posts",
+      "Railway Apprentice PDF 300 KB"
+    ],
+    relatedExamPreset: "rrc-er-apprentice-photo",
+    guideTool: {
+      href: "/rrc-er-apprentice-photo-signature-resize/",
+      label: "RRC Eastern Railway Act Apprentice Photo, Sign & LTI Resizer",
+      buttonText: "Open RRC ER Resizer →",
+      stickyButtonText: "Resize RRC ER Files →"
+    },
+    quickFacts: [
+      { label: "Notification", value: "RRC/ER/Act Apprentices/2026-27 (rrcer.org)" },
+      { label: "Training Slots", value: "3,304 Posts across 9 ER Divisions & Workshops" },
+      { label: "Apply Window", value: "22 Dec 2026 (10:00) – 21 Jan 2027 (18:00)" },
+      { label: "Photo / Sign / LTI", value: "Photo 20–50 KB (3.5×3.5 cm) · Sign & LTI 10–40 KB JPG (100 DPI)" },
+      { label: "Certificate PDFs", value: "100 KB to 300 KB PDF only (10th, ITI, DOB, Caste)" }
+    ],
+    faqs: [
+      {
+        question: "What are the photo, signature, and LTI sizes for RRC Eastern Railway Act Apprentice 2026–27?",
+        answer: "Portal instructions specify 3.5×3.5 cm JPG (20–50 KB, 100 DPI) for Photograph, and 10–40 KB JPG (100 DPI) each for Signature and Left Thumb Impression. Confirm exact pixel prompts inside rrcer.org when uploading."
+      },
+      {
+        question: "How many posts are in each division/workshop for RRC/ER/Act Apprentices/2026-27?",
+        answer: "Total 3,304 vacancies: Jamalpur Workshop (667), Howrah Division (659), Liluah Workshop (612), Sealdah Division (440), Asansol Division (412), Kanchrapara Workshop (222), Malda Division (131), IOH/CPOH KPA (106), and Signal Workshop Howrah (55)."
+      }
+    ],
+    contentHtml: `
+      <p><strong>Railway Recruitment Cell (RRC), Eastern Railway</strong> has announced <strong>3,304 Act Apprentice training slots</strong> under <strong>Advt. No. RRC/ER/Act Apprentices/2026-27</strong> on <a href="https://rrcer.org/" target="_blank" rel="noopener noreferrer">rrcer.org</a>. Online registrations open <strong>22 December 2026 (10:00 AM)</strong> and close <strong>21 January 2027 (6:00 PM)</strong>.</p>
+
+      <h2>1. Unit &amp; Workshop Vacancy Breakdown (3,304 Posts)</h2>
+      <ul>
+        <li><strong>Jamalpur Workshop:</strong> 667 posts · <strong>Howrah Division:</strong> 659 posts · <strong>Liluah Workshop:</strong> 612 posts</li>
+        <li><strong>Sealdah Division:</strong> 440 posts · <strong>Asansol Division:</strong> 412 posts · <strong>Kanchrapara Workshop:</strong> 222 posts</li>
+        <li><strong>Malda Division:</strong> 131 posts · <strong>IOH/KPA &amp; CPOH/KPA (Civil Engg):</strong> 106 posts · <strong>Signal Workshop Howrah (S&amp;T):</strong> 55 posts</li>
+      </ul>
+
+      <h2>2. Document, Photo, Signature &amp; LTI Upload Specifications</h2>
+      <ul>
+        <li><strong>Photograph:</strong> Square <strong>3.5 × 3.5 cm</strong> recent colour passport photo on a light/white background, <strong>20–50 KB JPG</strong> (100 DPI).</li>
+        <li><strong>Signature:</strong> Running hand in black/blue ink on plain white paper (no block capital letters), <strong>10–40 KB JPG</strong> (100 DPI).</li>
+        <li><strong>Left Thumb Impression (LTI):</strong> Clear unsmudged pad impression on plain white paper, <strong>10–40 KB JPG</strong> (100 DPI).</li>
+        <li><strong>Supporting Certificates (PDF):</strong> Class 10th marksheet (≥50%), ITI NCVT/SCVT certificate, DOB proof, and category certificates in <strong>PDF format (100 KB to 300 KB)</strong>.</li>
+      </ul>
+      <p>Use our <a href="/rrc-er-apprentice-photo-signature-resize/">RRC Eastern Railway Photo, Signature &amp; LTI Resizer</a> for JPG uploads and <a href="/document-resizer/">Document &amp; Certificate PDF Resizer</a> for 100–300 KB PDFs. Note: exact pixel dimensions for signature and LTI are not fixed in secondary summaries—use the tool's editable canvas and double-check the active <code>rrcer.org</code> form before final submit.</p>
+    `
+  },
+  {
+    slug: "up-police-constable-2026-prpb-b-18-2954-posts-signature-30-50kb-live-photo-guide",
+    title: "UP Police Constable 2026 (2,954 Posts) Signature 30–50 KB (140×60 px) & Live Photo Guide",
+    metaTitle: "UP Police Constable 2026 PRPB-B-18/2026 Signature 30-50 KB & Live Photo Guide",
+    metaDescription: "UP Police Constable 2026 (PRPB-B-18/2026 · 2,954 posts, 11 Dec 2026–10 Jan 2027): photo is live webcam capture (no upload); signature must be 140x60 px, 30-50 KB JPG in black ink.",
+    excerpt: "Official PRPB-B (Constable Cadre)-18/2026 upload guide for 2,954 UP Police Constable posts (Civil Police 2,060 & SSF 894 · 11 Dec 2026 – 10 Jan 2027): why 30–50 KB black-ink signature replaces old 5–20 KB rules, plus live photo capture.",
+    category: "Exam Alerts",
+    country: "IN",
+    publishDate: "Dec 15, 2026",
+    publishTime: "10:35 PM IST",
+    lastUpdated: "Dec 15, 2026",
+    deployedAt: "Dec 15, 2026 • 10:35 PM IST",
+    author: "SignResize Technical Editorial Desk",
+    authorRole: "Uttar Pradesh & Police Recruitment Upload Compliance Team",
+    readTime: "4 min read",
+    featured: true,
+    tags: [
+      "UP Police Constable 2026",
+      "PRPB-B-18/2026",
+      "UP Police Constable Signature 30 to 50 KB",
+      "UP Police 2954 Posts",
+      "UPPRPB Live Photo"
+    ],
+    relatedExamPreset: "up-police",
+    guideTool: {
+      href: "/up-police-constable-photo-signature-resize/",
+      label: "UP Police Constable 2026 Signature Resizer (140×60 px · 30–50 KB)",
+      buttonText: "Open UP Police Constable Resizer →",
+      stickyButtonText: "Resize Constable Signature →"
+    },
+    quickFacts: [
+      { label: "Advertisement", value: "PRPB-B (Constable Cadre)-18/2026 (uppbpb.gov.in)" },
+      { label: "Vacancies", value: "2,954 Posts (Civil Police 2,060 · SSF 894)" },
+      { label: "Apply Window", value: "11 Dec 2026 – 10 Jan 2027 (correction to 13 Jan)" },
+      { label: "Photograph", value: "Live webcam capture inside the form (no static photo upload)" },
+      { label: "Signature", value: "140 × 60 px JPG · strictly 30 KB to 50 KB in black ink" }
+    ],
+    faqs: [
+      {
+        question: "Do I upload a passport photo for UP Police Constable 2026 (2,954 posts)?",
+        answer: "No. Under PRPB-B (Constable Cadre)-18/2026, your photograph is captured LIVE inside the application form via webcam or phone camera. Do not prepare a static photo upload unless your OTR step specifically asks."
+      },
+      {
+        question: "What is the exact UP Police Constable 2026 signature size in KB and pixels?",
+        answer: "Your handwritten signature must measure 140 × 60 pixels in JPG format, strictly between 30 KB and 50 KB, signed with a black ink pen on plain white paper (no capital letters). Avoid outdated 5–20 KB guides from past cycles."
+      }
+    ],
+    contentHtml: `
+      <p><strong>UP Police Recruitment &amp; Promotion Board (UPPRPB)</strong> advertisement <strong>PRPB-B (Constable Cadre)-18/2026</strong> opens <strong>11 December 2026</strong> and closes <strong>10 January 2027</strong> (fee adjustment/correction window until 13 January 2027) for <strong>2,954 posts</strong> — <strong>Constable Civil Police (2,060)</strong> and <strong>Constable Special Security Force / SSF (894)</strong>.</p>
+
+      <h2>1. UP Police Constable 2026–27 Upload Specs</h2>
+      <ul>
+        <li><strong>Photograph:</strong> Captured <strong>live</strong> via camera inside the <code>uppbpb.gov.in</code> form (plain light background, clear front view, no glasses glare or cap). Use our <a href="/live-webcam-photo-checker/">Live Webcam Photo Pre-Check</a> before filling the form.</li>
+        <li><strong>Signature:</strong> <strong>140 × 60 px</strong> JPG, strictly <strong>30 KB to 50 KB</strong>, signed in <strong>black ink</strong> on clean white paper (no block capitals). Prepare it with our <a href="/up-police-constable-photo-signature-resize/">UP Police Constable 2026 Signature Resizer</a>.</li>
+        <li><strong>Supporting Certificates:</strong> Retrieved via DigiLocker or scanned PDF upload where prompted; compress PDFs cleanly if needed using <a href="/document-resizer/">SignResize Document PDF Compressor</a>.</li>
+      </ul>
+
+      <h2>2. Why Older 5–20 KB Constable Guides Reject Your Upload</h2>
+      <p>Several third-party blogs still mirror the old closed UP Police Constable spec (5–20 KB signature + 20–50 KB photo). Like <a href="/up-police-si-photo-signature-resize/">UP Police SI 2026 (PRPB-B-25/2026)</a>, the Dec 2026–Jan 2027 Constable cycle requires <strong>30–50 KB</strong> JPG for the signature and live photo capture inside the portal.</p>
+    `
+  },
   {
     slug: "asrb-technical-assistant-t3-t4-2026-photo-signature-200kb-guide",
     title: "ASRB Technical Assistant (T-3 & T-4) 2026 Photo (≤200 KB), Sign & Certificate Guide",
@@ -802,7 +1191,7 @@ export const BLOG_POSTS: BlogPost[] = [
       </figure>
 
       <h2>2. Why 5–20 KB Signatures Fail on the SI 2026 Portal</h2>
-      <p>Many older guides copy the closed UP Police Constable spec (5–20 KB). On the <strong>PRPB-B-25/2026 SI form</strong>, any signature under <strong>30 KB</strong> triggers a file-size rejection. Use our <a href="/up-police-si-photo-signature-resize/">UP Police SI 2026 Signature Resizer (140×60 px · 30–50 KB)</a> to target ~40 KB cleanly, and check your camera framing with the <a href="/live-webcam-photo-checker/">Live Webcam Photo Pre-Check</a> before logging in.</p>
+      <p>Many older blogs still copy the legacy closed-cycle Constable spec (5–20 KB). On both the <strong>PRPB-B-25/2026 SI form</strong> and the <strong>Dec 2026–Jan 2027 Constable form (PRPB-B-18/2026)</strong>, any signature under <strong>30 KB</strong> triggers a file-size rejection. Use our <a href="/up-police-si-photo-signature-resize/">UP Police SI 2026 Signature Resizer</a> or <a href="/up-police-constable-photo-signature-resize/">UP Police Constable 2026 Signature Resizer (140×60 px · 30–50 KB)</a> to target ~40 KB cleanly, and check your camera framing with the <a href="/live-webcam-photo-checker/">Live Webcam Photo Pre-Check</a> before logging in.</p>
     `
   },
   {
@@ -1304,8 +1693,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "value": "300 × 350 px photo (≤75 KB) & 300 × 80 px signature (≤20 KB) on dgme.teletalk.com.bd"
     },
     {
-      "label": "GST Cluster (24 Public Univ)",
-      "value": "300 × 300 px photo, 20 KB to 100 KB (gstadmission.ac.bd)"
+      "label": "GST Cluster (23 Public Univ)",
+      "value": "JPG/PNG saves at 300 × 300 px (no public KB cap; mandatory live selfie, no signature step)"
     },
     {
       "label": "BUET Engineering",
@@ -1330,7 +1719,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "answer": "Eyeglasses with thick frames, tinted lenses, or sunglasses are strictly prohibited. Plain prescription glasses are permissible only if eyes are clearly visible without flash glare reflections."
     }
   ],
-  "contentHtml": "\n<section class=\"space-y-6\">\n  <div class=\"p-5 rounded-2xl bg-card border border-border space-y-3\">\n    <h3 class=\"text-base sm:text-lg font-bold text-foreground\">🎓 Bangladesh Higher Education Admission Document Standards</h3>\n    <p class=\"text-xs sm:text-sm text-muted-foreground leading-relaxed\">\n      Whether applying for <strong>Dhaka University (DU)</strong>, <strong>DGME Medical College (MBBS/BDS)</strong>, <strong>BUET</strong>, or the <strong>GST 24 Universities Cluster</strong>, each portal validates candidates' headshots with automated aspect-ratio checks. A wrong ratio (like uploading a 1:1 square photo to DU's 3:4 system) leads to immediate rejection during submission.\n    </p>\n  </div>\n\n  <div class=\"overflow-x-auto rounded-xl border border-border\">\n    <table class=\"w-full text-left text-xs sm:text-sm\">\n      <thead class=\"bg-muted text-muted-foreground font-bold uppercase text-[11px]\">\n        <tr>\n          <th class=\"p-3\">Institution / Examination</th>\n          <th class=\"p-3\">Photo Specs</th>\n          <th class=\"p-3\">Signature Specs</th>\n          <th class=\"p-3\">Portal URL</th>\n        </tr>\n      </thead>\n      <tbody class=\"divide-y divide-border\">\n        <tr>\n          <td class=\"p-3 font-semibold text-foreground\">Dhaka University (DU)</td>\n          <td class=\"p-3 font-mono text-primary font-bold\">450 × 550 px (min 20 KB)</td>\n          <td class=\"p-3 font-mono\">Uploaded with form</td>\n          <td class=\"p-3 font-mono text-xs\">admission.eis.du.ac.bd</td>\n        </tr>\n        <tr>\n          <td class=\"p-3 font-semibold text-foreground\">Medical (MBBS & BDS)</td>\n          <td class=\"p-3 font-mono text-primary font-bold\">300 × 300 px (1:1, ≤100 KB)</td>\n          <td class=\"p-3 font-mono text-primary font-bold\">300 × 80 px (≤60 KB)</td>\n          <td class=\"p-3 font-mono text-xs\">dgme.teletalk.com.bd</td>\n        </tr>\n        <tr>\n          <td class=\"p-3 font-semibold text-foreground\">GST Cluster (24 Universities)</td>\n          <td class=\"p-3 font-mono text-primary font-bold\">300 × 300 px (1:1, ≤100 KB)</td>\n          <td class=\"p-3 font-mono text-primary font-bold\">300 × 80 px (≤60 KB)</td>\n          <td class=\"p-3 font-mono text-xs\">gstadmission.ac.bd</td>\n        </tr>\n        <tr>\n          <td class=\"p-3 font-semibold text-foreground\">BUET Engineering</td>\n          <td class=\"p-3 font-mono text-primary font-bold\">350 × 450 px (7:9, ≤100 KB)</td>\n          <td class=\"p-3 font-mono text-primary font-bold\">300 × 80 px (≤20 KB)</td>\n          <td class=\"p-3 font-mono text-xs\">buet.ac.bd</td>\n        </tr>\n      </tbody>\n    </table>\n  </div>\n</section>\n"
+  "contentHtml": "\n<section class=\"space-y-6\">\n  <div class=\"p-5 rounded-2xl bg-card border border-border space-y-3\">\n    <h3 class=\"text-base sm:text-lg font-bold text-foreground\">🎓 Bangladesh Higher Education Admission Document Standards</h3>\n    <p class=\"text-xs sm:text-sm text-muted-foreground leading-relaxed\">\n      Whether applying for <strong>Dhaka University (DU)</strong>, <strong>DGME Medical College (MBBS/BDS)</strong>, <strong>BUET</strong>, or the <strong>GST 23 Universities Cluster</strong>, each portal validates candidates' headshots with automated aspect-ratio checks. A wrong ratio (like uploading a 1:1 square photo to DU's 3:4 system) leads to immediate rejection during submission.\n    </p>\n  </div>\n\n  <div class=\"overflow-x-auto rounded-xl border border-border\">\n    <table class=\"w-full text-left text-xs sm:text-sm\">\n      <thead class=\"bg-muted text-muted-foreground font-bold uppercase text-[11px]\">\n        <tr>\n          <th class=\"p-3\">Institution / Examination</th>\n          <th class=\"p-3\">Photo Specs</th>\n          <th class=\"p-3\">Signature Specs</th>\n          <th class=\"p-3\">Portal URL</th>\n        </tr>\n      </thead>\n      <tbody class=\"divide-y divide-border\">\n        <tr>\n          <td class=\"p-3 font-semibold text-foreground\">Dhaka University (DU)</td>\n          <td class=\"p-3 font-mono text-primary font-bold\">450 × 550 px (min 20 KB)</td>\n          <td class=\"p-3 font-mono\">Uploaded with form</td>\n          <td class=\"p-3 font-mono text-xs\">admission.eis.du.ac.bd</td>\n        </tr>\n        <tr>\n          <td class=\"p-3 font-semibold text-foreground\">Medical (MBBS & BDS)</td>\n          <td class=\"p-3 font-mono text-primary font-bold\">300 × 300 px (1:1, ≤100 KB)</td>\n          <td class=\"p-3 font-mono text-primary font-bold\">300 × 80 px (≤60 KB)</td>\n          <td class=\"p-3 font-mono text-xs\">dgme.teletalk.com.bd</td>\n        </tr>\n        <tr>\n          <td class=\"p-3 font-semibold text-foreground\">GST Cluster (23 Universities)</td>\n          <td class=\"p-3 font-mono text-primary font-bold\">300 × 300 px (JPG/PNG; no KB cap published)</td>\n          <td class=\"p-3 font-mono text-muted-foreground\">Live Selfie (no signature upload in 2026–27)</td>\n          <td class=\"p-3 font-mono text-xs\">gstadmission.ac.bd</td>\n        </tr>\n        <tr>\n          <td class=\"p-3 font-semibold text-foreground\">BUET Engineering</td>\n          <td class=\"p-3 font-mono text-primary font-bold\">350 × 450 px (7:9, ≤100 KB)</td>\n          <td class=\"p-3 font-mono text-primary font-bold\">300 × 80 px (≤20 KB)</td>\n          <td class=\"p-3 font-mono text-xs\">buet.ac.bd</td>\n        </tr>\n      </tbody>\n    </table>\n  </div>\n</section>\n"
 }
   ],
   "contentHtml": "\n<section class=\"space-y-6\">\n  <div class=\"p-5 rounded-2xl bg-primary/5 border border-primary/20 space-y-3\">\n    <h3 class=\"text-base sm:text-lg font-bold text-foreground\">📌 Bangladesh Bank Portal Distinction (BSCS vs Teletalk)</h3>\n    <p class=\"text-xs sm:text-sm text-muted-foreground leading-relaxed\">\n      A frequent error made by Bangladeshi job seekers is assuming that <strong>Bangladesh Bank</strong> uses the standard Teletalk 300×300 px format. Bangladesh Bank operates on its own proprietary engine at <a href=\"https://erecruitment.bb.org.bd\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"font-bold text-primary underline\">erecruitment.bb.org.bd</a>, which strictly enforces <strong>600×600 pixels</strong> at 300 DPI for photographs.\n    </p>\n  </div>\n\n  <div class=\"overflow-x-auto rounded-xl border border-border\">\n    <table class=\"w-full text-left text-xs sm:text-sm\">\n      <thead class=\"bg-muted text-muted-foreground font-bold uppercase text-[11px]\">\n        <tr>\n          <th class=\"p-3\">Requirement</th>\n          <th class=\"p-3\">Bangladesh Bank Photo</th>\n          <th class=\"p-3\">Bangladesh Bank Signature</th>\n        </tr>\n      </thead>\n      <tbody class=\"divide-y divide-border\">\n        <tr>\n          <td class=\"p-3 font-semibold text-foreground\">Pixel Resolution</td>\n          <td class=\"p-3 font-mono text-primary font-bold\">600 × 600 px (1:1)</td>\n          <td class=\"p-3 font-mono text-primary font-bold\">300 × 80 px (3.75:1)</td>\n        </tr>\n        <tr>\n          <td class=\"p-3 font-semibold text-foreground\">File Size Bounds</td>\n          <td class=\"p-3 font-mono\">10 KB – 100 KB</td>\n          <td class=\"p-3 font-mono\">5 KB – 60 KB</td>\n        </tr>\n        <tr>\n          <td class=\"p-3 font-semibold text-foreground\">Resolution / DPI</td>\n          <td class=\"p-3 font-mono\">300 DPI High-Resolution</td>\n          <td class=\"p-3 font-mono\">200–300 DPI</td>\n        </tr>\n        <tr>\n          <td class=\"p-3 font-semibold text-foreground\">Background & Styling</td>\n          <td class=\"p-3 text-muted-foreground\">Clean White background; no spectacles or caps</td>\n          <td class=\"p-3 text-muted-foreground\">Black ink on unlined white paper; running script</td>\n        </tr>\n      </tbody>\n    </table>\n  </div>\n\n  <div class=\"space-y-4\">\n    <h3 class=\"text-lg font-bold text-foreground\">Step-by-Step Bangladesh Bank Photo & Signature Resizing</h3>\n    <ol class=\"list-decimal pl-5 space-y-2 text-xs sm:text-sm text-muted-foreground\">\n      <li>Navigate to our dedicated <a href=\"/bd/bangladesh-bank-photo-signature-resizer/\" class=\"text-primary font-bold underline\">Bangladesh Bank Resizer</a>.</li>\n      <li>Upload your formal headshot. The canvas automatically locks to the 600×600 px high-res square ratio.</li>\n      <li>Click <strong>Download Photo</strong> to save your optimized <code>bangladesh_bank_photo.jpg</code> (strictly under 100 KB).</li>\n      <li>Switch to <strong>Signature</strong>, upload your scanned signature, and export <code>bangladesh_bank_signature.jpg</code> (300×80 px, strictly under 60 KB).</li>\n      <li>Log in to <code class=\"font-mono text-xs bg-muted px-1.5 py-0.5 rounded\">erecruitment.bb.org.bd</code>, upload both files to your candidate profile, and submit your application.</li>\n    </ol>\n  </div>\n</section>\n"
@@ -8249,18 +8638,36 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt_mr: "2024 आणि 2025 मध्ये सलग पूर्व व मुख्य परीक्षा उत्तीर्ण झालेल्या उमेदवाराची खरी IBPS RRB PO रणनीती. 40/40 रिझनिंग, क्वांट, संगणक आणि मुलाखत मार्गदर्शक.",
     category: "Study Prep",
     publishDate: "Oct 21, 2026",
-    lastUpdated: "Oct 21, 2026",
+    lastUpdated: "Dec 16, 2026",
     author: "SignResize Academic Research Desk",
     authorRole: "Competitive Banking Methodology Team",
     readTime: "9 min read",
     featured: true,
     tags: ["IBPS RRB PO", "Banking Exam Strategy", "Reasoning 40/40", "RRB PO Mains", "Banking Awareness", "Document Guidelines"],
     relatedExamPreset: "ibps-sbi",
-    guideTool: { "href": "/ibps-signature-resize/", "label": "IBPS Signature & Photo Resizer" },
+    guideTool: {
+      href: "/ibps-photo-signature-resize/",
+      label: "IBPS Photo, Signature, LTI & Declaration Resizer",
+      buttonText: "Open IBPS 4-in-1 Resizer",
+      description: "All 4 IBPS uploads in one workspace: Photo 200x230 px (20-50 KB), Signature 140x60 px (10-20 KB), Left Thumb 240x240 px (20-50 KB), Declaration 800x400 px (50-100 KB). Zero-upload, client-side processing.",
+      secondaryHref: "/ibps-signature-resize/",
+      secondaryLabel: "Signature only? Open the IBPS Signature Resizer ->",
+    },
+    keyDatesBox: {
+      title: "CRP RRBs-XV (2026) — Key Dates · Checked 2026-12-16",
+      checkedBadge: "Checked / Last updated: 2026-12-16",
+      items: [
+        { label: "Prelims", valueHtml: "held 21-22 November 2026" },
+        { label: "Mains (Officer Scale-I)", valueHtml: "Sunday, 20 December 2026" },
+        { label: "Mains call letter", valueHtml: "downloadable 15-20 December 2026 on <a href=\"https://www.ibps.in/index.php/rural-bank-xv/\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline\">ibps.in</a>" },
+        { label: "Interview", valueHtml: "January/February 2027 (tentative)" },
+        { label: "Final merit", valueHtml: "Mains : Interview = 80 : 20" },
+      ],
+    },
     quickFacts: [
       {
         "label": "Prelims Structure",
-        "value": "80 Questions, 45 Minutes (Reasoning + Quant Only)"
+        "value": "80 Questions, 45 Minutes (Reasoning 25 Min + Quant 20 Min)"
       },
       {
         "label": "Prelims English Section",
@@ -8268,7 +8675,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         "label": "Mains Total Marks",
-        "value": "200 Questions, 200 Marks, 120 Minutes Composite"
+        "value": "200 Questions, 200 Marks, 120 Minutes (Sectional Timers)"
       },
       {
         "label": "Scoring Game-Changers",
@@ -8294,7 +8701,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         "label": "मेन्स कुल अंक",
-        "value": "200 प्रश्न, 200 अंक, 120 मिनट कंपोजिट"
+        "value": "200 प्रश्न, 200 अंक, 120 मिनट (सेक्शनल टाइमर)"
       },
       {
         "label": "स्कोरिंग गेम-चेंजर्स",
@@ -8347,6 +8754,10 @@ export const BLOG_POSTS: BlogPost[] = [
         "answer": "IBPS official notification me explicitly stated hota hai: ==\"Signatures in CAPITAL LETTERS will not be accepted\"==. Block capital letters me candidate ke individual forensic handwriting stroke characteristics verify nahi ho pate. Hamesha plain white paper par black ballpoint pen se running cursive handwriting me sign karein aur file size 10 KB se 20 KB ke beech rakhein."
       },
       {
+        "question": "Is IBPS RRB PO sectionally timed in 2026?",
+        "answer": "Yes. In CRP RRBs-XV, Prelims gives 25 minutes for Reasoning and 20 minutes for Quantitative Aptitude. Mains gives 30 minutes each for Reasoning, English/Hindi and Quant, and 15 minutes each for Computer Knowledge and General Awareness. Unused time in one section cannot be used in another."
+      },
+      {
         "question": "What are the exact photo and signature upload requirements for IBPS RRB?",
         "answer": "IBPS mandates a ==passport photograph of 20 KB to 50 KB (200x230 pixels, white background) and a signature of 10 KB to 20 KB (140x60 pixels, black ballpoint ink)==. You must also upload a Left Thumb Impression (20-50 KB) and a Handwritten Declaration in English (50-100 KB)."
       }
@@ -8358,7 +8769,7 @@ export const BLOG_POSTS: BlogPost[] = [
       },
       {
         "question": "क्या RRB PO प्रीलिम्स में इंग्लिश आती है? अगर इंग्लिश कमजोर हो तो क्या प्रीलिम्स निकल सकता है?",
-        "answer": "बिल्कुल। ==RRB PO प्रीलिम्स में इंग्लिश का कोई सेक्शन नहीं होता—केवल रीजनिंग (40 प्रश्न) और क्वांटिटेटिव एप्टीट्यूड (40 प्रश्न) पूछे जाते हैं (कुल 80 प्रश्न, 45 मिनट कंपोजिट समय)==। इसका अर्थ है कि यदि आपकी इंग्लिश कमजोर है, तब भी आप प्रीलिम्स आसानी से पास कर सकते हैं। हालांकि, इंग्लिश का कुशन न होने के कारण रीजनिंग और क्वांट दोनों में तीव्र गति और 100% सटीकता अनिवार्य है। मेन्स में आप इंग्लिश या हिंदी में से कोई एक भाषा चुन सकते हैं।"
+        "answer": "बिल्कुल। ==RRB PO प्रीलिम्स में इंग्लिश का कोई सेक्शन नहीं होता—केवल रीजनिंग (40 प्रश्न, 25 मिनट) और क्वांटिटेटिव एप्टीट्यूड (40 प्रश्न, 20 मिनट) पूछे जाते हैं (कुल 80 प्रश्न, 45 मिनट सेक्शनल टाइमर)==। इसका अर्थ है कि यदि आपकी इंग्लिश कमजोर है, तब भी आप प्रीलिम्स आसानी से पास कर सकते हैं। हालांकि, इंग्लिश का कुशन न होने के कारण रीजनिंग और क्वांट दोनों में तीव्र गति और 100% सटीकता अनिवार्य है। मेन्स में आप इंग्लिश या हिंदी में से कोई एक भाषा चुन सकते हैं।"
       },
       {
         "question": "रीजनिंग प्रीलिम्स सेक्शन में 40/40 स्कोर कैसे हासिल करें?",
@@ -8389,6 +8800,10 @@ export const BLOG_POSTS: BlogPost[] = [
         "answer": "IBPS की आधिकारिक अधिसूचना में स्पष्ट चेतावनी दी गई होती है: ==\"Signatures in CAPITAL LETTERS will not be accepted\"==। ब्लॉक कैपिटल अक्षरों में उम्मीदवार के व्यक्तिगत हस्तलेखन (Forensic Handwriting Strokes) की पहचान नहीं हो पाती। हमेशा सादे सफेद कागज पर काली स्याही वाले बॉलपॉइंट पेन से रनिंग कर्सिव राइटिंग में सामान्य हस्ताक्षर करें और फाइल का आकार 10 KB से 20 KB के बीच रखें।"
       },
       {
+        "question": "क्या IBPS RRB PO 2026 में सेक्शनल टाइमिंग लागू है?",
+        "answer": "हाँ। ==CRP RRBs-XV में प्रीलिम्स में रीजनिंग को 25 मिनट और क्वांट को 20 मिनट मिलते हैं। मेन्स में रीजनिंग, इंग्लिश/हिंदी और क्वांट के लिए 30-30 मिनट तथा कंप्यूटर और GA के लिए 15-15 मिनट निर्धारित हैं। किसी एक सेक्शन का बचा समय दूसरे सेक्शन में उपयोग नहीं किया जा सकता।=="
+      },
+      {
         "question": "IBPS RRB के लिए फोटो, हस्ताक्षर और घोषणा पत्र अपलोड करने के सटीक नियम क्या हैं?",
         "answer": "IBPS के अनुसार ==पासपोर्ट साइज फोटो 20 KB से 50 KB (200×230 पिक्सल, सफेद बैकग्राउंड) और हस्ताक्षर 10 KB से 20 KB (140×60 पिक्सल, काली स्याही) होना अनिवार्य है==। इसके अलावा बाएं हाथ के अंगूठे का निशान (LTI) 20 KB से 50 KB तथा अंग्रेजी में हस्तलिखित घोषणा पत्र (Handwritten Declaration) 50 KB से 100 KB के बीच सफेद कागज पर काली स्याही से लिखकर अपलोड करना आवश्यक है।"
       }
@@ -8396,6 +8811,7 @@ export const BLOG_POSTS: BlogPost[] = [
     contentHtml_hi: `
 <h2>स्पष्ट निष्कर्ष: बिना महंगी कोचिंग के IBPS RRB PO बनने का व्यावहारिक मार्ग</h2>
       <p>महंगी पेड कोचिंग के बिना <strong>IBPS RRB ऑफिसर स्केल 1 (PO)</strong> परीक्षा पास करना पूरी तरह संभव है। यह संपूर्ण मार्गदर्शिका <strong>उत्तर प्रदेश (सामान्य वर्ग - General Category)</strong> से लगातार दो भर्ती चक्रों (2024 और 2025) में प्रीलिम्स और मेन्स दोनों परीक्षाएं सफलतापूर्वक उत्तीर्ण करने वाले अभ्यर्थी के वास्तविक व प्रामाणिक अनुभवों का सार प्रस्तुत करती है। प्रीलिम्स में सटीक प्रश्न चयन, मेन्स में कंप्यूटर और इंग्लिश जैसे स्कोर-बूस्टर विषयों का अधिकतम उपयोग, तथा इंटरव्यू में होने वाली सामान्य चूकों से बचकर कोई भी गंभीर अभ्यर्थी अनुशासित तैयारी के साथ अंतिम चयन सुनिश्चित कर सकता है।</p>
+      <p class="my-3 rounded-xl border border-indigo-500/30 bg-indigo-500/10 p-3.5 text-sm font-semibold">📝 अभ्यास तैयार है: <a href="/mock-test/ibps-rrb-po/" class="text-primary underline font-bold">निःशुल्क IBPS RRB PO मॉक टेस्ट (प्रीलिम्स और मेन्स पैटर्न) अभी हल करें →</a> (बिना लॉगिन, सेक्शनल टाइमर एवं हिंदी/अंग्रेजी विकल्प सहित)</p>
 
       <div class="not-prose my-6 p-4 sm:p-5 rounded-2xl bg-slate-900 text-slate-100 font-mono text-xs border-2 border-slate-700 shadow-xl space-y-2.5">
         <div class="flex items-center justify-between text-slate-300 text-[11px] pb-2 border-b border-slate-800">
@@ -8421,8 +8837,8 @@ export const BLOG_POSTS: BlogPost[] = [
           <div class="p-4 rounded-xl bg-slate-800/90 border border-slate-700 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-md">
             <div>
               <span class="text-xs font-bold uppercase tracking-wider text-cyan-300">चरण 1: स्पीड स्प्रिंट (Speed Sprint)</span>
-              <h5 class="text-sm font-bold text-white mt-0.5" style="color: #ffffff !important;">प्रारंभिक परीक्षा - प्रीलिम्स (80 प्रश्न | 80 अंक | 45 मिनट कंपोजिट समय)</h5>
-              <p class="text-xs text-slate-300 mt-1">तर्कशक्ति (Reasoning - 40 प्रश्न) + गणितीय अभियोग्यता (Quant - 40 प्रश्न)। सख्त विषयवार और राज्यवार कट-ऑफ।</p>
+              <h5 class="text-sm font-bold text-white mt-0.5" style="color: #ffffff !important;">प्रारंभिक परीक्षा - प्रीलिम्स (80 प्रश्न | 80 अंक | रीजनिंग 25 मिनट + क्वांट 20 मिनट)</h5>
+              <p class="text-xs text-slate-300 mt-1">तर्कशक्ति (Reasoning - 40 प्रश्न) + गणितीय अभियोग्यता (Quant - 40 प्रश्न)। सेक्शनल टाइमर लागू; प्रीलिम्स में गलत उत्तर पर -0.25 अंक की कटौती।</p>
             </div>
             <span class="px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-300 border border-cyan-400/40 font-bold text-xs shrink-0">स्क्रीनिंग गेट</span>
           </div>
@@ -8430,8 +8846,8 @@ export const BLOG_POSTS: BlogPost[] = [
           <div class="p-4 rounded-xl bg-slate-800/90 border border-emerald-500/40 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-md">
             <div>
               <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">चरण 2: ज्ञान एवं रणनीति (Knowledge &amp; Strategy)</span>
-              <h5 class="text-sm font-bold text-white mt-0.5" style="color: #ffffff !important;">मुख्य परीक्षा - मेन्स (200 प्रश्न | 200 अंक | 120 मिनट कंपोजिट समय)</h5>
-              <p class="text-xs text-slate-300 mt-1">रीजनिंग (50M), क्वांट (50M), GA (40M), इंग्लिश/हिंदी (40M), कंप्यूटर नॉलेज (20M)।</p>
+              <h5 class="text-sm font-bold text-white mt-0.5" style="color: #ffffff !important;">मुख्य परीक्षा - मेन्स (200 प्रश्न | 200 अंक | 120 मिनट, सेक्शनल टाइमर)</h5>
+              <p class="text-xs text-slate-300 mt-1">रीजनिंग (50M, 30m), कंप्यूटर (20M, 15m), GA (40M, 15m), इंग्लिश/हिंदी (40M, 30m), क्वांट (50M, 30m)।</p>
             </div>
             <span class="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 font-bold text-xs shrink-0">80% अंतिम मेरिट भार</span>
           </div>
@@ -8462,7 +8878,7 @@ export const BLOG_POSTS: BlogPost[] = [
         </div>
 
         <p class="text-xs text-slate-300 mt-3 mb-6 leading-relaxed">
-          IBPS मेन्स परीक्षा में विभिन्न विषयों के लिए अलग-अलग वेटेज (Multiplier) लागू करता है। रीजनिंग और क्वांटिटेटिव एप्टीट्यूड में <strong class="text-cyan-300">प्रति प्रश्न 1.25 अंक</strong> मिलते हैं, जबकि कंप्यूटर नॉलेज में <strong class="text-amber-300">0.50 का गुणक</strong> लागू होता है। चतुर अभ्यर्थी इस विषमता का अधिकतम लाभ उठाते हैं:
+          IBPS मेन्स परीक्षा में विभिन्न विषयों के लिए अलग-अलग वेटेज (Multiplier) लागू करता है। रीजनिंग और क्वांट में <strong class="text-cyan-300">प्रति प्रश्न 1.25 अंक</strong> तथा कंप्यूटर में <strong class="text-amber-300">0.50 अंक</strong> मिलते हैं। नेगेटिव मार्किंग प्रत्येक प्रश्न के अंकों का एक-चौथाई (1/4) है: रीजनिंग और क्वांट में <strong>-0.3125</strong>, सामान्य जागरूकता और इंग्लिश/हिंदी में <strong>-0.25</strong>, और कंप्यूटर में <strong>-0.125</strong>। प्रीलिम्स में प्रत्येक गलत उत्तर पर <strong>-0.25</strong> अंक कटते हैं।
         </p>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
@@ -8618,7 +9034,7 @@ export const BLOG_POSTS: BlogPost[] = [
       </div>
 
       <h2>📐 2. प्रीलिम्स में 40/40 रीजनिंग और अनुशासित क्वांटिटेटिव एप्टीट्यूड</h2>
-      <p>80 प्रश्नों के लिए कुल 45 मिनट के कंपोजिट समय में समय का बंटवारा आपकी सबसे महत्वपूर्ण रणनीतिक चुनौती है। आपको लगभग <strong>22 से 24 मिनट रीजनिंग</strong> को और <strong>21 से 23 मिनट क्वांटिटेटिव एप्टीट्यूड</strong> को देने चाहिए।</p>
+      <p>CRP RRBs-XV में प्रीलिम्स सेक्शनली टाइम्ड है: रीजनिंग को 25 मिनट और क्वांट को 20 मिनट मिलते हैं, तथा बचा हुआ समय अगले सेक्शन में नहीं ले जाया जा सकता। इसलिए आपकी रणनीतिक चुनौती सेक्शन के बीच समय बांटने की नहीं बल्कि सेक्शन के अंदर सही प्रश्न चुनने की है। रीजनिंग में रिव्यू प्रश्नों के लिए 2 मिनट का बफर रखकर समाप्त करें, और क्वांट को 30-सेकंड-प्रति-प्रश्न स्प्रिंट की तरह हल करें: जो सवाल 40 सेकंड में न खुले, उसे तुरंत छोड़ें।</p>
 
       <h3>A. रीजनिंग में 40/40 स्कोर करने का माइंडसेट</h3>
       <p>रीजनिंग वह विषय है जहां शीर्ष स्कोर करने वाले अभ्यर्थी अपनी कट-ऑफ सुरक्षा सुनिश्चित करते हैं। 40/40 अंक हासिल करना कोई संयोग नहीं है, बल्कि यह टॉपिक-विशिष्ट अभ्यास का परिणाम है:</p>
@@ -8642,7 +9058,7 @@ export const BLOG_POSTS: BlogPost[] = [
             <h4 class="text-lg font-bold text-white mt-1.5" style="color: #ffffff !important;">क्वांटिटेटिव एप्टीट्यूड: 5-चरणीय स्प्रिंट प्रोटोकॉल</h4>
           </div>
           <div class="text-xs text-slate-300 font-mono">
-            समय बजट: <span class="text-cyan-400 font-bold">21 &ndash; 23 मिनट</span> | लक्ष्य: <span class="text-amber-400 font-bold">25+ सटीक अंक</span>
+            समय बजट: <span class="text-cyan-400 font-bold">20 मिनट (सेक्शनल लॉक)</span> | लक्ष्य: <span class="text-amber-400 font-bold">25+ सटीक अंक</span>
           </div>
         </div>
 
@@ -8786,7 +9202,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <p>क्वांट तैयारी के लिए यूट्यूब पर <strong>हर्षल अग्रवाल (Harshal Agrawal)</strong> सर के लेक्चर्स अवधारणाओं की स्पष्टता और शॉर्टकट तकनीकों के लिए सफल अभ्यर्थियों द्वारा सर्वाधिक अनुशंसित हैं।</p>
 
       <h2>⚖️ 3. मेन्स विषयवार निष्पादन रणनीति (Subject-by-Subject Blueprint)</h2>
-      <p>बैंकिंग अभ्यर्थियों द्वारा की जाने वाली सबसे बड़ी रणनीतिक भूल यह है कि वे मेन्स को केवल एक 'बड़ा प्रीलिम्स' समझकर तैयारी करते हैं। मेन्स में 2 घंटे की कंपोजिट विंडो में एक स्पष्ट विषयवार प्राथमिकता की आवश्यकता होती है:</p>
+      <p>बैंकिंग अभ्यर्थियों द्वारा की जाने वाली सबसे बड़ी रणनीतिक भूल यह है कि वे मेन्स को केवल एक 'बड़ा प्रीलिम्स' समझकर तैयारी करते हैं। मेन्स में सेक्शनल टाइमर वाली 2 घंटे की परीक्षा (रीजनिंग 30, कंप्यूटर 15, सामान्य जागरूकता 15, इंग्लिश/हिंदी 30, क्वांट 30 मिनट) में स्पष्ट विषयवार प्राथमिकता आवश्यक है क्योंकि एक सेक्शन का बचा समय दूसरे में काम नहीं आता:</p>
       <blockquote>
         <strong>मेन्स का स्वर्णिम नियम:</strong> यदि आपका क्वांटिटेटिव एप्टीट्यूड और उन्नत रीजनिंग औसत स्तर का है, तो <strong>इंग्लिश लैंग्वेज और कंप्यूटर नॉलेज</strong> में अधिकतम अंक प्राप्त करें, क्वांट और रीजनिंग में कट-ऑफ से 5-8 अंक ऊपर का बुनियादी स्कोर बनाए रखें, और <strong>सामान्य जागरूकता (GA)</strong> को राज्य कट-ऑफ से ऊपर अंतिम मेरिट में स्थान बनाने का मुख्य चालक बनाएं।
       </blockquote>
@@ -8956,7 +9372,7 @@ export const BLOG_POSTS: BlogPost[] = [
               <h5 class="font-bold text-white text-sm" style="color: #ffffff !important;">क्या RRB PO प्रीलिम्स में इंग्लिश आती है? इंग्लिश कमजोर होने पर क्या प्रीलिम्स निकल सकता है?</h5>
             </div>
             <p class="text-xs text-slate-300 leading-relaxed pl-1 sm:pl-3 border-l-2 border-cyan-500/40">
-              <strong class="text-cyan-300">उत्तर:</strong> <strong>बिल्कुल!</strong> RRB PO प्रीलिम्स में इंग्लिश का कोई सेक्शन नहीं होता—केवल <strong>रीजनिंग (40 प्रश्न)</strong> और <strong>क्वांटिटेटिव एप्टीट्यूड (40 प्रश्न)</strong> आते हैं (कुल 80 प्रश्न, 45 मिनट कंपोजिट समय)। यदि आपकी इंग्लिश कमजोर है तो प्रीलिम्स पास करने में कोई बाधा नहीं आएगी। लेकिन ध्यान रखें: इंग्लिश का स्कोर बैकअप न होने की वजह से रीजनिंग और क्वांट दोनों में तीव्र गति और 100% एक्यूरेसी होना अनिवार्य है। मेन्स में आप इंग्लिश या हिंदी में से किसी एक भाषा का चयन कर सकते हैं।
+              <strong class="text-cyan-300">उत्तर:</strong> <strong>बिल्कुल!</strong> RRB PO प्रीलिम्स में इंग्लिश का कोई सेक्शन नहीं होता—केवल <strong>रीजनिंग (40 प्रश्न, 25 मिनट)</strong> और <strong>क्वांटिटेटिव एप्टीट्यूड (40 प्रश्न, 20 मिनट)</strong> आते हैं (कुल 80 प्रश्न, 45 मिनट सेक्शनल टाइमर)। यदि आपकी इंग्लिश कमजोर है तो प्रीलिम्स पास करने में कोई बाधा नहीं आएगी। लेकिन ध्यान रखें: इंग्लिश का स्कोर बैकअप न होने की वजह से रीजनिंग और क्वांट दोनों में तीव्र गति और 100% एक्यूरेसी होना अनिवार्य है। मेन्स में आप इंग्लिश या हिंदी में से किसी एक भाषा का चयन कर सकते हैं।
             </p>
           </div>
 
@@ -9028,6 +9444,7 @@ export const BLOG_POSTS: BlogPost[] = [
     contentHtml: `
 <h2>Direct Verdict: The Realistic Path to IBPS RRB PO</h2>
       <p>Cracking the <strong>IBPS RRB Officer Scale 1 (PO)</strong> examination without expensive paid coaching is completely feasible. This comprehensive guide synthesizes verified empirical insights from a candidate who cleared both Prelims and Mains from <strong>Uttar Pradesh in the General Category</strong> across two consecutive recruitment cycles (2024 and 2025). By adhering to strict question selection in Prelims, exploiting Computer and English score boosters in Mains, and avoiding late-stage interview pitfalls, aspirants can secure selection with disciplined execution.</p>
+      <p class="my-3 rounded-xl border border-indigo-500/30 bg-indigo-500/10 p-3.5 text-sm font-semibold">📝 Ready to practice? <a href="/mock-test/ibps-rrb-po/" class="text-primary underline font-bold">Take the free IBPS RRB PO mock test (Prelims &amp; Mains pattern) →</a> — zero login, official sectional timers, and English or genuine Hindi language selection.</p>
 
       <div class="not-prose my-6 p-4 sm:p-5 rounded-2xl bg-slate-900 text-slate-100 font-mono text-xs border-2 border-slate-700 shadow-xl space-y-2.5">
         <div class="flex items-center justify-between text-slate-300 text-[11px] pb-2 border-b border-slate-800">
@@ -9053,8 +9470,8 @@ Fatal Pitfall:       Ignoring Banking Awareness &amp; Degree Background in Inter
           <div class="p-4 rounded-xl bg-slate-800/90 border border-slate-700 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-md">
             <div>
               <span class="text-xs font-bold uppercase tracking-wider text-cyan-300">Stage 1: Speed Sprint</span>
-              <h5 class="text-sm font-bold text-white mt-0.5" style="color: #ffffff !important;">Prelims Examination (80 Questions | 80 Marks | 45 Mins Composite)</h5>
-              <p class="text-xs text-slate-300 mt-1">Reasoning (40 Qs) + Quantitative Aptitude (40 Qs). Strict sectional cutoffs plus overall state cutoffs.</p>
+              <h5 class="text-sm font-bold text-white mt-0.5" style="color: #ffffff !important;">Prelims Examination (80 Questions | 80 Marks | Reasoning 25 Mins + Quant 20 Mins)</h5>
+              <p class="text-xs text-slate-300 mt-1">Reasoning (40 Qs, 25 min) + Quantitative Aptitude (40 Qs, 20 min). Sectional timers with no carry-over; -0.25 negative marking per wrong answer.</p>
             </div>
             <span class="px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-300 border border-cyan-400/40 font-bold text-xs shrink-0">Qualifying Gate</span>
           </div>
@@ -9062,8 +9479,8 @@ Fatal Pitfall:       Ignoring Banking Awareness &amp; Degree Background in Inter
           <div class="p-4 rounded-xl bg-slate-800/90 border border-emerald-500/40 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-md">
             <div>
               <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Stage 2: Knowledge &amp; Strategy</span>
-              <h5 class="text-sm font-bold text-white mt-0.5" style="color: #ffffff !important;">Mains Examination (200 Questions | 200 Marks | 120 Mins Composite)</h5>
-              <p class="text-xs text-slate-300 mt-1">Reasoning (50M), Quant (50M), GA (40M), English/Hindi (40M), Computer Knowledge (20M).</p>
+              <h5 class="text-sm font-bold text-white mt-0.5" style="color: #ffffff !important;">Mains Examination (200 Questions | 200 Marks | 120 Mins, Sectional Timers)</h5>
+              <p class="text-xs text-slate-300 mt-1">Reasoning (50M, 30m), Computer (20M, 15m), GA (40M, 15m), English/Hindi (40M, 30m), Quant (50M, 30m).</p>
             </div>
             <span class="px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-400/40 font-bold text-xs shrink-0">80% Final Merit</span>
           </div>
@@ -9094,7 +9511,7 @@ Fatal Pitfall:       Ignoring Banking Awareness &amp; Degree Background in Inter
         </div>
 
         <p class="text-xs text-slate-300 mt-3 mb-6 leading-relaxed">
-          IBPS applies differential weighting across Mains subjects. Reasoning and Quantitative Aptitude award <strong class="text-cyan-300">1.25 marks per question</strong>, while Computer Knowledge applies a <strong class="text-amber-300">0.50 multiplier</strong>. Strategic candidates exploit this asymmetry:
+          IBPS applies differential weighting across Mains subjects: Reasoning and Quantitative Aptitude carry <strong class="text-cyan-300">1.25 marks per question</strong>, GA and Language carry <strong>1.0 mark</strong>, while Computer Knowledge applies <strong class="text-amber-300">0.50 marks</strong>. Negative marking is one-fourth of the question's marks: <strong>-0.3125</strong> in Reasoning and Quant, <strong>-0.25</strong> in General Awareness and English/Hindi, and <strong>-0.125</strong> in Computer Knowledge. In Prelims it is <strong>-0.25</strong> per question.
         </p>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
@@ -9250,7 +9667,7 @@ Fatal Pitfall:       Ignoring Banking Awareness &amp; Degree Background in Inter
       </div>
 
       <h2>📐 2. Prelims Killer Strategy: Scoring 40/40 in Reasoning &amp; Speed Quant</h2>
-      <p>With an overall composite time limit of 45 minutes for 80 questions, time allocation is your primary tactical decision. You should dedicate approximately <strong>22 to 24 minutes to Reasoning</strong> and <strong>21 to 23 minutes to Quantitative Aptitude</strong>.</p>
+      <p>Prelims is sectionally timed in CRP RRBs-XV: Reasoning gets 25 minutes and Quantitative Aptitude gets 20 minutes, and unused time cannot be carried into the next section. Your tactical decision is therefore question selection inside each section, not time allocation between sections. Finish Reasoning with a 2-minute buffer for marked questions, and treat Quant as a 30-seconds-per-question sprint: skip any question that does not open up in 40 seconds.</p>
 
       <h3>A. Reasoning Blueprint: The 40/40 Mindset</h3>
       <p>Reasoning is the section where high-scoring candidates build their qualification buffer. Achieving 40/40 is not a fluke; it is the product of disciplined topic-specific training:</p>
@@ -9274,7 +9691,7 @@ Fatal Pitfall:       Ignoring Banking Awareness &amp; Degree Background in Inter
             <h4 class="text-lg font-bold text-white mt-1.5" style="color: #ffffff !important;">Quantitative Aptitude: 5-Stage Sprint Protocol</h4>
           </div>
           <div class="text-xs text-slate-300 font-mono">
-            Time Budget: <span class="text-cyan-400 font-bold">21 &ndash; 23 Mins</span> | Target: <span class="text-amber-400 font-bold">25+ Accurate Marks</span>
+            Time Budget: <span class="text-cyan-400 font-bold">20 Mins (Sectional Lock)</span> | Target: <span class="text-amber-400 font-bold">25+ Accurate Marks</span>
           </div>
         </div>
 
@@ -9418,7 +9835,7 @@ Fatal Pitfall:       Ignoring Banking Awareness &amp; Degree Background in Inter
       <p>For Quant preparation, <strong>Harshal Agrawal</strong> on YouTube is universally recognized by successful candidates for clarity in concept application and shortcut efficiency.</p>
 
       <h2>⚖️ 3. Mains Subject-by-Subject Blueprint: Scoring High When Quant is Average</h2>
-      <p>The biggest tactical error made by banking aspirants is preparing for Mains as if it were simply a larger Prelims. In Mains, the composite 2-hour window requires a clear subject-wise scoring priority:</p>
+      <p>The biggest tactical error made by banking aspirants is preparing for Mains as if it were simply a larger Prelims. In Mains, the sectionally timed 2-hour paper (Reasoning 30, Computer 15, General Awareness 15, English/Hindi 30, Quant 30 minutes) requires a clear subject-wise scoring priority, because saved time in one section cannot be used in another:</p>
       <blockquote>
         <strong>The Mains Golden Rule:</strong> If your Quantitative Aptitude and advanced Reasoning abilities are average, maximize your scores in <strong>English Language and Computer Knowledge</strong>, maintain competitive baseline scores in Quant and Reasoning, and let <strong>General Awareness (GA)</strong> drive your merit ranking above the state cutoff.
       </blockquote>
@@ -15238,7 +15655,7 @@ Shortlisting Ratio for CBT-2 = 1:20 (Twenty times the vacancy count per Zone)</c
         "answer": "Yes. Banking exams have standard syllabus boundaries. Practicing simplification, approximation, number series, quadratic equations, and standard seating arrangements daily for 4 months builds the speed needed to easily clear Prelims and Mains cutoffs."
       }
     ],
-    "contentHtml": "\n<h2 id=\"document-specs\" id=\"overview\">The 4 Mandatory Digital Uploads for IBPS &amp; SBI Recruitment</h2>\n      <p>Applying for banking recruitment exams conducted by the <strong>Institute of Banking Personnel Selection (IBPS)</strong> or <strong>State Bank of India (SBI)</strong> requires uploading four distinct scanned assets during online registration. Failing even one parameter results in immediate application rejection or biometric failure at the exam venue.</p>\n\n      <div class=\"my-6 overflow-x-auto\">\n        <table class=\"w-full text-xs sm:text-sm text-left border border-border\">\n          <thead class=\"bg-muted text-foreground font-semibold\">\n            <tr>\n              <th class=\"p-3 border-b\">Document</th>\n              <th class=\"p-3 border-b\">File Size Range</th>\n              <th class=\"p-3 border-b\">Dimensions &amp; Resolution</th>\n              <th class=\"p-3 border-b\">Mandatory Ink &amp; Canvas Rules</th>\n            </tr>\n          </thead>\n          <tbody class=\"divide-y divide-border\">\n            <tr>\n              <td class=\"p-3 font-semibold\"><a href=\"/photo-resizer/\" class=\"text-primary hover:underline flex items-center gap-1\"><span>📸</span> Passport Photo</a></td>\n              <td class=\"p-3 font-mono\">20 KB to 50 KB</td>\n              <td class=\"p-3 font-mono\">200 &times; 230 px (3.5 &times; 4.5 cm)</td>\n              <td class=\"p-3\">Light or pure white background</td>\n            </tr>\n            <tr>\n              <td class=\"p-3 font-semibold\"><a href=\"/ibps-signature-resize/\" class=\"text-primary hover:underline flex items-center gap-1\"><span>✍️</span> Candidate Signature</a></td>\n              <td class=\"p-3 font-mono\">10 KB to 20 KB</td>\n              <td class=\"p-3 font-mono\">140 &times; 60 px (4.0 &times; 2.0 cm)</td>\n              <td class=\"p-3\">Black ink ballpoint pen; Cursive running writing</td>\n            </tr>\n            <tr>\n              <td class=\"p-3 font-semibold\"><a href=\"/ibps-thumb-impression-resize/\" class=\"text-primary hover:underline flex items-center gap-1\"><span>👍</span> Left Thumb Impression (LTI)</a></td>\n              <td class=\"p-3 font-mono\">20 KB to 50 KB</td>\n              <td class=\"p-3 font-mono\">240 &times; 240 px (3.0 &times; 3.0 cm)</td>\n              <td class=\"p-3\">Blue or black ink on clean white paper</td>\n            </tr>\n            <tr>\n              <td class=\"p-3 font-semibold\"><a href=\"/ibps-handwritten-declaration-resize/\" class=\"text-primary hover:underline flex items-center gap-1\"><span>📝</span> Handwritten Declaration</a></td>\n              <td class=\"p-3 font-mono\">50 KB to 100 KB</td>\n              <td class=\"p-3 font-mono\">800 &times; 400 px (10.0 &times; 5.0 cm)</td>\n              <td class=\"p-3\">Candidate's own handwriting in English (Black ink)</td>\n            </tr>\n          </tbody>\n        </table>\n      </div>\n\n      <div class=\"my-6 p-4 rounded-xl bg-card border border-border\">\n        <p class=\"text-xs uppercase tracking-wider text-muted-foreground font-semibold mb-2\">IBPS Official Handwritten Declaration Verbatim Text</p>\n        <blockquote class=\"italic text-foreground font-serif text-sm sm:text-base border-l-4 border-primary pl-4 py-1\">\n          &ldquo;I, _______ (Name of the candidate), hereby declare that all the information submitted by me in the application form is correct, true and valid. I will present the supporting documents as and when required.&rdquo;\n        </blockquote>\n      </div>\n\n      <div class=\"my-6 p-5 rounded-2xl bg-gradient-to-r from-card to-primary/10 border-2 border-primary/30\">\n        <h4 class=\"text-base font-bold text-foreground\">Resize for IBPS / SBI in 3 Seconds</h4>\n        <p class=\"text-sm text-muted-foreground mt-1\">Format your signature, thumb impression, and declaration to exact pixel dimensions and KB bounds with zero server uploads.</p>\n        <div class=\"grid grid-cols-2 sm:grid-cols-4 gap-2.5 mt-3\">\n          <a href=\"/photo-resizer/\" class=\"p-2.5 rounded-xl bg-card border border-border hover:border-primary/50 text-center transition group shadow-xs\">\n            <span class=\"text-base block mb-0.5 group-hover:scale-110 transition\">📸</span>\n            <span class=\"text-xs font-bold block text-foreground\">Passport Photo</span>\n            <span class=\"text-[10px] text-muted-foreground font-mono\">20–50 KB (200×230)</span>\n          </a>\n          <a href=\"/ibps-signature-resize/\" class=\"p-2.5 rounded-xl bg-card border border-border hover:border-primary/50 text-center transition group shadow-xs\">\n            <span class=\"text-base block mb-0.5 group-hover:scale-110 transition\">✍️</span>\n            <span class=\"text-xs font-bold block text-foreground\">IBPS Signature</span>\n            <span class=\"text-[10px] text-muted-foreground font-mono\">10–20 KB (140×60)</span>\n          </a>\n          <a href=\"/ibps-thumb-impression-resize/\" class=\"p-2.5 rounded-xl bg-card border border-border hover:border-primary/50 text-center transition group shadow-xs\">\n            <span class=\"text-base block mb-0.5 group-hover:scale-110 transition\">👍</span>\n            <span class=\"text-xs font-bold block text-foreground\">Thumb Impression</span>\n            <span class=\"text-[10px] text-muted-foreground font-mono\">20–50 KB (240×240)</span>\n          </a>\n          <a href=\"/ibps-handwritten-declaration-resize/\" class=\"p-2.5 rounded-xl bg-card border border-border hover:border-primary/50 text-center transition group shadow-xs\">\n            <span class=\"text-base block mb-0.5 group-hover:scale-110 transition\">📝</span>\n            <span class=\"text-xs font-bold block text-foreground\">Declaration</span>\n            <span class=\"text-[10px] text-muted-foreground font-mono\">50–100 KB (800×400)</span>\n          </a>\n        </div>\n        <div class=\"mt-3 pt-3 border-t border-border/50 flex flex-wrap items-center gap-2 text-xs text-muted-foreground\">\n          <span class=\"font-semibold text-foreground\">Exam Presets:</span>\n          <a href=\"/sbi-clerk-signature-resize/\" class=\"underline hover:text-primary\">SBI Clerk Signature (10–20 KB)</a> •\n          <a href=\"/sbi-po-signature-resize/\" class=\"underline hover:text-primary\">SBI PO Signature</a> •\n          <a href=\"/ibps-photo-signature-resize/\" class=\"underline hover:text-primary\">IBPS Photo &amp; Signature Hub</a>\n        </div>\n      </div>\n    \n\n<div class=\"my-6 p-5 rounded-2xl bg-amber-500/10 border border-amber-500/30 text-foreground space-y-2\">\n  <h4 class=\"font-bold text-amber-600 dark:text-amber-400 text-base flex items-center gap-2\">\n    <span>⚠️</span> Critical Application Rejection Traps to Avoid\n  </h4>\n  <p class=\"text-sm text-muted-foreground leading-relaxed\">\n    Over 15% of online recruitment applications are rejected during preliminary scrutiny due to non-compliant digital uploads. Avoid these common mistakes:\n  </p>\n  <ul class=\"list-disc pl-5 text-sm space-y-1 text-muted-foreground\">\n    <li><strong>Spectacles / Caps:</strong> Wearing glasses, tinted sunglasses, or caps obscures biometrics.</li>\n    <li><strong>Block Letter Signature:</strong> Signing in ALL CAPITAL letters causes immediate disqualification.</li>\n    <li><strong>Blurred Thumb / Details:</strong> Smudged ink or low DPI leads to automated portal rejection.</li>\n    <li><strong>Exceeding File Size Bounds:</strong> Uploading files outside the strict KB range fails verification.</li>\n  </ul>\n</div>\n\n<h2 id=\"exam-pattern\">IBPS PO & Clerk 2026 Master Upload Guide: Examination Structure &amp; Selection Blueprint</h2>\n<p>Understanding the multi-tier selection stages, sectional weightages, and negative marking scheme ensures strategic preparation without risking disqualification.</p>\n<h2 id=\"strategy\">IBPS PO & Clerk 2026 Master Upload Guide: High-Yield Preparation Strategy &amp; Daily Routine</h2>\n<p>Focus on high-weightage topics, daily revision schedules, and solving previous year question papers under strict exam timer conditions.</p>\n<div class=\"my-8 p-6 rounded-2xl bg-gradient-to-r from-primary/10 via-primary/5 to-transparent border border-primary/20\">\n  <div class=\"flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4\">\n    <div>\n      <h4 class=\"font-bold text-lg text-foreground\">Prepare Your IBPS PO & Clerk 2026 Master Upload Guide Documents in Seconds</h4>\n      <p class=\"text-sm text-muted-foreground mt-1\">Resize your photo, signature, and certificates to exact official portal specifications for free.</p>\n    </div>\n    <div class=\"flex flex-wrap gap-2 w-full sm:w-auto\">\n      <a href=\"/ibps-signature-resize/\" class=\"inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-primary text-primary-foreground font-semibold text-xs hover:opacity-90 shadow-sm transition-all\">\n        <span>✍️</span> Signature (10–20 KB)\n      </a>\n      <a href=\"/ibps-thumb-impression-resize/\" class=\"inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-card hover:bg-muted text-foreground font-semibold text-xs border border-border transition-all\">\n        <span>👍</span> Thumb (20–50 KB)\n      </a>\n      <a href=\"/ibps-handwritten-declaration-resize/\" class=\"inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-card hover:bg-muted text-foreground font-semibold text-xs border border-border transition-all\">\n        <span>📝</span> Declaration (50–100 KB)\n      </a>\n      <a href=\"/photo-resizer/\" class=\"inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-card hover:bg-muted text-foreground font-semibold text-xs border border-border transition-all\">\n        <span>📸</span> Photo\n      </a>\n    </div>\n  </div>\n  <div class=\"mt-4 pt-3 border-t border-border/50 flex flex-wrap items-center gap-2 text-xs text-muted-foreground\">\n    <span class=\"font-semibold text-foreground\">Related Banking Guides:</span>\n    <a href=\"/blog/ibps-po-2026-top-10-faq-banking-aspirants/\" class=\"underline hover:text-primary\">IBPS PO Top 10 FAQs</a> •\n    <a href=\"/blog/sbi-clerk-2026-top-10-faq-junior-associates/\" class=\"underline hover:text-primary\">SBI Clerk Selection Guide</a> •\n    <a href=\"/blog/ibps-rrb-po-prelims-mains-preparation-strategy-interview-guide/\" class=\"underline hover:text-primary\">IBPS RRB Officer Guide</a>\n  </div>\n</div>\n    "
+    "contentHtml": "\n<h2 id=\"document-specs\" id=\"overview\">The 4 Mandatory Digital Uploads for IBPS &amp; SBI Recruitment</h2>\n      <p>Applying for banking recruitment exams conducted by the <strong>Institute of Banking Personnel Selection (IBPS)</strong> or <strong>State Bank of India (SBI)</strong> requires uploading four distinct scanned assets during online registration. Failing even one parameter results in immediate application rejection or biometric failure at the exam venue.</p>\n\n      <div class=\"my-6 overflow-x-auto\">\n        <table class=\"w-full text-xs sm:text-sm text-left border border-border\">\n          <thead class=\"bg-muted text-foreground font-semibold\">\n            <tr>\n              <th class=\"p-3 border-b\">Document</th>\n              <th class=\"p-3 border-b\">File Size Range</th>\n              <th class=\"p-3 border-b\">Dimensions &amp; Resolution</th>\n              <th class=\"p-3 border-b\">Mandatory Ink &amp; Canvas Rules</th>\n            </tr>\n          </thead>\n          <tbody class=\"divide-y divide-border\">\n            <tr>\n              <td class=\"p-3 font-semibold\"><a href=\"/photo-resizer/\" class=\"text-primary hover:underline flex items-center gap-1\"><span>📸</span> Passport Photo</a></td>\n              <td class=\"p-3 font-mono\">20 KB to 50 KB</td>\n              <td class=\"p-3 font-mono\">200 &times; 230 px (3.5 &times; 4.5 cm)</td>\n              <td class=\"p-3\">Light or pure white background</td>\n            </tr>\n            <tr>\n              <td class=\"p-3 font-semibold\"><a href=\"/ibps-signature-resize/\" class=\"text-primary hover:underline flex items-center gap-1\"><span>✍️</span> Candidate Signature</a></td>\n              <td class=\"p-3 font-mono\">10 KB to 20 KB</td>\n              <td class=\"p-3 font-mono\">140 &times; 60 px (4.0 &times; 2.0 cm)</td>\n              <td class=\"p-3\">Black ink ballpoint pen; Cursive running writing</td>\n            </tr>\n            <tr>\n              <td class=\"p-3 font-semibold\"><a href=\"/ibps-thumb-impression-resize/\" class=\"text-primary hover:underline flex items-center gap-1\"><span>👍</span> Left Thumb Impression (LTI)</a></td>\n              <td class=\"p-3 font-mono\">20 KB to 50 KB</td>\n              <td class=\"p-3 font-mono\">240 &times; 240 px (3.0 &times; 3.0 cm)</td>\n              <td class=\"p-3\">Blue or black ink on clean white paper</td>\n            </tr>\n            <tr>\n              <td class=\"p-3 font-semibold\"><a href=\"/ibps-handwritten-declaration-resize/\" class=\"text-primary hover:underline flex items-center gap-1\"><span>📝</span> Handwritten Declaration</a></td>\n              <td class=\"p-3 font-mono\">50 KB to 100 KB</td>\n              <td class=\"p-3 font-mono\">800 &times; 400 px (10.0 &times; 5.0 cm)</td>\n              <td class=\"p-3\">Candidate's own handwriting in English (Black ink)</td>\n            </tr>\n          </tbody>\n        </table>\n      </div>\n\n      <div class=\"my-6 p-4 rounded-xl bg-card border border-border\">\n        <p class=\"text-xs uppercase tracking-wider text-muted-foreground font-semibold mb-2\">IBPS Official Handwritten Declaration Verbatim Text</p>\n        <blockquote class=\"italic text-foreground font-serif text-sm sm:text-base border-l-4 border-primary pl-4 py-1\">\n          &ldquo;I, _______ (Name of the candidate), hereby declare that all the information submitted by me in the application form is correct, true and valid. I will present the supporting documents as and when required.&rdquo;\n        </blockquote>\n      </div>\n\n      <div class=\"my-6 p-5 rounded-2xl bg-gradient-to-r from-card to-primary/10 border-2 border-primary/30\">\n        <h4 class=\"text-base font-bold text-foreground\">Resize for IBPS / SBI in 3 Seconds</h4>\n        <p class=\"text-sm text-muted-foreground mt-1\">Format your signature, thumb impression, and declaration to exact pixel dimensions and KB bounds with zero server uploads.</p>\n        <div class=\"grid grid-cols-2 sm:grid-cols-4 gap-2.5 mt-3\">\n          <a href=\"/photo-resizer/\" class=\"p-2.5 rounded-xl bg-card border border-border hover:border-primary/50 text-center transition group shadow-xs\">\n            <span class=\"text-base block mb-0.5 group-hover:scale-110 transition\">📸</span>\n            <span class=\"text-xs font-bold block text-foreground\">Passport Photo</span>\n            <span class=\"text-[10px] text-muted-foreground font-mono\">20–50 KB (200×230)</span>\n          </a>\n          <a href=\"/ibps-signature-resize/\" class=\"p-2.5 rounded-xl bg-card border border-border hover:border-primary/50 text-center transition group shadow-xs\">\n            <span class=\"text-base block mb-0.5 group-hover:scale-110 transition\">✍️</span>\n            <span class=\"text-xs font-bold block text-foreground\">IBPS Signature</span>\n            <span class=\"text-[10px] text-muted-foreground font-mono\">10–20 KB (140×60)</span>\n          </a>\n          <a href=\"/ibps-thumb-impression-resize/\" class=\"p-2.5 rounded-xl bg-card border border-border hover:border-primary/50 text-center transition group shadow-xs\">\n            <span class=\"text-base block mb-0.5 group-hover:scale-110 transition\">👍</span>\n            <span class=\"text-xs font-bold block text-foreground\">Thumb Impression</span>\n            <span class=\"text-[10px] text-muted-foreground font-mono\">20–50 KB (240×240)</span>\n          </a>\n          <a href=\"/ibps-handwritten-declaration-resize/\" class=\"p-2.5 rounded-xl bg-card border border-border hover:border-primary/50 text-center transition group shadow-xs\">\n            <span class=\"text-base block mb-0.5 group-hover:scale-110 transition\">📝</span>\n            <span class=\"text-xs font-bold block text-foreground\">Declaration</span>\n            <span class=\"text-[10px] text-muted-foreground font-mono\">50–100 KB (800×400)</span>\n          </a>\n        </div>\n        <div class=\"mt-3 pt-3 border-t border-border/50 flex flex-wrap items-center gap-2 text-xs text-muted-foreground\">\n          <span class=\"font-semibold text-foreground\">Exam Presets:</span>\n          <a href=\"/sbi-clerk-signature-resize/\" class=\"underline hover:text-primary\">SBI Clerk Signature (10–20 KB)</a> •\n          <a href=\"/sbi-po-signature-resize/\" class=\"underline hover:text-primary\">SBI PO Signature</a> •\n          <a href=\"/ibps-photo-signature-resize/\" class=\"underline hover:text-primary\">IBPS Photo &amp; Signature Hub</a>\n        </div>\n      </div>\n    \n\n<div class=\"my-6 p-5 rounded-2xl bg-amber-500/10 border border-amber-500/30 text-foreground space-y-2\">\n  <h4 class=\"font-bold text-amber-600 dark:text-amber-400 text-base flex items-center gap-2\">\n    <span>⚠️</span> Critical Application Rejection Traps to Avoid\n  </h4>\n  <p class=\"text-sm text-muted-foreground leading-relaxed\">\n    Over 15% of online recruitment applications are rejected during preliminary scrutiny due to non-compliant digital uploads. Avoid these common mistakes:\n  </p>\n  <ul class=\"list-disc pl-5 text-sm space-y-1 text-muted-foreground\">\n    <li><strong>Spectacles / Caps:</strong> Wearing glasses, tinted sunglasses, or caps obscures biometrics.</li>\n    <li><strong>Block Letter Signature:</strong> Signing in ALL CAPITAL letters causes immediate disqualification.</li>\n    <li><strong>Blurred Thumb / Details:</strong> Smudged ink or low DPI leads to automated portal rejection.</li>\n    <li><strong>Exceeding File Size Bounds:</strong> Uploading files outside the strict KB range fails verification.</li>\n  </ul>\n</div>\n\n<h2 id=\"exam-pattern\">IBPS PO & Clerk 2026 Master Upload Guide: Examination Structure &amp; Selection Blueprint</h2>\n<p>Understanding the multi-tier selection stages, sectional weightages, and negative marking scheme ensures strategic preparation without risking disqualification.</p>\n<h2 id=\"strategy\">IBPS PO & Clerk 2026 Master Upload Guide: High-Yield Preparation Strategy &amp; Daily Routine</h2>\n<p>Focus on high-weightage topics, daily revision schedules, and solving previous year question papers under strict exam timer conditions.</p>\n<div class=\"my-8 p-6 rounded-2xl bg-gradient-to-r from-primary/10 via-primary/5 to-transparent border border-primary/20\">\n  <div class=\"flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4\">\n    <div>\n      <h4 class=\"font-bold text-lg text-foreground\">Prepare Your IBPS PO & Clerk 2026 Master Upload Guide Documents in Seconds</h4>\n      <p class=\"text-sm text-muted-foreground mt-1\">Resize your photo, signature, and certificates to exact official portal specifications for free.</p>\n    </div>\n    <div class=\"flex flex-wrap gap-2 w-full sm:w-auto\">\n      <a href=\"/ibps-signature-resize/\" class=\"inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-primary text-primary-foreground font-semibold text-xs hover:opacity-90 shadow-sm transition-all\">\n        <span>✍️</span> Signature (10–20 KB)\n      </a>\n      <a href=\"/ibps-thumb-impression-resize/\" class=\"inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-card hover:bg-muted text-foreground font-semibold text-xs border border-border transition-all\">\n        <span>👍</span> Thumb (20–50 KB)\n      </a>\n      <a href=\"/ibps-handwritten-declaration-resize/\" class=\"inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-card hover:bg-muted text-foreground font-semibold text-xs border border-border transition-all\">\n        <span>📝</span> Declaration (50–100 KB)\n      </a>\n      <a href=\"/photo-resizer/\" class=\"inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-card hover:bg-muted text-foreground font-semibold text-xs border border-border transition-all\">\n        <span>📸</span> Photo\n      </a>\n    </div>\n  </div>\n  <div class=\"mt-4 pt-3 border-t border-border/50 flex flex-wrap items-center gap-2 text-xs text-muted-foreground\">\n    <span class=\"font-semibold text-foreground\">Related Banking Guides &amp; Mock Practice:</span>\n    <a href=\"/mock-test/ibps-rrb-po/\" class=\"underline font-bold text-primary hover:opacity-80\">Free IBPS RRB PO Mock Test (Prelims &amp; Mains)</a> •\n    <a href=\"/blog/ibps-po-2026-top-10-faq-banking-aspirants/\" class=\"underline hover:text-primary\">IBPS PO Top 10 FAQs</a> •\n    <a href=\"/blog/sbi-clerk-2026-top-10-faq-junior-associates/\" class=\"underline hover:text-primary\">SBI Clerk Selection Guide</a> •\n    <a href=\"/blog/ibps-rrb-po-prelims-mains-preparation-strategy-interview-guide/\" class=\"underline hover:text-primary\">IBPS RRB Officer Guide</a>\n  </div>\n</div>\n    "
   },
   {
     "slug": "top-5-mistakes-photo-signature-rejection-govt-exams",
@@ -17659,7 +18076,7 @@ Shortlisting Ratio for CBT-2 = 1:20 (Twenty times the vacancy count per Zone)</c
       },
       {
         "question": "What are the photo and signature specifications for the UPPRPB portal?",
-        "answer": "Photograph must be a clear recent color passport portrait (3.5 × 4.5 cm, 20.0 KB to 50.0 KB in JPG format) against a white or light grey background without spectacles or caps. The signature must measure 3.5 × 1.5 cm with file size strictly between 5.0 KB and 20.0 KB in JPG format, signed in black ink on white paper."
+        "answer": "For the Dec 2026–Jan 2027 cycles (Constable PRPB-B-18/2026 · 2,954 posts and SI PRPB-B-25/2026 · 1,668 posts), your photograph is captured LIVE inside the application form (or 20–50 KB JPG if an OTR step requests a static photo), and your signature must be 140×60 px (3.5 × 1.5 cm) strictly between 30.0 KB and 50.0 KB in JPG format, signed in black ink on plain white paper."
       },
       {
         "question": "How does the Digilocker integration work during online registration?",
@@ -18333,8 +18750,8 @@ Shortlisting Ratio for CBT-2 = 1:20 (Twenty times the vacancy count per Zone)</c
       "value": "300 × 350 px photo (≤75 KB) & 300 × 80 px signature (≤20 KB) on dgme.teletalk.com.bd"
     },
     {
-      "label": "GST Cluster (24 Public Univ)",
-      "value": "300 × 300 px photo, 20 KB to 100 KB (gstadmission.ac.bd)"
+      "label": "GST Cluster (23 Public Univ)",
+      "value": "JPG/PNG saves at 300 × 300 px (no public KB cap; mandatory live selfie, no signature step)"
     },
     {
       "label": "BUET Engineering",
@@ -18359,7 +18776,7 @@ Shortlisting Ratio for CBT-2 = 1:20 (Twenty times the vacancy count per Zone)</c
       "answer": "Eyeglasses with thick frames, tinted lenses, or sunglasses are strictly prohibited. Plain prescription glasses are permissible only if eyes are clearly visible without flash glare reflections."
     }
   ],
-  "contentHtml": "\n<section class=\"space-y-6\">\n  <div class=\"p-5 rounded-2xl bg-card border border-border space-y-3\">\n    <h3 class=\"text-base sm:text-lg font-bold text-foreground\">🎓 Bangladesh Higher Education Admission Document Standards</h3>\n    <p class=\"text-xs sm:text-sm text-muted-foreground leading-relaxed\">\n      Whether applying for <strong>Dhaka University (DU)</strong>, <strong>DGME Medical College (MBBS/BDS)</strong>, <strong>BUET</strong>, or the <strong>GST 24 Universities Cluster</strong>, each portal validates candidates' headshots with automated aspect-ratio checks. A wrong ratio (like uploading a 1:1 square photo to DU's 3:4 system) leads to immediate rejection during submission.\n    </p>\n  </div>\n\n  <div class=\"overflow-x-auto rounded-xl border border-border\">\n    <table class=\"w-full text-left text-xs sm:text-sm\">\n      <thead class=\"bg-muted text-muted-foreground font-bold uppercase text-[11px]\">\n        <tr>\n          <th class=\"p-3\">Institution / Examination</th>\n          <th class=\"p-3\">Photo Specs</th>\n          <th class=\"p-3\">Signature Specs</th>\n          <th class=\"p-3\">Portal URL</th>\n        </tr>\n      </thead>\n      <tbody class=\"divide-y divide-border\">\n        <tr>\n          <td class=\"p-3 font-semibold text-foreground\">Dhaka University (DU)</td>\n          <td class=\"p-3 font-mono text-primary font-bold\">450 × 550 px (min 20 KB)</td>\n          <td class=\"p-3 font-mono\">Uploaded with form</td>\n          <td class=\"p-3 font-mono text-xs\">admission.eis.du.ac.bd</td>\n        </tr>\n        <tr>\n          <td class=\"p-3 font-semibold text-foreground\">Medical (MBBS & BDS)</td>\n          <td class=\"p-3 font-mono text-primary font-bold\">300 × 300 px (1:1, ≤100 KB)</td>\n          <td class=\"p-3 font-mono text-primary font-bold\">300 × 80 px (≤60 KB)</td>\n          <td class=\"p-3 font-mono text-xs\">dgme.teletalk.com.bd</td>\n        </tr>\n        <tr>\n          <td class=\"p-3 font-semibold text-foreground\">GST Cluster (24 Universities)</td>\n          <td class=\"p-3 font-mono text-primary font-bold\">300 × 300 px (1:1, ≤100 KB)</td>\n          <td class=\"p-3 font-mono text-primary font-bold\">300 × 80 px (≤60 KB)</td>\n          <td class=\"p-3 font-mono text-xs\">gstadmission.ac.bd</td>\n        </tr>\n        <tr>\n          <td class=\"p-3 font-semibold text-foreground\">BUET Engineering</td>\n          <td class=\"p-3 font-mono text-primary font-bold\">350 × 450 px (7:9, ≤100 KB)</td>\n          <td class=\"p-3 font-mono text-primary font-bold\">300 × 80 px (≤20 KB)</td>\n          <td class=\"p-3 font-mono text-xs\">buet.ac.bd</td>\n        </tr>\n      </tbody>\n    </table>\n  </div>\n</section>\n"
+  "contentHtml": "\n<section class=\"space-y-6\">\n  <div class=\"p-5 rounded-2xl bg-card border border-border space-y-3\">\n    <h3 class=\"text-base sm:text-lg font-bold text-foreground\">🎓 Bangladesh Higher Education Admission Document Standards</h3>\n    <p class=\"text-xs sm:text-sm text-muted-foreground leading-relaxed\">\n      Whether applying for <strong>Dhaka University (DU)</strong>, <strong>DGME Medical College (MBBS/BDS)</strong>, <strong>BUET</strong>, or the <strong>GST 23 Universities Cluster</strong>, each portal validates candidates' headshots with automated aspect-ratio checks. A wrong ratio (like uploading a 1:1 square photo to DU's 3:4 system) leads to immediate rejection during submission.\n    </p>\n  </div>\n\n  <div class=\"overflow-x-auto rounded-xl border border-border\">\n    <table class=\"w-full text-left text-xs sm:text-sm\">\n      <thead class=\"bg-muted text-muted-foreground font-bold uppercase text-[11px]\">\n        <tr>\n          <th class=\"p-3\">Institution / Examination</th>\n          <th class=\"p-3\">Photo Specs</th>\n          <th class=\"p-3\">Signature Specs</th>\n          <th class=\"p-3\">Portal URL</th>\n        </tr>\n      </thead>\n      <tbody class=\"divide-y divide-border\">\n        <tr>\n          <td class=\"p-3 font-semibold text-foreground\">Dhaka University (DU)</td>\n          <td class=\"p-3 font-mono text-primary font-bold\">450 × 550 px (min 20 KB)</td>\n          <td class=\"p-3 font-mono\">Uploaded with form</td>\n          <td class=\"p-3 font-mono text-xs\">admission.eis.du.ac.bd</td>\n        </tr>\n        <tr>\n          <td class=\"p-3 font-semibold text-foreground\">Medical (MBBS & BDS)</td>\n          <td class=\"p-3 font-mono text-primary font-bold\">300 × 300 px (1:1, ≤100 KB)</td>\n          <td class=\"p-3 font-mono text-primary font-bold\">300 × 80 px (≤60 KB)</td>\n          <td class=\"p-3 font-mono text-xs\">dgme.teletalk.com.bd</td>\n        </tr>\n        <tr>\n          <td class=\"p-3 font-semibold text-foreground\">GST Cluster (23 Universities)</td>\n          <td class=\"p-3 font-mono text-primary font-bold\">300 × 300 px (JPG/PNG; no KB cap published)</td>\n          <td class=\"p-3 font-mono text-muted-foreground\">Live Selfie (no signature upload in 2026–27)</td>\n          <td class=\"p-3 font-mono text-xs\">gstadmission.ac.bd</td>\n        </tr>\n        <tr>\n          <td class=\"p-3 font-semibold text-foreground\">BUET Engineering</td>\n          <td class=\"p-3 font-mono text-primary font-bold\">350 × 450 px (7:9, ≤100 KB)</td>\n          <td class=\"p-3 font-mono text-primary font-bold\">300 × 80 px (≤20 KB)</td>\n          <td class=\"p-3 font-mono text-xs\">buet.ac.bd</td>\n        </tr>\n      </tbody>\n    </table>\n  </div>\n</section>\n"
 },
   {
     "slug": "bcs-exam-bangladesh-complete-guide-2026-syllabus-preparation-photo-upload",

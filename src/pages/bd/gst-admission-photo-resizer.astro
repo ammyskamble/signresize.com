@@ -1,0 +1,351 @@
+---
+// src/pages/bd/gst-admission-photo-resizer.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import { SignatureTool } from '../../components/SignatureTool';
+import FaqSection from '../../components/FaqSection.astro';
+import ExamSpecsTable from '../../components/ExamSpecsTable.astro';
+import CountryBlogSection from '../../components/CountryBlogSection.astro';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "GST Admission 2026-27 Photo Resizer (300×300 px JPG/PNG · 23 Universities) | SignResize";
+const pageDescription = "Prepare your 300×300 px JPG/PNG white-background photo for Bangladesh GST Integrated Admission 2026-27 (gstadmission.ac.bd · 23 Universities, ~16,093+ seats). Revised window: 15 Dec 2026 (12 PM) – 15 Jan 2027 (11:59 PM).";
+const canonicalUrl = "https://signresize.in/bd/gst-admission-photo-resizer/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "gst admission photo resize, gstadmission.ac.bd photo size 300x300, gst cluster 2026-27 admission photo, gst photo size bangladesh, gst live selfie rules, guccho vorti chobir map, গুচ্ছ ভর্তি ছবির মাপ, গুচ্ছ ভর্তি ২০২৬-২৭ ছবি";
+
+const gstFaqs = [
+  {
+    q: "What photo size and format does GST Integrated Admission (gstadmission.ac.bd) require for 2026–27?",
+    summary: "gstadmission.ac.bd accepts any JPG or PNG upload and its built-in portal cropper automatically saves the photograph at 300 × 300 pixels.",
+    details: "Per the 2026–27 GST Admission Guideline PDF (p. 5) and /site/photo-guideline, no fixed public KB limit is printed. SignResize outputs a crisp 300×300 px (20–100 KB) white-background JPG so your photo passes cleanly on gstadmission.ac.bd without cropping surprises."
+  },
+  {
+    q: "What are the strict rejection rules for the GST 2026–27 photograph?",
+    summary: "The photo must be a recent colour headshot on a plain white background, facing straight forward with both ears visible, face covering ~2/3 of the frame, and strictly NO school or college uniform.",
+    details: "Also avoid sunglasses, tinted glasses, caps, filters/effects, patterned scenery, or dark shadows. Your uploaded photo is biometrically compared with your mandatory live selfie taken inside the portal."
+  },
+  {
+    q: "Does GST 2026–27 require a 300×80 signature upload during application?",
+    summary: "No — the 7-step 2026–27 gstadmission.ac.bd application workflow uses Photo Upload + mandatory Live Selfie and has no signature upload step.",
+    details: "The optional 300×80 px (≤60 KB) Signature tab here is kept only as a preventive Teletalk-standard fallback if an individual GST university requests a specimen signature after the admission tests."
+  },
+  {
+    q: "When is the revised GST 2026–27 application window, fee, and unit test schedule?",
+    summary: "Online applications run from 15 December 2026 (12:00 PM noon) to 15 January 2027 (11:59 PM) on gstadmission.ac.bd. Application fee is ৳1,600 (+৳600 for Architecture practical).",
+    details: "Tests (100-mark 1-hour MCQ, −0.25 negative mark, pass mark 30) run from 11:00 AM–12:00 PM: Unit C (Business) on 19 March 2027, Unit B (Humanities) on 20 March 2027, Unit A (Science) on 27 March 2027, and Architecture Drawing on 27 March 2027 (3:00–4:00 PM). Note: scheduled maintenance runs 16 Dec, 12:01 AM–2:00 AM."
+  },
+  {
+    q: "How many universities and seats are in GST 2026–27?",
+    summary: "23 public universities participate in the 2026–27 GST Integrated Admission across 25 exam centres (including DU & CVASU as centres).",
+    details: "No final seat-by-seat table is published inside the 2026–27 Prospectus PDF. Media/UGC reports (Dhaka Tribune, Nov 2026) cited ~16,093 seats across the prior 20 core universities before Bogura, Thakurgaon, and Meherpur universities were added to make 23."
+  },
+  {
+    q: "What file format is needed for GCE O/A Level or non-board transcripts?",
+    summary: "Applicants whose SSC/HSC equivalents are not in the board database must upload both exam transcripts as JPG or PDF between 20 KB and 2 MB (Guideline PDF p. 2).",
+    details: "Use our Document & PDF Resizer at /document-resizer/ to size JPG/PDF transcripts safely inside 20 KB – 2 MB before logging into gstadmission.ac.bd."
+  },
+  {
+    q: "গুচ্ছ (GST) ২০২৬–২৭ ভর্তি আবেদনে ছবির মাপ ও নিয়ম কী?",
+    summary: "gstadmission.ac.bd পোর্টাল যেকোনো মাপের JPG বা PNG ছবি গ্রহণ করে এবং ইন-বিল্ট ক্রপার নিজে থেকেই ৩০০ × ৩০০ পিক্সেলে সেভ করে। পোর্টালে আলাদা KB লিমিট প্রকাশ করা হয়নি।",
+    details: "তবে সাদা ব্যাকগ্রাউন্ডে মুখ ও দুই কান স্পষ্ট থাকতে হবে, মুখ ছবির ২/৩ অংশ জুড়ে থাকবে এবং স্কুল বা কলেজের ইউনিফর্ম পরা ছবি বা ফিল্টার দেওয়া ছবি গ্রহণযোগ্য নয়। আবেদন শেষের ধাপে বাধ্যতামূলক লাইভ সেলফি নেওয়া হবে এবং ২০২৬–২৭ আবেদনপত্রে আলাদা স্বাক্ষর আপলোডের ধাপ নেই।"
+  }
+];
+---
+
+<!doctype html>
+<html lang="en-BD" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <meta name="author" content="SignResize.in" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+
+    <!-- Hreflang Tags -->
+    <link rel="alternate" hreflang="en-BD" href={canonicalUrl} />
+    <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
+
+    <!-- Open Graph (OG) Meta Tags -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:locale" content="en_BD" />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <!-- Web Fonts & Favicons -->
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#059669" />
+
+    <!-- Schema.org WebApplication JSON-LD -->
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "GST Integrated Admission 2026-27 Photo Resizer (23 Public Universities)",
+      "url": canonicalUrl,
+      "image": ogImageUrl,
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "description": pageDescription,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "BDT"
+      },
+      "featureList": [
+        "300x300 px White-Background JPG Output Matching gstadmission.ac.bd Cropper",
+        "Working 20-100 KB Export Range with White Background Helper",
+        "Both-Ears-Visible & No-School-Uniform Compliance Guide",
+        "Zero Server Upload - 100% Browser-Based Privacy"
+      ]
+    })} />
+
+    <!-- Schema.org HowTo JSON-LD -->
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "How to Prepare Photo for GST Admission 2026-27 (gstadmission.ac.bd)",
+      "description": "Crop a plain white-background headshot to 300x300 px JPG with both ears visible before taking the live selfie on gstadmission.ac.bd.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "name": "Upload a Plain White-Background Colour Photo",
+          "text": "Select a recent photo with NO school or college uniform and NO sunglasses. Both ears must be clearly visible.",
+          "url": canonicalUrl
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Frame Face to ~2/3 Height at 300×300 px",
+          "text": "Align your head inside the 300×300 px square guide so your facial contour matches your live selfie verification step.",
+          "url": canonicalUrl
+        },
+        {
+          "@type": "HowToStep",
+          "name": "Download JPG and Upload to gstadmission.ac.bd",
+          "text": "Download the 300×300 px JPG (20–100 KB), upload on gstadmission.ac.bd, and complete the live selfie + Tk 1,600 SSLCommerz payment before 15 January 2027 (11:59 PM).",
+          "url": canonicalUrl
+        }
+      ]
+    })} />
+  </head>
+
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased selection:bg-primary/20 selection:text-primary">
+    <Header />
+
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <!-- Tool Page Header with Selector Dropdown -->
+      <section class="space-y-4">
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="space-y-2">
+            <div class="flex flex-wrap items-center gap-2">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20">
+                <svg class="w-4 h-2.5 rounded-xs shadow-2xs shrink-0 inline-block" viewBox="0 0 20 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <rect width="20" height="12" fill="#006a4e" rx="1" />
+                  <circle cx="9" cy="6" r="4" fill="#f42a41" />
+                </svg>
+                <span>GST Integrated Admission (gstadmission.ac.bd)</span>
+              </div>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/25">
+                Revised Window: 15 Dec 2026 (Noon) – 15 Jan 2027 (23:59) · 23 Universities
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25">
+                ✓ Portal Checked 15 Dec 2026
+              </span>
+            </div>
+            <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-foreground">
+              GST Cluster Admission 2026–27 Photo Resizer <span class="text-primary">(300×300 px JPG · 23 Universities)</span>
+            </h1>
+            <div class="text-xs font-semibold text-amber-700 dark:text-amber-400">
+              গুচ্ছ (GST) ২৩ বিশ্ববিদ্যালয় ভর্তি ২০২৬–২৭ · পোর্টাল সেভ সাইজ ৩০০×৩০০ পিক্সেল (সাদা ব্যাকগ্রাউন্ড, উভয় কান স্পষ্ট) + লাইভ সেলফি · ১৫ ডিসেম্বর – ১৫ জানুয়ারি
+            </div>
+            <p class="text-muted-foreground text-sm sm:text-base max-w-3xl">
+              Built against the live <span class="font-medium text-foreground">gstadmission.ac.bd</span> 2026–27 Admission Guideline &amp; Prospectus: prepare a clean <span class="font-medium text-foreground">300×300 px white-background JPG</span> matching the portal cropper (no public KB limit is specified — <span class="font-medium text-foreground">20–100 KB</span> editable default), before the mandatory biometric live selfie. Runs 100% locally in your browser.
+            </p>
+          </div>
+
+          <!-- Quick Dropdown Hub Selector -->
+          <div class="w-full md:w-auto min-w-[280px] bg-card p-3 rounded-xl border border-border shadow-sm">
+            <label for="bd-tool-select" class="block text-xs font-semibold text-muted-foreground uppercase tracking-wider mb-1.5">
+              Select Bangladesh Portal Tool:
+            </label>
+            <select
+              id="bd-tool-select"
+              class="w-full bg-background border border-input text-foreground rounded-lg px-3 py-2 text-sm font-medium focus:ring-2 focus:ring-primary focus:outline-none cursor-pointer"
+              onchange="if(this.value) window.location.href=this.value;"
+            >
+              <option value="/bd/">Bangladesh Main Hub</option>
+              <option value="/bd/gst-admission-photo-resizer/" selected>GST Cluster 23 Univ (300×300 · Closes 15 Jan)</option>
+              <option value="/teletalk-photo-signature-resize/">Teletalk Photo &amp; Signature</option>
+              <option value="/bd/agri-cluster-photo-resizer/">Agri Cluster ACAS (≤50 KB JPG)</option>
+              <option value="/bd/cu-admission-photo-signature-resizer/">Chittagong University (CU 500×500 / 300×80)</option>
+              <option value="/bd/cou-admission-photo-signature-resizer/">Comilla University (CoU 2026-27)</option>
+              <option value="/bd/ju-admission-photo-signature-resizer/">Jahangirnagar University (JU 300×300 / 300×80)</option>
+              <option value="/bd/buet-admission-photo-signature-resizer/">BUET Admission (350×450 / 300×80)</option>
+              <option value="/bd/kuet-admission-photo-signature-resizer/">KUET Admission (300×300 / 300×80)</option>
+              <option value="/bd/medical-admission-photo-resizer/">DGME Medical MBBS/BDS Admission</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <!-- Admission 2026-27 Schedule & Upload Spec Block -->
+      <section aria-labelledby="gst-admission-2026-27-heading" class="rounded-2xl border border-emerald-500/25 bg-card p-4 sm:p-6 shadow-sm space-y-4">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="space-y-1">
+            <p class="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Session 2026–27 · 23 Participating Public Universities · 25 Exam Centres</p>
+            <h2 id="gst-admission-2026-27-heading" class="text-lg sm:text-xl font-bold text-foreground">
+              GST 2026–27 Schedule &amp; Verified <span class="font-mono">gstadmission.ac.bd</span> Upload Rules
+            </h2>
+          </div>
+          <a href="#tool-workspace" class="inline-flex min-h-11 items-center justify-center rounded-xl bg-primary px-4 py-2 text-xs sm:text-sm font-bold text-primary-foreground hover:opacity-90 transition shrink-0">
+            Prepare 300×300 Photo ↓
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs sm:text-sm">
+          <div class="rounded-xl border border-emerald-500/30 bg-emerald-500/10 p-3 space-y-0.5">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-emerald-800 dark:text-emerald-200">Revised Application Window</div>
+            <div class="font-bold text-emerald-700 dark:text-emerald-300">15 Dec 2026 (12:00 PM) – 15 Jan 2027 (23:59)</div>
+            <div class="text-xs text-muted-foreground">Live on <span class="font-mono text-foreground">gstadmission.ac.bd</span> (avoid <span class="font-mono">www.</span>; maintenance 16 Dec 12:01–2:00 AM)</div>
+          </div>
+          <div class="rounded-xl border border-border bg-muted/40 p-3 space-y-0.5">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">Application Fee &amp; Seat Context</div>
+            <div class="font-bold text-foreground">৳1,600 (+৳600 Arch Drawing) · 23 Universities</div>
+            <div class="text-xs text-muted-foreground">Prior 20 core univs held ~16,093 seats (UGC/Dhaka Tribune); Prospectus 2026–27 does not publish a 23-univ total</div>
+          </div>
+          <div class="rounded-xl border border-indigo-500/30 bg-indigo-500/10 p-3 space-y-0.5">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-indigo-800 dark:text-indigo-200">Admission Test Dates (11 AM–12 PM)</div>
+            <div class="font-bold text-indigo-700 dark:text-indigo-300">C: 19 Mar · B: 20 Mar · A: 27 Mar 2027</div>
+            <div class="text-xs text-muted-foreground">Arch Drawing: 27 Mar (3:00–4:00 PM) · 100 MCQ, −0.25 negative, 30 pass</div>
+          </div>
+        </div>
+
+        <div class="overflow-x-auto rounded-xl border border-border">
+          <table class="w-full text-left text-xs sm:text-sm">
+            <caption class="sr-only">GST Integrated Admission 2026-27 Photo, Live Selfie and Document Specifications</caption>
+            <thead class="bg-muted text-foreground font-semibold">
+              <tr>
+                <th scope="col" class="p-3">Step / Document</th>
+                <th scope="col" class="p-3">Portal Behavior &amp; Size</th>
+                <th scope="col" class="p-3">File Size Limit</th>
+                <th scope="col" class="p-3">Verified 2026–27 Portal Rules (<span class="font-mono">gstadmission.ac.bd</span>)</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border">
+              <tr>
+                <th scope="row" class="p-3 font-bold text-foreground">1. Applicant Photo (Step 3)</th>
+                <td class="p-3 font-mono font-bold text-primary">JPG / PNG · saves 300 × 300 px</td>
+                <td class="p-3 font-mono font-semibold text-amber-700 dark:text-amber-300">No public KB cap (Tool: 20–100 KB)</td>
+                <td class="p-3 text-muted-foreground">Portal accepts any dimensions and crops to 300×300 px. White background, face 2/3 height, <strong>both ears visible</strong>, <strong>NO school/college uniform</strong>, no sunglasses or filters.</td>
+              </tr>
+              <tr>
+                <th scope="row" class="p-3 font-bold text-foreground">2. Live Selfie (Step 4 — On Portal)</th>
+                <td class="p-3 font-mono font-bold text-foreground">Webcam / Phone QR inside form</td>
+                <td class="p-3 font-mono font-semibold text-muted-foreground">Live capture only</td>
+                <td class="p-3 text-muted-foreground">Mandatory biometric step directly on <span class="font-mono">gstadmission.ac.bd</span> (say &ldquo;বাংলাদেশ&rdquo; when oval turns green; front light, no glasses/mask/cap).</td>
+              </tr>
+              <tr>
+                <th scope="row" class="p-3 font-bold text-foreground">3. Signature (Not Required in Form)</th>
+                <td class="p-3 font-mono font-semibold text-muted-foreground">300 × 80 px · JPG (Optional fallback)</td>
+                <td class="p-3 font-mono font-semibold text-muted-foreground">Tool fallback: ≤ 60 KB</td>
+                <td class="p-3 text-muted-foreground">The 7-step 2026–27 GST Guideline PDF contains <strong>no signature upload step</strong>. Kept in tab 2 only if a university unit asks post-exam.</td>
+              </tr>
+              <tr>
+                <th scope="row" class="p-3 font-bold text-foreground">4. GCE / Non-Board Transcripts</th>
+                <td class="p-3 font-mono font-bold text-foreground">JPG or PDF document</td>
+                <td class="p-3 font-mono font-semibold text-emerald-700 dark:text-emerald-400">20 KB to 2 MB (Official)</td>
+                <td class="p-3 text-muted-foreground">Required only if records are missing from the education board DB (Guideline p. 2). Use our <a href="/document-resizer/" class="text-primary underline font-semibold">PDF &amp; Document Resizer</a>.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="p-3.5 rounded-xl border border-amber-500/30 bg-amber-500/10 text-xs text-muted-foreground leading-relaxed">
+          <strong class="text-amber-900 dark:text-amber-200">Transparency Note (Checked 15 Dec 2026 against <span class="font-mono">GST_Admission_Guideline_2026_2027.pdf</span>):</strong> Unlike some third-party blogs claiming a strict 50–100 KB or 50–500 KB cap or a 300×80 signature upload, the official 2026–27 GST photo guideline publishes <strong>no public KB ceiling</strong>, confirms the portal cropper saves automatically at <strong>300×300 px</strong>, and omits signature upload in favour of a <strong>mandatory live selfie</strong>. Our 20–100 KB JPG default is editable and calibrated to stay fast and sharp for upload.
+        </div>
+      </section>
+
+      <!-- Signature Tool Canvas Widget with In-Page Quick Switcher -->
+      <section id="tool-workspace" class="scroll-mt-20 bg-card rounded-2xl p-4 sm:p-6 border border-border shadow-sm">
+        <SignatureTool
+          client:idle
+          initialPresetId="gst-cluster-photo-bd"
+          initialMode="photo"
+          quickPresets={[
+            { label: 'Photo (300×300 px · 20–100 KB JPG)', presetId: 'gst-cluster-photo-bd' },
+            { label: 'Optional Post-Exam Sign (300×80 px · ≤60 KB)', presetId: 'gst-cluster-sign-bd' },
+          ]}
+        />
+      </section>
+
+      <!-- Educational Checklist & 23 Universities Block -->
+      <section class="bg-card rounded-2xl p-5 sm:p-7 border border-border space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-border/80 pb-3">
+          <div>
+            <span class="text-xs font-bold text-amber-600 dark:text-amber-400 uppercase tracking-wider">GST Admission Photo &amp; Selfie Checklist</span>
+            <h2 class="text-xl sm:text-2xl font-bold text-foreground">
+              Why GST Photos Fail Biometric Checks &amp; How to Avoid Rejection
+            </h2>
+          </div>
+          <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border border-emerald-500/20">
+            Checked 15 Dec 2026
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+          <div class="p-4 rounded-xl border border-rose-500/25 bg-rose-500/10 space-y-1.5">
+            <strong class="text-rose-950 dark:text-rose-100">Official Rejections Listed on gstadmission.ac.bd:</strong>
+            <ul class="list-disc pl-5 space-y-1 text-muted-foreground">
+              <li><strong class="text-foreground">School or College Uniform:</strong> Photos wearing college uniform shirts/blazers violate the official photo guideline.</li>
+              <li><strong class="text-foreground">Hidden Ears / Tilted Head:</strong> Both ears and front facial contour must show cleanly against a plain <strong>white background</strong> (face ~2/3 frame height).</li>
+              <li><strong class="text-foreground">Filters, Sunglasses or Scenery:</strong> Mobile beauty filters, dark glare, or patterned walls trigger rejection and mismatch the live selfie check.</li>
+            </ul>
+          </div>
+
+          <div class="p-4 rounded-xl border border-primary/20 bg-primary/5 space-y-1.5">
+            <strong class="text-foreground">23 Participating Universities (2026–27 Prospectus):</strong>
+            <p class="text-muted-foreground leading-relaxed">
+              IU (Kushtia), MBSTU, PSTU, NSTU, JKKNIU, JUST, PUST, BRUR, Gopalganj STU, University of Barishal (BU), RMSTU, Rabindra University, UFTB, Netrokona Univ., Jamalpur STU, Chandpur STU, Kishoreganj Univ., Sunamgonj STU, Pirojpur STU, Naogaon Univ., plus new entries <strong>Thakurgaon University</strong>, <strong>Bogura University</strong>, and <strong>Meherpur University</strong> (25 exam centres incl. DU &amp; CVASU).
+            </p>
+            <p class="text-xs text-muted-foreground pt-1">
+              Also applying elsewhere? Visit the <a href="/bd/" class="text-primary underline font-bold">Bangladesh Tools Directory</a>, <a href="/bd/cu-admission-photo-signature-resizer/" class="text-primary underline font-bold">CU Resizer</a>, <a href="/bd/agri-cluster-photo-resizer/" class="text-primary underline font-bold">ACAS Agri Resizer</a>, or <a href="/bd/buet-admission-photo-signature-resizer/" class="text-primary underline font-bold">BUET Resizer</a>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Specifications Table, Country Blog Section & FAQ Section -->
+      <section class="space-y-6">
+        <ExamSpecsTable country="BD" />
+        <CountryBlogSection country="BD" />
+        <FaqSection faqs={gstFaqs} title="Frequently Asked Questions (GST Admission 2026–27)" />
+      </section>
+    </main>
+
+    <Footer />
+  </body>
+</html>

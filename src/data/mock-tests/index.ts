@@ -46,6 +46,10 @@ import upscNdaCdsGkMock1 from './upsc-nda-cds-gk-mock-1.json';
 // IBPS / SBI Clerk Prelims manifests
 import ibpsSbiClerkMock1 from './ibps-sbi-clerk-prelims-mock-1.json';
 
+// IBPS RRB PO (Officer Scale-I) manifests
+import ibpsRrbPoMainsMock1 from './ibps-rrb-po-mains-mock-1.json';
+import ibpsRrbPoPrelimsMock1 from './ibps-rrb-po-prelims-mock-1.json';
+
 // UPSC Civil Services Prelims manifests
 import upscGs1Mock1 from './upsc-prelims-gs1-mock-1.json';
 import upscGs1Mock2 from './upsc-prelims-gs1-mock-2.json';
@@ -97,6 +101,8 @@ export const allMockTests: Record<string, TestManifest> = {
   'upsc-prelims-csat-paper-2-mock-test-1': upscCsatMock1 as unknown as TestManifest,
   'uptet-2026-paper-1-mock-test-1': uptetPaper1Mock1 as unknown as TestManifest,
   'ibps-sbi-clerk-prelims-mock-test-1': ibpsSbiClerkMock1 as unknown as TestManifest,
+  'ibps-rrb-po-mains-mock-test-1': ibpsRrbPoMainsMock1 as unknown as TestManifest,
+  'ibps-rrb-po-prelims-mock-test-1': ibpsRrbPoPrelimsMock1 as unknown as TestManifest,
 };
 
 export const testsByExam: Record<string, TestManifest[]> = {
@@ -157,6 +163,10 @@ export const testsByExam: Record<string, TestManifest[]> = {
   ],
   'ibps-sbi-clerk': [
     ibpsSbiClerkMock1 as unknown as TestManifest,
+  ],
+  'ibps-rrb-po': [
+    ibpsRrbPoMainsMock1 as unknown as TestManifest,
+    ibpsRrbPoPrelimsMock1 as unknown as TestManifest,
   ],
 };
 
@@ -620,6 +630,40 @@ export const examsMetadata: Record<string, ExamInfo> = {
     languages: ['en', 'hi'],
     documentToolUrl: '/sbi-clerk-photo-resize/',
     documentToolLabel: 'Resize SBI/IBPS Photo, Sign & Declaration',
+  },
+  'ibps-rrb-po': {
+    id: 'ibps-rrb-po',
+    slug: 'ibps-rrb-po',
+    name: {
+      en: 'IBPS RRB PO — Prelims & Mains Mock Tests (Officer Scale-I)',
+      hi: 'IBPS RRB PO — प्रारंभिक एवं मुख्य परीक्षा मॉक टेस्ट (ऑफिसर स्केल-I)',
+    },
+    authority: 'Institute of Banking Personnel Selection (IBPS)',
+    officialNotice: 'CRP RRBs-XV (2026) · Mains Sun 20 Dec 2026',
+    badge: 'Banking CBT',
+    description: {
+      en: 'Free IBPS RRB Officer Scale-I mock tests on the official CRP RRBs-XV pattern: Prelims (80 Qs, 45m, Reasoning + Quant, no English) & Mains (200 Qs, 200 Marks, 120m sectional timers, English or Hindi). No login.',
+      hi: 'CRP RRBs-XV पैटर्न पर निःशुल्क IBPS RRB ऑफिसर स्केल-I मॉक टेस्ट: प्रारंभिक (80 प्रश्न, 45 मिनट, बिना अंग्रेजी) एवं मुख्य (200 प्रश्न, 200 अंक, 120 मिनट अनुभागीय टाइमर, अंग्रेजी या हिंदी)।',
+    },
+    patternSummary: {
+      totalQuestions: 200,
+      totalMarks: 200,
+      durationMin: 120,
+      negativeMarkingText: '-1/4 of Q marks (-0.3125 / -0.25 / -0.125)',
+      marksPerCorrect: 1,
+      negativeMark: 0.25,
+    },
+    patternTable: [
+      { sectionName: { en: 'Reasoning (Mains)', hi: 'तर्कशक्ति (Mains)' }, questions: 40, marks: 50, negativeMarkText: '-0.3125', timeText: '30 Minutes' },
+      { sectionName: { en: 'Computer Knowledge (Mains)', hi: 'कंप्यूटर ज्ञान' }, questions: 40, marks: 20, negativeMarkText: '-0.125', timeText: '15 Minutes' },
+      { sectionName: { en: 'General Awareness (Mains)', hi: 'सामान्य जागरूकता' }, questions: 40, marks: 40, negativeMarkText: '-0.25', timeText: '15 Minutes' },
+      { sectionName: { en: 'English OR Hindi Language (Mains)', hi: 'अंग्रेजी या हिंदी भाषा' }, questions: 40, marks: 40, negativeMarkText: '-0.25', timeText: '30 Minutes' },
+      { sectionName: { en: 'Quantitative Aptitude (Mains)', hi: 'मात्रात्मक अभियोग्यता' }, questions: 40, marks: 50, negativeMarkText: '-0.3125', timeText: '30 Minutes' },
+    ],
+    categoryCutoffs: { UR: 0, OBC: 0, EWS: 0, SC: 0, ST: 0 },
+    languages: ['en', 'hi'],
+    documentToolUrl: '/ibps-photo-signature-resize/',
+    documentToolLabel: 'Resize IBPS Photo, Sign, Thumb & Declaration',
   },
 };
 

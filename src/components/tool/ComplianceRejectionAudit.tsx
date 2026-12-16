@@ -127,10 +127,10 @@ export function ComplianceRejectionAudit({
         <div className="flex items-center justify-between border-b border-emerald-500/30 pb-2 gap-2 flex-wrap">
           <div className="font-extrabold flex items-center gap-1.5 text-xs sm:text-sm text-emerald-800 dark:text-emerald-300">
             <CheckCircle2 className="w-4 h-4 shrink-0 text-emerald-600 dark:text-emerald-400" />
-            <span>{requiresAdvertisementVerification ? 'Preparation file ready to download' : 'Technical Specifications Met — Ready for Download'}</span>
+            <span>{requiresAdvertisementVerification ? 'Preparation file ready to download' : 'File Size & Pixel Checks Passed — Ready to Download'}</span>
           </div>
           <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded shadow-xs text-white whitespace-nowrap bg-emerald-600">
-            {requiresAdvertisementVerification ? 'PRESET CHECKS PASSED' : 'SPECS VERIFIED'}
+            {requiresAdvertisementVerification ? 'PRESET CHECKS PASSED' : 'FILE SPECS MET'}
           </span>
         </div>
 
@@ -143,7 +143,7 @@ export function ComplianceRejectionAudit({
 
         {/* Verification Summary */}
         {processedResult && (
-          <div className="text-[11px] text-emerald-900 dark:text-emerald-200 font-semibold">
+          <div className="text-[11px] text-emerald-900 dark:text-emerald-200 font-semibold space-y-1.5">
             <div className="flex items-center gap-x-3 gap-y-1.5 flex-wrap">
               <span className="inline-flex items-center gap-1">
                 <Check className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0" />
@@ -157,11 +157,18 @@ export function ComplianceRejectionAudit({
                 <Check className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0" />
                 <span><strong>Format:</strong> {processedResult.format}</span>
               </span>
-              <span className="inline-flex items-center gap-1">
-                <Check className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0" />
-                <span><strong>Background:</strong> Clean Paper</span>
-              </span>
+              {mode !== 'photo' && (
+                <span className="inline-flex items-center gap-1">
+                  <Check className="w-3.5 h-3.5 text-emerald-600 dark:text-emerald-400 shrink-0" />
+                  <span><strong>Background:</strong> Clean Paper</span>
+                </span>
+              )}
             </div>
+            {mode === 'photo' && (
+              <p className="text-[10px] font-normal text-emerald-900/80 dark:text-emerald-200/80 leading-snug">
+                Automated checks verify dimensions, KB size, and format only. Confirm plain background, lighting, and neutral expression visually before uploading.
+              </p>
+            )}
           </div>
         )}
 

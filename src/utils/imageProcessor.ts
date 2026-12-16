@@ -58,26 +58,18 @@ export function formatFileSize(bytes: number): string {
 }
 
 /**
- * Smart Paper Cleaner & Contrast Filter
- * Eliminates smartphone paper yellowing/shadows while keeping ink razor-sharp.
+ * Applies brightness, contrast, smart paper whitening, and smooth monochrome ink
+ * directly to an RGBA pixel buffer (shared by main-thread and worker encoders).
  */
-export function applySignatureFilters(
-  ctx: CanvasRenderingContext2D,
-  width: number,
-  height: number,
+export function applyPixelFilters(
+  data: Uint8ClampedArray,
   filters: FilterOptions
 ): void {
   const { cleanPaper, brightness, contrast, blackAndWhite } = filters;
-
-  // ⚡ Bypass completely if all filters are default
   if (!cleanPaper && brightness === 0 && contrast === 0 && !blackAndWhite) {
     return;
   }
 
-  const imgData = ctx.getImageData(0, 0, width, height);
-  const data = imgData.data;
-
-  // Precompute 256-byte Lookup Table (LUT) for brightness & contrast (O(1) lookups)
   const hasAdjustments = brightness !== 0 || contrast !== 0;
   let lut: Uint8Array | null = null;
   if (hasAdjustments) {
@@ -97,27 +89,30 @@ export function applySignatureFilters(
     let g = lut ? lut[data[i + 1]] : data[i + 1];
     let b = lut ? lut[data[i + 2]] : data[i + 2];
 
-    // Fast integer luminance approximation of Rec. 709 (0.2126*R + 0.7152*G + 0.0722*B)
     const lum = (r * 54 + g * 183 + b * 19) >> 8;
 
-    // 2. Clean Paper Algorithm (bitwise integer blending)
+    // Keep paper threshold high (>188) so thin anti-aliased pen strokes stay dark instead of bleaching.
     if (cleanPaper) {
-      if (lum > 155) {
-        const blend = (lum - 155) / 100;
+      if (lum > 188) {
+        const blend = (lum - 188) / 67;
         r = Math.min(255, (r + (255 - r) * blend) | 0);
         g = Math.min(255, (g + (255 - g) * blend) | 0);
         b = Math.min(255, (b + (255 - b) * blend) | 0);
       } else {
-        r = (r * 217) >> 8; // approx * 0.85
-        g = (g * 217) >> 8;
-        b = (b * 217) >> 8;
+        r = (r * 199) >> 8; // approx * 0.78 to preserve ink density
+        g = (g * 199) >> 8;
+        b = (b * 199) >> 8;
       }
     }
 
-    // 3. Black and White Monochrome
     if (blackAndWhite) {
       const bwLum = (r * 77 + g * 150 + b * 29) >> 8;
-      const val = bwLum > 160 ? 255 : (bwLum * 179) >> 8;
+      const val =
+        bwLum > 205
+          ? 255
+          : bwLum > 140
+          ? Math.min(255, ((bwLum - 140) * 255) / 65) | 0
+          : (bwLum * 115) >> 8;
       r = val;
       g = val;
       b = val;
@@ -127,13 +122,99 @@ export function applySignatureFilters(
     data[i + 1] = g;
     data[i + 2] = b;
   }
+}
 
+/**
+ * Downsamples a 3x supersampled signature buffer cleanly while preserving thin dark pen strokes
+ * that standard bilinear resizing would otherwise average out into faint grey.
+ */
+export function downsample3xPreservingInk(
+  src: Uint8ClampedArray,
+  targetW: number,
+  targetH: number
+): Uint8ClampedArray {
+  const srcW = targetW * 3;
+  const out = new Uint8ClampedArray(targetW * targetH * 4);
+
+  for (let y = 0; y < targetH; y++) {
+    const sy0 = y * 3;
+    for (let x = 0; x < targetW; x++) {
+      const sx0 = x * 3;
+      let sumR = 0, sumG = 0, sumB = 0;
+      let minLum = 256, minR = 255, minG = 255, minB = 255;
+
+      for (let dy = 0; dy < 3; dy++) {
+        const row = (sy0 + dy) * srcW;
+        for (let dx = 0; dx < 3; dx++) {
+          const idx = (row + sx0 + dx) * 4;
+          const r = src[idx];
+          const g = src[idx + 1];
+          const b = src[idx + 2];
+          sumR += r;
+          sumG += g;
+          sumB += b;
+          const lum = (r * 54 + g * 183 + b * 19) >> 8;
+          if (lum < minLum) {
+            minLum = lum;
+            minR = r;
+            minG = g;
+            minB = b;
+          }
+        }
+      }
+
+      const avgR = sumR / 9;
+      const avgG = sumG / 9;
+      const avgB = sumB / 9;
+      const avgLum = (avgR * 54 + avgG * 183 + avgB * 19) / 256;
+
+      let finalR = avgR;
+      let finalG = avgG;
+      let finalB = avgB;
+      if (minLum < 180 && avgLum - minLum > 16) {
+        const inkWeight = Math.min(0.7, ((185 - minLum) / 185) * 0.72);
+        finalR = avgR * (1 - inkWeight) + minR * inkWeight;
+        finalG = avgG * (1 - inkWeight) + minG * inkWeight;
+        finalB = avgB * (1 - inkWeight) + minB * inkWeight;
+      }
+
+      const outIdx = (y * targetW + x) * 4;
+      out[outIdx] = finalR | 0;
+      out[outIdx + 1] = finalG | 0;
+      out[outIdx + 2] = finalB | 0;
+      out[outIdx + 3] = 255;
+    }
+  }
+
+  return out;
+}
+
+/**
+ * Smart Paper Cleaner & Contrast Filter
+ * Eliminates smartphone paper yellowing/shadows while keeping ink razor-sharp.
+ */
+export function applySignatureFilters(
+  ctx: CanvasRenderingContext2D,
+  width: number,
+  height: number,
+  filters: FilterOptions
+): void {
+  const { cleanPaper, brightness, contrast, blackAndWhite } = filters;
+
+  // ⚡ Bypass completely if all filters are default
+  if (!cleanPaper && brightness === 0 && contrast === 0 && !blackAndWhite) {
+    return;
+  }
+
+  const imgData = ctx.getImageData(0, 0, width, height);
+  applyPixelFilters(imgData.data, filters);
   ctx.putImageData(imgData, 0, 0);
 }
 
 /**
- * Draws the transformed crop directly at the requested output size.
- * Avoids retaining an extra full-resolution bitmap for large uploads.
+ * Draws the transformed crop at the requested output size.
+ * For large signature downscales (>= 2x), cleans/darkens ink at 3x before
+ * stroke-preserving downsampling so thin pen lines stay legible at 140x60 px.
  */
 export function renderProcessedCanvas(
   sourceImage: HTMLImageElement | CanvasImageSource,
@@ -145,11 +226,17 @@ export function renderProcessedCanvas(
   rotation: number = 0,
   flipH: boolean = false,
   flipV: boolean = false,
-  filters: FilterOptions
+  filters: FilterOptions,
+  preserveThinInk: boolean = false
 ): HTMLCanvasElement {
   const is90or270 = rotation === 90 || rotation === 270;
   const intermediateW = is90or270 ? sourceNaturalHeight : sourceNaturalWidth;
   const intermediateH = is90or270 ? sourceNaturalWidth : sourceNaturalHeight;
+
+  const safeCropX = Math.max(0, Math.min(intermediateW - 1, crop.x));
+  const safeCropY = Math.max(0, Math.min(intermediateH - 1, crop.y));
+  const safeCropW = Math.max(1, Math.min(intermediateW - safeCropX, crop.width));
+  const safeCropH = Math.max(1, Math.min(intermediateH - safeCropY, crop.height));
 
   const outputCanvas = document.createElement('canvas');
   outputCanvas.width = targetWidth;
@@ -157,35 +244,42 @@ export function renderProcessedCanvas(
   const outCtx = outputCanvas.getContext('2d', { willReadFrequently: true });
   if (!outCtx) throw new Error('Canvas 2D context unavailable');
 
-  outCtx.fillStyle = '#FFFFFF';
-  outCtx.fillRect(0, 0, targetWidth, targetHeight);
+  const drawCropped = (ctx: CanvasRenderingContext2D, w: number, h: number) => {
+    ctx.fillStyle = '#FFFFFF';
+    ctx.fillRect(0, 0, w, h);
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = 'high';
+    ctx.save();
+    ctx.scale(w / safeCropW, h / safeCropH);
+    ctx.translate(intermediateW / 2 - safeCropX, intermediateH / 2 - safeCropY);
+    ctx.rotate((rotation * Math.PI) / 180);
+    ctx.scale(flipH ? -1 : 1, flipV ? -1 : 1);
+    ctx.drawImage(sourceImage, -sourceNaturalWidth / 2, -sourceNaturalHeight / 2, sourceNaturalWidth, sourceNaturalHeight);
+    ctx.restore();
+  };
 
-  outCtx.imageSmoothingEnabled = true;
-  outCtx.imageSmoothingQuality = 'high';
+  if (preserveThinInk && safeCropW / targetWidth >= 2 && targetWidth * targetHeight <= 200000) {
+    const hiCanvas = document.createElement('canvas');
+    hiCanvas.width = targetWidth * 3;
+    hiCanvas.height = targetHeight * 3;
+    const hiCtx = hiCanvas.getContext('2d', { willReadFrequently: true });
+    if (hiCtx) {
+      drawCropped(hiCtx, hiCanvas.width, hiCanvas.height);
+      const hiData = hiCtx.getImageData(0, 0, hiCanvas.width, hiCanvas.height);
+      applyPixelFilters(hiData.data, { ...filters, blackAndWhite: false });
+      const down = downsample3xPreservingInk(hiData.data, targetWidth, targetHeight);
+      if (filters.blackAndWhite) {
+        applyPixelFilters(down, { cleanPaper: false, brightness: 0, contrast: 0, blackAndWhite: true, threshold: filters.threshold });
+      }
+      const outImg = outCtx.createImageData(targetWidth, targetHeight);
+      outImg.data.set(down);
+      outCtx.putImageData(outImg, 0, 0);
+      return outputCanvas;
+    }
+  }
 
-  // Draw cropped section stretched to target dimensions with clamped coordinates
-  const safeCropX = Math.max(0, Math.min(intermediateW - 1, crop.x));
-  const safeCropY = Math.max(0, Math.min(intermediateH - 1, crop.y));
-  const safeCropW = Math.max(1, Math.min(intermediateW - safeCropX, crop.width));
-  const safeCropH = Math.max(1, Math.min(intermediateH - safeCropY, crop.height));
-
-  outCtx.save();
-  outCtx.scale(targetWidth / safeCropW, targetHeight / safeCropH);
-  outCtx.translate(intermediateW / 2 - safeCropX, intermediateH / 2 - safeCropY);
-  outCtx.rotate((rotation * Math.PI) / 180);
-  outCtx.scale(flipH ? -1 : 1, flipV ? -1 : 1);
-  outCtx.drawImage(
-    sourceImage,
-    -sourceNaturalWidth / 2,
-    -sourceNaturalHeight / 2,
-    sourceNaturalWidth,
-    sourceNaturalHeight
-  );
-  outCtx.restore();
-
-  // Step 3: Apply filter enhancements
+  drawCropped(outCtx, targetWidth, targetHeight);
   applySignatureFilters(outCtx, targetWidth, targetHeight, filters);
-
   return outputCanvas;
 }
 
@@ -237,31 +331,60 @@ export function detectSignatureBoundingBox(
   const imgData = ctx.getImageData(0, 0, scanW, scanH);
   const data = imgData.data;
 
+  // Estimate local paper brightness across an 8x8 grid so phone shadows don't look like ink.
+  const gridCols = 8;
+  const gridRows = 8;
+  const cellW = scanW / gridCols;
+  const cellH = scanH / gridRows;
+  const paperGrid = new Float32Array(gridCols * gridRows);
+  for (let gy = 0; gy < gridRows; gy++) {
+    for (let gx = 0; gx < gridCols; gx++) {
+      const lums: number[] = [];
+      const yStart = Math.max(0, Math.floor(gy * cellH));
+      const yEnd = Math.min(scanH, Math.ceil((gy + 1) * cellH));
+      const xStart = Math.max(0, Math.floor(gx * cellW));
+      const xEnd = Math.min(scanW, Math.ceil((gx + 1) * cellW));
+      for (let y = yStart; y < yEnd; y += 2) {
+        for (let x = xStart; x < xEnd; x += 2) {
+          const idx = (y * scanW + x) * 4;
+          if (data[idx + 3] > 50) {
+            lums.push(0.299 * data[idx] + 0.587 * data[idx + 1] + 0.114 * data[idx + 2]);
+          }
+        }
+      }
+      lums.sort((a, b) => a - b);
+      paperGrid[gy * gridCols + gx] = lums.length ? lums[Math.floor(lums.length * 0.85)] : 245;
+    }
+  }
+
   let minX = scanW;
   let maxX = 0;
   let minY = scanH;
   let maxY = 0;
   let darkPixelCount = 0;
 
-  // Scan for pixels noticeably darker than white paper background (luminance < 205)
+  // Detect ink relative to local paper brightness and skip full-width notebook ruled lines.
+  const rowXs: number[] = [];
   for (let y = 0; y < scanH; y++) {
+    const gy = Math.min(gridRows - 1, Math.floor(y / cellH));
+    rowXs.length = 0;
     for (let x = 0; x < scanW; x++) {
       const idx = (y * scanW + x) * 4;
-      const r = data[idx];
-      const g = data[idx + 1];
-      const b = data[idx + 2];
-      const a = data[idx + 3];
-
-      if (a > 50) {
-        const lum = 0.299 * r + 0.587 * g + 0.114 * b;
-        if (lum < 205) {
-          darkPixelCount++;
-          if (x < minX) minX = x;
-          if (x > maxX) maxX = x;
-          if (y < minY) minY = y;
-          if (y > maxY) maxY = y;
+      if (data[idx + 3] > 50) {
+        const lum = 0.299 * data[idx] + 0.587 * data[idx + 1] + 0.114 * data[idx + 2];
+        const gx = Math.min(gridCols - 1, Math.floor(x / cellW));
+        const localPaper = paperGrid[gy * gridCols + gx];
+        if (localPaper - lum > 42 || lum < 75) {
+          rowXs.push(x);
         }
       }
+    }
+    if (rowXs.length > 0 && rowXs.length <= scanW * 0.58) {
+      darkPixelCount += rowXs.length;
+      if (rowXs[0] < minX) minX = rowXs[0];
+      if (rowXs[rowXs.length - 1] > maxX) maxX = rowXs[rowXs.length - 1];
+      if (y < minY) minY = y;
+      if (y > maxY) maxY = y;
     }
   }
 
@@ -521,12 +644,15 @@ export async function compressCanvasToTargetSize(
 
   let finalBlob = bestBlob;
   let finalKb = finalBlob.size / 1024;
+  let paddedToMinKb = false;
 
   // 5. Safe JPEG Comment Padding if below minKb
   if (finalKb < minKb && mimeType === 'image/jpeg') {
     const bytesNeeded = Math.ceil(minKb * 1024) - finalBlob.size;
     if (bytesNeeded > 0) {
-      finalBlob = await padJpegWithComments(finalBlob, bytesNeeded);
+      const paddedBlob = await padJpegWithComments(finalBlob, bytesNeeded);
+      paddedToMinKb = paddedBlob.size > finalBlob.size;
+      finalBlob = paddedBlob;
       finalKb = finalBlob.size / 1024;
     }
   }
@@ -549,6 +675,7 @@ export async function compressCanvasToTargetSize(
     sizeKb: roundedKb,
     format: mimeType === 'image/jpeg' ? 'JPG' : 'WebP',
     withinTargetBounds: finalSizeBytes >= minKb * 1024 && finalSizeBytes <= maxKb * 1024,
+    paddedToMinKb,
   };
 }
 

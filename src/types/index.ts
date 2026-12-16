@@ -112,4 +112,5 @@ export interface ProcessedImageResult {
   sizeKb: number;
   format: string;
   withinTargetBounds: boolean;
+  paddedToMinKb?: boolean;
 }

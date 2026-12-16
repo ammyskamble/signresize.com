@@ -1,6 +1,6 @@
 import { inspectBackground, inspectRuledPaper, inspectTripleSignature, type UploadIssue } from '../utils/uploadValidation';
 import type { CropArea, FilterOptions, OutputFormat, ProcessedImageResult, ToolTargetMode } from '../types';
-import { setJpegDpi } from '../utils/imageProcessor';
+import { applyPixelFilters, downsample3xPreservingInk, setJpegDpi } from '../utils/imageProcessor';
 
 interface ProcessRequest {
   bitmap: ImageBitmap;
@@ -31,28 +31,7 @@ function applyFilters(ctx: OffscreenCanvasRenderingContext2D, width: number, hei
   const { cleanPaper, brightness, contrast, blackAndWhite } = filters;
   if (!cleanPaper && brightness === 0 && contrast === 0 && !blackAndWhite) return;
   const imageData = ctx.getImageData(0, 0, width, height);
-  const data = imageData.data;
-  const factor = contrast === 0 ? 1 : (259 * (contrast + 255)) / (255 * (259 - contrast));
-  const offset = (brightness / 50) * 128;
-  for (let i = 0; i < data.length; i += 4) {
-    let r = Math.max(0, Math.min(255, factor * (data[i] + offset - 128) + 128));
-    let g = Math.max(0, Math.min(255, factor * (data[i + 1] + offset - 128) + 128));
-    let b = Math.max(0, Math.min(255, factor * (data[i + 2] + offset - 128) + 128));
-    const lum = (r * 54 + g * 183 + b * 19) >> 8;
-    if (cleanPaper) {
-      if (lum > 155) {
-        const blend = (lum - 155) / 100;
-        r += (255 - r) * blend; g += (255 - g) * blend; b += (255 - b) * blend;
-      } else {
-        r *= .85; g *= .85; b *= .85;
-      }
-    }
-    if (blackAndWhite) {
-      const bw = ((r * 77 + g * 150 + b * 29) >> 8);
-      r = g = b = bw > 160 ? 255 : (bw * 179) >> 8;
-    }
-    data[i] = r; data[i + 1] = g; data[i + 2] = b;
-  }
+  applyPixelFilters(imageData.data, filters);
   ctx.putImageData(imageData, 0, 0);
 }
 
@@ -92,8 +71,8 @@ function applyDocumentContrast(ctx: OffscreenCanvasRenderingContext2D, width: nu
   ctx.putImageData(imageData, 0, 0);
 }
 
-async function compress(canvas: OffscreenCanvas, format: OutputFormat, minKb: number, maxKb: number, targetKb: number): Promise<Blob> {
-  if (format === 'image/png') return canvas.convertToBlob({ type: format });
+async function compress(canvas: OffscreenCanvas, format: OutputFormat, minKb: number, maxKb: number, targetKb: number): Promise<{ blob: Blob; paddedToMinKb: boolean }> {
+  if (format === 'image/png') return { blob: await canvas.convertToBlob({ type: format }), paddedToMinKb: false };
   let low = .08, high = .98, quality = high;
   let best: Blob | null = null;
   let bestDiff = Infinity;
@@ -106,11 +85,16 @@ async function compress(canvas: OffscreenCanvas, format: OutputFormat, minKb: nu
     quality = (low + high) / 2;
   }
   let result = best || await canvas.convertToBlob({ type: format, quality: .8 });
+  let paddedToMinKb = false;
   // A very simple signature can be smaller than a portal's minimum even at
   // maximum quality. Preserve its pixels and meet that requirement with legal
   // JPEG COM segments, matching the main-thread compatibility encoder.
-  if (format === 'image/jpeg' && result.size < minKb * 1024) result = await padJpegWithComments(result, Math.ceil(minKb * 1024) - result.size);
-  return result;
+  if (format === 'image/jpeg' && result.size < minKb * 1024) {
+    const padded = await padJpegWithComments(result, Math.ceil(minKb * 1024) - result.size);
+    paddedToMinKb = padded.size > result.size;
+    result = padded;
+  }
+  return { blob: result, paddedToMinKb };
 }
 
 async function padJpegWithComments(jpeg: Blob, extraBytes: number): Promise<Blob> {
@@ -149,17 +133,43 @@ self.onmessage = async (event: MessageEvent<ProcessRequest>) => {
     const y = Math.max(0, Math.min(sourceH - 1, request.crop.y));
     const w = Math.max(1, Math.min(sourceW - x, request.crop.width));
     const h = Math.max(1, Math.min(sourceH - y, request.crop.height));
-    ctx.fillStyle = '#fff'; ctx.fillRect(0, 0, request.targetWidth, request.targetHeight);
-    ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = 'high';
-    ctx.save();
-    ctx.scale(request.targetWidth / w, request.targetHeight / h);
-    ctx.translate(sourceW / 2 - x, sourceH / 2 - y);
-    ctx.rotate(request.rotation * Math.PI / 180);
-    ctx.scale(request.flipH ? -1 : 1, request.flipV ? -1 : 1);
-    ctx.drawImage(request.bitmap, -request.sourceWidth / 2, -request.sourceHeight / 2, request.sourceWidth, request.sourceHeight);
-    ctx.restore();
-    request.bitmap.close();
-    applyFilters(ctx, request.targetWidth, request.targetHeight, request.filters);
+    const drawCropped = (targetCtx: OffscreenCanvasRenderingContext2D, dstW: number, dstH: number) => {
+      targetCtx.fillStyle = '#fff'; targetCtx.fillRect(0, 0, dstW, dstH);
+      targetCtx.imageSmoothingEnabled = true; targetCtx.imageSmoothingQuality = 'high';
+      targetCtx.save();
+      targetCtx.scale(dstW / w, dstH / h);
+      targetCtx.translate(sourceW / 2 - x, sourceH / 2 - y);
+      targetCtx.rotate(request.rotation * Math.PI / 180);
+      targetCtx.scale(request.flipH ? -1 : 1, request.flipV ? -1 : 1);
+      targetCtx.drawImage(request.bitmap, -request.sourceWidth / 2, -request.sourceHeight / 2, request.sourceWidth, request.sourceHeight);
+      targetCtx.restore();
+    };
+
+    if (request.targetType === 'signature' && w / request.targetWidth >= 2 && request.targetWidth * request.targetHeight <= 200000) {
+      const hiCanvas = new OffscreenCanvas(request.targetWidth * 3, request.targetHeight * 3);
+      const hiCtx = hiCanvas.getContext('2d', { willReadFrequently: true });
+      if (hiCtx) {
+        drawCropped(hiCtx, hiCanvas.width, hiCanvas.height);
+        request.bitmap.close();
+        const hiData = hiCtx.getImageData(0, 0, hiCanvas.width, hiCanvas.height);
+        applyPixelFilters(hiData.data, { ...request.filters, blackAndWhite: false });
+        const down = downsample3xPreservingInk(hiData.data, request.targetWidth, request.targetHeight);
+        if (request.filters.blackAndWhite) {
+          applyPixelFilters(down, { cleanPaper: false, brightness: 0, contrast: 0, blackAndWhite: true, threshold: request.filters.threshold });
+        }
+        const outImg = ctx.createImageData(request.targetWidth, request.targetHeight);
+        outImg.data.set(down);
+        ctx.putImageData(outImg, 0, 0);
+      } else {
+        drawCropped(ctx, request.targetWidth, request.targetHeight);
+        request.bitmap.close();
+        applyFilters(ctx, request.targetWidth, request.targetHeight, request.filters);
+      }
+    } else {
+      drawCropped(ctx, request.targetWidth, request.targetHeight);
+      request.bitmap.close();
+      applyFilters(ctx, request.targetWidth, request.targetHeight, request.filters);
+    }
     if (request.targetType === 'photo' && request.addNameDateStamp) stampNameAndDate(ctx, request.targetWidth, request.targetHeight, request.candidateName, request.dateOfPhoto);
     if (request.targetType === 'document' && request.documentHighContrast) applyDocumentContrast(ctx, request.targetWidth, request.targetHeight);
     const pixels = ctx.getImageData(0, 0, request.targetWidth, request.targetHeight).data;
@@ -168,12 +178,13 @@ self.onmessage = async (event: MessageEvent<ProcessRequest>) => {
       issues.push(...inspectRuledPaper(pixels, request.targetWidth, request.targetHeight));
       if (request.presetNotes) issues.push(...inspectTripleSignature(pixels, request.targetWidth, request.targetHeight, request.presetNotes));
     }
-    let blob = await compress(canvas, request.format, request.minKb, request.maxKb, request.targetKb);
+    let { blob, paddedToMinKb } = await compress(canvas, request.format, request.minKb, request.maxKb, request.targetKb);
     if (request.format === 'image/jpeg' && request.dpi && request.dpi > 0) blob = await setJpegDpi(blob, request.dpi);
     const result: ProcessedImageResult = {
       blob, dataUrl: '', width: request.targetWidth, height: request.targetHeight, sizeBytes: blob.size,
       sizeKb: Number((blob.size / 1024).toFixed(2)), format: request.format === 'image/jpeg' ? 'JPG' : request.format === 'image/png' ? 'PNG' : 'WebP',
       withinTargetBounds: blob.size >= request.minKb * 1024 && blob.size <= request.maxKb * 1024,
+      paddedToMinKb,
     };
     self.postMessage({ result, issues });
   } catch (error) {

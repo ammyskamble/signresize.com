@@ -36,8 +36,8 @@ export function getLanguages(manifest: Pick<TestManifest, 'languages'>): MockLan
 
 /** Format a mark value without float noise: 0.25, 0.33 (for 1/3), 0.5, 0.625, 2.5. */
 export function fmtMark(n: number): string {
-  const exact3 = Math.abs(n * 1000 - Math.round(n * 1000)) < 1e-9;
-  return String(Number(n.toFixed(exact3 ? 3 : 2)));
+  const exact4 = Math.abs(n * 10000 - Math.round(n * 10000)) < 1e-9;
+  return String(Number(n.toFixed(exact4 ? 4 : 2)));
 }
 
 /** Penalty per wrong answer expressed as a fraction of the question's marks, e.g. "1/4". */

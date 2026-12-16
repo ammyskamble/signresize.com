@@ -1602,6 +1602,30 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
     initialPresetId?.endsWith('-np')
   );
 
+  const isCanadaActive = Boolean(
+    (typeof window !== 'undefined' && window.location.pathname.startsWith('/ca')) ||
+    selectedPreset?.country === 'CA' ||
+    selectedPreset?.id?.startsWith('ca-') ||
+    resolvedPreset?.country === 'CA' ||
+    initialPresetId?.startsWith('ca-')
+  );
+
+  const isAustraliaActive = Boolean(
+    (typeof window !== 'undefined' && window.location.pathname.startsWith('/au')) ||
+    selectedPreset?.country === 'AU' ||
+    selectedPreset?.id?.startsWith('au-') ||
+    resolvedPreset?.country === 'AU' ||
+    initialPresetId?.startsWith('au-')
+  );
+
+  const isUkActive = Boolean(
+    (typeof window !== 'undefined' && window.location.pathname.startsWith('/uk')) ||
+    selectedPreset?.country === 'UK' ||
+    selectedPreset?.id?.startsWith('uk-') ||
+    resolvedPreset?.country === 'UK' ||
+    initialPresetId?.startsWith('uk-')
+  );
+
   const isGujaratPoliceActive = Boolean(
     selectedPreset?.id?.includes('gujarat-police') ||
     selectedPreset?.name?.toLowerCase().includes('gujarat police') ||
@@ -2315,7 +2339,8 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
         rotation,
         flipH,
         flipV,
-        filters
+        filters,
+        targetType === 'signature'
       );
 
       // Apply Photo Name & Date (DoP) stamp if enabled
@@ -3507,6 +3532,23 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
         { id: 'nrb-sign-np', short: 'NRB Sign', label: 'NRB Signature', specs: '350×150 • ≤50 KB' },
         { id: 'nrb-doc-np', short: 'NRB Doc', label: 'NRB Citizenship / Cert', specs: 'A4 • ≤500 KB' },
       ]
+    : isCanadaActive
+    ? [
+        { id: 'ca-ircc-pr', short: 'IRCC PR Photo', label: 'IRCC PR & Express Entry', specs: '715×1000 • 420KB–4MB' },
+        { id: 'ca-permit', short: 'Study/Work Permit', label: 'Canada Study & Work Permit', specs: '420×540 • 60–240 KB' },
+        { id: 'ca-passport', short: 'CA Passport', label: 'Canadian Passport 50×70mm', specs: '600×840 • 100KB–5MB' },
+      ]
+    : isAustraliaActive
+    ? [
+        { id: 'au-immi', short: 'ImmiAccount Visa', label: 'ImmiAccount Australia Visa', specs: '600×750 • 50–500 KB' },
+        { id: 'au-passport', short: 'AU Passport', label: 'Australian Passport Office', specs: '600×750 • 70KB–3.5MB' },
+      ]
+    : isUkActive
+    ? [
+        { id: 'uk-ukvi', short: 'UKVI Visa', label: 'UKVI Visa Digital Photo', specs: '600×750 • 50KB–10MB' },
+        { id: 'uk-passport', short: 'HM Passport', label: 'UK HM Passport Office', specs: '600×750 • 50KB–10MB' },
+        { id: 'uk-ucas', short: 'UCAS Photo', label: 'UCAS Student Upload', specs: '600×750 • ≤4 MB' },
+      ]
     : targetType === 'photo'
     ? [
         { id: 'ssc-cgl-photo', short: 'SSC CGL Photo', label: 'SSC CGL Photo', specs: '240×320 • 20–50 KB' },
@@ -3833,7 +3875,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
         {/* Pinned Top 4 Exams Bar + Combobox Trigger */}
         <div className="flex flex-wrap items-center gap-2 pt-1">
           <span className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground shrink-0 flex items-center gap-1 mr-1">
-            <Sparkles className="w-3.5 h-3.5 text-primary" /> {isUSActive ? 'Top US Formats:' : isBdActive ? 'Top Bangladesh Formats:' : modeConfig.pinnedTitle}
+            <Sparkles className="w-3.5 h-3.5 text-primary" /> {isUSActive ? 'Top US Formats:' : isCanadaActive ? 'Canada Formats:' : isAustraliaActive ? 'Australia Formats:' : isUkActive ? 'UK Formats:' : isBdActive ? 'Top Bangladesh Formats:' : modeConfig.pinnedTitle}
           </span>
 
           {/* 4 Pinned Chips */}
@@ -3935,7 +3977,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
   const presetSelector = useMemo(renderPresetSelector, [
     targetType, selectedPreset, targetWidthPx, targetHeightPx, minKb, maxKb,
     isExamDropdownOpen, comboboxSearch, expandedCategories, lang, applyPreset,
-    isPakistan, isIndonesian, isIbpsActive, isSbiActive,
+    isPakistan, isIndonesian, isIbpsActive, isSbiActive, isCanadaActive, isAustraliaActive, isUkActive,
   ]);
   const SettingsPanel = focusedWorkspace ? 'details' : 'div';
   const workspacePresets = focusedWorkspace ? ALL_COMBINED_PRESETS.filter(p => presetMode(p) === targetType) : currentPresetList;
@@ -5520,9 +5562,9 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                           )}
 
 
-                          {/* Dimensions Tooltip badge inside crop box */}
-                          <div className="absolute -top-6 left-1/2 -translate-x-1/2 px-2 py-0.5 rounded text-[10px] font-mono font-bold bg-slate-900/90 text-white pointer-events-none shadow whitespace-nowrap">
-                            {crop.width} × {crop.height} px
+                          {/* Dimensions Tooltip badge inside crop box (never clipped by sticky header) */}
+                          <div className="absolute top-1.5 left-1.5 z-10 px-2 py-0.5 rounded text-[10px] font-mono font-bold bg-slate-900/85 text-white pointer-events-none shadow whitespace-nowrap">
+                            Crop {crop.width}×{crop.height} → Out {targetWidthPx}×{targetHeightPx}px
                           </div>
 
                           {/* 8-Point Touch-Optimized Precision Resize Handles (Unified Pointer Events) */}
@@ -5792,7 +5834,14 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                   }}
                 />
               )}
-              {sourceImage && <PortraitBackgroundFix key={targetType} mode={targetType} image={sourceImage} isSample={isSampleImage} onApply={image => { setProcessedResult(null); setSourceImage(image); }} />}
+              {sourceImage && <PortraitBackgroundFix key={targetType} mode={targetType} country={selectedPreset?.country} image={sourceImage} isSample={isSampleImage} onApply={image => {
+                setProcessedResult(null);
+                setSourceImage(image);
+                setSourceDimensions({ width: image.naturalWidth, height: image.naturalHeight });
+                if (targetType === 'signature') {
+                  initCropBox(image, selectedPreset ? selectedPreset.aspectRatio : targetWidthPx / targetHeightPx);
+                }
+              }} />}
 
               {/* PHOTO-SPECIFIC CONTROLS (FACE GUIDE & NAME/DATE ON PHOTO DOP) */}
               {targetType === 'photo' && (
@@ -6017,6 +6066,34 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                         className="w-4 h-4 rounded text-primary focus:ring-primary"
                       />
                     </label>
+
+                    <div className="sm:col-span-2 flex items-center justify-between gap-3 p-3 rounded-xl bg-muted/30 border border-border">
+                      <div className="shrink-0">
+                        <label htmlFor="single-contrast-slider" className="text-foreground font-semibold block">
+                          {targetType === 'signature' ? 'Ink Contrast & Sharpness' : 'Contrast Boost'}
+                        </label>
+                        <span className="text-[10px] text-muted-foreground">
+                          {targetType === 'signature'
+                            ? `Increase if thin pen strokes look faint at ${targetWidthPx}×${targetHeightPx} px`
+                            : 'Fine-tune clarity before export'}
+                        </span>
+                      </div>
+                      <div className="flex items-center gap-2 min-w-[140px] sm:min-w-[190px]">
+                        <input
+                          id="single-contrast-slider"
+                          type="range"
+                          min="-20"
+                          max="60"
+                          step="5"
+                          value={filters.contrast}
+                          onChange={(e) => setFilters({ ...filters, contrast: parseInt(e.target.value, 10) })}
+                          className="w-full accent-primary cursor-pointer"
+                        />
+                        <span className="font-mono font-bold text-primary w-9 text-right shrink-0">
+                          {filters.contrast > 0 ? `+${filters.contrast}` : filters.contrast}
+                        </span>
+                      </div>
+                    </div>
                   </div>
                 )}
               </div>
@@ -6221,9 +6298,14 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                   <div>
                     <div className="text-[10px] text-muted-foreground uppercase font-bold tracking-wider">Output File Size</div>
                     <div className="font-mono font-extrabold text-base text-foreground">
-                      {processedResult ? `${processedResult.sizeKb} KB` : compactStudio ? 'Awaiting image' : `${selectedPreset?.recommendedKb || 15} KB (Est)`}
+                      {processedResult ? `${processedResult.sizeKb} KB` : 'Awaiting upload'}
                     </div>
                     {processedResult && <div className="text-[10px] text-muted-foreground break-words">{processedResult.width}×{processedResult.height} px · {processedResult.format} · {processedResult.sizeBytes.toLocaleString()} bytes</div>}
+                    {processedResult?.paddedToMinKb && (
+                      <div className="text-[10px] text-sky-700 dark:text-sky-300 font-medium leading-snug pt-0.5">
+                        Padded to meet the {minKb} KB minimum floor without blurring pixels.
+                      </div>
+                    )}
                   </div>
 
                   <div>
@@ -6322,10 +6404,20 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                             type="button"
                             onClick={() => setShowExportChecks(true)}
                             className="inline-flex items-center gap-1 font-bold text-emerald-800 dark:text-emerald-300 bg-emerald-500/15 border border-emerald-500/40 px-2 py-0.5 rounded text-[11px] cursor-pointer hover:bg-emerald-500/25 transition shadow-2xs"
-                            title="Validated: exact pixel resolution and byte size match Bangladesh portal requirements"
+                            title={selectedPreset?.portalExactSpecsVerified === false
+                              ? 'Local preparation preset bounds matched (confirm circular specs on portal)'
+                              : 'Validated: exact pixel resolution and byte size match portal requirements'}
                           >
                             <CheckCircle2 className="w-3.5 h-3.5 text-emerald-600" />
-                            <span>{selectedPreset?.id?.includes('bank') ? 'BB Verified' : 'Teletalk Verified'}</span>
+                            <span>
+                              {selectedPreset?.portalExactSpecsVerified === false
+                                ? 'Preset Checked'
+                                : selectedPreset?.id?.includes('bank')
+                                  ? 'BB Verified'
+                                  : /(teletalk|nsi|minland|bcs|bpsc|dpe|ntrca|dgme|medical)/.test(selectedPreset?.id || '')
+                                    ? 'Teletalk Verified'
+                                    : 'Portal Specs Met'}
+                            </span>
                           </button>
                         ) : isGujaratPoliceActive && processedResult ? (
                           processedResult.sizeBytes <= 14500 ? (
@@ -6381,7 +6473,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                           </button>
                         )
                       ) : (
-                        <span className="text-[11px] text-muted-foreground font-mono">{compactStudio ? 'Awaiting image' : 'Ready to process'}</span>
+                        <span className="text-[11px] text-muted-foreground font-mono">Awaiting upload</span>
                       )}
                     </div>
                   </div>
@@ -6475,10 +6567,19 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                     type="button"
                     disabled={(compactStudio && !processedResult) || isProcessing}
                     onClick={() => {
-                      if (processedResult) {
+                      if (!processedResult) {
+                        fileInputRef.current?.click();
+                        return;
+                      }
+                      const hasExportIssues = !processedResult.withinTargetBounds || inspectExport(processedResult, exportRule).length > 0 || (selectedPreset && inspectExport(processedResult, selectedPreset).length > 0);
+                      const needsSpecialConfirm =
+                        (selectedPreset?.requiresPhysicalSlate === true && targetType === 'photo' && !slateConfirmed) ||
+                        (isUpssscActive && targetType === 'signature' && !upssscConfirmed) ||
+                        (isTnpscActive && ((targetType === 'photo' && !tnpscPhotoConfirmed) || (targetType === 'signature' && !tnpscSignConfirmed)));
+                      if (hasExportIssues || needsSpecialConfirm) {
                         setShowExportChecks(true);
                       } else {
-                        fileInputRef.current?.click();
+                        handleDownload();
                       }
                     }}
                     className="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-primary text-primary-foreground font-bold shadow-md shadow-primary/20 hover:opacity-95 active:scale-98 transition text-xs sm:text-sm cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"

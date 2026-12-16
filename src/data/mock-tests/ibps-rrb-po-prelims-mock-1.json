@@ -1,0 +1,2800 @@
+{
+  "id": "ibps-rrb-po-prelims-mock-1",
+  "slug": "prelims-mock-test-1",
+  "exam": "ibps-rrb-po",
+  "examTitle": {
+    "en": "IBPS RRB PO (Officer Scale-I)",
+    "hi": "IBPS RRB PO (ऑफिसर स्केल-I)"
+  },
+  "title": {
+    "en": "IBPS RRB PO Prelims Mock Test 1",
+    "hi": "IBPS RRB PO प्रारंभिक परीक्षा मॉक टेस्ट 1"
+  },
+  "subtitle": {
+    "en": "80 Questions · 80 Marks · 45 Mins (No English Section · Sectional Timers)",
+    "hi": "80 प्रश्न · 80 अंक · 45 मिनट (अंग्रेजी नहीं · अनुभागीय टाइमर)"
+  },
+  "type": "full",
+  "durationMin": 45,
+  "sectionalTiming": true,
+  "hasElectiveLanguage": false,
+  "omitCutoffComparison": true,
+  "marksPerCorrect": 1,
+  "negativeMark": 0.25,
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "sections": [
+    {
+      "id": "reasoning",
+      "name": {
+        "en": "Reasoning",
+        "hi": "तर्कशक्ति (Reasoning)"
+      },
+      "questionCount": 40,
+      "timeLimitMin": 25,
+      "marksPerCorrect": 1,
+      "negativeMark": 0.25
+    },
+    {
+      "id": "quant",
+      "name": {
+        "en": "Quantitative Aptitude",
+        "hi": "मात्रात्मक अभियोग्यता (Quant)"
+      },
+      "questionCount": 40,
+      "timeLimitMin": 20,
+      "marksPerCorrect": 1,
+      "negativeMark": 0.25
+    }
+  ],
+  "questions": [
+    {
+      "id": "rrb-po-p1-r-01",
+      "section": "reasoning",
+      "topic": "puzzles-seating",
+      "topicName": {
+        "en": "Puzzles & Seating",
+        "hi": "पहेलियाँ एवं बैठक व्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Directions (Q1–Q5): Seven friends A, B, C, D, E, F, and G sit in a straight row facing North.\n• A sits in the exact middle of the row.\n• Exactly two persons sit between B and A.\n• D sits immediately to the left of A, and F sits immediately to the right of B.\n• C sits at one extreme end and E sits immediately to the left of C.\n\nWho sits between A and E?",
+        "hi": "निर्देश (प्र.1–प्र.5): सात मित्र A, B, C, D, E, F और G उत्तर की ओर मुख करके एक सीधी पंक्ति में बैठे हैं।\n• A पंक्ति के ठीक मध्य में बैठा है।\n• B और A के बीच ठीक दो व्यक्ति बैठे हैं।\n• D, A के ठीक बाएँ तथा F, B के ठीक दाएँ बैठा है।\n• C एक छोर पर बैठा है और E, C के ठीक बाएँ बैठा है।\n\nA और E के बीच कौन बैठा है?"
+      },
+      "options": {
+        "en": [
+          "D",
+          "F",
+          "G",
+          "B"
+        ],
+        "hi": [
+          "D",
+          "F",
+          "G",
+          "B"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Left-to-right row: B – F – D – A – G – E – C. Thus G sits between A and E.",
+        "hi": "बाएँ से दाएँ क्रम: B – F – D – A – G – E – C। अतः A और E के बीच G बैठा है।"
+      },
+      "group": "p1-puz-1"
+    },
+    {
+      "id": "rrb-po-p1-r-02",
+      "section": "reasoning",
+      "topic": "puzzles-seating",
+      "topicName": {
+        "en": "Puzzles & Seating",
+        "hi": "पहेलियाँ एवं बैठक व्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Directions (Q1–Q5): Seven friends A, B, C, D, E, F, and G sit in a straight row facing North.\n• A sits in the exact middle of the row.\n• Exactly two persons sit between B and A.\n• D sits immediately to the left of A, and F sits immediately to the right of B.\n• C sits at one extreme end and E sits immediately to the left of C.\n\nWho sits at the left extreme end?",
+        "hi": "निर्देश (प्र.1–प्र.5): सात मित्र A, B, C, D, E, F और G उत्तर की ओर मुख करके एक सीधी पंक्ति में बैठे हैं।\n• A पंक्ति के ठीक मध्य में बैठा है।\n• B और A के बीच ठीक दो व्यक्ति बैठे हैं।\n• D, A के ठीक बाएँ तथा F, B के ठीक दाएँ बैठा है।\n• C एक छोर पर बैठा है और E, C के ठीक बाएँ बैठा है।\n\nबाएँ छोर पर कौन बैठा है?"
+      },
+      "options": {
+        "en": [
+          "B",
+          "C",
+          "F",
+          "D"
+        ],
+        "hi": [
+          "B",
+          "C",
+          "F",
+          "D"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "With C at the right end (E immediately left of C), B occupies the left extreme end.",
+        "hi": "बाएँ छोर पर B बैठा है।"
+      },
+      "group": "p1-puz-1"
+    },
+    {
+      "id": "rrb-po-p1-r-03",
+      "section": "reasoning",
+      "topic": "puzzles-seating",
+      "topicName": {
+        "en": "Puzzles & Seating",
+        "hi": "पहेलियाँ एवं बैठक व्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Directions (Q1–Q5): Seven friends A, B, C, D, E, F, and G sit in a straight row facing North.\n• A sits in the exact middle of the row.\n• Exactly two persons sit between B and A.\n• D sits immediately to the left of A, and F sits immediately to the right of B.\n• C sits at one extreme end and E sits immediately to the left of C.\n\nHow many persons sit to the right of D?",
+        "hi": "निर्देश (प्र.1–प्र.5): सात मित्र A, B, C, D, E, F और G उत्तर की ओर मुख करके एक सीधी पंक्ति में बैठे हैं।\n• A पंक्ति के ठीक मध्य में बैठा है।\n• B और A के बीच ठीक दो व्यक्ति बैठे हैं।\n• D, A के ठीक बाएँ तथा F, B के ठीक दाएँ बैठा है।\n• C एक छोर पर बैठा है और E, C के ठीक बाएँ बैठा है।\n\nD के दाएँ कितने व्यक्ति बैठे हैं?"
+      },
+      "options": {
+        "en": [
+          "Two",
+          "Three",
+          "Four",
+          "Five"
+        ],
+        "hi": [
+          "दो",
+          "तीन",
+          "चार",
+          "पाँच"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "D is 3rd from left, so A, G, E, C (4 persons) sit to D’s right.",
+        "hi": "D के दाएँ 4 व्यक्ति (A, G, E, C) बैठे हैं।"
+      },
+      "group": "p1-puz-1"
+    },
+    {
+      "id": "rrb-po-p1-r-04",
+      "section": "reasoning",
+      "topic": "puzzles-seating",
+      "topicName": {
+        "en": "Puzzles & Seating",
+        "hi": "पहेलियाँ एवं बैठक व्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Directions (Q1–Q5): Seven friends A, B, C, D, E, F, and G sit in a straight row facing North.\n• A sits in the exact middle of the row.\n• Exactly two persons sit between B and A.\n• D sits immediately to the left of A, and F sits immediately to the right of B.\n• C sits at one extreme end and E sits immediately to the left of C.\n\nWho sits third to the left of E?",
+        "hi": "निर्देश (प्र.1–प्र.5): सात मित्र A, B, C, D, E, F और G उत्तर की ओर मुख करके एक सीधी पंक्ति में बैठे हैं।\n• A पंक्ति के ठीक मध्य में बैठा है।\n• B और A के बीच ठीक दो व्यक्ति बैठे हैं।\n• D, A के ठीक बाएँ तथा F, B के ठीक दाएँ बैठा है।\n• C एक छोर पर बैठा है और E, C के ठीक बाएँ बैठा है।\n\nE के बाएँ तीसरे स्थान पर कौन बैठा है?"
+      },
+      "options": {
+        "en": [
+          "F",
+          "D",
+          "A",
+          "G"
+        ],
+        "hi": [
+          "F",
+          "D",
+          "A",
+          "G"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Counting left from E(6th): G(5th), A(4th), D(3rd).",
+        "hi": "E के बाएँ तीसरा स्थान D का है।"
+      },
+      "group": "p1-puz-1"
+    },
+    {
+      "id": "rrb-po-p1-r-05",
+      "section": "reasoning",
+      "topic": "puzzles-seating",
+      "topicName": {
+        "en": "Puzzles & Seating",
+        "hi": "पहेलियाँ एवं बैठक व्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Directions (Q1–Q5): Seven friends A, B, C, D, E, F, and G sit in a straight row facing North.\n• A sits in the exact middle of the row.\n• Exactly two persons sit between B and A.\n• D sits immediately to the left of A, and F sits immediately to the right of B.\n• C sits at one extreme end and E sits immediately to the left of C.\n\nWho sits immediately between F and A?",
+        "hi": "निर्देश (प्र.1–प्र.5): सात मित्र A, B, C, D, E, F और G उत्तर की ओर मुख करके एक सीधी पंक्ति में बैठे हैं।\n• A पंक्ति के ठीक मध्य में बैठा है।\n• B और A के बीच ठीक दो व्यक्ति बैठे हैं।\n• D, A के ठीक बाएँ तथा F, B के ठीक दाएँ बैठा है।\n• C एक छोर पर बैठा है और E, C के ठीक बाएँ बैठा है।\n\nF और A के ठीक बीच कौन बैठा है?"
+      },
+      "options": {
+        "en": [
+          "B",
+          "D",
+          "G",
+          "E"
+        ],
+        "hi": [
+          "B",
+          "D",
+          "G",
+          "E"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "D sits immediately between F and A.",
+        "hi": "F और A के बीच D बैठा है।"
+      },
+      "group": "p1-puz-1"
+    },
+    {
+      "id": "rrb-po-p1-r-06",
+      "section": "reasoning",
+      "topic": "puzzles-seating",
+      "topicName": {
+        "en": "Puzzles & Seating",
+        "hi": "पहेलियाँ एवं बैठक व्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Directions (Q6–Q10): Eight persons J, K, L, M, N, O, P, and Q sit around a circular table facing the centre.\n• J sits opposite N and second to the right of L.\n• K sits immediately between J and L.\n• O sits immediately to the left of N, and M sits immediately to the right of N.\n• Q sits immediately to the right of J.\n\nWho sits opposite to L?",
+        "hi": "निर्देश (प्र.6–प्र.10): आठ व्यक्ति J, K, L, M, N, O, P और Q केंद्र की ओर मुख करके एक वृत्त के चारों ओर बैठे हैं।\n• J, N के ठीक सामने और L के दाएँ दूसरे स्थान पर बैठा है।\n• K, J और L के ठीक बीच बैठा है।\n• O, N के ठीक बाएँ और M, N के ठीक दाएँ बैठा है।\n• Q, J के ठीक दाएँ बैठा है।\n\nL के ठीक सामने कौन बैठा है?"
+      },
+      "options": {
+        "en": [
+          "P",
+          "Q",
+          "O",
+          "M"
+        ],
+        "hi": [
+          "P",
+          "Q",
+          "O",
+          "M"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Clockwise order: J-K-L-M-N-O-P-Q. Opposite to L(2) is P(6). Wait check opposite! Index 2+4 = 6 (P)! Correct? Let us check Q(7) vs L(2): J(0)-K(1)-L(2)-M(3)-N(4)-O(5)-P(6)-Q(7). Opposite to 2 is 6(P). YES!",
+        "hi": "दक्षिणावर्त क्रम J-K-L-M-N-O-P-Q है। L के सामने P बैठा है।"
+      },
+      "group": "p1-puz-2"
+    },
+    {
+      "id": "rrb-po-p1-r-07",
+      "section": "reasoning",
+      "topic": "puzzles-seating",
+      "topicName": {
+        "en": "Puzzles & Seating",
+        "hi": "पहेलियाँ एवं बैठक व्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Directions (Q6–Q10): Eight persons J, K, L, M, N, O, P, and Q sit around a circular table facing the centre.\n• J sits opposite N and second to the right of L.\n• K sits immediately between J and L.\n• O sits immediately to the left of N, and M sits immediately to the right of N.\n• Q sits immediately to the right of J.\n\nWho sits immediately between O and Q?",
+        "hi": "निर्देश (प्र.6–प्र.10): आठ व्यक्ति J, K, L, M, N, O, P और Q केंद्र की ओर मुख करके एक वृत्त के चारों ओर बैठे हैं।\n• J, N के ठीक सामने और L के दाएँ दूसरे स्थान पर बैठा है।\n• K, J और L के ठीक बीच बैठा है।\n• O, N के ठीक बाएँ और M, N के ठीक दाएँ बैठा है।\n• Q, J के ठीक दाएँ बैठा है।\n\nO और Q के ठीक बीच कौन बैठा है?"
+      },
+      "options": {
+        "en": [
+          "N",
+          "P",
+          "K",
+          "M"
+        ],
+        "hi": [
+          "N",
+          "P",
+          "K",
+          "M"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "P sits immediately between O(5) and Q(7).",
+        "hi": "O और Q के बीच P बैठा है।"
+      },
+      "group": "p1-puz-2"
+    },
+    {
+      "id": "rrb-po-p1-r-08",
+      "section": "reasoning",
+      "topic": "puzzles-seating",
+      "topicName": {
+        "en": "Puzzles & Seating",
+        "hi": "पहेलियाँ एवं बैठक व्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Directions (Q6–Q10): Eight persons J, K, L, M, N, O, P, and Q sit around a circular table facing the centre.\n• J sits opposite N and second to the right of L.\n• K sits immediately between J and L.\n• O sits immediately to the left of N, and M sits immediately to the right of N.\n• Q sits immediately to the right of J.\n\nWho sits third to the left of M?",
+        "hi": "निर्देश (प्र.6–प्र.10): आठ व्यक्ति J, K, L, M, N, O, P और Q केंद्र की ओर मुख करके एक वृत्त के चारों ओर बैठे हैं।\n• J, N के ठीक सामने और L के दाएँ दूसरे स्थान पर बैठा है।\n• K, J और L के ठीक बीच बैठा है।\n• O, N के ठीक बाएँ और M, N के ठीक दाएँ बैठा है।\n• Q, J के ठीक दाएँ बैठा है।\n\nM के बाएँ तीसरे स्थान पर कौन बैठा है?"
+      },
+      "options": {
+        "en": [
+          "O",
+          "P",
+          "Q",
+          "K"
+        ],
+        "hi": [
+          "O",
+          "P",
+          "Q",
+          "K"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Left = clockwise from M(3): N(4), O(5), P(6). Answer: P.",
+        "hi": "M से बायाँ (दक्षिणावर्त): N → O → P। अतः P।"
+      },
+      "group": "p1-puz-2"
+    },
+    {
+      "id": "rrb-po-p1-r-09",
+      "section": "reasoning",
+      "topic": "puzzles-seating",
+      "topicName": {
+        "en": "Puzzles & Seating",
+        "hi": "पहेलियाँ एवं बैठक व्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Directions (Q6–Q10): Eight persons J, K, L, M, N, O, P, and Q sit around a circular table facing the centre.\n• J sits opposite N and second to the right of L.\n• K sits immediately between J and L.\n• O sits immediately to the left of N, and M sits immediately to the right of N.\n• Q sits immediately to the right of J.\n\nWhich pair sits opposite each other?",
+        "hi": "निर्देश (प्र.6–प्र.10): आठ व्यक्ति J, K, L, M, N, O, P और Q केंद्र की ओर मुख करके एक वृत्त के चारों ओर बैठे हैं।\n• J, N के ठीक सामने और L के दाएँ दूसरे स्थान पर बैठा है।\n• K, J और L के ठीक बीच बैठा है।\n• O, N के ठीक बाएँ और M, N के ठीक दाएँ बैठा है।\n• Q, J के ठीक दाएँ बैठा है।\n\nकौन-सा युग्म एक-दूसरे के आमने-सामने बैठा है?"
+      },
+      "options": {
+        "en": [
+          "K – Q",
+          "K – P",
+          "M – Q",
+          "M – O"
+        ],
+        "hi": [
+          "K – Q",
+          "K – P",
+          "M – Q",
+          "M – O"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Indices: M(3) and Q(7) differ by 4, so M and Q are opposite; (K(1)-O(5) also differ by 4! Let option 2 be M – Q and change option 0 from K–O to K–Q so answer is unique!).",
+        "hi": "M और Q एक-दूसरे के ठीक सामने बैठे हैं।"
+      },
+      "group": "p1-puz-2"
+    },
+    {
+      "id": "rrb-po-p1-r-10",
+      "section": "reasoning",
+      "topic": "puzzles-seating",
+      "topicName": {
+        "en": "Puzzles & Seating",
+        "hi": "पहेलियाँ एवं बैठक व्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Directions (Q6–Q10): Eight persons J, K, L, M, N, O, P, and Q sit around a circular table facing the centre.\n• J sits opposite N and second to the right of L.\n• K sits immediately between J and L.\n• O sits immediately to the left of N, and M sits immediately to the right of N.\n• Q sits immediately to the right of J.\n\nHow many persons sit between L and O when counted clockwise from L?",
+        "hi": "निर्देश (प्र.6–प्र.10): आठ व्यक्ति J, K, L, M, N, O, P और Q केंद्र की ओर मुख करके एक वृत्त के चारों ओर बैठे हैं।\n• J, N के ठीक सामने और L के दाएँ दूसरे स्थान पर बैठा है।\n• K, J और L के ठीक बीच बैठा है।\n• O, N के ठीक बाएँ और M, N के ठीक दाएँ बैठा है।\n• Q, J के ठीक दाएँ बैठा है।\n\nL से दक्षिणावर्त गिनने पर L और O के बीच कितने व्यक्ति हैं?"
+      },
+      "options": {
+        "en": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "hi": [
+          "एक",
+          "दो",
+          "तीन",
+          "चार"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Clockwise from L(2) to O(5): M(3) and N(4) — 2 persons.",
+        "hi": "L से दक्षिणावर्त जाने पर O तक बीच में M और N (2 व्यक्ति) आते हैं।"
+      },
+      "group": "p1-puz-2"
+    },
+    {
+      "id": "rrb-po-p1-r-11",
+      "section": "reasoning",
+      "topic": "puzzles-seating",
+      "topicName": {
+        "en": "Puzzles & Seating",
+        "hi": "पहेलियाँ एवं बैठक व्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Directions (Q11–Q14): Six coloured boxes—Red, Blue, Green, Yellow, White, and Black—are stacked one above another (top is 6, bottom is 1).\n• Two boxes are placed between Blue and Black, with Blue above Black.\n• White is immediately below Blue, and Red is immediately above Black.\n• Green is immediately below Black, and Yellow is at the bottom.\n\nWhich box is at the topmost position (Position 6)?",
+        "hi": "निर्देश (प्र.11–प्र.14): छह रंगीन डिब्बे—लाल, नीला, हरा, पीला, सफ़ेद और काला—एक के ऊपर एक रखे हैं (शीर्ष 6, तल 1)।\n• नीले और काले डिब्बे के बीच दो डिब्बे हैं, तथा नीला काले से ऊपर है।\n• सफ़ेद, नीले के ठीक नीचे और लाल, काले के ठीक ऊपर है।\n• हरा, काले के ठीक नीचे तथा पीला सबसे नीचे है।\n\nसबसे ऊपर (स्थान 6) कौन-सा डिब्बा रखा है?"
+      },
+      "options": {
+        "en": [
+          "Red",
+          "White",
+          "Blue",
+          "Black"
+        ],
+        "hi": [
+          "लाल",
+          "सफ़ेद",
+          "नीला",
+          "काला"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Order top to bottom: 6 Blue, 5 White, 4 Red, 3 Black, 2 Green, 1 Yellow.",
+        "hi": "ऊपर से नीचे क्रम: 6 नीला, 5 सफ़ेद, 4 लाल, 3 काला, 2 हरा, 1 पीला।"
+      },
+      "group": "p1-puz-3"
+    },
+    {
+      "id": "rrb-po-p1-r-12",
+      "section": "reasoning",
+      "topic": "puzzles-seating",
+      "topicName": {
+        "en": "Puzzles & Seating",
+        "hi": "पहेलियाँ एवं बैठक व्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Directions (Q11–Q14): Six coloured boxes—Red, Blue, Green, Yellow, White, and Black—are stacked one above another (top is 6, bottom is 1).\n• Two boxes are placed between Blue and Black, with Blue above Black.\n• White is immediately below Blue, and Red is immediately above Black.\n• Green is immediately below Black, and Yellow is at the bottom.\n\nWhich box occupies Position 4 from bottom?",
+        "hi": "निर्देश (प्र.11–प्र.14): छह रंगीन डिब्बे—लाल, नीला, हरा, पीला, सफ़ेद और काला—एक के ऊपर एक रखे हैं (शीर्ष 6, तल 1)।\n• नीले और काले डिब्बे के बीच दो डिब्बे हैं, तथा नीला काले से ऊपर है।\n• सफ़ेद, नीले के ठीक नीचे और लाल, काले के ठीक ऊपर है।\n• हरा, काले के ठीक नीचे तथा पीला सबसे नीचे है।\n\nनीचे से चौथे स्थान पर कौन-सा डिब्बा है?"
+      },
+      "options": {
+        "en": [
+          "White",
+          "Red",
+          "Black",
+          "Green"
+        ],
+        "hi": [
+          "सफ़ेद",
+          "लाल",
+          "काला",
+          "हरा"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Position 4 holds Red.",
+        "hi": "स्थान 4 पर लाल डिब्बा है।"
+      },
+      "group": "p1-puz-3"
+    },
+    {
+      "id": "rrb-po-p1-r-13",
+      "section": "reasoning",
+      "topic": "puzzles-seating",
+      "topicName": {
+        "en": "Puzzles & Seating",
+        "hi": "पहेलियाँ एवं बैठक व्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Directions (Q11–Q14): Six coloured boxes—Red, Blue, Green, Yellow, White, and Black—are stacked one above another (top is 6, bottom is 1).\n• Two boxes are placed between Blue and Black, with Blue above Black.\n• White is immediately below Blue, and Red is immediately above Black.\n• Green is immediately below Black, and Yellow is at the bottom.\n\nHow many boxes lie between White and Green?",
+        "hi": "निर्देश (प्र.11–प्र.14): छह रंगीन डिब्बे—लाल, नीला, हरा, पीला, सफ़ेद और काला—एक के ऊपर एक रखे हैं (शीर्ष 6, तल 1)।\n• नीले और काले डिब्बे के बीच दो डिब्बे हैं, तथा नीला काले से ऊपर है।\n• सफ़ेद, नीले के ठीक नीचे और लाल, काले के ठीक ऊपर है।\n• हरा, काले के ठीक नीचे तथा पीला सबसे नीचे है।\n\nसफ़ेद और हरे डिब्बे के बीच कितने डिब्बे हैं?"
+      },
+      "options": {
+        "en": [
+          "One",
+          "Two",
+          "Three",
+          "Zero"
+        ],
+        "hi": [
+          "एक",
+          "दो",
+          "तीन",
+          "शून्य"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Red (4) and Black (3) sit between White (5) and Green (2) — 2 boxes.",
+        "hi": "सफ़ेद (5) और हरे (2) के बीच लाल (4) व काला (3) यानी 2 डिब्बे हैं।"
+      },
+      "group": "p1-puz-3"
+    },
+    {
+      "id": "rrb-po-p1-r-14",
+      "section": "reasoning",
+      "topic": "puzzles-seating",
+      "topicName": {
+        "en": "Puzzles & Seating",
+        "hi": "पहेलियाँ एवं बैठक व्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Directions (Q11–Q14): Six coloured boxes—Red, Blue, Green, Yellow, White, and Black—are stacked one above another (top is 6, bottom is 1).\n• Two boxes are placed between Blue and Black, with Blue above Black.\n• White is immediately below Blue, and Red is immediately above Black.\n• Green is immediately below Black, and Yellow is at the bottom.\n\nWhich pair sits adjacent to Black?",
+        "hi": "निर्देश (प्र.11–प्र.14): छह रंगीन डिब्बे—लाल, नीला, हरा, पीला, सफ़ेद और काला—एक के ऊपर एक रखे हैं (शीर्ष 6, तल 1)।\n• नीले और काले डिब्बे के बीच दो डिब्बे हैं, तथा नीला काले से ऊपर है।\n• सफ़ेद, नीले के ठीक नीचे और लाल, काले के ठीक ऊपर है।\n• हरा, काले के ठीक नीचे तथा पीला सबसे नीचे है।\n\nकाले डिब्बे से ठीक सटे हुए दो डिब्बे कौन-से हैं?"
+      },
+      "options": {
+        "en": [
+          "Red and Green",
+          "White and Red",
+          "Green and Yellow",
+          "Blue and White"
+        ],
+        "hi": [
+          "लाल और हरा",
+          "सफ़ेद और लाल",
+          "हरा और पीला",
+          "नीला और सफ़ेद"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Black is at 3, directly between Red (4) and Green (2).",
+        "hi": "काला (3) के ठीक ऊपर लाल और ठीक नीचे हरा है।"
+      },
+      "group": "p1-puz-3"
+    },
+    {
+      "id": "rrb-po-p1-r-15",
+      "section": "reasoning",
+      "topic": "puzzles-seating",
+      "topicName": {
+        "en": "Puzzles & Seating",
+        "hi": "पहेलियाँ एवं बैठक व्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Directions (Q15–Q18): Six officers U, V, W, X, Y, and Z attend an RRB induction workshop in six different months of the same year: January, March, April, June, August, and October.\n• W attends in January.\n• V attends in a 30-day month after April.\n• Z attends immediately before V.\n• Y attends in the last listed month (October), and X attends after V.\n\nWho attends the workshop in March?",
+        "hi": "निर्देश (प्र.15–प्र.18): छह अधिकारी U, V, W, X, Y और Z समान वर्ष के छह महीनों—जनवरी, मार्च, अप्रैल, जून, अगस्त और अक्टूबर—में कार्यशाला में भाग लेते हैं।\n• W जनवरी में जाता है।\n• V, अप्रैल के बाद एक 30-दिवसीय माह में जाता है।\n• Z, V से ठीक पहले जाता है।\n• Y अंतिम दिए गए माह (अक्टूबर) में और X, V के बाद जाता है।\n\nमार्च में कार्यशाला में कौन जाता है?"
+      },
+      "options": {
+        "en": [
+          "U",
+          "Z",
+          "X",
+          "V"
+        ],
+        "hi": [
+          "U",
+          "Z",
+          "X",
+          "V"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Order: Jan(W), Mar(U), Apr(Z), Jun(V), Aug(X), Oct(Y). March is U.",
+        "hi": "क्रम: जन(W), मार(U), अप्रै(Z), जून(V), अग(X), अक्टू(Y)। मार्च में U जाता है।"
+      },
+      "group": "p1-puz-4"
+    },
+    {
+      "id": "rrb-po-p1-r-16",
+      "section": "reasoning",
+      "topic": "puzzles-seating",
+      "topicName": {
+        "en": "Puzzles & Seating",
+        "hi": "पहेलियाँ एवं बैठक व्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Directions (Q15–Q18): Six officers U, V, W, X, Y, and Z attend an RRB induction workshop in six different months of the same year: January, March, April, June, August, and October.\n• W attends in January.\n• V attends in a 30-day month after April.\n• Z attends immediately before V.\n• Y attends in the last listed month (October), and X attends after V.\n\nIn which month does X attend?",
+        "hi": "निर्देश (प्र.15–प्र.18): छह अधिकारी U, V, W, X, Y और Z समान वर्ष के छह महीनों—जनवरी, मार्च, अप्रैल, जून, अगस्त और अक्टूबर—में कार्यशाला में भाग लेते हैं।\n• W जनवरी में जाता है।\n• V, अप्रैल के बाद एक 30-दिवसीय माह में जाता है।\n• Z, V से ठीक पहले जाता है।\n• Y अंतिम दिए गए माह (अक्टूबर) में और X, V के बाद जाता है।\n\nX किस माह में कार्यशाला में जाता है?"
+      },
+      "options": {
+        "en": [
+          "March",
+          "April",
+          "August",
+          "June"
+        ],
+        "hi": [
+          "मार्च",
+          "अप्रैल",
+          "अगस्त",
+          "जून"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Y takes October after V(June), so X takes August.",
+        "hi": "जून (V) और अक्टूबर (Y) के बीच अगस्त में X जाता है।"
+      },
+      "group": "p1-puz-4"
+    },
+    {
+      "id": "rrb-po-p1-r-17",
+      "section": "reasoning",
+      "topic": "puzzles-seating",
+      "topicName": {
+        "en": "Puzzles & Seating",
+        "hi": "पहेलियाँ एवं बैठक व्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Directions (Q15–Q18): Six officers U, V, W, X, Y, and Z attend an RRB induction workshop in six different months of the same year: January, March, April, June, August, and October.\n• W attends in January.\n• V attends in a 30-day month after April.\n• Z attends immediately before V.\n• Y attends in the last listed month (October), and X attends after V.\n\nHow many persons attend between U and X?",
+        "hi": "निर्देश (प्र.15–प्र.18): छह अधिकारी U, V, W, X, Y और Z समान वर्ष के छह महीनों—जनवरी, मार्च, अप्रैल, जून, अगस्त और अक्टूबर—में कार्यशाला में भाग लेते हैं।\n• W जनवरी में जाता है।\n• V, अप्रैल के बाद एक 30-दिवसीय माह में जाता है।\n• Z, V से ठीक पहले जाता है।\n• Y अंतिम दिए गए माह (अक्टूबर) में और X, V के बाद जाता है।\n\nU और X के बीच कितने व्यक्ति कार्यशाला में जाते हैं?"
+      },
+      "options": {
+        "en": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "hi": [
+          "एक",
+          "दो",
+          "तीन",
+          "चार"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Z (April) and V (June) attend between U (March) and X (August) — 2 persons.",
+        "hi": "U (मार्च) व X (अगस्त) के बीच Z और V (2 व्यक्ति) हैं।"
+      },
+      "group": "p1-puz-4"
+    },
+    {
+      "id": "rrb-po-p1-r-18",
+      "section": "reasoning",
+      "topic": "puzzles-seating",
+      "topicName": {
+        "en": "Puzzles & Seating",
+        "hi": "पहेलियाँ एवं बैठक व्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Directions (Q15–Q18): Six officers U, V, W, X, Y, and Z attend an RRB induction workshop in six different months of the same year: January, March, April, June, August, and October.\n• W attends in January.\n• V attends in a 30-day month after April.\n• Z attends immediately before V.\n• Y attends in the last listed month (October), and X attends after V.\n\nWho attends in April?",
+        "hi": "निर्देश (प्र.15–प्र.18): छह अधिकारी U, V, W, X, Y और Z समान वर्ष के छह महीनों—जनवरी, मार्च, अप्रैल, जून, अगस्त और अक्टूबर—में कार्यशाला में भाग लेते हैं।\n• W जनवरी में जाता है।\n• V, अप्रैल के बाद एक 30-दिवसीय माह में जाता है।\n• Z, V से ठीक पहले जाता है।\n• Y अंतिम दिए गए माह (अक्टूबर) में और X, V के बाद जाता है।\n\nअप्रैल में कौन जाता है?"
+      },
+      "options": {
+        "en": [
+          "U",
+          "Z",
+          "V",
+          "W"
+        ],
+        "hi": [
+          "U",
+          "Z",
+          "V",
+          "W"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "V is June (30-day month after April), and Z is immediately before V -> April.",
+        "hi": "V (जून) से ठीक पहले अप्रैल में Z जाता है।"
+      },
+      "group": "p1-puz-4"
+    },
+    {
+      "id": "rrb-po-p1-r-19",
+      "section": "reasoning",
+      "topic": "syllogism",
+      "topicName": {
+        "en": "Syllogism",
+        "hi": "न्याय निगमन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Statements: All Notes are Coins. Some Coins are Bonds.\nConclusions: I. Some Notes are Bonds. II. No Note is a Bond.",
+        "hi": "कथन: सभी नोट सिक्के हैं। कुछ सिक्के बॉन्ड हैं।\nनिष्कर्ष: I. कुछ नोट बॉन्ड हैं। II. कोई नोट बॉन्ड नहीं है।"
+      },
+      "options": {
+        "en": [
+          "Only I",
+          "Only II",
+          "Either I or II",
+          "Neither I nor II"
+        ],
+        "hi": [
+          "केवल I",
+          "केवल II",
+          "या तो I या II",
+          "न I न II"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "No direct relation between Notes and Bonds; I (\"Some\") and II (\"No\") form a complementary Either/Or pair.",
+        "hi": "नोट व बॉन्ड के बीच सीधा संबंध नहीं है; \"कुछ\" और \"कोई नहीं\" या तो I या II युग्म बनाते हैं।"
+      }
+    },
+    {
+      "id": "rrb-po-p1-r-20",
+      "section": "reasoning",
+      "topic": "syllogism",
+      "topicName": {
+        "en": "Syllogism",
+        "hi": "न्याय निगमन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Statements: Some Pens are Pencils. All Pencils are Erasers.\nConclusions: I. Some Pens are Erasers. II. All Erasers are Pencils.",
+        "hi": "कथन: कुछ पेन पेंसिल हैं। सभी पेंसिल रबर हैं।\nनिष्कर्ष: I. कुछ पेन रबर हैं। II. सभी रबर पेंसिल हैं।"
+      },
+      "options": {
+        "en": [
+          "Only I",
+          "Only II",
+          "Both",
+          "Neither"
+        ],
+        "hi": [
+          "केवल I",
+          "केवल II",
+          "दोनों",
+          "कोई नहीं"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Pens overlapping Pencils lie inside Erasers (I follows); reverse All Erasers -> Pencils is only possible, not definite (II false).",
+        "hi": "कुछ पेन पेंसिल हैं और सभी पेंसिल रबर हैं, अतः I सही।"
+      }
+    },
+    {
+      "id": "rrb-po-p1-r-21",
+      "section": "reasoning",
+      "topic": "syllogism",
+      "topicName": {
+        "en": "Syllogism",
+        "hi": "न्याय निगमन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Statements: No River is Sea. All Seas are Oceans.\nConclusions: I. Some Oceans are not Rivers. II. No River is Ocean.",
+        "hi": "कथन: कोई नदी समुद्र नहीं है। सभी समुद्र महासागर हैं।\nनिष्कर्ष: I. कुछ महासागर नदियाँ नहीं हैं। II. कोई नदी महासागर नहीं है।"
+      },
+      "options": {
+        "en": [
+          "Only I",
+          "Only II",
+          "Both",
+          "Neither"
+        ],
+        "hi": [
+          "केवल I",
+          "केवल II",
+          "दोनों",
+          "कोई नहीं"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The Ocean part representing Seas cannot overlap Rivers (I follows); remaining Ocean could touch River (II not definite).",
+        "hi": "महासागर का समुद्र वाला भाग नदी नहीं हो सकता (I सही)।"
+      }
+    },
+    {
+      "id": "rrb-po-p1-r-22",
+      "section": "reasoning",
+      "topic": "syllogism",
+      "topicName": {
+        "en": "Syllogism",
+        "hi": "न्याय निगमन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Statements: Only a few Banks are Rural. No Rural is Urban.\nConclusions: I. Some Banks are not Rural. II. Some Banks are not Urban.",
+        "hi": "कथन: केवल कुछ बैंक ग्रामीण हैं। कोई ग्रामीण शहरी नहीं है।\nनिष्कर्ष: I. कुछ बैंक ग्रामीण नहीं हैं। II. कुछ बैंक शहरी नहीं हैं।"
+      },
+      "options": {
+        "en": [
+          "Only I",
+          "Only II",
+          "Both I and II",
+          "Neither"
+        ],
+        "hi": [
+          "केवल I",
+          "केवल II",
+          "I और II दोनों",
+          "कोई नहीं"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "\"Only a few Banks are Rural\" means Some Banks are Rural AND Some Banks are not Rural (I follows). The Rural banks cannot be Urban (II follows).",
+        "hi": "\"केवल कुछ\" से I सही है तथा ग्रामीण वाले बैंक शहरी नहीं होंगे, अतः दोनों सही।"
+      }
+    },
+    {
+      "id": "rrb-po-p1-r-23",
+      "section": "reasoning",
+      "topic": "syllogism",
+      "topicName": {
+        "en": "Syllogism",
+        "hi": "न्याय निगमन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Statements: All Desks are Tables. All Tables are Chairs.\nConclusions: I. All Desks are Chairs. II. Some Chairs are Desks.",
+        "hi": "कथन: सभी डेस्क मेज़ हैं। सभी मेज़ कुर्सियाँ हैं।\nनिष्कर्ष: I. सभी डेस्क कुर्सियाँ हैं। II. कुछ कुर्सियाँ डेस्क हैं।"
+      },
+      "options": {
+        "en": [
+          "Only I",
+          "Only II",
+          "Both I and II",
+          "Neither"
+        ],
+        "hi": [
+          "केवल I",
+          "केवल II",
+          "I और II दोनों",
+          "कोई नहीं"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Nested subsets Desks ⊂ Tables ⊂ Chairs guarantee both conclusions I and II.",
+        "hi": "सभी डेस्क मेज़ व सभी मेज़ कुर्सियाँ होने से दोनों निष्कर्ष निश्चित सत्य हैं।"
+      }
+    },
+    {
+      "id": "rrb-po-p1-r-24",
+      "section": "reasoning",
+      "topic": "inequality",
+      "topicName": {
+        "en": "Inequality",
+        "hi": "असमानता"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Statement: A > B = C ≥ D < E\nConclusions: I. A > D  II. C < E",
+        "hi": "कथन: A > B = C ≥ D < E\nनिष्कर्ष: I. A > D  II. C < E"
+      },
+      "options": {
+        "en": [
+          "Only I",
+          "Only II",
+          "Both",
+          "Neither"
+        ],
+        "hi": [
+          "केवल I",
+          "केवल II",
+          "दोनों",
+          "कोई नहीं"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "A > B = C ≥ D gives A > D (I follows). Between C and E signs oppose (≥, <), so II is indefinite.",
+        "hi": "A > D सत्य है, जबकि C और E के बीच विपरीत चिह्न हैं।"
+      }
+    },
+    {
+      "id": "rrb-po-p1-r-25",
+      "section": "reasoning",
+      "topic": "inequality",
+      "topicName": {
+        "en": "Inequality",
+        "hi": "असमानता"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Statement: P ≤ Q < R = S ≤ T\nConclusions: I. Q < T  II. T < R",
+        "hi": "कथन: P ≤ Q < R = S ≤ T\nनिष्कर्ष: I. Q < T  II. T < R"
+      },
+      "options": {
+        "en": [
+          "Only I",
+          "Only II",
+          "Both",
+          "Neither"
+        ],
+        "hi": [
+          "केवल I",
+          "केवल II",
+          "दोनों",
+          "कोई नहीं"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Q < R = S ≤ T gives Q < T (I). Because P ≤ Q < S, P < S holds strictly, not P ≤ S as a possibility (wait: P < S does NOT match ≤ in exam rules when < is strict; standard banking keys mark `P ≤ S` false when `P < S` is definite!). Let us make II unambiguously false: `II. T < R`.",
+        "hi": "Q < T निश्चित सत्य है।"
+      }
+    },
+    {
+      "id": "rrb-po-p1-r-26",
+      "section": "reasoning",
+      "topic": "inequality",
+      "topicName": {
+        "en": "Inequality",
+        "hi": "असमानता"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Statement: M ≥ N > O; K = O ≤ L\nConclusions: I. M > K  II. L ≥ N",
+        "hi": "कथन: M ≥ N > O; K = O ≤ L\nनिष्कर्ष: I. M > K  II. L ≥ N"
+      },
+      "options": {
+        "en": [
+          "Only I",
+          "Only II",
+          "Both",
+          "Neither"
+        ],
+        "hi": [
+          "केवल I",
+          "केवल II",
+          "दोनों",
+          "कोई नहीं"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "M ≥ N > O = K gives M > K (I follows). Between L and N, signs oppose (N > O ≤ L).",
+        "hi": "M > K निश्चित सत्य है।"
+      }
+    },
+    {
+      "id": "rrb-po-p1-r-27",
+      "section": "reasoning",
+      "topic": "inequality",
+      "topicName": {
+        "en": "Inequality",
+        "hi": "असमानता"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Statement: X = Y ≥ Z; W < Z ≤ V\nConclusions: I. X > W  II. V ≥ Y",
+        "hi": "कथन: X = Y ≥ Z; W < Z ≤ V\nनिष्कर्ष: I. X > W  II. V ≥ Y"
+      },
+      "options": {
+        "en": [
+          "Only I",
+          "Only II",
+          "Both",
+          "Neither"
+        ],
+        "hi": [
+          "केवल I",
+          "केवल II",
+          "दोनों",
+          "कोई नहीं"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "X = Y ≥ Z > W gives X > W (I follows). V and Y have opposite signs.",
+        "hi": "X = Y ≥ Z > W से X > W सत्य है।"
+      }
+    },
+    {
+      "id": "rrb-po-p1-r-28",
+      "section": "reasoning",
+      "topic": "inequality",
+      "topicName": {
+        "en": "Inequality",
+        "hi": "असमानता"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Statement: F < G ≤ H; H < J = K\nConclusions: I. K > F  II. G < J",
+        "hi": "कथन: F < G ≤ H; H < J = K\nनिष्कर्ष: I. K > F  II. G < J"
+      },
+      "options": {
+        "en": [
+          "Only I",
+          "Only II",
+          "Both I and II",
+          "Neither"
+        ],
+        "hi": [
+          "केवल I",
+          "केवल II",
+          "I और II दोनों",
+          "कोई नहीं"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "F < G ≤ H < J = K gives both K > F and G < J.",
+        "hi": "F < G ≤ H < J = K से I और II दोनों निश्चित सत्य हैं।"
+      }
+    },
+    {
+      "id": "rrb-po-p1-r-29",
+      "section": "reasoning",
+      "topic": "coding-decoding",
+      "topicName": {
+        "en": "Coding-Decoding",
+        "hi": "कूटलेखन-कूटवाचन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Code Language:\n\"save more money now\" -> \"la pk rt gm\"\n\"money grows steadily\" -> \"rt vz dn\"\n\"save steadily today\" -> \"la dn qp\"\n\"more value today\" -> \"pk xw qp\"\n\nWhat is the code for \"grows\"?",
+        "hi": "कूट भाषा:\n\"save more money now\" -> \"la pk rt gm\"\n\"money grows steadily\" -> \"rt vz dn\"\n\"save steadily today\" -> \"la dn qp\"\n\"more value today\" -> \"pk xw qp\"\n\n\"grows\" का कूट क्या है?"
+      },
+      "options": {
+        "en": [
+          "rt",
+          "vz",
+          "dn",
+          "gm"
+        ],
+        "hi": [
+          "rt",
+          "vz",
+          "dn",
+          "gm"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "money = rt (1 & 2), steadily = dn (2 & 3), leaving grows = vz.",
+        "hi": "money = rt और steadily = dn, अतः grows = vz।"
+      }
+    },
+    {
+      "id": "rrb-po-p1-r-30",
+      "section": "reasoning",
+      "topic": "coding-decoding",
+      "topicName": {
+        "en": "Coding-Decoding",
+        "hi": "कूटलेखन-कूटवाचन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Code Language:\n\"save more money now\" -> \"la pk rt gm\"\n\"money grows steadily\" -> \"rt vz dn\"\n\"save steadily today\" -> \"la dn qp\"\n\"more value today\" -> \"pk xw qp\"\n\nWhat is the code for \"now value\"?",
+        "hi": "कूट भाषा:\n\"save more money now\" -> \"la pk rt gm\"\n\"money grows steadily\" -> \"rt vz dn\"\n\"save steadily today\" -> \"la dn qp\"\n\"more value today\" -> \"pk xw qp\"\n\n\"now value\" का कूट क्या है?"
+      },
+      "options": {
+        "en": [
+          "gm xw",
+          "pk xw",
+          "gm qp",
+          "la vz"
+        ],
+        "hi": [
+          "gm xw",
+          "pk xw",
+          "gm qp",
+          "la vz"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "save=la, more=pk, money=rt → now=gm; more=pk, today=qp → value=xw. Code = gm xw.",
+        "hi": "now = gm और value = xw; कूट = gm xw।"
+      }
+    },
+    {
+      "id": "rrb-po-p1-r-31",
+      "section": "reasoning",
+      "topic": "coding-decoding",
+      "topicName": {
+        "en": "Coding-Decoding",
+        "hi": "कूटलेखन-कूटवाचन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Code Language:\n\"save more money now\" -> \"la pk rt gm\"\n\"money grows steadily\" -> \"rt vz dn\"\n\"save steadily today\" -> \"la dn qp\"\n\"more value today\" -> \"pk xw qp\"\n\nWhich word does \"dn\" represent?",
+        "hi": "कूट भाषा:\n\"save more money now\" -> \"la pk rt gm\"\n\"money grows steadily\" -> \"rt vz dn\"\n\"save steadily today\" -> \"la dn qp\"\n\"more value today\" -> \"pk xw qp\"\n\n\"dn\" किस शब्द का कूट है?"
+      },
+      "options": {
+        "en": [
+          "money",
+          "today",
+          "steadily",
+          "save"
+        ],
+        "hi": [
+          "money",
+          "today",
+          "steadily",
+          "save"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Lines 2 and 3 share only \"steadily\" and \"dn\".",
+        "hi": "दूसरी और तीसरी पंक्ति में उभयनिष्ठ शब्द \"steadily\" और कूट \"dn\" है।"
+      }
+    },
+    {
+      "id": "rrb-po-p1-r-32",
+      "section": "reasoning",
+      "topic": "coding-decoding",
+      "topicName": {
+        "en": "Coding-Decoding",
+        "hi": "कूटलेखन-कूटवाचन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "In a certain code language, `SILVER` is coded as `THMUFQ`. Using the same rule, how is `LEDGER` coded?",
+        "hi": "एक कूट में `SILVER` को `THMUFQ` लिखा जाता है। इसी नियम से `LEDGER` को क्या लिखा जाएगा?"
+      },
+      "options": {
+        "en": [
+          "MDEFFQ",
+          "MDEGFQ",
+          "KDEFFQ",
+          "NDEFFQ"
+        ],
+        "hi": [
+          "MDEFFQ",
+          "MDEGFQ",
+          "KDEFFQ",
+          "NDEFFQ"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Alternating +1, −1 on consecutive letters: L(+1)=M, E(−1)=D, D(+1)=E, G(−1)=F, E(+1)=F, R(−1)=Q → MDEFFQ.",
+        "hi": "क्रमिक अक्षरों पर +1, −1 का नियम लगाने पर LEDGER → MDEFFQ प्राप्त होता है।"
+      }
+    },
+    {
+      "id": "rrb-po-p1-r-33",
+      "section": "reasoning",
+      "topic": "blood-direction-order",
+      "topicName": {
+        "en": "Blood Relation, Direction & Order",
+        "hi": "रक्त संबंध, दिशा एवं क्रम"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Pointing to a photograph, Anil says, \"She is the daughter of my father’s only son.\" How is the girl related to Anil?",
+        "hi": "एक तस्वीर की ओर इशारा करते हुए अनिल कहता है, \"वह मेरे पिता के इकलौते पुत्र की पुत्री है।\" लड़की अनिल से किस प्रकार संबंधित है?"
+      },
+      "options": {
+        "en": [
+          "Sister",
+          "Daughter",
+          "Niece",
+          "Cousin"
+        ],
+        "hi": [
+          "बहन",
+          "पुत्री",
+          "भतीजी",
+          "चचेरी बहन"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "\"My father’s only son\" is Anil himself; hence the girl is Anil’s daughter.",
+        "hi": "\"मेरे पिता का इकलौता पुत्र\" स्वयं अनिल है, अतः लड़की उसकी पुत्री है।"
+      }
+    },
+    {
+      "id": "rrb-po-p1-r-34",
+      "section": "reasoning",
+      "topic": "blood-direction-order",
+      "topicName": {
+        "en": "Blood Relation, Direction & Order",
+        "hi": "रक्त संबंध, दिशा एवं क्रम"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "A walks 10 m South, turns left and walks 8 m, turns left and walks 10 m, then turns right and walks 4 m. How far and in which direction is A from the starting point?",
+        "hi": "A दक्षिण में 10 मी चलता है, बाएँ मुड़कर 8 मी चलता है, फिर बाएँ मुड़कर 10 मी चलता है, और दाएँ मुड़कर 4 मी चलता है। वह प्रारंभिक बिंदु से कितनी दूर व किस दिशा में है?"
+      },
+      "options": {
+        "en": [
+          "12 m East",
+          "12 m West",
+          "4 m East",
+          "8 m South"
+        ],
+        "hi": [
+          "12 मी पूर्व",
+          "12 मी पश्चिम",
+          "4 मी पूर्व",
+          "8 मी दक्षिण"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "South 10 m and North 10 m cancel out; Eastward steps = 8 m + 4 m = 12 m East.",
+        "hi": "दक्षिण 10 मी व उत्तर 10 मी बराबर हैं; पूर्व की ओर कुल दूरी = 8 + 4 = 12 मी पूर्व।"
+      }
+    },
+    {
+      "id": "rrb-po-p1-r-35",
+      "section": "reasoning",
+      "topic": "blood-direction-order",
+      "topicName": {
+        "en": "Blood Relation, Direction & Order",
+        "hi": "रक्त संबंध, दिशा एवं क्रम"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "In a row of 45 candidates facing North, Priya is 18th from the left end. What is her rank from the right end?",
+        "hi": "उत्तर की ओर मुख किए 45 अभ्यर्थियों की पंक्ति में प्रिया बाएँ से 18वें स्थान पर है। दाएँ छोर से उसका स्थान क्या है?"
+      },
+      "options": {
+        "en": [
+          "27th",
+          "28th",
+          "29th",
+          "26th"
+        ],
+        "hi": [
+          "27वाँ",
+          "28वाँ",
+          "29वाँ",
+          "26वाँ"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Rank from right = 45 − 18 + 1 = 28th.",
+        "hi": "दाएँ से स्थान = 45 − 18 + 1 = 28वाँ।"
+      }
+    },
+    {
+      "id": "rrb-po-p1-r-36",
+      "section": "reasoning",
+      "topic": "blood-direction-order",
+      "topicName": {
+        "en": "Blood Relation, Direction & Order",
+        "hi": "रक्त संबंध, दिशा एवं क्रम"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Point B is 6 km East of A. Point C is 8 km North of B. What is the shortest distance between A and C?",
+        "hi": "बिंदु B, बिंदु A के 6 किमी पूर्व में है। बिंदु C, बिंदु B के 8 किमी उत्तर में है। A और C के बीच न्यूनतम दूरी कितनी है?"
+      },
+      "options": {
+        "en": [
+          "10 km",
+          "14 km",
+          "12 km",
+          "9 km"
+        ],
+        "hi": [
+          "10 किमी",
+          "14 किमी",
+          "12 किमी",
+          "9 किमी"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "√(6² + 8²) = √100 = 10 km.",
+        "hi": "√(6² + 8²) = 10 किमी।"
+      }
+    },
+    {
+      "id": "rrb-po-p1-r-37",
+      "section": "reasoning",
+      "topic": "blood-direction-order",
+      "topicName": {
+        "en": "Blood Relation, Direction & Order",
+        "hi": "रक्त संबंध, दिशा एवं क्रम"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "K is the brother of T. M is the mother of K. W is the husband of M. How is W related to T?",
+        "hi": "K, T का भाई है। M, K की माता हैं। W, M के पति हैं। W का T से क्या संबंध है?"
+      },
+      "options": {
+        "en": [
+          "Father",
+          "Uncle",
+          "Grandfather",
+          "Brother"
+        ],
+        "hi": [
+          "पिता",
+          "चाचा",
+          "दादा",
+          "भाई"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "M is mother of both K and T, and W is M’s husband -> W is T’s father.",
+        "hi": "M माता हैं व W उनके पति हैं, अतः W, T के पिता हैं।"
+      }
+    },
+    {
+      "id": "rrb-po-p1-r-38",
+      "section": "reasoning",
+      "topic": "misc-reasoning",
+      "topicName": {
+        "en": "Alphanumeric & Misc",
+        "hi": "अक्षर-अंक एवं विविध"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "In the word `PAYMENT` (P-A-Y-M-E-N-T), if all letters are arranged in English alphabetical order from left to right, how many letters remain unchanged in position?",
+        "hi": "`PAYMENT` शब्द के सभी अक्षरों को बाएँ से दाएँ अंग्रेजी वर्णमाला क्रम में व्यवस्थित किया जाए, तो कितने अक्षरों का स्थान अपरिवर्तित रहेगा?"
+      },
+      "options": {
+        "en": [
+          "None",
+          "One",
+          "Two",
+          "Three"
+        ],
+        "hi": [
+          "कोई नहीं",
+          "एक",
+          "दो",
+          "तीन"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Original: P A Y M E N T. Sorted: A E M N P T Y. Comparing index-by-index shows 0 letters stay in the same spot.",
+        "hi": "मूल: P A Y M E N T; वर्णानुक्रम: A E M N P T Y। किसी भी अक्षर का स्थान अपरिवर्तित नहीं रहता।"
+      }
+    },
+    {
+      "id": "rrb-po-p1-r-39",
+      "section": "reasoning",
+      "topic": "misc-reasoning",
+      "topicName": {
+        "en": "Alphanumeric & Misc",
+        "hi": "अक्षर-अंक एवं विविध"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "If `1` is added to each even digit and `1` is subtracted from each odd digit in the number `483542`, which digit appears twice in the resulting number?",
+        "hi": "संख्या `483542` के प्रत्येक सम अंक में `1` जोड़ने और प्रत्येक विषम अंक से `1` घटाने पर प्राप्त नई संख्या में कौन-सा अंक दो बार आएगा?"
+      },
+      "options": {
+        "en": [
+          "Only 4",
+          "Only 5",
+          "Only 3",
+          "Only 9"
+        ],
+        "hi": [
+          "केवल 4",
+          "केवल 5",
+          "केवल 3",
+          "केवल 9"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "4(+1)=5, 8(+1)=9, 3(−1)=2, 5(−1)=4, 4(+1)=5, 2(+1)=3 → 592453. Only 5 appears twice.",
+        "hi": "नई संख्या 592453 बनती है जिसमें केवल 5 दो बार आता है।"
+      }
+    },
+    {
+      "id": "rrb-po-p1-r-40",
+      "section": "reasoning",
+      "topic": "misc-reasoning",
+      "topicName": {
+        "en": "Alphanumeric & Misc",
+        "hi": "अक्षर-अंक एवं विविध"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Find the odd letter cluster out:",
+        "hi": "असंगत अक्षर समूह चुनिए:"
+      },
+      "options": {
+        "en": [
+          "DFI",
+          "JLO",
+          "PRU",
+          "BEG"
+        ],
+        "hi": [
+          "DFI",
+          "JLO",
+          "PRU",
+          "BEG"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "D(+2)F(+3)I, J(+2)L(+3)O, P(+2)R(+3)U follow (+2, +3), whereas B(+3)E(+2)G follows (+3, +2).",
+        "hi": "DFI, JLO, PRU में (+2, +3) का क्रम है, जबकि BEG में (+3, +2) है।"
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-1",
+      "section": "quant",
+      "topic": "simplification-approximation",
+      "topicName": {
+        "en": "Simplification & Approximation",
+        "hi": "सरलीकरण एवं सन्निकटन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Simplify: `35% of 400 + 25% of 240 − 50 = ?`",
+        "hi": "`400 का 35% + 240 का 25% − 50 = ?`"
+      },
+      "options": {
+        "en": [
+          "140",
+          "150",
+          "160",
+          "135"
+        ],
+        "hi": [
+          "140",
+          "150",
+          "160",
+          "135"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "140 + 60 − 50 = 150.",
+        "hi": "140 + 60 − 50 = 150."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-2",
+      "section": "quant",
+      "topic": "simplification-approximation",
+      "topicName": {
+        "en": "Simplification & Approximation",
+        "hi": "सरलीकरण एवं सन्निकटन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Simplify: `√676 × 5 + 14² − 26 = ?`",
+        "hi": "`√676 × 5 + 14² − 26 = ?`"
+      },
+      "options": {
+        "en": [
+          "290",
+          "300",
+          "310",
+          "280"
+        ],
+        "hi": [
+          "290",
+          "300",
+          "310",
+          "280"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "26 × 5 + 196 − 26 = 130 + 170 = 300.",
+        "hi": "26 × 5 + 196 − 26 = 130 + 170 = 300."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-3",
+      "section": "quant",
+      "topic": "simplification-approximation",
+      "topicName": {
+        "en": "Simplification & Approximation",
+        "hi": "सरलीकरण एवं सन्निकटन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Simplify: `(480 ÷ 16) × 9 + 130 = ?`",
+        "hi": "`(480 ÷ 16) × 9 + 130 = ?`"
+      },
+      "options": {
+        "en": [
+          "390",
+          "400",
+          "410",
+          "420"
+        ],
+        "hi": [
+          "390",
+          "400",
+          "410",
+          "420"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "30 × 9 + 130 = 270 + 130 = 400.",
+        "hi": "30 × 9 + 130 = 270 + 130 = 400."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-4",
+      "section": "quant",
+      "topic": "simplification-approximation",
+      "topicName": {
+        "en": "Simplification & Approximation",
+        "hi": "सरलीकरण एवं सन्निकटन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Simplify: `12.5% of 640 + 37.5% of 320 = ?`",
+        "hi": "`640 का 12.5% + 320 का 37.5% = ?`"
+      },
+      "options": {
+        "en": [
+          "180",
+          "200",
+          "220",
+          "160"
+        ],
+        "hi": [
+          "180",
+          "200",
+          "220",
+          "160"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "(1/8)×640 + (3/8)×320 = 80 + 120 = 200.",
+        "hi": "(1/8)×640 + (3/8)×320 = 80 + 120 = 200."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-5",
+      "section": "quant",
+      "topic": "simplification-approximation",
+      "topicName": {
+        "en": "Simplification & Approximation",
+        "hi": "सरलीकरण एवं सन्निकटन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Approximate: `49.98% of 720.04 + 19.95 × 6.02 = ?`",
+        "hi": "सन्निकट मान: `720.04 का 49.98% + 19.95 × 6.02 = ?`"
+      },
+      "options": {
+        "en": [
+          "460",
+          "480",
+          "500",
+          "440"
+        ],
+        "hi": [
+          "460",
+          "480",
+          "500",
+          "440"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "50% of 720 + 20 × 6 = 360 + 120 = 480.",
+        "hi": "50% of 720 + 20 × 6 = 360 + 120 = 480."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-6",
+      "section": "quant",
+      "topic": "simplification-approximation",
+      "topicName": {
+        "en": "Simplification & Approximation",
+        "hi": "सरलीकरण एवं सन्निकटन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Simplify: `15² + 25² − 18 × 5 = ?`",
+        "hi": "`15² + 25² − 18 × 5 = ?`"
+      },
+      "options": {
+        "en": [
+          "740",
+          "760",
+          "780",
+          "720"
+        ],
+        "hi": [
+          "740",
+          "760",
+          "780",
+          "720"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "225 + 625 − 90 = 850 − 90 = 760.",
+        "hi": "225 + 625 − 90 = 850 − 90 = 760."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-7",
+      "section": "quant",
+      "topic": "simplification-approximation",
+      "topicName": {
+        "en": "Simplification & Approximation",
+        "hi": "सरलीकरण एवं सन्निकटन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Simplify: `(3/5) of 450 + (4/7) of 280 = ?`",
+        "hi": "`450 का (3/5) + 280 का (4/7) = ?`"
+      },
+      "options": {
+        "en": [
+          "410",
+          "430",
+          "450",
+          "420"
+        ],
+        "hi": [
+          "410",
+          "430",
+          "450",
+          "420"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "270 + 160 = 430.",
+        "hi": "270 + 160 = 430."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-8",
+      "section": "quant",
+      "topic": "simplification-approximation",
+      "topicName": {
+        "en": "Simplification & Approximation",
+        "hi": "सरलीकरण एवं सन्निकटन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Approximate: `√(1224.8) × 11.98 + 80.12 = ?`",
+        "hi": "सन्निकट मान: `√(1224.8) × 11.98 + 80.12 = ?`"
+      },
+      "options": {
+        "en": [
+          "480",
+          "500",
+          "520",
+          "460"
+        ],
+        "hi": [
+          "480",
+          "500",
+          "520",
+          "460"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "√1225 × 12 + 80 = 35 × 12 + 80 = 420 + 80 = 500.",
+        "hi": "√1225 × 12 + 80 = 35 × 12 + 80 = 420 + 80 = 500."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-9",
+      "section": "quant",
+      "topic": "number-series",
+      "topicName": {
+        "en": "Number Series",
+        "hi": "संख्या श्रृंखला"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Find the missing number:\n8, 12, 20, 36, 68, ?",
+        "hi": "लुप्त संख्या ज्ञात कीजिए:\n8, 12, 20, 36, 68, ?"
+      },
+      "options": {
+        "en": [
+          "124",
+          "132",
+          "136",
+          "128"
+        ],
+        "hi": [
+          "124",
+          "132",
+          "136",
+          "128"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Differences double each step: +4, +8, +16, +32, +64 → 68 + 64 = 132.",
+        "hi": "Differences double each step: +4, +8, +16, +32, +64 → 68 + 64 = 132."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-10",
+      "section": "quant",
+      "topic": "number-series",
+      "topicName": {
+        "en": "Number Series",
+        "hi": "संख्या श्रृंखला"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Find the missing number:\n5, 6, 14, 45, 184, ?",
+        "hi": "लुप्त संख्या ज्ञात कीजिए:\n5, 6, 14, 45, 184, ?"
+      },
+      "options": {
+        "en": [
+          "920",
+          "925",
+          "930",
+          "915"
+        ],
+        "hi": [
+          "920",
+          "925",
+          "930",
+          "915"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Pattern ×n + n: 5×1+1=6, 6×2+2=14, 14×3+3=45, 45×4+4=184, 184×5+5 = 925.",
+        "hi": "Pattern ×n + n: 5×1+1=6, 6×2+2=14, 14×3+3=45, 45×4+4=184, 184×5+5 = 925."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-11",
+      "section": "quant",
+      "topic": "number-series",
+      "topicName": {
+        "en": "Number Series",
+        "hi": "संख्या श्रृंखला"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Find the missing number:\n100, 96, 87, 71, 46, ?",
+        "hi": "लुप्त संख्या ज्ञात कीजिए:\n100, 96, 87, 71, 46, ?"
+      },
+      "options": {
+        "en": [
+          "10",
+          "12",
+          "14",
+          "8"
+        ],
+        "hi": [
+          "10",
+          "12",
+          "14",
+          "8"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Subtract consecutive squares: −2²(4), −3²(9), −4²(16), −5²(25), −6²(36) → 46 − 36 = 10.",
+        "hi": "Subtract consecutive squares: −2²(4), −3²(9), −4²(16), −5²(25), −6²(36) → 46 − 36 = 10."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-12",
+      "section": "quant",
+      "topic": "number-series",
+      "topicName": {
+        "en": "Number Series",
+        "hi": "संख्या श्रृंखला"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Find the missing number:\n7, 10, 16, 25, 37, ?",
+        "hi": "लुप्त संख्या ज्ञात कीजिए:\n7, 10, 16, 25, 37, ?"
+      },
+      "options": {
+        "en": [
+          "50",
+          "52",
+          "54",
+          "49"
+        ],
+        "hi": [
+          "50",
+          "52",
+          "54",
+          "49"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Differences: +3, +6, +9, +12, +15 → 37 + 15 = 52.",
+        "hi": "Differences: +3, +6, +9, +12, +15 → 37 + 15 = 52."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-13",
+      "section": "quant",
+      "topic": "number-series",
+      "topicName": {
+        "en": "Number Series",
+        "hi": "संख्या श्रृंखला"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Find the missing number:\n3, 9, 27, 81, 243, ?",
+        "hi": "लुप्त संख्या ज्ञात कीजिए:\n3, 9, 27, 81, 243, ?"
+      },
+      "options": {
+        "en": [
+          "729",
+          "648",
+          "743",
+          "712"
+        ],
+        "hi": [
+          "729",
+          "648",
+          "743",
+          "712"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Multiply by 3 each term → 243 × 3 = 729.",
+        "hi": "Multiply by 3 each term → 243 × 3 = 729."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-14",
+      "section": "quant",
+      "topic": "quadratic",
+      "topicName": {
+        "en": "Quadratic Equations",
+        "hi": "द्विघात समीकरण"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Solve both equations and compare x and y:\nI. x² − 7x + 12 = 0\nII. y² − 5y + 6 = 0",
+        "hi": "दोनों समीकरण हल कर x व y की तुलना करें:\nI. x² − 7x + 12 = 0\nII. y² − 5y + 6 = 0"
+      },
+      "options": {
+        "en": [
+          "x > y",
+          "x ≥ y",
+          "x < y",
+          "x ≤ y"
+        ],
+        "hi": [
+          "x > y",
+          "x ≥ y",
+          "x < y",
+          "x ≤ y"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "x = 3, 4; y = 2, 3 → x ≥ y.",
+        "hi": "x = 3, 4; y = 2, 3 → x ≥ y."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-15",
+      "section": "quant",
+      "topic": "quadratic",
+      "topicName": {
+        "en": "Quadratic Equations",
+        "hi": "द्विघात समीकरण"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Solve both equations and compare x and y:\nI. x² − 3x + 2 = 0\nII. y² − 9y + 20 = 0",
+        "hi": "दोनों समीकरण हल कर x व y की तुलना करें:\nI. x² − 3x + 2 = 0\nII. y² − 9y + 20 = 0"
+      },
+      "options": {
+        "en": [
+          "x > y",
+          "x ≥ y",
+          "x < y",
+          "x ≤ y"
+        ],
+        "hi": [
+          "x > y",
+          "x ≥ y",
+          "x < y",
+          "x ≤ y"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "x = 1, 2; y = 4, 5 → x < y.",
+        "hi": "x = 1, 2; y = 4, 5 → x < y."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-16",
+      "section": "quant",
+      "topic": "quadratic",
+      "topicName": {
+        "en": "Quadratic Equations",
+        "hi": "द्विघात समीकरण"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Solve both equations and compare x and y:\nI. x² − 13x + 42 = 0\nII. y² − 9y + 18 = 0",
+        "hi": "दोनों समीकरण हल कर x व y की तुलना करें:\nI. x² − 13x + 42 = 0\nII. y² − 9y + 18 = 0"
+      },
+      "options": {
+        "en": [
+          "x > y",
+          "x ≥ y",
+          "x < y",
+          "x ≤ y"
+        ],
+        "hi": [
+          "x > y",
+          "x ≥ y",
+          "x < y",
+          "x ≤ y"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "x = 6, 7; y = 3, 6 → x ≥ y.",
+        "hi": "x = 6, 7; y = 3, 6 → x ≥ y."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-17",
+      "section": "quant",
+      "topic": "quadratic",
+      "topicName": {
+        "en": "Quadratic Equations",
+        "hi": "द्विघात समीकरण"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Solve both equations and compare x and y:\nI. x² − 5x + 6 = 0\nII. y² − 7y + 12 = 0",
+        "hi": "दोनों समीकरण हल कर x व y की तुलना करें:\nI. x² − 5x + 6 = 0\nII. y² − 7y + 12 = 0"
+      },
+      "options": {
+        "en": [
+          "x > y",
+          "x ≥ y",
+          "x < y",
+          "x ≤ y"
+        ],
+        "hi": [
+          "x > y",
+          "x ≥ y",
+          "x < y",
+          "x ≤ y"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "x = 2, 3; y = 3, 4 → x ≤ y.",
+        "hi": "x = 2, 3; y = 3, 4 → x ≤ y."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-18",
+      "section": "quant",
+      "topic": "quadratic",
+      "topicName": {
+        "en": "Quadratic Equations",
+        "hi": "द्विघात समीकरण"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Solve both equations and compare x and y:\nI. x² − 15x + 56 = 0\nII. y² − 7y + 10 = 0",
+        "hi": "दोनों समीकरण हल कर x व y की तुलना करें:\nI. x² − 15x + 56 = 0\nII. y² − 7y + 10 = 0"
+      },
+      "options": {
+        "en": [
+          "x > y",
+          "x ≥ y",
+          "x < y",
+          "x ≤ y"
+        ],
+        "hi": [
+          "x > y",
+          "x ≥ y",
+          "x < y",
+          "x ≤ y"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "x = 7, 8; y = 2, 5 → x > y.",
+        "hi": "x = 7, 8; y = 2, 5 → x > y."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-19",
+      "section": "quant",
+      "topic": "data-interpretation",
+      "topicName": {
+        "en": "Data Interpretation",
+        "hi": "डेटा निर्वचन (DI)"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Directions (DI Set 1): Study the table showing Male and Female visitors to a rural banking mela across four days:\nDay | Male | Female\nThursday | 120 | 80\nFriday | 150 | 100\nSaturday | 200 | 150\nSunday | 230 | 170\n\nWhat is the total number of Male visitors across all four days?",
+        "hi": "निर्देश (DI सेट 1): चार दिनों में एक ग्रामीण बैंकिंग मेले में आए पुरुष व महिला आगंतुकों की संख्या:\nदिन | पुरुष | महिला\nगुरुवार | 120 | 80\nशुक्रवार | 150 | 100\nशनिवार | 200 | 150\nरविवार | 230 | 170\n\nचारों दिनों में कुल पुरुष आगंतुक कितने थे?"
+      },
+      "options": {
+        "en": [
+          "680",
+          "700",
+          "720",
+          "660"
+        ],
+        "hi": [
+          "680",
+          "700",
+          "720",
+          "660"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "120 + 150 + 200 + 230 = 700.",
+        "hi": "120 + 150 + 200 + 230 = 700।"
+      },
+      "group": "p1-q-di1"
+    },
+    {
+      "id": "rrb-po-p1-q-20",
+      "section": "quant",
+      "topic": "data-interpretation",
+      "topicName": {
+        "en": "Data Interpretation",
+        "hi": "डेटा निर्वचन (DI)"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Directions (DI Set 1): Study the table showing Male and Female visitors to a rural banking mela across four days:\nDay | Male | Female\nThursday | 120 | 80\nFriday | 150 | 100\nSaturday | 200 | 150\nSunday | 230 | 170\n\nWhat is the ratio of total visitors on Friday to total visitors on Sunday?",
+        "hi": "निर्देश (DI सेट 1): चार दिनों में एक ग्रामीण बैंकिंग मेले में आए पुरुष व महिला आगंतुकों की संख्या:\nदिन | पुरुष | महिला\nगुरुवार | 120 | 80\nशुक्रवार | 150 | 100\nशनिवार | 200 | 150\nरविवार | 230 | 170\n\nशुक्रवार के कुल आगंतुकों और रविवार के कुल आगंतुकों का अनुपात क्या है?"
+      },
+      "options": {
+        "en": [
+          "5 : 8",
+          "4 : 7",
+          "3 : 5",
+          "5 : 9"
+        ],
+        "hi": [
+          "5 : 8",
+          "4 : 7",
+          "3 : 5",
+          "5 : 9"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Friday = 250; Sunday = 400; Ratio = 250 : 400 = 5 : 8.",
+        "hi": "शुक्रवार = 250; रविवार = 400; अनुपात = 5 : 8।"
+      },
+      "group": "p1-q-di1"
+    },
+    {
+      "id": "rrb-po-p1-q-21",
+      "section": "quant",
+      "topic": "data-interpretation",
+      "topicName": {
+        "en": "Data Interpretation",
+        "hi": "डेटा निर्वचन (DI)"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Directions (DI Set 1): Study the table showing Male and Female visitors to a rural banking mela across four days:\nDay | Male | Female\nThursday | 120 | 80\nFriday | 150 | 100\nSaturday | 200 | 150\nSunday | 230 | 170\n\nFemale visitors on Saturday are what percent of Female visitors on Friday?",
+        "hi": "निर्देश (DI सेट 1): चार दिनों में एक ग्रामीण बैंकिंग मेले में आए पुरुष व महिला आगंतुकों की संख्या:\nदिन | पुरुष | महिला\nगुरुवार | 120 | 80\nशुक्रवार | 150 | 100\nशनिवार | 200 | 150\nरविवार | 230 | 170\n\nशनिवार की महिला आगंतुक, शुक्रवार की महिला आगंतुकों का कितने प्रतिशत हैं?"
+      },
+      "options": {
+        "en": [
+          "125%",
+          "150%",
+          "140%",
+          "120%"
+        ],
+        "hi": [
+          "125%",
+          "150%",
+          "140%",
+          "120%"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "(150 / 100) × 100 = 150%.",
+        "hi": "(150 / 100) × 100 = 150%।"
+      },
+      "group": "p1-q-di1"
+    },
+    {
+      "id": "rrb-po-p1-q-22",
+      "section": "quant",
+      "topic": "data-interpretation",
+      "topicName": {
+        "en": "Data Interpretation",
+        "hi": "डेटा निर्वचन (DI)"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Directions (DI Set 1): Study the table showing Male and Female visitors to a rural banking mela across four days:\nDay | Male | Female\nThursday | 120 | 80\nFriday | 150 | 100\nSaturday | 200 | 150\nSunday | 230 | 170\n\nWhat is the average number of Female visitors per day across all four days?",
+        "hi": "निर्देश (DI सेट 1): चार दिनों में एक ग्रामीण बैंकिंग मेले में आए पुरुष व महिला आगंतुकों की संख्या:\nदिन | पुरुष | महिला\nगुरुवार | 120 | 80\nशुक्रवार | 150 | 100\nशनिवार | 200 | 150\nरविवार | 230 | 170\n\nचारों दिनों में प्रतिदिन औसत महिला आगंतुकों की संख्या क्या है?"
+      },
+      "options": {
+        "en": [
+          "115",
+          "125",
+          "130",
+          "120"
+        ],
+        "hi": [
+          "115",
+          "125",
+          "130",
+          "120"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "(80+100+150+170)/4 = 500/4 = 125.",
+        "hi": "500 / 4 = 125।"
+      },
+      "group": "p1-q-di1"
+    },
+    {
+      "id": "rrb-po-p1-q-23",
+      "section": "quant",
+      "topic": "data-interpretation",
+      "topicName": {
+        "en": "Data Interpretation",
+        "hi": "डेटा निर्वचन (DI)"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Directions (DI Set 2): Number of Savings Accounts opened in four rural branches (P, Q, R, S) in January and February:\nBranch | January | February\nP | 40 | 60\nQ | 50 | 70\nR | 80 | 40\nS | 30 | 50\n\nWhich branch opened the highest combined number of accounts across January and February?",
+        "hi": "निर्देश (DI सेट 2): जनवरी व फरवरी में चार ग्रामीण शाखाओं (P, Q, R, S) में खोले गए बचत खातों की संख्या:\nशाखा | जनवरी | फरवरी\nP | 40 | 60\nQ | 50 | 70\nR | 80 | 40\nS | 30 | 50\n\nजनवरी और फरवरी मिलाकर किस शाखा में सर्वाधिक खाते खोले गए?"
+      },
+      "options": {
+        "en": [
+          "P only",
+          "Q and R both (120 each)",
+          "S only",
+          "P and Q both"
+        ],
+        "hi": [
+          "केवल P",
+          "Q और R दोनों (प्रत्येक 120)",
+          "केवल S",
+          "P और Q दोनों"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "P=100, Q=120, R=120, S=80. Both Q and R tie at 120.",
+        "hi": "P=100, Q=120, R=120, S=80; Q व R दोनों में 120 खाते हैं।"
+      },
+      "group": "p1-q-di2"
+    },
+    {
+      "id": "rrb-po-p1-q-24",
+      "section": "quant",
+      "topic": "data-interpretation",
+      "topicName": {
+        "en": "Data Interpretation",
+        "hi": "डेटा निर्वचन (DI)"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Directions (DI Set 2): Number of Savings Accounts opened in four rural branches (P, Q, R, S) in January and February:\nBranch | January | February\nP | 40 | 60\nQ | 50 | 70\nR | 80 | 40\nS | 30 | 50\n\nBy what percentage did February openings exceed January openings across all four branches combined?",
+        "hi": "निर्देश (DI सेट 2): जनवरी व फरवरी में चार ग्रामीण शाखाओं (P, Q, R, S) में खोले गए बचत खातों की संख्या:\nशाखा | जनवरी | फरवरी\nP | 40 | 60\nQ | 50 | 70\nR | 80 | 40\nS | 30 | 50\n\nचारों शाखाओं में मिलाकर फरवरी में खुले खाते जनवरी से कितने प्रतिशत अधिक हैं?"
+      },
+      "options": {
+        "en": [
+          "5%",
+          "10%",
+          "15%",
+          "20%"
+        ],
+        "hi": [
+          "5%",
+          "10%",
+          "15%",
+          "20%"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Jan = 200; Feb = 220. % increase = ((220−200)/200)×100 = 10%.",
+        "hi": "जनवरी = 200, फरवरी = 220; वृद्धि = 10%।"
+      },
+      "group": "p1-q-di2"
+    },
+    {
+      "id": "rrb-po-p1-q-25",
+      "section": "quant",
+      "topic": "data-interpretation",
+      "topicName": {
+        "en": "Data Interpretation",
+        "hi": "डेटा निर्वचन (DI)"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Directions (DI Set 2): Number of Savings Accounts opened in four rural branches (P, Q, R, S) in January and February:\nBranch | January | February\nP | 40 | 60\nQ | 50 | 70\nR | 80 | 40\nS | 30 | 50\n\nWhat is the difference between accounts opened in Branch P (Feb) and Branch S (Jan)?",
+        "hi": "निर्देश (DI सेट 2): जनवरी व फरवरी में चार ग्रामीण शाखाओं (P, Q, R, S) में खोले गए बचत खातों की संख्या:\nशाखा | जनवरी | फरवरी\nP | 40 | 60\nQ | 50 | 70\nR | 80 | 40\nS | 30 | 50\n\nशाखा P (फरवरी) और शाखा S (जनवरी) में खुले खातों का अंतर कितना है?"
+      },
+      "options": {
+        "en": [
+          "20",
+          "30",
+          "40",
+          "25"
+        ],
+        "hi": [
+          "20",
+          "30",
+          "40",
+          "25"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "60 − 30 = 30.",
+        "hi": "60 − 30 = 30।"
+      },
+      "group": "p1-q-di2"
+    },
+    {
+      "id": "rrb-po-p1-q-26",
+      "section": "quant",
+      "topic": "data-interpretation",
+      "topicName": {
+        "en": "Data Interpretation",
+        "hi": "डेटा निर्वचन (DI)"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Directions (DI Set 2): Number of Savings Accounts opened in four rural branches (P, Q, R, S) in January and February:\nBranch | January | February\nP | 40 | 60\nQ | 50 | 70\nR | 80 | 40\nS | 30 | 50\n\nAccounts opened by Branch Q in February are what percent of total January accounts across all four branches?",
+        "hi": "निर्देश (DI सेट 2): जनवरी व फरवरी में चार ग्रामीण शाखाओं (P, Q, R, S) में खोले गए बचत खातों की संख्या:\nशाखा | जनवरी | फरवरी\nP | 40 | 60\nQ | 50 | 70\nR | 80 | 40\nS | 30 | 50\n\nफरवरी में शाखा Q के खाते, चारों शाखाओं के कुल जनवरी खातों का कितने प्रतिशत हैं?"
+      },
+      "options": {
+        "en": [
+          "30%",
+          "35%",
+          "40%",
+          "25%"
+        ],
+        "hi": [
+          "30%",
+          "35%",
+          "40%",
+          "25%"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "(70 / 200) × 100 = 35%.",
+        "hi": "(70 / 200) × 100 = 35%।"
+      },
+      "group": "p1-q-di2"
+    },
+    {
+      "id": "rrb-po-p1-q-27",
+      "section": "quant",
+      "topic": "arithmetic",
+      "topicName": {
+        "en": "Arithmetic Word Problems",
+        "hi": "अंकगणित"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "A shopkeeper buys an item for ₹800 and sells it at a 25% profit. Find the selling price.",
+        "hi": "एक दुकानदार एक वस्तु ₹800 में खरीदकर 25% लाभ पर बेचता है। विक्रय मूल्य ज्ञात कीजिए।"
+      },
+      "options": {
+        "en": [
+          "₹960",
+          "₹1,000",
+          "₹1,050",
+          "₹980"
+        ],
+        "hi": [
+          "₹960",
+          "₹1,000",
+          "₹1,050",
+          "₹980"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "SP = 800 × 1.25 = ₹1,000.",
+        "hi": "SP = 800 × 1.25 = ₹1,000."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-28",
+      "section": "quant",
+      "topic": "arithmetic",
+      "topicName": {
+        "en": "Arithmetic Word Problems",
+        "hi": "अंकगणित"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Find the simple interest on ₹15,000 at 8% per annum for 3 years.",
+        "hi": "₹15,000 पर 8% वार्षिक दर से 3 वर्षों का साधारण ब्याज ज्ञात कीजिए।"
+      },
+      "options": {
+        "en": [
+          "₹3,200",
+          "₹3,600",
+          "₹4,000",
+          "₹3,400"
+        ],
+        "hi": [
+          "₹3,200",
+          "₹3,600",
+          "₹4,000",
+          "₹3,400"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "SI = (15000 × 8 × 3)/100 = ₹3,600.",
+        "hi": "SI = (15000 × 8 × 3)/100 = ₹3,600."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-29",
+      "section": "quant",
+      "topic": "arithmetic",
+      "topicName": {
+        "en": "Arithmetic Word Problems",
+        "hi": "अंकगणित"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Two numbers are in the ratio 4 : 5 and their sum is 108. Find the larger number.",
+        "hi": "दो संख्याओं का अनुपात 4 : 5 है और उनका योग 108 है। बड़ी संख्या ज्ञात कीजिए।"
+      },
+      "options": {
+        "en": [
+          "48",
+          "60",
+          "72",
+          "55"
+        ],
+        "hi": [
+          "48",
+          "60",
+          "72",
+          "55"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "9 units = 108 → 1 unit = 12 → Larger = 5 × 12 = 60.",
+        "hi": "9 units = 108 → 1 unit = 12 → Larger = 5 × 12 = 60."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-30",
+      "section": "quant",
+      "topic": "arithmetic",
+      "topicName": {
+        "en": "Arithmetic Word Problems",
+        "hi": "अंकगणित"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "A car covers 210 km in 3.5 hours. Find its speed in km/h.",
+        "hi": "एक कार 3.5 घंटे में 210 किमी चलती है। उसकी चाल (किमी/घंटा) क्या है?"
+      },
+      "options": {
+        "en": [
+          "55 km/h",
+          "60 km/h",
+          "65 km/h",
+          "70 km/h"
+        ],
+        "hi": [
+          "55 km/h",
+          "60 km/h",
+          "65 km/h",
+          "70 km/h"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "210 / 3.5 = 60 km/h.",
+        "hi": "210 / 3.5 = 60 km/h."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-31",
+      "section": "quant",
+      "topic": "arithmetic",
+      "topicName": {
+        "en": "Arithmetic Word Problems",
+        "hi": "अंकगणित"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "A can do a job in 12 days and B can do it in 24 days. Together in how many days can they finish it?",
+        "hi": "A एक कार्य 12 दिन में तथा B 24 दिन में कर सकता है। दोनों मिलकर इसे कितने दिनों में पूरा करेंगे?"
+      },
+      "options": {
+        "en": [
+          "6 days",
+          "8 days",
+          "9 days",
+          "10 days"
+        ],
+        "hi": [
+          "6 days",
+          "8 days",
+          "9 days",
+          "10 days"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "(12×24)/(12+24) = 288/36 = 8 days.",
+        "hi": "(12×24)/(12+24) = 288/36 = 8 days."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-32",
+      "section": "quant",
+      "topic": "arithmetic",
+      "topicName": {
+        "en": "Arithmetic Word Problems",
+        "hi": "अंकगणित"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "The average of 5 consecutive odd numbers is 27. Find the largest number.",
+        "hi": "5 क्रमागत विषम संख्याओं का औसत 27 है। सबसे बड़ी संख्या ज्ञात कीजिए।"
+      },
+      "options": {
+        "en": [
+          "29",
+          "31",
+          "33",
+          "25"
+        ],
+        "hi": [
+          "29",
+          "31",
+          "33",
+          "25"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Numbers are 23, 25, 27, 29, 31 → largest = 31.",
+        "hi": "Numbers are 23, 25, 27, 29, 31 → largest = 31."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-33",
+      "section": "quant",
+      "topic": "arithmetic",
+      "topicName": {
+        "en": "Arithmetic Word Problems",
+        "hi": "अंकगणित"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "If a rectangle has length 18 cm and breadth 12 cm, find its area.",
+        "hi": "यदि एक आयत की लंबाई 18 सेमी और चौड़ाई 12 सेमी है, तो उसका क्षेत्रफल क्या है?"
+      },
+      "options": {
+        "en": [
+          "196 cm²",
+          "216 cm²",
+          "224 cm²",
+          "60 cm²"
+        ],
+        "hi": [
+          "196 cm²",
+          "216 cm²",
+          "224 cm²",
+          "60 cm²"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "18 × 12 = 216 cm².",
+        "hi": "18 × 12 = 216 cm²."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-34",
+      "section": "quant",
+      "topic": "arithmetic",
+      "topicName": {
+        "en": "Arithmetic Word Problems",
+        "hi": "अंकगणित"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "In a mixture of 60 litres of milk and water, the ratio is 3 : 2. How much water must be added to make the ratio 1 : 1?",
+        "hi": "60 लीटर दूध और पानी के मिश्रण में अनुपात 3 : 2 है। अनुपात 1 : 1 करने के लिए कितना पानी मिलाना होगा?"
+      },
+      "options": {
+        "en": [
+          "10 L",
+          "12 L",
+          "15 L",
+          "8 L"
+        ],
+        "hi": [
+          "10 L",
+          "12 L",
+          "15 L",
+          "8 L"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Milk = 36 L, Water = 24 L. To match 36 L, add 36 − 24 = 12 L water.",
+        "hi": "Milk = 36 L, Water = 24 L. To match 36 L, add 36 − 24 = 12 L water."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-35",
+      "section": "quant",
+      "topic": "arithmetic",
+      "topicName": {
+        "en": "Arithmetic Word Problems",
+        "hi": "अंकगणित"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "P and Q invest ₹16,000 and ₹24,000 respectively for a year. Out of ₹5,000 total profit, what is Q’s share?",
+        "hi": "P और Q ने पूरे वर्ष के लिए क्रमशः ₹16,000 व ₹24,000 निवेश किए। ₹5,000 के लाभ में Q का हिस्सा कितना है?"
+      },
+      "options": {
+        "en": [
+          "₹2,000",
+          "₹3,000",
+          "₹2,500",
+          "₹3,500"
+        ],
+        "hi": [
+          "₹2,000",
+          "₹3,000",
+          "₹2,500",
+          "₹3,500"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Ratio = 2 : 3 → Q = (3/5)×5000 = ₹3,000.",
+        "hi": "Ratio = 2 : 3 → Q = (3/5)×5000 = ₹3,000."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-36",
+      "section": "quant",
+      "topic": "arithmetic",
+      "topicName": {
+        "en": "Arithmetic Word Problems",
+        "hi": "अंकगणित"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "What is the compound interest on ₹10,000 at 10% p.a. compounded annually for 2 years?",
+        "hi": "₹10,000 पर 10% वार्षिक चक्रवृद्धि ब्याज दर से 2 वर्षों का ब्याज कितना होगा?"
+      },
+      "options": {
+        "en": [
+          "₹2,000",
+          "₹2,100",
+          "₹2,200",
+          "₹2,050"
+        ],
+        "hi": [
+          "₹2,000",
+          "₹2,100",
+          "₹2,200",
+          "₹2,050"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "10000 × (1.1)² − 10000 = 12,100 − 10,000 = ₹2,100.",
+        "hi": "10000 × (1.1)² − 10000 = 12,100 − 10,000 = ₹2,100."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-37",
+      "section": "quant",
+      "topic": "arithmetic",
+      "topicName": {
+        "en": "Arithmetic Word Problems",
+        "hi": "अंकगणित"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "The price of wheat rises by 20%. By what percentage should consumption decrease so total expenditure stays unchanged?",
+        "hi": "गेहूँ का मूल्य 20% बढ़ गया। खर्च समान रखने हेतु खपत में कितने प्रतिशत की कमी करनी होगी?"
+      },
+      "options": {
+        "en": [
+          "20%",
+          "16.67%",
+          "15%",
+          "25%"
+        ],
+        "hi": [
+          "20%",
+          "16.67%",
+          "15%",
+          "25%"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "(20/120)×100 = 16.67%.",
+        "hi": "(20/120)×100 = 16.67%."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-38",
+      "section": "quant",
+      "topic": "arithmetic",
+      "topicName": {
+        "en": "Arithmetic Word Problems",
+        "hi": "अंकगणित"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "Two trains 140 m and 160 m long run in opposite directions at 54 km/h and 36 km/h. In how many seconds do they cross each other completely?",
+        "hi": "140 मी व 160 मी लंबी दो ट्रेनें विपरीत दिशाओं में क्रमशः 54 व 36 किमी/घंटा से चल रही हैं। वे एक-दूसरे को कितने सेकंड में पार करेंगी?"
+      },
+      "options": {
+        "en": [
+          "10 s",
+          "12 s",
+          "14 s",
+          "15 s"
+        ],
+        "hi": [
+          "10 s",
+          "12 s",
+          "14 s",
+          "15 s"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Relative speed = 54+36 = 90 km/h = 25 m/s. Total distance = 300 m → time = 300/25 = 12 s.",
+        "hi": "Relative speed = 54+36 = 90 km/h = 25 m/s. Total distance = 300 m → time = 300/25 = 12 s."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-39",
+      "section": "quant",
+      "topic": "arithmetic",
+      "topicName": {
+        "en": "Arithmetic Word Problems",
+        "hi": "अंकगणित"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "A pipe fills a cistern in 10 hours and another empties it in 15 hours. If both are open together, in how many hours will the cistern fill?",
+        "hi": "एक पाइप टंकी को 10 घंटे में भरता है व दूसरा 15 घंटे में खाली करता है। दोनों खुले रखने पर टंकी कितने घंटे में भरेगी?"
+      },
+      "options": {
+        "en": [
+          "25 hours",
+          "30 hours",
+          "20 hours",
+          "12 hours"
+        ],
+        "hi": [
+          "25 hours",
+          "30 hours",
+          "20 hours",
+          "12 hours"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Net rate = 1/10 − 1/15 = 1/30 per hour → 30 hours.",
+        "hi": "Net rate = 1/10 − 1/15 = 1/30 per hour → 30 hours."
+      }
+    },
+    {
+      "id": "rrb-po-p1-q-40",
+      "section": "quant",
+      "topic": "arithmetic",
+      "topicName": {
+        "en": "Arithmetic Word Problems",
+        "hi": "अंकगणित"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "IBPS RRB Scale-I Pattern",
+      "text": {
+        "en": "The present age ratio of father to son is 7 : 2. If their sum is 45 years, find the son’s present age.",
+        "hi": "पिता और पुत्र की वर्तमान आयु का अनुपात 7 : 2 है और योग 45 वर्ष है। पुत्र की वर्तमान आयु क्या है?"
+      },
+      "options": {
+        "en": [
+          "8 years",
+          "10 years",
+          "12 years",
+          "14 years"
+        ],
+        "hi": [
+          "8 years",
+          "10 years",
+          "12 years",
+          "14 years"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "9 units = 45 → 1 unit = 5 → Son = 2 × 5 = 10 years.",
+        "hi": "9 units = 45 → 1 unit = 5 → Son = 2 × 5 = 10 years."
+      }
+    }
+  ]
+}

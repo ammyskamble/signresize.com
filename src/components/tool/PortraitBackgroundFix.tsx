@@ -1,21 +1,49 @@
 import { useEffect, useRef, useState } from 'react';
-import type { ToolTargetMode } from '../../types';
+import type { ExamPreset, ToolTargetMode } from '../../types';
+
+const PHOTO_NORM_BY_COUNTRY: Record<string, { badge: string; rule: string }> = {
+  US: {
+    badge: 'US Visa & Passport Norm',
+    rule: 'US Department of State & USCIS rule: Background MUST be plain white or off-white with zero shadows or room objects. Click below to automatically cut out your portrait onto pure white.',
+  },
+  CA: {
+    badge: 'IRCC & Passport Canada Norm',
+    rule: 'IRCC & Passport Canada rule: Background must be plain white or light-colored with uniform lighting and zero shadows. Click below to isolate your portrait onto pure white.',
+  },
+  AU: {
+    badge: 'Home Affairs & AU Passport Norm',
+    rule: 'Australian Passport & ImmiAccount rule: Background must be plain white or light grey with zero shadows or patterns. Click below to cut out your portrait onto pure white.',
+  },
+  UK: {
+    badge: 'GOV.UK & UKVI Norm',
+    rule: 'GOV.UK & UKVI rule: Background must be plain cream or light grey with no shadows or objects behind you. Use background cleanup only if your photo has background clutter.',
+  },
+};
+
+const DEFAULT_PHOTO_NORM = {
+  badge: 'Plain Background Norm',
+  rule: 'Most official visa and exam portals require a plain white or light-colored background with zero shadows or room objects. Click below to cut out your portrait onto pure white.',
+};
 
 /** Keeps the untouched source for undo; ignores work after replacement or unmount. */
 export function PortraitBackgroundFix({
   image,
   mode = 'photo',
   isSample = false,
+  country,
   onApply
 }: {
   image: HTMLImageElement;
   mode?: ToolTargetMode;
   isSample?: boolean;
+  country?: ExamPreset['country'];
   onApply: (image: HTMLImageElement) => void;
 }) {
   const paper = mode !== 'photo';
+  const photoNorm = (country && PHOTO_NORM_BY_COUNTRY[country]) || DEFAULT_PHOTO_NORM;
   const [strength, setStrength] = useState(48);
   const [blueInk, setBlueInk] = useState(false);
+  const [mainSignatureOnly, setMainSignatureOnly] = useState(false);
   const [status, setStatus] = useState('');
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
@@ -25,6 +53,7 @@ export function PortraitBackgroundFix({
   const current = useRef(image);
   current.current = image;
   const worker = useRef<Worker | null>(null);
+  const appliedUrls = useRef<string[]>([]);
   const generation = useRef(0);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
@@ -47,7 +76,11 @@ export function PortraitBackgroundFix({
     }
   }, [image]);
 
-  useEffect(() => () => stop(), []);
+  useEffect(() => () => {
+    stop();
+    appliedUrls.current.forEach((u) => URL.revokeObjectURL(u));
+    appliedUrls.current = [];
+  }, []);
 
   const remove = async () => {
     stop();
@@ -119,13 +152,16 @@ export function PortraitBackgroundFix({
           fail('The background removal process produced no output.');
           return;
         }
+        const url = URL.createObjectURL(blob);
+        let kept = false;
         try {
-          const url = URL.createObjectURL(blob);
           const restored = new Image();
           restored.src = url;
           await restored.decode();
           if (request !== generation.current || current.current !== source) return;
           result.current = restored;
+          kept = true;
+          appliedUrls.current.push(url);
           stop();
           setBusy(false);
           setEdited(true);
@@ -138,11 +174,16 @@ export function PortraitBackgroundFix({
         } catch {
           fail('Could not render the corrected image. Your original photo is unchanged.');
         } finally {
-          URL.revokeObjectURL(url);
+          if (!kept) URL.revokeObjectURL(url);
         }
       };
 
-      task.postMessage({ image: bitmap, strength, ink: mode === 'signature' && blueInk ? 'blue' : 'all' }, [bitmap]);
+      task.postMessage({
+        image: bitmap,
+        strength,
+        ink: mode === 'signature' && blueInk ? 'blue' : 'all',
+        mainSignature: mode === 'signature' && mainSignatureOnly,
+      }, [bitmap]);
     } catch (e) {
       fail(e instanceof Error ? e.message : 'Background removal is currently unavailable. Please retry.');
     }
@@ -164,7 +205,7 @@ export function PortraitBackgroundFix({
           </strong>
           {!paper && (
             <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 font-bold border border-emerald-500/30">
-              US Visa &amp; Passport Norm
+              {photoNorm.badge}
             </span>
           )}
         </div>
@@ -178,7 +219,7 @@ export function PortraitBackgroundFix({
         <p className="text-xs text-muted-foreground leading-relaxed">
           {paper
             ? 'Replace the detected paper color with white (#FFFFFF). Check faint text and colored seals after cleanup.'
-            : 'US Department of State & USCIS rule: Background MUST be plain white or off-white with zero shadows or room objects. Click below to automatically cut out your portrait onto pure white.'}
+            : photoNorm.rule}
         </p>
 
         {paper && (
@@ -216,16 +257,28 @@ export function PortraitBackgroundFix({
 
         <div className="background-fix-actions flex flex-wrap items-center gap-2.5 pt-1">
           {mode === 'signature' && (
-            <label className="background-ink-choice flex items-center gap-2 text-xs text-muted-foreground w-full cursor-pointer p-1.5 rounded-lg hover:bg-muted/40 transition">
-              <input
-                type="checkbox"
-                checked={blueInk}
-                disabled={busy || edited}
-                onChange={event => setBlueInk(event.target.checked)}
-                className="rounded border-border text-primary focus:ring-primary w-4 h-4 cursor-pointer"
-              />
-              <span>Keep blue/purple ink only (removes grey lines and black ink)</span>
-            </label>
+            <div className="w-full space-y-1">
+              <label className="background-ink-choice flex items-center gap-2 text-xs text-muted-foreground w-full cursor-pointer p-1.5 rounded-lg hover:bg-muted/40 transition">
+                <input
+                  type="checkbox"
+                  checked={blueInk}
+                  disabled={busy || edited}
+                  onChange={event => setBlueInk(event.target.checked)}
+                  className="rounded border-border text-primary focus:ring-primary w-4 h-4 cursor-pointer"
+                />
+                <span>Keep blue/purple ink only (removes grey lines and black ink)</span>
+              </label>
+              <label className="background-ink-choice flex items-center gap-2 text-xs text-muted-foreground w-full cursor-pointer p-1.5 rounded-lg hover:bg-muted/40 transition">
+                <input
+                  type="checkbox"
+                  checked={mainSignatureOnly}
+                  disabled={busy || edited}
+                  onChange={event => setMainSignatureOnly(event.target.checked)}
+                  className="rounded border-border text-primary focus:ring-primary w-4 h-4 cursor-pointer"
+                />
+                <span>Focus on main signature only (removes stray edge marks)</span>
+              </label>
+            </div>
           )}
 
           <button

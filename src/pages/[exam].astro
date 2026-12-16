@@ -101,6 +101,15 @@ const relatedTools = (examData.relatedTools || [])
     if (slug === 'photo-resizer') {
       return { slug, label: 'Passport Photo Resizer' };
     }
+    if (slug === 'document-resizer') {
+      return { slug, label: 'Document & Certificate PDF Resizer' };
+    }
+    if (slug === 'live-webcam-photo-checker') {
+      return { slug, label: 'Live Webcam Photo Pre-Check' };
+    }
+    if (slug === 'make-signature-background-white') {
+      return { slug, label: 'Make Signature Background Pure White' };
+    }
     if (slug === 'uppsc-ro-aro-photo-signature-resize') {
       return { slug, label: 'UPPSC RO ARO signature resize' };
     }
@@ -487,11 +496,11 @@ const bottomBlogPosts = (!isCoastGuard && !isTnpsc) ? relevantBlogPosts.slice(1)
                           { label: 'Signature (220×100 px · 10–20 KB)', presetId: 'bpsc-aedo-220x100' },
                           { label: 'Passport Photo (if static upload needed)', presetId: 'passport-photo-general' },
                         ]
-                      : (examData.slug === 'up-police-signature-resize' || examData.slug === 'up-police-si-photo-signature-resize' || examData.slug === 'up-police-si-signature-resize')
+                      : (examData.slug === 'up-police-constable-photo-signature-resize' || examData.slug === 'up-police-signature-resize' || examData.slug === 'up-police-si-photo-signature-resize' || examData.slug === 'up-police-si-signature-resize')
                         ? [
+                            { label: 'Constable 2026 Signature (140×60 px · 30–50 KB)', presetId: 'up-police' },
                             { label: 'SI 2026 Signature (140×60 px · 30–50 KB)', presetId: 'up-police-si' },
-                            { label: 'Constable / OTR Signature (5–20 KB)', presetId: 'up-police' },
-                            { label: 'OTR Photo (if static upload: 20–50 KB)', presetId: 'up-police-photo' },
+                            { label: 'OTR Photo Fallback (if static upload: 20–50 KB)', presetId: 'up-police-photo' },
                           ]
                         : examData.slug === 'rrc-nr-apprentice-photo-signature-resize'
                           ? [
@@ -499,6 +508,17 @@ const bottomBlogPosts = (!isCoastGuard && !isTnpsc) ? relevantBlogPosts.slice(1)
                               { label: 'Signature (10–50 KB JPG)', presetId: 'rrc-nr-apprentice-signature' },
                               { label: 'Left Thumb (10–50 KB JPG)', presetId: 'rrc-nr-apprentice-lti' },
                             ]
+                          : examData.slug === 'rrc-er-apprentice-photo-signature-resize'
+                            ? [
+                                { label: 'Photo (3.5×3.5 cm · 20–50 KB JPG)', presetId: 'rrc-er-apprentice-photo' },
+                                { label: 'Signature (10–40 KB JPG)', presetId: 'rrc-er-apprentice-signature' },
+                                { label: 'Left Thumb (10–40 KB JPG)', presetId: 'rrc-er-apprentice-lti' },
+                              ]
+                            : examData.slug === 'goa-ssc-group-c-photo-signature-resize'
+                              ? [
+                                  { label: 'Group C Photo (200×250 px · 20–200 KB JPG)', presetId: 'goa-ssc-group-c-photo' },
+                                  { label: 'Group C Signature (140×80 px · 10–100 KB JPG)', presetId: 'goa-ssc-group-c-signature' },
+                                ]
                           : examData.slug === 'asrb-technical-assistant-photo-signature-resize'
                             ? [
                                 { label: 'Photo (≤200 KB JPG)', presetId: 'asrb-t3-t4-photo' },
@@ -544,6 +564,18 @@ const bottomBlogPosts = (!isCoastGuard && !isTnpsc) ? relevantBlogPosts.slice(1)
       )}
 
       {examGuidance && !isNtpc && !isStationMaster && <ExamRequirements guidance={examGuidance} sources={examData.sources || []} />}
+
+      {examData.slug === 'ibps-signature-resize' && (
+        <aside class="rounded-2xl border border-indigo-500/30 bg-indigo-500/5 p-4 flex flex-wrap items-center justify-between gap-3" aria-label="IBPS RRB PO Mock Test">
+          <div class="space-y-0.5">
+            <p class="text-sm font-bold text-foreground">Preparing for IBPS RRB Officer Scale-I?</p>
+            <p class="text-xs text-muted-foreground">Attempt the free CRP RRBs-XV Mains (200 Qs, 120m sectional locks) and Prelims (80 Qs, no English) mocks with zero login.</p>
+          </div>
+          <a href="/mock-test/ibps-rrb-po/" class="px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-bold hover:bg-indigo-700 transition">
+            IBPS RRB PO mock test →
+          </a>
+        </aside>
+      )}
 
       {relatedTools.length > 0 && !hasDocumentSuite && !examGuidance && !isCoastGuard && !isTnpsc && (
         <nav class="flex flex-wrap gap-2 text-xs" aria-label="Related signature tools">

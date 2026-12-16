@@ -28,6 +28,14 @@ import { SIGNATURE_SIZE_ROWS, SIGNATURE_SIZE_NOT_LISTED, HOME_HOWTO_TITLE, HOME_
 const pageTitle = "Resize Signature Online - Free Signature & Photo Resizer Studio";
 const pageDescription = "Free signature resize tool: resize your signature to 10–20 KB, 30–50 KB or any exact KB and pixels (140×60 px) for SSC, RRB, IBPS and UPSC forms. No upload, works in your browser.";
 const canonicalUrl = "https://signresize.in/";
+const homeUpdatedFloorIso = "2026-12-16T20:40:00+05:30";
+const homeLastUpdatedIso = new Date(SITE_LAST_UPDATED_ISO) > new Date(homeUpdatedFloorIso) ? SITE_LAST_UPDATED_ISO : homeUpdatedFloorIso;
+const homeLastUpdatedLabel = new Intl.DateTimeFormat('en-GB', {
+  day: 'numeric',
+  month: 'short',
+  year: 'numeric',
+  timeZone: 'Asia/Kolkata',
+}).format(new Date(homeLastUpdatedIso));
 const ogImageUrl = "https://signresize.in/og-image.png";
 const keywordsContent = "resize signature, signature resize, signature resizer, signature compressor, resize signature online, crop signature online, signature resize online, online signature resizer, photo and signature resizer, make signature background white, signature resize in cm, pan card signature resize";
 
@@ -106,7 +114,7 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
       "@type": ["WebApplication", "SoftwareApplication"],
       "name": "SignResize - Online Signature & Photo Resizer Studio",
       "datePublished": "2024-01-01T09:00:00+05:30",
-      "dateModified": SITE_LAST_UPDATED_ISO,
+      "dateModified": homeLastUpdatedIso,
       "url": "https://signresize.in/",
       "applicationCategory": "UtilityApplication",
       "applicationSubCategory": "Document & Image Processing Utility",
@@ -253,12 +261,12 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
               2026 Portal Standards Verified
             </span>
             <span class="inline-flex items-center gap-1 px-1.5 py-px rounded-md text-[10px] leading-tight font-mono text-slate-300 bg-white/10 border border-white/15">
-              <span>🗓️</span> Last updated: <time datetime={SITE_LAST_UPDATED_ISO}>{SITE_LAST_UPDATED_LABEL}</time>
+              <span>🗓️</span> Last updated: <time datetime={homeLastUpdatedIso}>{homeLastUpdatedLabel}</time>
             </span>
           </div>
           <p class="hero-eyebrow"><span aria-hidden="true"></span> FREE SIGNATURE &amp; PHOTO RESIZER STUDIO</p>
           <h1 class="font-bold tracking-tight">Resize Signature Online <span class="hero-headline-accent">To Exact KB &amp; Pixels.</span></h1>
-          <p class="hero-description">Official exam presets with verified dimensions, KB limits, and source links — processed 100% in your browser.</p>
+          <p class="hero-description">Use this free signature resize tool to crop, resize and compress your signature to the exact KB and pixels any portal asks for.</p>
           <div class="hero-actions">
             <a class="hero-start" href="#crop-workspace">Open signature canvas <span aria-hidden="true">↗</span></a>
             <a class="hero-presets" href="#exam-specs">Browse all presets <span aria-hidden="true">→</span></a>
@@ -418,7 +426,7 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
 
       <section id="portal-standards" class="rounded-xl border border-border bg-card p-4 space-y-3">
         <h2 class="text-lg font-bold">Portal Submission Standards</h2>
-        <p class="text-xs text-muted-foreground">Open the guidance you need. Check your current exam notice before submitting.</p>
+        <p class="text-xs text-muted-foreground">Official exam presets with verified dimensions, KB limits, and source links — processed 100% in your browser. Open the guidance you need and check your current exam notice before submitting.</p>
 
         <SignaturePreparationGuide />
 

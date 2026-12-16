@@ -1,4 +1,4 @@
-import React, { useState, useRef } from 'react';
+import React, { useState, useRef, useEffect } from 'react';
 import type {
   TestManifest,
   TestResultSummary,
@@ -34,23 +34,74 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
   const [reviewFilter, setReviewFilter] = useState<'all' | 'incorrect' | 'unattempted' | 'marked' | 'saved'>('all');
   const missedCount = manifest.questions.filter((q) => responses[q.id]?.chosenOption !== q.answer).length;
 
-  // Honest post-test review prompt (writes real feedback to /api/feedback/; never fabricates ratings)
+  // Honest post-test review & optional suggestion popup (writes real feedback to /api/feedback/; never fabricates ratings)
   const feedbackDraftRef = useRef<FeedbackDraft | null>(null);
   const [ratingChoice, setRatingChoice] = useState<'good' | 'okay' | 'difficult' | ''>('');
+  const [feedbackCategory, setFeedbackCategory] = useState<'improvement' | 'change' | 'feature' | 'question-fix' | ''>('');
   const [reviewText, setReviewText] = useState('');
   const [reviewStatus, setReviewStatus] = useState<'idle' | 'saving' | 'saved' | 'error'>('idle');
   const [reviewError, setReviewError] = useState('');
+  const [showFeedbackPopup, setShowFeedbackPopup] = useState(false);
 
-  const handleSubmitReview = async (chosenRating: 'good' | 'okay' | 'difficult', withMessage = false) => {
-    setRatingChoice(chosenRating);
+  useEffect(() => {
+    const timer = window.setTimeout(() => setShowFeedbackPopup(true), 900);
+    return () => window.clearTimeout(timer);
+  }, []);
+
+  useEffect(() => {
+    if (!showFeedbackPopup) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setShowFeedbackPopup(false);
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [showFeedbackPopup]);
+
+  useEffect(() => {
+    if (!showFeedbackPopup || reviewStatus !== 'saved') return;
+    const closeTimer = window.setTimeout(() => setShowFeedbackPopup(false), 1400);
+    return () => window.clearTimeout(closeTimer);
+  }, [showFeedbackPopup, reviewStatus]);
+
+  const CATEGORY_NAMES: Record<string, string> = {
+    improvement: 'Improvement',
+    change: 'Change Needed',
+    feature: 'New Feature',
+    'question-fix': 'Question / UI Fix',
+  };
+
+  const resolveKind = (
+    rating: 'good' | 'okay' | 'difficult' | '',
+    category: string,
+    message: string
+  ): 'experience' | 'problem' | 'suggestion' => {
+    if (message && (!rating || category === 'feature' || category === 'improvement' || category === 'change')) {
+      return 'suggestion';
+    }
+    if (rating === 'difficult' || category === 'question-fix') {
+      return 'problem';
+    }
+    return 'experience';
+  };
+
+  const submitVisitorFeedback = async (opts?: {
+    rating?: 'good' | 'okay' | 'difficult' | '';
+    withMessage?: boolean;
+  }) => {
+    const nextRating = opts?.rating !== undefined ? opts.rating : ratingChoice;
+    const trimmedMessage = opts?.withMessage === false ? '' : reviewText.trim();
+    if (!nextRating && !trimmedMessage) return;
+
+    if (opts?.rating !== undefined) setRatingChoice(opts.rating);
     setReviewStatus('saving');
     setReviewError('');
     try {
       feedbackDraftRef.current ??= newFeedbackDraft();
       await saveFeedback(feedbackDraftRef.current, {
-        kind: chosenRating === 'difficult' ? 'problem' : 'experience',
-        rating: chosenRating,
-        message: withMessage ? reviewText.trim() : '',
+        kind: resolveKind(nextRating, feedbackCategory, trimmedMessage),
+        rating: nextRating,
+        category: feedbackCategory ? CATEGORY_NAMES[feedbackCategory] : undefined,
+        message: trimmedMessage,
         tool: manifest.id,
         source: 'widget',
       });
@@ -134,12 +185,19 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
               {loc(result.testTitle, lang)}
             </h1>
             <p className="mt-1 text-xs text-sky-200">
-              {tr(
-                lang,
-                `${examName} marking: ${plusMark} per correct answer, ${minusMark} per incorrect answer.`,
-                `${examName} अंकन: सही उत्तर पर ${plusMark}, गलत उत्तर पर ${minusMark} अंक।`,
-                `${examName} गुणदान: बरोबर उत्तरास ${plusMark}, चुकीच्या उत्तरास ${minusMark} गुण.`
-              )}
+              {manifest.sections.some((s) => s.marksPerCorrect !== undefined && s.marksPerCorrect !== manifest.marksPerCorrect)
+                ? tr(
+                    lang,
+                    `${examName} sectional marking: 1/4 negative penalty per section (+1.25/−0.3125, +1/−0.25, +0.5/−0.125).`,
+                    `${examName} अनुभागीय अंकन: प्रत्येक खंड में 1/4 नकारात्मक अंक (+1.25/−0.3125, +1/−0.25, +0.5/−0.125)।`,
+                    `${examName} विभागवार गुणदान: प्रत्येक विभागात 1/4 नकारात्मक गुण (+1.25/−0.3125, +1/−0.25, +0.5/−0.125).`
+                  )
+                : tr(
+                    lang,
+                    `${examName} marking: ${plusMark} per correct answer, ${minusMark} per incorrect answer.`,
+                    `${examName} अंकन: सही उत्तर पर ${plusMark}, गलत उत्तर पर ${minusMark} अंक।`,
+                    `${examName} गुणदान: बरोबर उत्तरास ${plusMark}, चुकीच्या उत्तरास ${minusMark} गुण.`
+                  )}
             </p>
           </div>
 
@@ -205,10 +263,20 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
         {/* Detailed Marks Breakdown */}
         <div className="mt-4 flex flex-wrap gap-4 border-t border-white/10 pt-4 text-xs text-sky-100">
           <div>
-            <span className="text-emerald-400 font-bold">+{result.positiveMarks}</span> {tr(lang, 'Correct Answers', 'सही उत्तर', 'बरोबर उत्तरे')} ({plusMark} × {result.correct})
+            <span className="text-emerald-400 font-bold">+{fmtMark(result.positiveMarks)}</span>{' '}
+            {tr(lang, 'Correct Answers', 'सही उत्तर', 'बरोबर उत्तरे')} (
+            {manifest.sections.some((s) => s.marksPerCorrect !== undefined && s.marksPerCorrect !== manifest.marksPerCorrect)
+              ? `${result.correct}`
+              : `${plusMark} × ${result.correct}`}
+            )
           </div>
           <div>
-            <span className="text-rose-400 font-bold">-{result.negativeMarks}</span> {tr(lang, 'Negative Marking', 'नेगेटिव मार्किंग', 'नकारात्मक गुण')} ({minusMark} × {result.incorrect})
+            <span className="text-rose-400 font-bold">-{fmtMark(result.negativeMarks)}</span>{' '}
+            {tr(lang, 'Negative Marking', 'नेगेटिव मार्किंग', 'नकारात्मक गुण')} (
+            {manifest.sections.some((s) => s.negativeMark !== undefined && s.negativeMark !== manifest.negativeMark)
+              ? `${result.incorrect}`
+              : `${minusMark} × ${result.incorrect}`}
+            )
           </div>
           <div>
             <span className="text-slate-300 font-bold">{result.unattempted}</span> {tr(lang, 'Unattempted (0 marks)', 'प्रयास नहीं किए (0 अंक)', 'न सोडवलेले (0 गुण)')}
@@ -246,6 +314,20 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
                 : tr(lang, `Not qualified yet: you need ${Math.abs(qualifyingDiff)} more marks.`, `अभी क्वालीफाइड नहीं: ${Math.abs(qualifyingDiff)} अंक और चाहिए।`, `अद्याप पात्र नाही: आणखी ${Math.abs(qualifyingDiff)} गुण हवेत.`)}
             </p>
           </div>
+        </div>
+      ) : manifest.omitCutoffComparison ? (
+        <div className="mt-8 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm dark:border-slate-800 dark:bg-slate-900">
+          <h2 className="text-base font-bold text-slate-800 dark:text-white">
+            {tr(lang, 'Practice Score Notice', 'अभ्यास स्कोर सूचना', 'सराव गुण सूचना')}
+          </h2>
+          <p className="mt-1 text-xs leading-relaxed text-slate-600 dark:text-slate-300">
+            {tr(
+              lang,
+              'This is a practice score. SignResize does not publish an All-India Rank or an official cut-off for this exam.',
+              'यह एक अभ्यास स्कोर है। SignResize इस परीक्षा के लिए अखिल भारतीय रैंक या आधिकारिक कट-ऑफ प्रकाशित नहीं करता है।',
+              'हा सराव स्कोर आहे. SignResize या परीक्षेसाठी अखिल भारतीय रँक किंवा अधिकृत कट-ऑफ जाहीर करत नाही.'
+            )}
+          </p>
         </div>
       ) : (
       /* Honest Category Cut-off Comparison (NO FAKE PERCENTILES) */
@@ -348,7 +430,7 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
                     {sec.unattempted}
                   </td>
                   <td className="p-3 text-right font-black text-sky-600 dark:text-sky-400">
-                    {Number(sec.marksScored.toFixed(2))} / {sec.maxMarks}
+                    {fmtMark(sec.marksScored)} / {fmtMark(sec.maxMarks)}
                   </td>
                 </tr>
               ))}
@@ -573,22 +655,22 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
           )}
         </div>
       </div>
-      {/* Post-Test Honest Review Prompt */}
+      {/* Post-Test Honest Review & Suggestion Card */}
       <div className="mt-8 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
         <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
           <div>
             <span className="text-[10px] font-bold uppercase tracking-wider text-sky-600 dark:text-sky-400">
-              {tr(lang, 'Quick Feedback', 'त्वरित प्रतिक्रिया', 'त्वरित अभिप्राय')}
+              {tr(lang, 'Quick Feedback (Optional)', 'त्वरित प्रतिक्रिया (वैकल्पिक)', 'त्वरित अभिप्राय (ऐच्छिक)')}
             </span>
             <h3 className="mt-0.5 text-base font-bold text-slate-900 dark:text-white">
-              {tr(lang, 'How was this mock test?', 'यह मॉक टेस्ट कैसा रहा?', 'ही सराव चाचणी कशी वाटली?')}
+              {tr(lang, 'Feedback or Suggestion for This Mock Test', 'इस मॉक टेस्ट के लिए सुझाव या प्रतिक्रिया', 'या सराव चाचणीबद्दल अभिप्राय किंवा सूचना')}
             </h3>
             <p className="text-xs text-slate-500">
               {tr(
                 lang,
-                'Your honest rating helps us fix tricky questions and improve explanations.',
-                'आपकी ईमानदार राय हमें प्रश्नों और व्याख्या को बेहतर बनाने में मदद करती है।',
-                'तुमच्या प्रामाणिक अभिप्रायामुळे आम्हाला प्रश्न व स्पष्टीकरणे अधिक अचूक करता येतात.'
+                'Share an improvement, change needed, or new feature idea — completely optional.',
+                'कोई सुधार, बदलाव या नया फीचर सुझाएँ — पूरी तरह वैकल्पिक।',
+                'सुधारणा, बदल किंवा नवीन वैशिष्ट्याची सूचना द्या — पूर्णपणे ऐच्छिक.'
               )}
             </p>
           </div>
@@ -604,7 +686,7 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
                 key={opt.value}
                 type="button"
                 disabled={reviewStatus === 'saving'}
-                onClick={() => handleSubmitReview(opt.value, false)}
+                onClick={() => submitVisitorFeedback({ rating: opt.value, withMessage: Boolean(reviewText.trim()) })}
                 className={`rounded-xl border px-4 py-2 text-xs font-bold transition ${
                   ratingChoice === opt.value
                     ? 'border-sky-600 bg-sky-600 text-white shadow-sm'
@@ -617,31 +699,39 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
           </div>
         </div>
 
-        {ratingChoice && (
-          <div className="mt-4 flex flex-col gap-2 sm:flex-row sm:items-center">
-            <input
-              type="text"
-              maxLength={500}
-              value={reviewText}
-              onChange={(e) => setReviewText(e.target.value)}
-              placeholder={tr(
-                lang,
-                'Optional: mention a question number, typo, or suggestion…',
-                'वैकल्पिक: किसी प्रश्न संख्या या सुधार के बारे में लिखें…',
-                'ऐच्छिक: एखादा प्रश्न क्र., दुरुस्ती किंवा सूचना लिहा…'
-              )}
-              className="flex-1 rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2 text-xs text-slate-800 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
-            />
-            <button
-              type="button"
-              disabled={reviewStatus === 'saving' || !reviewText.trim()}
-              onClick={() => handleSubmitReview(ratingChoice, true)}
-              className="rounded-xl bg-slate-900 px-4 py-2 text-xs font-bold text-white hover:bg-slate-800 disabled:opacity-50 dark:bg-sky-600 dark:hover:bg-sky-700"
-            >
-              {tr(lang, 'Send Note', 'संदेश भेजें', 'नोंद पाठवा')}
-            </button>
-          </div>
-        )}
+        <div className="mt-4 flex flex-col gap-2 sm:flex-row sm:items-center">
+          <label htmlFor="result-inline-suggestion" className="sr-only">
+            {tr(lang, 'Optional feedback or feature suggestion', 'वैकल्पिक सुझाव या प्रतिक्रिया', 'ऐच्छिक अभिप्राय किंवा सूचना')}
+          </label>
+          <input
+            id="result-inline-suggestion"
+            name="result-inline-suggestion"
+            type="text"
+            maxLength={1000}
+            value={reviewText}
+            onChange={(e) => {
+              setReviewText(e.target.value);
+              if (reviewStatus === 'saved') setReviewStatus('idle');
+            }}
+            placeholder={tr(
+              lang,
+              'Optional: suggest an improvement, change, new feature, or question fix…',
+              'वैकल्पिक: कोई सुधार, बदलाव, नया फीचर या प्रश्न सुधार लिखें…',
+              'ऐच्छिक: सुधारणा, बदल, नवीन वैशिष्ट्य किंवा प्रश्न दुरुस्ती लिहा…'
+            )}
+            className="flex-1 rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2 text-xs text-slate-800 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+          />
+          <button
+            type="button"
+            disabled={reviewStatus === 'saving' || (!reviewText.trim() && !ratingChoice)}
+            onClick={() => submitVisitorFeedback({ withMessage: true })}
+            className="rounded-xl bg-slate-900 px-4 py-2 text-xs font-bold text-white hover:bg-slate-800 disabled:opacity-50 dark:bg-sky-600 dark:hover:bg-sky-700"
+          >
+            {reviewStatus === 'saving'
+              ? tr(lang, 'Saving…', 'सेव हो रहा है…', 'जतन होत आहे…')
+              : tr(lang, 'Send Feedback', 'सुझाव भेजें', 'अभिप्राय पाठवा')}
+          </button>
+        </div>
 
         {reviewStatus === 'saved' && (
           <p className="mt-2 text-xs font-semibold text-emerald-600 dark:text-emerald-400">
@@ -672,6 +762,169 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
           {tr(lang, 'Open Photo & Sign Resizer →', 'फोटो और साइन रिसाइज़र खोलें →', 'फोटो आणि स्वाक्षरी रिसायझर →')}
         </a>
       </div>
+
+      {/* Optional Post-Submit Feedback & Feature Suggestion Popup */}
+      {showFeedbackPopup && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="post-submit-feedback-title"
+          onClick={(e) => {
+            if (e.target === e.currentTarget) setShowFeedbackPopup(false);
+          }}
+          className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/60 p-4 backdrop-blur-[2px]"
+        >
+          <div className="relative w-full max-w-lg rounded-2xl border border-slate-200 bg-white p-6 shadow-2xl dark:border-slate-700 dark:bg-slate-900">
+            <button
+              type="button"
+              onClick={() => setShowFeedbackPopup(false)}
+              aria-label={tr(lang, 'Close feedback popup', 'प्रतिक्रिया पॉपअप बंद करें', 'अभिप्राय पॉपअप बंद करा')}
+              className="absolute top-4 right-4 rounded-lg px-2 py-1 text-sm font-bold text-slate-400 hover:bg-slate-100 hover:text-slate-700 dark:hover:bg-slate-800 dark:hover:text-slate-200"
+            >
+              ✕
+            </button>
+
+            <span className="inline-block rounded-full bg-sky-100 px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-sky-700 dark:bg-sky-900/50 dark:text-sky-300">
+              {tr(lang, 'Optional Feedback', 'वैकल्पिक सुझाव', 'ऐच्छिक अभिप्राय')}
+            </span>
+            <h2 id="post-submit-feedback-title" className="mt-2 pr-6 text-lg font-extrabold text-slate-900 dark:text-white">
+              {tr(
+                lang,
+                'Any suggestions, changes, or feature ideas?',
+                'क्या आप कोई सुझाव, बदलाव या नया फीचर बताना चाहेंगे?',
+                'काही सुधारणा, बदल किंवा नवीन वैशिष्ट्य सुचवायचे का?'
+              )}
+            </h2>
+            <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
+              {tr(
+                lang,
+                'Completely optional — skip anytime to view your scorecard, or leave a quick note below (no field is mandatory).',
+                'पूरी तरह वैकल्पिक — स्कोरकार्ड देखने के लिए अभी स्किप करें या नीचे अपना सुझाव लिखें (कोई भी फ़ील्ड अनिवार्य नहीं है)।',
+                'पूर्णपणे ऐच्छिक — गुणपत्रक पाहण्यासाठी थेट वगळा किंवा खाली सूचना लिहा (कोणतेही रकाने अनिवार्य नाहीत).'
+              )}
+            </p>
+
+            {/* Optional Rating Pills */}
+            <div className="mt-4">
+              <div className="text-[11px] font-bold text-slate-700 dark:text-slate-300">
+                {tr(lang, 'Quick rating (optional)', 'त्वरित रेटिंग (वैकल्पिक)', 'त्वरित मत (ऐच्छिक)')}
+              </div>
+              <div className="mt-1.5 flex flex-wrap gap-2">
+                {(
+                  [
+                    { value: 'good', label: tr(lang, '👍 Good', '👍 अच्छा', '👍 उत्तम') },
+                    { value: 'okay', label: tr(lang, '👌 Okay', '👌 ठीक', '👌 ठीक') },
+                    { value: 'difficult', label: tr(lang, '⚠️ Needs Fix', '⚠️ सुधार जरूरी', '⚠️ सुधारणा हवी') },
+                  ] as const
+                ).map((opt) => (
+                  <button
+                    key={opt.value}
+                    type="button"
+                    disabled={reviewStatus === 'saving'}
+                    onClick={() => setRatingChoice((prev) => (prev === opt.value ? '' : opt.value))}
+                    className={`rounded-xl border px-3 py-1.5 text-xs font-bold transition ${
+                      ratingChoice === opt.value
+                        ? 'border-sky-600 bg-sky-600 text-white shadow-sm'
+                        : 'border-slate-200 bg-slate-50 text-slate-700 hover:border-sky-400 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200'
+                    }`}
+                  >
+                    {opt.label}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            {/* Optional Topic / Suggestion Type */}
+            <div className="mt-4">
+              <div className="text-[11px] font-bold text-slate-700 dark:text-slate-300">
+                {tr(lang, 'Topic (optional)', 'विषय (वैकल्पिक)', 'विषय (ऐच्छिक)')}
+              </div>
+              <div className="mt-1.5 flex flex-wrap gap-1.5">
+                {(
+                  [
+                    { id: 'improvement', label: tr(lang, 'Improvement', 'सुधार', 'सुधारणा') },
+                    { id: 'change', label: tr(lang, 'Change Needed', 'बदलाव', 'बदल हवा') },
+                    { id: 'feature', label: tr(lang, 'New Feature', 'नया फीचर', 'नवीन वैशिष्ट्य') },
+                    { id: 'question-fix', label: tr(lang, 'Question / UI Fix', 'प्रश्न / UI सुधार', 'प्रश्न / UI दुरुस्ती') },
+                  ] as const
+                ).map((cat) => (
+                  <button
+                    key={cat.id}
+                    type="button"
+                    disabled={reviewStatus === 'saving'}
+                    onClick={() => setFeedbackCategory((prev) => (prev === cat.id ? '' : cat.id))}
+                    className={`rounded-lg border px-2.5 py-1 text-[11px] font-semibold transition ${
+                      feedbackCategory === cat.id
+                        ? 'border-indigo-600 bg-indigo-50 text-indigo-700 dark:border-indigo-400 dark:bg-indigo-950/60 dark:text-indigo-200'
+                        : 'border-slate-200 bg-white text-slate-600 hover:border-slate-300 dark:border-slate-700 dark:bg-slate-800/70 dark:text-slate-300'
+                    }`}
+                  >
+                    {cat.label}
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            {/* Optional Suggestion / Feedback Box */}
+            <div className="mt-4">
+              <label htmlFor="post-submit-feedback-note" className="block text-[11px] font-bold text-slate-700 dark:text-slate-300">
+                {tr(lang, 'Suggestion or feedback (optional)', 'सुझाव या प्रतिक्रिया (वैकल्पिक)', 'सूचना किंवा अभिप्राय (ऐच्छिक)')}
+              </label>
+              <textarea
+                id="post-submit-feedback-note"
+                name="post-submit-feedback-note"
+                rows={3}
+                maxLength={1000}
+                value={reviewText}
+                onChange={(e) => {
+                  setReviewText(e.target.value);
+                  if (reviewStatus === 'saved') setReviewStatus('idle');
+                }}
+                placeholder={tr(
+                  lang,
+                  'Share any improvement, UI/question change, or new feature you want added…',
+                  'कोई सुधार, बदलाव या नया फीचर जो आप चाहते हैं, यहाँ लिखें…',
+                  'कोणती सुधारणा, बदल किंवा नवीन वैशिष्ट्य हवे असल्यास येथे लिहा…'
+                )}
+                className="mt-1.5 w-full rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2.5 text-xs text-slate-800 placeholder:text-slate-400 focus:border-sky-500 focus:outline-none dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+              />
+            </div>
+
+            {reviewStatus === 'saved' && (
+              <p className="mt-2 text-xs font-semibold text-emerald-600 dark:text-emerald-400">
+                ✓ {tr(lang, 'Thank you! Your feedback has been saved.', 'धन्यवाद! आपका सुझाव सेव हो गया है।', 'धन्यवाद! तुमचा अभिप्राय जतन झाला आहे.')}
+              </p>
+            )}
+            {reviewStatus === 'error' && (
+              <p className="mt-2 text-xs font-semibold text-rose-600 dark:text-rose-400">
+                {reviewError}
+              </p>
+            )}
+
+            <div className="mt-5 flex flex-col-reverse gap-2 sm:flex-row sm:items-center sm:justify-between">
+              <button
+                type="button"
+                onClick={() => setShowFeedbackPopup(false)}
+                className="rounded-xl border border-slate-300 px-4 py-2 text-xs font-bold text-slate-700 hover:bg-slate-100 dark:border-slate-600 dark:text-slate-200 dark:hover:bg-slate-800"
+              >
+                {reviewStatus === 'saved'
+                  ? tr(lang, 'View Scorecard →', 'स्कोरकार्ड देखें →', 'गुणपत्रक पहा →')
+                  : tr(lang, 'Skip & View Scorecard', 'स्किप करें और स्कोर देखें', 'वगळा आणि गुणपत्रक पहा')}
+              </button>
+              <button
+                type="button"
+                disabled={reviewStatus === 'saving' || (!ratingChoice && !reviewText.trim())}
+                onClick={() => submitVisitorFeedback({ withMessage: true })}
+                className="rounded-xl bg-sky-600 px-5 py-2 text-xs font-bold text-white shadow hover:bg-sky-700 disabled:cursor-not-allowed disabled:opacity-45"
+              >
+                {reviewStatus === 'saving'
+                  ? tr(lang, 'Sending…', 'भेजा जा रहा है…', 'पाठवत आहे…')
+                  : tr(lang, 'Send Feedback', 'सुझाव भेजें', 'अभिप्राय पाठवा')}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 };

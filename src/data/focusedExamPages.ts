@@ -436,6 +436,160 @@ export const FOCUSED_EXAM_PAGES: ExamPageInfo[] = [ossscPhoto, sbi, {
       a: 'UP Police SI 2026 (1,668 posts) closes on 4 Jan 2027.'
     }
   ]
+}, {
+  slug: 'up-police-constable-photo-signature-resize',
+  presetId: 'up-police',
+  pageTitle: 'UP Police Constable 2026 Photo & Signature Resize (140×60 px, 30–50 KB) – SignResize',
+  metaDescription: 'UP Police Constable 2026 (PRPB-B-18/2026 · 2,954 posts, 11 Dec 2026–10 Jan 2027): photograph is live webcam capture in the form (no upload); resize signature to 140×60 px, 30–50 KB JPG in black ink.',
+  keywords: 'up police constable photo signature resize 2026, up police constable signature 30 to 50 kb, prpb-b-18/2026, up police constable 2954 posts, up police constable ssf 894 posts, up police constable civil 2060 posts, uppbpb constable 140x60, up police constable live photo',
+  h1: 'UP Police Constable 2026 Photo & Signature Resize (140×60 px, 30–50 KB)',
+  subheading: 'Photo is captured live in the application form (no photo upload). Use the signature tool below for 140×60 px, 30–50 KB JPG in black ink (2,954 posts: Constable Civil Police 2,060 & Constable SSF 894 · opens 11 Dec 2026, closes 10 Jan 2027, fee adjustment to 13 Jan · PRPB-B (Constable Cadre)-18/2026).',
+  authority: 'UP Police Recruitment & Promotion Board (UPPRPB)',
+  targetExams: 'UP Police Constable Civil Police (2,060) & Constable Special Security Force SSF (894) — 2,954 posts · 11 Dec 2026 to 10 Jan 2027',
+  widthPx: 140,
+  heightPx: 60,
+  widthCm: 3.5,
+  heightCm: 1.5,
+  minKb: 30,
+  maxKb: 50,
+  recommendedKb: 40,
+  dpi: 200,
+  ink: 'Black Ink Only on Plain White Paper',
+  aspectRatioLabel: '7:3 (140×60 px)',
+  datesStrip: 'UP Police Constable 2026 · 2,954 Posts (Civil Police 2,060 · SSF 894) · Opens 11 Dec 2026 – Closes 10 Jan 2027 (correction/fee adjustment to 13 Jan) · Photo: Live capture · Signature: 140×60 px, 30–50 KB · PRPB-B (Constable Cadre)-18/2026',
+  guidanceLabel: 'Checked 2026-12-15 · PRPB-B (Constable Cadre)-18/2026',
+  verifiedOn: '2026-12-15',
+  sources: [
+    { label: 'UP Police Constable notice PRPB-B (Constable Cadre)-18/2026 (uppbpb.gov.in)', url: 'https://uppbpb.gov.in' },
+  ],
+  strictNotice: 'Checked 2026-12-15 (PRPB-B (Constable Cadre)-18/2026): Photograph is captured LIVE inside the application form (no photo file upload). Signature must be 140×60 px, 30–50 KB JPG in black ink on plain white paper — do not use outdated 5–20 KB guides. Supporting certificates use DigiLocker or PDF.',
+  relatedTools: ['up-police-si-photo-signature-resize', 'live-webcam-photo-checker', 'document-resizer', 'make-signature-background-white'],
+  tips: [
+    'Do not prepare or upload a static photo file: UP Police Constable 2026 captures your photograph live via webcam or phone camera inside the form.',
+    'Sign in black ink on plain unruled white paper in running handwriting (no block/capital letters), then crop tightly.',
+    'Keep the exported signature JPG at 140×60 px strictly between 30 KB and 50 KB — old 5–20 KB Constable specs are outdated.',
+    'Use our Live Webcam Photo Pre-Check to test camera lighting and plain background before starting live capture on uppbpb.gov.in, or the Document PDF Resizer if certificates need compression alongside DigiLocker.'
+  ],
+  faqs: [
+    {
+      q: 'Do I upload a passport photo file for UP Police Constable 2026 (2,954 posts)?',
+      a: 'No. Under UPPRPB PRPB-B (Constable Cadre)-18/2026, your photograph is captured LIVE inside the application portal — do not prepare or upload a static photo file unless specifically prompted during OTR.'
+    },
+    {
+      q: 'What are the exact signature specs for UP Police Constable 2026?',
+      a: 'Signature must be 140 × 60 px (3.5 × 1.5 cm ratio) in JPG format, strictly between 30 KB and 50 KB, signed with a black ink pen on plain white paper (no capital/block letters). Many older sites still quote 5–20 KB from previous cycles, which fails on the 30–50 KB validation.'
+    },
+    {
+      q: 'What are the application dates and post breakdown for UP Police Constable 2026–27?',
+      a: 'Online applications run from 11 December 2026 to 10 January 2027 (fee adjustment / correction window up to 13 January 2027) for 2,954 total vacancies: 2,060 Constable Civil Police posts and 894 Constable Special Security Force (SSF) posts.'
+    },
+    {
+      q: 'How are supporting educational or category certificates handled?',
+      a: 'UPPRPB supports DigiLocker fetch for verified marksheets/certificates, or scanned PDF uploads where prompted — check the live upload field limit on uppbpb.gov.in (typically up to 300 KB per PDF) and use our Document PDF Resizer if compression is needed.'
+    }
+  ]
+}, {
+  slug: 'rrc-er-apprentice-photo-signature-resize',
+  presetId: 'rrc-er-apprentice-photo',
+  pageTitle: 'RRC Eastern Railway Act Apprentice Photo, Signature & LTI Resize (20–50 / 10–40 KB) – SignResize',
+  metaDescription: 'RRC Eastern Railway Act Apprentice 2026–27 (3,304 posts, opens 22 Dec 2026–21 Jan 2027 on rrcer.org): resize photo (3.5×3.5 cm, 20–50 KB JPG), signature & thumb impression (10–40 KB JPG), plus 100–300 KB PDF guidance.',
+  keywords: 'rrc eastern railway act apprentice photo signature resize, rrc er apprentice 3304 posts photo size, rrcer.org photo 20 to 50 kb, rrc eastern railway signature 10 to 40 kb, rrc er left thumb impression resize, rrc/er/act apprentices/2026-27',
+  h1: 'RRC Eastern Railway Act Apprentice Photo, Signature & Thumb Resizer (2026–27)',
+  subheading: 'Upload prep for RRC Eastern Railway Act Apprentices (Advt. RRC/ER/Act Apprentices/2026-27 · 3,304 posts across Howrah, Jamalpur, Liluah, Sealdah, Asansol, Kanchrapara & Malda · opens 22 Dec 2026, closes 21 Jan 2027 at 18:00): Photo (3.5×3.5 cm, 20–50 KB), Signature & Left Thumb (10–40 KB JPG), supporting PDFs (100–300 KB).',
+  authority: 'Railway Recruitment Cell (RRC) — Eastern Railway',
+  targetExams: 'RRC Eastern Railway Act Apprentices 2026–27 — 3,304 Training Slots (Howrah 659, Jamalpur 667, Liluah 612, Sealdah 440, Asansol 412, Kanchrapara 222, Malda 131, IOH/CPOH KPA 106, Signal Workshop HWH 55)',
+  widthPx: 350,
+  heightPx: 350,
+  widthCm: 3.5,
+  heightCm: 3.5,
+  minKb: 20,
+  maxKb: 50,
+  recommendedKb: 35,
+  dpi: 100,
+  ink: 'Photo: recent colour portrait (light background) · Sign & LTI: black/blue ink on white paper',
+  aspectRatioLabel: 'Photo 3.5×3.5 cm (20–50 KB) · Sign & Thumb (10–40 KB editable canvas)',
+  pixelNote: '350×350 px square working canvas (sign/LTI pixel counts are not fixed in secondary instructions)',
+  datesStrip: 'RRC Eastern Railway Act Apprentices 2026–27 · 3,304 Posts · Opens 22 Dec 2026 (10:00) – Closes 21 Jan 2027 (18:00) · Photo 20–50 KB · Sign & LTI 10–40 KB JPG · PDFs 100–300 KB',
+  guidanceLabel: 'Checked 2026-12-15 · Check primary rrcer.org PDF before final submit',
+  verifiedOn: '2026-12-15',
+  sources: [
+    { label: 'RRC Eastern Railway Official Portal (rrcer.org — RRC/ER/Act Apprentices/2026-27)', url: 'https://rrcer.org/' },
+  ],
+  strictNotice: 'Checked 2026-12-15 against RRC Eastern Railway portal instructions: Photo 3.5×3.5 cm JPG (20–50 KB, 100 DPI), Signature & Left Thumb Impression JPG (10–40 KB, 100 DPI, no block capitals), Supporting Certificates PDF (100–300 KB). Exact pixel values (350×350 / 140×60 / 240×240 px) are editable working canvases — confirm live validation prompts on rrcer.org because full pixel rules are unverified from the primary 2026-27 PDF.',
+  relatedTools: ['rrc-nr-apprentice-photo-signature-resize', 'document-resizer', 'make-signature-background-white', 'photo-resizer'],
+  tips: [
+    'Photograph: square 3.5×3.5 cm recent colour portrait against a white/light background, 20–50 KB JPG (100 DPI).',
+    'Signature: running handwriting in black or blue ink on clean white paper (no CAPITAL letters), 10–40 KB JPG.',
+    'Left Thumb Impression (LTI): clear, unsmudged thumb impression on plain white paper, 10–40 KB JPG.',
+    'Supporting Certificates (10th marksheet, ITI NCVT/SCVT NTC, DOB proof, SC/ST/OBC/EWS): PDF only, strictly 100 KB to 300 KB — use our Document & Certificate PDF Resizer if needed.',
+    'Selection is merit-based on 10th (minimum 50%) + ITI average percentage (no written exam).'
+  ],
+  faqs: [
+    {
+      q: 'What are the photo, signature, and left thumb sizes for RRC Eastern Railway Act Apprentice 2026–27?',
+      a: 'RRC Eastern Railway portal instructions specify: Photograph in JPG (3.5×3.5 cm, 20–50 KB, 100 DPI); Signature in JPG (10–40 KB, 100 DPI, running hand — no CAPITAL letters); and Left Thumb Impression in JPG (10–40 KB, 100 DPI). Pixel counts on this tool are editable working defaults — always confirm against the live rrcer.org notice.'
+    },
+    {
+      q: 'What are the dates and unit-wise vacancies for RRC/ER/Act Apprentices/2026-27?',
+      a: 'Online applications open 22 December 2026 (10:00 AM) and close 21 January 2027 (6:00 PM) on rrcer.org for 3,304 slots: Jamalpur (667), Howrah (659), Liluah (612), Sealdah (440), Asansol (412), Kanchrapara (222), Malda (131), IOH/CPOH KPA (106), and Signal Workshop Howrah (55).'
+    },
+    {
+      q: 'What is the PDF size limit for 10th marksheet, ITI, and category certificates?',
+      a: 'Supporting documents (Class 10th marksheet/age proof, ITI NTC/marksheet, caste/EWS/PwBD certificate) must be uploaded in PDF format between 100 KB and 300 KB each. Use our Document PDF Resizer to compress PDFs cleanly.'
+    },
+    {
+      q: 'Is there any written exam for RRC Eastern Railway Act Apprentices?',
+      a: 'No. Selection under the Apprentices Act, 1961 is purely merit-based using the average percentage of Matriculation (Class 10th ≥50%) and ITI NCVT/SCVT marks, followed by Document Verification.'
+    }
+  ]
+}, {
+  slug: 'goa-ssc-group-c-photo-signature-resize',
+  presetId: 'goa-ssc-group-c-photo',
+  pageTitle: 'Goa SSC Group C 2026 Photo & Signature Resize (676 Posts · Advt 5/2026) – SignResize',
+  metaDescription: 'Goa SSC Group C Recruitment 2026–27 (Advt. No. 5/2026 · 676 posts: MTS 507, Driver, Sailor · closes 4 Jan 2027 on gssc.goa.gov.in): prepare JPG photo & signature (< 1 MB) with editable dimensions.',
+  keywords: 'goa ssc group c photo signature resize, gssc.goa.gov.in advt 5 2026, goa ssc 676 posts mts driver sailor, goa staff selection commission photo size, goa ssc group c signature size kb, goa ssc last date 4 jan 2027',
+  h1: 'Goa SSC Group C 2026 Photo & Signature Resizer (676 Posts)',
+  subheading: 'Upload prep for Goa Staff Selection Commission Advt. No. 5 of Year 2026 (676 Group C posts across 26 categories including MTS 507, Light Vehicle Driver 52 & Sailor 42 · opens 14 Dec 2026, closes 4 Jan 2027 on gssc.goa.gov.in).',
+  authority: 'Goa Staff Selection Commission (GSSC)',
+  targetExams: 'Goa SSC Group C Advt. No. 5 of Year 2026 — 676 Posts (Multi-Tasking Staff 507, Light Vehicle Driver 52, Sailor 42, Milkman 23, Mess Servant 8, Heavy Vehicle Driver 5, Police Constable Band 5 & others)',
+  widthPx: 200,
+  heightPx: 250,
+  minKb: 20,
+  maxKb: 200,
+  recommendedKb: 80,
+  dpi: 200,
+  ink: 'Photo: plain white/light background · Sign: black/blue ink on white paper (no capitals)',
+  aspectRatioLabel: 'Working Photo 200×250 · Sign 140×80 px (editable; official portal cap < 1 MB JPG)',
+  hidePhysicalSize: true,
+  pixelNote: 'Editable working canvas (secondary guides cite 200×250 / 140×80 px; gssc.goa.gov.in specifies JPG < 1 MB)',
+  datesStrip: 'Goa SSC Group C · Advt. No. 5/2026 · 676 Posts (MTS 507 · Driver 52 · Sailor 42) · Opens 14 Dec 2026 – Closes 4 Jan 2027 · Portal limit: JPG < 1 MB',
+  guidanceLabel: 'Checked 2026-12-15 · Unverified exact pixel mandate (confirm live gssc.goa.gov.in prompt)',
+  verifiedOn: '2026-12-15',
+  sources: [
+    { label: 'Goa Staff Selection Commission Official Portal (gssc.goa.gov.in — Advt. No. 5 of Year 2026)', url: 'https://gssc.goa.gov.in/' },
+  ],
+  strictNotice: 'Checked 2026-12-15: Goa SSC general instructions specify JPEG/JPG under 1 MB without published fixed pixel dimensions, while third-party guides quote 200×250 px (photo), 140×80 px (signature), and 10–500 KB. Working defaults on this page are editable — verify the active Advt. No. 5/2026 booklet & live upload screen on gssc.goa.gov.in (note: Advt. No. 4/2026 was withdrawn).',
+  relatedTools: ['document-resizer', 'make-signature-background-white', 'photo-resizer'],
+  tips: [
+    'Use the Group C Photo tab (200×250 px, 20–200 KB JPG default) for a clear passport colour photograph against a plain white or light background.',
+    'Switch to the Group C Signature tab (140×80 px, 10–100 KB JPG default); sign clearly with black or dark blue ink on plain white paper without block capitals.',
+    'All defaults stay safely inside gssc.goa.gov.in’s < 1 MB JPG limit, and you can adjust custom pixels or KB bounds freely if your dashboard prompt differs.',
+    'Prepare supporting PDFs (15-year Goa Residence certificate, Employment Exchange card, 10th/ITI & category certificates) with our Document & Certificate PDF Resizer if compression under 500 KB / 1 MB is required.'
+  ],
+  faqs: [
+    {
+      q: 'What are the photo and signature specifications for Goa SSC Group C Advt. No. 5/2026?',
+      a: 'Goa SSC instructions specify JPEG/JPG format under 1 MB (light/white background for photo; clear dark-ink signature on white paper). Secondary form guides cite 200×250 px (photo) and 140×80 px (signature) within 10–500 KB. Because exact pixel rules are not verified in the primary Advt. No. 5 PDF, this page provides editable working defaults—confirm against your live gssc.goa.gov.in upload screen.'
+    },
+    {
+      q: 'Which posts and dates fall under Goa SSC Advertisement No. 5 of Year 2026?',
+      a: 'Advt. No. 5 of Year 2026 (dated 14 Dec 2026, closing 4 Jan 2027) covers 676 Group C vacancies across 26 categories, led by Multi-Tasking Staff (507), Light Vehicle Driver (52), Sailor (42), Milkman (23), Mess Servant (8), Heavy Vehicle Driver (5), and Police Constable Band (5). Earlier Advt. No. 4/2026 was withdrawn.'
+    },
+    {
+      q: 'What supporting documents and PDFs are required for Goa SSC Group C?',
+      a: 'Applicants generally need a valid 15-year Goa Residence Certificate, Goa Employment Exchange registration card, Class 10th/ITI qualification certificates, and category/PwD proof in PDF format (typically 100 KB–500 KB / under 1 MB). Use our Document PDF Resizer if your PDF exceeds portal limits.'
+    }
+  ]
 }];
 
 export const EXAM_PAGE_UPDATES: Record<string, Partial<ExamPageInfo>> = {

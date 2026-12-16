@@ -130,9 +130,11 @@ export function calculateTestResult(
   let unattemptedCount = 0;
   let markedForReviewCount = 0;
 
-  // Initialize section summaries
+  // Initialize section summaries and lookup map for per-section marking
   const sectionMap: Record<SectionId, SectionSummary> = {} as any;
+  const sectionDefMap: Record<SectionId, TestManifest['sections'][number]> = {} as any;
   for (const s of manifest.sections) {
+    sectionDefMap[s.id] = s;
     sectionMap[s.id] = {
       sectionId: s.id,
       name: s.name,
@@ -162,14 +164,20 @@ export function calculateTestResult(
     }
   > = {};
 
-  const negativePenalty = manifest.negativeMark;
+  let totalPositiveMarks = 0;
+  let totalNegativeMarks = 0;
+  let totalMaxMarks = 0;
 
   manifest.questions.forEach((q) => {
     const resp = responses[q.id];
     const sec = sectionMap[q.section];
+    const secDef = sectionDefMap[q.section];
+    const qPosMark = secDef?.marksPerCorrect ?? manifest.marksPerCorrect;
+    const qNegMark = secDef?.negativeMark ?? manifest.negativeMark;
+    totalMaxMarks += qPosMark;
     if (sec) {
       sec.totalQuestions += 1;
-      sec.maxMarks += manifest.marksPerCorrect;
+      sec.maxMarks += qPosMark;
     }
 
     if (!topicMap[q.topic]) {
@@ -212,33 +220,37 @@ export function calculateTestResult(
 
       if (resp.chosenOption === q.answer) {
         correctCount += 1;
+        totalPositiveMarks += qPosMark;
         if (sec) {
           sec.correct += 1;
-          sec.marksScored += manifest.marksPerCorrect;
+          sec.marksScored += qPosMark;
         }
         topic.correct += 1;
       } else {
         incorrectCount += 1;
+        totalNegativeMarks += qNegMark;
         if (sec) {
           sec.incorrect += 1;
-          sec.marksScored -= negativePenalty;
+          sec.marksScored -= qNegMark;
         }
         topic.incorrect += 1;
       }
     }
   });
 
-  const positiveMarks = correctCount * manifest.marksPerCorrect;
-  const negativeMarks = Number((incorrectCount * negativePenalty).toFixed(2));
-  const rawNetScore = positiveMarks - incorrectCount * negativePenalty;
-  const netScore = Math.max(0, Number(rawNetScore.toFixed(2)));
+  const round4 = (v: number) => Number(v.toFixed(4));
+  const positiveMarks = round4(totalPositiveMarks);
+  const negativeMarks = round4(totalNegativeMarks);
+  const rawNetScore = totalPositiveMarks - totalNegativeMarks;
+  const netScore = Math.max(0, round4(rawNetScore));
+  const roundedMaxMarks = round4(totalMaxMarks);
   const totalQuestions = manifest.questions.length;
   const attempted = correctCount + incorrectCount;
   const accuracyPct =
     attempted > 0 ? Number(((correctCount / attempted) * 100).toFixed(1)) : 0;
   const percentage =
-    totalQuestions > 0
-      ? Number(((netScore / (totalQuestions * manifest.marksPerCorrect)) * 100).toFixed(1))
+    roundedMaxMarks > 0
+      ? Number(((netScore / roundedMaxMarks) * 100).toFixed(1))
       : 0;
 
   const durationMin = totalTimeSpentSec / 60;
@@ -278,8 +290,14 @@ export function calculateTestResult(
     return a.accuracyPct - b.accuracyPct;
   });
 
-  // Category cutoff comparison (first category is the default, e.g. UR / Open)
-  const categories = getCategories(manifest);
+  const normalizedSections = Object.values(sectionMap).map((s) => ({
+    ...s,
+    marksScored: round4(s.marksScored),
+    maxMarks: round4(s.maxMarks),
+  }));
+
+  // Category cutoff comparison (omitted when manifest.omitCutoffComparison is set)
+  const categories = manifest.omitCutoffComparison ? [] : getCategories(manifest);
   const category = categories.find((c) => c.id === userCategory) || categories[0];
   const targetCutoff = category?.cutoff ?? 0;
   const diff = Number((netScore - targetCutoff).toFixed(2));
@@ -299,18 +317,20 @@ export function calculateTestResult(
     positiveMarks,
     negativeMarks,
     netScore,
-    maxMarks: totalQuestions * manifest.marksPerCorrect,
+    maxMarks: roundedMaxMarks,
     percentage,
     accuracyPct,
     speedQPerMin,
-    sections: Object.values(sectionMap),
+    sections: normalizedSections,
     topicWeakness,
     userCategory: category?.id,
-    cutoffComparison: {
-      category: category?.id ?? '',
-      targetCutoff,
-      diff,
-      qualified: diff >= 0,
-    },
+    cutoffComparison: manifest.omitCutoffComparison
+      ? undefined
+      : {
+          category: category?.id ?? '',
+          targetCutoff,
+          diff,
+          qualified: diff >= 0,
+        },
   };
 }

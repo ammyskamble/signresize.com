@@ -21,6 +21,7 @@ interface TcsIonPaletteProps {
   lang: MockLang;
   examTitle?: LocalizedString;
   examId?: string;
+  sectionalTiming?: boolean;
 }
 
 export const TcsIonPalette: React.FC<TcsIonPaletteProps> = ({
@@ -35,6 +36,7 @@ export const TcsIonPalette: React.FC<TcsIonPaletteProps> = ({
   lang,
   examTitle,
   examId,
+  sectionalTiming,
 }) => {
   // Compute counts for active section
   const sectionQuestions = questions.filter((q) => q.section === activeSectionId);
@@ -131,19 +133,28 @@ export const TcsIonPalette: React.FC<TcsIonPaletteProps> = ({
           {tr(lang, 'Choose Section:', 'अनुभाग चुनें (Sections):', 'विभाग निवडा:')}
         </p>
         <div className="flex flex-wrap gap-1">
-          {sections.map((sec) => (
-            <button
-              key={sec.id}
-              onClick={() => onSelectSection(sec.id)}
-              className={`rounded px-2.5 py-1 text-xs font-semibold transition ${
-                activeSectionId === sec.id
-                  ? 'bg-sky-600 text-white shadow-sm'
-                  : 'bg-white text-slate-700 hover:bg-slate-200 dark:bg-slate-700 dark:text-slate-200 dark:hover:bg-slate-600'
-              }`}
-            >
-              {loc(sec.name, lang)} ({sec.questionCount})
-            </button>
-          ))}
+          {sections.map((sec) => {
+            const isLocked = Boolean(sectionalTiming && sec.id !== activeSectionId);
+            return (
+              <button
+                key={sec.id}
+                type="button"
+                disabled={isLocked}
+                onClick={() => {
+                  if (!isLocked) onSelectSection(sec.id);
+                }}
+                className={`rounded px-2.5 py-1 text-xs font-semibold transition ${
+                  activeSectionId === sec.id
+                    ? 'bg-sky-600 text-white shadow-sm'
+                    : isLocked
+                      ? 'cursor-not-allowed bg-white text-slate-400 opacity-50 dark:bg-slate-800 dark:text-slate-600'
+                      : 'bg-white text-slate-700 hover:bg-slate-200 dark:bg-slate-700 dark:text-slate-200 dark:hover:bg-slate-600'
+                }`}
+              >
+                {isLocked ? '🔒 ' : ''}{loc(sec.name, lang)} ({sec.questionCount})
+              </button>
+            );
+          })}
         </div>
       </div>
 

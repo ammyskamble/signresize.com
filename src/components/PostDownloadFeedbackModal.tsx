@@ -45,10 +45,10 @@ export default function PostDownloadFeedbackModal({ downloaded, tool, forceOpen,
       const isDismissed = sessionStorage.getItem('signresize-download-feedback-dismissed') === '1';
       if (!isDismissed) {
         setDraft(newFeedbackDraft());
-        // 900ms delay so native browser file download triggers smoothly first
+        // 2.2s delay so native download and confirmation settle before showing optional feedback
         const timer = setTimeout(() => {
           setIsOpen(true);
-        }, 900);
+        }, 2200);
         return () => clearTimeout(timer);
       }
     }

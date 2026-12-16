@@ -209,22 +209,27 @@ export default defineConfig({
         const modified = post && new Date((post.lastUpdated || post.publishDate).replace(/Sept\b/i, 'Sep'));
 
         if ([
+          '/',
+          '/afcat-photo-signature-resize/',
+          '/lk/common-competitive-exam-photo-signature-resize/',
+          '/appsc-photo-signature-resize/',
+          '/bd/ju-admission-photo-signature-resizer/'
+        ].includes(pathname)) {
+          item.lastmod = '2026-12-16';
+        } else if ([
           '/cds-photo-resize/',
           '/cds-signature-resize/',
           '/nda-photo-resize/',
           '/nda-signature-resize/',
           '/uppsc-pcs-j-photo-signature-resize/',
-          '/government-jobs/',
-          '/'
+          '/government-jobs/'
         ].includes(pathname)) {
           item.lastmod = '2026-12-08';
         } else if ([
           '/document-resizer/',
           '/gujarat-police-photo-signature-resize/',
           '/rssb-je-photo-signature-resize/',
-          '/appsc-photo-signature-resize/',
           '/appsc-signature-resize/',
-          '/bd/ju-admission-photo-signature-resizer/',
           '/bd/buet-admission-photo-signature-resizer/',
           '/bd/kuet-admission-photo-signature-resizer/',
           '/bd/agri-cluster-photo-resizer/',
@@ -232,10 +237,6 @@ export default defineConfig({
           '/teletalk-photo-signature-resize/'
         ].includes(pathname)) {
           item.lastmod = '2026-12-07';
-        } else if ([
-          '/afcat-photo-signature-resize/'
-        ].includes(pathname)) {
-          item.lastmod = '2026-12-06';
         } else if ([
           '/sbi-sco-photo-signature-resize/',
           '/bd/',

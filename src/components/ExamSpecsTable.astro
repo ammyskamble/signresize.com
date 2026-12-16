@@ -39,6 +39,22 @@ const bdCustomUrls: Record<string, string> = {
   'ju-admission-sign-bd': '/bd/ju-admission-photo-signature-resizer/',
   'agri-cluster-photo-bd': '/bd/agri-cluster-photo-resizer/',
   'agri-cluster-sign-bd': '/bd/agri-cluster-photo-resizer/',
+  'gst-cluster-photo-bd': '/bd/gst-admission-photo-resizer/',
+  'gst-cluster-sign-bd': '/bd/gst-admission-photo-resizer/',
+  'police-bd-photo': '/bd/police-si-photo-signature-resizer/',
+  'police-bd-sign': '/bd/police-si-photo-signature-resizer/',
+  'nsi-bd-photo': '/bd/nsi-photo-signature-resizer/',
+  'nsi-bd-sign': '/bd/nsi-photo-signature-resizer/',
+  'ruet-admission-photo-bd': '/bd/ruet-admission-photo-signature-resizer/',
+  'ruet-admission-sign-bd': '/bd/ruet-admission-photo-signature-resizer/',
+  'butex-admission-photo-bd': '/bd/butex-admission-photo-signature-resizer/',
+  'butex-admission-sign-bd': '/bd/butex-admission-photo-signature-resizer/',
+  'mist-admission-photo-bd': '/bd/mist-admission-photo-signature-resizer/',
+  'mist-admission-sign-bd': '/bd/mist-admission-photo-signature-resizer/',
+  'lged-bd-photo': '/bd/lged-photo-signature-resizer/',
+  'lged-bd-sign': '/bd/lged-photo-signature-resizer/',
+  'minland-surveyor-photo-bd': '/bd/minland-surveyor-photo-signature-resizer/',
+  'minland-surveyor-sign-bd': '/bd/minland-surveyor-photo-signature-resizer/',
 };
 
 const countryPresetsMap = {
@@ -69,7 +85,7 @@ if (country === 'BD') {
   displayPresets.forEach((p) => {
     const pId = p.id.toLowerCase();
     if (pId.includes('bank')) bdCategoryCounts.Banks++;
-    else if (pId.includes('du') || pId.includes('ru') || pId.includes('buet') || pId.includes('kuet') || pId.includes('ruet') || pId.includes('ju-') || pId.includes('jnu-') || pId.includes('medical') || pId.includes('gst') || pId.includes('agri')) bdCategoryCounts.Admission++;
+    else if (pId.includes('du') || pId.includes('ru') || pId.includes('buet') || pId.includes('kuet') || pId.includes('ruet') || pId.includes('butex') || pId.includes('mist') || pId.includes('ju-') || pId.includes('jnu-') || pId.includes('medical') || pId.includes('gst') || pId.includes('agri')) bdCategoryCounts.Admission++;
     else if (pId.includes('nsi') || pId.includes('btrc')) bdCategoryCounts.Specialized++;
     else bdCategoryCounts.Teletalk++;
   });
@@ -265,7 +281,7 @@ const subtitleText = countrySubtitles[country] || countrySubtitles['IN'];
           let bdCategory = 'Teletalk';
           const pId = preset.id.toLowerCase();
           if (pId.includes('bank')) bdCategory = 'Banks';
-          else if (pId.includes('du') || pId.includes('ru') || pId.includes('buet') || pId.includes('kuet') || pId.includes('ruet') || pId.includes('medical') || pId.includes('gst') || pId.includes('agri')) bdCategory = 'Admission';
+          else if (pId.includes('du') || pId.includes('ru') || pId.includes('buet') || pId.includes('kuet') || pId.includes('ruet') || pId.includes('butex') || pId.includes('mist') || pId.includes('medical') || pId.includes('gst') || pId.includes('agri')) bdCategory = 'Admission';
           else if (pId.includes('nsi') || pId.includes('btrc')) bdCategory = 'Specialized';
 
           const rowDataName = preset.id === 'du-admission-photo-bd'

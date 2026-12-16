@@ -1,0 +1,77 @@
+---
+// src/pages/bd/mist-admission-photo-signature-resizer.astro
+import BdExamPageTemplate from '../../components/BdExamPageTemplate.astro';
+---
+
+<BdExamPageTemplate
+  pageTitle="MIST Admission 2026-27 Photo & Signature Resizer (≤100 KB / ≤50 KB JPG) | SignResize"
+  pageDescription="Prepare MIST Undergraduate Admission 2026-27 photo (white bg, ≤100 KB JPG) and signature (≤50 KB JPG; tighter than 60 KB). Opens 21 Dec 2026 (10 AM) – closes 14 Jan 2027 (23:59) per 03 Dec Circular."
+  canonicalUrl="https://signresize.in/bd/mist-admission-photo-signature-resizer/"
+  keywordsContent="mist admission photo resize 100kb, mist admission signature 50kb, admission.mist.ac.bd photo size, mist 2026-27 admission circular 21 dec, mist deakin cohort photo, এমআইএসটি ভর্তি ছবির মাপ"
+  currentPath="/bd/mist-admission-photo-signature-resizer/"
+  badgeAuthority="MIST Admission (mist.ac.bd · admission.mist.ac.bd)"
+  windowBadge="Opens 21 Dec 2026 (10 AM) – Closes 14 Jan 2027 (23:59)"
+  verifiedBadge="⚠ KB & JPG verified · Pixel dims not published by MIST"
+  isVerifiedSpecs={false}
+  h1Title="MIST Admission 2026–27 Photo &amp; Signature Resizer"
+  h1Accent="(≤100 KB Photo · ≤50 KB Sign JPG)"
+  bnSubtitle="মিলিটারি ইনস্টিটিউট অব সায়েন্স অ্যান্ড টেকনোলজি (MIST) ভর্তি ২০২৬–২৭ · আবেদন শুরু ২১ ডিসেম্বর সকাল ১০টা – শেষ ১৪ জানুয়ারি · ছবি ≤১০০ KB ও স্বাক্ষর ≤৫০ KB JPG (পিক্সেল নির্ধারিত নয়)"
+  heroLead="Updated to the controlling 03 Dec 2026 MIST Circular (incorporating MIST–Deakin Dual Degree, opening 21 Dec 2026 – 14 Jan 2027): mist.ac.bd specifies JPG ≤100 KB (photo, white background) and ≤50 KB (signature — tighter than 60 KB), without fixed pixel dimensions."
+  scheduleEyebrow="MIST 2026–27 Circular (03 Dec 2026 · Supersedes 05 Nov & 10 Nov Notices)"
+  scheduleHeading="MIST 2026–27 Schedule, Units A–D Fees &amp; Verified vs Editable Upload Limits"
+  cards={[
+    { label: 'Application Window (Revised)', value: '21 Dec 2026 (10 AM) – 14 Jan 2027 (23:59)', note: 'Eligible examinees list: 18 Jan 2027 · Notice 03-12-26 replaces prior dates', tone: 'emerald' },
+    { label: 'Unit Admission Tests', value: 'Unit C: 5 Feb · Units A, B, D: 6 Feb 2027', note: 'C 10–11 AM; A & D 9 AM–12 PM; B (Arch) 2–4 PM', tone: 'indigo' },
+    { label: 'Circular Fees (§7)', value: 'C Tk 1,100 · A/D Tk 1,300 · A+B/A+D 1,500', note: 'A+B+D Tk 1,700 · apply-online confirms ≤100 KB photo & ≤50 KB sign', tone: 'amber' },
+  ]}
+  specCaption="MIST 2026-27 Photo and Signature Upload Specifications"
+  specRows={[
+    { file: 'Recent Photograph', dimensions: 'Pixel dims unstated (Working 300 × 300 px)', sizeLimit: 'Max 100 KB · JPG', rules: 'mist.ac.bd apply-online specifies white background, passport size, JPG ≤100 KB. Working canvas 300×300 px is editable.' },
+    { file: 'Applicant Signature', dimensions: 'Pixel dims unstated (Working 300 × 80 px)', sizeLimit: 'Max 50 KB · JPG (Strict)', rules: 'Notice the tighter 50 KB cap on mist.ac.bd/apply-online (not 60 KB); scan cleanly on white paper. Working 300×80 px is editable.' },
+  ]}
+  disclosureTitle="Spec & Portal Transparency Note (Checked 15 Dec 2026):"
+  disclosureText="The 03 Dec 2026 MIST circular PDF does not state photo/signature KB or pixel dimensions, while admission.mist.ac.bd currently still shows the closed 2026 form until 21 Dec 2026 (10:00 AM). The 100 KB photo & 50 KB signature JPG rules come directly from mist.ac.bd/study-with-us/menu/apply-online; 300×300 px and 300×80 px are editable working defaults because MIST publishes no fixed pixel sizes."
+  initialPresetId="mist-admission-photo-bd"
+  initialMode="photo"
+  quickPresets={[
+    { label: 'MIST Photo (≤100 KB JPG · Editable 300×300)', presetId: 'mist-admission-photo-bd' },
+    { label: 'MIST Signature (≤50 KB JPG · Editable 300×80)', presetId: 'mist-admission-sign-bd' },
+  ]}
+  faqs={[
+    {
+      q: "Did MIST 2026–27 applications start on 20 Dec or 21 Dec 2026?",
+      summary: "Under the controlling 03 Dec 2026 MIST Circular (MIST–Deakin incorporation), online applications open on 21 December 2026 at 10:00 AM and close on 14 January 2027 at 11:59 PM.",
+      details: "Earlier 05 Nov (20 Dec–5 Jan) and 10 Nov notices were explicitly superseded by the 03 Dec circular; admission.mist.ac.bd switches over for the 2026–27 cycle when the window opens."
+    },
+    {
+      q: "What are MIST's exact photo and signature KB caps, and why is signature 50 KB?",
+      summary: "MIST's apply-online document table mandates JPG format, plain white background/paper, maximum 100 KB for the photograph, and maximum 50 KB for the signature (stricter than Teletalk's 60 KB), with no pixel width/height published.",
+      details: "This page defaults to standard 300×300 px and 300×80 px working canvases that stay cleanly below 100 KB / 50 KB, and lets you adjust pixels freely if admission.mist.ac.bd prompts differently on 21 Dec."
+    },
+    {
+      q: "এমআইএসটি (MIST) ২০২৬–২৭ ভর্তির আবেদন কবে শুরু ও ছবি-স্বাক্ষরের মাপ কত?",
+      summary: "০৩ ডিসেম্বর ২০২৬ তারিখের সর্বশেষ সার্কুলার অনুযায়ী আবেদন শুরু ২১ ডিসেম্বর ২০২৬ সকাল ১০:০০টায় এবং শেষ ১৪ জানুয়ারি ২০২৭ রাত ১১:৫৯ মিনিটে (ইউনিট C পরীক্ষা ৫ ফেব্রুয়ারি; ইউনিট A, B, D ৬ ফেব্রুয়ারি)।",
+      details: "mist.ac.bd অনুযায়ী সাদা ব্যাকগ্রাউন্ডের JPG ছবি সর্বোচ্চ ১০০ KB এবং সাদা কাগজে স্বাক্ষর সর্বোচ্চ ৫০ KB JPG হতে হবে; নির্দিষ্ট পিক্সেল প্রকাশিত না থাকায় ৩০০×৩০০ ও ৩০০×৮০ পিক্সেল এডিটেবল ডিফল্ট দেওয়া হয়েছে।"
+    }
+  ]}
+  faqTitle="Frequently Asked Questions (MIST Admission 2026–27)"
+  webAppName="MIST Admission 2026-27 Photo & Signature Resizer"
+  featureList={[
+    'White-Background JPG Photo Export Strictly Under 100 KB for MIST',
+    'Signature JPG Export Strictly Under 50 KB (Tighter MIST Cap)',
+    'Updated for 21 Dec 2026 – 14 Jan 2027 03-Dec Circular (Units A–D)',
+  ]}
+  howToName="How to Prepare Photo & Signature for MIST Admission 2026–27"
+  howToDescription="Compress white-background JPG photo under 100 KB and signature under 50 KB for MIST 2026-27."
+  howToSteps={[
+    { name: 'Export Photo Under 100 KB JPG', text: 'Upload a white-background passport portrait (editable 300×300 px canvas) and save ≤100 KB JPG.' },
+    { name: 'Compress Signature Strictly Under 50 KB', text: 'Switch to MIST Signature tab (editable 300×80 px) and download ≤50 KB JPG.' },
+    { name: 'Apply When MIST Opens 21 Dec (10 AM)', text: 'Check admission.mist.ac.bd when the 2026–27 portal goes live on 21 December 2026.' },
+  ]}
+  relatedLinks={[
+    { label: 'BUET Resizer (1,309 Seats · Closes 7 Jan)', href: '/bd/buet-admission-photo-signature-resizer/' },
+    { label: 'RUET Resizer (1,235 Seats · Closes 7 Jan)', href: '/bd/ruet-admission-photo-signature-resizer/' },
+    { label: 'BUTEX Resizer (630 Seats · Closes 10 Jan)', href: '/bd/butex-admission-photo-signature-resizer/' },
+    { label: 'GST Cluster (23 Univ · Closes 15 Jan)', href: '/bd/gst-admission-photo-resizer/' },
+  ]}
+/>
