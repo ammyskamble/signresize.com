@@ -333,8 +333,8 @@
     "closingTime": "23:59:00",
     "toolUrl": "/id/cpns-sscasn-photo-resizer/",
     "sourceUrl": "https://sscasn.bkn.go.id/",
-    "verifiedOn": "2026-12-09",
-    "verification": "154,052 formasi (27 Nov – 21 Dec 2026) on sscasn.bkn.go.id. Swafoto is live camera liveness detection at account creation (no file upload); Pasfoto Formal (3×4 red background, JPG, max 200 KB / 120–200 KB) is still uploaded at Unggah Dokumen."
+    "verifiedOn": "2026-12-17",
+    "verification": "CPNS 2026 — 154,052 formasi (27 Nov – 21 Dec 2026, 23:59 WIB; no extension announced as of 17 Dec) on sscasn.bkn.go.id. Swafoto is live camera liveness detection at account creation; Pasfoto Formal (3×4 red background, 120–200 KB JPG) & Scan KTP (≤200 KB JPG) uploaded at Unggah Dokumen; Ijazah/Transkrip/Surat Lamaran in PDF (300 KB–1 MB)."
   },
   {
     "id": "pk-nust-net-2-2027",
@@ -598,19 +598,20 @@
     "toolUrl": "/bd/gst-admission-photo-resizer/",
     "sourceUrl": "https://gstadmission.ac.bd/",
     "verifiedOn": "2026-12-15",
-    "verification": "GST Prospectus & Guideline 2026-27 checked live on gstadmission.ac.bd (15 Dec 2026): 23 universities (25 exam centres), revised window 15 Dec 2026 12:00 PM – 15 Jan 2027 11:59 PM, fee Tk 1,600 (+Tk 600 Arch), Unit C 19 Mar / B 20 Mar / A 27 Mar 2027; portal saves cropped JPG/PNG at 300×300 px + mandatory live selfie (no public KB cap published; ~16,093 prior 20-univ UGC figure via Dhaka Tribune)"
+    "verification": "GST Prospectus & Guideline 2026-27 checked live on gstadmission.ac.bd (15 Dec 2026): 23 universities (25 exam centres), ~284k prior-cycle applicants / ~16,093+ seats, revised window 15 Dec 2026 12:00 PM – 15 Jan 2027 11:59 PM, fee Tk 1,600 (+Tk 600 Arch), Unit C 19 Mar / B 20 Mar / A 27 Mar 2027; portal saves cropped JPG/PNG at 300×300 px + mandatory live selfie (no public KB cap published)."
   },
   {
     "id": "bd-police-cadet-si-2026",
-    "title": "Bangladesh Police Cadet Sub-Inspector (SI Unarmed) 2026",
+    "title": "Bangladesh Police Cadet Sub-Inspector (SI Unarmed) 2026 · Grade 10",
     "label": "BD Police Cadet SI",
     "opensOn": "2026-12-06",
     "closesOn": "2026-12-26",
     "closingTime": "23:59:00",
     "toolUrl": "/bd/police-si-photo-signature-resizer/",
     "sourceUrl": "https://police.teletalk.com.bd/",
-    "verifiedOn": "2026-12-15",
-    "verification": "Bangladesh Police Cadet SI (Unarmed) 2026 window 6 Dec (10 AM) – 26 Dec 2026 (11:59 PM), fee Tk 98 via Teletalk SMS; police.teletalk.com.bd unreachable in browser check on 15 Dec 2026 (Teletalk 300×300 ≤100 KB & 300×80 ≤60 KB defaults applied)"
+    "evidenceUrl": "https://testresultbd.com/si-job-circular/",
+    "verifiedOn": "2026-12-16",
+    "verification": "Bangladesh Police Cadet SI (Unarmed) 2026 (Grade 10, Tk 32,000–77,300; age 19–27, Bachelor's + 3-week computer training): window 6 Dec (10 AM) – 26 Dec 2026 (23:59) on police.teletalk.com.bd (per testresultbd.com/si-job-circular); Tk 98 SMS fee within 72 hrs + Tk 223 written exam fee post-PET. Teletalk portal unreachable directly on 15–16 Dec; indexed Teletalk instructions specify 300×300 px colour JPG (4–100 KB, Facial Recognition) & 300×80 px black-ink JPG signature (3–60 KB)."
   },
   {
     "id": "bd-nsi-recruitment-2026",
@@ -621,8 +622,8 @@
     "closingTime": "20:00:00",
     "toolUrl": "/bd/nsi-photo-signature-resizer/",
     "sourceUrl": "https://ndr.teletalk.com.bd/",
-    "verifiedOn": "2026-12-15",
-    "verification": "Verified live on ndr.teletalk.com.bd (NDR20261127.pdf & ndr_general_instructions.pdf §5–6): 746 posts, opens 3 Dec (8:00 AM) – closes 23 Dec 2026 (8:00 PM; SMS fee till 26 Dec 8:00 PM); photo exact 300×300 px ≤100 KB JPG, sign 300×80 px ≤60 KB JPG"
+    "verifiedOn": "2026-12-16",
+    "verification": "Verified live on ndr.teletalk.com.bd (NDR20261127.pdf & ndr_general_instructions.pdf §5–6): 746 posts across 17 categories (AD 158, Telephone Engineer 1, Asst Programmer 1, Field Officer 93, Computer Operator, Stenographer, Accountant-cum-Cashier, Computer Technician, Photographer, Steno-Typist, Wireless Operator, Office Assistant, Driver, Field Staff 288, Dispatch Rider, Darkroom Assistant, Office Support Staff 76); opens 3 Dec (8:00 AM) – closes 23 Dec 2026 (8:00 PM; SMS fee till 26 Dec 8:00 PM: Cat 1–4 Tk 223, Cat 5–13 Tk 112, Cat 14–17 Tk 56); photo exact 300×300 px ≤100 KB colour JPG, sign 300×80 px ≤60 KB JPG."
   },
   {
     "id": "bd-ruet-admission-2026",
@@ -734,14 +735,62 @@
   },
   {
     "id": "np-army-sainya-2026",
-    "title": "Nepali Army Sainya & Trade Followers (5,778 vacancies)",
+    "title": "Nepali Army Sainya (083/84/22) & Trade Followers (083/84/23–29) · 5,778 Posts",
     "label": "Nepali Army Sainya (NP)",
     "opensOn": "2026-11-25",
     "closesOn": "2026-12-24",
     "closingTime": null,
-    "toolUrl": "/np/#nepali-army-sainya",
+    "toolUrl": "/np/nepali-army-sainya-photo-resize/",
     "sourceUrl": "https://recruitment.nepalarmy.mil.np/",
-    "verifiedOn": "2026-12-10",
-    "verification": "Nepali Army Sainya & Trade Followers (5,778 vacancies; closes 24 Dec 2026, double fee 31 Dec; pre-registration on recruitment.nepalarmy.mil.np + physical passport photo submission at 33 recruitment centres)"
+    "verifiedOn": "2026-12-17",
+    "verification": "Nepali Army Sainya (Advt. 083/84/22, fee Rs. 150) & Trade Followers (Advt. 083/84/23–29: Cook/BaKaSi, Tailor/Suchikar, Cleaner/Safai Karmi, Leatherworker/Charmakarmi, Blacksmith/Lohakar, Barber, Horse Groom/Syas, fee Rs. 100) — 5,778 vacancies; regular closes Poush 9 (24 Dec 2026), double fee Poush 10–16 (25–31 Dec 2026), contact Magh 4, 2083 (11 AM). Pre-registration on recruitment.nepalarmy.mil.np + 4 passport-size photos & 1 (2×2 in) photo at 33 recruitment centres (digital pixel/KB limits unverified)."
+  },
+  {
+    "id": "np-police-inspector-constable-2026",
+    "title": "Nepal Police Inspector (05/083-84 · 41) & Constable/Jawan (06/083-84 · 1,095)",
+    "label": "Nepal Police 1,136 Posts (NP)",
+    "opensOn": "2026-12-21",
+    "closesOn": "2027-01-19",
+    "closingTime": null,
+    "toolUrl": "/np/nepal-police-inspector-constable-photo-resize/",
+    "sourceUrl": "https://careers.nepalpolice.gov.np/",
+    "verifiedOn": "2026-12-17",
+    "verification": "Nepal Police Janapad 1,136 posts (Poush 6 – Magh 5, 2083 / 21 Dec 2026 – 19 Jan 2027): Inspector Advt. 05 (083/84, 41 posts, Rs. 1,200 + Rs. 240/group, ORMS online at careers.nepalpolice.gov.np) & Constable/Jawan Advt. 06 (083/84, 1,095 posts, Rs. 300 + Rs. 60/group, in-person at registration centres). ORMS digital pixel/KB limits unverified in public circular (editable prep defaults)."
+  },
+  {
+    "id": "lk-mso-provincial-2026",
+    "title": "Sri Lanka Provincial MSO Grade III (575 Posts: Wayamba NWP 239 Open Till 4 Jan · Western 336)",
+    "label": "LK MSO Provincial",
+    "opensOn": "2026-12-14",
+    "closesOn": "2027-01-04",
+    "closingTime": "21:00:00",
+    "toolUrl": "/lk/mso-provincial-photo-signature-resize/",
+    "sourceUrl": "https://www.doenets.lk/",
+    "verifiedOn": "2026-12-17",
+    "verification": "575 combined provincial MSO Grade III posts (North Western / Wayamba 239 + Western 336). NWP 239 posts reopened on doenets.lk from 14 Dec 2026 (9:00 AM) to 4 Jan 2027 (9:00 PM) with extended age 18–35 (as of 15 Nov 2026) and exam March 2027; Western 336 posts closed Nov 2026. DOENETS photo/sign limits unverified in circular (editable prep defaults)."
+  },
+  {
+    "id": "pk-navy-sailor-2026",
+    "title": "Pakistan Navy Sailor Batch A-2026 Online Registration",
+    "label": "Pak Navy Sailor (PK)",
+    "opensOn": "2026-12-12",
+    "closesOn": "2026-12-25",
+    "closingTime": "23:59:00",
+    "toolUrl": "/pk/pakistan-navy-sailor-photo-resizer/",
+    "sourceUrl": "https://www.joinpaknavy.gov.pk/",
+    "verifiedOn": "2026-12-17",
+    "verification": "Pakistan Navy Sailor Batch A-2026 online registration closes 25 Dec 2026 on joinpaknavy.gov.pk (Technical, Marine, Naval Police branches; free registration). Exact portal photo KB/pixel specs unverified in public ad (editable passport prep default)."
+  },
+  {
+    "id": "pk-qau-spring-2027",
+    "title": "Quaid-i-Azam University (QAU) Spring 2027 Admission (BS 10 Jan · MPhil/PhD 14 Jan)",
+    "label": "QAU Spring 2027 (PK)",
+    "opensOn": "2026-12-01",
+    "closesOn": "2027-01-14",
+    "closingTime": null,
+    "toolUrl": "/pk/qau-admission-photo-resizer/",
+    "sourceUrl": "https://qau.edu.pk/",
+    "verifiedOn": "2026-12-17",
+    "verification": "QAU Islamabad Spring 2027 online admission: BS & 5th-sem lateral entry closes 10 Jan 2027 (1st merit list 17 Jan); MPhil, MS & PhD closes 14 Jan 2027 (entry tests 18–21 Jan, classes 1 Feb 2027) on qau.edu.pk. Portal photo/challan byte limits unverified in public ad (editable prep defaults)."
   }
 ]

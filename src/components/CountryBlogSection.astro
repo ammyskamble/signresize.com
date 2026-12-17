@@ -3,7 +3,7 @@
 import { BLOG_POSTS } from '../data/blogPostsData';
 
 interface Props {
-  country: 'PK' | 'PH' | 'BD' | 'NP' | 'US';
+  country: 'PK' | 'PH' | 'BD' | 'NP' | 'US' | 'LK';
 }
 
 const { country } = Astro.props;
@@ -14,6 +14,7 @@ const countryTitles = {
   BD: "Bangladesh Teletalk & BPSC Preparation Guides",
   NP: "Nepal Lok Sewa Aayog & PSC Upload Guides",
   US: "United States Visa, Passport & Immigration Photo Guides",
+  LK: "Sri Lanka DOENETS, UGC & Public Service Exam Guides",
 };
 
 const countryPosts = BLOG_POSTS.filter((post) => post.country === country);

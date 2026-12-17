@@ -803,6 +803,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
   const [activeHandle, setActiveHandle] = useState<string | null>(null);
 
   // Canvas and results
+  const studioRootRef = useRef<HTMLDivElement | null>(null);
   const containerRef = useRef<HTMLDivElement | null>(null);
   const imageWrapperRef = useRef<HTMLDivElement | null>(null);
   const fileInputRef = useRef<HTMLInputElement | null>(null);
@@ -855,9 +856,20 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
   const targetHeightPx = Math.max(10, convertUnits(height, unit, 'px', dpi));
   const exportRule = { widthPx: targetWidthPx, heightPx: targetHeightPx, minKb, maxKb, format: targetFormat.split('/')[1].toUpperCase() };
 
+  const focusBackgroundFix = useCallback(() => {
+    const scope = studioRootRef.current ?? document;
+    const fix = scope.querySelector('[data-background-fix]') as HTMLDetailsElement | null;
+    if (fix) {
+      fix.open = true;
+      fix.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      const btn = fix.querySelector('[data-remove-background-btn]') as HTMLElement | null;
+      btn?.focus({ preventScroll: true });
+    }
+  }, []);
+
   useEffect(() => {
     if (compactStudio || (!sourceImage && !uploadError)) return;
-    const frame = requestAnimationFrame(() => document.getElementById('upload-feedback')?.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+    const frame = requestAnimationFrame(() => (studioRootRef.current?.querySelector('[data-upload-feedback]') ?? document.getElementById('upload-feedback'))?.scrollIntoView({ behavior: 'smooth', block: 'start' }));
     return () => cancelAnimationFrame(frame);
   }, [sourceImage, uploadError, compactStudio]);
 
@@ -931,10 +943,12 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
     setIsExamDropdownOpen(false);
     if (typeof window !== 'undefined') {
       window.dispatchEvent(new CustomEvent('signresize-preset-applied', { detail: { presetId: preset.id } }));
-      const url = new URL(window.location.href);
-      if (url.searchParams.get('preset') !== preset.id) {
-        url.searchParams.set('preset', preset.id);
-        window.history.replaceState({}, '', url.toString());
+      if (document.querySelectorAll('[data-signature-tool]').length <= 1) {
+        const url = new URL(window.location.href);
+        if (url.searchParams.get('preset') !== preset.id) {
+          url.searchParams.set('preset', preset.id);
+          window.history.replaceState({}, '', url.toString());
+        }
       }
     }
 
@@ -979,6 +993,16 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
 
     let targetPreset: ExamPreset | undefined;
 
+    if (quickPresets && quickPresets.length > 0) {
+      for (const item of quickPresets) {
+        const candidate = findPresetByKey(item.presetId) || ALL_COMBINED_PRESETS.find((p) => p.id === item.presetId);
+        if (candidate && (candidate.targetType || presetMode(candidate)) === newType) {
+          targetPreset = candidate;
+          break;
+        }
+      }
+    }
+
     const isOtherCountryAnchor = Boolean(contextPreset?.country && contextPreset.country !== 'US' && contextPreset.country !== 'IN' && contextPreset.country !== 'GLOBAL');
     const isUSContext = !isOtherCountryAnchor && Boolean(
       (typeof window !== 'undefined' && window.location.pathname.startsWith('/us')) ||
@@ -989,7 +1013,9 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
     );
 
     // 0. United States (Federal Jobs, Immigration & Standardized Exams)
-    if (isUSContext) {
+    if (targetPreset) {
+      // Locked to the page's explicit quickPresets for this mode.
+    } else if (isUSContext) {
       if (newType === 'signature') {
         if (examAnchor.includes('passport')) {
           targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'us-passport-signature') || SIGNATURE_PRESETS.find(p => p.id === 'us-digital-signature');
@@ -1057,6 +1083,18 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
         if (newType === 'signature') targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'university-entrance-sign-np');
         else if (newType === 'photo') targetPreset = PHOTO_PRESETS.find(p => p.id === (examAnchor.includes('pu-entrance') ? 'pu-entrance-photo-np' : 'ku-entrance-photo-np'));
         else targetPreset = DOCUMENT_PRESETS.find(p => p.id === 'university-entrance-doc-np');
+      } else if (examAnchor.includes('nepal-army')) {
+        if (newType === 'signature') targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'nepal-army-sainya-sign-np');
+        else if (newType === 'photo') targetPreset = PHOTO_PRESETS.find(p => p.id === (examAnchor.includes('2x2') ? 'nepal-army-sainya-2x2-np' : 'nepal-army-sainya-photo-np'));
+        else useCountryCustom = true;
+      } else if (examAnchor.includes('nepal-police')) {
+        if (newType === 'signature') targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'nepal-police-sign-np');
+        else if (newType === 'photo') targetPreset = PHOTO_PRESETS.find(p => p.id === 'nepal-police-photo-np');
+        else targetPreset = DOCUMENT_PRESETS.find(p => p.id === 'nepal-police-doc-np');
+      } else if (examAnchor.includes('tsc-license')) {
+        if (newType === 'signature') targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'tsc-license-sign-np');
+        else if (newType === 'photo') targetPreset = PHOTO_PRESETS.find(p => p.id === 'tsc-license-photo-np');
+        else useCountryCustom = true;
       } else if (examAnchor.startsWith('driving-license')) {
         if (newType === 'signature') targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'driving-license-sign-np');
         else if (newType === 'photo') targetPreset = PHOTO_PRESETS.find(p => p.id === 'driving-license-np');
@@ -1067,7 +1105,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
         else targetPreset = DOCUMENT_PRESETS.find(p => p.id === 'loksewa-doc-np');
       }
     }
-    // 0c. Bangladesh Recruitment & Admission Portals (Teletalk, BPSC BCS, Bangladesh Bank, DPE, NTRCA)
+    // 0c. Bangladesh Recruitment & Admission Portals (Teletalk, BPSC BCS, Bangladesh Bank, DPE, NTRCA, GST, Universities)
     // Evaluated BEFORE India blocks so rules like 'police' or 'bpsc' never hijack Bangladesh exams.
     else if (contextPreset?.country === 'BD' || matchesExam('teletalk', 'bpsc-bd', 'bangladesh', 'alljobs', 'erecruitment.bb.org.bd') || examAnchor.includes('-bd')) {
       if (newType === 'signature') {
@@ -1075,24 +1113,49 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
         else if (examAnchor.includes('dpe') || examAnchor.includes('primary')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'dpe-primary-sign-bd');
         else if (examAnchor.includes('ntrca')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'ntrca-sign-bd');
         else if (examAnchor.includes('police')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'police-bd-sign');
+        else if (examAnchor.includes('gst-cluster') || examAnchor.includes('gst')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'gst-cluster-sign-bd');
+        else if (examAnchor.includes('cu-admission')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'cu-admission-sign-bd');
+        else if (examAnchor.includes('cou-admission')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'cou-admission-sign-bd');
         else if (examAnchor.includes('buet')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'buet-admission-sign-bd');
         else if (examAnchor.includes('kuet')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'kuet-admission-sign-bd');
+        else if (examAnchor.includes('ruet')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'ruet-admission-sign-bd');
+        else if (examAnchor.includes('butex')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'butex-admission-sign-bd');
+        else if (examAnchor.includes('mist')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'mist-admission-sign-bd');
         else if (examAnchor.includes('agri-cluster')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'agri-cluster-sign-bd');
         else if (examAnchor.includes('ju-admission')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'ju-admission-sign-bd');
+        else if (examAnchor.includes('bmu-admission')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'bmu-admission-sign-bd');
+        else if (examAnchor.includes('bup-admission')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'bup-admission-sign-bd');
+        else if (examAnchor.includes('nsi')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'nsi-bd-sign');
+        else if (examAnchor.includes('lged')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'lged-bd-sign');
+        else if (examAnchor.includes('minland')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'minland-surveyor-sign-bd');
+        else if (examAnchor.includes('bwdb')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'bwdb-sign-bd');
         else if (examAnchor.includes('medical') || examAnchor.includes('dgme')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'dgme-medical-sign-bd');
         else if (examAnchor.includes('bpsc') || examAnchor.includes('bcs')) targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'bpsc-sign-bd');
+        else if (examAnchor.includes('du-admission') || examAnchor.includes('ru-admission')) useCountryCustom = true;
         else targetPreset = SIGNATURE_PRESETS.find(p => p.id === 'teletalk-sign-bd');
       } else if (newType === 'photo') {
         if (examAnchor.includes('bank')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'bangladesh-bank-photo-bd');
         else if (examAnchor.includes('dpe') || examAnchor.includes('primary')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'dpe-primary-teacher-bd' || p.id === 'dpe-primary-teacher-photo-bd');
         else if (examAnchor.includes('ntrca')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'ntrca-teacher-bd' || p.id === 'ntrca-teacher-photo-bd');
         else if (examAnchor.includes('police')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'police-bd-photo');
+        else if (examAnchor.includes('gst-cluster') || examAnchor.includes('gst')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'gst-cluster-photo-bd');
+        else if (examAnchor.includes('cu-admission')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'cu-admission-photo-bd');
+        else if (examAnchor.includes('cou-admission')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'cou-admission-photo-bd');
         else if (examAnchor.includes('du') || examAnchor.includes('dhaka')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'du-admission-photo-bd');
-        else if (examAnchor.includes('ru') || examAnchor.includes('rajshahi')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'ru-admission-photo-bd');
+        else if (examAnchor.includes('ru-admission') || examAnchor.includes('rajshahi')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'ru-admission-photo-bd');
         else if (examAnchor.includes('buet')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'buet-admission-photo-bd');
         else if (examAnchor.includes('kuet')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'kuet-admission-photo-bd');
+        else if (examAnchor.includes('ruet')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'ruet-admission-photo-bd');
+        else if (examAnchor.includes('butex')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'butex-admission-photo-bd');
+        else if (examAnchor.includes('mist')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'mist-admission-photo-bd');
         else if (examAnchor.includes('agri-cluster')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'agri-cluster-photo-bd');
         else if (examAnchor.includes('ju-admission')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'ju-admission-photo-bd');
+        else if (examAnchor.includes('bmu-admission')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'bmu-admission-photo-bd');
+        else if (examAnchor.includes('bup-admission')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'bup-admission-photo-bd');
+        else if (examAnchor.includes('nsi')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'nsi-bd-photo');
+        else if (examAnchor.includes('lged')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'lged-bd-photo');
+        else if (examAnchor.includes('minland')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'minland-surveyor-photo-bd');
+        else if (examAnchor.includes('bwdb')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'bwdb-photo-bd');
         else if (examAnchor.includes('medical') || examAnchor.includes('dgme')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'dgme-medical-photo-bd');
         else if (examAnchor.includes('bpsc') || examAnchor.includes('bcs')) targetPreset = PHOTO_PRESETS.find(p => p.id === 'bpsc-bd' || p.id === 'bpsc-photo-bd');
         else targetPreset = PHOTO_PRESETS.find(p => p.id === 'teletalk-bd' || p.id === 'teletalk-photo-bd');
@@ -1437,6 +1500,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
       presets.find(p => p.id === examAnchor) ||
       (isUSContext ? (newType === 'photo' ? (PHOTO_PRESETS.find(p => p.id === 'us-passport') || PHOTO_PRESETS.find(p => p.id === 'us-ds160')) : newType === 'document' ? DOCUMENT_PRESETS.find(p => p.id === 'us-usajobs') : (SIGNATURE_PRESETS.find(p => p.id === 'us-digital-signature') || SIGNATURE_PRESETS.find(p => p.country === 'US'))) : undefined) ||
       (isNPContext ? (newType === 'photo' ? PHOTO_PRESETS.find(p => p.id === 'loksewa-np') : newType === 'document' ? DOCUMENT_PRESETS.find(p => p.id === 'loksewa-doc-np') : SIGNATURE_PRESETS.find(p => p.id === 'loksewa-sign-np')) : undefined) ||
+      (isSriLanka ? (newType === 'photo' ? PHOTO_PRESETS.find(p => p.country === 'LK') : newType === 'document' ? DOCUMENT_PRESETS.find(p => p.country === 'LK') : SIGNATURE_PRESETS.find(p => p.country === 'LK')) : undefined) ||
       (isBdActive ? (newType === 'signature' ? SIGNATURE_PRESETS.find(p => p.id === 'teletalk-sign-bd') : PHOTO_PRESETS.find(p => p.id === 'teletalk-bd' || p.id === 'teletalk-photo-bd')) : undefined) ||
       presets.find(p => (!p.country || p.country === 'IN') && p.isPopular) ||
       presets.find(p => !p.country || p.country === 'IN') || 
@@ -1496,7 +1560,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
       // Retain real user uploaded photo/signature, just adjust crop to the new mode preset ratio
       initCropBox(sourceImage, defaultPreset.aspectRatio);
     }
-  }, [applyPreset, isSampleImage, sourceImage, loadSampleGenerators, focusedWorkspace, selectedPreset, resolvedPreset, initialPresetId, effectivePresetPropId]);
+  }, [applyPreset, isSampleImage, sourceImage, loadSampleGenerators, focusedWorkspace, selectedPreset, resolvedPreset, initialPresetId, effectivePresetPropId, quickPresets]);
 
   const isJam2027Active = selectedPreset?.id === 'iit-jam' || selectedPreset?.id === 'iit-jam-photo';
   const isUppscPcsJActive = selectedPreset?.id?.startsWith('uppsc-pcs-j') ?? false;
@@ -3398,6 +3462,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
 
   const isPakistan = (typeof window !== 'undefined' && window.location.pathname.includes('/pk')) || initialPreset?.country === 'PK' || selectedPreset?.country === 'PK';
   const isIndonesian = (typeof window !== 'undefined' && window.location.pathname.includes('/id')) || initialPreset?.country === 'ID' || selectedPreset?.country === 'ID';
+  const isSriLanka = (typeof window !== 'undefined' && window.location.pathname.startsWith('/lk')) || initialPreset?.country === 'LK' || selectedPreset?.country === 'LK';
 
   // Pinned Entrance Exams based on active mode
   const PINNED_TOP_EXAMS = isUSActive
@@ -3420,6 +3485,20 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
             { id: 'us-digital-signature', short: 'US E-Signature', label: 'Electronic Signature (W-9/PDF)', specs: '600×200 • PNG/JPG' },
             { id: 'us-passport-signature', short: 'Passport Sign', label: 'US Passport Renewal Sign', specs: '420×140 • ≤240 KB' }
           ])
+    : isBdActive && quickPresets && quickPresets.length > 0
+    ? quickPresets
+        .map((qp) => {
+          const p = findPresetByKey(qp.presetId) || ALL_COMBINED_PRESETS.find((x) => x.id === qp.presetId);
+          return p
+            ? {
+                id: p.id,
+                short: p.shortCode,
+                label: p.name,
+                specs: `${p.widthPx}×${p.heightPx} • ${p.minKb}–${p.maxKb} KB`,
+              }
+            : null;
+        })
+        .filter((x): x is { id: string; short: string; label: string; specs: string } => Boolean(x))
     : isBdActive
     ? [
         { id: 'teletalk-bd', short: 'Teletalk Photo', label: 'Teletalk Photo 300×300', specs: '300×300 • ≤100 KB' },
@@ -3435,7 +3514,13 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
             { id: 'nadra-pk', short: 'NADRA PK', label: 'NADRA CNIC & Passport', specs: '350×450 • 10–1000 KB' },
             { id: 'ppsc-pk', short: 'PPSC PK', label: 'PPSC Punjab PSC Photo', specs: '200×230 • 5–25 KB' },
             { id: 'fpsc-pk', short: 'FPSC PK', label: 'FPSC Federal PSC Photo', specs: '200×230 • 5–30 KB' },
-            { id: 'css-pk', short: 'CSS Exam', label: 'CSS Competitive Exam Photo', specs: '200×230 • 5–30 KB' }
+            { id: 'css-pk', short: 'CSS Exam', label: 'CSS Competitive Exam Photo', specs: '200×230 • 5–30 KB' },
+            { id: 'pak-navy-sailor-photo', short: 'Pak Navy Sailor', label: 'Pakistan Navy Sailor A-2026', specs: '350×450 • 10–50 KB' },
+            { id: 'qau-admission-photo-pk', short: 'QAU Photo (PK)', label: 'QAU Spring 2027 Photo', specs: '350×450 • 10–200 KB' }
+          ]
+        : targetType === 'document'
+        ? [
+            { id: 'qau-challan-doc-pk', short: 'QAU Challan/Doc', label: 'QAU Fee Challan & Doc Scan', specs: '1200×800 • 50–500 KB' }
           ]
         : [
             { id: 'ppsc-sign-pk', short: 'PPSC Sign', label: 'PPSC Punjab PSC Sign', specs: '140×60 • 5–25 KB' },
@@ -3443,13 +3528,61 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
             { id: 'css-sign-pk', short: 'CSS Sign', label: 'CSS Competitive Sign', specs: '140×60 • 5–30 KB' },
             { id: 'nadra-pk', short: 'NADRA PK', label: 'NADRA CNIC & Passport Photo', specs: '350×450 • 10–1000 KB' }
           ])
+    : isSriLanka
+    ? (targetType === 'photo'
+        ? [
+            { id: 'lk-mso-provincial-photo', short: 'LK MSO Photo', label: 'Sri Lanka MSO Provincial Photo', specs: '350×450 • 10–50 KB' },
+            { id: 'lk-common-exam-photo', short: 'LK Exam Photo', label: 'Sri Lanka Common Exam Photo', specs: '350×450 • 10–50 KB' },
+            { id: 'lk-ugc-admission-photo', short: 'LK UGC Photo', label: 'Sri Lanka UGC Admission Photo', specs: '350×450 • 10–100 KB' }
+          ]
+        : targetType === 'document'
+        ? [
+            { id: 'lk-ugc-admission-nic', short: 'LK UGC NIC/Doc', label: 'Sri Lanka UGC NIC & Voucher Scan', specs: '1200×800 • 50–500 KB' }
+          ]
+        : [
+            { id: 'lk-mso-provincial-sign', short: 'LK MSO Sign', label: 'Sri Lanka MSO Provincial Sign', specs: '140×60 • 1–20 KB' },
+            { id: 'lk-common-exam-sign', short: 'LK Exam Sign', label: 'Sri Lanka Common Exam Sign', specs: '140×60 • 1–20 KB' },
+            { id: 'lk-ugc-admission-sign', short: 'LK UGC Sign', label: 'Sri Lanka UGC Admission Sign', specs: '300×100 • 5–50 KB' }
+          ])
+    : isIndonesian && quickPresets && quickPresets.length > 0
+    ? quickPresets
+        .map((qp) => {
+          const p = findPresetByKey(qp.presetId) || ALL_COMBINED_PRESETS.find((x) => x.id === qp.presetId);
+          return p
+            ? {
+                id: p.id,
+                short: p.shortCode,
+                label: p.name,
+                specs: `${p.widthPx}×${p.heightPx} • ${p.minKb}–${p.maxKb} KB`,
+              }
+            : null;
+        })
+        .filter((x): x is { id: string; short: string; label: string; specs: string } => Boolean(x))
     : isIndonesian
-    ? [
-        { id: 'id-cpns', short: 'CPNS Pasfoto', label: 'CPNS Pasfoto Formal (3:4)', specs: '3:4 (450×600) • 120–200 KB' },
-        { id: 'id-utbk', short: 'UTBK-SNBT', label: 'UTBK-SNBT 4×6 (2:3)', specs: '400×600 • 40–100 KB' },
-        { id: 'id-passport', short: 'Paspor RI', label: 'Paspor / eVisa Imigrasi', specs: '350×450 • 100–1000 KB' },
-        { id: 'us-ds160', short: 'US DS-160', label: 'US Visa DS-160', specs: '600×600 • 20–240 KB' }
-      ]
+    ? (targetType === 'document'
+        ? [
+            { id: 'id-cpns-ktp', short: 'CPNS Scan KTP', label: 'CPNS Scan KTP (≤200 KB JPG)', specs: '1000×640 • 50–200 KB' }
+          ]
+        : [
+            { id: 'id-cpns', short: 'CPNS Pasfoto', label: 'CPNS Pasfoto Formal (3:4)', specs: '3:4 (450×600) • 120–200 KB' },
+            { id: 'id-utbk', short: 'UTBK-SNBT', label: 'UTBK-SNBT 4×6 (2:3)', specs: '400×600 • 40–100 KB' },
+            { id: 'id-passport', short: 'Paspor RI', label: 'Paspor / eVisa Imigrasi', specs: '350×450 • 100–1000 KB' },
+            { id: 'us-ds160', short: 'US DS-160', label: 'US Visa DS-160', specs: '600×600 • 20–240 KB' }
+          ])
+    : isNpActive && quickPresets && quickPresets.length > 0
+    ? quickPresets
+        .map((qp) => {
+          const p = findPresetByKey(qp.presetId) || ALL_COMBINED_PRESETS.find((x) => x.id === qp.presetId);
+          return p
+            ? {
+                id: p.id,
+                short: p.shortCode,
+                label: p.name,
+                specs: `${p.widthPx}×${p.heightPx} • ${p.minKb}–${p.maxKb} KB`,
+              }
+            : null;
+        })
+        .filter((x): x is { id: string; short: string; label: string; specs: string } => Boolean(x))
     : isNpActive
     ? (targetType === 'photo'
         ? [
@@ -3705,7 +3838,11 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
       ) : (
         /* When Not Searching: Category Accordions */
         <div className="space-y-1.5 max-h-[280px] sm:max-h-[320px] overflow-y-auto pr-1">
-          {(targetType === 'document'
+          {(isSriLanka
+            ? [
+                { name: 'Sri Lanka (DOENETS & UGC)', match: (p: ExamPreset) => p.country === 'LK', description: 'MSO Provincial, Common Competitive Exam & UGC Admissions' }
+              ]
+            : targetType === 'document'
             ? [
                 { name: 'Education & Marksheets', match: (p: ExamPreset) => p.docCategory === 'Education' || p.category === 'General', description: '10th, 12th & Certificates' },
                 { name: 'Identity & Address Proofs', match: (p: ExamPreset) => p.docCategory === 'Identity' || p.category === 'Identity', description: 'Aadhaar, PAN & Voter ID' },
@@ -3721,7 +3858,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
             const groupPresets = currentPresetList.filter(group.match);
             if (groupPresets.length === 0) return null;
 
-            const isExpanded = expandedCategories[group.name] ?? false;
+            const isExpanded = isSriLanka ? true : (expandedCategories[group.name] ?? false);
 
             return (
               <div key={group.name} className="border border-border/70 rounded-lg overflow-hidden bg-muted/15">
@@ -3875,7 +4012,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
         {/* Pinned Top 4 Exams Bar + Combobox Trigger */}
         <div className="flex flex-wrap items-center gap-2 pt-1">
           <span className="text-[10px] font-bold uppercase tracking-wider text-muted-foreground shrink-0 flex items-center gap-1 mr-1">
-            <Sparkles className="w-3.5 h-3.5 text-primary" /> {isUSActive ? 'Top US Formats:' : isCanadaActive ? 'Canada Formats:' : isAustraliaActive ? 'Australia Formats:' : isUkActive ? 'UK Formats:' : isBdActive ? 'Top Bangladesh Formats:' : modeConfig.pinnedTitle}
+            <Sparkles className="w-3.5 h-3.5 text-primary" /> {isUSActive ? 'Top US Formats:' : isCanadaActive ? 'Canada Formats:' : isAustraliaActive ? 'Australia Formats:' : isUkActive ? 'UK Formats:' : isBdActive ? 'Top Bangladesh Formats:' : isSriLanka ? 'Sri Lanka Formats:' : isPakistan ? 'Pakistan Formats:' : isNpActive ? 'Nepal Formats:' : isIndonesian ? 'Format Indonesia:' : modeConfig.pinnedTitle}
           </span>
 
           {/* 4 Pinned Chips */}
@@ -3977,13 +4114,13 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
   const presetSelector = useMemo(renderPresetSelector, [
     targetType, selectedPreset, targetWidthPx, targetHeightPx, minKb, maxKb,
     isExamDropdownOpen, comboboxSearch, expandedCategories, lang, applyPreset,
-    isPakistan, isIndonesian, isIbpsActive, isSbiActive, isCanadaActive, isAustraliaActive, isUkActive,
+    isPakistan, isIndonesian, isIbpsActive, isSbiActive, isCanadaActive, isAustraliaActive, isUkActive, quickPresets,
   ]);
   const SettingsPanel = focusedWorkspace ? 'details' : 'div';
   const workspacePresets = focusedWorkspace ? ALL_COMBINED_PRESETS.filter(p => presetMode(p) === targetType) : currentPresetList;
 
   return (
-    <div className={`w-full max-w-7xl mx-auto space-y-6 scroll-mt-24 min-h-[900px] sm:min-h-[800px] lg:min-h-[660px] ${compactStudio ? 'compact-studio' : ''}`} data-has-image={!!sourceImage} data-drag-over={isDragOver} id="tool-workspace" onDragOver={focusedWorkspace ? event => { if (Array.from(event.dataTransfer.types).includes('Files')) { event.preventDefault(); setIsDragOver(true); } } : undefined} onDragLeave={focusedWorkspace ? event => { if (!event.relatedTarget || !event.currentTarget.contains(event.relatedTarget as Node)) setIsDragOver(false); } : undefined} onDrop={focusedWorkspace ? handleDrop : undefined}>
+    <div ref={studioRootRef} data-signature-tool className={`w-full max-w-7xl mx-auto space-y-6 scroll-mt-24 min-h-[900px] sm:min-h-[800px] lg:min-h-[660px] ${compactStudio ? 'compact-studio' : ''}`} data-has-image={!!sourceImage} data-drag-over={isDragOver} id="tool-workspace" onDragOver={focusedWorkspace ? event => { if (Array.from(event.dataTransfer.types).includes('Files')) { event.preventDefault(); setIsDragOver(true); } } : undefined} onDragLeave={focusedWorkspace ? event => { if (!event.relatedTarget || !event.currentTarget.contains(event.relatedTarget as Node)) setIsDragOver(false); } : undefined} onDrop={focusedWorkspace ? handleDrop : undefined}>
       {compactStudio && <>
         <nav className="compact-rail" aria-label="Resizer mode">
           <span className="compact-label">TOOLS</span>
@@ -4012,18 +4149,44 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                 <span>
                   {selectedPreset?.id?.includes('bank')
                     ? 'Bangladesh Bank e-Recruitment Validator Active'
+                    : selectedPreset?.id?.includes('gst-cluster')
+                    ? 'GST Cluster Admission (gstadmission.ac.bd) Validator Active'
+                    : selectedPreset?.id?.includes('cu-admission')
+                    ? 'Chittagong University (CU) Admission Validator Active'
+                    : selectedPreset?.id?.includes('cou-admission')
+                    ? 'Comilla University (CoU) Admission Validator Active'
                     : selectedPreset?.id?.includes('buet')
                     ? 'BUET Admission Portal Validator Active'
                     : selectedPreset?.id?.includes('kuet')
                     ? 'KUET Admission Portal Validator Active'
                     : selectedPreset?.id?.includes('ruet')
                     ? 'RUET Admission Portal Validator Active'
+                    : selectedPreset?.id?.includes('butex')
+                    ? 'BUTEX Admission Portal Validator Active'
+                    : selectedPreset?.id?.includes('mist')
+                    ? 'MIST Admission Portal Validator Active'
                     : selectedPreset?.id?.includes('du-admission')
                     ? 'Dhaka University (DU EIS) Validator Active'
                     : selectedPreset?.id?.includes('ru-admission')
                     ? 'Rajshahi University Admission Validator Active'
+                    : selectedPreset?.id?.includes('ju-admission')
+                    ? 'Jahangirnagar University (JU) Validator Active'
                     : selectedPreset?.id?.includes('agri-cluster')
                     ? 'Agricultural Cluster (ACAS) Validator Active'
+                    : selectedPreset?.id?.includes('nsi-bd')
+                    ? 'NSI (ndr.teletalk.com.bd) Validator Active'
+                    : selectedPreset?.id?.includes('police-bd')
+                    ? 'Bangladesh Police (police.teletalk.com.bd) Validator Active'
+                    : selectedPreset?.id?.includes('lged-bd')
+                    ? 'LGED (lged.teletalk.com.bd) Validator Active'
+                    : selectedPreset?.id?.includes('minland')
+                    ? 'Ministry of Land (minlandir.teletalk.com.bd) Validator Active'
+                    : selectedPreset?.id?.includes('bwdb')
+                    ? 'BWDB Recruitment (jobs.bwdb.gov.bd) Validator Active'
+                    : selectedPreset?.id?.includes('bmu-admission')
+                    ? 'BMU Maritime University Validator Active'
+                    : selectedPreset?.id?.includes('bup-admission')
+                    ? 'BUP Admission Portal Validator Active'
                     : 'Teletalk Bangladesh 100% Pass Validator Active'}
                 </span>
                 <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-mono font-bold bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border border-emerald-500/30">
@@ -4032,7 +4195,11 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                 </span>
               </p>
               <p className="text-xs text-muted-foreground">
-                {selectedPreset?.id === 'du-admission-photo-bd'
+                {selectedPreset?.id === 'gst-cluster-photo-bd'
+                  ? '300×300 px white-background JPG (20–100 KB working default) · Matches gstadmission.ac.bd cropper (no public KB cap; both ears visible, NO uniform)'
+                  : selectedPreset?.id === 'gst-cluster-sign-bd'
+                  ? '300×80 px (≤ 60 KB) JPG signature · Optional post-exam fallback (gstadmission.ac.bd 2026–27 form uses Photo + Live Selfie only)'
+                  : selectedPreset?.id === 'du-admission-photo-bd'
                   ? 'Locked to 450×550 px (30–200 KB, above the 20 KB minimum) on plain white background · Verified for DU admission.eis.du.ac.bd'
                   : selectedPreset?.id === 'ru-admission-photo-bd'
                   ? 'Locked to strictly 300×400 px (50–100 KB) on white background · Verified for RU admission.ru.ac.bd'
@@ -4045,7 +4212,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                   : selectedPreset?.id === 'kuet-admission-sign-bd'
                   ? 'Locked to 300×80 px (≤ 100 KB) JPG · KUET 2026-27 guidelines (admission.kuet.ac.bd)'
                   : selectedPreset?.id === 'ruet-admission-photo-bd'
-                  ? 'Locked to strictly 300×350 px (≤ 75 KB) on light background · Verified for RUET ruet.ac.bd'
+                  ? 'Locked to strictly 300×350 px (≤ 75 KB) on light background · Verified for RUET admission.ruet.ac.bd'
                   : selectedPreset?.id === 'agri-cluster-photo-bd'
                   ? '300×300 px (≤ 50 KB) on plain white background · Tool setting: confirm pixels in the ACAS circular (acas.edu.bd)'
                   : selectedPreset?.id === 'agri-cluster-sign-bd'
@@ -4054,6 +4221,8 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                   ? targetType === 'signature'
                     ? 'Locked to strictly 300×80 px (≤ 60 KB) · Guaranteed to pass Bangladesh Bank'
                     : 'Locked to strictly 600×600 px (≤ 100 KB) · Guaranteed to pass Bangladesh Bank erecruitment.bb.org.bd'
+                  : selectedPreset
+                  ? `${selectedPreset.widthPx}×${selectedPreset.heightPx} px (${selectedPreset.minKb ? `${selectedPreset.minKb}–` : '≤'}${selectedPreset.maxKb} KB) ${selectedPreset.format} · ${selectedPreset.sourceLabel || selectedPreset.authority}`
                   : targetType === 'signature'
                   ? 'Locked to strictly 300×80 px (≤ 60 KB) on plain white paper · Guaranteed to pass Teletalk All Jobs & BPSC'
                   : 'Locked to strictly 300×300 px (≤ 100 KB) color photo · Guaranteed to pass alljobs.teletalk.com.bd'}
@@ -4076,12 +4245,12 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
       {(activeExamFamilyRef.current === 'rrb-ntpc' || activeExamFamilyRef.current === 'rrb-station-master') && targetType === 'photo' && <p role="note" className="rounded-xl border border-amber-500/40 bg-amber-500/10 p-3 text-sm text-foreground">The reviewed NTPC 2025 and Station Master CEN 08/2026 notices require live photo capture in the RRB application. No photo upload preset is selected. Other photo presets are for different applications.</p>}
       {activeExamFamilyRef.current === 'rrb-ntpc' && targetType === 'document' && <p role="note" className="rounded-xl border border-amber-500/40 bg-amber-500/10 p-3 text-sm text-foreground">For a CEN 06/2025 SC/ST free travel pass, export the certificate as PDF and check that the final PDF is clear and under 400 KB. The selected document preset does not verify the PDF size.</p>}
       {backgroundTransferNotice && <p role="status" className="rounded-xl border border-primary/25 bg-primary/5 p-3 text-sm">{backgroundTransferNotice}</p>}
-      {!compactStudio && uploadError && <div id="upload-feedback" className="scroll-mt-32">
+      {!compactStudio && uploadError && <div id="upload-feedback" data-upload-feedback className="scroll-mt-32">
         <UploadChecks
           source={sourceImage ? { name: sourceFileName, type: sourceFileType, size: sourceOriginalSize, ...sourceDimensions } : null}
           error={uploadError} result={processedResult} preset={selectedPreset} mode={targetType} busy={isProcessing}
           onRestore={() => { if (selectedPreset) applyPreset(selectedPreset); }}
-          onCrop={() => document.getElementById('studio-container')?.scrollIntoView({ behavior: 'smooth', block: 'start' })}
+          onCrop={() => (studioRootRef.current?.querySelector('[data-studio-container]') ?? document.getElementById('studio-container'))?.scrollIntoView({ behavior: 'smooth', block: 'start' })}
         />
       </div>}
 
@@ -4896,7 +5065,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
       {/* 🎨 UNIFIED SINGLE SIGNATURE STUDIO (Canvas Studio + Enlarged Live Preview) */}
       {/* ========================================================================= */}
       {toolMode === 'single' && (
-        <div className="space-y-3.5 scroll-mt-24" id="studio-container">
+        <div className="space-y-3.5 scroll-mt-24" id="studio-container" data-studio-container>
 
           {quickPresets && quickPresets.length > 0 && (
             <div className="flex flex-wrap items-center gap-2 rounded-xl border border-border bg-card/80 px-3 py-2.5 shadow-xs" role="tablist" aria-label="Switch document type">
@@ -5826,12 +5995,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                   rule={exportRule}
                   processedResult={processedResult}
                   onClean={() => setFilters((prev) => ({ ...prev, cleanPaper: true }))}
-                  onRemoveBackground={() => {
-                    const fix = document.getElementById('canvas-background-fix') as HTMLDetailsElement | null;
-                    if (fix) fix.open = true;
-                    document.getElementById('canvas-background-fix')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                    document.getElementById('remove-canvas-background')?.focus({ preventScroll: true });
-                  }}
+                  onRemoveBackground={focusBackgroundFix}
                 />
               )}
               {sourceImage && <PortraitBackgroundFix key={targetType} mode={targetType} country={selectedPreset?.country} image={sourceImage} isSample={isSampleImage} onApply={image => {
@@ -6102,8 +6266,8 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
 
             {/* Right Column: Big Size Real-Time Live Preview Canvas & Custom Bounds (5 Cols, Sticky) */}
             <div className="studio-export lg:col-span-5 space-y-5 lg:sticky lg:top-20">
-              {compactStudio && uploadError && <div id="upload-feedback" className="scroll-mt-24">
-                <UploadChecks compact source={sourceImage ? { name: sourceFileName, type: sourceFileType, size: sourceOriginalSize, ...sourceDimensions } : null} error={uploadError} result={processedResult} preset={selectedPreset} mode={targetType} busy={isProcessing} onRestore={() => { if (selectedPreset) applyPreset(selectedPreset); }} onCrop={() => document.getElementById('studio-container')?.scrollIntoView({ behavior: 'smooth', block: 'start' })} />
+              {compactStudio && uploadError && <div id="upload-feedback" data-upload-feedback className="scroll-mt-24">
+                <UploadChecks compact source={sourceImage ? { name: sourceFileName, type: sourceFileType, size: sourceOriginalSize, ...sourceDimensions } : null} error={uploadError} result={processedResult} preset={selectedPreset} mode={targetType} busy={isProcessing} onRestore={() => { if (selectedPreset) applyPreset(selectedPreset); }} onCrop={() => (studioRootRef.current?.querySelector('[data-studio-container]') ?? document.getElementById('studio-container'))?.scrollIntoView({ behavior: 'smooth', block: 'start' })} />
               </div>}
 
               {/* Big Live Output Preview Card */}
@@ -6539,14 +6703,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                     onConfirmTnpscPhoto={setTnpscPhotoConfirmed}
                     tnpscSignConfirmed={tnpscSignConfirmed}
                     onConfirmTnpscSign={setTnpscSignConfirmed}
-                    onRemoveBackground={() => {
-                      const fix = document.getElementById('canvas-background-fix') as HTMLDetailsElement | null;
-                      if (fix) {
-                        fix.open = true;
-                        fix.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                        document.getElementById('remove-canvas-background')?.focus({ preventScroll: true });
-                      }
-                    }}
+                    onRemoveBackground={focusBackgroundFix}
                     onClean={() => {
                       setFilters((prev) => ({
                         ...prev,
@@ -7247,14 +7404,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
         }}
         onRemoveBackground={() => {
           setShowExportChecks(false);
-          setTimeout(() => {
-            const fix = document.getElementById('canvas-background-fix') as HTMLDetailsElement | null;
-            if (fix) {
-              fix.open = true;
-              fix.scrollIntoView({ behavior: 'smooth', block: 'center' });
-              document.getElementById('remove-canvas-background')?.focus({ preventScroll: true });
-            }
-          }, 120);
+          setTimeout(focusBackgroundFix, 120);
         }}
         onClean={() => {
           setShowExportChecks(false);

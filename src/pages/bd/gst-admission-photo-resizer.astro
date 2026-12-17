@@ -11,11 +11,11 @@ import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
 import GoogleFonts from '../../components/GoogleFonts.astro';
 import ThemeScript from '../../components/ThemeScript.astro';
 
-const pageTitle = "GST Admission 2026-27 Photo Resizer (300×300 px JPG/PNG · 23 Universities) | SignResize";
-const pageDescription = "Prepare your 300×300 px JPG/PNG white-background photo for Bangladesh GST Integrated Admission 2026-27 (gstadmission.ac.bd · 23 Universities, ~16,093+ seats). Revised window: 15 Dec 2026 (12 PM) – 15 Jan 2027 (11:59 PM).";
+const pageTitle = "GST Photo Size 2026-27 & Photo Resizer (300×300 px · gstadmission.ac.bd) | SignResize";
+const pageDescription = "Resize photo for Bangladesh GST Integrated Admission 2026-27 (Guccho · gstadmission.ac.bd, 23 Universities) to 300×300 px white-background JPG/PNG. Revised window: 15 Dec 2026 (12 PM) – 15 Jan 2027 (11:59 PM).";
 const canonicalUrl = "https://signresize.in/bd/gst-admission-photo-resizer/";
 const ogImageUrl = "https://signresize.in/og-image.png";
-const keywordsContent = "gst admission photo resize, gstadmission.ac.bd photo size 300x300, gst cluster 2026-27 admission photo, gst photo size bangladesh, gst live selfie rules, guccho vorti chobir map, গুচ্ছ ভর্তি ছবির মাপ, গুচ্ছ ভর্তি ২০২৬-২৭ ছবি";
+const keywordsContent = "gst photo size, gst photo size 2026, gst admission photo resizer, guccho photo size, guccho admission photo resize, gstadmission.ac.bd photo size 300x300, gst cluster 2026-27 admission photo, gst photo size bangladesh, gst live selfie rules, guccho vorti chobir map, গুচ্ছ ভর্তি ছবির মাপ, গুচ্ছ ভর্তি ২০২৬-২৭ ছবি";
 
 const gstFaqs = [
   {
@@ -177,13 +177,13 @@ const gstFaqs = [
               </span>
             </div>
             <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-foreground">
-              GST Cluster Admission 2026–27 Photo Resizer <span class="text-primary">(300×300 px JPG · 23 Universities)</span>
+              GST Admission 2026–27 Photo Size &amp; Resizer <span class="text-primary">(300×300 px · Guccho)</span>
             </h1>
             <div class="text-xs font-semibold text-amber-700 dark:text-amber-400">
               গুচ্ছ (GST) ২৩ বিশ্ববিদ্যালয় ভর্তি ২০২৬–২৭ · পোর্টাল সেভ সাইজ ৩০০×৩০০ পিক্সেল (সাদা ব্যাকগ্রাউন্ড, উভয় কান স্পষ্ট) + লাইভ সেলফি · ১৫ ডিসেম্বর – ১৫ জানুয়ারি
             </div>
             <p class="text-muted-foreground text-sm sm:text-base max-w-3xl">
-              Built against the live <span class="font-medium text-foreground">gstadmission.ac.bd</span> 2026–27 Admission Guideline &amp; Prospectus: prepare a clean <span class="font-medium text-foreground">300×300 px white-background JPG</span> matching the portal cropper (no public KB limit is specified — <span class="font-medium text-foreground">20–100 KB</span> editable default), before the mandatory biometric live selfie. Runs 100% locally in your browser.
+              Resize your Bangladesh GST (Guccho) admission photo to <span class="font-medium text-foreground">300×300 px white-background JPG</span> matching the live <span class="font-medium text-foreground">gstadmission.ac.bd</span> cropper (20–100 KB editable default) before the mandatory live selfie. 100% browser-based.
             </p>
           </div>
 
@@ -212,17 +212,30 @@ const gstFaqs = [
         </div>
       </section>
 
-      <!-- Admission 2026-27 Schedule & Upload Spec Block -->
+      <!-- Signature Tool Canvas Widget Right Below H1 -->
+      <section id="tool-workspace" class="scroll-mt-20 bg-card rounded-2xl p-4 sm:p-6 border border-border shadow-sm">
+        <SignatureTool
+          client:load
+          initialPresetId="gst-cluster-photo-bd"
+          initialMode="photo"
+          quickPresets={[
+            { label: 'Photo (300×300 px · 20–100 KB JPG)', presetId: 'gst-cluster-photo-bd' },
+            { label: 'Optional Post-Exam Sign (300×80 px · ≤60 KB)', presetId: 'gst-cluster-sign-bd' },
+          ]}
+        />
+      </section>
+
+      <!-- Admission 2026-27 Schedule & Upload Spec Block (Below Canvas) -->
       <section aria-labelledby="gst-admission-2026-27-heading" class="rounded-2xl border border-emerald-500/25 bg-card p-4 sm:p-6 shadow-sm space-y-4">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div class="space-y-1">
             <p class="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Session 2026–27 · 23 Participating Public Universities · 25 Exam Centres</p>
             <h2 id="gst-admission-2026-27-heading" class="text-lg sm:text-xl font-bold text-foreground">
-              GST 2026–27 Schedule &amp; Verified <span class="font-mono">gstadmission.ac.bd</span> Upload Rules
+              GST Photo Size 2026–27, Schedule &amp; Verified <span class="font-mono">gstadmission.ac.bd</span> Rules
             </h2>
           </div>
           <a href="#tool-workspace" class="inline-flex min-h-11 items-center justify-center rounded-xl bg-primary px-4 py-2 text-xs sm:text-sm font-bold text-primary-foreground hover:opacity-90 transition shrink-0">
-            Prepare 300×300 Photo ↓
+            Back to Resizer ↑
           </a>
         </div>
 
@@ -230,12 +243,12 @@ const gstFaqs = [
           <div class="rounded-xl border border-emerald-500/30 bg-emerald-500/10 p-3 space-y-0.5">
             <div class="text-[11px] font-semibold uppercase tracking-wider text-emerald-800 dark:text-emerald-200">Revised Application Window</div>
             <div class="font-bold text-emerald-700 dark:text-emerald-300">15 Dec 2026 (12:00 PM) – 15 Jan 2027 (23:59)</div>
-            <div class="text-xs text-muted-foreground">Live on <span class="font-mono text-foreground">gstadmission.ac.bd</span> (avoid <span class="font-mono">www.</span>; maintenance 16 Dec 12:01–2:00 AM)</div>
+            <div class="text-xs text-muted-foreground">Live on <span class="font-mono text-foreground">gstadmission.ac.bd</span> (<a href="/application-dates/#bd-gst-cluster-2026" class="text-primary underline font-semibold">deadline tracker</a>; avoid <span class="font-mono">www.</span>)</div>
           </div>
           <div class="rounded-xl border border-border bg-muted/40 p-3 space-y-0.5">
             <div class="text-[11px] font-semibold uppercase tracking-wider text-muted-foreground">Application Fee &amp; Seat Context</div>
             <div class="font-bold text-foreground">৳1,600 (+৳600 Arch Drawing) · 23 Universities</div>
-            <div class="text-xs text-muted-foreground">Prior 20 core univs held ~16,093 seats (UGC/Dhaka Tribune); Prospectus 2026–27 does not publish a 23-univ total</div>
+            <div class="text-xs text-muted-foreground">Prior cycle drew ~284k applicants across ~16,093 core seats (UGC/Dhaka Tribune); Prospectus 2026–27 covers 23 universities</div>
           </div>
           <div class="rounded-xl border border-indigo-500/30 bg-indigo-500/10 p-3 space-y-0.5">
             <div class="text-[11px] font-semibold uppercase tracking-wider text-indigo-800 dark:text-indigo-200">Admission Test Dates (11 AM–12 PM)</div>
@@ -285,21 +298,8 @@ const gstFaqs = [
         </div>
 
         <div class="p-3.5 rounded-xl border border-amber-500/30 bg-amber-500/10 text-xs text-muted-foreground leading-relaxed">
-          <strong class="text-amber-900 dark:text-amber-200">Transparency Note (Checked 15 Dec 2026 against <span class="font-mono">GST_Admission_Guideline_2026_2027.pdf</span>):</strong> Unlike some third-party blogs claiming a strict 50–100 KB or 50–500 KB cap or a 300×80 signature upload, the official 2026–27 GST photo guideline publishes <strong>no public KB ceiling</strong>, confirms the portal cropper saves automatically at <strong>300×300 px</strong>, and omits signature upload in favour of a <strong>mandatory live selfie</strong>. Our 20–100 KB JPG default is editable and calibrated to stay fast and sharp for upload.
+          <strong class="text-amber-900 dark:text-amber-200">Transparency Note (Checked 15 Dec 2026 against <span class="font-mono">GST_Admission_Guideline_2026_2027.pdf</span>):</strong> Unlike some third-party blogs claiming a strict 50–100 KB or 50–500 KB cap or a 300×80 signature upload, the official 2026–27 GST photo guideline publishes <strong>no public KB ceiling</strong>, confirms the portal cropper saves automatically at <strong>300×300 px</strong>, and omits signature upload in favour of a <strong>mandatory live selfie</strong>. Our 20–100 KB JPG default is editable and calibrated to stay fast and sharp for upload. Read our full <a href="/blog/bd-gst-cluster-2026-27-admission-photo-live-selfie-guide/" class="text-primary underline font-semibold">GST 2026–27 Photo &amp; Live Selfie Guide →</a>
         </div>
-      </section>
-
-      <!-- Signature Tool Canvas Widget with In-Page Quick Switcher -->
-      <section id="tool-workspace" class="scroll-mt-20 bg-card rounded-2xl p-4 sm:p-6 border border-border shadow-sm">
-        <SignatureTool
-          client:idle
-          initialPresetId="gst-cluster-photo-bd"
-          initialMode="photo"
-          quickPresets={[
-            { label: 'Photo (300×300 px · 20–100 KB JPG)', presetId: 'gst-cluster-photo-bd' },
-            { label: 'Optional Post-Exam Sign (300×80 px · ≤60 KB)', presetId: 'gst-cluster-sign-bd' },
-          ]}
-        />
       </section>
 
       <!-- Educational Checklist & 23 Universities Block -->

@@ -157,19 +157,19 @@ const faqSchema = {
       <!-- Module 1: Photo -->
       <section id="afcat-photo-module" class="space-y-3 scroll-mt-20">
         <h2 class="text-lg sm:text-xl font-bold text-foreground">Module 1: AFCAT Photograph (100–200 KB · Passport Photograph.jpg)</h2>
-        <SignatureTool client:load initialPresetId="afcat-photo" initialTargetType="photo" />
+        <SignatureTool client:load initialPresetId="afcat-photo" initialMode="photo" />
       </section>
 
       <!-- Module 2: Signature -->
       <section id="afcat-signature-module" class="space-y-3 scroll-mt-20">
         <h2 class="text-lg sm:text-xl font-bold text-foreground">Module 2: AFCAT Signature (80–150 KB · Signature.jpg)</h2>
-        <SignatureTool client:visible initialPresetId="afcat-iaf" initialTargetType="signature" />
+        <SignatureTool client:visible initialPresetId="afcat-iaf" initialMode="signature" />
       </section>
 
       <!-- Module 3: Thumb Impression -->
       <section id="afcat-thumb-module" class="space-y-3 scroll-mt-20">
         <h2 class="text-lg sm:text-xl font-bold text-foreground">Module 3: AFCAT Thumb Impression (50–100 KB · Thumb Impression.jpg)</h2>
-        <SignatureTool client:visible initialPresetId="afcat-thumb" initialTargetType="document" />
+        <SignatureTool client:visible initialPresetId="afcat-thumb" initialMode="document" />
       </section>
 
       <!-- Official Spec Reference + FAQs -->

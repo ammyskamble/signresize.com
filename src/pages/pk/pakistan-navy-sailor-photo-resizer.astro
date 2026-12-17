@@ -1,0 +1,156 @@
+---
+// src/pages/pk/pakistan-navy-sailor-photo-resizer.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import { SignatureTool } from '../../components/SignatureTool';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "Pakistan Navy Sailor Batch A-2026 Photo Resizer (Closes 25 Dec) - SignResize";
+const pageDescription = "Prepare your passport-size JPG photograph for Pakistan Navy Sailor Batch A-2026 online registration (closes 25 December 2026) on joinpaknavy.gov.pk. Plain white/light background, editable KB/pixel prep defaults.";
+const canonicalUrl = "https://signresize.in/pk/pakistan-navy-sailor-photo-resizer/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "pakistan navy sailor batch a 2026 photo resize, joinpaknavy.gov.pk photo size kb, pak navy sailor registration 25 dec 2026, pakistan navy passport photo";
+
+const faqs = [
+  {
+    q: "When does Pakistan Navy Sailor Batch A-2026 online registration close?",
+    a: "Online registration for Pakistan Navy Sailor Batch A-2026 (Technical, Marine, Naval Police and allied branches) closes on 25 December 2026 at joinpaknavy.gov.pk. Registration is free of cost."
+  },
+  {
+    q: "Are exact photo pixels and KB limits published for joinpaknavy.gov.pk?",
+    a: "Exact pixel dimensions are not published in the general Batch A-2026 press notice. Portal forms commonly prefer lightweight passport-ratio JPG images (typically under 20–50 KB) on a plain white or light background in casual clothes; adjust dimensions or Max KB inside the tool above if the portal form states a specific cap."
+  },
+  {
+    q: "What documents are needed for Pakistan Navy Sailor online registration?",
+    a: "Keep your valid CNIC or B-Form number, Matric Science marks, selection centre preference, and a clear recent passport photograph. After submission, log in with your CNIC/B-Form on joinpaknavy.gov.pk to print your Registration Slip."
+  }
+];
+---
+
+<!doctype html>
+<html lang="en-PK" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <meta name="author" content="SignResize.in" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="alternate" hreflang="en-PK" href={canonicalUrl} />
+    <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:locale" content="en_PK" />
+    <meta property="og:image" content={ogImageUrl} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#059669" />
+
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": faqs.map((f) => ({
+        "@type": "Question",
+        "name": f.q,
+        "acceptedAnswer": { "@type": "Answer", "text": f.a }
+      }))
+    })} />
+  </head>
+
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased selection:bg-primary/20 selection:text-primary">
+    <Header />
+
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
+      <section class="space-y-2.5">
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span class="px-2.5 py-0.5 rounded-full bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-500/25 font-semibold">
+            Exact portal pixels/KB unverified · Editable 10–50 KB default
+          </span>
+          <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25 font-semibold">
+            Batch A-2026 Closes 25 Dec 2026 · joinpaknavy.gov.pk
+          </span>
+          <span class="px-2.5 py-0.5 rounded-full bg-muted text-muted-foreground border border-border font-semibold">
+            100% client-side · Checked 2026-12-17
+          </span>
+        </div>
+        <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground">
+          Pakistan Navy Sailor Batch A-2026 Photo Resizer
+        </h1>
+        <p class="text-sm text-muted-foreground max-w-3xl leading-relaxed">
+          Format your recent passport-size JPG photograph (plain white/light background, casual attire) for Pakistan Navy Sailor Batch A-2026 online registration closing <strong>25 December 2026</strong> on <a href="https://www.joinpaknavy.gov.pk/" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">joinpaknavy.gov.pk ↗</a> (free online registration; print Registration Slip with CNIC/B-Form after submission).
+        </p>
+      </section>
+
+      <section class="bg-card border border-border rounded-2xl p-3 sm:p-5">
+        <SignatureTool client:load initialPresetId="pak-navy-sailor-photo" initialMode="photo" />
+      </section>
+
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+        <div class="rounded-2xl border border-border bg-card p-4 space-y-1.5">
+          <div class="font-bold text-foreground">Recommended Passport Default (Editable)</div>
+          <p class="text-muted-foreground font-mono text-xs">350 × 450 px (3.5 × 4.5 cm) · JPG/JPEG · 10–50 KB</p>
+          <p class="text-xs text-muted-foreground">Plain white/light background, ~70–80% face framing, no caps or sunglasses. Lower Max KB (e.g. 30 KB) if prompted during form upload.</p>
+        </div>
+        <div class="rounded-2xl border border-border bg-card p-4 space-y-1.5">
+          <div class="font-bold text-foreground">Registration Checklist</div>
+          <p class="text-xs text-muted-foreground">Valid CNIC or B-Form, Matric Science percentage, branch selection (Technical, Marine, Naval Police), and printed Registration Slip from <code class="font-mono text-foreground">joinpaknavy.gov.pk</code>.</p>
+        </div>
+      </section>
+
+      <section class="rounded-2xl border border-border bg-card p-5 space-y-3">
+        <h2 class="text-base font-bold text-foreground">Frequently Asked Questions</h2>
+        <div class="space-y-2">
+          {faqs.map((faq) => (
+            <details class="rounded-xl border border-border bg-muted/20 p-3.5 open:bg-card">
+              <summary class="font-semibold text-xs sm:text-sm text-foreground cursor-pointer">{faq.q}</summary>
+              <p class="pt-2 text-xs text-muted-foreground leading-relaxed">{faq.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+
+      <nav class="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs sm:text-sm text-muted-foreground pt-1" aria-label="Related tools">
+        <span class="font-semibold text-foreground">Related tools:</span>
+        <a href="/pk/" class="text-primary font-medium hover:underline">Pakistan Hub</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/pk/qau-admission-photo-resizer/" class="text-primary font-medium hover:underline">QAU Spring 2027 (10/14 Jan)</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/pk/nust-net-photo-resizer/" class="text-primary font-medium hover:underline">NUST NET Series 2</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/application-dates/#pk-navy-sailor-2026" class="text-primary font-medium hover:underline">25 Dec Deadline Tracker</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/photo-resizer/" class="text-primary font-medium hover:underline">Passport Photo Resizer</a>
+      </nav>
+
+      <p class="text-xs text-muted-foreground border-t border-border pt-3">
+        <span class="font-semibold text-foreground">Official source:</span>
+        <a href="https://www.joinpaknavy.gov.pk/" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Join Pakistan Navy (joinpaknavy.gov.pk) ↗</a>
+        &middot; Checked <time datetime="2026-12-17">2026-12-17</time>
+        &middot; Editable prep defaults only; not affiliated with Pakistan Navy.
+      </p>
+    </main>
+
+    <Footer />
+  </body>
+</html>

@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useId, useRef, useState } from 'react';
 import type { ExamPreset, ToolTargetMode } from '../../types';
 
 const PHOTO_NORM_BY_COUNTRY: Record<string, { badge: string; rule: string }> = {
@@ -40,6 +40,9 @@ export function PortraitBackgroundFix({
   onApply: (image: HTMLImageElement) => void;
 }) {
   const paper = mode !== 'photo';
+  const uid = useId().replace(/:/g, '');
+  const fixId = `canvas-background-fix-${uid}`;
+  const btnId = `remove-canvas-background-${uid}`;
   const photoNorm = (country && PHOTO_NORM_BY_COUNTRY[country]) || DEFAULT_PHOTO_NORM;
   const [strength, setStrength] = useState(48);
   const [blueInk, setBlueInk] = useState(false);
@@ -53,15 +56,30 @@ export function PortraitBackgroundFix({
   const current = useRef(image);
   current.current = image;
   const worker = useRef<Worker | null>(null);
+  const workerScript = useRef<string | null>(null);
+  const busyRef = useRef(false);
   const appliedUrls = useRef<string[]>([]);
   const generation = useRef(0);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  const stop = () => {
+  const terminateWorker = () => {
     generation.current++;
+    busyRef.current = false;
     worker.current?.terminate();
     worker.current = null;
-    if (timer.current) clearTimeout(timer.current);
+    workerScript.current = null;
+    if (timer.current) { clearTimeout(timer.current); timer.current = null; }
+  };
+
+  const stop = () => {
+    generation.current++;
+    if (timer.current) { clearTimeout(timer.current); timer.current = null; }
+    if (busyRef.current) {
+      busyRef.current = false;
+      worker.current?.terminate();
+      worker.current = null;
+      workerScript.current = null;
+    }
   };
 
   useEffect(() => {
@@ -77,7 +95,7 @@ export function PortraitBackgroundFix({
   }, [image]);
 
   useEffect(() => () => {
-    stop();
+    terminateWorker();
     appliedUrls.current.forEach((u) => URL.revokeObjectURL(u));
     appliedUrls.current = [];
   }, []);
@@ -86,6 +104,7 @@ export function PortraitBackgroundFix({
     stop();
     const request = generation.current;
     const source = image;
+    busyRef.current = true;
     setBusy(true);
     setError('');
     setStatus(
@@ -96,23 +115,33 @@ export function PortraitBackgroundFix({
 
     const fail = (message: string) => {
       if (request !== generation.current) return;
-      stop();
+      terminateWorker();
       setBusy(false);
       setStatus('');
       setError(message);
     };
 
+    const resetTimeout = () => {
+      if (timer.current) clearTimeout(timer.current);
+      timer.current = setTimeout(
+        () => fail('The background remover took too long. Please retry; your original photo is unchanged.'),
+        60000
+      );
+    };
+
     if (!paper && isSample) {
       try {
         const { createSamplePhotoData } = await import('../../utils/sampleImages');
-        const whiteData = createSamplePhotoData('US PASSPORT', '', image.width || 600, image.height || 600, '#ffffff');
+        const label = country === 'US' ? 'US PASSPORT' : '';
+        const whiteData = createSamplePhotoData(label, '', image.width || 600, image.height || 600, '#ffffff');
         const restored = new Image();
         restored.src = whiteData;
         await restored.decode();
         result.current = restored;
+        busyRef.current = false;
         setBusy(false);
         setEdited(true);
-        setStatus('✅ Pure white background (#FFFFFF) applied! Meets US State Dept & USCIS standards.');
+        setStatus('✅ Pure white background (#FFFFFF) applied!');
         onApply(restored);
         return;
       } catch {
@@ -129,12 +158,16 @@ export function PortraitBackgroundFix({
         bitmap.close();
         return;
       }
-      const task = new Worker(paper ? '/workers/paper-background-v1.js' : '/workers/portrait-background-v1.js');
+      const script = paper ? '/workers/paper-background-v1.js' : '/workers/portrait-background-v1.js';
+      if (worker.current && workerScript.current !== script) {
+        worker.current.terminate();
+        worker.current = null;
+        workerScript.current = null;
+      }
+      const task = worker.current || new Worker(script);
       worker.current = task;
-      timer.current = setTimeout(
-        () => fail('The background remover took too long. Please retry; your original photo is unchanged.'),
-        90000
-      );
+      workerScript.current = script;
+      resetTimeout();
 
       task.onerror = () => fail('Could not load the background remover engine. Please check your network and retry.');
 
@@ -145,6 +178,7 @@ export function PortraitBackgroundFix({
           return;
         }
         if (update) {
+          resetTimeout();
           setStatus(update);
           return;
         }
@@ -162,7 +196,8 @@ export function PortraitBackgroundFix({
           result.current = restored;
           kept = true;
           appliedUrls.current.push(url);
-          stop();
+          busyRef.current = false;
+          if (timer.current) { clearTimeout(timer.current); timer.current = null; }
           setBusy(false);
           setEdited(true);
           setStatus(
@@ -191,7 +226,8 @@ export function PortraitBackgroundFix({
 
   return (
     <details
-      id="canvas-background-fix"
+      id={fixId}
+      data-background-fix
       className="background-fix rounded-2xl border-2 border-primary/30 bg-card p-3 sm:p-4 shadow-xs"
       aria-label="Background remover"
       aria-busy={busy}
@@ -282,7 +318,8 @@ export function PortraitBackgroundFix({
           )}
 
           <button
-            id="remove-canvas-background"
+            id={btnId}
+            data-remove-background-btn
             type="button"
             disabled={busy || edited}
             onClick={remove}

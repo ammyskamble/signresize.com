@@ -3,8 +3,8 @@ import { createHash } from 'node:crypto';
 import { build } from 'esbuild';
 
 const destination = 'public/vendor/mediapipe-0.10.32';
-const model = await readFile('public/models/selfie-multiclass-256-v1.tflite');
-if (createHash('sha256').update(model).digest('hex') !== 'c6748b1253a99067ef71f7e26ca71096cd449baefa8f101900ea23016507e0e0') {
+const model = await readFile('public/models/selfie-segmenter-256-v1.tflite');
+if (createHash('sha256').update(model).digest('hex') !== '191ac9529ae506ee0beefa6b2c945a172dab9d07d1e802a290a4e4038226658b') {
   throw new Error('Portrait model is incomplete or has changed. Restore the pinned model before building.');
 }
 await mkdir(destination, { recursive: true });

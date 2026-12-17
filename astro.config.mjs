@@ -209,11 +209,26 @@ export default defineConfig({
         const modified = post && new Date((post.lastUpdated || post.publishDate).replace(/Sept\b/i, 'Sep'));
 
         if ([
+          '/np/',
+          '/np/nepali-army-sainya-photo-resize/',
+          '/np/nepal-police-inspector-constable-photo-resize/'
+        ].includes(pathname)) {
+          item.lastmod = '2026-12-17';
+        } else if ([
           '/',
           '/afcat-photo-signature-resize/',
+          '/lk/',
           '/lk/common-competitive-exam-photo-signature-resize/',
           '/appsc-photo-signature-resize/',
-          '/bd/ju-admission-photo-signature-resizer/'
+          '/bd/ju-admission-photo-signature-resizer/',
+          '/bd/gst-admission-photo-resizer/',
+          '/bd/nsi-photo-signature-resizer/',
+          '/bd/police-si-photo-signature-resizer/',
+          '/bd/ruet-admission-photo-signature-resizer/',
+          '/bd/butex-admission-photo-signature-resizer/',
+          '/bd/mist-admission-photo-signature-resizer/',
+          '/bd/lged-photo-signature-resizer/',
+          '/bd/minland-surveyor-photo-signature-resizer/'
         ].includes(pathname)) {
           item.lastmod = '2026-12-16';
         } else if ([

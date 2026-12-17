@@ -42,6 +42,7 @@ if (post.country === 'BD') relatedExamSlug = 'teletalk-photo-signature-resize';
 else if (post.country === 'PK') relatedExamSlug = 'pk/ppsc-signature-resize';
 else if (post.country === 'PH') relatedExamSlug = 'ph/prc-photo-signature-resize-philippines';
 else if (post.country === 'NP') relatedExamSlug = 'np/lok-sewa-photo-resize-nepal';
+else if (post.country === 'LK') relatedExamSlug = 'lk/common-competitive-exam-photo-signature-resize';
 else if (post.relatedExamPreset) {
   const matchedPage = EXAM_PAGES_DATA.find(p => p.presetId === post.relatedExamPreset || p.slug === post.relatedExamPreset);
   if (matchedPage) relatedExamSlug = matchedPage.slug;

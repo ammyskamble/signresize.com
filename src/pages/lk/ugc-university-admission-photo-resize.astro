@@ -1,0 +1,225 @@
+---
+// src/pages/lk/ugc-university-admission-photo-resize.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import { SignatureTool } from '../../components/SignatureTool';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "UGC Sri Lanka University Admission 2026/2027 NIC, Photo & Document Resize - SignResize";
+const pageDescription = "Prepare National Identity Card (NIC front & back), passport photograph, paying-in voucher, and signature scans for Sri Lanka University Grants Commission (ugc.ac.lk / admission.ugc.ac.lk) 2026/2027 undergraduate admissions. Editable preparation defaults; confirm exact portal limits in the 2026/2027 Handbook.";
+const canonicalUrl = "https://signresize.in/lk/ugc-university-admission-photo-resize/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "ugc sri lanka admission 2026/2027, ugc.ac.lk online application, admission.ugc.ac.lk photo resize, sri lanka ugc nic both sides scan resize, ugc university admission handbook 2026/2027, sri lanka a/l university apply online";
+
+const faqs = [
+  {
+    q: "Are the exact KB and pixel limits for UGC Sri Lanka 2026/2027 verified yet?",
+    a: "No. As of 17 December 2026, UGC Sri Lanka (ugc.ac.lk) has not yet published the 2026/2027 University Admissions Handbook and exact portal upload field limits (which open after G.C.E. A/L results). Our presets provide editable preparation defaults — check the helper note ('i' icon) inside admission.ugc.ac.lk before your final export."
+  },
+  {
+    q: "What documents must be scanned for UGC Sri Lanka online registration?",
+    a: "UGC registration instructions require a clear, unaltered scanned copy or photograph of your National Identity Card (NIC — both front and back sides), your NIC date of issue, G.C.E. (A/L) index number, an active email address and mobile number for OTPs, and (where applicable) a bank paying-in voucher, birth certificate, or school leaving certificate."
+  },
+  {
+    q: "Can I enhance or edit my NIC scan with filters on UGC Sri Lanka?",
+    a: "No. UGC explicitly warns that uploading altered, artificially changed, or tampered NIC scans will lead to rejection or registration delays. Only crop neatly around the card and compress file size cleanly while keeping all text, digits, and your photo razor sharp."
+  },
+  {
+    q: "When does the UGC Sri Lanka 2026/2027 admission window open?",
+    a: "While extra-curricular registrations for the 2025/2026 intake wrap up in late December 2026, the 2026/2027 academic year application portal opens shortly after the Department of Examinations releases the G.C.E. (A/L) results and UGC publishes the 2026/2027 Admission Handbook on ugc.ac.lk."
+  },
+  {
+    q: "What if admission.ugc.ac.lk requires a PDF instead of JPG for NIC front & back or certificates?",
+    a: "Use our Document & PDF Resizer (/document-resizer/) to convert or compress supporting document scans into clean JPGs or PDFs within the portal's stated MB/KB cap."
+  }
+];
+---
+
+<!doctype html>
+<html lang="en-LK" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <meta name="author" content="SignResize.in" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="alternate" hreflang="en-LK" href={canonicalUrl} />
+    <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:locale" content="en_LK" />
+    <meta property="og:image" content={ogImageUrl} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#4f46e5" />
+
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": faqs.map((f) => ({
+        "@type": "Question",
+        "name": f.q,
+        "acceptedAnswer": { "@type": "Answer", "text": f.a }
+      }))
+    })} />
+  </head>
+
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased selection:bg-primary/20 selection:text-primary">
+    <Header />
+
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
+      <!-- Header -->
+      <section class="space-y-2.5">
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span class="px-2.5 py-0.5 rounded-full bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-500/25 font-semibold">
+            2026/2027 Exact KB/Pixel Limits Unverified · Confirm on admission.ugc.ac.lk
+          </span>
+          <span class="px-2.5 py-0.5 rounded-full bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/25 font-semibold">
+            Opens after G.C.E. (A/L) Results &amp; 2026/2027 Handbook
+          </span>
+          <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20 font-semibold">
+            100% client-side · Checked 2026-12-17
+          </span>
+        </div>
+        <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground">
+          UGC Sri Lanka University Admission 2026/2027 Photo &amp; NIC Resizer
+        </h1>
+        <p class="text-sm text-muted-foreground max-w-3xl leading-relaxed">
+          University Grants Commission (UGC), Sri Lanka — resize and compress your <strong>National Identity Card (NIC front &amp; back)</strong>, passport photograph, bank paying-in voucher, and signature in your browser before applying on <a href="https://www.ugc.ac.lk/" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">ugc.ac.lk ↗</a> / <a href="https://admission.ugc.ac.lk/" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">admission.ugc.ac.lk ↗</a>.
+        </p>
+      </section>
+
+      <!-- Step 1 & 2 Tools -->
+      <section class="space-y-4" aria-label="UGC Sri Lanka document, photo, and signature resizer tools">
+        <div class="space-y-2">
+          <h2 class="text-base sm:text-lg font-bold text-foreground">Step 1 — Prepare NIC (Both Sides), Photo or Signature</h2>
+          <div class="bg-card border border-border rounded-2xl p-3 sm:p-5">
+            <SignatureTool
+              client:load
+              initialPresetId="lk-ugc-admission-nic"
+              initialMode="document"
+              quickPresets={[
+                { label: "NIC / Voucher Scan (≤500 KB · Prep)", presetId: "lk-ugc-admission-nic" },
+                { label: "Passport Photo (10–100 KB · Prep)", presetId: "lk-ugc-admission-photo" },
+                { label: "Signature (5–50 KB · Prep)", presetId: "lk-ugc-admission-sign" },
+              ]}
+            />
+          </div>
+        </div>
+        <div class="space-y-2">
+          <h2 class="text-base sm:text-lg font-bold text-foreground">Step 2 — Prepare Passport Photograph Separately</h2>
+          <div class="bg-card border border-border rounded-2xl p-3 sm:p-5">
+            <SignatureTool client:visible initialPresetId="lk-ugc-admission-photo" initialMode="photo" />
+          </div>
+        </div>
+      </section>
+
+      <!-- Output Settings cards -->
+      <section class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm" aria-label="Output settings">
+        <div class="rounded-2xl border border-border bg-card p-4 space-y-1.5">
+          <div class="font-bold text-foreground">NIC Both Sides / Voucher (Editable Default)</div>
+          <p class="text-muted-foreground font-mono text-xs">1200 × 800 px · JPG · 50–500 KB</p>
+          <p class="text-xs text-muted-foreground">Keep front &amp; back scans true, legible, and completely unaltered. If <code class="font-mono text-foreground">admission.ugc.ac.lk</code> requests PDF, use our <a href="/document-resizer/" class="text-primary font-semibold hover:underline">Document / PDF Resizer</a>.</p>
+        </div>
+        <div class="rounded-2xl border border-border bg-card p-4 space-y-1.5">
+          <div class="font-bold text-foreground">Passport Photo (Editable Default)</div>
+          <p class="text-muted-foreground font-mono text-xs">350 × 450 px (3.5 × 4.5 cm) · JPG · 10–100 KB</p>
+          <p class="text-xs text-muted-foreground">Recent colour portrait against a plain light/white background. Confirm exact pixel or KB bounds inside the live UGC portal helper note.</p>
+        </div>
+        <div class="rounded-2xl border border-border bg-card p-4 space-y-1.5">
+          <div class="font-bold text-foreground">Signature Scan (Editable Default)</div>
+          <p class="text-muted-foreground font-mono text-xs">300 × 100 px · JPG · 5–50 KB</p>
+          <p class="text-xs text-muted-foreground">Black or blue ink on plain unruled white paper, tightly cropped without dark camera shadows.</p>
+        </div>
+      </section>
+
+      <!-- UGC Portal Checklist -->
+      <section class="rounded-2xl border border-border bg-card p-5 space-y-2.5">
+        <h2 class="text-base font-bold text-foreground">UGC Sri Lanka 2026/2027 Registration &amp; Upload Checklist</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 text-xs text-muted-foreground">
+          <div class="rounded-xl border border-border bg-muted/20 p-2.5"><strong class="text-foreground">NIC (Both Sides):</strong> Clear, true scan/photo + exact NIC date of issue</div>
+          <div class="rounded-xl border border-border bg-muted/20 p-2.5"><strong class="text-foreground">A/L Index Number:</strong> G.C.E. (A/L) 2026 index &amp; matching NIC number</div>
+          <div class="rounded-xl border border-border bg-muted/20 p-2.5"><strong class="text-foreground">OTP Contact:</strong> Active personal email &amp; mobile number</div>
+          <div class="rounded-xl border border-border bg-muted/20 p-2.5"><strong class="text-foreground">Browser Setting:</strong> Disable browser autofill before submitting the form</div>
+        </div>
+        <p class="text-xs text-muted-foreground">Never rename files with spaces or symbols (<code class="font-mono text-foreground">@ # &amp;</code>) — save cleanly as <code class="font-mono text-foreground">NIC_Front_Back.jpg</code> or <code class="font-mono text-foreground">Passport_Photo.jpg</code>. After submitting online, keep your printed hardcopy and paying-in voucher for postal/registration verification if instructed by the Handbook.</p>
+      </section>
+
+      <!-- Rejection list -->
+      <section class="rounded-2xl border border-border bg-card p-5 space-y-2.5">
+        <h2 class="text-base font-bold text-foreground">Common UGC upload rejection causes</h2>
+        <ul class="list-disc list-inside space-y-1.5 text-xs sm:text-sm text-muted-foreground">
+          <li>Uploading altered or filtered NIC copies — UGC strictly rejects any artificially modified NIC scans.</li>
+          <li>Blurry or cropped NIC numbers — both the old/new NIC serial number, date of issue, and back barcode/text must be readable.</li>
+          <li>Files exceeding portal KB/MB caps — smartphone camera images (3–8 MB) should be resized within portal bounds before uploading.</li>
+          <li>Enabling browser autofill — UGC advises turning off autofill so personal or district details are not overwritten silently.</li>
+        </ul>
+      </section>
+
+      <!-- FAQ -->
+      <section class="rounded-2xl border border-border bg-card p-5 space-y-3">
+        <h2 class="text-base font-bold text-foreground">Frequently Asked Questions</h2>
+        <div class="space-y-2">
+          {faqs.map((faq) => (
+            <details class="rounded-xl border border-border bg-muted/20 p-3.5 open:bg-card">
+              <summary class="font-semibold text-xs sm:text-sm text-foreground cursor-pointer">{faq.q}</summary>
+              <p class="pt-2 text-xs text-muted-foreground leading-relaxed">{faq.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+
+      <!-- Related links -->
+      <nav class="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs sm:text-sm text-muted-foreground pt-1" aria-label="Related tools">
+        <span class="font-semibold text-foreground">Related tools:</span>
+        <a href="/lk/" class="text-primary font-medium hover:underline">Sri Lanka Hub</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/blog/lk-ugc-university-admission-2026-2027-handbook-nic-photo-guide/" class="text-primary font-medium hover:underline">UGC 2026/2027 Upload &amp; Handbook Guide</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/lk/common-competitive-exam-photo-signature-resize/" class="text-primary font-medium hover:underline">LK Common Competitive Exam (974)</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/document-resizer/" class="text-primary font-medium hover:underline">Document / PDF Resizer</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/photo-resizer/" class="text-primary font-medium hover:underline">Passport Photo Resizer</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/compress-image-to-kb/" class="text-primary font-medium hover:underline">Compress to KB</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/#exam-specs" class="text-primary font-semibold hover:underline">All exams &rarr;</a>
+      </nav>
+
+      <!-- Sources line -->
+      <p class="text-xs text-muted-foreground border-t border-border pt-3">
+        <span class="font-semibold text-foreground">Official sources:</span>
+        <a href="https://www.ugc.ac.lk/" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">UGC Sri Lanka (ugc.ac.lk) ↗</a>
+        &middot;
+        <a href="https://admission.ugc.ac.lk/" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">UGC Online Admissions Portal (admission.ugc.ac.lk) ↗</a>
+        &middot; Checked <time datetime="2026-12-17">2026-12-17</time>
+        &middot; Preparation defaults only; not affiliated with the University Grants Commission, Sri Lanka.
+      </p>
+    </main>
+
+    <Footer />
+  </body>
+</html>

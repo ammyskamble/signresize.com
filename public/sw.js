@@ -1,5 +1,5 @@
 // Service Worker for SignResize.in (Offline Capability & Cache Management)
-const CACHE_NAME = 'signresize-v4';
+const CACHE_NAME = 'signresize-v5';
 const CORE_ASSETS = [
   '/favicon-96x96.png',
   '/favicon.svg',
@@ -73,12 +73,13 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Static Assets (fonts, images, js, css)
+  // Static Assets (fonts, images, js, css) and versioned portrait AI runtime/models
   if (
     request.destination === 'style' ||
     request.destination === 'script' ||
     request.destination === 'image' ||
-    request.destination === 'font'
+    request.destination === 'font' ||
+    (url.origin === self.location.origin && /^\/(?:vendor|models)\//.test(url.pathname))
   ) {
     event.respondWith(
       caches.match(request).then((cachedResponse) => {

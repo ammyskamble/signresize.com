@@ -1,0 +1,211 @@
+---
+// src/pages/np/nepali-army-sainya-photo-resize.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import { SignatureTool } from '../../components/SignatureTool';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "Nepali Army Sainya & Trade Followers Photo Resizer (5,778 Posts · 2083) - SignResize";
+const pageDescription = "Prepare 35×45 mm passport photo (4 copies), 2×2 inch photo (1 copy), and signature for Nepali Army Sainya (Advt. 083/84/22) & Trade Followers (083/84/23–29) — 5,778 posts, closes 24 Dec 2026 (double fee 31 Dec). Editable defaults; confirm online prompt on recruitment.nepalarmy.mil.np.";
+const canonicalUrl = "https://signresize.in/np/nepali-army-sainya-photo-resize/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "nepali army sainya photo resize, nepal army trade followers 5778 vacancy 2083, recruitment.nepalarmy.mil.np photo size, vacancy.nepalarmy.mil.np photo signature, sainya 4 passport photo 2x2 inch, nepal army 083/84/22 apply online";
+
+const faqs = [
+  {
+    q: "Are digital pixel and KB limits verified in the Nepali Army Sainya (5,778 posts) notice?",
+    a: "No. The official circular specifies physical photo counts (4 identical passport-size photos + 1 copy 2×2 inch photo submitted at the 33 recruitment centres) and grooming rules, without publishing a single digital pixel/KB cap. When pre-registering online on recruitment.nepalarmy.mil.np / vacancy.nepalarmy.mil.np, check the upload prompt next to the browse button and adjust Width, Height, or Max KB in the tool above if needed."
+  },
+  {
+    q: "What are the deadlines, contact date, and fees for Sainya & Trade Followers (2083)?",
+    a: "Regular fee applications close Poush 9, 2083 (24 December 2026), with double fee open Poush 10–16, 2083 (25–31 December 2026). Contact date is Magh 4, 2083 at 11:00 AM at your selected recruitment centre. Application fee is Rs. 150 for Sainya (Advt. 083/84/22) and Rs. 100 for Trade Followers (Advt. 083/84/23–29), plus 20% per additional inclusive category."
+  },
+  {
+    q: "Which posts are included under Trade Followers (Advt. 083/84/23–29)?",
+    a: "Trade Followers cover Cook (BaKaSi / भान्से), Tailor (Suchikar / सूचीकार), Cleaner (Safai Karmi / सफाइकर्मी), Leatherworker (Charmakarmi / चर्मकर्मी), Blacksmith (Lohakar / लोहाकार), Barber (हजाम / कपाल काट्ने), and Horse Groom (Syas / स्यस). Trade Followers require basic reading and writing skills (age 18–26), while Sainya requires Class 8 pass / Grade 2 (age 18–22; up to 26 for serving personnel)."
+  },
+  {
+    q: "What photo appearance rules apply for Nepali Army Sainya recruitment?",
+    a: "Attach 4 identical passport-size photos (35×45 mm) and 1 copy of a 2×2 inch photo on a plain light/white background with full face and both ears clearly visible, no caps or sunglasses. Male candidates must be clean-shaven with short military-style trimmed hair."
+  },
+  {
+    q: "नेपाली सेना सैन्य र ट्रेड फलोअर्स (५,७७८ पद) को आवेदन र फोटो नियम के हो?",
+    a: "विज्ञापन नं. ०८३/८४/२२ (सैन्य, शुल्क रु. १५०) र ०८३/८४/२३–२९ (ट्रेड फलोअर्स, शुल्क रु. १००) को सिंगल दस्तुर म्याद पुस ९, २०८३ (२४ डिसेम्बर २०२६) र दोब्बर दस्तुर पुस १६, २०८३ (३१ डिसेम्बर २०२६) सम्म छ (सम्पर्क मिति माघ ४, २०८३ बिहान ११ बजे)। अनलाइन प्रि-रजिस्ट्रेसनपछि प्रिन्ट फारम र बैंक भौचरसहित ३३ भर्ती केन्द्रमा ४ प्रति पासपोर्ट साइज र १ प्रति २×२ साइजको हालसालै खिचिएको दुवै कान देखिने (पुरुषको हकमा दाह्री काटेको र छोटो कपाल भएको) फोटो बुझाउनुपर्छ।"
+  }
+];
+---
+
+<!doctype html>
+<html lang="en-NP" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <meta name="author" content="SignResize.in" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="alternate" hreflang="en-NP" href={canonicalUrl} />
+    <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:locale" content="en_NP" />
+    <meta property="og:image" content={ogImageUrl} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#4f46e5" />
+
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": faqs.map((f) => ({
+        "@type": "Question",
+        "name": f.q,
+        "acceptedAnswer": { "@type": "Answer", "text": f.a }
+      }))
+    })} />
+  </head>
+
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased selection:bg-primary/20 selection:text-primary">
+    <Header />
+
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
+      <!-- 1. Header -->
+      <section class="space-y-2.5">
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span class="px-2.5 py-0.5 rounded-full bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-500/25 font-semibold">
+            Physical 4× Passport + 1× (2×2 in) photos · Digital KB unverified (editable defaults)
+          </span>
+          <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20 font-semibold">
+            100% client-side · Checked 2026-12-17
+          </span>
+        </div>
+        <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground">
+          Nepali Army Sainya &amp; Trade Followers Photo Resizer (5,778 Posts)
+        </h1>
+        <p class="text-sm text-muted-foreground max-w-3xl leading-relaxed">
+          Advt. <strong>083/84/22 (Sainya · Rs. 150)</strong> &amp; <strong>083/84/23–29 (Trade Followers · Rs. 100)</strong> — regular fee closes Poush 9, 2083 (<strong>24 Dec 2026</strong>), double fee until Poush 16 (<strong>31 Dec 2026</strong>), contact date <strong>Magh 4, 2083 (11 AM)</strong>. Pre-register on <a href="https://recruitment.nepalarmy.mil.np/" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">recruitment.nepalarmy.mil.np ↗</a> and submit printed forms + physical photos at the 33 recruitment centres.
+        </p>
+      </section>
+
+      <!-- 2. Resizer Canvas right below H1 -->
+      <section id="tool-workspace" class="scroll-mt-20 bg-card border border-border rounded-2xl p-3 sm:p-5" aria-label="Nepali Army Sainya photo and signature resizer">
+        <SignatureTool
+          client:load
+          initialPresetId="nepal-army-sainya-photo-np"
+          initialMode="photo"
+          quickPresets={[
+            { label: "Passport Photo (35×45 mm · ≤200 KB)", presetId: "nepal-army-sainya-photo-np" },
+            { label: "2×2 Inch Photo (600×600 px · 1 Copy)", presetId: "nepal-army-sainya-2x2-np" },
+            { label: "Signature (350×150 px · ≤50 KB)", presetId: "nepal-army-sainya-sign-np" },
+          ]}
+        />
+      </section>
+
+      <!-- 3. Output Settings & Recruitment Breakdown (Below Canvas) -->
+      <section class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm" aria-label="Output settings and photo requirements">
+        <div class="rounded-2xl border border-border bg-card p-4 space-y-1.5">
+          <div class="font-bold text-foreground">Passport Photo (4 Physical Copies)</div>
+          <p class="text-muted-foreground font-mono text-xs">35 × 45 mm (350 × 450 px) · JPG · 10–200 KB</p>
+          <p class="text-xs text-muted-foreground">Plain white/light background, both ears visible; male candidates clean-shaven with short hair. Want a printable sheet of 4+ copies? Use our <a href="/admit-card-photo-print-sheet/" class="text-primary font-semibold hover:underline">Photo Print Sheet</a>.</p>
+        </div>
+        <div class="rounded-2xl border border-border bg-card p-4 space-y-1.5">
+          <div class="font-bold text-foreground">2×2 Inch Photo (1 Physical Copy)</div>
+          <p class="text-muted-foreground font-mono text-xs">51 × 51 mm / 2×2 in (600 × 600 px) · JPG</p>
+          <p class="text-xs text-muted-foreground">Required alongside the 4 passport-size photos at the recruitment centre. Switch to the <strong>2×2 Inch Photo</strong> tab above to crop cleanly.</p>
+        </div>
+        <div class="rounded-2xl border border-border bg-card p-4 space-y-1.5">
+          <div class="font-bold text-foreground">Signature &amp; Digital Form (Editable)</div>
+          <p class="text-muted-foreground font-mono text-xs">350 × 150 px · JPG · 10–50 KB</p>
+          <p class="text-xs text-muted-foreground">Digital pixel/KB caps are unverified in the general notice; verify the upload box prompt on <code class="font-mono text-foreground">vacancy.nepalarmy.mil.np</code> if uploading online.</p>
+        </div>
+      </section>
+
+      <!-- 4. Sainya + Trade Followers Summary -->
+      <section class="rounded-2xl border border-border bg-card p-5 space-y-3">
+        <h2 class="text-base font-bold text-foreground">5,778 Vacancies: Sainya (083/84/22) &amp; Trade Followers (083/84/23–29)</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs text-muted-foreground">
+          <div class="rounded-xl border border-border bg-muted/20 p-3.5 space-y-1">
+            <div class="font-bold text-foreground">Sainya (Advt. 083/84/22 · Fee Rs. 150)</div>
+            <p>Class 8 pass (or Grade 2), age 18–22 years (up to 26 for serving personnel). +20% fee per extra inclusive category.</p>
+          </div>
+          <div class="rounded-xl border border-border bg-muted/20 p-3.5 space-y-1">
+            <div class="font-bold text-foreground">Trade Followers (Advt. 083/84/23–29 · Fee Rs. 100)</div>
+            <p>Cook (BaKaSi), Tailor (Suchikar), Cleaner (Safai Karmi), Leatherworker (Charmakarmi), Blacksmith (Lohakar), Barber, and Horse Groom (Syas). Literate (basic reading/writing), age 18–26.</p>
+          </div>
+        </div>
+        <p class="text-xs text-muted-foreground">Need to size citizenship or Class 8 mark sheet scans? Use the <a href="/document-resizer/" class="text-primary font-semibold hover:underline">Document Resizer</a>.</p>
+      </section>
+
+      <!-- 5. Rejection list -->
+      <section class="rounded-2xl border border-border bg-card p-5 space-y-2.5">
+        <h2 class="text-base font-bold text-foreground">Common photo &amp; submission rejection causes</h2>
+        <ul class="list-disc list-inside space-y-1.5 text-xs sm:text-sm text-muted-foreground">
+          <li>Missing both-ears visibility, long hair, or facial hair (male candidates must submit clean-shaven photos with trimmed hair).</li>
+          <li>Bringing only passport-size copies and forgetting the separate 1 copy of the <strong>2×2 inch</strong> photograph.</li>
+          <li>Sunglasses, caps, dark/patterned backgrounds, or mismatched digital file sizes on <code class="font-mono text-foreground">vacancy.nepalarmy.mil.np</code> (always confirm the on-screen upload prompt).</li>
+        </ul>
+      </section>
+
+      <!-- 6. FAQ -->
+      <section class="rounded-2xl border border-border bg-card p-5 space-y-3">
+        <h2 class="text-base font-bold text-foreground">Frequently Asked Questions</h2>
+        <div class="space-y-2">
+          {faqs.map((faq) => (
+            <details class="rounded-xl border border-border bg-muted/20 p-3.5 open:bg-card">
+              <summary class="font-semibold text-xs sm:text-sm text-foreground cursor-pointer">{faq.q}</summary>
+              <p class="pt-2 text-xs text-muted-foreground leading-relaxed">{faq.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+
+      <!-- 7. Related links -->
+      <nav class="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs sm:text-sm text-muted-foreground pt-1" aria-label="Related Nepal tools">
+        <span class="font-semibold text-foreground">Related tools:</span>
+        <a href="/np/" class="text-primary font-medium hover:underline">Nepal Hub</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/admit-card-photo-print-sheet/" class="text-primary font-medium hover:underline">Passport Photo Print Sheet</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/blog/np-army-sainya-trade-followers-5778-posts-2083-photo-apply-guide/" class="text-primary font-medium hover:underline">Sainya 5,778 Apply &amp; Photo Guide</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/application-dates/#np-army-sainya-2026" class="text-primary font-medium hover:underline">24 Dec Deadline Tracker</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/np/lok-sewa-photo-resize-nepal/" class="text-primary font-medium hover:underline">Lok Sewa Resizer</a>
+      </nav>
+
+      <!-- 8. Sources line -->
+      <p class="text-xs text-muted-foreground border-t border-border pt-3">
+        <span class="font-semibold text-foreground">Official sources:</span>
+        <a href="https://recruitment.nepalarmy.mil.np/" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Nepali Army Recruitment (recruitment.nepalarmy.mil.np) ↗</a>
+        &middot;
+        <a href="https://vacancy.nepalarmy.mil.np/" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">vacancy.nepalarmy.mil.np ↗</a>
+        &middot; Helpline: 01-5979305 (<code class="font-mono text-foreground">software@nepalarmy.mil.np</code>)
+        &middot; Checked <time datetime="2026-12-17">2026-12-17</time>
+        &middot; Preparation defaults only; not affiliated with the Nepali Army.
+      </p>
+    </main>
+
+    <Footer />
+  </body>
+</html>

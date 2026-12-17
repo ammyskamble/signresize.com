@@ -34,7 +34,7 @@ export interface BlogPost {
   category: 'Exam Alerts' | 'Study Prep' | 'Guidelines & Tips' | 'Career Opportunity';
   category_hi?: string;
   category_mr?: string;
-  country?: 'PK' | 'PH' | 'BD' | 'NP' | 'IN' | 'US' | 'ID' | 'BR';
+  country?: 'PK' | 'PH' | 'BD' | 'NP' | 'IN' | 'US' | 'ID' | 'BR' | 'LK';
   alternateLanguages?: AlternateLanguage[];
   ogImage?: string;
   publishDate: string;
@@ -106,6 +106,532 @@ const redirectedBlogPostSlugs = new Set([
 ]);
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "np-police-inspector-constable-1136-posts-2083-orms-photo-guide",
+    title: "Nepal Police Inspector & Constable 2083/84 (1,136 Posts): Dates, Fees & ORMS Photo/Sign Guide",
+    metaTitle: "Nepal Police Inspector (05/083-84) & Constable (06/083-84) 1,136 Posts: Apply & Photo Guide",
+    metaDescription: "Nepal Police Janapad 1,136 posts (21 Dec 2026 – 19 Jan 2027): Inspector Advt. 05 (41 posts, Rs. 1,200, ORMS online) & Constable/Jawan Advt. 06 (1,095 posts, Rs. 300, in-person). Editable photo, signature & PDF prep defaults.",
+    excerpt: "Complete checklist for Nepal Police Inspector (Advt. 05 (083/84) · 41 posts) & Constable/Jawan (Advt. 06 (083/84) · 1,095 posts): Poush 6 – Magh 5, 2083 dates, fees, ORMS online vs. in-person submission, and document prep.",
+    category: "Exam Alerts",
+    country: "NP",
+    publishDate: "Dec 17, 2026",
+    publishTime: "12:55 PM IST",
+    lastUpdated: "Dec 17, 2026",
+    deployedAt: "Dec 17, 2026 • 12:55 PM IST",
+    author: "SignResize Nepal Desk",
+    authorRole: "Nepal Recruitment & ORMS Upload Compliance Team",
+    readTime: "4 min read",
+    featured: true,
+    tags: [
+      "Nepal Police Inspector 05 083/84",
+      "Nepal Police Constable Jawan 1095",
+      "careers.nepalpolice.gov.np ORMS",
+      "Nepal Police 1136 Posts 2083",
+      "Poush 6 Magh 5 2083 Apply Guide"
+    ],
+    relatedExamPreset: "nepal-police-photo-np",
+    guideTool: {
+      href: "/np/nepal-police-inspector-constable-photo-resize/",
+      label: "Nepal Police Inspector & Constable Photo, Sign & Document Resizer",
+      buttonText: "Open Nepal Police Resizer",
+      stickyButtonText: "Resize Nepal Police Files",
+      secondaryHref: "/application-dates/#np-police-inspector-constable-2026",
+      secondaryLabel: "View 19 Jan Deadline Tracker →"
+    },
+    quickFacts: [
+      { label: "Apply Window", value: "Poush 6 – Magh 5, 2083 (21 Dec 2026 – 19 Jan 2027)" },
+      { label: "Police Inspector (05/083-84)", value: "41 Posts (Open 22, Inclusive 19) · Bachelor's · Age 20–25 · Rs. 1,200 · ORMS Online" },
+      { label: "Police Constable (06/083-84)", value: "1,095 Posts (Open 590, Inclusive 505) · Class 8 · Age 18–23 · Rs. 300 · In-Person" },
+      { label: "Photo & Upload Rules", value: "35×45 mm colour JPG (≤200 KB), Sign ≤50 KB, Docs ≤500 KB (verify ORMS prompt)" }
+    ],
+    faqs: [
+      {
+        question: "Do both Police Inspector and Constable candidates apply online at careers.nepalpolice.gov.np?",
+        answer: "Police Inspector (Advt. 05 (083/84), 41 posts) applies online via the ORMS portal at careers.nepalpolice.gov.np, while Police Constable / Jawan (Advt. 06 (083/84), 1,095 posts) submits applications in person at designated collection and registration centres during office hours."
+      },
+      {
+        question: "What are the application fees and inclusive group charges?",
+        answer: "Police Inspector fee is Rs. 1,200 (+20% / Rs. 240 per extra inclusive group). Police Constable fee is Rs. 300 (+20% / Rs. 60 per extra inclusive group)."
+      },
+      {
+        question: "Are the ORMS photo and signature KB caps verified in the public notice?",
+        answer: "No — exact pixel/KB caps are not printed in the public advertisement summary. Always check the upload prompt inside careers.nepalpolice.gov.np and adjust Width, Height, or Max KB in SignResize if needed."
+      }
+    ],
+    contentHtml: `
+      <p><strong>Nepal Police</strong> has announced <strong>1,136 Janapad (General Duty) vacancies</strong> for Fiscal Year <strong>2083/84</strong> running from <strong>Poush 6, 2083 (21 December 2026)</strong> to <strong>Magh 5, 2083 (19 January 2027)</strong>.</p>
+      <h2>Post Breakdown, Fees &amp; Submission Mode</h2>
+      <ul>
+        <li><strong>Police Inspector — Advt. 05 (083/84) · 41 Posts (Open 22, Inclusive 19):</strong> Bachelor's degree, age 20–25, fee <strong>Rs. 1,200</strong> (+Rs. 240 per extra inclusive group). Submit <strong>online via ORMS</strong> on <a href="https://careers.nepalpolice.gov.np/" target="_blank" rel="noopener noreferrer">careers.nepalpolice.gov.np</a>.</li>
+        <li><strong>Police Constable / Jawan — Advt. 06 (083/84) · 1,095 Posts (Open 590, Inclusive 505):</strong> Class 8 pass, age 18–23, fee <strong>Rs. 300</strong> (+Rs. 60 per extra group). Submit <strong>in person</strong> at designated registration centres during office hours.</li>
+      </ul>
+      <h2>Photo, Signature &amp; Document Checklist</h2>
+      <p>Prepare a plain light/white-background <strong>35×45 mm passport photo</strong> (both ears visible, no caps/sunglasses), dark-ink signature on white paper, citizenship certificate, academic transcripts, inclusive group certificates, and equivalence certificate (if foreign degree). Because ORMS pixel/KB caps are not stated in the public circular summary, confirm the live prompt inside <code>careers.nepalpolice.gov.np</code> and adjust editable bounds in our <a href="/np/nepal-police-inspector-constable-photo-resize/">Nepal Police Photo, Sign &amp; Document Resizer</a>.</p>
+    `
+  },
+  {
+    slug: "np-army-sainya-trade-followers-5778-posts-2083-photo-apply-guide",
+    title: "Nepali Army Sainya & Trade Followers 2083 (5,778 Posts): Dates, Fees & 4 Passport + 2×2 Photo Guide",
+    metaTitle: "Nepali Army Sainya (083/84/22) & Trade Followers (5,778 Posts): 24 Dec Deadline & Photo Specs",
+    metaDescription: "Nepali Army Sainya (Advt. 083/84/22, Rs. 150) & Trade Followers (083/84/23–29, Rs. 100) for 5,778 posts: regular fee till 24 Dec 2026 (double 31 Dec), Magh 4 contact date, and 4 passport + 1 (2×2 in) photo rules.",
+    excerpt: "Complete checklist for 5,778 Nepali Army Sainya & Trade Followers posts (Advt. 083/84/22 & 23–29): Poush 9 (24 Dec) regular deadline, Poush 16 (31 Dec) double fee, Trade Followers list, and both-ears 35×45 mm + 2×2 inch photo requirements.",
+    category: "Exam Alerts",
+    country: "NP",
+    publishDate: "Dec 17, 2026",
+    publishTime: "12:20 PM IST",
+    lastUpdated: "Dec 17, 2026",
+    deployedAt: "Dec 17, 2026 • 12:20 PM IST",
+    author: "SignResize Nepal Desk",
+    authorRole: "Nepal Recruitment & PSC Upload Compliance Team",
+    readTime: "4 min read",
+    featured: true,
+    tags: [
+      "Nepali Army Sainya 5778 Posts",
+      "Nepal Army Trade Followers 083/84",
+      "recruitment.nepalarmy.mil.np Photo",
+      "Nepal Army 4 Passport 2x2 Photo",
+      "Sainya Poush 9 2083 Apply Guide"
+    ],
+    relatedExamPreset: "nepal-army-sainya-photo-np",
+    guideTool: {
+      href: "/np/nepali-army-sainya-photo-resize/",
+      label: "Nepali Army Sainya & Trade Followers Photo Resizer (35×45 mm & 2×2 in)",
+      buttonText: "Open Nepal Army Resizer",
+      stickyButtonText: "Resize Nepal Army Photo",
+      secondaryHref: "/admit-card-photo-print-sheet/",
+      secondaryLabel: "Print 4+ Passport Copies on 4×6/A4 →"
+    },
+    quickFacts: [
+      { label: "Regular Deadline", value: "Poush 9, 2083 (24 Dec 2026) · Double Fee: Poush 10–16 (25–31 Dec 2026)" },
+      { label: "Total Vacancies & Advt.", value: "5,778 Posts · Sainya (083/84/22 · Rs. 150) & Trade Followers (083/84/23–29 · Rs. 100)" },
+      { label: "Contact Date", value: "Magh 4, 2083 at 11:00 AM at your selected recruitment centre (33 centres)" },
+      { label: "Photo Requirement", value: "4× Passport (35×45 mm) + 1× (2×2 in) physical photos (digital KB caps unverified)" }
+    ],
+    faqs: [
+      {
+        question: "How many photos and what sizes are needed for Nepali Army Sainya & Trade Followers?",
+        answer: "Candidates submit 4 identical passport-size (35×45 mm) photographs and 1 copy of a 2×2 inch (51×51 mm) photograph at the recruitment centre, showing full face and both ears clearly (male applicants clean-shaven with trimmed short hair). Digital pixel/KB limits on vacancy.nepalarmy.mil.np are unverified in the general notice; confirm the upload box prompt if submitting online."
+      },
+      {
+        question: "What are the last dates and fees for Sainya (083/84/22) and Trade Followers (083/84/23–29)?",
+        answer: "Single-fee applications close Poush 9, 2083 (24 December 2026), and double-fee applications run Poush 10–16, 2083 (25–31 December 2026), with the contact date on Magh 4, 2083 at 11:00 AM. Fees are Rs. 150 for Sainya and Rs. 100 for Trade Followers (+20% per extra inclusive category)."
+      },
+      {
+        question: "Which 7 trades are included in Trade Followers (083/84/23–29)?",
+        answer: "Cook (BaKaSi), Tailor (Suchikar), Cleaner (Safai Karmi), Leatherworker (Charmakarmi), Blacksmith (Lohakar), Barber, and Horse Groom (Syas)."
+      }
+    ],
+    contentHtml: `
+      <p>The <strong>Nepali Army (नेपाली सेना)</strong> is recruiting <strong>5,778 personnel</strong> under <strong>Advt. 083/84/22 (Sainya)</strong> and <strong>Advt. 083/84/23–29 (Trade Followers)</strong> through <a href="https://recruitment.nepalarmy.mil.np/" target="_blank" rel="noopener noreferrer">recruitment.nepalarmy.mil.np</a> and 33 recruitment centres across Nepal.</p>
+      <h2>Key Dates, Fees &amp; Trade Categories</h2>
+      <ul>
+        <li><strong>Single Fee Deadline:</strong> Poush 9, 2083 (<strong>24 December 2026</strong>)</li>
+        <li><strong>Double Fee Window:</strong> Poush 10 – Poush 16, 2083 (<strong>25–31 December 2026</strong>)</li>
+        <li><strong>Contact Date:</strong> Magh 4, 2083 at 11:00 AM at your recruitment centre</li>
+        <li><strong>Sainya (083/84/22 · Fee Rs. 150):</strong> Class 8 pass / Grade 2, age 18–22 (26 for serving personnel)</li>
+        <li><strong>Trade Followers (083/84/23–29 · Fee Rs. 100):</strong> Cook (BaKaSi), Tailor (Suchikar), Cleaner (Safai Karmi), Leatherworker (Charmakarmi), Blacksmith (Lohakar), Barber, and Horse Groom (Syas) — literate, age 18–26 (+20% fee per extra inclusive group).</li>
+      </ul>
+      <h2>Photo &amp; Document Checklist</h2>
+      <p>Physical submission at the recruitment centre requires <strong>4 identical passport-size (35×45 mm) photos</strong> and <strong>1 copy of a 2×2 inch (51×51 mm) photo</strong> on a plain light background with both ears visible (male candidates clean-shaven with short military-style hair). Exact digital pixel/KB limits on <code>vacancy.nepalarmy.mil.np</code> are not published in the general circular, so confirm the on-screen upload prompt if uploading online. Prepare both sizes with our <a href="/np/nepali-army-sainya-photo-resize/">Nepali Army Sainya Photo Resizer</a> and print multiple copies via the <a href="/admit-card-photo-print-sheet/">Passport Photo Print Sheet</a>.</p>
+    `
+  },
+  {
+    slug: "bd-nsi-746-posts-17-categories-2026-photo-signature-guide",
+    title: "NSI Recruitment 2026 (746 Posts · 17 Categories): Full Post List, Fees & 300×300 Photo/Sign Guide",
+    metaTitle: "NSI 746 Posts (17 Categories) 2026: ndr.teletalk.com.bd Dates, Fees & 300x300 / 300x80 Specs",
+    metaDescription: "Verified NSI Circular NDR20261127 (746 posts across 17 categories, closes 23 Dec 8:00 PM on ndr.teletalk.com.bd): full 17-post list, Tk 223/112/56 SMS fees, and exact 300x300 px (<=100 KB) & 300x80 px (<=60 KB) rules.",
+    excerpt: "All 17 NSI post categories (746 vacancies, Grades 9–20), tiered Teletalk SMS fees (Tk 223 / Tk 112 / Tk 56), 23 Dec (8:00 PM) deadline, and ndr_general_instructions.pdf §5–6 exact 300×300 & 300×80 upload rules.",
+    category: "Exam Alerts",
+    country: "BD",
+    publishDate: "Dec 16, 2026",
+    publishTime: "10:55 PM IST",
+    lastUpdated: "Dec 16, 2026",
+    deployedAt: "Dec 16, 2026 • 10:55 PM IST",
+    author: "SignResize Bangladesh Desk",
+    authorRole: "Bangladesh Teletalk & NSI Upload Compliance Team",
+    readTime: "5 min read",
+    featured: true,
+    tags: [
+      "NSI 746 Posts 17 Categories",
+      "NDR20261127 ndr.teletalk.com.bd",
+      "NSI Assistant Director Field Officer",
+      "NSI Photo 300x300 Sign 300x80",
+      "NSI Circular 2026 Fee 223 112 56"
+    ],
+    relatedExamPreset: "nsi-bd-photo",
+    guideTool: {
+      href: "/bd/nsi-photo-signature-resizer/",
+      label: "NSI 746 Posts (17 Categories) Photo & Signature Resizer (300×300 / 300×80)",
+      buttonText: "Open NSI Resizer",
+      stickyButtonText: "Resize NSI Files",
+      secondaryHref: "/application-dates/#bd-nsi-recruitment-2026",
+      secondaryLabel: "View 23 Dec Deadline Tracker →"
+    },
+    quickFacts: [
+      { label: "Apply Deadline", value: "3 Dec (8:00 AM) – 23 Dec 2026 (8:00 PM) on ndr.teletalk.com.bd" },
+      { label: "SMS Fee Deadline", value: "Up to 26 Dec 2026 (8:00 PM) · Cat 1–4: Tk 223 · Cat 5–13: Tk 112 · Cat 14–17: Tk 56" },
+      { label: "Total Scope", value: "746 Vacancies across 17 Categories (Grades 9–20, Circular NDR20261127)" },
+      { label: "Verified Upload Specs", value: "Exact 300×300 px colour JPG (≤100 KB) & 300×80 px JPG (≤60 KB) per §5–6" }
+    ],
+    faqs: [
+      {
+        question: "What are the 17 post categories in NSI Circular NDR20261127 (746 posts)?",
+        answer: "1. Assistant Director (158), 2. Telephone Engineer (1), 3. Assistant Programmer (1), 4. Field Officer (93), 5. Computer Operator, 6. Stenographer-cum-Computer Operator, 7. Accountant-cum-Cashier, 8. Computer Technician, 9. Photographer, 10. Steno-Typist-cum-Computer Operator, 11. Wireless Operator, 12. Office Assistant-cum-Computer Typist, 13. Driver, 14. Field Staff (288), 15. Dispatch Rider, 16. Darkroom Assistant, and 17. Office Support Staff (76)."
+      },
+      {
+        question: "How much is the Teletalk SMS application fee for each NSI category?",
+        answer: "Categories 1–4 pay Tk 223, Categories 5–13 pay Tk 112, and Categories 14–17 pay Tk 56 via Teletalk prepaid SMS within 72 hours of submission (final fee cutoff 26 December 2026 at 8:00 PM)."
+      },
+      {
+        question: "Do all 17 categories share the same photo and signature size on ndr.teletalk.com.bd?",
+        answer: "Yes. ndr_general_instructions.pdf (§5–6) enforces exact 300 × 300 px colour JPG (max 100 KB; monochrome rejected) and exact 300 × 80 px JPG signature (max 60 KB) across all 17 categories."
+      }
+    ],
+    contentHtml: `
+      <p>The <strong>National Security Intelligence (NSI)</strong> under the Prime Minister's Office is filling <strong>746 vacancies across 17 post categories (Grades 9–20)</strong> under Circular <strong>NDR20261127</strong> on <a href="https://ndr.teletalk.com.bd/" target="_blank" rel="noopener noreferrer">ndr.teletalk.com.bd</a> (applications close <strong>23 December 2026 at 8:00 PM</strong>; SMS fee till <strong>26 December at 8:00 PM</strong>).</p>
+      <h2>All 17 NSI Post Categories &amp; Fee Tiers</h2>
+      <ol>
+        <li><strong>Assistant Director</strong> (Grade 9 · 158 posts) — Fee Tk 223</li>
+        <li><strong>Telephone Engineer</strong> (Grade 9 · 1 post) — Fee Tk 223</li>
+        <li><strong>Assistant Programmer</strong> (Grade 9 · 1 post) — Fee Tk 223</li>
+        <li><strong>Field Officer</strong> (Grade 10 · 93 posts) — Fee Tk 223</li>
+        <li><strong>Computer Operator</strong> — Fee Tk 112</li>
+        <li><strong>Stenographer-cum-Computer Operator</strong> — Fee Tk 112</li>
+        <li><strong>Accountant-cum-Cashier</strong> — Fee Tk 112</li>
+        <li><strong>Computer Technician</strong> — Fee Tk 112</li>
+        <li><strong>Photographer</strong> — Fee Tk 112</li>
+        <li><strong>Steno-Typist-cum-Computer Operator</strong> — Fee Tk 112</li>
+        <li><strong>Wireless Operator</strong> — Fee Tk 112</li>
+        <li><strong>Office Assistant-cum-Computer Typist</strong> — Fee Tk 112</li>
+        <li><strong>Driver</strong> — Fee Tk 112</li>
+        <li><strong>Field Staff</strong> (Grade 17 · 288 posts) — Fee Tk 56</li>
+        <li><strong>Dispatch Rider</strong> — Fee Tk 56</li>
+        <li><strong>Darkroom Assistant</strong> — Fee Tk 56</li>
+        <li><strong>Office Support Staff</strong> (Grade 20 · 76 posts) — Fee Tk 56</li>
+      </ol>
+      <h2>Verified Photo &amp; Signature Rules (ndr_general_instructions.pdf §5–6)</h2>
+      <ul>
+        <li><strong>Colour Photo:</strong> Exact <strong>300 × 300 px</strong> JPG, max <strong>100 KB</strong> (4–100 KB; monochrome/B&amp;W rejected).</li>
+        <li><strong>Signature:</strong> Exact <strong>300 × 80 px</strong> JPG, max <strong>60 KB</strong> (3–60 KB) on plain white paper.</li>
+      </ul>
+      <p>Export exact pixel files in one click on our <a href="/bd/nsi-photo-signature-resizer/">NSI 746 Posts Photo &amp; Signature Resizer</a>.</p>
+    `
+  },
+  {
+    slug: "bd-police-cadet-si-unarmed-2026-photo-signature-circular-guide",
+    title: "Bangladesh Police Cadet SI (Unarmed) 2026: 6–26 Dec Dates, Eligibility & 300×300 Photo/Sign Guide",
+    metaTitle: "BD Police Cadet SI (Unarmed) 2026: 6–26 Dec (23:59), police.teletalk.com.bd Photo & Sign Specs",
+    metaDescription: "Bangladesh Police Cadet Sub-Inspector (SI Unarmed) 2026 (6–26 Dec, 23:59) on police.teletalk.com.bd: Grade-10 pay, physical standards, Tk 98 + Tk 223 fees, and 300x300 px (4–100 KB) photo & 300x80 px (3–60 KB) signature rules.",
+    excerpt: "Complete upload & circular checklist for Bangladesh Police Cadet SI (Unarmed) 2026 (6–26 Dec 23:59 on police.teletalk.com.bd): Grade-10 pay, height/age/computer rules, Tk 98 SMS fee, Facial Recognition colour photo, and 300×80 signature.",
+    category: "Exam Alerts",
+    country: "BD",
+    publishDate: "Dec 16, 2026",
+    publishTime: "10:45 PM IST",
+    lastUpdated: "Dec 16, 2026",
+    deployedAt: "Dec 16, 2026 • 10:45 PM IST",
+    author: "SignResize Bangladesh Desk",
+    authorRole: "Bangladesh Teletalk & Police Recruitment Compliance Team",
+    readTime: "4 min read",
+    featured: true,
+    tags: [
+      "Bangladesh Police Cadet SI 2026",
+      "police.teletalk.com.bd Photo 300x300",
+      "Cadet SI Unarmed 6-26 Dec 2026",
+      "testresultbd si job circular",
+      "Teletalk Signature 300x80 60KB"
+    ],
+    relatedExamPreset: "police-bd-photo",
+    guideTool: {
+      href: "/bd/police-si-photo-signature-resizer/",
+      label: "Bangladesh Police Cadet SI (Unarmed) 2026 Photo & Signature Resizer",
+      buttonText: "Open Cadet SI Resizer",
+      stickyButtonText: "Resize Cadet SI Files",
+      secondaryHref: "/application-dates/#bd-police-cadet-si-2026",
+      secondaryLabel: "View 26 Dec Deadline Tracker →"
+    },
+    quickFacts: [
+      { label: "Apply Window", value: "6 Dec (10:00 AM) – 26 Dec 2026 (23:59) on police.teletalk.com.bd" },
+      { label: "Post & Pay Scale", value: "Cadet Sub-Inspector (Unarmed) · Grade 10 (Tk 32,000–77,300)" },
+      { label: "Photo & Signature", value: "300×300 px colour JPG (4–100 KB) & 300×80 px black-ink JPG (3–60 KB)" },
+      { label: "Fee Structure", value: "Tk 98 via Teletalk 16222 SMS (72 hrs) + Tk 223 written exam fee post-PET" }
+    ],
+    faqs: [
+      {
+        question: "What are the photo and signature limits on police.teletalk.com.bd for Cadet SI 2026?",
+        answer: "Teletalk instructions for police.teletalk.com.bd require a 300 × 300 px colour JPG photograph (4–100 KB; grayscale/black-and-white photos fail Facial Recognition) and a 300 × 80 px black-ink JPG signature (3–60 KB) on plain white paper. Always verify inside the portal's live Photo/Signature Validator."
+      },
+      {
+        question: "What is the last date and fee for Bangladesh Police Cadet SI (Unarmed) 2026?",
+        answer: "Online applications run from 6 December 2026 (10:00 AM) to 26 December 2026 (23:59 / 11:59 PM). Pay Tk 98 via Teletalk prepaid SMS within 72 hours of form submission; PET qualifiers pay Tk 223 later for the written exam admit card."
+      },
+      {
+        question: "Who is eligible to apply for Cadet Sub-Inspector (Unarmed) 2026?",
+        answer: "Unmarried Male (minimum 5 ft 6 in, chest 32\"–34\") and Female (minimum 5 ft 4 in) Bangladeshi citizens aged 19–27 holding a Bachelor's degree and a minimum 3-week computer training certificate (per testresultbd.com/si-job-circular)."
+      }
+    ],
+    contentHtml: `
+      <p>The <strong>Bangladesh Police Cadet Sub-Inspector (SI Unarmed) 2026</strong> recruitment window is open from <strong>6 December 2026 (10:00 AM) to 26 December 2026 (23:59)</strong> on <a href="https://police.teletalk.com.bd/" target="_blank" rel="noopener noreferrer">police.teletalk.com.bd</a> (circular summary: <a href="https://testresultbd.com/si-job-circular/" target="_blank" rel="noopener noreferrer">testresultbd.com/si-job-circular</a>).</p>
+      <h2>Photo &amp; Signature Upload Rules (police.teletalk.com.bd)</h2>
+      <ul>
+        <li><strong>Photograph (300 × 300 px · 4–100 KB · Colour JPG):</strong> Must be a recent colour portrait on a plain light background. Black-and-white, monochrome, or heavily filtered photos are rejected by Teletalk's built-in <strong>Facial Recognition</strong> check.</li>
+        <li><strong>Signature (300 × 80 px · 3–60 KB · JPG):</strong> Sign with a black-ink pen on clean white paper and crop tightly before uploading.</li>
+        <li><strong>Live Validator Check:</strong> Run the portal's Photo/Signature Validator on <code>police.teletalk.com.bd</code> prior to clicking Submit, then complete the <strong>Tk 98</strong> Teletalk prepaid SMS payment within 72 hours.</li>
+      </ul>
+      <h2>Circular Summary (Grade 10 · Cadet SI Unarmed)</h2>
+      <ul>
+        <li><strong>Eligibility:</strong> Bachelor's degree + at least a 3-week computer training certificate; age 19–27; unmarried through training.</li>
+        <li><strong>Physical Standards:</strong> Male min 5'6" (chest 32" normal / 34" expanded); Female min 5'4".</li>
+        <li><strong>Two-Stage Fee:</strong> Tk 98 initial application fee via 16222 SMS + Tk 223 written exam fee for candidates passing the Physical Endurance Test (PET).</li>
+      </ul>
+      <p>Prepare both JPG files in seconds on our <a href="/bd/police-si-photo-signature-resizer/">Bangladesh Police Cadet SI Photo &amp; Signature Resizer</a>.</p>
+    `
+  },
+  {
+    slug: "pk-navy-sailor-qau-spring-2027-photo-upload-guide",
+    title: "Pakistan Navy Sailor (25 Dec) & QAU Spring 2027 (10/14 Jan) Admission Photo & Challan Guide",
+    metaTitle: "Pakistan Navy Sailor Batch A-2026 (25 Dec) & QAU Spring 2027 Photo Upload Guide",
+    metaDescription: "Deadlines & photo upload checklist for Pakistan Navy Sailor Batch A-2026 on joinpaknavy.gov.pk (closes 25 Dec) and QAU Islamabad Spring 2027 (BS 10 Jan, MPhil/PhD 14 Jan) on qau.edu.pk, plus Bahria & COMSATS Dec deadlines.",
+    excerpt: "Online application deadlines and editable passport photo / fee challan specs for Pakistan Navy Sailor Batch A-2026 (25 Dec) and Quaid-i-Azam University Spring 2027 (BS 10 Jan, MPhil/MS/PhD 14 Jan).",
+    category: "Exam Alerts",
+    country: "PK",
+    publishDate: "Dec 17, 2026",
+    publishTime: "08:30 PM IST",
+    lastUpdated: "Dec 17, 2026",
+    deployedAt: "Dec 17, 2026 • 08:30 PM IST",
+    author: "SignResize Pakistan Desk",
+    authorRole: "Defense & Public University Admission Prep Team",
+    readTime: "4 min read",
+    featured: true,
+    tags: [
+      "Pakistan Navy Sailor Batch A-2026",
+      "joinpaknavy.gov.pk 25 Dec 2026",
+      "QAU Spring 2027 Admission",
+      "Quaid-i-Azam University 10 Jan 14 Jan",
+      "Pakistan Admission Photo Resize"
+    ],
+    relatedExamPreset: "qau-admission-photo-pk",
+    guideTool: {
+      href: "/pk/qau-admission-photo-resizer/",
+      label: "QAU Spring 2027 Photo & Fee Challan Resizer",
+      buttonText: "Open QAU Resizer",
+      stickyButtonText: "Resize PK Admission Files",
+      secondaryHref: "/pk/pakistan-navy-sailor-photo-resizer/",
+      secondaryLabel: "Pak Navy Sailor (25 Dec) →"
+    },
+    quickFacts: [
+      { label: "Pakistan Navy Sailor", value: "Batch A-2026 closes 25 Dec 2026 on joinpaknavy.gov.pk (Free Registration)" },
+      { label: "QAU Spring 2027", value: "BS closes 10 Jan 2027 (Merit list 17 Jan) · MPhil/MS/PhD closes 14 Jan 2027 (qau.edu.pk)" },
+      { label: "Bahria / COMSATS Note", value: "Bahria closes 17 Dec (fee 18 Dec); COMSATS Islamabad 18 Dec (regional campuses Jan 2027)" },
+      { label: "Photo Prep Defaults", value: "350×450 px white/light background JPG (10–50 KB Pak Navy · 10–200 KB QAU)" }
+    ],
+    faqs: [
+      {
+        question: "When does Pakistan Navy Sailor Batch A-2026 close?",
+        answer: "Online registration on joinpaknavy.gov.pk closes on 25 December 2026. Keep your CNIC/B-Form number ready and print your Registration Slip after submitting."
+      },
+      {
+        question: "What are the two January deadlines for QAU Islamabad Spring 2027?",
+        answer: "BS & 5th-semester lateral entry applications close on 10 January 2027 (1st merit list 17 Jan), while MPhil, MS, and PhD applications close on 14 January 2027 (entry tests 18–21 Jan) strictly online at qau.edu.pk."
+      }
+    ],
+    contentHtml: `
+      <p>Candidates in Pakistan have two key year-end online deadlines approaching: <strong>Pakistan Navy Sailor Batch A-2026</strong> on <a href="https://www.joinpaknavy.gov.pk/" target="_blank" rel="noopener noreferrer">joinpaknavy.gov.pk</a> (closes <strong>25 Dec 2026</strong>) and <strong>Quaid-i-Azam University (QAU) Islamabad Spring 2027</strong> on <a href="https://qau.edu.pk/" target="_blank" rel="noopener noreferrer">qau.edu.pk</a> (BS closes <strong>10 Jan 2027</strong>; MPhil/MS/PhD closes <strong>14 Jan 2027</strong>).</p>
+      <h2>Active Pakistan Resizer Tools &amp; Mid-Dec Closing Note</h2>
+      <ul>
+        <li><strong>Pakistan Navy Sailor (Closes 25 Dec):</strong> Use our <a href="/pk/pakistan-navy-sailor-photo-resizer/">Pakistan Navy Sailor Photo Resizer</a> for editable 350×450 px (10–50 KB) casual-attire JPG portraits on a plain white/light background.</li>
+        <li><strong>QAU Spring 2027 (BS 10 Jan / MPhil-PhD 14 Jan):</strong> Use our <a href="/pk/qau-admission-photo-resizer/">QAU Photo &amp; Fee Challan Resizer</a> to prepare both your passport JPG and paid fee challan scan without submitting courier/physical forms.</li>
+        <li><strong>Bahria &amp; COMSATS Note:</strong> Bahria University closes 17 Dec (fee 18 Dec) and COMSATS Islamabad closes 18 Dec 2026 (regional campuses run into Jan 2027).</li>
+      </ul>
+    `
+  },
+  {
+    slug: "lk-mso-provincial-575-posts-2027-photo-signature-guide",
+    title: "Sri Lanka MSO Provincial Exam (575 Posts): Wayamba 239 Closes 4 Jan 2027 & Upload Guide",
+    metaTitle: "Sri Lanka MSO Provincial 575 Posts: 4 Jan Closing Date & Photo/Sign Upload Guide",
+    metaDescription: "Combined provincial breakdown for Sri Lanka Management Service Officers' Service (MSO Grade III — 575 posts: North Western / Wayamba 239 open till 4 Jan 2027 9 PM + Western 336) on doenets.lk.",
+    excerpt: "North Western Province (Wayamba) reopened 239 MSO Grade III vacancies on doenets.lk until 4 Jan 2027 (9:00 PM) with extended age 18–35, alongside Western Province's 336-post drive (575 posts combined).",
+    category: "Exam Alerts",
+    country: "LK",
+    publishDate: "Dec 17, 2026",
+    publishTime: "08:30 PM IST",
+    lastUpdated: "Dec 17, 2026",
+    deployedAt: "Dec 17, 2026 • 08:30 PM IST",
+    author: "SignResize Sri Lanka Desk",
+    authorRole: "DOENETS & Provincial Public Service Compliance Team",
+    readTime: "4 min read",
+    featured: true,
+    tags: [
+      "Sri Lanka MSO Provincial 575",
+      "Wayamba MSO 239 Posts 4 Jan 2027",
+      "Western Province MSO 336 Posts",
+      "doenets.lk MSO Exam 2027",
+      "DOENETS Photo Signature Resize"
+    ],
+    relatedExamPreset: "lk-mso-provincial-photo",
+    guideTool: {
+      href: "/lk/mso-provincial-photo-signature-resize/",
+      label: "Sri Lanka MSO Provincial 575 Posts Resizer",
+      buttonText: "Open LK MSO Resizer",
+      stickyButtonText: "Resize LK MSO Files",
+      secondaryHref: "/lk/",
+      secondaryLabel: "Sri Lanka Hub (DOENETS & UGC) →"
+    },
+    quickFacts: [
+      { label: "Wayamba (NWP 239 Posts)", value: "14 Dec 2026 (9:00 AM) – 4 Jan 2027 (9:00 PM) on doenets.lk · Exam Mar 2027" },
+      { label: "Western Province (336)", value: "Colombo, Gampaha & Kalutara (336 posts; ran Nov 2026) — 575 combined" },
+      { label: "Updated Age Limit (NWP)", value: "18–35 years as of 15 Nov 2026 (O/L & A/L eligible)" },
+      { label: "Photo & Sign Prep", value: "Editable 350×450 px (≤50 KB) & 140×60 px (≤20 KB) — confirm DOENETS PDF" }
+    ],
+    faqs: [
+      {
+        question: "When does the Wayamba (North Western Province) 239-post MSO window close?",
+        answer: "Wayamba MSO Grade III reopened on doenets.lk (Online Applications -> Recruitment Exams) from 14 Dec 2026 (9:00 AM) to 4 January 2027 at 9:00 PM, with the written exam scheduled for March 2027."
+      },
+      {
+        question: "Are DOENETS photo and signature pixel/KB limits fixed across both provinces?",
+        answer: "Exact pixel and KB limits are shown in the DOENETS Recruitment Exam Instructions PDF on doenets.lk (not printed in public Gazette summaries). Adjust Width, Height, and Max KB directly inside our MSO resizer tool to match."
+      }
+    ],
+    contentHtml: `
+      <p>The Department of Examinations, Sri Lanka (<strong>DOENETS</strong>) administers Grade III Management Service Officers&rsquo; Service (<strong>MSO</strong>) recruitment across two provincial drives totalling <strong>575 vacancies</strong>: <strong>North Western Province / Wayamba (239 posts)</strong> and <strong>Western Province (336 posts)</strong>.</p>
+      <h2>Active Window: North Western Province (239 Posts) Till 4 Jan 2027</h2>
+      <p>Following Gazette revisions extending the age limit to <strong>18–35 years</strong> (as of 15 Nov 2026), Wayamba reopened online applications from <strong>14 Dec 2026 (9:00 AM)</strong> to <strong>4 January 2027 (9:00 PM)</strong> via <a href="https://www.doenets.lk/" target="_blank" rel="noopener noreferrer">doenets.lk</a>, ahead of the March 2027 exam.</p>
+      <p>Prepare clean JPG uploads with our <a href="/lk/mso-provincial-photo-signature-resize/">Sri Lanka MSO Provincial Resizer</a> (editable 350×450 px / ≤50 KB photo and 140×60 px / ≤20 KB signature defaults) and verify exact figures inside the DOENETS Instructions PDF.</p>
+    `
+  },
+  {
+    slug: "lk-ugc-university-admission-2026-2027-handbook-nic-photo-guide",
+    title: "UGC Sri Lanka University Admission 2026/2027: NIC Both-Sides, Photo & Portal Upload Checklist",
+    metaTitle: "UGC Sri Lanka Admission 2026/2027: NIC Scan, Photo Size & Application Checklist",
+    metaDescription: "Prepare unaltered National Identity Card (NIC front & back), passport photo, paying-in voucher, and signature scans for UGC Sri Lanka (ugc.ac.lk / admission.ugc.ac.lk) 2026/2027 online university admissions.",
+    excerpt: "The UGC Sri Lanka 2026/2027 University Admissions Handbook and portal open on admission.ugc.ac.lk following G.C.E. (A/L) results. Review mandatory NIC both-sides rules, OTP setup, browser settings, and editable document prep defaults.",
+    category: "Exam Alerts",
+    country: "LK",
+    publishDate: "Dec 17, 2026",
+    publishTime: "04:15 PM IST",
+    lastUpdated: "Dec 17, 2026",
+    deployedAt: "Dec 17, 2026 • 04:15 PM IST",
+    author: "SignResize Sri Lanka Desk",
+    authorRole: "DOENETS & UGC Admissions Compliance Team",
+    readTime: "4 min read",
+    featured: true,
+    tags: [
+      "UGC Sri Lanka Admission 2026/2027",
+      "ugc.ac.lk Online Application",
+      "admission.ugc.ac.lk NIC Scan",
+      "Sri Lanka University Handbook 2026/2027",
+      "UGC Sri Lanka Photo Resize"
+    ],
+    relatedExamPreset: "lk-ugc-admission-nic",
+    guideTool: {
+      href: "/lk/ugc-university-admission-photo-resize/",
+      label: "UGC Sri Lanka 2026/2027 NIC, Photo & Signature Resizer",
+      buttonText: "Open UGC Admission Resizer",
+      stickyButtonText: "Resize UGC 2026/2027 Files",
+      secondaryHref: "/lk/",
+      secondaryLabel: "Sri Lanka Exam & UGC Hub →"
+    },
+    quickFacts: [
+      { label: "Admission Cycle", value: "2026/2027 Academic Year (opens after G.C.E. A/L results & Handbook release)" },
+      { label: "Official Portals", value: "ugc.ac.lk · admission.ugc.ac.lk (UGC Helpline / Govt Info 1919)" },
+      { label: "Mandatory ID Upload", value: "National Identity Card (both sides — clear, true & completely unaltered)" },
+      { label: "Prep Defaults", value: "NIC/Voucher ≤500 KB · Photo 10–100 KB · Sign 5–50 KB (confirm exact portal caps)" }
+    ],
+    faqs: [
+      {
+        question: "What documents must be ready before applying on admission.ugc.ac.lk for 2026/2027?",
+        answer: "You need a valid National Identity Card (NIC) with its exact date of issue, clear unaltered scans/photos of both sides of the NIC, your G.C.E. (A/L) index number, an active email address and mobile phone for OTPs, and bank paying-in voucher or supporting certificates where applicable."
+      },
+      {
+        question: "Are exact KB or pixel caps published yet for the 2026/2027 UGC admission portal?",
+        answer: "No. Exact byte and pixel ceilings are shown per upload field once the 2026/2027 Admission Handbook releases and admission.ugc.ac.lk opens following A/L results. Use SignResize's editable preparation defaults and verify the helper note inside the portal before final submission."
+      },
+      {
+        question: "Can I use filters or AI background tools on my NIC scan?",
+        answer: "No. Keep Portrait Background Remover strictly for personal passport photographs if needed—UGC warns that uploading altered, artificially modified, or forged NIC copies can reject or delay your university registration."
+      }
+    ],
+    contentHtml: `
+      <p>The <strong>University Grants Commission (UGC), Sri Lanka</strong> conducts undergraduate state university admissions for the <strong>2026/2027 academic year</strong> via <a href="https://www.ugc.ac.lk/" target="_blank" rel="noopener noreferrer">ugc.ac.lk</a> and <a href="https://admission.ugc.ac.lk/" target="_blank" rel="noopener noreferrer">admission.ugc.ac.lk</a> shortly after G.C.E. Advanced Level (A/L) examination results and the 2026/2027 University Admissions Handbook are released.</p>
+      <h2>Mandatory Document &amp; Registration Rules</h2>
+      <ul>
+        <li><strong>National Identity Card (Both Sides):</strong> Keep a clear, true scanned copy or photograph of both the front and back of your NIC, matching the ID number used for your G.C.E. (A/L) exam, plus your NIC date of issue.</li>
+        <li><strong>Zero Tampering:</strong> Never alter, beautify, or retouch your NIC scan — UGC explicitly rejects altered identification uploads.</li>
+        <li><strong>OTP Contact &amp; Autofill Off:</strong> Register with an active personal email and mobile number, and disable browser autofill while entering your details.</li>
+      </ul>
+      <h2>Preparation Defaults (Verify on Portal)</h2>
+      <p>Because exact upload byte caps can vary by module once the 2026/2027 system opens, prepare clean starter files with our <a href="/lk/ugc-university-admission-photo-resize/">UGC Sri Lanka 2026/2027 Resizer</a> (editable <strong>≤500 KB NIC/Voucher scan</strong>, <strong>10–100 KB / 350×450 px photo</strong>, and <strong>5–50 KB signature</strong> defaults) or merge/compress PDFs with our <a href="/document-resizer/">Document &amp; PDF Resizer</a>.</p>
+    `
+  },
+  {
+    slug: "lk-common-competitive-exam-2026-974-posts-extended-date-photo-signature-guide",
+    title: "Sri Lanka Common Competitive Exam 2026 (974 Posts): Extended to 18 Dec & Photo/Signature Upload Guide",
+    metaTitle: "Sri Lanka Common Competitive Exam 974 Posts: 18 Dec Extended Date & Photo/Sign Guide",
+    metaDescription: "Sri Lanka Common Open Competitive Examination (974 Grade III posts, PSC/APP/10/8/10/2026) extended from 11 Dec to 18 Dec 2026 (23:59) on applications.doenets.lk. Service breakdown & photo/signature prep defaults.",
+    excerpt: "Closing date for 974 Grade III All-Island Services posts (SLEngS, SLEAS, SLAS, SLAgS, SLSS, SLAcS, SLPS, SLArcS) is extended from 11 Dec to 18 Dec 2026 (11:59 PM) per PSC/APP/10/8/10/2026. Check application steps and editable DOENETS photo/signature prep defaults.",
+    category: "Exam Alerts",
+    country: "LK",
+    publishDate: "Dec 16, 2026",
+    publishTime: "10:30 PM IST",
+    lastUpdated: "Dec 16, 2026",
+    deployedAt: "Dec 16, 2026 • 10:30 PM IST",
+    author: "SignResize Sri Lanka Desk",
+    authorRole: "DOENETS & All-Island Services Upload Compliance Team",
+    readTime: "4 min read",
+    featured: true,
+    tags: [
+      "Sri Lanka Common Competitive Exam 974",
+      "PSC/APP/10/8/10/2026 Extended 18 Dec",
+      "applications.doenets.lk Photo Signature",
+      "SLAS SLEAS SLEngS 2026 Apply Online",
+      "DOENETS Sri Lanka Exam Resizer"
+    ],
+    relatedExamPreset: "lk-common-exam-photo",
+    guideTool: {
+      href: "/lk/common-competitive-exam-photo-signature-resize/",
+      label: "Sri Lanka Common Competitive Exam Photo & Signature Resizer (974 Posts)",
+      buttonText: "Open LK Exam Resizer",
+      stickyButtonText: "Resize LK Exam Files",
+      secondaryHref: "/lk/",
+      secondaryLabel: "Sri Lanka Exam Hub (DOENETS) →"
+    },
+    quickFacts: [
+      { label: "Extended Deadline", value: "18 Dec 2026, 23:59 (Extended from 11 Dec per PSC/APP/10/8/10/2026)" },
+      { label: "Total Vacancies", value: "974 Grade III Posts across 8 All-Island Services (Exam Feb 2027)" },
+      { label: "Official Portal", value: "applications.doenets.lk / doenets.lk (NIC + OTP login)" },
+      { label: "Photo & Sign Specs", value: "Editable prep defaults (350×450 ≤50 KB & 140×60 ≤20 KB); verify in DOENETS Instructions PDF" }
+    ],
+    faqs: [
+      {
+        question: "What is the new extended closing date for the Sri Lanka Common Competitive Exam (974 posts)?",
+        answer: "Under Public Service Commission circular reference PSC/APP/10/8/10/2026, the online application deadline on applications.doenets.lk was extended from 11 December 2026 to 18 December 2026 at 11:59 PM. The written examination is scheduled for February 2027."
+      },
+      {
+        question: "Are the 350×450 px / ≤50 KB photo and 140×60 px / ≤20 KB signature limits verified in the Gazette?",
+        answer: "No — exact pixel and KB limits are not verified in the public Gazette summary and can vary by DOENETS module. Always open applications.doenets.lk and check the exam's Instructions PDF before final export; you can edit Width, Height, and Max KB directly inside SignResize."
+      },
+      {
+        question: "Which 8 All-Island Services are included in the 974 vacancies?",
+        answer: "SLEngS (201), SLEAS (168), SLAS (153), SLAgS (135), SLSS (128), SLAcS (105), SLPS (74), and SLArcS (10)."
+      }
+    ],
+    contentHtml: `
+      <p>The Department of Examinations, Sri Lanka (<strong>DOENETS</strong>) and the Public Service Commission (<strong>PSC/APP/10/8/10/2026</strong>) extended the online application closing date for the <strong>Common Open Competitive Examination for Recruitment to Grade III of All-Island Services (2026)</strong> from <strong>11 December 2026</strong> to <strong>18 December 2026 (23:59 / 11:59 PM)</strong> on <a href="https://applications.doenets.lk/" target="_blank" rel="noopener noreferrer">applications.doenets.lk</a>.</p>
+      <h2>974 Grade III Vacancies by Service</h2>
+      <ul>
+        <li><strong>Sri Lanka Engineering Service (SLEngS):</strong> 201 posts</li>
+        <li><strong>Sri Lanka Education Administrative Service (SLEAS):</strong> 168 posts</li>
+        <li><strong>Sri Lanka Administrative Service (SLAS):</strong> 153 posts</li>
+        <li><strong>Sri Lanka Agricultural Service (SLAgS):</strong> 135 posts</li>
+        <li><strong>Sri Lanka Scientific Service (SLSS):</strong> 128 posts</li>
+        <li><strong>Sri Lanka Accountants' Service (SLAcS):</strong> 105 posts</li>
+        <li><strong>Sri Lanka Planning Service (SLPS):</strong> 74 posts</li>
+        <li><strong>Sri Lanka Architects' Service (SLArcS):</strong> 10 posts</li>
+      </ul>
+      <h2>Photo, Signature &amp; Submission Checklist</h2>
+      <p>Exact pixel and KB ceilings for the recruitment module are published inside the <strong>Instructions PDF</strong> attached to the exam on <code>applications.doenets.lk</code> (unverified in the public Gazette notice). Use our <a href="/lk/common-competitive-exam-photo-signature-resize/">Sri Lanka Common Competitive Exam Resizer</a> (preloaded with editable 350×450 px / ≤50 KB JPG photo and 140×60 px / ≤20 KB JPG signature defaults), adjust pixel or KB bounds if your Instructions PDF states different limits, and retain your printed hardcopy and payment receipt for attestation as required.</p>
+    `
+  },
   {
     slug: "bd-police-si-nsi-746-lged-263-minland-302-photo-signature-guide",
     title: "Bangladesh Govt Jobs Dec 2026: NSI 746, Police Cadet SI, Land Surveyor 302 & LGED 263 Photo Guide",

@@ -10,11 +10,11 @@ import GoogleFonts from '../../components/GoogleFonts.astro';
 import ThemeScript from '../../components/ThemeScript.astro';
 import IDToolSwitcher from '../../components/IDToolSwitcher.astro';
 
-const pageTitle = "CPNS SSCASN Photo Resizer (Pasfoto Latar Merah 3×4, 120–200 KB) - SignResize";
-const pageDescription = "Alat resize dan kompres pasfoto formal CPNS 2026 SSCASN BKN (154.052 formasi, tutup 21 Des 2026): 3×4 cm, rasio 3:4, latar merah, 120–200 KB JPG/JPEG beserta panduan swafoto liveness kamera portal.";
+const pageTitle = "CPNS 2026 SSCASN Photo & KTP Resizer (154.052 Formasi · Tutup 21 Des) - SignResize";
+const pageDescription = "Alat resize pasfoto formal CPNS 2026 SSCASN BKN (154.052 formasi, tutup 21 Des 2026 pukul 23.59 WIB): Pasfoto 3×4 cm latar merah (120–200 KB JPG), Scan KTP (maks. 200 KB JPG), panduan swafoto live & batas PDF Ijazah/Transkrip.";
 const canonicalUrl = "https://signresize.in/id/cpns-sscasn-photo-resizer/";
 const ogImageUrl = "https://signresize.in/og-image.png";
-const keywordsContent = "cpns sscasn photo resizer, kompres foto cpns 120 200 kb, edit pasfoto sscasn latar merah, pasfoto 3x4 cpns bkn, swafoto sscasn";
+const keywordsContent = "cpns 2026 154052 formasi, cpns sscasn photo resizer, kompres foto cpns 120 200 kb, scan ktp cpns maksimal 200 kb, pasfoto 3x4 latar merah sscasn, ukuran pdf ijazah transkrip cpns bkn, swafoto sscasn";
 
 const cpnsFaqs = [
   {
@@ -32,6 +32,10 @@ const cpnsFaqs = [
   {
     q: "Bagaimana cara menyiapkan pasfoto CPNS 120–200 KB tanpa Photoshop?",
     a: "Unggah pasfoto Anda ke SignResize, pilih preset CPNS Pasfoto (3:4), atur area crop wajah, dan unduh file JPG yang sudah dikompresi otomatis ke rentang 120–200 KB untuk diunggah ke sscasn.bkn.go.id."
+  },
+  {
+    q: "Berapa batas ukuran Scan KTP, Ijazah, Transkrip, dan Surat Lamaran CPNS 2026?",
+    a: "Scan KTP / Suket Disdukcapil berformat JPG/JPEG maksimal 200 KB (gunakan tab Scan KTP di alat di atas). Untuk dokumen PDF: Ijazah & Transkrip Nilai umumnya maksimal 500 KB–1 MB, serta Surat Lamaran & Surat Pernyataan bermeterai 300 KB–1 MB sesuai pengumuman instansi di sscasn.bkn.go.id."
   }
 ];
 ---
@@ -108,7 +112,7 @@ const cpnsFaqs = [
               CPNS 2026 dibuka untuk <strong>154.052 formasi</strong> (27 Nov – <strong>21 Des 2026</strong>) di <a href="https://sscasn.bkn.go.id/" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">sscasn.bkn.go.id ↗</a>. Kompres pasfoto formal latar merah (3×4 cm / rasio 3:4, 120–200 KB JPG/JPEG) untuk tahap Unggah Dokumen.
             </p>
             <p class="text-[11px] font-mono text-muted-foreground">
-              Checked 2026-12-09 · Buku Petunjuk SSCASN BKN &amp; pola pengumuman instansi CPNS 2026.
+              Checked 2026-12-17 · Pendaftaran 27 Nov – 21 Des 2026 (23.59 WIB, belum ada pengumuman perpanjangan) · <a href="/application-dates/#id-cpns-2026" class="text-primary font-semibold hover:underline">Kalender Batas Daftar →</a>
             </p>
           </div>
 
@@ -119,7 +123,15 @@ const cpnsFaqs = [
 
       <!-- Resizer Studio Tool Workspace initialized with CPNS Preset -->
       <section id="tool-workspace" class="scroll-mt-20">
-        <SignatureTool client:idle initialPresetId="id-cpns" initialMode="photo" />
+        <SignatureTool
+          client:load
+          initialPresetId="id-cpns"
+          initialMode="photo"
+          quickPresets={[
+            { label: "Pasfoto 3×4 (120–200 KB JPG)", presetId: "id-cpns" },
+            { label: "Scan KTP (Maks. 200 KB JPG)", presetId: "id-cpns-ktp" },
+          ]}
+        />
       </section>
 
       <!-- Technical Guidelines & Interlinking Section -->
@@ -146,6 +158,28 @@ const cpnsFaqs = [
               <span><strong>Swafoto (Kamera Live / Liveness Detection):</strong> Diambil langsung secara real-time lewat kamera saat pembuatan akun (tanpa unggah file terpisah &amp; tanpa memegang KTP). Pasfoto formal latar merah (maks. 200 KB JPG) tetap diunggah pada tahap Unggah Dokumen. Pastikan cahaya terang dan wajah tanpa masker/kacamata hitam.</span>
             </li>
           </ul>
+
+          <div class="pt-3 border-t border-border space-y-2">
+            <h3 class="text-sm sm:text-base font-bold text-foreground">Ringkasan Batas Format &amp; Ukuran Dokumen SSCASN BKN (JPG &amp; PDF)</h3>
+            <div class="overflow-x-auto rounded-xl border border-border text-xs">
+              <table class="w-full text-left">
+                <thead class="bg-muted/70 text-foreground font-bold border-b border-border">
+                  <tr>
+                    <th class="p-2.5">Jenis Dokumen</th>
+                    <th class="p-2.5">Format</th>
+                    <th class="p-2.5">Batas Ukuran &amp; Aturan</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-border/60 text-muted-foreground">
+                  <tr><td class="p-2.5 font-semibold text-foreground">Pasfoto Formal (3×4 cm)</td><td class="p-2.5 font-mono">JPG/JPEG</td><td class="p-2.5">120–200 KB · Latar merah, kemeja putih berkerah</td></tr>
+                  <tr><td class="p-2.5 font-semibold text-foreground">Scan KTP Asli / Suket</td><td class="p-2.5 font-mono">JPG/JPEG</td><td class="p-2.5">Maks. 200 KB · NIK &amp; teks terbaca utuh (pakai tab <em>Scan KTP</em> di atas)</td></tr>
+                  <tr><td class="p-2.5 font-semibold text-foreground">Ijazah &amp; Transkrip Nilai Asli</td><td class="p-2.5 font-mono">PDF</td><td class="p-2.5">Maks. 500 KB–1 MB (cek batas spesifik instansi)</td></tr>
+                  <tr><td class="p-2.5 font-semibold text-foreground">Surat Lamaran &amp; Pernyataan</td><td class="p-2.5 font-mono">PDF</td><td class="p-2.5">Umumnya 300 KB–1 MB · Jangan kompres ulang setelah pembubuhan e-Meterai</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="text-xs text-muted-foreground">Perlu mengecilkan atau merapikan berkas dokumen/PDF? Gunakan <a href="/document-resizer/" class="text-primary font-semibold hover:underline">Document &amp; PDF Resizer →</a> (untuk PDF bermeterai elektronik, kompres sebelum menempel e-Meterai).</p>
+          </div>
         </div>
 
         <!-- Cross Interlinking Box -->

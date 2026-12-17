@@ -1,0 +1,205 @@
+---
+// src/pages/np/nepal-police-inspector-constable-photo-resize.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import { SignatureTool } from '../../components/SignatureTool';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "Nepal Police Inspector & Constable Photo Resizer (1,136 Posts · 083/84) - SignResize";
+const pageDescription = "Prepare passport photo, signature, and citizenship/transcript scans for Nepal Police Inspector (Advt. 05 (083/84) · 41 posts · ORMS online) & Constable/Jawan (Advt. 06 (083/84) · 1,095 posts · in-person), 21 Dec 2026 – 19 Jan 2027. Editable defaults; confirm live ORMS prompts on careers.nepalpolice.gov.np.";
+const canonicalUrl = "https://signresize.in/np/nepal-police-inspector-constable-photo-resize/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "nepal police inspector photo resize, nepal police constable jawan photo size, careers.nepalpolice.gov.np orms photo signature, nepal police 05 083/84 06 083/84 vacancy, prahari nirikshak prahari jawan apply online 2083";
+
+const faqs = [
+  {
+    q: "Are the photo, signature, and PDF pixel/KB limits verified in the Nepal Police 083/84 notice?",
+    a: "No. Exact pixel dimensions and KB ceilings are not printed in the public advertisement summary and can differ by ORMS upload field. Confirm the live limits displayed next to the upload buttons on careers.nepalpolice.gov.np before exporting your final files — Width, Height, and Max KB are editable in the tool above."
+  },
+  {
+    q: "How do I apply for Police Inspector (05 (083/84)) vs. Police Constable / Jawan (06 (083/84))?",
+    a: "Applications run from Poush 6, 2083 (21 December 2026) to Magh 5, 2083 (19 January 2027). Police Inspector (41 posts, Bachelor's degree, age 20–25, fee Rs. 1,200 + Rs. 240 per extra inclusive group) applies online via ORMS at careers.nepalpolice.gov.np. Police Constable / Jawan (1,095 posts, Class 8 pass, age 18–23, fee Rs. 300 + Rs. 60 per extra group) submits applications in person at designated collection/registration centres during office hours."
+  },
+  {
+    q: "Which documents are required for Nepal Police Inspector & Constable recruitment?",
+    a: "Passport-size colour photographs (plain light/white background, both ears visible, neutral expression, no caps or sunglasses), specimen signature in dark ink on white paper, Nepali citizenship certificate, academic transcripts/character/provisional certificates (or Class 8 certificate for Constable), inclusive/reserved group certificates if applicable, and an equivalence certificate for foreign degrees."
+  },
+  {
+    q: "नेपाल प्रहरी निरीक्षक (०५/०८३/८४) र प्रहरी जवान (०६/०८३/८४) को आवेदन मिति, शुल्क र फोटो नियम के हो?",
+    a: "आवेदन पुस ६, २०८३ (२१ डिसेम्बर २०२६) देखि माघ ५, २०८३ (१९ जनवरी २०२७) सम्म खुला रहन्छ। प्रहरी निरीक्षक (४१ पद, शुल्क रु. १,२०० + थप समावेशी समूह रु. २४०) को अनलाइन आवेदन careers.nepalpolice.gov.np (ORMS) बाट र प्रहरी जवान (१,०९५ पद, शुल्क रु. ३०० + थप समूह रु. ६०) को आवेदन तोकिएको दर्ता केन्द्रमा स्वयं उपस्थित भई बुझाउनुपर्छ। अनलाइन पोर्टलमा देखाइने फोटो/हस्ताक्षर र कागजातको साइज सीमा चेक गरेर अपलोड गर्नुहोस्।"
+  }
+];
+---
+
+<!doctype html>
+<html lang="en-NP" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <meta name="author" content="SignResize.in" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="alternate" hreflang="en-NP" href={canonicalUrl} />
+    <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:locale" content="en_NP" />
+    <meta property="og:image" content={ogImageUrl} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#4f46e5" />
+
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": faqs.map((f) => ({
+        "@type": "Question",
+        "name": f.q,
+        "acceptedAnswer": { "@type": "Answer", "text": f.a }
+      }))
+    })} />
+  </head>
+
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased selection:bg-primary/20 selection:text-primary">
+    <Header />
+
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
+      <!-- 1. Header -->
+      <section class="space-y-2.5">
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span class="px-2.5 py-0.5 rounded-full bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-500/25 font-semibold">
+            ORMS pixel/KB unverified in notice · Confirm on careers.nepalpolice.gov.np
+          </span>
+          <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20 font-semibold">
+            100% client-side · Checked 2026-12-17
+          </span>
+        </div>
+        <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground">
+          Nepal Police Inspector &amp; Constable Photo Resizer (1,136 Posts)
+        </h1>
+        <p class="text-sm text-muted-foreground max-w-3xl leading-relaxed">
+          Advt. <strong>05 (083/84) Police Inspector (41 posts · ORMS online)</strong> &amp; <strong>06 (083/84) Police Constable / Jawan (1,095 posts · in-person)</strong> — opens Poush 6, 2083 (<strong>21 Dec 2026</strong>), closes Magh 5, 2083 (<strong>19 Jan 2027</strong>). Prepare photo, signature, and documents locally before applying on <a href="https://careers.nepalpolice.gov.np/" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">careers.nepalpolice.gov.np ↗</a>.
+        </p>
+      </section>
+
+      <!-- 2. Resizer Canvas right below H1 -->
+      <section id="tool-workspace" class="scroll-mt-20 bg-card border border-border rounded-2xl p-3 sm:p-5" aria-label="Nepal Police ORMS photo, signature, and document resizer">
+        <SignatureTool
+          client:load
+          initialPresetId="nepal-police-photo-np"
+          initialMode="photo"
+          quickPresets={[
+            { label: "Passport Photo (35×45 mm · ≤200 KB)", presetId: "nepal-police-photo-np" },
+            { label: "Signature (350×150 px · ≤50 KB)", presetId: "nepal-police-sign-np" },
+            { label: "Citizenship / Cert (≤500 KB)", presetId: "nepal-police-doc-np" },
+          ]}
+        />
+      </section>
+
+      <!-- 3. Output Settings Cards (Below Canvas) -->
+      <section class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm" aria-label="Editable prep defaults">
+        <div class="rounded-2xl border border-border bg-card p-4 space-y-1.5">
+          <div class="font-bold text-foreground">Passport Photo (Editable Prep Default)</div>
+          <p class="text-muted-foreground font-mono text-xs">35 × 45 mm (350 × 450 px) · JPG · 10–200 KB</p>
+          <p class="text-xs text-muted-foreground">Plain light/white background, both ears visible, neutral face, no cap/sunglasses. For Constable physical copies, use our <a href="/admit-card-photo-print-sheet/" class="text-primary font-semibold hover:underline">Photo Print Sheet</a>.</p>
+        </div>
+        <div class="rounded-2xl border border-border bg-card p-4 space-y-1.5">
+          <div class="font-bold text-foreground">Signature (Editable Prep Default)</div>
+          <p class="text-muted-foreground font-mono text-xs">350 × 150 px · JPG · 10–50 KB</p>
+          <p class="text-xs text-muted-foreground">Dark black/blue ink on plain white paper, cropped tightly. Verify the ORMS upload prompt on <code class="font-mono text-foreground">careers.nepalpolice.gov.np</code>.</p>
+        </div>
+        <div class="rounded-2xl border border-border bg-card p-4 space-y-1.5">
+          <div class="font-bold text-foreground">Citizenship &amp; Certificates (Editable)</div>
+          <p class="text-muted-foreground font-mono text-xs">700 × 990 px / A4 · JPG or PDF · ≤500 KB</p>
+          <p class="text-xs text-muted-foreground">Citizenship, degree/Class 8 mark sheets, inclusive &amp; equivalence certificates. Need multi-page PDF compression? Open <a href="/document-resizer/" class="text-primary font-semibold hover:underline">PDF &amp; Document Resizer</a>.</p>
+        </div>
+      </section>
+
+      <!-- 4. Advertisement 05 & 06 Breakdown -->
+      <section class="rounded-2xl border border-border bg-card p-5 space-y-3">
+        <h2 class="text-base font-bold text-foreground">1,136 Janapad Vacancies: Inspector (05/083-84) &amp; Constable (06/083-84)</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs text-muted-foreground">
+          <div class="rounded-xl border border-border bg-muted/20 p-3.5 space-y-1">
+            <div class="font-bold text-foreground">Police Inspector — Advt. 05 (083/84) · 41 Posts</div>
+            <p>Open 22 + Inclusive 19. Bachelor's degree, age 20–25. Apply <strong>online via ORMS</strong> (<code class="font-mono text-foreground">careers.nepalpolice.gov.np</code>). Fee: <strong>Rs. 1,200</strong> (+Rs. 240 per extra inclusive group).</p>
+          </div>
+          <div class="rounded-xl border border-border bg-muted/20 p-3.5 space-y-1">
+            <div class="font-bold text-foreground">Police Constable (Jawan) — Advt. 06 (083/84) · 1,095 Posts</div>
+            <p>Open 590 + Inclusive 505. Class 8 pass, age 18–23. Submit application <strong>in person</strong> at designated collection/registration centres during office hours. Fee: <strong>Rs. 300</strong> (+Rs. 60 per extra group).</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Rejection list -->
+      <section class="rounded-2xl border border-border bg-card p-5 space-y-2.5">
+        <h2 class="text-base font-bold text-foreground">Common ORMS &amp; document rejection causes</h2>
+        <ul class="list-disc list-inside space-y-1.5 text-xs sm:text-sm text-muted-foreground">
+          <li>Unchecked portal limits — always verify the exact KB/pixel prompt on <code class="font-mono text-foreground">careers.nepalpolice.gov.np</code> before uploading.</li>
+          <li>Blurry citizenship/transcript scans or missing equivalence certificate for foreign boards/universities.</li>
+          <li>Dark photo background, caps/sunglasses, or signature written on lined paper.</li>
+        </ul>
+      </section>
+
+      <!-- 6. FAQ -->
+      <section class="rounded-2xl border border-border bg-card p-5 space-y-3">
+        <h2 class="text-base font-bold text-foreground">Frequently Asked Questions</h2>
+        <div class="space-y-2">
+          {faqs.map((faq) => (
+            <details class="rounded-xl border border-border bg-muted/20 p-3.5 open:bg-card">
+              <summary class="font-semibold text-xs sm:text-sm text-foreground cursor-pointer">{faq.q}</summary>
+              <p class="pt-2 text-xs text-muted-foreground leading-relaxed">{faq.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+
+      <!-- 7. Related links -->
+      <nav class="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs sm:text-sm text-muted-foreground pt-1" aria-label="Related Nepal tools">
+        <span class="font-semibold text-foreground">Related tools:</span>
+        <a href="/np/" class="text-primary font-medium hover:underline">Nepal Hub</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/np/nepali-army-sainya-photo-resize/" class="text-primary font-medium hover:underline">Nepali Army Sainya (5,778)</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/blog/np-police-inspector-constable-1136-posts-2083-orms-photo-guide/" class="text-primary font-medium hover:underline">Nepal Police 1,136-Post Guide</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/application-dates/#np-police-inspector-constable-2026" class="text-primary font-medium hover:underline">Deadline Tracker</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/document-resizer/" class="text-primary font-medium hover:underline">PDF / Document Resizer</a>
+      </nav>
+
+      <!-- 8. Sources line -->
+      <p class="text-xs text-muted-foreground border-t border-border pt-3">
+        <span class="font-semibold text-foreground">Official sources:</span>
+        <a href="https://careers.nepalpolice.gov.np/" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Nepal Police ORMS (careers.nepalpolice.gov.np) ↗</a>
+        &middot;
+        <a href="https://www.nepalpolice.gov.np/" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">nepalpolice.gov.np ↗</a>
+        &middot; Checked <time datetime="2026-12-17">2026-12-17</time>
+        &middot; Preparation defaults only; not affiliated with Nepal Police.
+      </p>
+    </main>
+
+    <Footer />
+  </body>
+</html>

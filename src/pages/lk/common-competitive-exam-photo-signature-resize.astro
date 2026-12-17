@@ -9,10 +9,10 @@ import GoogleFonts from '../../components/GoogleFonts.astro';
 import ThemeScript from '../../components/ThemeScript.astro';
 
 const pageTitle = "Sri Lanka Common Competitive Exam Photo & Signature Resize (974 Posts) - SignResize";
-const pageDescription = "Prepare photo and signature for Sri Lanka Common Competitive Examination (Grade III All-Island Services, 974 posts, closes 18 Dec 2026 at 11:59 PM) on applications.doenets.lk. Editable prep defaults; confirm exact limits in the exam Instructions PDF.";
+const pageDescription = "Prepare photo and signature for Sri Lanka Common Competitive Examination (Grade III All-Island Services, 974 posts, extended from 11 Dec to 18 Dec 2026 at 11:59 PM per PSC/APP/10/8/10/2026) on applications.doenets.lk. Editable prep defaults; confirm exact limits in the exam Instructions PDF.";
 const canonicalUrl = "https://signresize.in/lk/common-competitive-exam-photo-signature-resize/";
 const ogImageUrl = "https://signresize.in/og-image.png";
-const keywordsContent = "sri lanka common competitive exam 974 posts, applications.doenets.lk photo signature size, doenets.lk exam photo resize, slas sleas slengs 2026 apply online";
+const keywordsContent = "sri lanka common competitive exam 974 posts, psc/app/10/8/10/2026 extended 18 dec 2026, applications.doenets.lk photo signature size, doenets.lk exam photo resize, slas sleas slengs slags slss slacs slps slarcs apply online";
 
 const faqs = [
   {
@@ -20,8 +20,12 @@ const faqs = [
     a: "No. Exact pixel and KB limits are not verified against the Gazette/Instructions PDF here (secondary guides cite standard ≤50–100 KB passport photos and ≤20–30 KB signatures). Open applications.doenets.lk and click the Instructions PDF next to the exam before exporting your final files."
   },
   {
+    q: "Was the Sri Lanka Common Competitive Exam (974 posts) deadline extended?",
+    a: "Yes. Under Public Service Commission circular reference PSC/APP/10/8/10/2026, the closing date on applications.doenets.lk was extended from 11 December 2026 to 18 December 2026 at 11:59 PM. The written examination is scheduled for February 2027."
+  },
+  {
     q: "Which 8 services are covered in the 974-post Common Competitive Exam?",
-    a: "SLEngS (201), SLEAS (168), SLAS (153), SLAgS (135), SLSS (128), SLAcS (105), SLPS (74), and SLArcS (10) — 974 Grade III posts total. Applications close 18 December 2026 at 11:59 PM, with the exam expected in February 2027."
+    a: "Sri Lanka Engineering Service (SLEngS — 201), Sri Lanka Education Administrative Service (SLEAS — 168), Sri Lanka Administrative Service (SLAS — 153), Sri Lanka Agricultural Service (SLAgS — 135), Sri Lanka Scientific Service (SLSS — 128), Sri Lanka Accountants' Service (SLAcS — 105), Sri Lanka Planning Service (SLPS — 74), and Sri Lanka Architects' Service (SLArcS — 10) — 974 Grade III posts total."
   },
   {
     q: "What if applications.doenets.lk requires a different pixel or KB limit?",
@@ -29,7 +33,7 @@ const faqs = [
   },
   {
     q: "How do I avoid photo or signature upload rejection on DOENETS?",
-    a: "Export in JPG/JPEG format within the KB cap stated in the exam's Instructions PDF, crop tightly around the head/shoulders (plain light background) and signature strokes (dark ink on white paper), and verify the preview before submitting."
+    a: "Export in JPG/JPEG format within the KB cap stated in the exam's Instructions PDF, crop tightly around the head/shoulders (plain light background) and signature strokes (dark ink on white paper), and verify the preview and printed hardcopy attestation rules before final submission."
   }
 ];
 ---
@@ -92,6 +96,9 @@ const faqs = [
           <span class="px-2.5 py-0.5 rounded-full bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-500/25 font-semibold">
             Sizes unverified in Gazette · Confirm in DOENETS Instructions PDF
           </span>
+          <span class="px-2.5 py-0.5 rounded-full bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/25 font-semibold">
+            Extended from 11 Dec &rarr; 18 Dec 2026, 23:59 (PSC/APP/10/8/10/2026)
+          </span>
           <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20 font-semibold">
             100% client-side · Checked 2026-12-16
           </span>
@@ -100,16 +107,24 @@ const faqs = [
           Sri Lanka Common Competitive Exam Photo &amp; Signature Resize (974 Posts)
         </h1>
         <p class="text-sm text-muted-foreground max-w-3xl leading-relaxed">
-          Department of Examinations, Sri Lanka — 974 Grade III posts (SLEngS 201, SLEAS 168, SLAS 153, SLAgS 135, SLSS 128, SLAcS 105, SLPS 74, SLArcS 10); applications close <strong>18 Dec 2026 (11:59 PM)</strong> on <a href="https://applications.doenets.lk/" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">applications.doenets.lk ↗</a> (exam expected Feb 2027).
+          Department of Examinations, Sri Lanka — 974 Grade III posts across 8 All-Island Services (SLEngS 201, SLEAS 168, SLAS 153, SLAgS 135, SLSS 128, SLAcS 105, SLPS 74, SLArcS 10). Closing deadline extended from 11 Dec to <strong>18 Dec 2026 (11:59 PM)</strong> per <code class="font-mono text-foreground">PSC/APP/10/8/10/2026</code> on <a href="https://applications.doenets.lk/" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">applications.doenets.lk ↗</a> (written exam scheduled Feb 2027).
         </p>
       </section>
 
       <!-- 2. Numbered tool -->
       <section class="space-y-4" aria-label="Sri Lanka Common Exam photo and signature resizer tools">
         <div class="space-y-2">
-          <h2 class="text-base sm:text-lg font-bold text-foreground">Step 1 — Prepare Photo</h2>
+          <h2 class="text-base sm:text-lg font-bold text-foreground">Step 1 — Prepare Photo (or switch tab for Signature)</h2>
           <div class="bg-card border border-border rounded-2xl p-3 sm:p-5">
-            <SignatureTool client:load initialPresetId="lk-common-exam-photo" initialMode="photo" />
+            <SignatureTool
+              client:load
+              initialPresetId="lk-common-exam-photo"
+              initialMode="photo"
+              quickPresets={[
+                { label: "Photo (≤50 KB · Prep)", presetId: "lk-common-exam-photo" },
+                { label: "Signature (≤20 KB · Prep)", presetId: "lk-common-exam-sign" },
+              ]}
+            />
           </div>
         </div>
         <div class="space-y-2">
@@ -132,6 +147,22 @@ const faqs = [
           <p class="text-muted-foreground font-mono text-xs">140 × 60 px · JPG/JPEG · 1–20 KB</p>
           <p class="text-xs text-muted-foreground">Check yourself: black or blue ink on clean white paper, cropped tightly. Confirm exact pixels/KB in the <code class="font-mono text-foreground">applications.doenets.lk</code> Instructions PDF.</p>
         </div>
+      </section>
+
+      <!-- 4. 8 All-Island Services Breakdown -->
+      <section class="rounded-2xl border border-border bg-card p-5 space-y-2.5">
+        <h2 class="text-base font-bold text-foreground">974 Grade III Vacancies Across 8 All-Island Services</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 text-xs text-muted-foreground">
+          <div class="rounded-xl border border-border bg-muted/20 p-2.5"><strong class="text-foreground">SLEngS:</strong> 201 (Engineering Service)</div>
+          <div class="rounded-xl border border-border bg-muted/20 p-2.5"><strong class="text-foreground">SLEAS:</strong> 168 (Education Admin)</div>
+          <div class="rounded-xl border border-border bg-muted/20 p-2.5"><strong class="text-foreground">SLAS:</strong> 153 (Administrative Service)</div>
+          <div class="rounded-xl border border-border bg-muted/20 p-2.5"><strong class="text-foreground">SLAgS:</strong> 135 (Agricultural Service)</div>
+          <div class="rounded-xl border border-border bg-muted/20 p-2.5"><strong class="text-foreground">SLSS:</strong> 128 (Scientific Service)</div>
+          <div class="rounded-xl border border-border bg-muted/20 p-2.5"><strong class="text-foreground">SLAcS:</strong> 105 (Accountants' Service)</div>
+          <div class="rounded-xl border border-border bg-muted/20 p-2.5"><strong class="text-foreground">SLPS:</strong> 74 (Planning Service)</div>
+          <div class="rounded-xl border border-border bg-muted/20 p-2.5"><strong class="text-foreground">SLArcS:</strong> 10 (Architects' Service)</div>
+        </div>
+        <p class="text-xs text-muted-foreground">Need to resize supporting certificates or PDFs for the portal? Use the <a href="/document-resizer/" class="text-primary font-semibold hover:underline">Document &amp; PDF Resizer</a>, and keep your printed hardcopy &amp; payment receipt for attestation as required by the Gazette.</p>
       </section>
 
       <!-- 5. Rejection list -->
@@ -163,7 +194,13 @@ const faqs = [
         <span class="font-semibold text-foreground">Related tools:</span>
         <a href="/lk/" class="text-primary font-medium hover:underline">Sri Lanka Hub</a>
         <span aria-hidden="true">&middot;</span>
+        <a href="/blog/lk-common-competitive-exam-2026-974-posts-extended-date-photo-signature-guide/" class="text-primary font-medium hover:underline">974-Post Extension &amp; Upload Guide</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/application-dates/#lk-common-competitive-2026" class="text-primary font-medium hover:underline">18 Dec Deadline Tracker</a>
+        <span aria-hidden="true">&middot;</span>
         <a href="/photo-resizer/" class="text-primary font-medium hover:underline">Passport Photo Resizer</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/document-resizer/" class="text-primary font-medium hover:underline">Document / PDF Resizer</a>
         <span aria-hidden="true">&middot;</span>
         <a href="/compress-image-to-kb/" class="text-primary font-medium hover:underline">Compress to KB</a>
         <span aria-hidden="true">&middot;</span>

@@ -1,0 +1,165 @@
+---
+// src/pages/pk/qau-admission-photo-resizer.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import { SignatureTool } from '../../components/SignatureTool';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "QAU Spring 2027 Admission Photo & Fee Challan Resizer (BS 10 Jan · MPhil/PhD 14 Jan) - SignResize";
+const pageDescription = "Prepare passport-size JPG photograph and paid fee challan / academic scans for Quaid-i-Azam University (QAU) Islamabad Spring 2027 online admissions (BS & 5th-sem lateral closes 10 Jan 2027; MPhil, MS & PhD closes 14 Jan 2027) on qau.edu.pk.";
+const canonicalUrl = "https://signresize.in/pk/qau-admission-photo-resizer/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "qau spring 2027 admission photo resize, quaid i azam university qau.edu.pk 10 jan 14 jan 2027, qau fee challan upload size, qau bs mphil phd photo size";
+
+const faqs = [
+  {
+    q: "What are the QAU Islamabad Spring 2027 admission closing dates?",
+    a: "Online applications on qau.edu.pk close on 10 January 2027 for BS programs & 5th-semester lateral entry (1st merit list 17 Jan), and on 14 January 2027 for MPhil, MS, and PhD programs (entry tests 18–21 Jan, tentative classes 1 Feb 2027). No physical or courier forms are accepted."
+  },
+  {
+    q: "What photo and document specs does the QAU admission portal accept?",
+    a: "QAU validates exact file caps inside the active portal dashboard rather than publishing universal pixel caps in press ads. Export a clean white-background JPG passport photo under 50–200 KB and fee challan / document scans under 500 KB, adjusting width, height, or Max KB if the live dashboard shows a stricter cap."
+  },
+  {
+    q: "Are Bahria University and COMSATS Spring 2027 deadlines separate?",
+    a: "Yes. Bahria University main Spring 2027 deadline is 17 Dec 2026 (fee 18 Dec) and COMSATS Islamabad is 18 Dec 2026 (Lahore/Sahiwal/Vehari run into Jan 2027). You can still reuse the passport photo prep preset above for COMSATS regional campuses."
+  }
+];
+---
+
+<!doctype html>
+<html lang="en-PK" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <meta name="author" content="SignResize.in" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="alternate" hreflang="en-PK" href={canonicalUrl} />
+    <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:locale" content="en_PK" />
+    <meta property="og:image" content={ogImageUrl} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#059669" />
+
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": faqs.map((f) => ({
+        "@type": "Question",
+        "name": f.q,
+        "acceptedAnswer": { "@type": "Answer", "text": f.a }
+      }))
+    })} />
+  </head>
+
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased selection:bg-primary/20 selection:text-primary">
+    <Header />
+
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
+      <section class="space-y-2.5">
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span class="px-2.5 py-0.5 rounded-full bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-500/25 font-semibold">
+            Exact portal pixels/KB unverified · Confirm on qau.edu.pk dashboard
+          </span>
+          <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/25 font-semibold">
+            BS Closes 10 Jan 2027 · MPhil/MS/PhD Closes 14 Jan 2027
+          </span>
+          <span class="px-2.5 py-0.5 rounded-full bg-muted text-muted-foreground border border-border font-semibold">
+            100% client-side · Checked 2026-12-17
+          </span>
+        </div>
+        <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground">
+          QAU Islamabad Spring 2027 Photo &amp; Challan Resizer
+        </h1>
+        <p class="text-sm text-muted-foreground max-w-3xl leading-relaxed">
+          Quaid-i-Azam University (QAU), Islamabad — online admissions only via <a href="https://qau.edu.pk/" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">qau.edu.pk ↗</a> (no physical/courier forms accepted). <strong>BS &amp; 5th-sem lateral entry closes 10 Jan 2027</strong> (1st merit list 17 Jan); <strong>MPhil, MS &amp; PhD closes 14 Jan 2027</strong> (tests 18–21 Jan, classes 1 Feb 2027).
+        </p>
+      </section>
+
+      <section class="bg-card border border-border rounded-2xl p-3 sm:p-5">
+        <SignatureTool
+          client:load
+          initialPresetId="qau-admission-photo-pk"
+          initialMode="photo"
+          quickPresets={[
+            { label: "Passport Photo (10–200 KB · Prep)", presetId: "qau-admission-photo-pk" },
+            { label: "Fee Challan / Doc Scan (≤500 KB · Prep)", presetId: "qau-challan-doc-pk" },
+          ]}
+        />
+      </section>
+
+      <section class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+        <div class="rounded-2xl border border-border bg-card p-4 space-y-1.5">
+          <div class="font-bold text-foreground">Passport Photograph (Editable Prep Default)</div>
+          <p class="text-muted-foreground font-mono text-xs">350 × 450 px (3.5 × 4.5 cm) · JPG/JPEG · 10–200 KB</p>
+          <p class="text-xs text-muted-foreground">Plain white or light background. Lower Max KB below 50–100 KB if the QAU dashboard shows a smaller limit.</p>
+        </div>
+        <div class="rounded-2xl border border-border bg-card p-4 space-y-1.5">
+          <div class="font-bold text-foreground">Fee Challan &amp; Document Upload</div>
+          <p class="text-muted-foreground font-mono text-xs">1200 × 800 px · JPG · 50–500 KB (or PDF via Document Resizer)</p>
+          <p class="text-xs text-muted-foreground">Keep bank-stamped fee challan digits and dates completely readable. Need PDF compression? Open <a href="/document-resizer/" class="text-primary font-semibold hover:underline">Document / PDF Resizer</a>.</p>
+        </div>
+      </section>
+
+      <section class="rounded-2xl border border-border bg-card p-5 space-y-3">
+        <h2 class="text-base font-bold text-foreground">Frequently Asked Questions</h2>
+        <div class="space-y-2">
+          {faqs.map((faq) => (
+            <details class="rounded-xl border border-border bg-muted/20 p-3.5 open:bg-card">
+              <summary class="font-semibold text-xs sm:text-sm text-foreground cursor-pointer">{faq.q}</summary>
+              <p class="pt-2 text-xs text-muted-foreground leading-relaxed">{faq.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+
+      <nav class="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs sm:text-sm text-muted-foreground pt-1" aria-label="Related tools">
+        <span class="font-semibold text-foreground">Related tools:</span>
+        <a href="/pk/" class="text-primary font-medium hover:underline">Pakistan Hub</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/pk/pakistan-navy-sailor-photo-resizer/" class="text-primary font-medium hover:underline">Pak Navy Sailor (25 Dec)</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/pk/nust-net-photo-resizer/" class="text-primary font-medium hover:underline">NUST NET Series 2 (17 Jan)</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/pk/lums-admission-photo-resizer/" class="text-primary font-medium hover:underline">LUMS Fall 2027 (27 Jan)</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="/application-dates/#pk-qau-spring-2027" class="text-primary font-medium hover:underline">10/14 Jan Deadline Tracker</a>
+      </nav>
+
+      <p class="text-xs text-muted-foreground border-t border-border pt-3">
+        <span class="font-semibold text-foreground">Official source:</span>
+        <a href="https://qau.edu.pk/" target="_blank" rel="noopener noreferrer" class="text-primary hover:underline">Quaid-i-Azam University (qau.edu.pk) ↗</a>
+        &middot; Checked <time datetime="2026-12-17">2026-12-17</time>
+        &middot; Editable prep defaults only; not affiliated with QAU Islamabad.
+      </p>
+    </main>
+
+    <Footer />
+  </body>
+</html>
