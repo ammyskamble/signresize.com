@@ -1,0 +1,972 @@
+{
+  "id": "mpsc-rajyaseva-history-sectional-test",
+  "slug": "history-sectional-test",
+  "exam": "mpsc-rajyaseva",
+  "examTitle": {
+    "en": "MPSC Rajyaseva Prelims (GS Paper 1)",
+    "mr": "एमपीएससी राज्यसेवा पूर्व परीक्षा (सामान्य अध्ययन पेपर १)"
+  },
+  "title": {
+    "en": "Rajyaseva History (India & Maharashtra) Sectional Test (25 Qs)",
+    "mr": "राज्यसेवा इतिहास (भारत व महाराष्ट्र) सराव चाचणी (२५ प्रश्न)"
+  },
+  "subtitle": {
+    "en": "25 questions · 50 marks · 30 minutes · +2 / −0.50 per wrong answer · Marathi & English",
+    "mr": "२५ प्रश्न · ५० गुण · ३० मिनिटे · बरोबर +२, चुकीस −०.५० · मराठी व इंग्रजी"
+  },
+  "type": "sectional",
+  "durationMin": 30,
+  "marksPerCorrect": 2,
+  "negativeMark": 0.5,
+  "languages": [
+    "mr",
+    "en"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "MPSC",
+  "sections": [
+    {
+      "id": "history",
+      "name": {
+        "en": "History (India & Maharashtra)",
+        "mr": "इतिहास (भारत व महाराष्ट्र)"
+      },
+      "questionCount": 25
+    }
+  ],
+  "categories": [
+    {
+      "id": "OPEN",
+      "label": {
+        "en": "Open (General)",
+        "mr": "खुला (सर्वसाधारण)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "OPEN-F",
+      "label": {
+        "en": "Open (Female)",
+        "mr": "खुला (महिला)"
+      },
+      "cutoff": 23
+    },
+    {
+      "id": "OBC",
+      "label": {
+        "en": "OBC",
+        "mr": "इतर मागास वर्ग (OBC)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "SEBC",
+      "label": {
+        "en": "SEBC",
+        "mr": "सामाजिक व शैक्षणिक मागास (SEBC)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "VJ-A",
+      "label": {
+        "en": "VJ (A) / DT (A)",
+        "mr": "विमुक्त जाती (अ)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "NT-B",
+      "label": {
+        "en": "NT (B)",
+        "mr": "भटक्या जमाती (ब)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "NT-C",
+      "label": {
+        "en": "NT (C)",
+        "mr": "भटक्या जमाती (क)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "NT-D",
+      "label": {
+        "en": "NT (D)",
+        "mr": "भटक्या जमाती (ड)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "SBC",
+      "label": {
+        "en": "SBC",
+        "mr": "विशेष मागास प्रवर्ग (SBC)"
+      },
+      "cutoff": 23.38
+    },
+    {
+      "id": "SC",
+      "label": {
+        "en": "SC",
+        "mr": "अनुसूचित जाती (SC)"
+      },
+      "cutoff": 23.5
+    },
+    {
+      "id": "ST",
+      "label": {
+        "en": "ST",
+        "mr": "अनुसूचित जमाती (ST)"
+      },
+      "cutoff": 21.63
+    },
+    {
+      "id": "EWS",
+      "label": {
+        "en": "EWS",
+        "mr": "आर्थिकदृष्ट्या दुर्बल घटक (EWS)"
+      },
+      "cutoff": 21.38
+    }
+  ],
+  "questions": [
+    {
+      "id": "mpsc-rj2-q001",
+      "section": "history",
+      "topic": "maharashtra-reformers",
+      "topicName": {
+        "en": "Maharashtra Social Reformers",
+        "mr": "महाराष्ट्रातील समाजसुधारक"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "खालील विधानांचा विचार करा:\n1. महात्मा जोतीराव फुले यांनी १८७३ मध्ये 'सत्यशोधक समाजा'ची स्थापना केली.\n2. 'गुलामगिरी' हा ग्रंथ त्यांनी अमेरिकन कृष्णवर्णीय मुक्ती चळवळीतील कार्यकर्त्यांना अर्पण केला.\n3. १८८८ मध्ये मुंबईत त्यांना 'महात्मा' ही पदवी रावबहादूर वड्डेदार व इतर सहकाऱ्यांनी दिली.\n\nवरीलपैकी कोणती विधाने बरोबर आहेत?",
+        "en": "Consider the following statements:\n1. Mahatma Jyotirao Phule founded the Satyashodhak Samaj in 1873.\n2. He dedicated his book 'Gulamgiri' to activists of the American abolitionist movement.\n3. In 1888, he was conferred the title 'Mahatma' at a public gathering in Mumbai.\n\nWhich of the statements given above are correct?"
+      },
+      "options": {
+        "mr": [
+          "फक्त १ आणि २",
+          "फक्त २ आणि ३",
+          "१, २ आणि ३ सर्व",
+          "फक्त १ आणि ३"
+        ],
+        "en": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3",
+          "1 and 3 only"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "तिन्ही विधाने अचूक आहेत: २४ सप्टेंबर १८७३ रोजी सत्यशोधक समाजाची स्थापना झाली, 'गुलामगिरी' (१८७३) अमेरिकन गुलामगिरीविरोधी चळवळीस अर्पण केली, आणि मे १८८८ मध्ये मुंबईत रावबहादूर विठ्ठलराव वंडेकर यांच्या हस्ते 'महात्मा' पदवी देण्यात आली.",
+        "en": "All three statements are accurate: Satyashodhak Samaj (24 Sept 1873), Gulamgiri dedicated to the US abolitionists, and the 'Mahatma' title conferred in Mumbai in May 1888."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q002",
+      "section": "history",
+      "topic": "maharashtra-press",
+      "topicName": {
+        "en": "19th Century Marathi Press",
+        "mr": "१९ व्या शतकातील मराठी वृत्तपत्रे"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "जोड्या लावा (वृत्तपत्र व संपादक/संस्थापक):\nA. दर्पण (१८३२) — 1. गोपाळ गणेश आगरकर\nB. प्रभाकर (१८४१) — 2. बाळशास्त्री जांभेकर\nC. सुधारक (१८८८) — 3. भाऊ महाजन\nD. दीनबंधू (१८७७) — 4. कृष्णराव भालेकर",
+        "en": "Match the following newspapers with their founders/editors:\nA. Darpan (1832) — 1. Gopal Ganesh Agarkar\nB. Prabhakar (1841) — 2. Balshastri Jambhekar\nC. Sudharak (1888) — 3. Bhau Mahajan\nD. Deenbandhu (1877) — 4. Krishnarao Bhalekar"
+      },
+      "options": {
+        "mr": [
+          "A-2, B-3, C-1, D-4",
+          "A-2, B-1, C-3, D-4",
+          "A-3, B-2, C-1, D-4",
+          "A-1, B-3, C-2, D-4"
+        ],
+        "en": [
+          "A-2, B-3, C-1, D-4",
+          "A-2, B-1, C-3, D-4",
+          "A-3, B-2, C-1, D-4",
+          "A-1, B-3, C-2, D-4"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "दर्पण — बाळशास्त्री जांभेकर; प्रभाकर — भाऊ महाजन; सुधारक — गो. ग. आगरकर; दीनबंधू — कृष्णराव भालेकर.",
+        "en": "Darpan (Balshastri Jambhekar), Prabhakar (Bhau Mahajan), Sudharak (G. G. Agarkar), and Deenbandhu (Krishnarao Bhalekar)."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q003",
+      "section": "history",
+      "topic": "ancient-india",
+      "topicName": {
+        "en": "Ancient India & Deccan",
+        "mr": "प्राचीन भारत व दख्खन"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "सातवाहन काळाबाबत खालीलपैकी कोणते विधान चुकीचे आहे?",
+        "en": "Which of the following statements regarding the Satavahana period is INCORRECT?"
+      },
+      "options": {
+        "mr": [
+          "प्रतिष्ठान (पैठण) ही सातवाहनांची प्रमुख राजधानी होती",
+          "नाणेघाट येथील शिलालेख गौतमीपुत्र सातकर्णीच्या आईने (गौतमी बलश्रीने) कोरवला",
+          "हाल या सातवाहन राजाने 'गाथासप्तशती' हा प्राकृत काव्यसंग्रह संपादित केला",
+          "गौतमीपुत्र सातकर्णीचा उल्लेख नाशिक प्रशस्तीमध्ये 'एकब्राह्मण' असा केला आहे"
+        ],
+        "en": [
+          "Pratishthana (Paithan) served as a major capital of the Satavahanas",
+          "The Naneghat inscription was commissioned by Gautamiputra Satakarni's mother Gautami Balashri",
+          "King Hala compiled the Prakrit anthology 'Gathasaptashati'",
+          "Gautamiputra Satakarni is described as 'Ekabrahmana' in the Nashik Prashasti"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "नाणेघाट शिलालेख राणी नागनिका (सातकर्णी प्रथमची पत्नी) हिने कोरवला; गौतमी बलश्रीने नाशिक येथील लेणी शिलालेख (नाशिक प्रशस्ती) कोरवला.",
+        "en": "The Naneghat inscription was commissioned by Queen Naganika (wife of Satakarni I), whereas Gautami Balashri commissioned the Nashik Prashasti."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q004",
+      "section": "history",
+      "topic": "maratha-history",
+      "topicName": {
+        "en": "Maratha Empire & Administration",
+        "mr": "मराठा प्रशासन व इतिहास"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "छत्रपती शिवाजी महाराजांच्या अष्टप्रधान मंडळातील पद व त्यांचे कार्य यांच्या योग्य जोड्या ओळखा:\n1. अमात्य — अर्थ व जमाखर्च\n2. सुमंत — परराष्ट्र व्यवहार\n3. वाकनीस (मंत्री) — दैनंदिन कामकाज व गुप्तवार्ता\n4. पण्डितराव — न्यायदान",
+        "en": "Identify the correctly matched pairs from Chhatrapati Shivaji Maharaj's Ashta Pradhan Mandal:\n1. Amatya — Finance & Revenue accounts\n2. Sumant — Foreign affairs\n3. Waqnis (Mantri) — Daily proceedings & intelligence\n4. Panditrao — Judicial administration"
+      },
+      "options": {
+        "mr": [
+          "फक्त १, २ आणि ३",
+          "फक्त २, ३ आणि ४",
+          "फक्त १ आणि ४",
+          "१, २, ३ आणि ४ सर्व"
+        ],
+        "en": [
+          "1, 2 and 3 only",
+          "2, 3 and 4 only",
+          "1 and 4 only",
+          "1, 2, 3 and 4"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "अमात्य (अर्थ), सुमंत (परराष्ट्र), वाकनीस/मंत्री (नोंद व गुप्तवार्ता) बरोबर आहेत. न्यायदानाचे काम 'न्यायाधीश' पाहत असत, तर 'पण्डितराव' धार्मिक व दानधर्म व्यवहार पाहत.",
+        "en": "Pairs 1, 2, and 3 are correct. Justice was handled by the Nyayadhish, whereas Panditrao oversaw religious affairs and charity."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q005",
+      "section": "history",
+      "topic": "freedom-movement-mh",
+      "topicName": {
+        "en": "Freedom Struggle in Maharashtra",
+        "mr": "महाराष्ट्रातील स्वातंत्र्य लढा"
+      },
+      "difficulty": "hard",
+      "text": {
+        "mr": "१९४२ च्या 'भारत छोडो' आंदोलनातील सातारा येथील 'प्रतिसरकार' (पत्री सरकार) बाबत खालील विधाने तपासा:\n1. क्रांतिसिंह नाना पाटील या चळवळीचे प्रमुख नेते होते.\n2. 'तूफान सेना' ही प्रतिसरकारची सशस्त्र व स्वयंसेवक शाखा होती.\n3. न्यायदानासाठी गावपातळीवर 'न्यायदान मंडळे' स्थापन करण्यात आली होती.",
+        "en": "Examine the statements regarding the 1942 Satara 'Prati Sarkar' (Parallel Government):\n1. Krantisinha Nana Patil was its foremost leader.\n2. 'Toofan Sena' functioned as its armed volunteer wing.\n3. Village-level 'Nyayadan Mandals' were set up for dispute resolution."
+      },
+      "options": {
+        "mr": [
+          "फक्त १ आणि २",
+          "फक्त २ आणि ३",
+          "१, २ आणि ३ सर्व",
+          "फक्त १ आणि ३"
+        ],
+        "en": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3",
+          "1 and 3 only"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "१९४३ ते १९४६ दरम्यान कार्यरत असलेल्या सातारा प्रतिसरकारचे नेतृत्व क्रांतिसिंह नाना पाटील व जी. डी. (बापू) लाड यांनी केले; तूफान सेना आणि न्यायदान मंडळे ही त्याची प्रमुख वैशिष्ट्ये होती.",
+        "en": "All three statements are correct about the Satara Prati Sarkar (1943–46) led by Nana Patil and G. D. Bapu Lad."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q006",
+      "section": "history",
+      "topic": "samyukta-maharashtra",
+      "topicName": {
+        "en": "Samyukta Maharashtra Movement",
+        "mr": "संयुक्त महाराष्ट्र चळवळ"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "संयुक्त महाराष्ट्र चळवळीशी संबंधित घटनांचा योग्य कालानुक्रम (जुने ते नवे) लावा:\n1. अकोला करार\n2. नागपूर करार\n3. राज्य पुनर्रचना आयोग (फाजल अली आयोग) स्थापना\n4. महाराष्ट्र राज्याची स्थापना",
+        "en": "Arrange the events related to the Samyukta Maharashtra Movement in chronological order (earliest to latest):\n1. Akola Pact\n2. Nagpur Pact\n3. Appointment of States Reorganisation Commission (Fazl Ali)\n4. Formation of Maharashtra State"
+      },
+      "options": {
+        "mr": [
+          "1 - 2 - 3 - 4",
+          "2 - 1 - 3 - 4",
+          "1 - 3 - 2 - 4",
+          "3 - 1 - 2 - 4"
+        ],
+        "en": [
+          "1 - 2 - 3 - 4",
+          "2 - 1 - 3 - 4",
+          "1 - 3 - 2 - 4",
+          "3 - 1 - 2 - 4"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "अकोला करार (८ ऑगस्ट १९४७), नागपूर करार (२८ सप्टेंबर १९५३), राज्य पुनर्रचना आयोग नेमणूक (डिसेंबर १९५३), आणि महाराष्ट्र राज्य स्थापना (१ मे १९६०).",
+        "en": "Akola Pact (Aug 1947) -> Nagpur Pact (Sept 1953) -> SRC appointed (Dec 1953) -> Maharashtra State formed (1 May 1960)."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q007",
+      "section": "history",
+      "topic": "modern-india",
+      "topicName": {
+        "en": "Constitutional Developments",
+        "mr": "ब्रिटिशकालीन कायदे"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "भारत सरकार अधिनियम, १९३५ ची प्रमुख वैशिष्ट्ये कोणती होती?\n1. प्रांतांमधील 'द्विदल राज्यपद्धती' (Dyarchy) रद्द करून प्रांतीय स्वायत्तता लागू करणे.\n2. केंद्रात द्विदल राज्यपद्धती सुरू करणे.\n3. फेडरल कोर्ट ऑफ इंडियाची तरतूद करणे.",
+        "en": "Which of the following were key features of the Government of India Act, 1935?\n1. Abolition of dyarchy in provinces and introduction of provincial autonomy.\n2. Introduction of dyarchy at the Centre.\n3. Provision for a Federal Court of India."
+      },
+      "options": {
+        "mr": [
+          "फक्त १",
+          "फक्त १ आणि ३",
+          "फक्त २ आणि ३",
+          "१, २ आणि ३ सर्व"
+        ],
+        "en": [
+          "1 only",
+          "1 and 3 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "१९३५ च्या कायद्याने प्रांतांत स्वायत्तता (द्विदल पद्धत रद्द), केंद्रात द्विदल राज्यपद्धतीची तरतूद आणि १९३७ मध्ये फेडरल कोर्ट स्थापन झाले.",
+        "en": "All three were hallmark provisions of the Government of India Act, 1935."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q008",
+      "section": "history",
+      "topic": "medieval-india",
+      "topicName": {
+        "en": "Medieval India & Bhakti",
+        "mr": "मध्ययुगीन भारत व भक्ती चळवळ"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "विजयनगर साम्राज्याबाबत खालीलपैकी कोणते विधान अचूक आहे?",
+        "en": "Which statement regarding the Vijayanagara Empire is accurate?"
+      },
+      "options": {
+        "mr": [
+          "अब्दुर रज्जाक हा यात्रेकरू हरिहर प्रथमच्या दरबारात आला होता",
+          "विजयनगरची स्थापना महम्मद बिन तुघलकच्या मृत्यूनंतर झाली",
+          "तालीकोटाच्या लढाईत (१५६५) कृष्णदेवराय यांनी स्वतः नेतृत्व केले",
+          "'अमुक्तमाल्यदा' हा तेलुगू ग्रंथ कृष्णदेवराय यांनी रचला"
+        ],
+        "en": [
+          "Abdur Razzaq visited during the reign of Harihara I",
+          "Vijayanagara was founded after the death of Muhammad bin Tughlaq",
+          "Krishnadevaraya personally led Vijayanagara at the Battle of Talikota (1565)",
+          "Krishnadevaraya authored the Telugu work 'Amuktamalyada'"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "कृष्णदेवराय (तुळुव राजवंश) यांनी 'अमुक्तमाल्यदा' हा प्रसिद्ध तेलुगू ग्रंथ लिहिला. विजयनगरची स्थापना १३३६ मध्ये (तुघलक काळात) झाली, तालीकोटा (१५६५) वेळी रामराय होते, तर अब्दुर रज्जाक देवराय द्वितीयच्या काळात आले.",
+        "en": "Krishnadevaraya authored Amuktamalyada. Vijayanagara arose in 1336, Rama Raya led at Talikota (1565), and Abdur Razzaq visited Deva Raya II."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q009",
+      "section": "history",
+      "topic": "cultural-heritage",
+      "topicName": {
+        "en": "Art & Architecture",
+        "mr": "कला व स्थापत्य"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "वेरूळ (Ellora) येथील प्रसिद्ध कैलास मंदिर (लेणे क्र. १६) कोणत्या राजवंशाच्या काळात एका अखंड खडकातून कोरले गेले?",
+        "en": "During which dynasty's rule was the monolithic Kailasa Temple (Cave 16) at Ellora excavated?"
+      },
+      "options": {
+        "mr": [
+          "राष्ट्रकूट",
+          "वाकाटक",
+          "बदामी चालुक्य",
+          "यादव"
+        ],
+        "en": [
+          "Rashtrakuta",
+          "Vakataka",
+          "Badami Chalukya",
+          "Yadava"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "राष्ट्रकूट सम्राट कृष्ण प्रथम (८ वे शतक) यांच्या काळात वेरूळ येथील कैलास मंदिर एका खडकातून वरून खाली कोरले गेले.",
+        "en": "The monolithic Kailasa Temple at Ellora was excavated under Rashtrakuta ruler Krishna I in the 8th century CE."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q010",
+      "section": "history",
+      "topic": "modern-india",
+      "topicName": {
+        "en": "Gandhian Era",
+        "mr": "गांधी युग"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "१९३२ च्या 'पुणे करारा'बाबत (Poona Pact) खालील विधाने विचारात घ्या:\n1. हा करार महात्मा गांधी व डॉ. बाबासाहेब आंबेडकर यांच्यात येरवडा कारागृहात झाला.\n2. स्वतंत्र मतदारसंघांऐवजी प्रांतिक विधिमंडळांत दलित वर्गासाठी राखीव जागांची संख्या ७१ वरून १४७ (किंवा १४८) करण्यात आली.",
+        "en": "Consider the following statements about the Poona Pact of 1932:\n1. It was signed between Mahatma Gandhi and Dr. B. R. Ambedkar at Yerwada Jail.\n2. Instead of separate electorates, reserved seats for the Depressed Classes in provincial legislatures were raised from 71 to 147/148."
+      },
+      "options": {
+        "mr": [
+          "फक्त १ बरोबर",
+          "फक्त २ बरोबर",
+          "१ व २ दोन्ही बरोबर",
+          "दोन्ही चूक"
+        ],
+        "en": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "२४ सप्टेंबर १९३२ रोजी येरवडा येथे पुणे करार झाला; यात स्वतंत्र मतदारसंघाऐवजी प्रांतिक कायदेमंडळात १४७/१४८ राखीव जागा व केंद्रीय विधिमंडळात १८% आरक्षण निश्चित केले गेले.",
+        "en": "Signed on 24 Sept 1932 at Yerwada Jail, the Poona Pact replaced separate electorates with expanded reserved seats (147/148 in provinces) and 18% in the Central Legislature."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q011",
+      "section": "history",
+      "topic": "indus-vedic",
+      "topicName": {
+        "en": "Indus Valley & Vedic Age",
+        "mr": "सिंधू व वैदिक संस्कृती"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "महाराष्ट्रातील दैमाबाद (अहिल्यानगर जिल्हा) हे पुरातत्त्वीय स्थळ प्रामुख्याने कोणत्या नदीकाठी वसलेले होते?",
+        "en": "Daimabad, a major Chalcolithic/Late Harappan archaeological site in Ahilyanagar district of Maharashtra, lies on the bank of which river?"
+      },
+      "options": {
+        "mr": [
+          "तापी",
+          "प्रवरा",
+          "भीमा",
+          "वैनगंगा"
+        ],
+        "en": [
+          "Tapi",
+          "Pravara",
+          "Bhima",
+          "Wainganga"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "गोदावरीची उपनदी असलेल्या प्रवरा नदीकाठी दैमाबाद हे ताम्रपाषाणयुगीन (जोर्वे व उत्तर हडप्पा) स्थळ आहे, जेथून प्रसिद्ध कांस्य रथ सापडला.",
+        "en": "Daimabad lies on the Pravara River (tributary of the Godavari) and is famous for the bronze chariot hoard."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q012",
+      "section": "history",
+      "topic": "peasant-tribal",
+      "topicName": {
+        "en": "Peasant & Tribal Uprisings",
+        "mr": "शेतकरी व आदिवासी उठाव"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "१८७५ चे 'दख्खनचे दंगे' (Deccan Riots) प्रामुख्याने पुणे आणि अहमदनगर जिल्ह्यांत कोणाच्या विरोधात घडले?",
+        "en": "Against whom were the Deccan Riots of 1875 in Pune and Ahmednagar primarily directed?"
+      },
+      "options": {
+        "mr": [
+          "मराठा सरदार आणि इनामदार",
+          "पोर्तुगीज व्यापारी",
+          "रेल्वे बांधकाम कामगार",
+          "सावकार (गहाणखते व कर्जरोखे जाळणे)"
+        ],
+        "en": [
+          "Maratha sardars and inamdars",
+          "Portuguese merchants",
+          "Railway construction workers",
+          "Moneylenders (burning debt bonds and mortgage deeds)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "सुपे (पुणे) येथून १२ मे १८७५ रोजी सुरू झालेल्या उठावात शेतकऱ्यांनी सावकारांकडे असलेले कर्जरोखे व गहाणखते जाळून टाकली; यातून 'डेक्कन अॅग्रिकल्चरिस्ट्स रिलीफ अॅक्ट १८७९' झाला.",
+        "en": "Starting at Supa (Pune) in May 1875, peasants destroyed moneylenders' debt bonds, leading to the Deccan Agriculturists' Relief Act, 1879."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q013",
+      "section": "history",
+      "topic": "revolutionary-movement",
+      "topicName": {
+        "en": "Revolutionary Movement",
+        "mr": "क्रांतिकारी चळवळ"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "१८९९ मध्ये नाशिक येथे 'मित्रमेळा' या क्रांतिकारी संघटनेची स्थापना कोणी केली, जिचे पुढे १९०४ मध्ये 'अभिनव भारत' मध्ये रूपांतर झाले?",
+        "en": "Who founded the revolutionary society 'Mitra Mela' in Nashik in 1899, later renamed 'Abhinav Bharat' in 1904?"
+      },
+      "options": {
+        "mr": [
+          "विनायक दामोदर सावरकर व गणेश दामोदर सावरकर",
+          "चाफेकर बंधू",
+          "वासुदेव बळवंत फडके",
+          "अनंत लक्ष्मण कान्हेरे"
+        ],
+        "en": [
+          "Vinayak Damodar Savarkar and Ganesh Damodar Savarkar",
+          "Chapekar Brothers",
+          "Vasudev Balwant Phadke",
+          "Anant Laxman Kanhere"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "नाशिक येथे वि. दा. सावरकर आणि बाबाराव (गणेश) सावरकर यांनी १८९९ मध्ये मित्रमेळा स्थापन केली व १९०४ मध्ये 'अभिनव भारत' नाव दिले.",
+        "en": "V. D. Savarkar and his brother Ganesh (Babarao) Savarkar founded Mitra Mela in 1899 and renamed it Abhinav Bharat in 1904."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q014",
+      "section": "history",
+      "topic": "modern-india",
+      "topicName": {
+        "en": "British Governors & Policies",
+        "mr": "ब्रिटिश गव्हर्नर व धोरणे"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "भारतात 'स्थानिक स्वराज्य संस्थांचा जनक' (Father of Local Self-Government) म्हणून कोणत्या व्हाईसरॉयला ओळखले जाते?",
+        "en": "Which Viceroy is known as the 'Father of Local Self-Government' in India?"
+      },
+      "options": {
+        "mr": [
+          "लॉर्ड लिटन",
+          "लॉर्ड रिपन",
+          "लॉर्ड कर्झन",
+          "लॉर्ड डलहौसी"
+        ],
+        "en": [
+          "Lord Lytton",
+          "Lord Ripon",
+          "Lord Curzon",
+          "Lord Dalhousie"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "लॉर्ड रिपन यांनी १८८२ च्या ठरावातून भारतात स्थानिक स्वराज्य संस्थांचा (म्युनिसिपालिटी व लोकल बोर्ड) पाया मजबूत केला.",
+        "en": "Lord Ripon's 1882 Resolution laid the foundation for modern local self-government in India."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q015",
+      "section": "history",
+      "topic": "maratha-history",
+      "topicName": {
+        "en": "Social & Educational Reform",
+        "mr": "शैक्षणिक व सामाजिक सुधारणा"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "कर्मवीर भाऊराव पाटील यांनी १९१९ मध्ये कोणत्या ठिकाणी 'रयत शिक्षण संस्थे'ची स्थापना केली?",
+        "en": "At which place did Karmaveer Bhaurao Patil establish the Rayat Shikshan Sanstha in 1919?"
+      },
+      "options": {
+        "mr": [
+          "कोल्हापूर",
+          "सांगली",
+          "काळे (जि. सातारा)",
+          "बारामती"
+        ],
+        "en": [
+          "Kolhapur",
+          "Sangli",
+          "Kale (Dist. Satara)",
+          "Baramati"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "४ ऑक्टोबर १९१९ रोजी काळे (ता. कराड, जि. सातारा) येथे रयत शिक्षण संस्थेची स्थापना झाली व नंतर मुख्यालय सातारा येथे नेले.",
+        "en": "Rayat Shikshan Sanstha was founded on 4 October 1919 at Kale (Karad taluka, Satara district)."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q001",
+      "section": "history",
+      "topic": "bhakti-movement",
+      "topicName": {
+        "en": "Varkari & Bhakti Saints",
+        "mr": "वारकरी संप्रदाय व भक्ती चळवळ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2013–2024 Trend",
+      "text": {
+        "mr": "संत साहित्य व ग्रंथ यांच्या अचूक जोड्या लावा:\nA. संत ज्ञानेश्वर — 1. दासबोध\nB. संत एकनाथ — 2. अमृतानुभव\nC. संत रामदास — 3. भावार्थ रामायण\nD. संत नामदेव — 4. गुरु ग्रंथ साहिबमधील ६१ अभंग/पदे",
+        "en": "Match the Bhakti saints with their noted works:\nA. Sant Dnyaneshwar — 1. Dasbodh\nB. Sant Eknath — 2. Amritanubhav\nC. Sant Ramdas — 3. Bhavartha Ramayana\nD. Sant Namdev — 4. 61 hymns in Guru Granth Sahib"
+      },
+      "options": {
+        "mr": [
+          "A-4, B-3, C-1, D-2",
+          "A-3, B-2, C-1, D-4",
+          "A-2, B-1, C-3, D-4",
+          "A-2, B-3, C-1, D-4"
+        ],
+        "en": [
+          "A-4, B-3, C-1, D-2",
+          "A-3, B-2, C-1, D-4",
+          "A-2, B-1, C-3, D-4",
+          "A-2, B-3, C-1, D-4"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "संत ज्ञानेश्वर (भावार्थ दीपिका/ज्ञानेश्वरी, अमृतानुभव), संत एकनाथ (एकनाथी भागवत, भावार्थ रामायण), समर्थ रामदास (दासबोध), संत नामदेव (पंजाबातील कार्यामुळे गुरु ग्रंथ साहिबमध्ये पदे समाविष्ट).",
+        "en": "Dnyaneshwar (Amritanubhav), Eknath (Bhavartha Ramayana), Ramdas (Dasbodh), Namdev (61 hymns in Guru Granth Sahib)."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q002",
+      "section": "history",
+      "topic": "congress-sessions-mh",
+      "topicName": {
+        "en": "INC Sessions in Maharashtra",
+        "mr": "महाराष्ट्रातील काँग्रेस अधिवेशने"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2015–2023 Trend",
+      "text": {
+        "mr": "महाराष्ट्रातील भारतीय राष्ट्रीय काँग्रेसच्या अधिवेशनांबाबत कोणती जोडी अयोग्य आहे?",
+        "en": "Which pair of Indian National Congress session in Maharashtra and its President is INCORRECT?"
+      },
+      "options": {
+        "mr": [
+          "१९३६ फैजपूर — महात्मा गांधी",
+          "१८९५ पुणे — सुरेंद्रनाथ बॅनर्जी",
+          "१९०७ सुरत (तत्कालीन बॉम्बे प्रेसिडेन्सी) — रासबिहारी घोष",
+          "१८८५ मुंबई — व्योमेशचंद्र बॅनर्जी"
+        ],
+        "en": [
+          "1936 Faizpur — Mahatma Gandhi",
+          "1895 Poona — Surendranath Banerjee",
+          "1907 Surat (then Bombay Presidency) — Rash Behari Ghosh",
+          "1885 Bombay — W. C. Bonnerjee"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "१९३६ चे फैजपूर (जि. जळगाव) येथील काँग्रेसचे पहिले ग्रामीण अधिवेशन पंडित जवाहरलाल नेहरू यांच्या अध्यक्षतेखाली झाले; महात्मा गांधी केवळ १९२४ च्या बेळगाव अधिवेशनाचे अध्यक्ष होते.",
+        "en": "The 1936 Faizpur session (Maharashtra's first rural INC session) was presided over by Jawaharlal Nehru, not Mahatma Gandhi (who presided only in Belgaum 1924)."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q003",
+      "section": "history",
+      "topic": "mauryan-ashoka",
+      "topicName": {
+        "en": "Mauryan Empire & Ashoka",
+        "mr": "मौर्य साम्राज्य व सम्राट अशोक"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2014–2022 Trend",
+      "text": {
+        "mr": "सम्राट अशोकाचा महाराष्ट्रातील सोपारा (पालघर जिल्हा) येथील शिलालेख प्रामुख्याने कोणत्या लिपी व भाषेत आहे?",
+        "en": "In which script and language are Emperor Ashoka's rock edict fragments found at Sopara (Palghar district, Maharashtra) inscribed?"
+      },
+      "options": {
+        "mr": [
+          "खरोष्ठी लिपी व संस्कृत",
+          "ब्राह्मी लिपी व प्राकृत भाषा",
+          "ग्रीक लिपी व अरेमिक भाषा",
+          "मोडी लिपी व मराठी"
+        ],
+        "en": [
+          "Kharoshthi script and Sanskrit",
+          "Brahmi script and Prakrit language",
+          "Greek script and Aramaic language",
+          "Modi script and Marathi"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "सोपारा (प्राचीन शूर्पारक) येथे अशोकाचे आठवे व नववे प्रमुख शिलालेख ब्राह्मी लिपी व प्राकृत भाषेत सापडले आहेत.",
+        "en": "Ashoka's Major Rock Edicts VIII and IX discovered at Sopara (ancient Shurparaka) are in Brahmi script and Prakrit language."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q004",
+      "section": "history",
+      "topic": "social-reform-mh",
+      "topicName": {
+        "en": "Women Reformers of Maharashtra",
+        "mr": "महाराष्ट्रातील स्त्री सुधारक"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2016–2025 Trend",
+      "text": {
+        "mr": "खालील विधाने तपासा:\n1. सावित्रीबाई फुले यांनी १८५२ मध्ये 'महिला सेवा मंडळ' स्थापन केले.\n2. पंडिता रमाबाई यांनी पुण्यात १८८९ मध्ये विधवा मुलींच्या शिक्षणासाठी 'शारदा सदन' सुरू केले.\n3. ताराबाई शिंदे यांनी १८८२ मध्ये 'स्त्री-पुरुष तुलना' हा निबंध प्रकाशित केला.",
+        "en": "Examine the following statements:\n1. Savitribai Phule founded the 'Mahila Seva Mandal' in 1852.\n2. Pandita Ramabai established 'Sharada Sadan' in Pune in 1889 (after opening in Mumbai) for widows' education.\n3. Tarabai Shinde published 'Stri-Purush Tulana' in 1882."
+      },
+      "options": {
+        "mr": [
+          "फक्त १ आणि २",
+          "फक्त २ आणि ३",
+          "फक्त १ आणि ३",
+          "१, २ आणि ३ सर्व"
+        ],
+        "en": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "तिन्ही विधाने अचूक आहेत: महिला सेवा मंडळ (१८५२), शारदा सदन (१८८९, मुंबईत सुरू व पुण्यात स्थलांतरित), आणि 'स्त्री-पुरुष तुलना' (१८८२, बुलढाणा).",
+        "en": "All three landmarks in Maharashtra's women's reform history are accurate."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q005",
+      "section": "history",
+      "topic": "ambedkar-movement",
+      "topicName": {
+        "en": "Dr. B. R. Ambedkar's Works",
+        "mr": "डॉ. बाबासाहेब आंबेडकर चळवळ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2017–2025 Trend",
+      "text": {
+        "mr": "डॉ. बाबासाहेब आंबेडकरांनी सुरू केलेल्या वृत्तपत्रांचा अचूक कालानुक्रम (सुरुवातीपासून शेवटपर्यंत) कोणता?",
+        "en": "Which is the correct chronological sequence of newspapers/periodicals started by Dr. B. R. Ambedkar?"
+      },
+      "options": {
+        "mr": [
+          "मूकनायक -> जनता -> बहिष्कृत भारत -> प्रबुद्ध भारत",
+          "बहिष्कृत भारत -> मूकनायक -> जनता -> प्रबुद्ध भारत",
+          "मूकनायक -> बहिष्कृत भारत -> जनता -> प्रबुद्ध भारत",
+          "जनता -> मूकनायक -> बहिष्कृत भारत -> प्रबुद्ध भारत"
+        ],
+        "en": [
+          "Mooknayak -> Janata -> Bahishkrit Bharat -> Prabuddha Bharat",
+          "Bahishkrit Bharat -> Mooknayak -> Janata -> Prabuddha Bharat",
+          "Mooknayak -> Bahishkrit Bharat -> Janata -> Prabuddha Bharat",
+          "Janata -> Mooknayak -> Bahishkrit Bharat -> Prabuddha Bharat"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "मूकनायक (जानेवारी १९२०), बहिष्कृत भारत (एप्रिल १९२७), जनता (नोव्हेंबर १९३०), आणि प्रबुद्ध भारत (फेब्रुवारी १९५६).",
+        "en": "Mooknayak (1920) -> Bahishkrit Bharat (1927) -> Janata (1930) -> Prabuddha Bharat (1956)."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q006",
+      "section": "history",
+      "topic": "gupta-vakataka",
+      "topicName": {
+        "en": "Vakatakas of Vidarbha",
+        "mr": "विदर्भातील वाकाटक राजवंश"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "Rajyaseva 2018–2024 Trend",
+      "text": {
+        "mr": "वाकाटक राजवंशाच्या वात्सगुल्म (वाशीम) शाखेतील राजा हरिषेण याच्या कारकिर्दीत अजिंठा येथील कोणत्या प्रसिद्ध लेण्यांचे (विहार व चैत्य) उत्खनन व चित्रकाम घडले?",
+        "en": "During the reign of Vakataka King Harishena of the Vatsagulma (Washim) branch, which famous Ajanta caves were excavated and painted?"
+      },
+      "options": {
+        "mr": [
+          "लेणे क्र. ९ व १० (हीनायान)",
+          "लेणे क्र. १६ व १७ (महायान)",
+          "लेणे क्र. १ व २ (सातवाहन)",
+          "वेरूळ लेणे क्र. १६"
+        ],
+        "en": [
+          "Caves 9 and 10",
+          "Caves 16 and 17",
+          "Caves 1 and 2 (Satavahana)",
+          "Ellora Cave 16"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "हरिषेणच्या काळात मंत्री वराहदेव याने अजिंठा लेणे क्र. १६ तर स्थानिक सामंताने लेणे क्र. १७ व १९ खोदवून घेतले; या महायान लेण्यांतील भित्तिचित्रे जगप्रसिद्ध आहेत.",
+        "en": "Under Harishena, Minister Varahadeva commissioned Cave 16 and a local feudatory commissioned Cave 17 at Ajanta."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q007",
+      "section": "history",
+      "topic": "maratha-peshwa",
+      "topicName": {
+        "en": "Anglo-Maratha Wars",
+        "mr": "अँग्लो-मराठा युद्धे व तह"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2015–2024 Trend",
+      "text": {
+        "mr": "अँग्लो-मराठा युद्धे व संबंधित तहांच्या योग्य जोड्या ओळखा:\nA. पहिले अँग्लो-मराठा युद्ध — 1. वसईचा तह (१८०२)\nB. दुसरे अँग्लो-मराठा युद्धाची पार्श्वभूमी — 2. सालबाईचा तह (१७८२)\nC. तिसरे अँग्लो-मराठा युद्ध — 3. पुण्याचा तह (१८१७) व पेशवाईचा अस्त (१८१८)",
+        "en": "Match the Anglo-Maratha conflicts with their treaties/outcomes:\nA. First Anglo-Maratha War — 1. Treaty of Bassein (1802)\nB. Second Anglo-Maratha War Trigger — 2. Treaty of Salbai (1782)\nC. Third Anglo-Maratha War — 3. Treaty of Poona (1817) & end of Peshwaship (1818)"
+      },
+      "options": {
+        "mr": [
+          "A-2, B-3, C-1",
+          "A-1, B-2, C-3",
+          "A-3, B-1, C-2",
+          "A-2, B-1, C-3"
+        ],
+        "en": [
+          "A-2, B-3, C-1",
+          "A-1, B-2, C-3",
+          "A-3, B-1, C-2",
+          "A-2, B-1, C-3"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "पहिले युद्ध सालबाईच्या तहाने (१७८२) संपले; दुसरे युद्ध बाजीराव द्वितीयच्या वसईच्या तहानंतर (१८०२) सुरू झाले; तिसरे युद्ध १८१७–१८ मध्ये होऊन पेशवाई संपुष्टात आली.",
+        "en": "First War ended with Salbai (1782); Second followed Bassein (1802); Third (1817–18) ended Peshwa rule."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q008",
+      "section": "history",
+      "topic": "1857-revolt-mh",
+      "topicName": {
+        "en": "1857 Revolt in Maharashtra",
+        "mr": "१८५७ चा उठाव व महाराष्ट्र"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2013–2023 Trend",
+      "text": {
+        "mr": "१८५७ च्या स्वातंत्र्यसमरातील महाराष्ट्रातील नेते व ठिकाण यांच्या योग्य जोड्या ओळखा:\nA. रंगो बापूजी गुप्ते — 1. पेठ (नाशिक)\nB. चिमासाहेब — 2. सातारा\nC. भगवंतराव निळकंठ — 3. कोल्हापूर\nD. भाऊसाहेब (उमाजी नंतर भिल्ल उठाव: भागोजी नाईक) — 4. अहिल्यानगर/नाशिक",
+        "en": "Match the 1857 uprising leaders in Maharashtra with their centres:\nA. Rango Bapuji Gupte — 1. Peth (Nashik)\nB. Chimasaheb — 2. Satara\nC. Bhagwantrao Nilkanth — 3. Kolhapur\nD. Bhagoji Naik — 4. Ahilyanagar / Nashik"
+      },
+      "options": {
+        "mr": [
+          "A-2, B-3, C-1, D-4",
+          "A-3, B-2, C-1, D-4",
+          "A-2, B-1, C-3, D-4",
+          "A-1, B-3, C-2, D-4"
+        ],
+        "en": [
+          "A-2, B-3, C-1, D-4",
+          "A-3, B-2, C-1, D-4",
+          "A-2, B-1, C-3, D-4",
+          "A-1, B-3, C-2, D-4"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "रंगो बापूजी गुप्ते (सातारा), चिमासाहेब (कोल्हापूर), भगवंतराव निळकंठ (पेठ, नाशिक), भागोजी नाईक (अहिल्यानगर-नाशिक भिल्ल उठाव).",
+        "en": "Rango Bapuji (Satara), Chimasaheb (Kolhapur), Bhagwantrao Nilkanth (Peth, Nashik), Bhagoji Naik (Ahilyanagar-Nashik Bhil uprising)."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q009",
+      "section": "history",
+      "topic": "swadeshi-tilak",
+      "topicName": {
+        "en": "Lokmanya Tilak & Extremists",
+        "mr": "लोकमान्य टिळक व जहाल युग"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2016–2024 Trend",
+      "text": {
+        "mr": "१९१६ च्या 'लखनौ करारा'बाबत खालील विधाने तपासा:\n1. या कराराद्वारे काँग्रेसमधील मवाळ व जहाल गट पुन्हा एकत्र आले.\n2. काँग्रेस व मुस्लिम लीग यांच्यात राजकीय सहमती झाली आणि या करारात लोकमान्य टिळक व मोहम्मद अली जिना यांची भूमिका महत्त्वाची होती.",
+        "en": "Examine the statements regarding the Lucknow Pact of 1916:\n1. It reunited the Moderate and Extremist factions within the Indian National Congress.\n2. Congress and the Muslim League reached a joint constitutional agreement, with Lokmanya Tilak and M. A. Jinnah playing key roles."
+      },
+      "options": {
+        "mr": [
+          "फक्त १",
+          "फक्त २",
+          "१ व २ दोन्ही बरोबर",
+          "दोन्ही चूक"
+        ],
+        "en": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "१९१६ च्या लखनौ अधिवेशनात (अध्यक्ष अंबिकाचरण मुजुमदार) मवाळ-जहाल ऐक्य आणि काँग्रेस-लीग करार (टिळक व जिना यांचे प्रयत्न) दोन्ही घडले.",
+        "en": "The 1916 Lucknow session (presided by A. C. Mazumdar) saw both Moderate–Extremist reunion and the Congress–League Pact."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q010",
+      "section": "history",
+      "topic": "british-land-revenue",
+      "topicName": {
+        "en": "Land Revenue Systems",
+        "mr": "ब्रिटिश जमीन महसूल पद्धती"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2014–2023 Trend",
+      "text": {
+        "mr": "ब्रिटिशकालीन मुंबई प्रांतात (महाराष्ट्राचा मोठा भाग) शेतीतील जमीन महसूल वसुलीसाठी प्रामुख्याने कोणती पद्धत राबवली गेली, जिचे जनक एल्फिन्स्टन व विंगेट-गोल्डस्मिड होते?",
+        "en": "Which land revenue system was predominantly implemented in the Bombay Presidency (including most of Maharashtra) under Elphinstone and the Wingate–Goldsmid survey?"
+      },
+      "options": {
+        "mr": [
+          "कायमधारा पद्धत (Permanent Settlement)",
+          "रयतवारी पद्धत (Ryotwari System)",
+          "महालवारी पद्धत (Mahalwari System)",
+          "इजारादारी पद्धत"
+        ],
+        "en": [
+          "Permanent Settlement (Zamindari)",
+          "Ryotwari System",
+          "Mahalwari System",
+          "Ijaradari System"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "मद्राससोबत मुंबई प्रांतात 'रयतवारी' पद्धत (थेट शेतकरी आणि शासन यांचा करार; बॉम्बे सर्व्हे अँड सेटलमेंट सिस्टीम — विंगेट व गोल्डस्मिड) राबवली गेली.",
+        "en": "The Ryotwari system (direct settlement with cultivators, refined by Wingate and Goldsmid) operated across most of the Bombay Presidency."
+      }
+    }
+  ]
+}

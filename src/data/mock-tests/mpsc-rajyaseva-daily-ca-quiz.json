@@ -1,0 +1,647 @@
+{
+  "id": "mpsc-rajyaseva-daily-ca-quiz",
+  "slug": "daily-current-affairs-quiz",
+  "exam": "mpsc-rajyaseva",
+  "examTitle": {
+    "en": "MPSC Rajyaseva Prelims (GS Paper 1)",
+    "mr": "एमपीएससी राज्यसेवा पूर्व परीक्षा (सामान्य अध्ययन पेपर १)"
+  },
+  "title": {
+    "en": "MPSC Rajyaseva Daily Current Affairs Quiz (15 Qs · Maharashtra, National & Intl)",
+    "mr": "एमपीएससी राज्यसेवा दैनिक चालू घडामोडी सराव (१५ प्रश्न · महाराष्ट्र, राष्ट्रीय व आंतरराष्ट्रीय)"
+  },
+  "subtitle": {
+    "en": "15 daily-practice current affairs questions · 30 marks · 15 minutes · +2 / −0.50 · Updated Dec 2026",
+    "mr": "१५ चालू घडामोडी प्रश्न · ३० गुण · १५ मिनिटे · +२ / −०.५० · डिसेंबर २०२६ अद्ययावत"
+  },
+  "type": "sectional",
+  "durationMin": 15,
+  "marksPerCorrect": 2,
+  "negativeMark": 0.5,
+  "languages": [
+    "mr",
+    "en"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "MPSC",
+  "sections": [
+    {
+      "id": "current",
+      "name": {
+        "en": "Current Events (Maharashtra, India & World)",
+        "mr": "चालू घडामोडी (महाराष्ट्र, भारत व जग)"
+      },
+      "questionCount": 15
+    }
+  ],
+  "categories": [
+    {
+      "id": "OPEN",
+      "label": {
+        "en": "Open (General)",
+        "mr": "खुला (सर्वसाधारण)"
+      },
+      "cutoff": 14.7
+    },
+    {
+      "id": "OPEN-F",
+      "label": {
+        "en": "Open (Female)",
+        "mr": "खुला (महिला)"
+      },
+      "cutoff": 13.8
+    },
+    {
+      "id": "OBC",
+      "label": {
+        "en": "OBC",
+        "mr": "इतर मागास वर्ग (OBC)"
+      },
+      "cutoff": 14.7
+    },
+    {
+      "id": "SEBC",
+      "label": {
+        "en": "SEBC",
+        "mr": "सामाजिक व शैक्षणिक मागास (SEBC)"
+      },
+      "cutoff": 14.7
+    },
+    {
+      "id": "VJ-A",
+      "label": {
+        "en": "VJ (A) / DT (A)",
+        "mr": "विमुक्त जाती (अ)"
+      },
+      "cutoff": 14.7
+    },
+    {
+      "id": "NT-B",
+      "label": {
+        "en": "NT (B)",
+        "mr": "भटक्या जमाती (ब)"
+      },
+      "cutoff": 14.7
+    },
+    {
+      "id": "NT-C",
+      "label": {
+        "en": "NT (C)",
+        "mr": "भटक्या जमाती (क)"
+      },
+      "cutoff": 14.7
+    },
+    {
+      "id": "NT-D",
+      "label": {
+        "en": "NT (D)",
+        "mr": "भटक्या जमाती (ड)"
+      },
+      "cutoff": 14.7
+    },
+    {
+      "id": "SBC",
+      "label": {
+        "en": "SBC",
+        "mr": "विशेष मागास प्रवर्ग (SBC)"
+      },
+      "cutoff": 14.03
+    },
+    {
+      "id": "SC",
+      "label": {
+        "en": "SC",
+        "mr": "अनुसूचित जाती (SC)"
+      },
+      "cutoff": 14.1
+    },
+    {
+      "id": "ST",
+      "label": {
+        "en": "ST",
+        "mr": "अनुसूचित जमाती (ST)"
+      },
+      "cutoff": 12.97
+    },
+    {
+      "id": "EWS",
+      "label": {
+        "en": "EWS",
+        "mr": "आर्थिकदृष्ट्या दुर्बल घटक (EWS)"
+      },
+      "cutoff": 12.82
+    }
+  ],
+  "questions": [
+    {
+      "id": "mpsc-rj2-q086",
+      "section": "current",
+      "asOf": "2026-12",
+      "topic": "ca-maharashtra",
+      "topicName": {
+        "en": "Maharashtra Governance & Infra",
+        "mr": "चालू घडामोडी: महाराष्ट्र प्रशासन"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "महाराष्ट्रात 'नमो शेतकरी महासन्मान निधी' योजनेअंतर्गत पात्र शेतकऱ्यांना पीएम-किसानच्या ₹ ६,००० व्यतिरिक्त राज्य शासनाकडून वार्षिक किती आर्थिक मदत दिली जाते?",
+        "en": "Under Maharashtra's 'Namo Shetkari Mahasanman Nidhi' scheme, how much annual financial assistance does the state government provide over and above PM-KISAN's ₹ 6,000?"
+      },
+      "options": {
+        "mr": [
+          "₹ ३,०००",
+          "₹ ४,०००",
+          "₹ १०,०००",
+          "₹ ६,०००"
+        ],
+        "en": [
+          "₹ 3,000",
+          "₹ 4,000",
+          "₹ 10,000",
+          "₹ 6,000"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "नमो शेतकरी महासन्मान निधी योजनेतून महाराष्ट्र शासन पात्र शेतकऱ्यांना वार्षिक ₹ ६,००० (तीन हप्त्यांत) देते; त्यामुळे पीएम-किसानसह एकूण ₹ १२,००० मिळतात.",
+        "en": "Maharashtra provides ₹ 6,000 per year in three instalments under Namo Shetkari Mahasanman Nidhi, taking the combined annual benefit to ₹ 12,000."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q087",
+      "section": "current",
+      "asOf": "2026-12",
+      "topic": "ca-classical-language",
+      "topicName": {
+        "en": "Classical Language: Marathi",
+        "mr": "अभिजात मराठी भाषा दर्जा"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "केंद्रीय मंत्रिमंडळाने ऑक्टोबर २०२४ मध्ये मराठीसह इतर चार भाषांना 'अभिजात भाषा' (Classical Language) दर्जा मंजूर केला. त्यानंतर भारतातील एकूण अभिजात भाषांची संख्या किती झाली?",
+        "en": "In October 2024, the Union Cabinet approved Classical Language status for Marathi along with four other languages. What is the total number of Classical Languages in India now?"
+      },
+      "options": {
+        "mr": [
+          "११",
+          "९",
+          "८",
+          "१४"
+        ],
+        "en": [
+          "11",
+          "9",
+          "8",
+          "14"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "पूर्वीच्या ६ भाषांसोबत (तमिळ, संस्कृत, कन्नड, तेलुगू, मल्याळम, ओडिया) मराठी, पाली, प्राकृत, आसामी आणि बंगाली यांना दर्जा मिळाल्याने एकूण संख्या ११ झाली.",
+        "en": "With Marathi, Pali, Prakrit, Assamese, and Bengali added to the earlier 6 languages, India now has 11 Classical Languages."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q088",
+      "section": "current",
+      "asOf": "2026-12",
+      "topic": "ca-national-laws",
+      "topicName": {
+        "en": "New Criminal Laws",
+        "mr": "नवीन फौजदारी कायदे"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "१ जुलै २०२४ पासून देशभर लागू झालेल्या नवीन फौजदारी कायद्यांच्या योग्य जोड्या ओळखा:\n1. भारतीय न्याय संहिता (BNS) — भारतीय दंड संहिता (IPC, १८६०) ऐवजी\n2. भारतीय नागरिक सुरक्षा संहिता (BNSS) — फौजदारी प्रक्रिया संहिता (CrPC, १९७३) ऐवजी\n3. भारतीय साक्ष अधिनियम (BSA) — भारतीय पुरावा कायदा (IEA, १८७२) ऐवजी",
+        "en": "Verify the pairs for India's new criminal laws implemented from 1 July 2024:\n1. Bharatiya Nyaya Sanhita (BNS) — replaced IPC, 1860\n2. Bharatiya Nagarik Suraksha Sanhita (BNSS) — replaced CrPC, 1973\n3. Bharatiya Sakshya Adhiniyam (BSA) — replaced Indian Evidence Act, 1872"
+      },
+      "options": {
+        "mr": [
+          "फक्त १ आणि २",
+          "फक्त २ आणि ३",
+          "१, २ आणि ३ सर्व",
+          "फक्त १"
+        ],
+        "en": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3",
+          "1 only"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "तिन्ही जोड्या अचूक आहेत: BNS (IPC ऐवजी), BNSS (CrPC ऐवजी), आणि BSA (Evidence Act ऐवजी).",
+        "en": "All three replacements—BNS for IPC, BNSS for CrPC, and BSA for the Indian Evidence Act—are correct."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q089",
+      "section": "current",
+      "asOf": "2026-12",
+      "topic": "ca-maharashtra-schemes",
+      "topicName": {
+        "en": "Maharashtra Infra Projects",
+        "mr": "महाराष्ट्र पायाभूत प्रकल्प"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "हिंदुहृदयसम्राट बाळासाहेब ठाकरे महाराष्ट्र समृद्धी महामार्ग (७०१ किमी) राज्यातील कोणत्या दोन प्रमुख शहरांना जोडतो?",
+        "en": "The Hindu Hrudaysamrat Balasaheb Thackeray Maharashtra Samruddhi Mahamarg (701 km) directly connects which two cities?"
+      },
+      "options": {
+        "mr": [
+          "मुंबई आणि कोल्हापूर",
+          "मुंबई (भिवंडी/ठाणे) आणि नागपूर",
+          "पुणे आणि सोलापूर",
+          "नाशिक आणि नांदेड"
+        ],
+        "en": [
+          "Mumbai and Kolhapur",
+          "Mumbai (Thane/Bhiwandi) and Nagpur",
+          "Pune and Solapur",
+          "Nashik and Nanded"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "७०१ किमी लांबीचा समृद्धी महामार्ग नागपूर ते मुंबई (ठाणे जिल्ह्यातील आमणे) यांना १० जिल्ह्यांतून थेट जोडतो.",
+        "en": "The 701-km Samruddhi Mahamarg connects Nagpur to Mumbai (Amane, Thane) passing through 10 districts."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q090",
+      "section": "current",
+      "asOf": "2026-12",
+      "topic": "ca-environment",
+      "topicName": {
+        "en": "Climate Summits (COP)",
+        "mr": "हवामान बदल परिषद (COP)"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "संयुक्त राष्ट्र हवामान बदल परिषद COP30 (नोव्हेंबर २०२५) कोणत्या देशातील बेलेम (Belem) शहरात आयोजित करण्यात आली?",
+        "en": "In which country's city of Belem was the UN Climate Change Conference COP30 (November 2025) hosted?"
+      },
+      "options": {
+        "mr": [
+          "अझरबैजान",
+          "संयुक्त अरब अमिराती",
+          "ब्राझील",
+          "दक्षिण आफ्रिका"
+        ],
+        "en": [
+          "Azerbaijan",
+          "United Arab Emirates",
+          "Brazil",
+          "South Africa"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "COP29 (२०२४) बाकू, अझरबैजान येथे झाली होती, तर COP30 (२०२५) ब्राझीलमधील अॅमेझॉन खोऱ्यातील बेलेम येथे पार पडली.",
+        "en": "COP29 (2024) was held in Baku (Azerbaijan), while COP30 (2025) was hosted in Belem, Brazil."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q091",
+      "section": "current",
+      "asOf": "2026-12",
+      "topic": "ca-sports",
+      "topicName": {
+        "en": "Sports & Chess Achievements",
+        "mr": "क्रीडा चालू घडामोडी"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "डिसेंबर २०२४ मध्ये सिंगापूर येथे झालेल्या जागतिक बुद्धिबळ अजिंक्यपद स्पर्धेत डिंग लिरेनला पराभूत करून सर्वात तरुण जागतिक बुद्धिबळ चॅम्पियन बनणारा भारतीय खेळाडू कोण?",
+        "en": "Which Indian chess grandmaster defeated Ding Liren in Singapore (Dec 2024) to become the youngest-ever World Chess Champion?"
+      },
+      "options": {
+        "mr": [
+          "आर. प्रज्ञानंद",
+          "विदित गुजराती",
+          "अर्जुन एरिगैसी",
+          "डी. गुकेश (गुकेश दोम्माराजू)"
+        ],
+        "en": [
+          "R. Praggnanandhaa",
+          "Vidit Gujrathi",
+          "Arjun Erigaisi",
+          "D. Gukesh (Gukesh Dommaraju)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "१८ वर्षीय डी. गुकेश विश्वनाथन आनंद यांच्यानंतर जागतिक बुद्धिबळ चॅम्पियन बनणारे दुसरे भारतीय आणि जगातील सर्वात तरुण विजेते ठरले.",
+        "en": "18-year-old D. Gukesh became the second Indian World Chess Champion (after Viswanathan Anand) and the youngest in chess history."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q092",
+      "section": "current",
+      "asOf": "2026-12",
+      "topic": "ca-awards",
+      "topicName": {
+        "en": "Awards & Literature",
+        "mr": "पुरस्कार व सन्मान"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "मराठी भाषेतील 'अभिजात दर्जा' आणि साहित्य क्षेत्राबाबत विचार करता, वि. वा. शिरवाडकर (कुसुमाग्रज) आणि विंदा करंदीकर यांच्यासह खालीलपैकी कोणत्या मराठी साहित्यिकास 'ज्ञानपीठ पुरस्कार' मिळालेला आहे?",
+        "en": "Alongside V. V. Shirwadkar (Kusumagraj) and Vinda Karandikar, which other Marathi writer has received the Jnanpith Award?"
+      },
+      "options": {
+        "mr": [
+          "वि. स. खांडेकर आणि भालचंद्र नेमाडे",
+          "पु. ल. देशपांडे आणि विजय तेंडुलकर",
+          "रंजीत देसाई आणि शिवाजी सावंत",
+          "आचार्य अत्रे आणि शांता शेळके"
+        ],
+        "en": [
+          "V. S. Khandekar and Bhalchandra Nemade",
+          "P. L. Deshpande and Vijay Tendulkar",
+          "Ranjit Desai and Shivaji Sawant",
+          "Acharya Atre and Shanta Shelke"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "मराठीतील चार ज्ञानपीठ पुरस्कार विजेते: वि. स. खांडेकर (१९७४, ययाती), वि. वा. शिरवाडकर (१९८७), विंदा करंदीकर (२००३), आणि भालचंद्र नेमाडे (२०१४).",
+        "en": "The four Marathi Jnanpith laureates are V. S. Khandekar (1974), Kusumagraj (1987), Vinda Karandikar (2003), and Bhalchandra Nemade (2014)."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q093",
+      "section": "current",
+      "asOf": "2026-12",
+      "topic": "ca-economy",
+      "topicName": {
+        "en": "National Schemes & Missions",
+        "mr": "राष्ट्रीय योजना व अभियान"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "'पीएम सूर्य घर: मोफत वीज योजना' (PM Surya Ghar: Muft Bijli Yojana) अंतर्गत छतावरील सौर ऊर्जा प्रणालीसाठी पात्र कुटुंबांना दरमहा किती युनिटपर्यंत मोफत विजेचा लाभ देण्याचे उद्दिष्ट आहे?",
+        "en": "Under the 'PM Surya Ghar: Muft Bijli Yojana', up to how many units of free electricity per month are targeted for eligible households installing rooftop solar?"
+      },
+      "options": {
+        "mr": [
+          "१०० युनिट",
+          "३०० युनिट",
+          "२०० युनिट",
+          "५०० युनिट"
+        ],
+        "en": [
+          "100 units",
+          "300 units",
+          "200 units",
+          "500 units"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "१ कोटी घरांना छतावरील सौर ऊर्जेद्वारे दरमहा ३०० युनिटपर्यंत मोफत वीज उपलब्ध करून देण्याचे या योजनेचे उद्दिष्ट आहे.",
+        "en": "The scheme aims to provide up to 300 units of free electricity per month to 1 crore households via rooftop solar."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q094",
+      "section": "current",
+      "asOf": "2026-12",
+      "topic": "ca-science-space",
+      "topicName": {
+        "en": "Space & Science News",
+        "mr": "विज्ञान व अंतराळ घडामोडी"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "इस्रोच्या 'SPADEX' (Space Docking Experiment) मोहिमेचे मुख्य उद्दिष्ट कोणते?",
+        "en": "What is the primary objective of ISRO's 'SPADEX' (Space Docking Experiment) mission?"
+      },
+      "options": {
+        "mr": [
+          "शुक्र ग्रहाच्या कक्षेत उपग्रह पाठवणे",
+          "मंगळ ग्रहावरून मातीचे नमुने परत आणणे",
+          "अंतराळात दोन वेगवेगळ्या उपग्रहांना कक्षेत एकत्र जोडणे (Autonomous Docking) व वेगळे करणे",
+          "समुद्रतळातील खनिजांचे उत्खनन करणे"
+        ],
+        "en": [
+          "Placing an orbiter around Venus",
+          "Returning soil samples from Mars",
+          "Demonstrating autonomous in-orbit rendezvous and docking between two spacecraft",
+          "Deep-sea polymetallic nodule mining"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "भारतीय अंतराळ स्थानक (BAS) आणि चांद्रयान नमुना परत आणण्याच्या मोहिमांसाठी आवश्यक असलेले 'इन-ऑर्बिट डॉकिंग' तंत्रज्ञान सिद्ध करणे हे SPADEX चे उद्दिष्ट आहे.",
+        "en": "SPADEX demonstrates autonomous in-orbit docking technology essential for India's future Bharatiya Antariksha Station and lunar sample return."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q095",
+      "section": "current",
+      "asOf": "2026-12",
+      "topic": "ca-international",
+      "topicName": {
+        "en": "International Organisations",
+        "mr": "आंतरराष्ट्रीय संघटना"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "ब्रिक्स (BRICS) समूहातील अलीकडील विस्तारानंतर खालीलपैकी कोणत्या देशांचा या गटात पूर्ण सदस्य म्हणून समावेश झाला आहे?\n1. इजिप्त आणि इथिओपिया\n2. इराण आणि संयुक्त अरब अमिराती (UAE)\n3. इंडोनेशिया",
+        "en": "Following the recent expansions of the BRICS grouping, which of the following countries have joined as full members?\n1. Egypt and Ethiopia\n2. Iran and United Arab Emirates (UAE)\n3. Indonesia"
+      },
+      "options": {
+        "mr": [
+          "फक्त १",
+          "फक्त १ आणि २",
+          "फक्त २ आणि ३",
+          "१, २ आणि ३ सर्व"
+        ],
+        "en": [
+          "1 only",
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "२०२४ मध्ये इजिप्त, इथिओपिया, इराण व UAE, आणि जानेवारी २०२५ मध्ये इंडोनेशिया BRICS चे पूर्ण सदस्य बनले.",
+        "en": "Egypt, Ethiopia, Iran, and UAE joined in 2024, and Indonesia formally joined BRICS as a full member in January 2025."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q096",
+      "section": "current",
+      "asOf": "2026-12",
+      "topic": "ca-maharashtra-awards",
+      "topicName": {
+        "en": "Maharashtra GI & Heritage",
+        "mr": "महाराष्ट्राचे GI टॅग व वारसा"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "भारताच्या 'मराठा लष्करी भूप्रदेश' (Maratha Military Landscapes of India) या UNESCO जागतिक वारसा नामांकनात महाराष्ट्रातील किती ऐतिहासिक किल्ल्यांचा समावेश करण्यात आला आहे?",
+        "en": "How many historic forts from Maharashtra were included alongside Gingee (Tamil Nadu) in India's 'Maratha Military Landscapes' UNESCO World Heritage nomination?"
+      },
+      "options": {
+        "mr": [
+          "६ किल्ले",
+          "९ किल्ले",
+          "१५ किल्ले",
+          "११ किल्ले"
+        ],
+        "en": [
+          "6 forts",
+          "9 forts",
+          "15 forts",
+          "11 forts"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "एकूण १२ किल्ल्यांपैकी महाराष्ट्रातील ११ किल्ले (साल्हेर, शिवनेरी, लोहगड, खांदेरी, रायगड, राजगड, प्रतापगड, सुवर्णदुर्ग, पन्हाळा, विजयदुर्ग, सिंधुदुर्ग) आणि तामिळनाडूतील जिंजी किल्ला यांचा समावेश आहे.",
+        "en": "The 12-fort serial property comprises 11 forts in Maharashtra (Salher, Shivneri, Lohgad, Khanderi, Raigad, Rajgad, Pratapgad, Suvarnadurg, Panhala, Vijaydurg, Sindhudurg) plus Gingee in Tamil Nadu."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q097",
+      "section": "current",
+      "asOf": "2026-12",
+      "topic": "ca-constitutional",
+      "topicName": {
+        "en": "Polity & Elections Current",
+        "mr": "राजकीय व घटनात्मक घडामोडी"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "१०६ व्या घटनादुरुस्ती अधिनियमाद्वारे ('नारी शक्ती वंदन अधिनियम') लोकसभा आणि राज्य विधानसभांमध्ये महिलांसाठी किती टक्के जागा राखीव ठेवण्याची तरतूद करण्यात आली आहे?",
+        "en": "Under the 106th Constitutional Amendment Act ('Nari Shakti Vandan Adhiniyam'), what percentage of seats are reserved for women in the Lok Sabha and State Legislative Assemblies?"
+      },
+      "options": {
+        "mr": [
+          "३३% (एक-तृतीयांश)",
+          "२५%",
+          "४०%",
+          "५०%"
+        ],
+        "en": [
+          "33% (One-third)",
+          "25%",
+          "40%",
+          "50%"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "१०६ व्या घटनादुरुस्तीने (२०२३) लोकसभा व सर्व राज्य विधानसभांमध्ये ३३% आरक्षण दिले आहे (जे नवीन जनगणना व परिसीमनानंतर लागू होईल).",
+        "en": "The 106th Amendment Act reserves one-third (33%) of seats for women in the Lok Sabha and State Legislative Assemblies (post delimitation)."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q098",
+      "section": "current",
+      "asOf": "2026-12",
+      "topic": "ca-mpsc-pattern",
+      "topicName": {
+        "en": "MPSC Reforms & Governance",
+        "mr": "MPSC परीक्षा सुधारणा"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "महाराष्ट्र लोकसेवा आयोगाच्या (MPSC) राज्यसेवा मुख्य परीक्षेच्या सुधारित वर्णनात्मक (Descriptive) पॅटर्नबाबत कोणते विधान अचूक आहे?",
+        "en": "Which statement is accurate regarding MPSC's revised Descriptive Pattern for the Rajyaseva Mains Examination?"
+      },
+      "options": {
+        "mr": [
+          "सुधारित वर्णनात्मक मुख्य परीक्षा पूर्णपणे वस्तुनिष्ठ (MCQ) ठेवली आहे",
+          "सुधारित वर्णनात्मक पॅटर्नमध्ये मराठी/इंग्रजी भाषा पेपर्ससह निबंध व सामान्य अध्ययन (GS 1 ते 4) हे वर्णनात्मक पेपर आहेत",
+          "पूर्व परीक्षेतून CSAT पेपर २ पूर्णपणे रद्द करण्यात आला आहे",
+          "मुलाखत पूर्णपणे बंद करण्यात आली आहे"
+        ],
+        "en": [
+          "The revised Mains remains 100% objective MCQs",
+          "The revised descriptive Mains features Essay and General Studies papers (GS 1–4) alongside qualifying language papers",
+          "CSAT Paper 2 has been abolished from Prelims",
+          "The Personality Test (Interview) has been abolished"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "MPSC ने राज्यसेवा मुख्य परीक्षेसाठी वर्णनात्मक (लेखन) पॅटर्न स्वीकारला असून पूर्व परीक्षेत GS-1 (मेरीट) व CSAT-2 (३३% पात्रता) ही दोन-पेपर रचना कायम आहे.",
+        "en": "MPSC adopted a descriptive written Mains structure while retaining the two-paper Prelims format (GS-1 merit + CSAT-2 33% qualifying)."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q099",
+      "section": "current",
+      "asOf": "2026-12",
+      "topic": "ca-defence-tech",
+      "topicName": {
+        "en": "Defence & Science India",
+        "mr": "संरक्षण व तंत्रज्ञान"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "भारताच्या पहिल्या स्वदेशी विमानवाहू युद्धनौकेचे (Indigenous Aircraft Carrier) नाव काय आहे, जी भारतीय नौदलात कार्यरत आहे?",
+        "en": "What is the name of India's first Indigenous Aircraft Carrier (IAC-1) commissioned into the Indian Navy?"
+      },
+      "options": {
+        "mr": [
+          "INS विक्रमादित्य",
+          "INS अरिहंत",
+          "INS विक्रांत",
+          "INS कलवरी"
+        ],
+        "en": [
+          "INS Vikramaditya",
+          "INS Arihant",
+          "INS Vikrant",
+          "INS Kalvari"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "कोचीन शिपयार्ड लि. मध्ये निर्मित INS विक्रांत (IAC-1) ही भारताची पहिली स्वदेशी विमानवाहू युद्धनौका आहे (INS अरिहंत ही अण्वस्त्रसज्ज पाणबुडी आहे).",
+        "en": "Built at Cochin Shipyard, INS Vikrant is India's first indigenously built aircraft carrier."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q100",
+      "section": "current",
+      "asOf": "2026-12",
+      "topic": "ca-maharashtra-districts",
+      "topicName": {
+        "en": "Maharashtra Rename & Heritage",
+        "mr": "महाराष्ट्र चालू घडामोडी"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "महाराष्ट्रातील औरंगाबाद, उस्मानाबाद आणि अहमदनगर या तीन जिल्ह्यांची केंद्र शासनाच्या मंजुरीनंतरची नवीन अधिकृत नावे अनुक्रमे कोणती आहेत?",
+        "en": "What are the officially approved new names for Maharashtra's Aurangabad, Osmanabad, and Ahmednagar districts respectively?"
+      },
+      "options": {
+        "mr": [
+          "देवगिरी, धाराशिव आणि नगर",
+          "संभाजीनगर, तुळजापूर आणि पुण्यश्लोक नगर",
+          "छत्रपती संभाजीनगर, लातूर आणि अहिल्यानगर",
+          "छत्रपती संभाजीनगर, धाराशिव आणि अहिल्यानगर"
+        ],
+        "en": [
+          "Devagiri, Dharashiv, and Nagar",
+          "Sambhajinagar, Tuljapur, and Punyashlok Nagar",
+          "Chhatrapati Sambhajinagar, Latur, and Ahilyanagar",
+          "Chhatrapati Sambhajinagar, Dharashiv, and Ahilyanagar"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "औरंगाबाद -> छत्रपती संभाजीनगर; उस्मानाबाद -> धाराशिव; आणि अहमदनगर -> अहिल्यानगर (पुण्यश्लोक अहिल्यादेवी होळकर यांच्या स्मरणार्थ).",
+        "en": "Aurangabad became Chhatrapati Sambhajinagar, Osmanabad became Dharashiv, and Ahmednagar became Ahilyanagar."
+      }
+    }
+  ]
+}

@@ -1,0 +1,2764 @@
+{
+  "id": "mpsc-rajyaseva-csat-mock-1",
+  "slug": "csat-paper-2-mock-test-1",
+  "exam": "mpsc-rajyaseva",
+  "examTitle": {
+    "en": "MPSC Rajyaseva Prelims (CSAT Paper 2)",
+    "mr": "एमपीएससी राज्यसेवा पूर्व परीक्षा (CSAT पेपर २)"
+  },
+  "title": {
+    "en": "MPSC Rajyaseva CSAT Paper 2 — Full Mock Test 1 (80 Qs)",
+    "mr": "एमपीएससी राज्यसेवा CSAT पेपर २ — पूर्ण सराव चाचणी १ (८० प्रश्न)"
+  },
+  "subtitle": {
+    "en": "80 questions · 200 marks · 120 minutes · +2.5 / −0.625 (Decision Making: 0 negative) · 33% Qualifying (66/200) · Marathi & English",
+    "mr": "८० प्रश्न · २०० गुण · १२० मिनिटे · +२.५ / −०.६२५ (निर्णय क्षमता: ० नकारात्मक) · ३३% पात्रता (६६/२००) · मराठी व इंग्रजी"
+  },
+  "type": "full",
+  "durationMin": 120,
+  "marksPerCorrect": 2.5,
+  "negativeMark": 0.625,
+  "qualifyingPct": 33,
+  "languages": [
+    "mr",
+    "en"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "MPSC",
+  "sections": [
+    {
+      "id": "comprehension",
+      "name": {
+        "en": "Comprehension (Marathi & English)",
+        "mr": "आकलन उतारे (मराठी व इंग्रजी)"
+      },
+      "questionCount": 30
+    },
+    {
+      "id": "reasoning",
+      "name": {
+        "en": "Logical Reasoning & Analytical Ability",
+        "mr": "तार्किक व विश्लेषणात्मक क्षमता"
+      },
+      "questionCount": 20
+    },
+    {
+      "id": "quant",
+      "name": {
+        "en": "Basic Numeracy (Quantitative Aptitude)",
+        "mr": "अंकगणित व संख्यात्मक क्षमता"
+      },
+      "questionCount": 15
+    },
+    {
+      "id": "di",
+      "name": {
+        "en": "Data Interpretation (DI)",
+        "mr": "माहितीचे अर्थनिर्वचन (DI)"
+      },
+      "questionCount": 10
+    },
+    {
+      "id": "decision",
+      "name": {
+        "en": "Decision Making & Problem Solving (0 Negative)",
+        "mr": "निर्णय क्षमता व समस्या निराकरण (० नकारात्मक)"
+      },
+      "questionCount": 5,
+      "marksPerCorrect": 2.5,
+      "negativeMark": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": "QUAL",
+      "label": {
+        "en": "CSAT Qualifying Target (33% Min)",
+        "mr": "CSAT पात्रता लक्ष्य (किमान ३३%)"
+      },
+      "cutoff": 66
+    }
+  ],
+  "questions": [
+    {
+      "id": "mpsc-csat1-q001",
+      "section": "comprehension",
+      "group": "csat1-p1",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Watershed & Agriculture",
+        "mr": "आकलन: पाणलोट क्षेत्र व शेती"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा १ (प्रश्न १ ते ५): महाराष्ट्रातील अवर्षणप्रवण भागांत केवळ मोठ्या धरणांवर अवलंबून राहण्यापेक्षा विकेंद्रित पाणलोट विकास अधिक टिकाऊ ठरला आहे. गावपातळीवर समतल चर, सिमेंट नाला बांध आणि शेततळी उभारल्यास भूजल पातळी वाढते आणि रब्बी हंगामातील पिकांची शाश्वती निर्माण होते. तथापि, लोकसहभागाशिवाय बांधलेली जलसंधारण कामे गाळ साचल्यामुळे काही वर्षांतच निकामी होतात. त्यामुळे ग्रामसभांच्या माध्यमातून देखभाल निधी व पीकपद्धतीचे नियोजन (उदा. कमी पाण्याची कडधान्ये व भरडधान्ये) जोडले तरच पाणीटंचाईवर कायमस्वरूपी मात करता येते.\n\nप्रश्न १: उताऱ्यानुसार विकेंद्रित पाणलोट विकासाचा मुख्य फायदा कोणता?",
+        "en": "Passage 1 (Q1–Q5): In drought-prone regions of Maharashtra, decentralized watershed development has proven more sustainable than relying solely on large dams. Constructing contour trenches, cement nala bunds, and farm ponds at the village level raises groundwater tables and secures Rabi season crops. However, water conservation structures built without community participation fail within a few years due to siltation. Therefore, pairing maintenance funds through Gram Sabhas with crop planning—such as low-water pulses and millets—is essential for a lasting solution to water scarcity.\n\nQ1: According to the passage, what is the primary benefit of decentralized watershed development?"
+      },
+      "options": {
+        "mr": [
+          "मोठ्या धरणांची गरज पूर्णपणे संपुष्टात येते",
+          "ऊस लागवडीखालील क्षेत्र झपाट्याने वाढते",
+          "भूजल पातळी वाढून रब्बी पिकांना शाश्वती मिळते",
+          "गाळ उपसण्याचा खर्च पूर्णतः शून्य होतो"
+        ],
+        "en": [
+          "It completely eliminates the need for large dams",
+          "It rapidly expands sugarcane cultivation area",
+          "It raises groundwater tables and secures Rabi crops",
+          "It reduces desilting costs completely to zero"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "उताऱ्यात स्पष्ट नमूद केले आहे की समतल चर, नाला बांध व शेततळ्यांमुळे भूजल पातळी वाढते व रब्बी हंगामातील पिकांची शाश्वती मिळते.",
+        "en": "The passage explicitly states that contour trenches, nala bunds, and farm ponds raise groundwater tables and secure Rabi crops."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q002",
+      "section": "comprehension",
+      "group": "csat1-p1",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Watershed & Agriculture",
+        "mr": "आकलन: पाणलोट क्षेत्र व शेती"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा १ संदर्भ (अवर्षणप्रवण महाराष्ट्रातील विकेंद्रित पाणलोट विकास व ग्रामसभा सहभाग).\n\nप्रश्न २: जलसंधारण कामे काही वर्षांत निकामी होण्याचे मुख्य कारण उताऱ्यात कोणते सांगितले आहे?",
+        "en": "Passage 1 context (Decentralized watershed development & Gram Sabha participation in drought-prone Maharashtra).\n\nQ2: What is identified in the passage as the main reason water conservation works fail within a few years?"
+      },
+      "options": {
+        "mr": [
+          "सरकारी अनुदानाचा विलंब",
+          "कडधान्यांच्या बियाणांची कमतरता",
+          "अतिवृष्टीमुळे बंधारे वाहून जाणे",
+          "लोकसहभागाचा अभाव आणि साचणारा गाळ"
+        ],
+        "en": [
+          "Delay in government subsidies",
+          "Shortage of pulse seeds",
+          "Bunds washing away due to excessive rainfall",
+          "Lack of community participation and siltation"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "उताऱ्यात म्हटले आहे की लोकसहभागाशिवाय बांधलेली कामे गाळ साचल्यामुळे काही वर्षांतच निकामी होतात.",
+        "en": "The passage notes that structures built without community participation fail within a few years due to siltation."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q003",
+      "section": "comprehension",
+      "group": "csat1-p1",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Watershed & Agriculture",
+        "mr": "आकलन: पाणलोट क्षेत्र व शेती"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा १ संदर्भ (अवर्षणप्रवण महाराष्ट्रातील विकेंद्रित पाणलोट विकास व पीक नियोजन).\n\nप्रश्न ३: पाणीटंचाईवर कायमस्वरूपी मात करण्यासाठी लेखकाने कोणती दुहेरी उपाययोजना सुचवली आहे?",
+        "en": "Passage 1 context (Decentralized watershed development & crop planning).\n\nQ3: What dual strategy does the author recommend for a lasting solution to water scarcity?"
+      },
+      "options": {
+        "mr": [
+          "ग्रामसभांद्वारे देखभाल निधी व कमी पाण्याच्या पिकांचे नियोजन जोडणे",
+          "केवळ नवीन मोठी धरणे बांधणे आणि कालवे खोदणे",
+          "शेततळी बंद करून फक्त कूपनलिकांवर अवलंबून राहणे",
+          "रब्बी हंगामात सर्व शेती पडीक ठेवणे"
+        ],
+        "en": [
+          "Pairing Gram Sabha maintenance funds with low-water crop planning",
+          "Only building new large dams and digging canals",
+          "Closing farm ponds and relying only on borewells",
+          "Leaving all farmland fallow during the Rabi season"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "उताऱ्याच्या शेवटच्या वाक्यात ग्रामसभांच्या माध्यमातून देखभाल निधी आणि कडधान्ये-भरडधान्यांसारख्या कमी पाण्याच्या पिकांचे नियोजन जोडण्यास सांगितले आहे.",
+        "en": "The concluding sentence prescribes combining Gram Sabha maintenance funds with low-water crop planning (pulses and millets)."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q004",
+      "section": "comprehension",
+      "group": "csat1-p1",
+      "topic": "passage-assumption",
+      "topicName": {
+        "en": "Comprehension: Watershed & Agriculture",
+        "mr": "आकलन: पाणलोट क्षेत्र व शेती"
+      },
+      "difficulty": "hard",
+      "text": {
+        "mr": "उतारा १ संदर्भ (अवर्षणप्रवण भागातील जलसंधारण व पीकपद्धती).\n\nप्रश्न ४: उताऱ्यातून खालीलपैकी कोणते गृहीतक तार्किकदृष्ट्या काढता येते?",
+        "en": "Passage 1 context (Water conservation and cropping patterns in drought-prone areas).\n\nQ4: Which of the following assumptions can be logically inferred from the passage?"
+      },
+      "options": {
+        "mr": [
+          "कडधान्ये आणि भरडधान्ये यांना रब्बी हंगामात पाण्याची अजिबात गरज नसते",
+          "पाणलोट व्यवस्थापनात तांत्रिक बांधकामाइतकेच संस्थात्मक व पीक नियोजन महत्त्वाचे आहे",
+          "मोठी धरणे पर्यावरणाला नेहमीच हानिकारक असतात",
+          "ग्रामसभांना तांत्रिक कामांचे ज्ञान नसते"
+        ],
+        "en": [
+          "Pulses and millets require zero water during the Rabi season",
+          "Institutional and crop planning are as crucial as physical structures in watershed management",
+          "Large dams are always harmful to the environment",
+          "Gram Sabhas lack technical knowledge of civil works"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "बांधकामासोबत लोकसहभाग, देखभाल निधी आणि कमी पाण्याची पिके यांची जोड आवश्यक मानली आहे; म्हणून तांत्रिक बांधकामाइतकेच संस्थात्मक व पीक नियोजन महत्त्वाचे आहे.",
+        "en": "Since physical structures fail without community participation, maintenance, and crop planning, institutional and crop management are equally critical."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q005",
+      "section": "comprehension",
+      "group": "csat1-p1",
+      "topic": "passage-title",
+      "topicName": {
+        "en": "Comprehension: Watershed & Agriculture",
+        "mr": "आकलन: पाणलोट क्षेत्र व शेती"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "उतारा १ संदर्भ.\n\nप्रश्न ५: या उताऱ्याला सर्वाधिक समर्पक शीर्षक कोणते ठरेल?",
+        "en": "Passage 1 context.\n\nQ5: Which title best captures the central theme of this passage?"
+      },
+      "options": {
+        "mr": [
+          "महाराष्ट्रातील ऊस उत्पादनाचा इतिहास",
+          "मोठ्या धरणांचे आर्थिक फायदे",
+          "टिकाऊ जलसंधारण: लोकसहभाग आणि पीक नियोजन",
+          "जागतिक हवामान बदल आणि समुद्रपातळी"
+        ],
+        "en": [
+          "History of Sugarcane Production in Maharashtra",
+          "Economic Benefits of Large Dams",
+          "Sustainable Water Conservation: Community Participation and Crop Planning",
+          "Global Climate Change and Sea Levels"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "संपूर्ण उतारा विकेंद्रित जलसंधारण, ग्रामसभा सहभाग आणि पीक नियोजन यांवर केंद्रित आहे.",
+        "en": "The entire passage centers on decentralized water conservation, community participation, and appropriate crop planning."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q006",
+      "section": "comprehension",
+      "group": "csat1-p2",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: AI & Public Governance",
+        "mr": "आकलन: कृत्रिम बुद्धिमत्ता व प्रशासन"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा २ (प्रश्न ६ ते १०): सार्वजनिक प्रशासनात कृत्रिम बुद्धिमत्तेचा (AI) वापर वाढत असताना वेग आणि पारदर्शकता यांमध्ये मोठी वाढ झाली आहे. शिष्यवृत्ती पडताळणी, पीक विमा दावे किंवा नागरी तक्रार निवारण यांमध्ये स्वयंचलित प्रणालींमुळे मानवी विलंब कमी होतो. परंतु, ऐतिहासिक डेटावर प्रशिक्षित केलेले अल्गोरिदम समाजातील जुने पूर्वग्रह नकळत पुढे नेऊ शकतात. जर एखाद्या दुर्गम भागाची डिजिटल नोंद कमी असेल, तर AI प्रणाली त्या भागाला 'कमी गरज असलेला' ठरवून निधीपासून वंचित ठेवू शकते. म्हणूनच मानवी देखरेख (Human-in-the-loop) आणि अल्गोरिदमचे नियमित सामाजिक लेखापरीक्षण (Social Audit) अनिवार्य असले पाहिजे.\n\nप्रश्न ६: प्रशासनात AI वापरण्याचा कोणता सकारात्मक परिणाम उताऱ्यात सांगितला आहे?",
+        "en": "Passage 2 (Q6–Q10): As Artificial Intelligence (AI) adoption grows in public administration, speed and transparency have increased significantly. Automated systems cut human delays in scholarship verification, crop insurance claims, and citizen grievance redressal. However, algorithms trained on historical data can inadvertently perpetuate past social biases. If a remote region has sparse digital records, an AI model might misclassify it as 'low-need' and deprive it of funds. Hence, human-in-the-loop oversight and periodic social audits of algorithms must be mandatory.\n\nQ6: What positive outcome of using AI in governance is mentioned in the passage?"
+      },
+      "options": {
+        "mr": [
+          "अर्थसंकल्पीय तूट पूर्णपणे नाहीशी होणे",
+          "सर्व सरकारी कर्मचाऱ्यांची आवश्यकता संपुष्टात येणे",
+          "दुर्गम भागातील रस्ते आपोआप तयार होणे",
+          "योजनांच्या पडताळणीतील मानवी विलंब कमी होणे"
+        ],
+        "en": [
+          "Complete elimination of fiscal deficits",
+          "Complete elimination of all government employees",
+          "Automatic construction of roads in remote areas",
+          "Reduction of human delays in scheme verification and claims"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "शिष्यवृत्ती पडताळणी, पीक विमा दावे व तक्रार निवारणात मानवी विलंब कमी होतो असे उताऱ्यात नमूद आहे.",
+        "en": "The passage states automated systems reduce human delays in scholarship verification, crop insurance claims, and grievance redressal."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q007",
+      "section": "comprehension",
+      "group": "csat1-p2",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: AI & Public Governance",
+        "mr": "आकलन: कृत्रिम बुद्धिमत्ता व प्रशासन"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा २ संदर्भ (प्रशासनातील AI प्रणाली आणि डिजिटल डेटा).\n\nप्रश्न ७: दुर्गम भाग निधीपासून वंचित राहण्याचा धोका का निर्माण होतो?",
+        "en": "Passage 2 context (AI systems in public administration and digital data).\n\nQ7: Why does the risk arise of remote regions being deprived of funds?"
+      },
+      "options": {
+        "mr": [
+          "कमी डिजिटल नोंदींमुळे प्रणाली त्या भागाला 'कमी गरज असलेला' मानू शकते",
+          "तेथील लोक शिष्यवृत्तीसाठी अर्जच करत नाहीत",
+          "AI प्रणाली इंटरनेटशिवाय अधिक वेगाने चालते",
+          "दुर्गम भागात शेती केली जात नाही"
+        ],
+        "en": [
+          "Sparse digital records may cause the model to misclassify them as 'low-need'",
+          "Residents there never apply for scholarships",
+          "AI systems run faster without internet connectivity",
+          "Agriculture is not practiced in remote areas"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "दुर्गम भागाची डिजिटल नोंद कमी असल्यास AI प्रणाली त्या भागाला 'कमी गरज असलेला' ठरवून निधीपासून वंचित ठेवू शकते.",
+        "en": "Sparse digital records can lead the AI algorithm to misclassify a remote region as low-need and deny funds."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q008",
+      "section": "comprehension",
+      "group": "csat1-p2",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: AI & Public Governance",
+        "mr": "आकलन: कृत्रिम बुद्धिमत्ता व प्रशासन"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा २ संदर्भ (AI प्रणाली व पूर्वग्रह).\n\nप्रश्न ८: 'ऐतिहासिक डेटावर प्रशिक्षित अल्गोरिदम' याच्या मर्यादेबाबत कोणते विधान बरोबर आहे?",
+        "en": "Passage 2 context (AI models and bias).\n\nQ8: Which statement is true regarding the limitation of algorithms trained on historical data?"
+      },
+      "options": {
+        "mr": [
+          "ते भविष्यातील प्रत्येक आपत्ती अचूक वर्तवतात",
+          "ते समाजातील जुने पूर्वग्रह नकळत पुढे नेऊ शकतात",
+          "त्यांना कधीही अद्ययावत करण्याची गरज नसते",
+          "ते मानवी निर्णयापेक्षा नेहमीच अधिक संवेदनशील असतात"
+        ],
+        "en": [
+          "They accurately predict every future disaster",
+          "They can inadvertently perpetuate past social biases",
+          "They never need updating",
+          "They are always more empathetic than human judgment"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "ऐतिहासिक डेटावर प्रशिक्षित अल्गोरिदम जुने सामाजिक पूर्वग्रह नकळत पुढे नेऊ शकतात, असे उताऱ्यात स्पष्ट आहे.",
+        "en": "The passage notes algorithms trained on historical data can inadvertently perpetuate past social biases."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q009",
+      "section": "comprehension",
+      "group": "csat1-p2",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: AI & Public Governance",
+        "mr": "आकलन: कृत्रिम बुद्धिमत्ता व प्रशासन"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा २ संदर्भ.\n\nप्रश्न ९: लेखकाच्या मते सार्वजनिक प्रशासनात AI वापरताना कोणती दोन सुरक्षाकवचे आवश्यक आहेत?",
+        "en": "Passage 2 context.\n\nQ9: According to the author, which two safeguards are mandatory when deploying AI in public administration?"
+      },
+      "options": {
+        "mr": [
+          "पूर्ण गोपनीयता आणि तक्रार निवारण बंद करणे",
+          "केवळ खाजगी कंपन्यांकडे डेटा सोपवणे आणि शुल्क आकारणे",
+          "मानवी देखरेख (Human-in-the-loop) आणि अल्गोरिदमचे सामाजिक लेखापरीक्षण",
+          "सर्व कागदपत्रे केवळ इंग्रजीत ठेवणे"
+        ],
+        "en": [
+          "Complete secrecy and closing grievance portals",
+          "Handing all data solely to private firms and charging fees",
+          "Human-in-the-loop oversight and periodic social audits of algorithms",
+          "Keeping all public documents strictly in English"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "उताऱ्याचा अंतिम संदेश मानवी देखरेख आणि नियमित सामाजिक लेखापरीक्षण अनिवार्य असावे असा आहे.",
+        "en": "The passage concludes that human-in-the-loop oversight and periodic social audits of algorithms must be mandatory."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q010",
+      "section": "comprehension",
+      "group": "csat1-p2",
+      "topic": "passage-tone",
+      "topicName": {
+        "en": "Comprehension: AI & Public Governance",
+        "mr": "आकलन: कृत्रिम बुद्धिमत्ता व प्रशासन"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "उतारा २ संदर्भ.\n\nप्रश्न १०: या उताऱ्यातील लेखकाचा दृष्टिकोन कसा आहे?",
+        "en": "Passage 2 context.\n\nQ10: How can the author's tone/perspective in this passage best be described?"
+      },
+      "options": {
+        "mr": [
+          "तंत्रज्ञानाचा पूर्णपणे तिरस्कार करणारा",
+          "प्रशासनातील पारदर्शकतेला विरोध करणारा",
+          "केवळ तांत्रिक कोडिंग शिकवणारा",
+          "संतुलित — AI चे फायदे मान्य करून उत्तरदायित्वाची अट घालणारा"
+        ],
+        "en": [
+          "Completely hostile toward technology",
+          "Opposed to transparency in governance",
+          "Purely a technical coding tutorial",
+          "Balanced — acknowledging AI benefits while insisting on accountability"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "लेखक वेग व पारदर्शकतेचे फायदे मान्य करतो, पण पूर्वग्रह टाळण्यासाठी मानवी देखरेख व सोशल ऑडिटची अट सुचवतो.",
+        "en": "The author recognizes speed and transparency gains while demanding human oversight and social audits to prevent bias."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q011",
+      "section": "comprehension",
+      "group": "csat1-p3",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Western Ghats Ecology",
+        "mr": "आकलन: पश्चिम घाट पर्यावरण"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा ३ (प्रश्न ११ ते १५): पश्चिम घाट (सह्याद्री) हा जगातील प्रमुख जैवविविधता 'हॉटस्पॉट्स'पैकी एक असून महाराष्ट्रातील गोदावरी, कृष्णा व भीमा या प्रमुख नद्यांचे उगमस्थान आहे. अलीकडील काळात अनियंत्रित उत्खनन, जंगलतोड आणि घाटातील रस्त्यांचे चुकीचे रुंदीकरण यामुळे दरडी कोसळण्याच्या घटना वाढल्या आहेत. या पार्श्वभूमीवर विकासाचे प्रकल्प पूर्णपणे थांबवणे हा व्यवहार्य मार्ग नाही; तर पर्यावरणीय संवेदनशील क्षेत्रांचे (ESA) अचूक सीमांकन करून स्थानिक ग्रामस्थांना इको-टूरिझम व वनौषधी संवर्धनातून शाश्वत रोजगार देणे अधिक प्रभावी ठरते.\n\nप्रश्न ११: उताऱ्यानुसार पश्चिम घाटात दरडी कोसळण्याच्या घटना वाढण्यामागे कोणती कारणे आहेत?",
+        "en": "Passage 3 (Q11–Q15): The Western Ghats (Sahyadri) is one of the world's major biodiversity hotspots and the source of major Maharashtra rivers like the Godavari, Krishna, and Bhima. Recently, unregulated quarrying, deforestation, and poorly planned road widening in ghat sections have increased landslide incidents. Against this backdrop, halting all development is impractical; instead, accurately demarcating Ecologically Sensitive Areas (ESA) and providing local villagers sustainable livelihoods via eco-tourism and medicinal plant conservation is more effective.\n\nQ11: According to the passage, what factors have increased landslides in the Western Ghats?"
+      },
+      "options": {
+        "mr": [
+          "अनियंत्रित उत्खनन, जंगलतोड आणि चुकीचे रस्ते रुंदीकरण",
+          "वनौषधी लागवड आणि इको-टूरिझम",
+          "नद्यांवरचे नैसर्गिक धबधबे",
+          "केवळ समुद्रपातळीतील वाढ"
+        ],
+        "en": [
+          "Unregulated quarrying, deforestation, and poorly planned road widening",
+          "Medicinal plant cultivation and eco-tourism",
+          "Natural waterfalls along river courses",
+          "Solely rising global sea levels"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "उताऱ्यात अनियंत्रित उत्खनन, जंगलतोड आणि घाटातील रस्त्यांचे चुकीचे रुंदीकरण ही तीन कारणे दिली आहेत.",
+        "en": "The passage lists unregulated quarrying, deforestation, and poorly planned road widening as the causes."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q012",
+      "section": "comprehension",
+      "group": "csat1-p3",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Western Ghats Ecology",
+        "mr": "आकलन: पश्चिम घाट पर्यावरण"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा ३ संदर्भ (सह्याद्रीतील पर्यावरणीय संवेदनशील क्षेत्रे व स्थानिक रोजगार).\n\nप्रश्न १२: विकासाचे सर्व प्रकल्प पूर्णपणे थांबवण्याऐवजी लेखकाने कोणता मार्ग सुचवला आहे?",
+        "en": "Passage 3 context (ESA demarcation and local livelihoods in Sahyadri).\n\nQ12: Instead of halting all development projects, what approach does the author advocate?"
+      },
+      "options": {
+        "mr": [
+          "संपूर्ण सह्याद्रीतून मानवी वस्ती स्थलांतरित करणे",
+          "ESA चे अचूक सीमांकन आणि इको-टूरिझम व वनौषधी संवर्धनातून स्थानिक रोजगार",
+          "खाणकाम परवाने दुपटीने वाढवणे",
+          "पश्चिम घाटातील नद्यांचे प्रवाह वळवणे"
+        ],
+        "en": [
+          "Relocating all human settlements out of the Sahyadri",
+          "Precise ESA demarcation and local livelihoods via eco-tourism and medicinal plants",
+          "Doubling mining permits across ghat sections",
+          "Diverting river courses in the Western Ghats"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "ESA चे अचूक सीमांकन व स्थानिकांना इको-टूरिझम/वनौषधी संवर्धनातून शाश्वत रोजगार देणे हा मार्ग उताऱ्यात सुचवला आहे.",
+        "en": "The author recommends precise ESA demarcation combined with sustainable livelihoods through eco-tourism and medicinal plant conservation."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q013",
+      "section": "comprehension",
+      "group": "csat1-p3",
+      "topic": "passage-fact",
+      "topicName": {
+        "en": "Comprehension: Western Ghats Ecology",
+        "mr": "आकलन: पश्चिम घाट पर्यावरण"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "उतारा ३ संदर्भ.\n\nप्रश्न १३: महाराष्ट्रातील कोणत्या प्रमुख नद्यांचे उगमस्थान पश्चिम घाटात असल्याचे उताऱ्यात नमूद आहे?",
+        "en": "Passage 3 context.\n\nQ13: Which major Maharashtra rivers are mentioned in the passage as originating in the Western Ghats?"
+      },
+      "options": {
+        "mr": [
+          "गंगा, यमुना आणि ब्रह्मपुत्रा",
+          "नर्मदा, तापी आणि महानदी",
+          "गोदावरी, कृष्णा आणि भीमा",
+          "कावेरी, पेन्नार आणि वैगाई"
+        ],
+        "en": [
+          "Ganga, Yamuna, and Brahmaputra",
+          "Narmada, Tapi, and Mahanadi",
+          "Godavari, Krishna, and Bhima",
+          "Kaveri, Pennar, and Vaigai"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "उताऱ्याच्या पहिल्याच वाक्यात गोदावरी, कृष्णा व भीमा या नद्यांचा उल्लेख आहे.",
+        "en": "The opening sentence mentions Godavari, Krishna, and Bhima."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q014",
+      "section": "comprehension",
+      "group": "csat1-p3",
+      "topic": "passage-assumption",
+      "topicName": {
+        "en": "Comprehension: Western Ghats Ecology",
+        "mr": "आकलन: पश्चिम घाट पर्यावरण"
+      },
+      "difficulty": "hard",
+      "text": {
+        "mr": "उतारा ३ संदर्भ.\n\nप्रश्न १४: स्थानिक ग्रामस्थांना इको-टूरिझम व वनौषधी संवर्धनातून रोजगार देण्याचा दीर्घकालीन परिणाम कोणता अपेक्षित आहे?",
+        "en": "Passage 3 context.\n\nQ14: What is the expected long-term outcome of providing villagers livelihoods via eco-tourism and medicinal plant conservation?"
+      },
+      "options": {
+        "mr": [
+          "शासनाचा सर्व महसूल बंद होईल",
+          "पश्चिम घाटातील जैवविविधता कायमची नष्ट होईल",
+          "सर्व पर्यटकांना सह्याद्रीत प्रवेश नाकारला जाईल",
+          "स्थानिक समुदाय पर्यावरणाचे रक्षण करण्यास आर्थिकदृष्ट्या प्रेरित होतील"
+        ],
+        "en": [
+          "All government revenue will cease",
+          "Western Ghats biodiversity will permanently disappear",
+          "All tourists will be banned from the Sahyadri",
+          "Local communities gain an economic stake in protecting the ecosystem"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "शाश्वत उपजीविका संवर्धनाशी जोडल्यास स्थानिकांचा सहभाग व संरक्षण भावना वाढते, हाच या धोरणाचा गाभा आहे.",
+        "en": "Linking livelihoods to conservation creates an economic incentive for local communities to safeguard the ecosystem."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q015",
+      "section": "comprehension",
+      "group": "csat1-p3",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Western Ghats Ecology",
+        "mr": "आकलन: पश्चिम घाट पर्यावरण"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा ३ संदर्भ.\n\nप्रश्न १५: खालीलपैकी कोणते विधान उताऱ्याशी विसंगत आहे?",
+        "en": "Passage 3 context.\n\nQ15: Which of the following statements is INCONSISTENT with the passage?"
+      },
+      "options": {
+        "mr": [
+          "सह्याद्रीत विकासकामे पूर्णतः थांबवणे हाच एकमेव व्यवहार्य उपाय आहे",
+          "पश्चिम घाट हा जागतिक जैवविविधता हॉटस्पॉट आहे",
+          "मानवी हस्तक्षेपामुळे भूस्खलनाचा धोका वाढला आहे",
+          "पर्यावरण आणि उपजीविका यांचा समतोल साधता येतो"
+        ],
+        "en": [
+          "Halting all development in the Sahyadri is the only practical solution",
+          "The Western Ghats is a global biodiversity hotspot",
+          "Human interventions have heightened landslide risks",
+          "Environment and livelihoods can be balanced"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "उताऱ्यात स्पष्ट म्हटले आहे की विकास प्रकल्प पूर्णपणे थांबवणे हा व्यवहार्य मार्ग नाही; त्यामुळे पर्याय (B) विसंगत आहे.",
+        "en": "The passage explicitly states that halting all development is NOT practical, making option (B) inconsistent."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q016",
+      "section": "comprehension",
+      "group": "csat1-p4",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Urban Mobility & Cities",
+        "mr": "आकलन: नागरी वाहतूक व शहरे"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा ४ (प्रश्न १६ ते २०): पुणे व मुंबईसारख्या वेगाने वाढणाऱ्या महानगरांमध्ये वाहतूक कोंडी सोडवण्यासाठी केवळ उड्डाणपूल बांधणे हे तात्पुरते मलमपट्टीसारखे ठरते. रस्त्यांची रुंदी वाढवली की खाजगी वाहनांची संख्याही वाढते, याला वाहतूक शास्त्रात 'इंड्यूस्ड डिमांड' म्हणतात. खरा दिलासा तेव्हाच मिळतो जेव्हा मेट्रो, उपनगरी रेल्वे, बस जलद मार्ग आणि शेवटच्या टप्प्यातील पादचारी/सायकल मार्गिका अखंडपणे जोडल्या जातात. विशेषतः एकसंध तिकीट प्रणालीमुळे प्रवासी खाजगी गाड्यांऐवजी सार्वजनिक वाहतुकीकडे वळतात.\n\nप्रश्न १६: वाहतूक शास्त्रातील 'इंड्यूस्ड डिमांड' म्हणजे काय?",
+        "en": "Passage 4 (Q16–Q20): In rapidly growing metros like Pune and Mumbai, building more flyovers alone acts like a temporary bandage for traffic congestion. Widening roads induces even more private vehicle ownership—a phenomenon transport planners call 'induced demand'. Real relief comes only when metro rail, suburban trains, bus rapid transit, and last-mile pedestrian/cycle corridors are seamlessly integrated. In particular, unified ticketing encourages commuters to shift from private cars to public transit.\n\nQ16: In transport planning, what does 'induced demand' refer to?"
+      },
+      "options": {
+        "mr": [
+          "सार्वजनिक बस तिकिटांचे दर कमी होणे",
+          "रस्ते रुंदीकरण व पुलांमुळे खाजगी वाहनांची संख्या व वापर आणखी वाढणे",
+          "पायी चालणाऱ्या नागरिकांची संख्या वाढणे",
+          "मेट्रो प्रकल्पांचा खर्च कमी होणे"
+        ],
+        "en": [
+          "A drop in public bus ticket fares",
+          "Road expansion leading to an increase in private vehicle volume",
+          "An increase in pedestrian commuters",
+          "A reduction in metro rail construction costs"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "रस्त्यांची रुंदी वाढवली की खाजगी वाहनांची संख्या वाढते, यालाच 'इंड्यूस्ड डिमांड' म्हटले आहे.",
+        "en": "The passage defines induced demand as road expansion attracting even more private vehicles."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q017",
+      "section": "comprehension",
+      "group": "csat1-p4",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Urban Mobility & Cities",
+        "mr": "आकलन: नागरी वाहतूक व शहरे"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा ४ संदर्भ.\n\nप्रश्न १७: उड्डाणपूल बांधणे हे 'तात्पुरती मलमपट्टी' का ठरते?",
+        "en": "Passage 4 context.\n\nQ17: Why does the author compare building flyovers alone to a 'temporary bandage'?"
+      },
+      "options": {
+        "mr": [
+          "पुलांचे बांधकाम निकृष्ट दर्जाचे असते म्हणून",
+          "नागरिकांना पुलांवरून प्रवास करणे आवडत नाही",
+          "त्यामुळे वाढलेल्या क्षमतेसोबत नवीन खाजगी वाहने रस्त्यावर येऊन कोंडी पुन्हा होते",
+          "उड्डाणपुलांवर मेट्रो धावू शकत नाही"
+        ],
+        "en": [
+          "Because flyovers are poorly constructed",
+          "Because commuters dislike driving on flyovers",
+          "Because added road capacity attracts new private cars, recreating congestion",
+          "Because metro trains cannot cross flyovers"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "इंड्यूस्ड डिमांडमुळे रस्ते व पूल वाढवले तरी खाजगी वाहने वाढून कोंडी कायम राहते.",
+        "en": "Due to induced demand, extra road/flyover capacity invites more private traffic and congestion returns."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q018",
+      "section": "comprehension",
+      "group": "csat1-p4",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Urban Mobility & Cities",
+        "mr": "आकलन: नागरी वाहतूक व शहरे"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "उतारा ४ संदर्भ.\n\nप्रश्न १८: प्रवाशांना सार्वजनिक वाहतुकीकडे वळवण्यासाठी कोणती सुविधा विशेष प्रभावी ठरते असे उताऱ्यात म्हटले आहे?",
+        "en": "Passage 4 context.\n\nQ18: Which feature is specifically highlighted as encouraging commuters to shift to public transit?"
+      },
+      "options": {
+        "mr": [
+          "सर्व दुचाकींवर बंदी घालणे",
+          "खाजगी गाड्यांना मोफत पार्किंग देणे",
+          "महानगरातील उद्याने बंद करणे",
+          "एकसंध तिकीट प्रणाली आणि अखंड मल्टी-मोडल जोडणी"
+        ],
+        "en": [
+          "Banning all two-wheelers",
+          "Offering free parking for private cars",
+          "Closing public parks in metropolitan cities",
+          "Unified ticketing and seamless multi-modal connectivity"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "मेट्रो, रेल्वे, बस, पादचारी मार्गिका यांची अखंड जोडणी व एकसंध तिकीट प्रणाली यांचा स्पष्ट उल्लेख आहे.",
+        "en": "Seamless integration across transit modes plus unified ticketing is explicitly highlighted."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q019",
+      "section": "comprehension",
+      "group": "csat1-p4",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Urban Mobility & Cities",
+        "mr": "आकलन: नागरी वाहतूक व शहरे"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा ४ संदर्भ.\n\nप्रश्न १९: 'शेवटच्या टप्प्यातील पादचारी/सायकल मार्गिका' (Last-mile connectivity) का महत्त्वाच्या आहेत?",
+        "en": "Passage 4 context.\n\nQ19: Why are 'last-mile pedestrian/cycle corridors' important in the author's framework?"
+      },
+      "options": {
+        "mr": [
+          "ते मेट्रो किंवा बस स्थानकापासून घर/कार्यालयापर्यंतचा प्रवास अखंड करतात",
+          "ते केवळ क्रीडा स्पर्धांसाठी वापरले जातात",
+          "त्यामुळे रेल्वे रुळांची लांबी कमी होते",
+          "त्यामुळे टोल वसुली वाढते"
+        ],
+        "en": [
+          "They complete the commute seamlessly between transit stations and homes/offices",
+          "They are meant exclusively for sporting events",
+          "They shorten railway track lengths",
+          "They increase highway toll collection"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "सार्वजनिक वाहतूक यशस्वी होण्यासाठी स्थानकापासून अंतिम गंतव्यापर्यंतचा शेवटचा टप्पा पादचारी/सायकल मार्गाने जोडलेला असावा लागतो.",
+        "en": "Last-mile corridors bridge the gap between metro/bus stops and final destinations, making public transit practical."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q020",
+      "section": "comprehension",
+      "group": "csat1-p4",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Urban Mobility & Cities",
+        "mr": "आकलन: नागरी वाहतूक व शहरे"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा ४ संदर्भ.\n\nप्रश्न २०: या उताऱ्याचा मुख्य निष्कर्ष कोणता?",
+        "en": "Passage 4 context.\n\nQ20: What is the central takeaway of this passage?"
+      },
+      "options": {
+        "mr": [
+          "पुणे व मुंबईत मेट्रो सेवा आर्थिकदृष्ट्या अशक्य आहे",
+          "शहरी वाहतूक समस्येवर शाश्वत उपाय रस्ते रुंदीकरणात नसून एकात्मिक सार्वजनिक वाहतुकीत आहे",
+          "प्रत्येक घरात दोन कार असणे प्रगतीचे लक्षण आहे",
+          "वाहतूक नियोजनात पादचाऱ्यांचा विचार करू नये"
+        ],
+        "en": [
+          "Metro rail is financially impossible in Pune and Mumbai",
+          "Sustainable urban mobility lies in integrated public transit, not endless road widening",
+          "Two cars per household is the hallmark of urban progress",
+          "Pedestrians should be excluded from transport planning"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "उतारा स्पष्ट सांगतो की केवळ रस्ते/उड्डाणपूल न वाढवता एकात्मिक सार्वजनिक वाहतूक व्यवस्था निर्माण करणे हाच खरा उपाय आहे.",
+        "en": "The passage emphasizes integrated public transit over continuous road expansion."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q021",
+      "section": "comprehension",
+      "group": "csat1-p5",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Cooperative Economy",
+        "mr": "आकलन: सहकार चळवळ व ग्रामीण अर्थकारण"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा ५ (प्रश्न २१ ते २५): महाराष्ट्राच्या ग्रामीण अर्थव्यवस्थेत सहकार चळवळीने दूध संकलन, साखर कारखानदारी आणि पतपुरवठ्याच्या माध्यमातून ऐतिहासिक क्रांती घडवली. लहान शेतकऱ्यांना बाजारपेठेशी जोडण्याचे सामर्थ्य या रचनेत आहे. परंतु, काही संस्थांमध्ये व्यावसायिक व्यवस्थापनाचा अभाव, राजकीय हस्तक्षेप आणि लेखापरीक्षणातील दिरंगाई यामुळे आर्थिक अनियमितता वाढली. आधुनिक स्पर्धेत टिकायचे असेल तर सहकारी संस्थांनी डिजिटल पारदर्शकता, मूल्यवर्धित प्रक्रिया (Value Addition) आणि सदस्य-शेतकऱ्यांच्या प्रशिक्षणावर भर देणे गरजेचे आहे.\n\nप्रश्न २१: उताऱ्यानुसार महाराष्ट्रातील सहकार चळवळीने कोणत्या क्षेत्रांत मोलाची कामगिरी केली?",
+        "en": "Passage 5 (Q21–Q25): In Maharashtra's rural economy, the cooperative movement brought a historic transformation through milk procurement, sugar factories, and agricultural credit. This model has the strength to connect small farmers directly to markets. However, lack of professional management, political interference, and delayed audits in some institutions led to financial irregularities. To survive modern competition, cooperatives must focus on digital transparency, value-added processing, and training member-farmers.\n\nQ21: According to the passage, in which sectors did Maharashtra's cooperative movement achieve significant impact?"
+      },
+      "options": {
+        "mr": [
+          "माहिती तंत्रज्ञान आणि विमान वाहतूक",
+          "केवळ खनिज तेल शुद्धीकरण",
+          "दूध संकलन, साखर कारखानदारी आणि पतपुरवठा",
+          "परकीय चलन व्यापार"
+        ],
+        "en": [
+          "Information technology and civil aviation",
+          "Solely petroleum refining",
+          "Milk procurement, sugar factories, and agricultural credit",
+          "Foreign exchange trading"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "पहिल्या वाक्यात दूध संकलन, साखर कारखानदारी आणि पतपुरवठा या तीन क्षेत्रांचा स्पष्ट उल्लेख आहे.",
+        "en": "The first sentence highlights milk procurement, sugar factories, and credit."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q022",
+      "section": "comprehension",
+      "group": "csat1-p5",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Cooperative Economy",
+        "mr": "आकलन: सहकार चळवळ व ग्रामीण अर्थकारण"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा ५ संदर्भ.\n\nप्रश्न २२: काही सहकारी संस्थांमध्ये आर्थिक अनियमितता वाढण्यामागील कोणते कारण उताऱ्यात दिलेले नाही?",
+        "en": "Passage 5 context.\n\nQ22: Which of the following is NOT listed in the passage as a cause of financial irregularities in some cooperatives?"
+      },
+      "options": {
+        "mr": [
+          "व्यावसायिक व्यवस्थापनाचा अभाव",
+          "राजकीय हस्तक्षेप",
+          "लेखापरीक्षणातील दिरंगाई",
+          "शेतकऱ्यांची अतिरिक्त डिजिटल साक्षरता"
+        ],
+        "en": [
+          "Lack of professional management",
+          "Political interference",
+          "Delayed audits",
+          "Excessive digital literacy among farmers"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "उताऱ्यात व्यावसायिक व्यवस्थापनाचा अभाव, राजकीय हस्तक्षेप आणि लेखापरीक्षण दिरंगाई यांचा उल्लेख आहे; अतिरिक्त डिजिटल साक्षरतेचा नाही.",
+        "en": "Options (A), (B), and (C) are all mentioned; excessive digital literacy is not."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q023",
+      "section": "comprehension",
+      "group": "csat1-p5",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Cooperative Economy",
+        "mr": "आकलन: सहकार चळवळ व ग्रामीण अर्थकारण"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा ५ संदर्भ.\n\nप्रश्न २३: आधुनिक स्पर्धेत टिकण्यासाठी सहकारी संस्थांनी कोणती सुधारणा करणे गरजेचे आहे?",
+        "en": "Passage 5 context.\n\nQ23: What reforms do cooperatives need to survive modern market competition?"
+      },
+      "options": {
+        "mr": [
+          "डिजिटल पारदर्शकता, मूल्यवर्धित प्रक्रिया आणि सदस्य प्रशिक्षण",
+          "सदस्य-शेतकऱ्यांची संख्या कमी करणे",
+          "लेखापरीक्षण पूर्णपणे बंद करणे",
+          "केवळ कच्चा माल निर्यात करणे"
+        ],
+        "en": [
+          "Digital transparency, value-added processing, and member training",
+          "Reducing member-farmer participation",
+          "Abolishing financial audits",
+          "Exporting only unprocessed raw produce"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "उताऱ्याच्या शेवटच्या वाक्यात डिजिटल पारदर्शकता, मूल्यवर्धित प्रक्रिया आणि सदस्य प्रशिक्षण यांवर भर दिला आहे.",
+        "en": "The final sentence specifies digital transparency, value addition, and member-farmer training."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q024",
+      "section": "comprehension",
+      "group": "csat1-p5",
+      "topic": "passage-assumption",
+      "topicName": {
+        "en": "Comprehension: Cooperative Economy",
+        "mr": "आकलन: सहकार चळवळ व ग्रामीण अर्थकारण"
+      },
+      "difficulty": "hard",
+      "text": {
+        "mr": "उतारा ५ संदर्भ.\n\nप्रश्न २४: लहान शेतकऱ्यांसाठी सहकार रचना का उपयुक्त ठरते?",
+        "en": "Passage 5 context.\n\nQ24: Why is the cooperative model particularly valuable for small farmers?"
+      },
+      "options": {
+        "mr": [
+          "त्यामुळे जमिनीची मालकी शासनाकडे जाते",
+          "ती लहान उत्पादकांना एकत्र आणून बाजारपेठेशी जोडण्याचे सामर्थ्य देते",
+          "ती शेतीवरील पाऊस नियंत्रित करते",
+          "ती लहान शेतकऱ्यांना शेती सोडण्यास प्रवृत्त करते"
+        ],
+        "en": [
+          "It transfers land ownership to the state",
+          "It aggregates small producers and connects them directly to markets",
+          "It controls monsoon rainfall",
+          "It encourages small farmers to quit agriculture"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "लहान शेतकऱ्यांना बाजारपेठेशी जोडण्याचे सामर्थ्य या रचनेत आहे, असे उताऱ्यात म्हटले आहे.",
+        "en": "The passage notes that the cooperative structure has the strength to connect small farmers to markets."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q025",
+      "section": "comprehension",
+      "group": "csat1-p5",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Cooperative Economy",
+        "mr": "आकलन: सहकार चळवळ व ग्रामीण अर्थकारण"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "उतारा ५ संदर्भ.\n\nप्रश्न २५: 'मूल्यवर्धित प्रक्रिया' (Value Addition) म्हणजे या संदर्भात काय अभिप्रेत आहे?",
+        "en": "Passage 5 context.\n\nQ25: In this context, what does 'value addition' imply for agricultural cooperatives?"
+      },
+      "options": {
+        "mr": [
+          "उत्पादन प्रक्रिया पूर्णपणे बंद करणे",
+          "शेतीमालाची किंमत जबरदस्तीने शून्य करणे",
+          "कच्च्या कृषी मालावर प्रक्रिया करून अधिक उत्पन्न देणारी उत्पादने तयार करणे",
+          "शेतकऱ्यांकडून अतिरिक्त दंड आकारणे"
+        ],
+        "en": [
+          "Shutting down processing plants",
+          "Forcibly setting farm prices to zero",
+          "Processing raw farm produce into higher-value goods",
+          "Charging extra penalties from farmers"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "मूल्यवर्धित प्रक्रिया म्हणजे दूध/ऊस/शेतमालावर प्रक्रिया करून अधिक नफा देणारी उत्पादने तयार करणे.",
+        "en": "Value-added processing transforms raw commodities into higher-margin finished products."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q026",
+      "section": "comprehension",
+      "group": "csat1-p6",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Constitutional Morality",
+        "mr": "आकलन: संवैधानिक नैतिकता व शिक्षण"
+      },
+      "difficulty": "hard",
+      "text": {
+        "mr": "उतारा ६ (प्रश्न २६ ते ३०): लोकशाही केवळ पाच वर्षांनी होणाऱ्या निवडणुकांपुरती मर्यादित नसते; ती दैनंदिन संवादात, असहमतीच्या आदरात आणि कायद्याच्या राज्यात जिवंत राहते. डॉ. बाबासाहेब आंबेडकरांनी अधोरेखित केलेली 'संवैधानिक नैतिकता' (Constitutional Morality) ही स्वाभाविक नसून ती नागरिकांमध्ये जाणीवपूर्वक रुजवावी लागते. जेव्हा शिक्षण केवळ पाठांतरापुरते न राहता चिकित्सक विचार (Critical Thinking) आणि सहिष्णुता शिकवते, तेव्हाच भावी पिढी बहुसंख्याकवादाच्या आहारी न जाता संवैधानिक मूल्यांचे रक्षण करू शकते.\n\nप्रश्न २६: उताऱ्यानुसार लोकशाही कशामध्ये जिवंत राहते?",
+        "en": "Passage 6 (Q26–Q30): Democracy is not confined merely to elections held every five years; it thrives in everyday dialogue, respect for dissent, and the rule of law. 'Constitutional morality,' emphasized by Dr. B. R. Ambedkar, is not a natural sentiment—it must be consciously cultivated among citizens. Only when education moves beyond rote memorization to teach critical thinking and tolerance can future generations safeguard constitutional values without succumbing to majoritarianism.\n\nQ26: According to the passage, where does democracy truly thrive?"
+      },
+      "options": {
+        "mr": [
+          "केवळ पाच वर्षांनी होणाऱ्या निवडणुकांमध्ये",
+          "बहुसंख्याकवादाच्या पूर्ण अंमलबजावणीत",
+          "पाठांतरावर आधारित परीक्षा पद्धतीत",
+          "दैनंदिन संवाद, असहमतीचा आदर आणि कायद्याच्या राज्यात"
+        ],
+        "en": [
+          "Solely in five-yearly elections",
+          "In unchecked majoritarianism",
+          "In rote-memorization examinations",
+          "In everyday dialogue, respect for dissent, and the rule of law"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "लोकशाही दैनंदिन संवादात, असहमतीच्या आदरात आणि कायद्याच्या राज्यात जिवंत राहते, असे पहिल्या वाक्यात म्हटले आहे.",
+        "en": "The first sentence states democracy thrives in everyday dialogue, respect for dissent, and the rule of law."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q027",
+      "section": "comprehension",
+      "group": "csat1-p6",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Constitutional Morality",
+        "mr": "आकलन: संवैधानिक नैतिकता व शिक्षण"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा ६ संदर्भ.\n\nप्रश्न २७: 'संवैधानिक नैतिकता' बाबत खालीलपैकी कोणते विधान उताऱ्याशी सुसंगत आहे?",
+        "en": "Passage 6 context.\n\nQ27: Which statement about 'constitutional morality' aligns with the passage?"
+      },
+      "options": {
+        "mr": [
+          "ती जाणीवपूर्वक प्रयत्न व शिक्षणातून रुजवावी लागते",
+          "ती जन्मतः प्रत्येक व्यक्तीत आपोआप असते",
+          "तिचा शिक्षणाशी काहीही संबंध नाही",
+          "ती फक्त न्यायाधीशांची जबाबदारी आहे"
+        ],
+        "en": [
+          "It is not natural and must be consciously cultivated",
+          "It exists automatically by birth in every individual",
+          "It has no connection with education",
+          "It is solely the responsibility of judges"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "संवैधानिक नैतिकता स्वाभाविक नसून ती नागरिकांमध्ये जाणीवपूर्वक रुजवावी लागते, असे उताऱ्यात स्पष्ट आहे.",
+        "en": "The passage notes constitutional morality is not a natural sentiment and must be consciously cultivated."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q028",
+      "section": "comprehension",
+      "group": "csat1-p6",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Constitutional Morality",
+        "mr": "आकलन: संवैधानिक नैतिकता व शिक्षण"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा ६ संदर्भ.\n\nप्रश्न २८: संवैधानिक मूल्यांचे रक्षण करण्यासाठी शिक्षण पद्धतीत कोणता बदल अपेक्षित आहे?",
+        "en": "Passage 6 context.\n\nQ28: What shift in education is needed to safeguard constitutional values?"
+      },
+      "options": {
+        "mr": [
+          "केवळ तांत्रिक विषयांनाच प्राधान्य देणे",
+          "पाठांतराऐवजी चिकित्सक विचार व सहिष्णुता शिकवणे",
+          "सर्व चर्चासत्रे बंद करणे",
+          "इतिहास विषय अभ्यासक्रमातून काढून टाकणे"
+        ],
+        "en": [
+          "Focusing exclusively on technical subjects",
+          "Moving beyond rote learning to teach critical thinking and tolerance",
+          "Cancelling classroom debates",
+          "Removing history from the curriculum"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "शिक्षणाने पाठांतरापलीकडे जाऊन चिकित्सक विचार आणि सहिष्णुता शिकवावी, असा स्पष्ट मुद्दा मांडला आहे.",
+        "en": "The passage highlights moving beyond rote learning to cultivate critical thinking and tolerance."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q029",
+      "section": "comprehension",
+      "group": "csat1-p6",
+      "topic": "passage-assumption",
+      "topicName": {
+        "en": "Comprehension: Constitutional Morality",
+        "mr": "आकलन: संवैधानिक नैतिकता व शिक्षण"
+      },
+      "difficulty": "hard",
+      "text": {
+        "mr": "उतारा ६ संदर्भ.\n\nप्रश्न २९: 'असहमतीचा आदर' यातून लोकशाहीबद्दल कोणते तत्त्व सूचित होते?",
+        "en": "Passage 6 context.\n\nQ29: What democratic principle is implied by 'respect for dissent'?"
+      },
+      "options": {
+        "mr": [
+          "निवडणुकांनंतर चर्चा करण्याची गरज नसते",
+          "प्रत्येक नागरिकाने नेहमी शासनाशी सहमत असावे",
+          "अल्पमतातील किंवा भिन्न विचारांना शांततामय अभिव्यक्तीचा अधिकार असतो",
+          "कायद्यापेक्षा वैयक्तिक मते श्रेष्ठ असतात"
+        ],
+        "en": [
+          "Public debate is unnecessary once elections conclude",
+          "Every citizen must always agree with the ruling government",
+          "Minority or differing viewpoints deserve space for peaceful expression",
+          "Personal opinions override the rule of law"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "असहमतीचा आदर म्हणजे भिन्न किंवा विरोधी मतांनाही लोकशाहीत स्थान असणे होय.",
+        "en": "Respecting dissent means protecting space for peaceful differing and minority viewpoints."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q030",
+      "section": "comprehension",
+      "group": "csat1-p6",
+      "topic": "passage-title",
+      "topicName": {
+        "en": "Comprehension: Constitutional Morality",
+        "mr": "आकलन: संवैधानिक नैतिकता व शिक्षण"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "उतारा ६ संदर्भ.\n\nप्रश्न ३०: खालीलपैकी कोणता संदेश उताऱ्याचा मुख्य गाभा आहे?",
+        "en": "Passage 6 context.\n\nQ30: Which statement best summarizes the core message of the passage?"
+      },
+      "options": {
+        "mr": [
+          "निवडणुका लोकशाहीसाठी निरुपयोगी आहेत",
+          "पाठांतर हीच सर्वोत्तम शिक्षणपद्धती आहे",
+          "डॉ. आंबेडकरांनी निवडणुकांना विरोध केला होता",
+          "सजग शिक्षण व संवैधानिक नैतिकतेशिवाय लोकशाही केवळ औपचारिक ठरते"
+        ],
+        "en": [
+          "Elections are useless for democracy",
+          "Rote memorization is the best pedagogical method",
+          "Dr. Ambedkar opposed holding elections",
+          "Without critical education and constitutional morality, democracy remains merely procedural"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "निवडणुकांपलीकडे संवैधानिक नैतिकता आणि चिकित्सक शिक्षण लोकशाही टिकवते, हा मुख्य आशय आहे.",
+        "en": "The passage argues democracy requires constitutional morality and critical education beyond mere elections."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q031",
+      "section": "reasoning",
+      "topic": "coding-decoding",
+      "topicName": {
+        "en": "Coding & Decoding",
+        "mr": "सांकेतिक भाषा"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "एका सांकेतिक भाषेत 'NAGPUR' हा शब्द 'OBHQVS' असा लिहिला जातो, तर त्याच सांकेतिक भाषेत 'WARDHA' हा शब्द कसा लिहिला जाईल?",
+        "en": "In a certain code language, 'NAGPUR' is written as 'OBHQVS'. How will 'WARDHA' be written in the same code?"
+      },
+      "options": {
+        "mr": [
+          "XBSEIB",
+          "XBSFIB",
+          "YBSFIB",
+          "XCRFIB"
+        ],
+        "en": [
+          "XBSEIB",
+          "XBSFIB",
+          "YBSFIB",
+          "XCRFIB"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "प्रत्येक अक्षरात +1 केले आहे: N+1=O, A+1=B, G+1=H, P+1=Q, U+1=V, R+1=S. त्याचप्रमाणे W+1=X, A+1=B, R+1=S, D+1=E, H+1=I, A+1=B → XBSEIB.",
+        "en": "Each letter shifts by +1: W→X, A→B, R→S, D→E, H→I, A→B, giving XBSEIB."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q032",
+      "section": "reasoning",
+      "topic": "number-series",
+      "topicName": {
+        "en": "Number Series",
+        "mr": "संख्या मालिका"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "पुढील संख्या मालिकेत प्रश्नचिन्हाच्या (?) जागी कोणती संख्या येईल?\n5, 11, 23, 47, 95, ?",
+        "en": "What number should replace the question mark (?) in the series?\n5, 11, 23, 47, 95, ?"
+      },
+      "options": {
+        "mr": [
+          "189",
+          "191",
+          "190",
+          "193"
+        ],
+        "en": [
+          "189",
+          "191",
+          "190",
+          "193"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "नियम: (मागील संख्या × 2) + 1. 5×2+1=11; 11×2+1=23; 23×2+1=47; 47×2+1=95; म्हणून 95×2+1 = 191.",
+        "en": "Rule: (previous × 2) + 1. Thus 95 × 2 + 1 = 191."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q033",
+      "section": "reasoning",
+      "topic": "syllogism",
+      "topicName": {
+        "en": "Syllogisms",
+        "mr": "अनुमान व तर्क (Syllogism)"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "विधाने:\n1. सर्व नद्या तलाव आहेत.\n2. काही तलाव समुद्र आहेत.\n\nनिष्कर्ष:\nI. काही नद्या समुद्र आहेत.\nII. काही समुद्र तलाव आहेत.",
+        "en": "Statements:\n1. All rivers are lakes.\n2. Some lakes are seas.\n\nConclusions:\nI. Some rivers are seas.\nII. Some seas are lakes."
+      },
+      "options": {
+        "mr": [
+          "फक्त निष्कर्ष I बरोबर",
+          "फक्त निष्कर्ष II बरोबर",
+          "I व II दोन्ही बरोबर",
+          "दोन्हीपैकी एकही नाही"
+        ],
+        "en": [
+          "Only Conclusion I follows",
+          "Only Conclusion II follows",
+          "Both I and II follow",
+          "Neither I nor II follows"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "'काही तलाव समुद्र आहेत' यावरून 'काही समुद्र तलाव आहेत' (II) निश्चित निघते. परंतु नद्या व समुद्र यांच्यात थेट संबंध निश्चित नाही (I असत्य).",
+        "en": "'Some lakes are seas' directly implies 'Some seas are lakes' (II). No definite link exists between rivers and seas (I does not follow)."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q034",
+      "section": "reasoning",
+      "topic": "blood-relations",
+      "topicName": {
+        "en": "Blood Relations",
+        "mr": "नातेसंबंध"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "एका छायाचित्राकडे बोट दाखवून प्रिया म्हणाली, 'हा माझ्या आजोबांच्या एकुलत्या एक मुलाचा मुलगा आहे.' जर प्रियाला एकच भाऊ असेल, तर त्या छायाचित्रातील व्यक्ती प्रियाची कोण आहे?",
+        "en": "Pointing to a photograph, Priya said, 'He is the son of my grandfather's only son.' If Priya has only one sibling (a brother), how is the person in the photograph related to Priya?"
+      },
+      "options": {
+        "mr": [
+          "चुलत भाऊ",
+          "मामा",
+          "भाऊ",
+          "पुतण्या"
+        ],
+        "en": [
+          "Cousin",
+          "Maternal Uncle",
+          "Brother",
+          "Nephew"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "आजोबांचा एकुलता एक मुलगा म्हणजे प्रियाचे वडील. वडिलांचा मुलगा म्हणजे प्रियाचा भाऊ.",
+        "en": "Grandfather's only son = Priya's father. Father's son = Priya's brother."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q035",
+      "section": "reasoning",
+      "topic": "direction-sense",
+      "topicName": {
+        "en": "Direction Sense",
+        "mr": "दिशाज्ञान"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "रोहन उत्तरेकडे 8 किमी चालतो, नंतर उजवीकडे वळून 6 किमी चालतो. सुरुवातीच्या ठिकाणापासून तो आता किती अंतरावर व कोणत्या दिशेला आहे?",
+        "en": "Rohan walks 8 km north, then turns right and walks 6 km. How far and in which direction is he from his starting point?"
+      },
+      "options": {
+        "mr": [
+          "14 किमी, ईशान्य",
+          "12 किमी, पूर्व",
+          "10 किमी, वायव्य",
+          "10 किमी, ईशान्य"
+        ],
+        "en": [
+          "14 km, North-East",
+          "12 km, East",
+          "10 km, North-West",
+          "10 km, North-East"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "पायथागोरस प्रमेयानुसार अंतर = √(8² + 6²) = √(64 + 36) = √100 = 10 किमी, आणि दिशा उत्तर व पूर्व दरम्यान म्हणजे ईशान्य.",
+        "en": "By Pythagoras theorem, distance = √(8² + 6²) = √100 = 10 km, and direction is North-East."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q036",
+      "section": "reasoning",
+      "topic": "seating-arrangement",
+      "topicName": {
+        "en": "Seating Arrangement",
+        "mr": "बैठक व्यवस्था"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "A, B, C, D आणि E हे पाच मित्र एका रांगेत उत्तरेकडे तोंड करून बसले आहेत. C हा मध्यभागी बसला आहे. A हा E च्या लगेच डावीकडे आहे. B हा एका टोकावर असून C च्या शेजारी नाही. तर उजव्या टोकावर कोण बसले आहे? (जर E हा मध्यभागी नाही आणि B हा डाव्या टोकावर असेल तर)",
+        "en": "Five friends A, B, C, D, and E sit in a row facing North. C is in the exact middle. B sits at the extreme left end and is not adjacent to C. E sits to the immediate right of A. Who sits at the extreme right end?"
+      },
+      "options": {
+        "mr": [
+          "E",
+          "D",
+          "A",
+          "C"
+        ],
+        "en": [
+          "E",
+          "D",
+          "A",
+          "C"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "5 जागा: 1=B, 3=C. B नंतर जागा 2 वर D येईल (कारण A-E जोडी एकत्र बसायची आहे: E हा A च्या लगेच उजवीकडे). म्हणून क्रम B, D, C, A, E असा होतो. उजव्या टोकावर E आहे.",
+        "en": "Positions 1–5: 1=B, 3=C. The pair (A, E) must occupy positions 4 and 5, leaving 2=D. Order: B, D, C, A, E. So E is at the extreme right."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q037",
+      "section": "reasoning",
+      "topic": "statement-assumption",
+      "topicName": {
+        "en": "Statement & Assumption",
+        "mr": "विधान व गृहीतक"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "विधान: 'शहरातील हवेचे प्रदूषण कमी करण्यासाठी महानगरपालिकेने जुन्या डिझेल बसेसऐवजी इलेक्ट्रिक बसेस सुरू करण्याचा निर्णय घेतला.'\n\nगृहीतके:\nI. इलेक्ट्रिक बसेस जुन्या डिझेल बसेसपेक्षा कमी प्रदूषण करतात.\nII. नागरिक आता पूर्णपणे सायकल वापरणे बंद करतील.",
+        "en": "Statement: 'To reduce air pollution in the city, the municipal corporation decided to replace old diesel buses with electric buses.'\n\nAssumptions:\nI. Electric buses cause less air pollution than old diesel buses.\nII. Citizens will now completely stop using bicycles."
+      },
+      "options": {
+        "mr": [
+          "फक्त गृहीतक I अंतर्निहित आहे",
+          "फक्त गृहीतक II अंतर्निहित आहे",
+          "I व II दोन्ही अंतर्निहित आहेत",
+          "दोन्हीपैकी एकही नाही"
+        ],
+        "en": [
+          "Only Assumption I is implicit",
+          "Only Assumption II is implicit",
+          "Both I and II are implicit",
+          "Neither I nor II is implicit"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "प्रदूषण कमी करण्यासाठी इलेक्ट्रिक बसेस आणल्या, यामागे त्या कमी प्रदूषण करतात (I) हे स्पष्ट गृहीतक आहे. सायकलींबाबत कोणतेही गृहीतक नाही.",
+        "en": "Replacing diesel buses with electric ones to cut pollution assumes electric buses pollute less (I). II is unrelated."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q038",
+      "section": "reasoning",
+      "topic": "calendar",
+      "topicName": {
+        "en": "Calendar & Clocks",
+        "mr": "कॅलेंडर व घड्याळ"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "जर 15 ऑगस्ट 2024 रोजी गुरुवार होता, तर 15 ऑगस्ट 2026 रोजी कोणता वार असेल?",
+        "en": "If 15 August 2024 was a Thursday, what day of the week will 15 August 2026 be?"
+      },
+      "options": {
+        "mr": [
+          "शुक्रवार",
+          "शनिवार",
+          "रविवार",
+          "सोमवार"
+        ],
+        "en": [
+          "Friday",
+          "Saturday",
+          "Sunday",
+          "Monday"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "15 ऑगस्ट 2024 ते 15 ऑगस्ट 2025: 1 सामान्य वर्ष (फेब्रुवारी 2025 साधारण) = +1 दिवस (शुक्रवार). 15 ऑगस्ट 2025 ते 15 ऑगस्ट 2026: +1 दिवस = शनिवार.",
+        "en": "Both 2025 and 2026 are non-leap years after Feb 2024, so +1 + 1 = +2 days from Thursday → Saturday."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q039",
+      "section": "reasoning",
+      "topic": "clock",
+      "topicName": {
+        "en": "Calendar & Clocks",
+        "mr": "कॅलेंडर व घड्याळ"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "दुपारी 3 वाजून 30 मिनिटांनी घड्याळाच्या तास काटा व मिनिट काटा यांमधील लहान कोन किती अंशाचा असेल?",
+        "en": "What is the smaller angle between the hour hand and the minute hand of a clock at 3:30 PM?"
+      },
+      "options": {
+        "mr": [
+          "90°",
+          "82.5°",
+          "75°",
+          "60°"
+        ],
+        "en": [
+          "90°",
+          "82.5°",
+          "75°",
+          "60°"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "सूत्र: |30H − 5.5M| = |30(3) − 5.5(30)| = |90 − 165| = 75°.",
+        "en": "Formula: |30H − 5.5M| = |30×3 − 5.5×30| = |90 − 165| = 75°."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q040",
+      "section": "reasoning",
+      "topic": "ranking-order",
+      "topicName": {
+        "en": "Order & Ranking",
+        "mr": "क्रम व स्थान"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "45 विद्यार्थ्यांच्या वर्गात अमितचा क्रमांक वरून 16 वा आहे, तर खालून त्याचा क्रमांक कितवा असेल?",
+        "en": "In a class of 45 students, Amit's rank from the top is 16th. What is his rank from the bottom?"
+      },
+      "options": {
+        "mr": [
+          "29 वा",
+          "28 वा",
+          "31 वा",
+          "30 वा"
+        ],
+        "en": [
+          "29th",
+          "28th",
+          "31st",
+          "30th"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "खालून क्रमांक = एकूण विद्यार्थी − वरून क्रमांक + 1 = 45 − 16 + 1 = 30 वा.",
+        "en": "Rank from bottom = 45 − 16 + 1 = 30th."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q041",
+      "section": "reasoning",
+      "topic": "venn-diagram",
+      "topicName": {
+        "en": "Venn Diagrams",
+        "mr": "वेन आकृत्या"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "60 उमेदवारांच्या गटात 35 जण मराठी बोलतात, 30 जण इंग्रजी बोलतात आणि प्रत्येकजण यापैकी किमान एक भाषा बोलतो. तर दोन्ही भाषा बोलणारे किती उमेदवार आहेत?",
+        "en": "In a group of 60 candidates, 35 speak Marathi, 30 speak English, and everyone speaks at least one of the two languages. How many speak both languages?"
+      },
+      "options": {
+        "mr": [
+          "5",
+          "10",
+          "15",
+          "8"
+        ],
+        "en": [
+          "5",
+          "10",
+          "15",
+          "8"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "n(M ∩ E) = n(M) + n(E) − n(M ∪ E) = 35 + 30 − 60 = 5.",
+        "en": "Both = 35 + 30 − 60 = 5."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q042",
+      "section": "reasoning",
+      "topic": "letter-series",
+      "topicName": {
+        "en": "Alphabet Series",
+        "mr": "अक्षर मालिका"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "पुढील अक्षर मालिकेत प्रश्नचिन्हाच्या (?) जागी कोणता गट येईल?\nAZ, CX, EV, GT, ?",
+        "en": "Which letter pair replaces the question mark (?) in the series?\nAZ, CX, EV, GT, ?"
+      },
+      "options": {
+        "mr": [
+          "IQ",
+          "IR",
+          "JR",
+          "HS"
+        ],
+        "en": [
+          "IQ",
+          "IR",
+          "JR",
+          "HS"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "पहिले अक्षर +2 ने पुढे (A, C, E, G, I) आणि दुसरे अक्षर −2 ने मागे (Z, X, V, T, R). म्हणून IR.",
+        "en": "First letter advances +2 (A, C, E, G, I); second moves −2 (Z, X, V, T, R), giving IR."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q043",
+      "section": "reasoning",
+      "topic": "puzzles",
+      "topicName": {
+        "en": "Analytical Puzzle",
+        "mr": "विश्लेषणात्मक कोडे"
+      },
+      "difficulty": "hard",
+      "text": {
+        "mr": "चार पुस्तके — इतिहास, भूगोल, अर्थशास्त्र व राज्यशास्त्र — एकावर एक ठेवली आहेत. इतिहास सर्वात तळाशी नाही. राज्यशास्त्र हे भूगोलाच्या लगेच वर आहे. अर्थशास्त्र सर्वात वरच्या बाजूला आहे. तर सर्वात तळाशी कोणते पुस्तक आहे?",
+        "en": "Four books—History, Geography, Economics, and Polity—are stacked one above another. History is not at the bottom. Polity is immediately above Geography. Economics is at the very top. Which book is at the bottom?"
+      },
+      "options": {
+        "mr": [
+          "इतिहास",
+          "राज्यशास्त्र",
+          "भूगोल",
+          "अर्थशास्त्र"
+        ],
+        "en": [
+          "History",
+          "Polity",
+          "Geography",
+          "Economics"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "वरून खाली क्रम: 1=अर्थशास्त्र. राज्यशास्त्र व भूगोल जोडीने आहेत, आणि इतिहास तळाशी नाही; म्हणून 2=इतिहास, 3=राज्यशास्त्र, 4=भूगोल.",
+        "en": "Top to bottom: 1=Economics, 2=History (since not at bottom), 3=Polity, 4=Geography."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q044",
+      "section": "reasoning",
+      "topic": "data-sufficiency",
+      "topicName": {
+        "en": "Data Sufficiency",
+        "mr": "माहितीची पुरेसेपणा"
+      },
+      "difficulty": "hard",
+      "text": {
+        "mr": "प्रश्न: P, Q आणि R या तीन व्यक्तींपैकी सर्वात उंच कोण आहे?\nविधान I: P हा Q पेक्षा उंच आहे.\nविधान II: R हा P पेक्षा ठेंगणा आहे.",
+        "en": "Question: Who among P, Q, and R is the tallest?\nStatement I: P is taller than Q.\nStatement II: R is shorter than P."
+      },
+      "options": {
+        "mr": [
+          "फक्त विधान I पुरेसे आहे",
+          "फक्त विधान II पुरेसे आहे",
+          "I आणि II दोन्ही मिळून पुरेसे आहेत",
+          "दोन्ही विधाने मिळूनही उत्तर मिळत नाही"
+        ],
+        "en": [
+          "Statement I alone is sufficient",
+          "Statement II alone is sufficient",
+          "Both I and II together are sufficient",
+          "Both statements together are insufficient"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "विधान I वरून P > Q आणि II वरून P > R. दोन्हीवरून P हा Q आणि R दोघांपेक्षा उंच म्हणजेच सर्वात उंच आहे.",
+        "en": "From I, P > Q; from II, P > R. Together they prove P is the tallest."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q045",
+      "section": "reasoning",
+      "topic": "statement-course-of-action",
+      "topicName": {
+        "en": "Course of Action",
+        "mr": "उपाययोजना (Course of Action)"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "विधान: 'गेल्या तीन महिन्यांत राज्य महामार्गावर रात्रीच्या वेळी रस्ते अपघातांचे प्रमाण वाढले आहे.'\n\nउपाययोजना:\nI. अपघातप्रवण वळणांवर रिफ्लेक्टर, स्ट्रीट लाईट व चेतावणी फलक तात्काळ बसवावेत.\nII. रात्री सर्व राज्य महामार्ग वाहतुकीसाठी कायमचे बंद करावेत.",
+        "en": "Statement: 'Road accidents at night on the state highway have risen sharply over the last three months.'\n\nCourses of Action:\nI. Install reflectors, streetlights, and warning signage at accident-prone curves immediately.\nII. Permanently close all state highways to night traffic."
+      },
+      "options": {
+        "mr": [
+          "फक्त I योग्य आहे",
+          "फक्त II योग्य आहे",
+          "I व II दोन्ही योग्य आहेत",
+          "दोन्ही अयोग्य आहेत"
+        ],
+        "en": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither follows"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "पायाभूत सुविधा व सुरक्षितता उपाय (I) व्यवहार्य व प्रभावी आहेत; संपूर्ण महामार्ग बंद करणे (II) अव्यवहार्य आहे.",
+        "en": "Improving visibility and signage (I) is practical; shutting down highways permanently (II) is extreme and impractical."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q046",
+      "section": "reasoning",
+      "topic": "analogy",
+      "topicName": {
+        "en": "Analogy",
+        "mr": "समसंबंध"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "जसे 'रक्तदाब : स्फिग्मोमॅनोमीटर' तसे 'भूकंप : ?' या संबंधातील योग्य पर्याय निवडा.",
+        "en": "Select the correct option matching the analogy: 'Blood Pressure : Sphygmomanometer :: Earthquake : ?'"
+      },
+      "options": {
+        "mr": [
+          "बॅरोमीटर",
+          "अॅनिमोमीटर",
+          "हायग्रोमीटर",
+          "सिस्मोग्राफ"
+        ],
+        "en": [
+          "Barometer",
+          "Anemometer",
+          "Hygrometer",
+          "Seismograph"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "रक्तदाब मोजण्याचे उपकरण स्फिग्मोमॅनोमीटर आहे, तर भूकंपाच्या लहरी मोजण्याचे उपकरण सिस्मोग्राफ आहे.",
+        "en": "Sphygmomanometer measures blood pressure; Seismograph records earthquake waves."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q047",
+      "section": "reasoning",
+      "topic": "cube-dice",
+      "topicName": {
+        "en": "Cube & Dice",
+        "mr": "घन व फासा"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "एका पांढऱ्या रंगाच्या 3 सेमी बाजू असलेल्या मोठ्या घनाला सर्व बाजूंनी लाल रंग दिला. नंतर त्याचे 1 सेमी बाजू असलेले लहान घन कापले. तर एकाही बाजूला लाल रंग नसलेले किती लहान घन मिळतील?",
+        "en": "A 3 cm cube is painted red on all six faces and then cut into 1 cm smaller cubes. How many smaller cubes have NO face painted red?"
+      },
+      "options": {
+        "mr": [
+          "1",
+          "0",
+          "6",
+          "8"
+        ],
+        "en": [
+          "1",
+          "0",
+          "6",
+          "8"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "n = 3/1 = 3. एकाही बाजूला रंग नसलेले घन = (n − 2)³ = (3 − 2)³ = 1³ = 1.",
+        "en": "With n = 3, unpainted interior cubes = (n − 2)³ = (3 − 2)³ = 1."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q048",
+      "section": "reasoning",
+      "topic": "mathematical-operations",
+      "topicName": {
+        "en": "Mathematical Operations",
+        "mr": "गणितीय क्रिया"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "जर '+' म्हणजे '×', '−' म्हणजे '+', '×' म्हणजे '÷' आणि '÷' म्हणजे '−' असेल, तर खालील पदावलीची किंमत काढा:\n16 ÷ 4 × 2 + 5 − 3",
+        "en": "If '+' means '×', '−' means '+', '×' means '÷', and '÷' means '−', evaluate:\n16 ÷ 4 × 2 + 5 − 3"
+      },
+      "options": {
+        "mr": [
+          "11",
+          "9",
+          "13",
+          "7"
+        ],
+        "en": [
+          "11",
+          "9",
+          "13",
+          "7"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "चिन्हे बदलल्यावर: 16 − 4 ÷ 2 × 5 + 3 = 16 − (2 × 5) + 3 = 16 − 10 + 3 = 9.",
+        "en": "Substituting signs: 16 − 4 ÷ 2 × 5 + 3 = 16 − 10 + 3 = 9."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q049",
+      "section": "reasoning",
+      "topic": "odd-one-out",
+      "topicName": {
+        "en": "Odd One Out",
+        "mr": "वेगळा घटक ओळखा"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "खालील चार संख्यांपैकी गटात न बसणारी वेगळी संख्या कोणती?\n27, 64, 125, 144",
+        "en": "Find the odd number out among the four options:\n27, 64, 125, 144"
+      },
+      "options": {
+        "mr": [
+          "27",
+          "64",
+          "144",
+          "125"
+        ],
+        "en": [
+          "27",
+          "64",
+          "144",
+          "125"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "27=3³, 64=4³, 125=5³ हे सर्व पूर्ण घन आहेत; परंतु 144 = 12² हा पूर्ण वर्ग आहे (पूर्ण घन नाही).",
+        "en": "27 (3³), 64 (4³), and 125 (5³) are perfect cubes, while 144 (12²) is not a perfect cube."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q050",
+      "section": "reasoning",
+      "topic": "syllogism",
+      "topicName": {
+        "en": "Logical Deduction",
+        "mr": "तार्किक निष्कर्ष"
+      },
+      "difficulty": "hard",
+      "text": {
+        "mr": "विधान: 'केवळ तेच अधिकारी पदोन्नतीस पात्र आहेत ज्यांनी किमान ५ वर्षे सेवा पूर्ण केली आहे आणि विभागीय परीक्षा उत्तीर्ण केली आहे.'\nA ने ६ वर्षे सेवा पूर्ण केली आहे पण विभागीय परीक्षा दिलेली नाही. B ने ४ वर्षे सेवा पूर्ण केली आहे पण परीक्षा उत्तीर्ण केली आहे.\n\nनिष्कर्ष:",
+        "en": "Rule: 'Only officers who have completed at least 5 years of service AND passed the departmental exam are eligible for promotion.'\nA has completed 6 years of service but has not taken the departmental exam. B has completed 4 years of service and passed the exam.\n\nWhich conclusion holds?"
+      },
+      "options": {
+        "mr": [
+          "फक्त A पात्र आहे",
+          "फक्त B पात्र आहे",
+          "A व B दोघेही पात्र आहेत",
+          "A आणि B दोघेही पात्र नाहीत"
+        ],
+        "en": [
+          "Only A is eligible",
+          "Only B is eligible",
+          "Both A and B are eligible",
+          "Neither A nor B is eligible"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "पात्रतेसाठी दोन्ही अटी पूर्ण होणे आवश्यक आहे. A कडे परीक्षा नाही आणि B कडे ५ वर्षे सेवा नाही. म्हणून दोघेही पात्र नाहीत.",
+        "en": "Both conditions are mandatory: A lacks the exam, and B lacks 5 years of service. Neither is eligible."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q051",
+      "section": "quant",
+      "topic": "number-system",
+      "topicName": {
+        "en": "Number System",
+        "mr": "संख्या पद्धती"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "दोन संख्यांचा लसावि (LCM) 180 आणि मसावि (HCF) 15 आहे. जर त्यापैकी एक संख्या 45 असेल, तर दुसरी संख्या कोणती?",
+        "en": "The LCM of two numbers is 180 and their HCF is 15. If one of the numbers is 45, what is the other number?"
+      },
+      "options": {
+        "mr": [
+          "45",
+          "90",
+          "75",
+          "60"
+        ],
+        "en": [
+          "45",
+          "90",
+          "75",
+          "60"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "पहिली संख्या × दुसरी संख्या = लसावि × मसावि → 45 × x = 180 × 15 → x = (180 × 15) / 45 = 60.",
+        "en": "Product of numbers = LCM × HCF → 45 × x = 180 × 15 → x = 60."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q052",
+      "section": "quant",
+      "topic": "percentage",
+      "topicName": {
+        "en": "Percentages",
+        "mr": "शेकडेवारी"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "एका गावाची लोकसंख्या पहिल्या वर्षी 10% ने वाढते आणि दुसऱ्या वर्षी 10% ने कमी होते. दोन वर्षांनंतर लोकसंख्येत निव्वळ किती टक्के बदल होईल?",
+        "en": "The population of a village increases by 10% in the first year and decreases by 10% in the second year. What is the net percentage change after two years?"
+      },
+      "options": {
+        "mr": [
+          "1% घट",
+          "1% वाढ",
+          "0% (कोणताही बदल नाही)",
+          "2% घट"
+        ],
+        "en": [
+          "1% decrease",
+          "1% increase",
+          "0% (No change)",
+          "2% decrease"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "सलग बदल = +10 − 10 + (10 × −10)/100 = −1% म्हणजे 1% घट.",
+        "en": "Net change = +10 − 10 − (10×10)/100 = −1%, i.e., 1% decrease."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q053",
+      "section": "quant",
+      "topic": "profit-loss",
+      "topicName": {
+        "en": "Profit & Loss",
+        "mr": "नफा व तोटा"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "एक दुकानदार 20 वस्तूंच्या खरेदी किमतीएवढ्या किमतीत 16 वस्तू विकतो. तर त्याला होणारा नफा टक्केवारीत किती?",
+        "en": "A shopkeeper sells 16 articles at the cost price of 20 articles. What is his profit percentage?"
+      },
+      "options": {
+        "mr": [
+          "20%",
+          "25%",
+          "16%",
+          "30%"
+        ],
+        "en": [
+          "20%",
+          "25%",
+          "16%",
+          "30%"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "नफा % = [(20 − 16) / 16] × 100 = (4/16) × 100 = 25%.",
+        "en": "Profit % = [(20 − 16) / 16] × 100 = 25%."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q054",
+      "section": "quant",
+      "topic": "ratio-proportion",
+      "topicName": {
+        "en": "Ratio & Proportion",
+        "mr": "गुणोत्तर व प्रमाण"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "₹ 3,600 ही रक्कम A, B आणि C यांच्यात अनुक्रमे 2 : 3 : 4 या प्रमाणात वाटली, तर B ला C पेक्षा किती रुपये कमी मिळतील?",
+        "en": "If ₹ 3,600 is divided among A, B, and C in the ratio 2 : 3 : 4, how much less does B get compared to C?"
+      },
+      "options": {
+        "mr": [
+          "₹ 1,200",
+          "₹ 800",
+          "₹ 400",
+          "₹ 600"
+        ],
+        "en": [
+          "₹ 1,200",
+          "₹ 800",
+          "₹ 400",
+          "₹ 600"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "एकूण भाग = 2 + 3 + 4 = 9. 1 भाग = 3600 / 9 = ₹ 400. C − B = 4 − 3 = 1 भाग = ₹ 400.",
+        "en": "Total parts = 9, so 1 part = 3600/9 = ₹ 400. Difference (C − B) = 4 − 3 = 1 part = ₹ 400."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q055",
+      "section": "quant",
+      "topic": "time-work",
+      "topicName": {
+        "en": "Time & Work",
+        "mr": "काळ, काम, वेग"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "A एक काम 12 दिवसांत पूर्ण करतो आणि B तेच काम 18 दिवसांत पूर्ण करतो. दोघांनी मिळून 4 दिवस काम केले, तर कामाचा किती भाग शिल्लक राहील?",
+        "en": "A can complete a piece of work in 12 days and B can complete it in 18 days. If both work together for 4 days, what fraction of the work remains unfinished?"
+      },
+      "options": {
+        "mr": [
+          "5/9",
+          "2/3",
+          "1/3",
+          "4/9"
+        ],
+        "en": [
+          "5/9",
+          "2/3",
+          "1/3",
+          "4/9"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "दोघांचे 1 दिवसाचे काम = 1/12 + 1/18 = 5/36. 4 दिवसांत पूर्ण काम = 4 × (5/36) = 20/36 = 5/9. शिल्लक = 1 − 5/9 = 4/9.",
+        "en": "1-day combined work = 1/12 + 1/18 = 5/36. In 4 days = 20/36 = 5/9. Remaining = 1 − 5/9 = 4/9."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q056",
+      "section": "quant",
+      "topic": "speed-distance",
+      "topicName": {
+        "en": "Speed, Time & Distance",
+        "mr": "वेग, वेळ व अंतर"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "240 मीटर लांबीची एक रेल्वे 72 किमी/तास वेगाने धावते. ती 160 मीटर लांबीचा पूल किती सेकंदांत ओलांडेल?",
+        "en": "A 240-metre-long train runs at 72 km/h. How many seconds will it take to cross a 160-metre-long bridge?"
+      },
+      "options": {
+        "mr": [
+          "20 सेकंद",
+          "15 सेकंद",
+          "24 सेकंद",
+          "18 सेकंद"
+        ],
+        "en": [
+          "20 seconds",
+          "15 seconds",
+          "24 seconds",
+          "18 seconds"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "वेग = 72 × (5/18) = 20 मी/सेकंद. एकूण अंतर = 240 + 160 = 400 मीटर. वेळ = 400 / 20 = 20 सेकंद.",
+        "en": "Speed = 72 × 5/18 = 20 m/s. Total distance = 240 + 160 = 400 m. Time = 400/20 = 20 s."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q057",
+      "section": "quant",
+      "topic": "average",
+      "topicName": {
+        "en": "Averages",
+        "mr": "सरासरी"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "5 संख्यांची सरासरी 28 आहे. त्यातून एक संख्या वगळल्यास उर्वरित 4 संख्यांची सरासरी 25 होते, तर वगळलेली संख्या कोणती?",
+        "en": "The average of 5 numbers is 28. If one number is excluded, the average of the remaining 4 numbers becomes 25. Find the excluded number."
+      },
+      "options": {
+        "mr": [
+          "36",
+          "40",
+          "42",
+          "38"
+        ],
+        "en": [
+          "36",
+          "40",
+          "42",
+          "38"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "वगळलेली संख्या = (5 × 28) − (4 × 25) = 140 − 100 = 40.",
+        "en": "Excluded number = (5 × 28) − (4 × 25) = 140 − 100 = 40."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q058",
+      "section": "quant",
+      "topic": "simple-compound-interest",
+      "topicName": {
+        "en": "Simple & Compound Interest",
+        "mr": "सरळव्याज व चक्रवाढ व्याज"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "₹ 10,000 मुद्दलावर द.सा.द.शे. 10% दराने 2 वर्षांचे चक्रवाढ व्याज आणि सरळव्याज यांतील फरक किती असेल?",
+        "en": "What is the difference between compound interest and simple interest on ₹ 10,000 at 10% per annum for 2 years?"
+      },
+      "options": {
+        "mr": [
+          "₹ 150",
+          "₹ 200",
+          "₹ 100",
+          "₹ 50"
+        ],
+        "en": [
+          "₹ 150",
+          "₹ 200",
+          "₹ 100",
+          "₹ 50"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "2 वर्षांसाठी फरक = P(r/100)² = 10000 × (10/100)² = 10000 × 0.01 = ₹ 100.",
+        "en": "2-year CI − SI = P(r/100)² = 10000 × (0.1)² = ₹ 100."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q059",
+      "section": "quant",
+      "topic": "ages",
+      "topicName": {
+        "en": "Problems on Ages",
+        "mr": "वयवारी"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "वडिलांचे आजचे वय मुलाच्या आजच्या वयाच्या तिप्पट आहे. 10 वर्षांनंतर वडिलांचे वय मुलाच्या वयाच्या दुप्पट होईल, तर मुलाचे आजचे वय किती?",
+        "en": "A father's present age is three times his son's present age. After 10 years, the father's age will be twice the son's age. What is the son's present age?"
+      },
+      "options": {
+        "mr": [
+          "20 वर्षे",
+          "12 वर्षे",
+          "15 वर्षे",
+          "10 वर्षे"
+        ],
+        "en": [
+          "20 years",
+          "12 years",
+          "15 years",
+          "10 years"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "मुलाचे वय = x, वडिलांचे = 3x. 10 वर्षांनी: 3x + 10 = 2(x + 10) → 3x + 10 = 2x + 20 → x = 10 वर्षे.",
+        "en": "Let son = x, father = 3x. After 10 years: 3x + 10 = 2(x + 10) → x = 10 years."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q060",
+      "section": "quant",
+      "topic": "mensuration",
+      "topicName": {
+        "en": "Mensuration",
+        "mr": "क्षेत्रफळ व घनफळ"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "एका आयताची लांबी 20% ने वाढवली व रुंदी 10% ने कमी केली, तर त्याच्या क्षेत्रफळात किती टक्के बदल होईल?",
+        "en": "If the length of a rectangle is increased by 20% and its breadth is decreased by 10%, what is the percentage change in its area?"
+      },
+      "options": {
+        "mr": [
+          "8% वाढ",
+          "8% घट",
+          "10% वाढ",
+          "12% वाढ"
+        ],
+        "en": [
+          "8% increase",
+          "8% decrease",
+          "10% increase",
+          "12% increase"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "क्षेत्रफळातील बदल = +20 − 10 + (20 × −10)/100 = 10 − 2 = +8% (8% वाढ).",
+        "en": "Change in area = +20 − 10 − (20×10)/100 = +8% increase."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q061",
+      "section": "quant",
+      "topic": "probability",
+      "topicName": {
+        "en": "Probability",
+        "mr": "संभाव्यता"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "दोन सामान्य फासे एकत्र टाकले असता वरच्या पृष्ठभागावरील अंकांची बेरीज 9 येण्याची संभाव्यता किती?",
+        "en": "Two fair six-sided dice are rolled together. What is the probability of getting a sum of 9?"
+      },
+      "options": {
+        "mr": [
+          "1/6",
+          "1/9",
+          "1/12",
+          "5/36"
+        ],
+        "en": [
+          "1/6",
+          "1/9",
+          "1/12",
+          "5/36"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "एकूण शक्य परिणाम = 6 × 6 = 36. बेरीज 9 येणाऱ्या जोड्या: (3,6), (4,5), (5,4), (6,3) = 4. संभाव्यता = 4/36 = 1/9.",
+        "en": "Total outcomes = 36. Favourable sums of 9: (3,6), (4,5), (5,4), (6,3) = 4. Probability = 4/36 = 1/9."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q062",
+      "section": "quant",
+      "topic": "permutation-combination",
+      "topicName": {
+        "en": "Permutations & Combinations",
+        "mr": "क्रमचय व संचय"
+      },
+      "difficulty": "hard",
+      "text": {
+        "mr": "6 पुरुष आणि 4 महिला यांच्यातून 3 जणांची समिती अशी निवडायची आहे की ज्यामध्ये किमान 1 महिला असेल. असे किती प्रकारे करता येईल?",
+        "en": "In how many ways can a committee of 3 members be chosen from 6 men and 4 women such that at least 1 woman is included?"
+      },
+      "options": {
+        "mr": [
+          "80",
+          "120",
+          "100",
+          "96"
+        ],
+        "en": [
+          "80",
+          "120",
+          "100",
+          "96"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "एकूण निवडी = C(10,3) = 120. एकही महिला नसलेल्या निवडी (फक्त पुरुष) = C(6,3) = 20. म्हणून किमान 1 महिला = 120 − 20 = 100.",
+        "en": "Total ways = C(10,3) = 120. All-men committees = C(6,3) = 20. At least 1 woman = 120 − 20 = 100."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q063",
+      "section": "quant",
+      "topic": "mixture-alligation",
+      "topicName": {
+        "en": "Mixtures & Alligation",
+        "mr": "मिश्रण व प्रमाण"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "दूध व पाण्याच्या 60 लिटर मिश्रणात दूध व पाण्याचे प्रमाण 2 : 1 आहे. हे प्रमाण 1 : 2 करण्यासाठी मिश्रणात किती लिटर पाणी मिसळावे लागेल?",
+        "en": "A 60-litre mixture of milk and water contains milk and water in the ratio 2 : 1. How many litres of water must be added to make the ratio 1 : 2?"
+      },
+      "options": {
+        "mr": [
+          "40 लिटर",
+          "50 लिटर",
+          "30 लिटर",
+          "60 लिटर"
+        ],
+        "en": [
+          "40 litres",
+          "50 litres",
+          "30 litres",
+          "60 litres"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "सुरुवातीला दूध = 40 लि., पाणी = 20 लि. नवीन प्रमाण 1 : 2 साठी दूध 40 लि. कायम राहून पाणी 80 लि. हवे. म्हणून मिसळावे लागणारे पाणी = 80 − 20 = 60 लिटर.",
+        "en": "Initially Milk = 40 L, Water = 20 L. For 1 : 2 ratio with Milk unchanged at 40 L, Water must be 80 L. Added water = 80 − 20 = 60 L."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q064",
+      "section": "quant",
+      "topic": "pipes-cisterns",
+      "topicName": {
+        "en": "Pipes & Cisterns",
+        "mr": "नळ व टाकी"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "एक नळ टाकी 6 तासांत भरतो आणि दुसरा नळ भरलेली टाकी 12 तासांत रिकामा करतो. दोन्ही नळ एकत्र सुरू केल्यास रिकामी टाकी किती तासांत भरेल?",
+        "en": "One pipe fills a tank in 6 hours, while a second pipe empties the full tank in 12 hours. If both are opened together, in how many hours will the empty tank be filled?"
+      },
+      "options": {
+        "mr": [
+          "12 तास",
+          "10 तास",
+          "8 तास",
+          "18 तास"
+        ],
+        "en": [
+          "12 hours",
+          "10 hours",
+          "8 hours",
+          "18 hours"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "एका तासातील निव्वळ भरणे = 1/6 − 1/12 = 1/12. म्हणून टाकी 12 तासांत भरेल.",
+        "en": "Net fill per hour = 1/6 − 1/12 = 1/12. So the tank fills in 12 hours."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q065",
+      "section": "quant",
+      "topic": "number-system",
+      "topicName": {
+        "en": "Divisibility & Remainders",
+        "mr": "विभाज्यता व बाकी"
+      },
+      "difficulty": "hard",
+      "text": {
+        "mr": "एका संख्येला 45 ने भागल्यास बाकी 29 उरते. त्याच संख्येला 9 ने भागल्यास बाकी किती उरेल?",
+        "en": "When a number is divided by 45, the remainder is 29. What will be the remainder when the same number is divided by 9?"
+      },
+      "options": {
+        "mr": [
+          "1",
+          "2",
+          "4",
+          "5"
+        ],
+        "en": [
+          "1",
+          "2",
+          "4",
+          "5"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "9 हा 45 चा विभाजक आहे; म्हणून थेट बाकी 29 ला 9 ने भागा: 29 = 9 × 3 + 2. बाकी = 2.",
+        "en": "Since 9 divides 45, divide the remainder 29 by 9: 29 = 9 × 3 + 2. Remainder = 2."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q066",
+      "section": "di",
+      "group": "csat1-di1",
+      "topic": "di-table",
+      "topicName": {
+        "en": "Data Interpretation: Crop Output",
+        "mr": "DI: कृषी उत्पादन तक्ता"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "माहिती तक्ता १ (प्रश्न ६६ ते ७०): महाराष्ट्रातील एका जिल्ह्यातील चार प्रमुख पिकांचे उत्पादन (हजार टन मध्ये):\nपीक | २०२३ | २०२४ | २०२५\nज्वारी | 120 | 150 | 135\nसोयाबीन | 200 | 240 | 260\nतूर | 80 | 100 | 120\nहरभरा | 100 | 110 | 125\n\nप्रश्न ६६: २०२४ मधील एकूण उत्पादन हे २०२३ च्या एकूण उत्पादनापेक्षा किती टक्क्यांनी जास्त होते?",
+        "en": "Data Table 1 (Q66–Q70): Crop production in a district of Maharashtra (in thousand tonnes):\nCrop | 2023 | 2024 | 2025\nJowar | 120 | 150 | 135\nSoybean | 200 | 240 | 260\nTur | 80 | 100 | 120\nGram | 100 | 110 | 125\n\nQ66: By what percentage was the total production in 2024 higher than that in 2023?"
+      },
+      "options": {
+        "mr": [
+          "15%",
+          "25%",
+          "20%",
+          "18%"
+        ],
+        "en": [
+          "15%",
+          "25%",
+          "20%",
+          "18%"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "२०२३ एकूण = 120+200+80+100 = 500. २०२४ एकूण = 150+240+100+110 = 600. वाढ % = [(600−500)/500] × 100 = 20%.",
+        "en": "2023 total = 500; 2024 total = 600. Increase = (100/500) × 100 = 20%."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q067",
+      "section": "di",
+      "group": "csat1-di1",
+      "topic": "di-table",
+      "topicName": {
+        "en": "Data Interpretation: Crop Output",
+        "mr": "DI: कृषी उत्पादन तक्ता"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "माहिती तक्ता १ संदर्भ (ज्वारी: 120, 150, 135 | सोयाबीन: 200, 240, 260 | तूर: 80, 100, 120 | हरभरा: 100, 110, 125).\n\nप्रश्न ६७: तीनही वर्षांत मिळून सर्वाधिक सरासरी उत्पादन कोणत्या पिकाचे झाले?",
+        "en": "Data Table 1 context (Jowar: 120,150,135 | Soybean: 200,240,260 | Tur: 80,100,120 | Gram: 100,110,125).\n\nQ67: Which crop recorded the highest three-year average production?"
+      },
+      "options": {
+        "mr": [
+          "ज्वारी",
+          "हरभरा",
+          "तूर",
+          "सोयाबीन"
+        ],
+        "en": [
+          "Jowar",
+          "Gram",
+          "Tur",
+          "Soybean"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "सोयाबीन तीन वर्षांची बेरीज = 200+240+260 = 700 (सरासरी 233.3 हजार टन), जी सर्वाधिक आहे.",
+        "en": "Soybean total = 700 thousand tonnes (avg 233.3), the highest among all four crops."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q068",
+      "section": "di",
+      "group": "csat1-di1",
+      "topic": "di-table",
+      "topicName": {
+        "en": "Data Interpretation: Crop Output",
+        "mr": "DI: कृषी उत्पादन तक्ता"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "माहिती तक्ता १ संदर्भ (ज्वारी: 120, 150, 135 | सोयाबीन: 200, 240, 260 | तूर: 80, 100, 120 | हरभरा: 100, 110, 125).\n\nप्रश्न ६८: २०२३ ते २०२५ या कालावधीत उत्पादन वाढीचा दर (टक्केवारीत) कोणत्या पिकासाठी सर्वाधिक होता?",
+        "en": "Data Table 1 context (Jowar: 120,150,135 | Soybean: 200,240,260 | Tur: 80,100,120 | Gram: 100,110,125).\n\nQ68: Which crop achieved the highest percentage growth in output from 2023 to 2025?"
+      },
+      "options": {
+        "mr": [
+          "तूर",
+          "सोयाबीन",
+          "ज्वारी",
+          "हरभरा"
+        ],
+        "en": [
+          "Tur",
+          "Soybean",
+          "Jowar",
+          "Gram"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "तूर: 80 वरून 120 म्हणजे (40/80)×100 = 50% वाढ. सोयाबीन: 30%, हरभरा: 25%, ज्वारी: 12.5%.",
+        "en": "Tur grew from 80 to 120, a 50% rise—higher than Soybean (30%), Gram (25%), and Jowar (12.5%)."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q069",
+      "section": "di",
+      "group": "csat1-di1",
+      "topic": "di-table",
+      "topicName": {
+        "en": "Data Interpretation: Crop Output",
+        "mr": "DI: कृषी उत्पादन तक्ता"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "माहिती तक्ता १ संदर्भ (२०२५: ज्वारी=135, सोयाबीन=260, तूर=120, हरभरा=125).\n\nप्रश्न ६९: २०२५ मध्ये तूर आणि हरभरा यांचे एकत्रित उत्पादन, २०२५ च्या एकूण उत्पादनाच्या जवळपास किती टक्के होते?",
+        "en": "Data Table 1 context (2025: Jowar=135, Soybean=260, Tur=120, Gram=125).\n\nQ69: In 2025, the combined production of Tur and Gram was approximately what percentage of total output in 2025?"
+      },
+      "options": {
+        "mr": [
+          "32.5%",
+          "38.3%",
+          "44.0%",
+          "28.5%"
+        ],
+        "en": [
+          "32.5%",
+          "38.3%",
+          "44.0%",
+          "28.5%"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "२०२५ एकूण = 135+260+120+125 = 640. तूर+हरभरा = 120+125 = 245. टक्के = (245/640) × 100 ≈ 38.28% ≈ 38.3%.",
+        "en": "2025 total = 640; Tur + Gram = 245. Percentage = (245/640) × 100 ≈ 38.28% ≈ 38.3%."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q070",
+      "section": "di",
+      "group": "csat1-di1",
+      "topic": "di-table",
+      "topicName": {
+        "en": "Data Interpretation: Crop Output",
+        "mr": "DI: कृषी उत्पादन तक्ता"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "माहिती तक्ता १ संदर्भ (ज्वारी: 120, 150, 135 | सोयाबीन: 200, 240, 260 | तूर: 80, 100, 120 | हरभरा: 100, 110, 125).\n\nप्रश्न ७०: २०२३ ते २०२५ या तीनही वर्षांतील ज्वारीच्या एकूण उत्पादनाचे तुरीच्या एकूण उत्पादनाशी असलेले गुणोत्तर किती?",
+        "en": "Data Table 1 context (Jowar: 120,150,135 | Tur: 80,100,120).\n\nQ70: What is the ratio of total Jowar output to total Tur output across all three years combined?"
+      },
+      "options": {
+        "mr": [
+          "15 : 11",
+          "4 : 3",
+          "27 : 20",
+          "9 : 8"
+        ],
+        "en": [
+          "15 : 11",
+          "4 : 3",
+          "27 : 20",
+          "9 : 8"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "ज्वारी एकूण = 120+150+135 = 405. तूर एकूण = 80+100+120 = 300. गुणोत्तर = 405 : 300 = 27 : 20 (15 ने भागून).",
+        "en": "Jowar total = 405; Tur total = 300. Dividing both by 15 gives 27 : 20."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q071",
+      "section": "di",
+      "group": "csat1-di2",
+      "topic": "di-budget",
+      "topicName": {
+        "en": "Data Interpretation: Municipal Budget",
+        "mr": "DI: महानगरपालिका अर्थसंकल्प"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "माहिती संच २ (प्रश्न ७१ ते ७५): एका नगरपरिषदेचा एकूण वार्षिक खर्च ₹ 800 कोटी असून त्याची विभागणी खालीलप्रमाणे आहे:\n• पाणीपुरवठा व स्वच्छता: 25%\n• रस्ते व वाहतूक: 30%\n• शिक्षण व आरोग्य: 20%\n• उद्याने व पर्यावरण: 10%\n• प्रशासन व इतर: 15%\n\nप्रश्न ७१: रस्ते व वाहतूक आणि उद्याने व पर्यावरण यांवरील खर्चातील फरक किती कोटी रुपये आहे?",
+        "en": "Data Set 2 (Q71–Q75): A municipal council's total annual expenditure is ₹ 800 crore, distributed as:\n• Water Supply & Sanitation: 25%\n• Roads & Transport: 30%\n• Education & Health: 20%\n• Parks & Environment: 10%\n• Administration & Others: 15%\n\nQ71: What is the difference (in ₹ crore) between spending on Roads & Transport and Parks & Environment?"
+      },
+      "options": {
+        "mr": [
+          "₹ 120 कोटी",
+          "₹ 80 कोटी",
+          "₹ 200 कोटी",
+          "₹ 160 कोटी"
+        ],
+        "en": [
+          "₹ 120 crore",
+          "₹ 80 crore",
+          "₹ 200 crore",
+          "₹ 160 crore"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "फरक = (30% − 10%) = 20% of ₹ 800 कोटी = ₹ 160 कोटी.",
+        "en": "Difference = (30% − 10%) = 20% of ₹ 800 crore = ₹ 160 crore."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q072",
+      "section": "di",
+      "group": "csat1-di2",
+      "topic": "di-budget",
+      "topicName": {
+        "en": "Data Interpretation: Municipal Budget",
+        "mr": "DI: महानगरपालिका अर्थसंकल्प"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "माहिती संच २ संदर्भ (एकूण ₹ 800 कोटी; पाणीपुरवठा 25%, शिक्षण-आरोग्य 20%, प्रशासन 15%).\n\nप्रश्न ७२: पाई चार्टमध्ये 'पाणीपुरवठा व स्वच्छता' (25%) या विभागाचा केंद्रीय कोन (Central Angle) किती अंशाचा असेल?",
+        "en": "Data Set 2 context (Total ₹ 800 crore; Water Supply & Sanitation = 25%).\n\nQ72: In a pie chart, what central angle represents 'Water Supply & Sanitation' (25%)?"
+      },
+      "options": {
+        "mr": [
+          "90°",
+          "72°",
+          "108°",
+          "60°"
+        ],
+        "en": [
+          "90°",
+          "72°",
+          "108°",
+          "60°"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "25% × 360° = (25/100) × 360° = 90°.",
+        "en": "25% of 360° = 90°."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q073",
+      "section": "di",
+      "group": "csat1-di2",
+      "topic": "di-budget",
+      "topicName": {
+        "en": "Data Interpretation: Municipal Budget",
+        "mr": "DI: महानगरपालिका अर्थसंकल्प"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "माहिती संच २ संदर्भ (एकूण ₹ 800 कोटी; शिक्षण व आरोग्य = 20%, प्रशासन = 15%).\n\nप्रश्न ७३: जर पुढील वर्षी शिक्षण व आरोग्यावरील खर्च 25% ने वाढवला, तर या विभागाचा नवीन खर्च किती कोटी रुपये होईल?",
+        "en": "Data Set 2 context (Total ₹ 800 crore; Education & Health = 20%).\n\nQ73: If expenditure on Education & Health is increased by 25% next year, what will the new outlay be?"
+      },
+      "options": {
+        "mr": [
+          "₹ 180 कोटी",
+          "₹ 200 कोटी",
+          "₹ 220 कोटी",
+          "₹ 240 कोटी"
+        ],
+        "en": [
+          "₹ 180 crore",
+          "₹ 200 crore",
+          "₹ 220 crore",
+          "₹ 240 crore"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "सध्याचा खर्च = 20% of 800 = ₹ 160 कोटी. 25% वाढीनंतर = 160 + 40 = ₹ 200 कोटी.",
+        "en": "Current outlay = 20% of 800 = ₹ 160 crore. After +25% = 160 × 1.25 = ₹ 200 crore."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q074",
+      "section": "di",
+      "group": "csat1-di2",
+      "topic": "di-budget",
+      "topicName": {
+        "en": "Data Interpretation: Municipal Budget",
+        "mr": "DI: महानगरपालिका अर्थसंकल्प"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "माहिती संच २ संदर्भ (पाणीपुरवठा 25%, रस्ते 30%, शिक्षण-आरोग्य 20%, उद्याने 10%, प्रशासन 15%).\n\nप्रश्न ७४: 'प्रशासन व इतर' पेक्षा 'पाणीपुरवठा व स्वच्छता' यावरील खर्च किती टक्क्यांनी जास्त आहे?",
+        "en": "Data Set 2 context (Water 25%, Administration 15%).\n\nQ74: By what percentage is the spending on 'Water Supply & Sanitation' greater than that on 'Administration & Others'?"
+      },
+      "options": {
+        "mr": [
+          "10%",
+          "40%",
+          "66.67%",
+          "50%"
+        ],
+        "en": [
+          "10%",
+          "40%",
+          "66.67%",
+          "50%"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "[(25 − 15) / 15] × 100 = (10 / 15) × 100 = 66.67%.",
+        "en": "[(25 − 15) / 15] × 100 = (2/3) × 100 = 66.67%."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q075",
+      "section": "di",
+      "group": "csat1-di2",
+      "topic": "di-budget",
+      "topicName": {
+        "en": "Data Interpretation: Municipal Budget",
+        "mr": "DI: महानगरपालिका अर्थसंकल्प"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "माहिती संच २ संदर्भ (एकूण ₹ 800 कोटी; पाणीपुरवठा 25%, रस्ते 30%, शिक्षण-आरोग्य 20%, उद्याने 10%, प्रशासन 15%).\n\nप्रश्न ७५: सामाजिक सेवा (शिक्षण-आरोग्य + पाणीपुरवठा-स्वच्छता) आणि पायाभूत सुविधा (रस्ते) यांवरील एकत्रित खर्च किती कोटी रुपये आहे?",
+        "en": "Data Set 2 context (Total ₹ 800 crore; Water 25%, Roads 30%, Education & Health 20%).\n\nQ75: What is the combined expenditure (in ₹ crore) on Water Supply, Education & Health, and Roads & Transport?"
+      },
+      "options": {
+        "mr": [
+          "₹ 560 कोटी",
+          "₹ 520 कोटी",
+          "₹ 640 कोटी",
+          "₹ 600 कोटी"
+        ],
+        "en": [
+          "₹ 560 crore",
+          "₹ 520 crore",
+          "₹ 640 crore",
+          "₹ 600 crore"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "एकूण टक्केवारी = 25% + 20% + 30% = 75%. 75% of ₹ 800 कोटी = ₹ 600 कोटी.",
+        "en": "Combined share = 25% + 20% + 30% = 75% of ₹ 800 crore = ₹ 600 crore."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q076",
+      "section": "decision",
+      "topic": "decision-making",
+      "topicName": {
+        "en": "Decision Making (0 Negative)",
+        "mr": "निर्णय क्षमता (० नकारात्मक)"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "तुम्ही एका तालुक्याचे तहसीलदार आहात. अतिवृष्टीमुळे दोन गावांमधील पूल वाहून गेला आहे आणि काही घरांमध्ये पाणी शिरले आहे. एकाच वेळी काही पत्रकार आणि राजकीय नेते तुमच्या कार्यालयाबाहेर निवेदन देण्यासाठी जमा झाले आहेत. अशा परिस्थितीत तुमची प्रथम कृती कोणती असेल?",
+        "en": "You are the Tehsildar of a taluka. Due to heavy rainfall, a bridge connecting two villages has washed away and floodwaters have entered several homes. At the same time, local journalists and politicians gather outside your office to submit a memorandum. What should be your primary action?"
+      },
+      "options": {
+        "mr": [
+          "आपत्ती व्यवस्थापन पथक, पोलीस व वैद्यकीय मदत घटनास्थळी रवाना करून सुरक्षित स्थलांतर व बचाव कार्य सुरू करणे",
+          "प्रथम पत्रकार परिषद घेऊन सरकारची बाजू मांडणे",
+          "पावसाळा संपेपर्यंत प्रतीक्षा करणे",
+          "वरिष्ठ कार्यालयाकडून लेखी आदेश येईपर्यंत कोणतीही कारवाई न करणे"
+        ],
+        "en": [
+          "Immediately dispatch disaster response, police, and medical teams to evacuate residents and start rescue operations",
+          "Hold a press conference first to defend the administration",
+          "Wait until the monsoon subsides before inspecting the site",
+          "Take no action until written orders arrive from the state capital"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "आपत्तीच्या वेळी मानवी जीव वाचवणे आणि मदत-बचाव कार्य तत्काळ सुरू करणे ही प्रशासकीय अधिकाऱ्याची सर्वोच्च प्राथमिकता असते (या प्रश्नास नकारात्मक गुण नाहीत).",
+        "en": "Saving lives and initiating immediate rescue and relief is the highest administrative priority in a disaster (Decision Making carries 0 negative marking)."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q077",
+      "section": "decision",
+      "topic": "decision-making",
+      "topicName": {
+        "en": "Decision Making (0 Negative)",
+        "mr": "निर्णय क्षमता (० नकारात्मक)"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "तुम्ही जिल्हा आरोग्य अधिकारी म्हणून काम करत असताना तुमच्या लक्षात येते की एका दुर्गम प्राथमिक आरोग्य केंद्रातील औषध साठ्याच्या नोंदी आणि प्रत्यक्ष साठा यामध्ये मोठी तफावत आहे. संबंधित कर्मचारी तुमचा जुना परिचित आहे. तुम्ही काय कराल?",
+        "en": "While serving as District Health Officer, you discover a major discrepancy between stock registers and actual medicine inventory at a remote Primary Health Centre. The employee responsible is an old acquaintance. What will you do?"
+      },
+      "options": {
+        "mr": [
+          "परिचित असल्यामुळे प्रकरण दडपून टाकाल",
+          "निष्पक्षपणे साठा तपासणी (Audit) करून कारणे दाखवा नोटीस बजावाल आणि नियमानुसार विभागीय चौकशी सुरू कराल",
+          "कर्मचाऱ्याला तोंडी समज देऊन रजिस्टरमधील नोंदी बदलण्यास सांगाल",
+          "तपास न करता सर्व कर्मचाऱ्यांचे पगार थांबवाल"
+        ],
+        "en": [
+          "Suppress the matter due to personal acquaintance",
+          "Conduct an impartial stock audit, issue a show-cause notice, and initiate departmental inquiry per rules",
+          "Warn the employee verbally and ask them to alter the register",
+          "Stop salaries of the entire district staff without investigation"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "सार्वजनिक हिताचे रक्षण, निष्पक्षता आणि नियमानुसार चौकशी करणे हे नागरी सेवा नैतिकतेस धरून आहे.",
+        "en": "Conducting an impartial audit and following due disciplinary procedure upholds integrity and public accountability."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q078",
+      "section": "decision",
+      "topic": "decision-making",
+      "topicName": {
+        "en": "Decision Making (0 Negative)",
+        "mr": "निर्णय क्षमता (० नकारात्मक)"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "सरकारी कार्यालयातील डिजिटल सेवा पोर्टल सर्व्हर बिघाडामुळे अचानक बंद पडले आहे. अर्ज भरण्याची अंतिम तारीख आजच असल्याने नागरिकांमध्ये संताप आहे. तुम्ही विभागप्रमुख म्हणून सर्वोत्तम निर्णय कोणता घ्याल?",
+        "en": "A government digital service portal crashes due to a server outage on the final submission deadline, causing frustration among waiting applicants. As Department Head, what is the best decision?"
+      },
+      "options": {
+        "mr": [
+          "नागरिकांना घरी जाण्यास सांगून जबाबदारी नाकारणे",
+          "कार्यालयाचे मुख्य प्रवेशद्वार बंद करणे",
+          "तांत्रिक पथकाशी समन्वय साधून दुरुस्ती सुरू करणे, तात्पुरती ऑफलाइन पावती व्यवस्था उभारणे व मुदतवाढीसाठी वरिष्ठ प्राधिकरणास तत्काळ प्रस्ताव पाठवणे",
+          "केवळ ओळखीच्या लोकांचे अर्ज स्वीकारणे"
+        ],
+        "en": [
+          "Ask citizens to leave and deny administrative responsibility",
+          "Lock the office gates until the server restarts",
+          "Coordinate urgent server repair, set up interim offline receipt tokens, and immediately move the authority for a deadline extension",
+          "Accept applications only from known contacts"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "तांत्रिक दुरुस्तीसोबत नागरिकांना तात्पुरता दिलासा (पावती/मुदतवाढ प्रस्ताव) देणे हा संवेदनशील व परिणामकारक उपाय आहे.",
+        "en": "Pairing rapid technical restoration with interim offline acknowledgement and a deadline extension protects citizens fairly."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q079",
+      "section": "decision",
+      "topic": "decision-making",
+      "topicName": {
+        "en": "Decision Making (0 Negative)",
+        "mr": "निर्णय क्षमता (० नकारात्मक)"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "एका कंत्राटदाराने रस्ते कामाचे बिल मंजूर करण्यासाठी तुमच्या टेबलावर गुलदस्त्यासोबत रोख रकमेचे पाकीट ठेवले. अशा वेळी तुमची कृती कशी असावी?",
+        "en": "A contractor leaves an envelope of cash inside a bouquet on your desk to expedite approval of a road-work bill. How should you respond?"
+      },
+      "options": {
+        "mr": [
+          "पैसे बाजूला ठेवून रस्ते कामाची फाईल मंजूर करणे",
+          "कंत्राटदाराला कार्यालयातून हाकलून देऊन बिलावर अनिश्चित काळासाठी बंदी घालणे",
+          "पाकीट परत करून कोणतीही नोंद न ठेवणे",
+          "लाच स्पष्टपणे नाकारून तात्काळ वरिष्ठांना व लाचलुचपत प्रतिबंधक विभागास लेखी कळवणे आणि गुणवत्तेची स्वतंत्र तपासणी करूनच बिल प्रक्रिया करणे"
+        ],
+        "en": [
+          "Accept the envelope discreetly and clear the file",
+          "Hold the contractor's legitimate bills indefinitely out of anger without checking work quality",
+          "Return the cash silently without recording the incident",
+          "Refuse the bribe, immediately report the attempt in writing to seniors/anti-corruption authorities, and process the bill strictly after independent quality verification"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "लाचेची घटना नोंदवणे आणि त्यानंतर केवळ गुणवत्तेच्या आधारावर पारदर्शक निर्णय घेणे हेच कायदेशीर व नैतिक आहे.",
+        "en": "Refusing and reporting the bribery attempt while judging the work strictly on verified quality upholds the law."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q080",
+      "section": "decision",
+      "topic": "decision-making",
+      "topicName": {
+        "en": "Decision Making (0 Negative)",
+        "mr": "निर्णय क्षमता (० नकारात्मक)"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "तुम्ही जिल्हाधिकारी कार्यालयात कार्यरत आहात. दोन गावांमध्ये पाण्याच्या वाटपावरून तीव्र वाद सुरू असून कायदा-सुव्यवस्थेचा प्रश्न निर्माण होऊ शकतो. या समस्येवर शाश्वत व न्याय्य तोडगा काढण्यासाठी तुम्ही कोणता पर्याय निवडाल?",
+        "en": "You are posted in the District Collectorate. A fierce dispute has erupted between two villages over sharing canal water, risking a law-and-order situation. What is the fairest and most sustainable approach?"
+      },
+      "options": {
+        "mr": [
+          "पोलीस बळाचा वापर करून दोन्ही गावांवर संचारबंदी लावणे आणि पाणीपुरवठा बंद करणे",
+          "पाटबंधारे अभियंते, पोलीस आणि दोन्ही गावांचे प्रतिनिधी यांची संयुक्त बैठक घेऊन उपलब्ध पाणीसाठ्यावर आधारित पारदर्शक वेळापत्रक निश्चित करणे",
+          "मोठ्या गावाच्या बाजूने एकतर्फी निर्णय देणे",
+          "वाद स्वतःहून मिटेल असे मानून दुर्लक्ष करणे"
+        ],
+        "en": [
+          "Impose curfew on both villages and shut off water supply completely",
+          "Convene a joint meeting of irrigation engineers, police, and both villages' representatives to agree on a transparent rotational schedule based on available water",
+          "Rule unilaterally in favour of the larger village",
+          "Ignore the dispute assuming it will resolve on its own"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "तांत्रिक माहिती व सर्व संबंधितांचा सहभाग घेऊन पारदर्शक पाणी वाटप वेळापत्रक ठरवणे हा लोकशाही व टिकाऊ मार्ग आहे.",
+        "en": "Involving technical experts and stakeholders to set a transparent, data-backed rotational schedule prevents conflict sustainably."
+      }
+    }
+  ]
+}

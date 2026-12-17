@@ -1,0 +1,972 @@
+{
+  "id": "mpsc-rajyaseva-science-sectional-test",
+  "slug": "science-tech-sectional-test",
+  "exam": "mpsc-rajyaseva",
+  "examTitle": {
+    "en": "MPSC Rajyaseva Prelims (GS Paper 1)",
+    "mr": "एमपीएससी राज्यसेवा पूर्व परीक्षा (सामान्य अध्ययन पेपर १)"
+  },
+  "title": {
+    "en": "Rajyaseva Science & Technology Sectional Test (25 Qs)",
+    "mr": "राज्यसेवा सामान्य विज्ञान व तंत्रज्ञान सराव चाचणी (२५ प्रश्न)"
+  },
+  "subtitle": {
+    "en": "25 questions · 50 marks · 30 minutes · +2 / −0.50 per wrong answer · Marathi & English",
+    "mr": "२५ प्रश्न · ५० गुण · ३० मिनिटे · बरोबर +२, चुकीस −०.५० · मराठी व इंग्रजी"
+  },
+  "type": "sectional",
+  "durationMin": 30,
+  "marksPerCorrect": 2,
+  "negativeMark": 0.5,
+  "languages": [
+    "mr",
+    "en"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "MPSC",
+  "sections": [
+    {
+      "id": "science",
+      "name": {
+        "en": "General Science & Technology",
+        "mr": "सामान्य विज्ञान व तंत्रज्ञान"
+      },
+      "questionCount": 25
+    }
+  ],
+  "categories": [
+    {
+      "id": "OPEN",
+      "label": {
+        "en": "Open (General)",
+        "mr": "खुला (सर्वसाधारण)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "OPEN-F",
+      "label": {
+        "en": "Open (Female)",
+        "mr": "खुला (महिला)"
+      },
+      "cutoff": 23
+    },
+    {
+      "id": "OBC",
+      "label": {
+        "en": "OBC",
+        "mr": "इतर मागास वर्ग (OBC)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "SEBC",
+      "label": {
+        "en": "SEBC",
+        "mr": "सामाजिक व शैक्षणिक मागास (SEBC)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "VJ-A",
+      "label": {
+        "en": "VJ (A) / DT (A)",
+        "mr": "विमुक्त जाती (अ)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "NT-B",
+      "label": {
+        "en": "NT (B)",
+        "mr": "भटक्या जमाती (ब)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "NT-C",
+      "label": {
+        "en": "NT (C)",
+        "mr": "भटक्या जमाती (क)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "NT-D",
+      "label": {
+        "en": "NT (D)",
+        "mr": "भटक्या जमाती (ड)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "SBC",
+      "label": {
+        "en": "SBC",
+        "mr": "विशेष मागास प्रवर्ग (SBC)"
+      },
+      "cutoff": 23.38
+    },
+    {
+      "id": "SC",
+      "label": {
+        "en": "SC",
+        "mr": "अनुसूचित जाती (SC)"
+      },
+      "cutoff": 23.5
+    },
+    {
+      "id": "ST",
+      "label": {
+        "en": "ST",
+        "mr": "अनुसूचित जमाती (ST)"
+      },
+      "cutoff": 21.63
+    },
+    {
+      "id": "EWS",
+      "label": {
+        "en": "EWS",
+        "mr": "आर्थिकदृष्ट्या दुर्बल घटक (EWS)"
+      },
+      "cutoff": 21.38
+    }
+  ],
+  "questions": [
+    {
+      "id": "mpsc-rj2-q071",
+      "section": "science",
+      "topic": "physics-optics",
+      "topicName": {
+        "en": "Optics & Light",
+        "mr": "प्रकाशशास्त्र"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "ऑप्टिकल फायबर (Optical Fibre) कोणत्या भौतिक तत्त्वावर कार्य करते, ज्याद्वारे अतिवेगवान डेटा प्रेषण केले जाते?",
+        "en": "Optical fibre communication relies on which physical phenomenon to transmit signals over long distances?"
+      },
+      "options": {
+        "mr": [
+          "प्रकाशाचे अपस्करण (Dispersion)",
+          "पूर्ण आंतरिक परावर्तन (Total Internal Reflection)",
+          "प्रकाशाचे विकिरण (Scattering)",
+          "ध्रुवीकरण (Polarization)"
+        ],
+        "en": [
+          "Dispersion of light",
+          "Total Internal Reflection (TIR)",
+          "Scattering of light",
+          "Polarization"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "जेव्हा प्रकाश घन माध्यमातून विरल माध्यमात क्रांतिक कोनापेक्षा मोठ्या कोनाने आपाती होतो, तेव्हा पूर्ण आंतरिक परावर्तन होते; यावरच ऑप्टिकल फायबर चालते.",
+        "en": "Optical fibres trap light inside a high-refractive-index core via Total Internal Reflection."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q072",
+      "section": "science",
+      "topic": "biology-diseases",
+      "topicName": {
+        "en": "Human Diseases & Vectors",
+        "mr": "मानवी रोग व रोगवाहक"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "रोग व त्यांचे रोगकारक (Pathogens) यांच्या अचूक जोड्या ओळखा:\nA. क्षयरोग (TB) — 1. आदिजीव (Protozoa)\nB. डेंग्यू — 2. जिवाणू (Bacteria)\nC. मलेरिया — 3. विषाणू (Virus)\nD. दाद (Ringworm) — 4. कवक (Fungi)",
+        "en": "Match the diseases with their causative agents:\nA. Tuberculosis (TB) — 1. Protozoa\nB. Dengue — 2. Bacteria\nC. Malaria — 3. Virus\nD. Ringworm — 4. Fungi"
+      },
+      "options": {
+        "mr": [
+          "A-2, B-1, C-3, D-4",
+          "A-3, B-2, C-1, D-4",
+          "A-2, B-3, C-1, D-4",
+          "A-1, B-3, C-2, D-4"
+        ],
+        "en": [
+          "A-2, B-1, C-3, D-4",
+          "A-3, B-2, C-1, D-4",
+          "A-2, B-3, C-1, D-4",
+          "A-1, B-3, C-2, D-4"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "क्षयरोग: जिवाणू (Mycobacterium tuberculosis); डेंग्यू: विषाणू; मलेरिया: आदिजीव (Plasmodium); दाद: कवक.",
+        "en": "TB (Bacteria), Dengue (Virus), Malaria (Protozoa), Ringworm (Fungi)."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q073",
+      "section": "science",
+      "topic": "vitamins",
+      "topicName": {
+        "en": "Nutrition & Vitamins",
+        "mr": "पोषण व जीवनसत्त्वे"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "कोणत्या जीवनसत्त्वाच्या कमतरतेमुळे जखम झाल्यानंतर रक्त गोठण्यास (Blood Clotting) विलंब होतो?",
+        "en": "Deficiency of which vitamin causes delayed blood clotting after an injury?"
+      },
+      "options": {
+        "mr": [
+          "जीवनसत्त्व A",
+          "जीवनसत्त्व C",
+          "जीवनसत्त्व D",
+          "जीवनसत्त्व K"
+        ],
+        "en": [
+          "Vitamin A",
+          "Vitamin C",
+          "Vitamin D",
+          "Vitamin K"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "जीवनसत्त्व K (फायलोक्विनोन) यकृतामध्ये प्रोथ्रॉम्बिन सारख्या रक्त गोठवणाऱ्या घटकांच्या संश्लेषणासाठी आवश्यक असते.",
+        "en": "Vitamin K is essential for synthesizing clotting factors like prothrombin in the liver."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q074",
+      "section": "science",
+      "topic": "chemistry-acids",
+      "topicName": {
+        "en": "Chemistry in Everyday Life",
+        "mr": "दैनंदिन जीवनातील रसायनशास्त्र"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "अन्नामध्ये वापरला जाणारा 'व्हिनेगर' (Vinegar) हा प्रामुख्याने कोणत्या आम्लाचे जलीय द्रावण असते?",
+        "en": "Household vinegar is primarily an aqueous solution of which acid?"
+      },
+      "options": {
+        "mr": [
+          "अॅसिटिक आम्ल (Ethanoic acid)",
+          "लॅक्टिक आम्ल",
+          "सायट्रिक आम्ल",
+          "फॉर्मिक आम्ल"
+        ],
+        "en": [
+          "Acetic acid (Ethanoic acid)",
+          "Lactic acid",
+          "Citric acid",
+          "Formic acid"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "व्हिनेगरमध्ये ५–८% अॅसिटिक आम्ल (CH3COOH) पाण्यात विरघळलेले असते.",
+        "en": "Vinegar typically contains 5–8% acetic acid (CH3COOH) in water."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q075",
+      "section": "science",
+      "topic": "space-isro",
+      "topicName": {
+        "en": "Space Technology (ISRO)",
+        "mr": "अंतराळ तंत्रज्ञान (ISRO)"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "इस्रोच्या 'आदित्य-L1' (Aditya-L1) मोहिमेबाबत खालीलपैकी कोणते विधान अचूक आहे?",
+        "en": "Which statement is accurate regarding ISRO's Aditya-L1 mission?"
+      },
+      "options": {
+        "mr": [
+          "ती सूर्याच्या पृष्ठभागावर उतरणारी भारताची पहिली मोहीम आहे",
+          "ती पृथ्वीपासून सुमारे १५ लाख किमी अंतरावरील सूर्य-पृथ्वी लॅग्रेंज बिंदू L1 च्या हॅलो कक्षेतून सूर्याचा अभ्यास करते",
+          "ती शुक्र ग्रहाच्या वातावरणाचा अभ्यास करण्यासाठी पाठवली आहे",
+          "ती मानवी अंतराळ उड्डाण मोहीम आहे"
+        ],
+        "en": [
+          "It is India's first mission to land on the Sun's surface",
+          "It observes the Sun from a halo orbit around the Sun-Earth Lagrange point L1 (~1.5 million km from Earth)",
+          "It is designed to study the atmosphere of Venus",
+          "It is India's crewed spaceflight mission"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "आदित्य-L1 ही भारताची पहिली सौर वेधशाळा असून ती पृथ्वीपासून सुमारे १.५ दशलक्ष किमी अंतरावरील L1 बिंदूभोवती हॅलो कक्षेत राहून सूर्याचे निरीक्षण करते.",
+        "en": "Aditya-L1 is India's first space-based solar observatory positioned in a halo orbit around the Sun–Earth L1 point."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q076",
+      "section": "science",
+      "topic": "biotechnology",
+      "topicName": {
+        "en": "Biotechnology & CRISPR",
+        "mr": "जैवप्रौद्योगिकी व CRISPR"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "'CRISPR-Cas9' तंत्रज्ञानाचा उपयोग प्रामुख्याने कशासाठी केला जातो?",
+        "en": "What is 'CRISPR-Cas9' technology primarily used for?"
+      },
+      "options": {
+        "mr": [
+          "सौरऊर्जेचे विद्युत ऊर्जेत रूपांतर करण्यासाठी",
+          "कृत्रिम पाऊस पाडण्यासाठी",
+          "DNA मधील विशिष्ट जनुकांचे अचूक संपादन (Gene Editing) करण्यासाठी",
+          "समुद्राच्या पाण्यातील मीठ वेगळे करण्यासाठी"
+        ],
+        "en": [
+          "Converting solar energy into electricity",
+          "Inducing artificial cloud seeding",
+          "Precise genome/gene editing at targeted DNA sequences",
+          "Desalinating seawater"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "CRISPR-Cas9 हे 'आण्विक कात्री' (Molecular Scissors) सारखे कार्य करून DNA मध्ये अचूक बदल/दुरुस्ती करण्यासाठी वापरले जाते.",
+        "en": "CRISPR-Cas9 acts as molecular scissors enabling targeted DNA editing."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q077",
+      "section": "science",
+      "topic": "physics-electricity",
+      "topicName": {
+        "en": "Electricity & Magnetism",
+        "mr": "विद्युत व चुंबकत्व"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "घरगुती विद्युत परिपथात 'फ्यूज वायर' (Fuse Wire) चा गुणधर्म कसा असावा?",
+        "en": "What physical properties should a domestic electric fuse wire possess?"
+      },
+      "options": {
+        "mr": [
+          "उच्च रोधकता (High Resistance) आणि उच्च द्रवणांक",
+          "कमी रोधकता आणि उच्च द्रवणांक",
+          "कमी रोधकता आणि कमी द्रवणांक",
+          "उच्च रोधकता आणि कमी द्रवणांक (Low Melting Point)"
+        ],
+        "en": [
+          "High resistance and high melting point",
+          "Low resistance and high melting point",
+          "Low resistance and low melting point",
+          "High resistance and low melting point"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "अतिप्रवाह (Overcurrent) आल्यास फ्यूज तार लवकर तापून वितळावी यासाठी तिचा रोध जास्त व द्रवणांक कमी (जसे शिसे-कथिल मिश्रधातू) असतो.",
+        "en": "A fuse needs high resistance (to heat up quickly on surge) and a low melting point (to melt and break the circuit safely)."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q078",
+      "section": "science",
+      "topic": "human-physiology",
+      "topicName": {
+        "en": "Human Physiology",
+        "mr": "मानवी शरीरक्रियाशास्त्र"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "मानवी मेंदूचा कोणता भाग शरीराचा समतोल (Balance), मुद्रा आणि ऐच्छिक स्नायूंच्या हालचालींचे समन्वयन करतो?",
+        "en": "Which part of the human brain maintains body posture, balance, and coordination of voluntary muscular movements?"
+      },
+      "options": {
+        "mr": [
+          "अनुमस्तिष्क (Cerebellum)",
+          "प्रमस्तिष्क (Cerebrum)",
+          "मज्जास्तंभ / मस्तिष्कपुच्छ (Medulla Oblongata)",
+          "हायपोथॅलॅमस"
+        ],
+        "en": [
+          "Cerebellum",
+          "Cerebrum",
+          "Medulla Oblongata",
+          "Hypothalamus"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "अनुमस्तिष्क (Cerebellum) शरीराचा तोल व स्नायूंचा समन्वय साधते; तर मेडुला श्वसन व हृदयाच्या ठोक्यांसारख्या अनैच्छिक क्रिया नियंत्रित करते.",
+        "en": "The Cerebellum coordinates balance and smooth muscle activity, while the Medulla controls involuntary actions like breathing."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q079",
+      "section": "science",
+      "topic": "chemistry-metals",
+      "topicName": {
+        "en": "Metals & Alloys",
+        "mr": "धातू व संमिश्रे"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "'पितळ' (Brass) हे संमिश्र कोणत्या दोन धातूंपासून बनवले जाते?",
+        "en": "Brass is an alloy composed primarily of which two metals?"
+      },
+      "options": {
+        "mr": [
+          "तांबे आणि कथिल (Cu + Sn)",
+          "तांबे आणि जस्त (Cu + Zn)",
+          "लोह आणि क्रोमियम",
+          "शिसे आणि कथिल"
+        ],
+        "en": [
+          "Copper and Tin (Cu + Sn)",
+          "Copper and Zinc (Cu + Zn)",
+          "Iron and Chromium",
+          "Lead and Tin"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "पितळ (Brass) = तांबे + जस्त (Cu + Zn); कांस्य (Bronze) = तांबे + कथिल (Cu + Sn).",
+        "en": "Brass is Copper + Zinc (Cu + Zn), whereas Bronze is Copper + Tin (Cu + Sn)."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q080",
+      "section": "science",
+      "topic": "plant-biology",
+      "topicName": {
+        "en": "Plant Physiology",
+        "mr": "वनस्पती शरीरशास्त्र"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "वनस्पतींमध्ये मुळांपासून पानांपर्यंत पाणी आणि खनिज क्षार वाहून नेण्याचे काम कोणती संवहनी ऊती करते?",
+        "en": "Which vascular tissue in plants transports water and dissolved minerals upward from roots to leaves?"
+      },
+      "options": {
+        "mr": [
+          "रसवाहिनी (Phloem)",
+          "विभाजी ऊती (Meristem)",
+          "जलवाहिनी (Xylem)",
+          "स्थूलकोन ऊती (Collenchyma)"
+        ],
+        "en": [
+          "Phloem",
+          "Meristem",
+          "Xylem",
+          "Collenchyma"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "जलवाहिनी (Xylem) पाणी व क्षार खालून वर वाहून नेते, तर रसवाहिनी (Phloem) पानांमध्ये तयार झालेले अन्न सर्व भागांत पोहोचवते.",
+        "en": "Xylem conducts water and minerals upward; Phloem translocates synthesized food across the plant."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q081",
+      "section": "science",
+      "topic": "sound-waves",
+      "topicName": {
+        "en": "Sound & Waves",
+        "mr": "ध्वनी व तरंग"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "ध्वनी तरंगांबाबत खालीलपैकी कोणते विधान बरोबर आहे?",
+        "en": "Which statement regarding sound waves is CORRECT?"
+      },
+      "options": {
+        "mr": [
+          "ध्वनी निर्वात पोकळीतून (Vacuum) प्रकाशापेक्षा वेगाने प्रवास करतो",
+          "ध्वनीचा वेग तापमानावर अजिबात अवलंबून नसतो",
+          "मानवी कानाची श्रवणमर्यादा 200 Hz ते 2000 Hz इतकीच असते",
+          "ध्वनी तरंग अनुदैर्ध्य (Longitudinal) यांत्रिक तरंग असून त्यांचा वेग वायूपेक्षा घन पदार्थात (उदा. पोलाद) जास्त असतो"
+        ],
+        "en": [
+          "Sound travels faster than light through a vacuum",
+          "Speed of sound does not depend on medium temperature",
+          "Human audible range is strictly 200 Hz to 2000 Hz",
+          "Sound waves are longitudinal mechanical waves and travel faster in solids (e.g., steel) than in gases"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "ध्वनीला माध्यमाची गरज असते (निर्वातातून जात नाही), तो अनुदैर्ध्य तरंग आहे, मानवी श्रवणमर्यादा 20 Hz ते 20,000 Hz आहे व घन पदार्थात वेग सर्वाधिक असतो.",
+        "en": "Sound waves are mechanical longitudinal waves requiring a medium, travelling fastest in solids; human audible range is 20 Hz–20 kHz."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q082",
+      "section": "science",
+      "topic": "nuclear-energy",
+      "topicName": {
+        "en": "Nuclear Science",
+        "mr": "अणुविज्ञान"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "अणुभट्टीमध्ये (Nuclear Reactor) न्युट्रॉनचा वेग मंदावण्यासाठी 'मंदक' (Moderator) म्हणून खालीलपैकी कशाचा वापर केला जातो?",
+        "en": "Which substance is commonly used as a 'Moderator' in nuclear reactors to slow down fast neutrons?"
+      },
+      "options": {
+        "mr": [
+          "जड पाणी (D2O) किंवा ग्रॅफाईट",
+          "सोडियम व पारा",
+          "कॅडमियम रॉड्स",
+          "लिक्विड नायट्रोजन"
+        ],
+        "en": [
+          "Heavy Water (D2O) or Graphite",
+          "Sodium and Mercury",
+          "Cadmium rods",
+          "Liquid Nitrogen"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "जड पाणी (D2O), साधे पाणी किंवा ग्रॅफाईट 'मंदक' (Moderator) म्हणून वापरतात; तर कॅडमियम किंवा बोरॉनच्या कांड्या अतिरिक्त न्युट्रॉन शोषण्यासाठी 'नियंत्रक' (Control Rods) म्हणून वापरतात.",
+        "en": "Heavy water (D2O) or graphite serves as moderator to slow neutrons, while cadmium/boron rods serve as control rods."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q083",
+      "section": "science",
+      "topic": "it-quantum",
+      "topicName": {
+        "en": "Emerging Tech & Quantum",
+        "mr": "उदयोन्मुख तंत्रज्ञान व क्वांटम"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "क्वांटम संगणकातील (Quantum Computer) माहितीचे मूलभूत एकक 'क्यूबिट' (Qubit) पारंपरिक 'बिट'पेक्षा कसे वेगळे असते?",
+        "en": "How does a 'Qubit' in quantum computing differ from a classical binary 'Bit'?"
+      },
+      "options": {
+        "mr": [
+          "क्यूबिट केवळ 0 ही एकच स्थिती ठेवू शकते",
+          "क्यूबिट 'सुपरपोझिशन' (Superposition) तत्त्वामुळे एकाच वेळी 0 आणि 1 यांच्या संयोगात राहू शकते",
+          "क्यूबिट इंटरनेट केबलशिवाय काम करू शकत नाही",
+          "क्यूबिट केवळ ध्वनी लहरींवर चालते"
+        ],
+        "en": [
+          "A qubit can hold only the state 0",
+          "Due to superposition, a qubit can exist in a coherent combination of 0 and 1 simultaneously",
+          "A qubit cannot function without fibre-optic cables",
+          "A qubit operates strictly on acoustic waves"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "सुपरपोझिशन व एन्टँगलमेंट या क्वांटम गुणधर्मांमुळे क्यूबिट एकाच वेळी ० आणि १ यांच्या संभाव्य संयोगात राहू शकते.",
+        "en": "Quantum superposition enables a qubit to represent a linear combination of 0 and 1 simultaneously."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q084",
+      "section": "science",
+      "topic": "genetics-blood",
+      "topicName": {
+        "en": "Genetics & Blood Groups",
+        "mr": "अनुवंशशास्त्र व रक्तगट"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "आपत्कालीन परिस्थितीत कोणत्या रक्तगटाला 'सर्वयोग्य दाता' (Universal Donor — विशेषतः Rh निगेटिव्ह असल्यास) मानले जाते?",
+        "en": "Which blood group (especially Rh-negative) is regarded as the 'Universal Donor' for red blood cell transfusions?"
+      },
+      "options": {
+        "mr": [
+          "AB+",
+          "O−",
+          "A+",
+          "B−"
+        ],
+        "en": [
+          "AB+",
+          "O−",
+          "A+",
+          "B−"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "O निगेटिव्ह (O−) तांबड्या रक्तपेशींवर A, B किंवा Rh प्रतिजने (Antigens) नसतात; म्हणून तो सर्वयोग्य दाता ठरतो. AB+ हा सर्वयोग्य ग्राही (Universal Recipient) असतो.",
+        "en": "O− RBCs lack A, B, and Rh antigens, making them safe for emergency universal donation; AB+ is the universal recipient."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q085",
+      "section": "science",
+      "topic": "units-measurement",
+      "topicName": {
+        "en": "Physics Units & Instruments",
+        "mr": "एकके व वैज्ञानिक उपकरणे"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "खगोलीय अंतरे मोजण्यासाठी वापरले जाणारे 'प्रकाशवर्ष' (Light Year) हे कशाचे एकक आहे?",
+        "en": "'Light Year', used in astronomy, is a unit of:"
+      },
+      "options": {
+        "mr": [
+          "काळ (Time)",
+          "प्रकाशाची तीव्रता",
+          "अंतर (Distance)",
+          "वेग (Velocity)"
+        ],
+        "en": [
+          "Time",
+          "Luminous intensity",
+          "Distance",
+          "Velocity"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "प्रकाशाने एका वर्षात निर्वात पोकळीत कापलेले अंतर म्हणजे एक प्रकाशवर्ष (~9.46 × 10¹² किमी); म्हणून ते अंतराचे एकक आहे.",
+        "en": "A light year is the distance light travels in vacuum in one Julian year (~9.46 trillion km)."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q071",
+      "section": "science",
+      "topic": "cell-organelles",
+      "topicName": {
+        "en": "Cell Biology",
+        "mr": "पेशीशास्त्र"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "Rajyaseva 2013–2023 Trend",
+      "text": {
+        "mr": "पेशीतील खालील अंगके व त्यांची कार्ये यांच्या अचूक जोड्या ओळखा:\nA. तंतुकणिका (Mitochondria) — 1. प्रथिनांचे संश्लेषण\nB. रायबोसोम्स (Ribosomes) — 2. आत्मघाती पिशव्या (पाचक विकरे)\nC. लायसोसोम्स (Lysosomes) — 3. पेशीचे ऊर्जा केंद्र (ATP निर्मिती)\nD. हरितलवक (Chloroplast) — 4. प्रकाशसंश्लेषण",
+        "en": "Match the cell organelles with their primary functions:\nA. Mitochondria — 1. Protein synthesis\nB. Ribosomes — 2. Suicidal bags (hydrolytic digestion)\nC. Lysosomes — 3. Powerhouse of the cell (ATP synthesis)\nD. Chloroplast — 4. Photosynthesis"
+      },
+      "options": {
+        "mr": [
+          "A-2, B-1, C-3, D-4",
+          "A-1, B-3, C-2, D-4",
+          "A-3, B-2, C-1, D-4",
+          "A-3, B-1, C-2, D-4"
+        ],
+        "en": [
+          "A-2, B-1, C-3, D-4",
+          "A-1, B-3, C-2, D-4",
+          "A-3, B-2, C-1, D-4",
+          "A-3, B-1, C-2, D-4"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "तंतुकणिका (ATP ऊर्जा निर्मिती), रायबोसोम्स (प्रथिन संश्लेषण), लायसोसोम्स (आत्मघाती पिशव्या), हरितलवक (प्रकाशसंश्लेषण).",
+        "en": "Mitochondria (ATP), Ribosomes (protein synthesis), Lysosomes (suicidal bags), Chloroplast (photosynthesis)."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q072",
+      "section": "science",
+      "topic": "newton-laws",
+      "topicName": {
+        "en": "Mechanics & Laws of Motion",
+        "mr": "गतीचे नियम व बल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "Rajyaseva 2014–2022 Trend",
+      "text": {
+        "mr": "रॉकेट प्रक्षेपण (Rocket Propulsion) आणि बंदुकीतून गोळी सुटल्यावर खांद्याला बसणारा धक्का (Recoil) हे न्यूटनच्या गतीच्या कोणत्या नियमावर आधारित आहेत?",
+        "en": "Rocket propulsion and gun recoil operate on which of Newton's Laws of Motion?"
+      },
+      "options": {
+        "mr": [
+          "तिसरा नियम (प्रत्येक क्रियेला समान व विरुद्ध प्रतिक्रिया)",
+          "दुसरा नियम (F = ma)",
+          "पहिला नियम (जडत्व)",
+          "गुरुत्वाकर्षण नियम"
+        ],
+        "en": [
+          "Third Law (Action–Reaction)",
+          "Second Law (F = ma)",
+          "First Law (Inertia)",
+          "Law of Gravitation"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "न्यूटनचा तिसरा नियम ('प्रत्येक क्रियेस तितकीच व विरुद्ध दिशेची प्रतिक्रिया असते') तसेच संवेग अक्षय्यतेचा नियम रॉकेट प्रक्षेपणात कार्य करतो.",
+        "en": "Rocket propulsion and recoil demonstrate Newton's Third Law and conservation of momentum."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q073",
+      "section": "science",
+      "topic": "endocrine-hormones",
+      "topicName": {
+        "en": "Endocrine Glands & Hormones",
+        "mr": "अंतःस्रावी ग्रंथी व संप्रेरके"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2015–2024 Trend",
+      "text": {
+        "mr": "मानवी शरीरातील 'स्वादुपिंड' (Pancreas) ग्रंथीमधील लँगरहॅन्सच्या बेटांतील बीटा पेशींमधून कोणते संप्रेरक स्रवते, जे रक्तातील साखरेचे प्रमाण नियंत्रित करते?",
+        "en": "Which hormone secreted by the beta cells of the Islets of Langerhans in the pancreas regulates blood glucose levels?"
+      },
+      "options": {
+        "mr": [
+          "थायरॉक्सिन",
+          "इन्सुलिन (Insulin)",
+          "अॅड्रेनालाईन",
+          "ऑक्सिटोसिन"
+        ],
+        "en": [
+          "Thyroxine",
+          "Insulin",
+          "Adrenaline",
+          "Oxytocin"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "स्वादुपिंडातील बीटा पेशी इन्सुलिन (रक्तातील साखर कमी करते) आणि अल्फा पेशी ग्लुकागॉन (साखर वाढवते) स्रवतात; इन्सुलिनच्या कमतरतेमुळे मधुमेह होतो.",
+        "en": "Pancreatic beta cells secrete Insulin to lower blood sugar; alpha cells secrete Glucagon."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q074",
+      "section": "science",
+      "topic": "periodic-table",
+      "topicName": {
+        "en": "Chemistry: Elements & Isotopes",
+        "mr": "रसायनशास्त्र: मूलद्रव्ये व समस्थानिके"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2016–2024 Trend",
+      "text": {
+        "mr": "'समस्थानिके' (Isotopes) म्हणजे अशा अणूंचे गट ज्यांमध्ये:",
+        "en": "'Isotopes' are atoms of the same chemical element that possess:"
+      },
+      "options": {
+        "mr": [
+          "समान न्युट्रॉन संख्या, परंतु भिन्न प्रोटॉन संख्या (Isotones)",
+          "समान अणुवस्तुमानांक, परंतु भिन्न अणुअंक (Isobars)",
+          "समान अणुअंक (प्रोटॉन संख्या), परंतु भिन्न अणुवस्तुमानांक (न्युट्रॉन संख्या भिन्न)",
+          "पूर्णपणे भिन्न रासायनिक गुणधर्म"
+        ],
+        "en": [
+          "Same neutron count, but different proton count (Isotones)",
+          "Same mass number, but different atomic numbers (Isobars)",
+          "Same atomic number (protons), but different mass numbers (neutrons)",
+          "Completely unrelated chemical properties"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "समस्थानिकांत प्रोटॉन संख्या (Z) समान पण न्युट्रॉन संख्या भिन्न असल्याने अणुवस्तुमानांक (A) वेगळा असतो (उदा. 6C12 आणि 6C14; हायड्रोजनचे प्रोटियम, ड्युटेरियम, ट्रिटियम).",
+        "en": "Isotopes share the same atomic number (Z) but differ in neutron count and mass number (A)."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q075",
+      "section": "science",
+      "topic": "ph-scale",
+      "topicName": {
+        "en": "Acids, Bases & pH Scale",
+        "mr": "आम्ल, आम्लारी व pH मापन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "Rajyaseva 2014–2022 Trend",
+      "text": {
+        "mr": "मानवी रक्ताचा सामान्य pH साधारणपणे किती असतो?",
+        "en": "What is the normal physiological pH range of human arterial blood?"
+      },
+      "options": {
+        "mr": [
+          "५.५ ते ६.० (आम्लधर्मी)",
+          "बरोबर ७.००",
+          "८.५ ते ९.०",
+          "७.३५ ते ७.४५ (किंचित आम्लारी)"
+        ],
+        "en": [
+          "5.5 to 6.0 (Acidic)",
+          "Exact 7.00",
+          "8.5 to 9.0",
+          "7.35 to 7.45 (Slightly alkaline)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "मानवी रक्त किंचित आम्लारी असून त्याचा pH ७.३५ ते ७.४५ दरम्यान असतो.",
+        "en": "Human blood is slightly basic/alkaline with a tight pH of 7.35–7.45."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q076",
+      "section": "science",
+      "topic": "taxonomy-kingdoms",
+      "topicName": {
+        "en": "Five Kingdom Classification",
+        "mr": "सजीवांचे वर्गीकरण"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2015–2023 Trend",
+      "text": {
+        "mr": "आर. एच. व्हिटाकर (R. H. Whittaker, १९६९) यांच्या पंचसृष्टी वर्गीकरणामध्ये 'प्रोटीस्टा' (Protista) सृष्टीचे मुख्य वैशिष्ट्य कोणते?",
+        "en": "In R. H. Whittaker's Five-Kingdom Classification (1969), what characterizes Kingdom 'Protista'?"
+      },
+      "options": {
+        "mr": [
+          "एकपेशीय दृश्यकेंद्रकी (Unicellular Eukaryotic) सजीव (उदा. अमीबा, पॅरामेशियम, युग्लीना)",
+          "एकपेशीय आदिकेंद्रकी (Prokaryotic) सजीव — मोनेरा",
+          "बहुपेशीय परपोषी कायाटिन पेशीभित्तिका असणारे सजीव — कवक",
+          "सर्व सपुष्प वनस्पती"
+        ],
+        "en": [
+          "Unicellular eukaryotic organisms (e.g., Amoeba, Paramecium, Euglena)",
+          "Unicellular prokaryotic organisms (Monera)",
+          "Multicellular chitin-walled heterotrophs (Fungi)",
+          "All flowering vascular plants"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "मोनेरा: एकपेशीय आदिकेंद्रकी (जिवाणू); प्रोटीस्टा: एकपेशीय दृश्यकेंद्रकी; कवक: परपोषी कायटिनयुक्त; प्लांटी व अॅनिमॅलिया: बहुपेशीय.",
+        "en": "Kingdom Protista comprises unicellular eukaryotes such as Amoeba, Paramecium, and Euglena (Monera holds prokaryotes)."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q077",
+      "section": "science",
+      "topic": "human-eye-defects",
+      "topicName": {
+        "en": "Human Eye & Lenses",
+        "mr": "मानवी डोळा व दृष्टीदोष"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "Rajyaseva 2014–2023 Trend",
+      "text": {
+        "mr": "लघुदृष्टी / निकटदृष्टिता (Myopia — जवळचे स्पष्ट दिसते पण दूरचे धूसर दिसते) या दृष्टीदोषावर उपाय म्हणून कोणते भिंग (Lens) वापरले जाते?",
+        "en": "Which type of lens is prescribed to correct Myopia (nearsightedness, where distant objects appear blurred)?"
+      },
+      "options": {
+        "mr": [
+          "बहिर्वक्र भिंग (Convex Lens)",
+          "अंतर्वक्र भिंग (Concave Lens)",
+          "दंडगोलाकार भिंग (Cylindrical Lens)",
+          "सपाट काच"
+        ],
+        "en": [
+          "Convex Lens",
+          "Concave Lens",
+          "Cylindrical Lens",
+          "Plane glass"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "निकटदृष्टिता (Myopia) मध्ये प्रतिमा दृष्टीपटलाच्या पुढे पडते, ती मागे सरकवण्यासाठी 'अंतर्वक्र भिंग' (Concave) वापरतात; तर दूरदृष्टिता (Hypermetropia) साठी बहिर्वक्र भिंग वापरतात.",
+        "en": "Concave (diverging) lenses correct Myopia, whereas Convex lenses correct Hypermetropia."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q078",
+      "section": "science",
+      "topic": "vaccines-immunity",
+      "topicName": {
+        "en": "Immunology & Vaccines",
+        "mr": "प्रतिकारशक्ती व लसीकरण"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2017–2025 Trend",
+      "text": {
+        "mr": "'mRNA लसी' (उदा. कोव्हिड-१९ विरुद्ध विकसित केलेल्या काही लसी) मानवी शरीरात प्रतिकारशक्ती कशा प्रकारे निर्माण करतात?",
+        "en": "How do 'mRNA vaccines' trigger protective immunity inside the human body?"
+      },
+      "options": {
+        "mr": [
+          "शरीरात थेट जिवंत परंतु जहाल विषाणू सोडून",
+          "शरीरातील सर्व लाल रक्तपेशी बदलून",
+          "पेशींना विषाणूचे हानीकारक नसलेले प्रथिन (उदा. स्पाइक प्रोटीन) तयार करण्याचा तात्पुरता आनुवंशिक संदेश देऊन, ज्यामुळे प्रतिपिंडे तयार होतात",
+          "केवळ अँटिबायोटिक्स देऊन"
+        ],
+        "en": [
+          "By injecting live virulent pathogens",
+          "By replacing all red blood cells",
+          "By delivering genetic instructions for host cells to make a harmless viral protein (e.g., spike protein), triggering antibody & T-cell response",
+          "By acting like broad-spectrum antibiotics"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "mRNA लसी पेशीकेंद्रकात प्रवेश न करता पेशीद्रव्यात प्रथिन निर्मितीचा तात्पुरता संदेश देतात; त्यामुळे प्रतिपिंडे (Antibodies) व मेमरी T-पेशी तयार होतात.",
+        "en": "mRNA instructs ribosomes in the cytoplasm to synthesize a harmless target antigen, prompting antibody and memory T-cell production."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q079",
+      "section": "science",
+      "topic": "electromagnetic-spectrum",
+      "topicName": {
+        "en": "Electromagnetic Waves",
+        "mr": "विद्युतचुंबकीय लहरी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2016–2023 Trend",
+      "text": {
+        "mr": "विद्युतचुंबकीय वर्णपटातील पुढील लहरींचा तरंगलांबीनुसार (Wavelength) चढता क्रम (सर्वात लहान ते सर्वात मोठी तरंगलांबी) कोणता?",
+        "en": "Arrange the following electromagnetic waves in INCREASING order of wavelength (shortest to longest):"
+      },
+      "options": {
+        "mr": [
+          "दृश्य प्रकाश < क्ष-किरणे < गॅमा किरणे < रेडिओ लहरी",
+          "रेडिओ लहरी < दृश्य प्रकाश < क्ष-किरणे < गॅमा किरणे",
+          "क्ष-किरणे < गॅमा किरणे < दृश्य प्रकाश < रेडिओ लहरी",
+          "गॅमा किरणे < क्ष-किरणे (X-rays) < दृश्य प्रकाश < रेडिओ लहरी"
+        ],
+        "en": [
+          "Visible light < X-rays < Gamma rays < Radio waves",
+          "Radio waves < Visible light < X-rays < Gamma rays",
+          "X-rays < Gamma rays < Visible light < Radio waves",
+          "Gamma rays < X-rays < Visible light < Radio waves"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "सर्वात कमी तरंगलांबी (सर्वाधिक वारंवारता व ऊर्जा) गॅमा किरणांची असते: Gamma < X-ray < UV < Visible < Infrared < Microwave < Radio waves.",
+        "en": "Increasing wavelength: Gamma < X-ray < UV < Visible < IR < Microwave < Radio waves."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q080",
+      "section": "science",
+      "topic": "allotropes-carbon",
+      "topicName": {
+        "en": "Carbon & Its Allotropes",
+        "mr": "कार्बनची अपरूपे"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2015–2023 Trend",
+      "text": {
+        "mr": "कार्बनचे कोणते स्फटिकी अपरूप विद्युत सुवाहक (Good Conductor of Electricity) आहे, कारण त्यात प्रत्येक कार्बन अणू केवळ तीन इतर अणूंशी बंधित होऊन एक इलेक्ट्रॉन मुक्त राहतो?",
+        "en": "Which crystalline allotrope of carbon conducts electricity because each carbon atom bonds to only three others, leaving one free delocalized electron?"
+      },
+      "options": {
+        "mr": [
+          "ग्रॅफाईट (Graphite)",
+          "हिरा (Diamond)",
+          "कोळसा (Bituminous)",
+          "सिलिकॉन कार्बाईड"
+        ],
+        "en": [
+          "Graphite",
+          "Diamond",
+          "Bituminous Coal",
+          "Silicon Carbide"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "ग्रॅफाईटच्या षटकोनी थरांमध्ये एक मुक्त इलेक्ट्रॉन असल्याने ते विद्युत सुवाहक आहे; हिऱ्यात चारही संयुजा इलेक्ट्रॉन बद्ध असल्याने तो दुर्वाहक असतो.",
+        "en": "Graphite's layered hexagonal lattice leaves one delocalized electron per carbon atom, enabling electrical conductivity; Diamond is an insulator."
+      }
+    }
+  ]
+}

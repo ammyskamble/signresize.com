@@ -1,0 +1,972 @@
+{
+  "id": "mpsc-rajyaseva-economy-sectional-test",
+  "slug": "economy-sectional-test",
+  "exam": "mpsc-rajyaseva",
+  "examTitle": {
+    "en": "MPSC Rajyaseva Prelims (GS Paper 1)",
+    "mr": "एमपीएससी राज्यसेवा पूर्व परीक्षा (सामान्य अध्ययन पेपर १)"
+  },
+  "title": {
+    "en": "Rajyaseva Economy & Development Sectional Test (25 Qs)",
+    "mr": "राज्यसेवा अर्थव्यवस्था व विकास सराव चाचणी (२५ प्रश्न)"
+  },
+  "subtitle": {
+    "en": "25 questions · 50 marks · 30 minutes · +2 / −0.50 per wrong answer · Marathi & English",
+    "mr": "२५ प्रश्न · ५० गुण · ३० मिनिटे · बरोबर +२, चुकीस −०.५० · मराठी व इंग्रजी"
+  },
+  "type": "sectional",
+  "durationMin": 30,
+  "marksPerCorrect": 2,
+  "negativeMark": 0.5,
+  "languages": [
+    "mr",
+    "en"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "MPSC",
+  "sections": [
+    {
+      "id": "economy",
+      "name": {
+        "en": "Economic & Social Development",
+        "mr": "आर्थिक व सामाजिक विकास"
+      },
+      "questionCount": 25
+    }
+  ],
+  "categories": [
+    {
+      "id": "OPEN",
+      "label": {
+        "en": "Open (General)",
+        "mr": "खुला (सर्वसाधारण)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "OPEN-F",
+      "label": {
+        "en": "Open (Female)",
+        "mr": "खुला (महिला)"
+      },
+      "cutoff": 23
+    },
+    {
+      "id": "OBC",
+      "label": {
+        "en": "OBC",
+        "mr": "इतर मागास वर्ग (OBC)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "SEBC",
+      "label": {
+        "en": "SEBC",
+        "mr": "सामाजिक व शैक्षणिक मागास (SEBC)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "VJ-A",
+      "label": {
+        "en": "VJ (A) / DT (A)",
+        "mr": "विमुक्त जाती (अ)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "NT-B",
+      "label": {
+        "en": "NT (B)",
+        "mr": "भटक्या जमाती (ब)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "NT-C",
+      "label": {
+        "en": "NT (C)",
+        "mr": "भटक्या जमाती (क)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "NT-D",
+      "label": {
+        "en": "NT (D)",
+        "mr": "भटक्या जमाती (ड)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "SBC",
+      "label": {
+        "en": "SBC",
+        "mr": "विशेष मागास प्रवर्ग (SBC)"
+      },
+      "cutoff": 23.38
+    },
+    {
+      "id": "SC",
+      "label": {
+        "en": "SC",
+        "mr": "अनुसूचित जाती (SC)"
+      },
+      "cutoff": 23.5
+    },
+    {
+      "id": "ST",
+      "label": {
+        "en": "ST",
+        "mr": "अनुसूचित जमाती (ST)"
+      },
+      "cutoff": 21.63
+    },
+    {
+      "id": "EWS",
+      "label": {
+        "en": "EWS",
+        "mr": "आर्थिकदृष्ट्या दुर्बल घटक (EWS)"
+      },
+      "cutoff": 21.38
+    }
+  ],
+  "questions": [
+    {
+      "id": "mpsc-rj2-q056",
+      "section": "economy",
+      "topic": "monetary-policy",
+      "topicName": {
+        "en": "RBI Monetary Policy",
+        "mr": "रिझर्व्ह बँकेचे चलनविषयक धोरण"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "महागाई (Inflation) नियंत्रित करण्यासाठी भारतीय रिझर्व्ह बँकेच्या चलनविषयक धोरण समितीने (MPC) खालीलपैकी कोणते पाऊल उचलणे अपेक्षित असते?",
+        "en": "To curb high inflation in the economy, which monetary policy action is expected from the RBI Monetary Policy Committee (MPC)?"
+      },
+      "options": {
+        "mr": [
+          "रेपो दर वाढवणे आणि बाजारातील अतिरिक्त तरलता (Liquidity) कमी करणे",
+          "रेपो दर (Repo Rate) कमी करणे आणि CRR कमी करणे",
+          "सरकारी रोखे मोठ्या प्रमाणावर खरेदी करून चलनपुरवठा वाढवणे",
+          "वैधानिक तरलता प्रमाण (SLR) शून्यावर आणणे"
+        ],
+        "en": [
+          "Increase the Repo Rate and absorb excess market liquidity",
+          "Cut the Repo Rate and lower CRR",
+          "Purchase government bonds heavily to expand money supply",
+          "Reduce Statutory Liquidity Ratio (SLR) to zero"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "चलनवाढ नियंत्रणात आणण्यासाठी 'संकुचनशील चलन धोरण' (Hawkish/Tight policy) वापरून रेपो दर वाढवला जातो व तरलता घटवली जाते.",
+        "en": "To fight inflation, a contractionary stance raises the Repo Rate and tightens liquidity."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q057",
+      "section": "economy",
+      "topic": "fiscal-policy",
+      "topicName": {
+        "en": "Union Budget & Deficits",
+        "mr": "अर्थसंकल्प व वित्तीय तूट"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "'प्राथमिक तूट' (Primary Deficit) म्हणजे नेमके काय?",
+        "en": "What is the exact definition of 'Primary Deficit' in government budgeting?"
+      },
+      "options": {
+        "mr": [
+          "महसुली तूट वजा भांडवली खर्च",
+          "राजकोषीय तूट (Fiscal Deficit) वजा व्याज देणी (Interest Payments)",
+          "एकूण खर्च वजा एकूण कर महसूल",
+          "भांडवली प्राप्ती वजा भांडवली खर्च"
+        ],
+        "en": [
+          "Revenue Deficit minus Capital Expenditure",
+          "Fiscal Deficit minus Interest Payments",
+          "Total Expenditure minus Total Tax Revenue",
+          "Capital Receipts minus Capital Expenditure"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "प्राथमिक तूट = राजकोषीय तूट − मागील कर्जावरील व्याज देणी. ही चालू वर्षाच्या वित्तीय शिस्तीचे निदर्शक असते.",
+        "en": "Primary Deficit = Fiscal Deficit − Interest Payments on past debt."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q058",
+      "section": "economy",
+      "topic": "five-year-plans",
+      "topicName": {
+        "en": "Planning & NITI Aayog",
+        "mr": "पंचवार्षिक योजना व नीती आयोग"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "खालील पंचवार्षिक योजना व त्यांचे आर्थिक प्रारूप यांच्या अचूक जोड्या लावा:\nA. पहिली योजना (१९५१–५६) — 1. महालनोबिस प्रारूप\nB. दुसरी योजना (१९५६–६१) — 2. हॅरॉड-डोमर प्रारूप\nC. पाचवी योजना (१९७४–७८) — 3. गरिबी हटाव व आत्मनिर्भरता\nD. आठवी योजना (१९९२–९७) — 4. राव-मनमोहन (LPG सुधारणा) पार्श्वभूमी",
+        "en": "Match the Five-Year Plans with their underlying economic frameworks:\nA. First Plan (1951–56) — 1. Mahalanobis Model\nB. Second Plan (1956–61) — 2. Harrod-Domar Model\nC. Fifth Plan (1974–78) — 3. Garibi Hatao & Self-Reliance\nD. Eighth Plan (1992–97) — 4. Rao-Manmohan LPG Reforms Backdrop"
+      },
+      "options": {
+        "mr": [
+          "A-2, B-3, C-1, D-4",
+          "A-1, B-2, C-3, D-4",
+          "A-2, B-1, C-3, D-4",
+          "A-3, B-1, C-2, D-4"
+        ],
+        "en": [
+          "A-2, B-3, C-1, D-4",
+          "A-1, B-2, C-3, D-4",
+          "A-2, B-1, C-3, D-4",
+          "A-3, B-1, C-2, D-4"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "पहिली योजना: हॅरॉड-डोमर; दुसरी योजना: पी. सी. महालनोबिस; पाचवी: गरिबी निर्मूलन; आठवी: १९९१ नंतरचे उदारीकरण-खाजगीकरण-जागतिकीकरण.",
+        "en": "First Plan (Harrod-Domar), Second Plan (Mahalanobis), Fifth Plan (Garibi Hatao), Eighth Plan (post-1991 LPG reforms)."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q059",
+      "section": "economy",
+      "topic": "gst-taxation",
+      "topicName": {
+        "en": "Taxation & GST",
+        "mr": "करप्रणाली व GST"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "वस्तू व सेवा कर परिषद (GST Council — अनुच्छेद २७९A) चे पदसिद्ध अध्यक्ष कोण असतात?",
+        "en": "Who serves as the ex-officio Chairperson of the Goods and Services Tax (GST) Council under Article 279A?"
+      },
+      "options": {
+        "mr": [
+          "पंतप्रधान",
+          "नीती आयोगाचे उपाध्यक्ष",
+          "रिझर्व्ह बँकेचे गव्हर्नर",
+          "केंद्रीय अर्थमंत्री"
+        ],
+        "en": [
+          "Prime Minister",
+          "Vice Chairperson of NITI Aayog",
+          "RBI Governor",
+          "Union Finance Minister"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "संविधानाच्या अनुच्छेद २७९A नुसार केंद्रीय अर्थमंत्री GST परिषदेचे पदसिद्ध अध्यक्ष असतात व सर्व राज्यांचे अर्थमंत्री सदस्य असतात.",
+        "en": "Under Article 279A, the Union Finance Minister is the ex-officio Chairperson of the GST Council."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q060",
+      "section": "economy",
+      "topic": "poverty-committees",
+      "topicName": {
+        "en": "Poverty & Inequality",
+        "mr": "दारिद्र्य व असमानता"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "भारतात दारिद्र्य मोजमापाशी संबंधित समित्यांचा योग्य कालानुक्रम (जुन्यापासून नव्याकडे) कोणता?",
+        "en": "Which is the correct chronological order (oldest to newest) of poverty estimation committees in India?"
+      },
+      "options": {
+        "mr": [
+          "अलघ समिती -> लकडावाला समिती -> तेंडुलकर समिती -> रंगराजन समिती",
+          "लकडावाला समिती -> अलघ समिती -> तेंडुलकर समिती -> रंगराजन समिती",
+          "तेंडुलकर समिती -> अलघ समिती -> लकडावाला समिती -> रंगराजन समिती",
+          "अलघ समिती -> तेंडुलकर समिती -> लकडावाला समिती -> रंगराजन समिती"
+        ],
+        "en": [
+          "Alagh -> Lakdawala -> Tendulkar -> Rangarajan",
+          "Lakdawala -> Alagh -> Tendulkar -> Rangarajan",
+          "Tendulkar -> Alagh -> Lakdawala -> Rangarajan",
+          "Alagh -> Tendulkar -> Lakdawala -> Rangarajan"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "योग्य कालानुक्रम: वाय. के. अलघ समिती (१९७९), डी. टी. लकडावाला समिती (१९९३), सुरेश तेंडुलकर समिती (२००९ अहवाल), सी. रंगराजन समिती (२०१४ अहवाल).",
+        "en": "Alagh (1979) -> Lakdawala (1993) -> Tendulkar (2009) -> Rangarajan (2014)."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q061",
+      "section": "economy",
+      "topic": "mh-economy",
+      "topicName": {
+        "en": "Maharashtra Economy",
+        "mr": "महाराष्ट्राची अर्थव्यवस्था"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "महाराष्ट्राच्या अर्थव्यवस्थेबाबत खालील विधानांचा विचार करा:\n1. देशाच्या एकूण स्थूल देशांतर्गत उत्पादनात (GDP) महाराष्ट्र राज्याचा वाटा सर्वाधिक आहे.\n2. राज्याच्या स्थूल राज्य उत्पन्नात (GSDP) सर्वाधिक वाटा 'सेवा क्षेत्राचा' (Tertiary Sector) आहे.\n3. थेट परकीय गुंतवणूक (FDI) आकर्षित करण्यात महाराष्ट्र सातत्याने अग्रगण्य राज्यांमध्ये राहिले आहे.",
+        "en": "Consider the following statements about Maharashtra's economy:\n1. Maharashtra contributes the largest share to India's national GDP.\n2. The Services (Tertiary) sector accounts for the highest share in Maharashtra's GSDP.\n3. Maharashtra has consistently ranked among the top states in attracting Foreign Direct Investment (FDI)."
+      },
+      "options": {
+        "mr": [
+          "फक्त १ आणि २",
+          "फक्त २ आणि ३",
+          "१, २ आणि ३ सर्व",
+          "फक्त १"
+        ],
+        "en": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3",
+          "1 only"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "महाराष्ट्र आर्थिक पाहणी व DPIIT आकडेवारीनुसार तिन्ही विधाने अचूक आहेत.",
+        "en": "All three statements are confirmed by the Economic Survey of Maharashtra and DPIIT FDI statistics."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q062",
+      "section": "economy",
+      "topic": "finance-commission",
+      "topicName": {
+        "en": "Finance Commission",
+        "mr": "वित्त आयोग"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "१६ व्या वित्त आयोगाचे (16th Finance Commission, कालावधी २०२६–३१) अध्यक्ष म्हणून कोणाची नियुक्ती करण्यात आली आहे?",
+        "en": "Who was appointed Chairman of the 16th Finance Commission (for the 2026–31 award period)?"
+      },
+      "options": {
+        "mr": [
+          "एन. के. सिंग",
+          "डॉ. अरविंद पनगढिया",
+          "वाय. व्ही. रेड्डी",
+          "डॉ. रघुराम राजन"
+        ],
+        "en": [
+          "N. K. Singh",
+          "Dr. Arvind Panagariya",
+          "Y. V. Reddy",
+          "Dr. Raghuram Rajan"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "नीती आयोगाचे माजी उपाध्यक्ष डॉ. अरविंद पनगढिया हे १६ व्या वित्त आयोगाचे अध्यक्ष आहेत (१५ व्या वित्त आयोगाचे अध्यक्ष एन. के. सिंग होते).",
+        "en": "Dr. Arvind Panagariya (former NITI Aayog Vice Chairman) chairs the 16th Finance Commission."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q063",
+      "section": "economy",
+      "topic": "balance-of-payments",
+      "topicName": {
+        "en": "External Sector & BoP",
+        "mr": "व्यवहारतोल व परकीय व्यापार"
+      },
+      "difficulty": "hard",
+      "text": {
+        "mr": "व्यवहारातोल (Balance of Payments) मधील 'चालू खाते' (Current Account) यामध्ये खालीलपैकी कोणत्या घटकांचा समावेश होतो?\n1. वस्तूंची निर्यात व आयात (Visible Trade)\n2. सेवांचा व्यापार, जसे सॉफ्टवेअर व पर्यटन\n3. परदेशातून भारतीय कामगारांनी पाठवलेले पैसे (Remittances)\n4. थेट परकीय गुंतवणूक (FDI)",
+        "en": "Which of the following items are included in the 'Current Account' of India's Balance of Payments?\n1. Merchandise exports and imports\n2. Trade in services (e.g. IT, tourism)\n3. Private remittances from abroad\n4. Foreign Direct Investment (FDI)"
+      },
+      "options": {
+        "mr": [
+          "फक्त १ आणि २",
+          "फक्त १, २ आणि ३",
+          "फक्त २, ३ आणि ४",
+          "१, २, ३ आणि ४ सर्व"
+        ],
+        "en": [
+          "1 and 2 only",
+          "1, 2 and 3 only",
+          "2, 3 and 4 only",
+          "1, 2, 3 and 4"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "वस्तू, सेवा आणि एकतर्फी हस्तांतरणे (Remittances) यांचा समावेश चालू खात्यात होतो; FDI व FPI हे 'भांडवली खात्याचे' (Capital Account) भाग आहेत.",
+        "en": "Goods, services, and remittances sit in the Current Account; FDI and FPI belong to the Capital Account."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q064",
+      "section": "economy",
+      "topic": "agriculture-msp",
+      "topicName": {
+        "en": "MSP & Agricultural Credit",
+        "mr": "किमान आधारभूत किंमत (MSP)"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "भारतात पिकांच्या किमान आधारभूत किमतीची (MSP) शिफारस कोणती संस्था करते, जिच्यावर अंतिम निर्णय केंद्र सरकारची CCPA घेते?",
+        "en": "Which body recommends the Minimum Support Prices (MSP) for crops in India before final approval by the CCEA?"
+      },
+      "options": {
+        "mr": [
+          "नाबार्ड (NABARD)",
+          "भारतीय अन्न महामंडळ (FCI)",
+          "कृषी खर्च व मूल्य आयोग (CACP)",
+          "नीती आयोग"
+        ],
+        "en": [
+          "NABARD",
+          "Food Corporation of India (FCI)",
+          "Commission for Agricultural Costs and Prices (CACP)",
+          "NITI Aayog"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "कृषी खर्च व मूल्य आयोग (CACP) २२ अनिवार्य पिकांच्या MSP ची शिफारस करते व आर्थिक व्यवहार विषयक मंत्रिमंडळ समिती (CCEA) अंतिम घोषणा करते.",
+        "en": "The CACP recommends MSPs for 22 mandated crops, approved by the Cabinet Committee on Economic Affairs (CCEA)."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q065",
+      "section": "economy",
+      "topic": "banking-basel",
+      "topicName": {
+        "en": "Banking & NPAs",
+        "mr": "बँकिंग व एनपीए"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "बँकिंग क्षेत्रातील 'अनत्पादक मालमत्ता' (NPA - Non-Performing Asset) म्हणून एखादे कर्ज साधारणपणे किती दिवसांपेक्षा जास्त काळ मुद्दल किंवा व्याज थकित राहिल्यास वर्गीकृत केले जाते?",
+        "en": "After how many days of overdue principal or interest is a standard bank loan generally classified as a Non-Performing Asset (NPA)?"
+      },
+      "options": {
+        "mr": [
+          "३० दिवस",
+          "६० दिवस",
+          "१८० दिवस",
+          "९० दिवस"
+        ],
+        "en": [
+          "30 days",
+          "60 days",
+          "180 days",
+          "90 days"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "रिझर्व्ह बँकेच्या नियमांनुसार ९० दिवसांपेक्षा अधिक काळ व्याज किंवा मुद्दल हप्ता थकित राहिल्यास कर्ज खाते NPA मानले जाते (कृषी कर्जासाठी पीक हंगामावर आधारित नियम लागू होतात).",
+        "en": "Under RBI norms, a loan becomes an NPA when interest or principal remains overdue for more than 90 days."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q066",
+      "section": "economy",
+      "topic": "hdi-mpi",
+      "topicName": {
+        "en": "Human Development & MPI",
+        "mr": "मानव विकास व बहुआयामी दारिद्र्य"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "UNDP च्या मानव विकास निर्देशांकात (HDI) खालीलपैकी कोणत्या तीन आयामांचा वापर केला जातो?",
+        "en": "Which three dimensions are used to compute UNDP's Human Development Index (HDI)?"
+      },
+      "options": {
+        "mr": [
+          "आरोग्य (आयुर्मान), शिक्षण (शालेय वर्षे) आणि राहणीमान (दरडोई GNI)",
+          "रोजगार दर, महागाई आणि साक्षरता",
+          "आरोग्य, लिंग गुणोत्तर आणि औद्योगिकीकरण",
+          "कृषी उत्पन्न, इंटरनेट प्रवेश आणि स्वच्छ पाणी"
+        ],
+        "en": [
+          "Health (life expectancy), Education (mean & expected years of schooling), and Standard of Living (GNI per capita)",
+          "Employment rate, inflation, and literacy",
+          "Health, sex ratio, and industrialization",
+          "Farm income, internet penetration, and clean water"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "HDI मध्ये दीर्घ व निरोगी आयुष्य (जन्मावेळचे आयुर्मान), ज्ञान (शिक्षण) आणि सन्मानजनक राहणीमान (PPP नुसार दरडोई GNI) हे तीन घटक मोजले जातात.",
+        "en": "HDI combines life expectancy, education (mean and expected years of schooling), and GNI per capita (PPP)."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q067",
+      "section": "economy",
+      "topic": "disinvestment-psu",
+      "topicName": {
+        "en": "Public Finance & FRBM",
+        "mr": "सार्वजनिक वित्त व FRBM"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "भारतातील 'राजकोषीय जबाबदारी आणि अर्थसंकल्पीय व्यवस्थापन अधिनियम' (FRBM Act) कोणत्या वर्षी संमत करण्यात आला?",
+        "en": "In which year was India's Fiscal Responsibility and Budget Management (FRBM) Act enacted?"
+      },
+      "options": {
+        "mr": [
+          "१९९१",
+          "२००३",
+          "१९९८",
+          "२०१०"
+        ],
+        "en": [
+          "1991",
+          "2003",
+          "1998",
+          "2010"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "FRBM अधिनियम २००३ मध्ये संमत झाला आणि जुलै २००४ पासून लागू करण्यात आला.",
+        "en": "The FRBM Act was enacted in 2003 and came into force in July 2004."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q068",
+      "section": "economy",
+      "topic": "inflation-indices",
+      "topicName": {
+        "en": "Inflation Indices (CPI/WPI)",
+        "mr": "महागाई निर्देशांक (CPI व WPI)"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "भारतातील किरकोळ किंमत निर्देशांक (CPI-Combined) कोणती संस्था जाहीर करते, जो RBI चे अधिकृत चलनवाढ लक्ष्य मापक आहे?",
+        "en": "Which agency publishes India's Consumer Price Index (CPI-Combined), used by the RBI as its nominal anchor for inflation targeting?"
+      },
+      "options": {
+        "mr": [
+          "वाणिज्य व उद्योग मंत्रालय (DPIIT)",
+          "कामगार ब्युरो (Labour Bureau)",
+          "राष्ट्रीय सांख्यिकी कार्यालय (NSO, सांख्यिकी व कार्यक्रम अंमलबजावणी मंत्रालय)",
+          "भारतीय रिझर्व्ह बँक"
+        ],
+        "en": [
+          "Department for Promotion of Industry and Internal Trade (DPIIT)",
+          "Labour Bureau",
+          "National Statistical Office (NSO, MoSPI)",
+          "Reserve Bank of India"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "CPI (ग्रामीण, नागरी व एकत्रित) NSO (MoSPI) तर्फे दरमहा जाहीर केला जातो, तर WPI हा वाणिज्य मंत्रालयाच्या आर्थिक सल्लागार कार्यालयातर्फे जाहीर होतो.",
+        "en": "CPI (Combined) is released monthly by NSO under MoSPI, whereas WPI is released by the Office of the Economic Adviser (DPIIT)."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q069",
+      "section": "economy",
+      "topic": "digital-payments",
+      "topicName": {
+        "en": "Financial Inclusion & UPI",
+        "mr": "वित्तीय समावेशन व UPI"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "भारतातील Unified Payments Interface (UPI) प्रणाली कोणत्या संस्थेने विकसित करून संचालित केली आहे?",
+        "en": "Which organization developed and operates India's Unified Payments Interface (UPI)?"
+      },
+      "options": {
+        "mr": [
+          "SEBI",
+          "NABARD",
+          "SIDBI",
+          "NPCI (नॅशनल पेमेंट्स कॉर्पोरेशन ऑफ इंडिया)"
+        ],
+        "en": [
+          "SEBI",
+          "NABARD",
+          "SIDBI",
+          "NPCI (National Payments Corporation of India)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "NPCI ने २०१६ मध्ये UPI विकसित केले, जी जगातील सर्वात मोठी रिअल-टाइम डिजिटल पेमेंट प्रणाली ठरली आहे.",
+        "en": "NPCI launched UPI in 2016 as an instant real-time payment system."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q070",
+      "section": "economy",
+      "topic": "unemployment",
+      "topicName": {
+        "en": "Employment & Labour",
+        "mr": "रोजगार व बेरोजगारी"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "भारतीय शेतीमध्ये कामगारांची सीमांत उत्पादकता शून्य असताना अधिक लोक शेतीवर अवलंबून असणे यास कोणती बेरोजगारी म्हणतात?",
+        "en": "When more workers are engaged in agriculture than required and the marginal productivity of extra labour is zero, it is termed:"
+      },
+      "options": {
+        "mr": [
+          "प्रच्छन्न / छुपी बेरोजगारी (Disguised Unemployment)",
+          "चक्रीय बेरोजगारी",
+          "घर्षणात्मक बेरोजगारी",
+          "संरचनात्मक बेरोजगारी"
+        ],
+        "en": [
+          "Disguised Unemployment",
+          "Cyclical Unemployment",
+          "Frictional Unemployment",
+          "Structural Unemployment"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "प्रच्छन्न बेरोजगारीत कामगार कामात गुंतलेले दिसतात, पण त्यांपैकी काहीजण काढून घेतले तरी एकूण उत्पादनात घट होत नाही.",
+        "en": "In Disguised Unemployment, removing surplus workers does not reduce total output."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q056",
+      "section": "economy",
+      "topic": "national-income",
+      "topicName": {
+        "en": "National Income Accounting",
+        "mr": "राष्ट्रीय उत्पन्न मापन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2014–2024 Trend",
+      "text": {
+        "mr": "'निव्वळ राष्ट्रीय उत्पादन' (NNP) घटक खर्चावर (at Factor Cost / Basic vs Market) मिळवण्यासाठी स्थूल राष्ट्रीय उत्पादनातून (GNP) कोणता घटक वजा केला जातो?",
+        "en": "To derive Net National Product (NNP) from Gross National Product (GNP), which component is subtracted?"
+      },
+      "options": {
+        "mr": [
+          "घसारा / भांडवलाचा उपभोग (Depreciation)",
+          "परदेशातून मिळणारे निव्वळ घटक उत्पन्न (NFIA)",
+          "अप्रत्यक्ष कर (Indirect Taxes)",
+          "सबसिडी (अनुदान)"
+        ],
+        "en": [
+          "Depreciation (Consumption of Fixed Capital)",
+          "Net Factor Income from Abroad (NFIA)",
+          "Indirect Taxes",
+          "Subsidies"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "कोणत्याही 'स्थूल' (Gross) मापातून 'घसारा' (Depreciation) वजा केल्यास 'निव्वळ' (Net) माप मिळते: NNP = GNP − Depreciation.",
+        "en": "Gross minus Depreciation equals Net: NNP = GNP − Depreciation."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q057",
+      "section": "economy",
+      "topic": "rbi-tools",
+      "topicName": {
+        "en": "Monetary Policy Tools",
+        "mr": "चलनविषयक धोरणाची साधने"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2015–2023 Trend",
+      "text": {
+        "mr": "भारतीय रिझर्व्ह बँकेच्या चलनविषयक धोरणातील खालीलपैकी कोणते 'गुणात्मक' (Qualitative / Selective) साधन आहे?",
+        "en": "Which of the following is a QUALITATIVE (selective) credit control tool of the Reserve Bank of India?"
+      },
+      "options": {
+        "mr": [
+          "रोख राखीव प्रमाण (CRR)",
+          "कर्ज मर्यादा / मार्जिन आवश्यकता बदल आणि नैतिक समजावणी (Margin Requirements & Moral Suasion)",
+          "खुल्या बाजारातील व्यवहार (OMO)",
+          "रेपो दर (Repo Rate)"
+        ],
+        "en": [
+          "Cash Reserve Ratio (CRR)",
+          "Margin Requirements and Moral Suasion",
+          "Open Market Operations (OMO)",
+          "Repo Rate"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "CRR, SLR, Repo, Bank Rate व OMO ही 'संख्यात्मक' (Quantitative) साधने आहेत; तर Margin Requirement, Credit Rationing व Moral Suasion ही 'गुणात्मक' साधने आहेत.",
+        "en": "CRR, Repo, and OMO are quantitative tools; margin requirements and moral suasion are qualitative tools."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q058",
+      "section": "economy",
+      "topic": "wto-boxes",
+      "topicName": {
+        "en": "WTO & Agriculture Subsidies",
+        "mr": "जागतिक व्यापार संघटना व अनुदाने"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "Rajyaseva 2017–2025 Trend",
+      "text": {
+        "mr": "जागतिक व्यापार संघटनेच्या (WTO) कृषी करारातील अनुदान वर्गवारीनुसार कोणत्या पेटीतील (Box) अनुदाने 'व्यापार-विकृती निर्माण करणारी' (Trade-Distorting) मानली जातात, ज्यावर मर्यादा (De Minimis) लागू होते?",
+        "en": "Under the WTO Agreement on Agriculture, subsidies placed in which 'Box' are considered trade-distorting and subject to reduction limits?"
+      },
+      "options": {
+        "mr": [
+          "ग्रीन बॉक्स (Green Box)",
+          "ब्लू बॉक्स (Blue Box)",
+          "अँबर बॉक्स (Amber Box)",
+          "सिल्व्हर बॉक्स (Silver Box)"
+        ],
+        "en": [
+          "Green Box",
+          "Blue Box",
+          "Amber Box",
+          "Silver Box"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "अँबर बॉक्स (Amber Box) मधील अनुदाने (जसे MSP, खत/वीज अनुदान) व्यापार-विकृती निर्माण करणारी मानली जातात (विकसनशील देशांसाठी १०% De Minimis मर्यादा). ग्रीन बॉक्स अनुदानांवर मर्यादा नसते.",
+        "en": "Amber Box subsidies (price support, input subsidies) are treated as trade-distorting; Green Box subsidies (R&D, extension) are non-distorting."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q059",
+      "section": "economy",
+      "topic": "demographic-dividend",
+      "topicName": {
+        "en": "Demographic Transition",
+        "mr": "लोकसंख्या संक्रमण सिद्धांत"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2016–2023 Trend",
+      "text": {
+        "mr": "भारताच्या जनगणनेच्या इतिहासात कोणत्या वर्षाला 'महान विभाजक वर्ष' (Year of Great Divide) मानले जाते, ज्यानंतर लोकसंख्येत सातत्याने वाढ होत गेली?",
+        "en": "In India's demographic history, which census year is termed the 'Year of Great Divide'?"
+      },
+      "options": {
+        "mr": [
+          "१९०१",
+          "१९७१",
+          "१९५१",
+          "१९२१"
+        ],
+        "en": [
+          "1901",
+          "1971",
+          "1951",
+          "1921"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "१९११–२१ दरम्यान दुष्काळ व इन्फ्लुएंझा महामारीमुळे भारताची लोकसंख्या घटली होती (-०.३१%), पण १९२१ नंतर ती सातत्याने वाढली; म्हणून १९२१ ला 'महान विभाजक वर्ष' म्हणतात.",
+        "en": "1921 followed the only decade (1911–21) of negative population growth in India, after which growth remained consistently positive."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q060",
+      "section": "economy",
+      "topic": "niti-aayog-indices",
+      "topicName": {
+        "en": "NITI Aayog & MPI",
+        "mr": "नीती आयोग व बहुआयामी दारिद्र्य"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2018–2025 Trend",
+      "text": {
+        "mr": "नीती आयोगाच्या 'राष्ट्रीय बहुआयामी दारिद्र्य निर्देशांका'त (National MPI) खालीलपैकी कोणते तीन मुख्य आयाम मोजले जातात?",
+        "en": "Which three broad dimensions form NITI Aayog's National Multidimensional Poverty Index (MPI)?"
+      },
+      "options": {
+        "mr": [
+          "आरोग्य, शिक्षण आणि राहणीमान (१२ निर्देशकांसह)",
+          "उत्पन्न, कर व बचत",
+          "शेती, उद्योग व निर्यात",
+          "रोख हस्तांतरण, विमा व कर्ज"
+        ],
+        "en": [
+          "Health, Education, and Standard of Living (across 12 indicators)",
+          "Income, Taxation, and Savings",
+          "Agriculture, Industry, and Exports",
+          "Cash transfers, Insurance, and Credit"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "राष्ट्रीय MPI मध्ये आरोग्य (पोषण, बाल व किशोर मृत्युदर, प्रसूती काळजी), शिक्षण (शालेय वर्षे, उपस्थिती) आणि राहणीमान (स्वयंपाक इंधन, स्वच्छता, पिण्याचे पाणी, वीज, घर, मालमत्ता, बँक खाते) असे १२ निर्देशक आहेत.",
+        "en": "National MPI uses 3 equally weighted dimensions—Health, Education, and Standard of Living—covering 12 indicators."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q061",
+      "section": "economy",
+      "topic": "green-revolution",
+      "topicName": {
+        "en": "Green & White Revolutions",
+        "mr": "हरित व धवल क्रांती"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "Rajyaseva 2013–2022 Trend",
+      "text": {
+        "mr": "खालील कृषी व संलग्न क्रांतींच्या योग्य जोड्या जुळवा:\nA. हरित क्रांती — 1. डॉ. वर्गीस कुरियन\nB. धवल क्रांती (Operation Flood) — 2. डॉ. एम. एस. स्वामीनाथन\nC. नील क्रांती (मत्स्योत्पादन) — 3. डॉ. अरुण कृष्णन व हिरालाल चौधरी\nD. पिवळी क्रांती (तेलबिया) — 4. सॅम पित्रोदा",
+        "en": "Match the Indian agricultural revolutions with their key pioneers:\nA. Green Revolution — 1. Dr. Verghese Kurien\nB. White Revolution — 2. Dr. M. S. Swaminathan\nC. Blue Revolution (Fisheries) — 3. Dr. Arun Krishnan & Hiralal Chaudhuri\nD. Yellow Revolution (Oilseeds) — 4. Sam Pitroda"
+      },
+      "options": {
+        "mr": [
+          "A-1, B-2, C-3, D-4",
+          "A-2, B-1, C-3, D-4",
+          "A-2, B-3, C-1, D-4",
+          "A-4, B-1, C-3, D-2"
+        ],
+        "en": [
+          "A-1, B-2, C-3, D-4",
+          "A-2, B-1, C-3, D-4",
+          "A-2, B-3, C-1, D-4",
+          "A-4, B-1, C-3, D-2"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "हरित (एम. एस. स्वामीनाथन), धवल (वर्गीस कुरियन), नील (अरुण कृष्णन/हिरालाल चौधरी), पिवळी (सॅम पित्रोदा).",
+        "en": "Green (Swaminathan), White (Kurien), Blue (Arun Krishnan/Hiralal Chaudhuri), Yellow (Sam Pitroda)."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q062",
+      "section": "economy",
+      "topic": "lorenz-gini",
+      "topicName": {
+        "en": "Inequality Curves",
+        "mr": "लॉरेन्झ वक्र व गिनी गुणांक"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2016–2024 Trend",
+      "text": {
+        "mr": "अर्थशास्त्रातील 'लॉरेन्झ वक्र' (Lorenz Curve) आणि 'गिनी गुणांक' (Gini Coefficient) कशाचे मोजमाप करण्यासाठी वापरतात?",
+        "en": "In economics, the 'Lorenz Curve' and 'Gini Coefficient' are used to measure:"
+      },
+      "options": {
+        "mr": [
+          "व्याजदर आणि चलनफुगवटा यातील संबंध",
+          "कर दर आणि कर महसूल यातील संबंध (लॅफर वक्र)",
+          "उत्पन्न किंवा संपत्तीच्या वितरणातील विषमता (Inequality)",
+          "बेरोजगारी आणि महागाई यातील संबंध (फिलिप्स वक्र)"
+        ],
+        "en": [
+          "Interest rates vs inflation",
+          "Tax rate vs tax revenue (Laffer Curve)",
+          "Income or wealth inequality",
+          "Unemployment vs inflation (Phillips Curve)"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "लॉरेन्झ वक्र व गिनी गुणांक (0 = पूर्ण समानता, 1 = पूर्ण विषमता) हे उत्पन्न/संपत्ती विषमता मोजतात; लॅफर वक्र कर महसुलाशी तर फिलिप्स वक्र महागाई-बेरोजगारीशी संबंधित आहे.",
+        "en": "Lorenz Curve & Gini Coefficient measure income/wealth inequality (0 = perfect equality, 1 = maximum inequality)."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q063",
+      "section": "economy",
+      "topic": "sebi-capital-market",
+      "topicName": {
+        "en": "Capital Market & SEBI",
+        "mr": "भांडवली बाजार व SEBI"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2015–2023 Trend",
+      "text": {
+        "mr": "भारतीय प्रतिभूती आणि विनिमय मंडळ (SEBI) बाबत खालीलपैकी कोणते विधान अचूक आहे?",
+        "en": "Which statement is accurate regarding the Securities and Exchange Board of India (SEBI)?"
+      },
+      "options": {
+        "mr": [
+          "SEBI चे मुख्यालय नवी दिल्ली येथे आहे",
+          "SEBI ही एक संवैधानिक संस्था आहे",
+          "SEBI केवळ बँकांचे रेपो दर ठरवते",
+          "SEBI ची स्थापना १९८८ मध्ये झाली आणि १९९२ च्या कायद्याने तिला वैधानिक (Statutory) दर्जा मिळाला"
+        ],
+        "en": [
+          "SEBI is headquartered in New Delhi",
+          "SEBI is a Constitutional body",
+          "SEBI sets the Repo Rate for commercial banks",
+          "SEBI was set up in 1988 and received statutory powers via the SEBI Act, 1992"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "SEBI ची स्थापना १२ एप्रिल १९८८ रोजी झाली, ३० जानेवारी १९९२ रोजी SEBI अधिनियमाने तिला वैधानिक दर्जा मिळाला आणि मुख्यालय मुंबई येथे आहे.",
+        "en": "SEBI was formed in 1988, gained statutory status under the SEBI Act, 1992, and is headquartered in Mumbai."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q064",
+      "section": "economy",
+      "topic": "1991-reforms",
+      "topicName": {
+        "en": "1991 LPG Reforms",
+        "mr": "१९९१ चे आर्थिक सुधारणा धोरण"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2014–2022 Trend",
+      "text": {
+        "mr": "१९९१ च्या नवीन औद्योगिक धोरणानुसार सार्वजनिक क्षेत्रासाठी राखीव उद्योगांची संख्या टप्प्याटप्प्याने कमी केली गेली; सध्या केंद्र सरकारच्या थेट मक्तेदारीखाली केवळ कोणती मुख्य क्षेत्रे राखीव आहेत?",
+        "en": "Following progressive delicensing since the 1991 Industrial Policy, which core sectors remain reserved exclusively for the public sector?"
+      },
+      "options": {
+        "mr": [
+          "अणुऊर्जा आणि रेल्वे वाहतूक (नियंत्रित मोजक्या भागांसह)",
+          "वस्त्रोद्योग आणि साखर कारखाने",
+          "औषधनिर्माण आणि दूरसंचार",
+          "पोलाद आणि सिमेंट उद्योग"
+        ],
+        "en": [
+          "Atomic Energy and Railway Operations (with selective private participation)",
+          "Textiles and Sugar manufacturing",
+          "Pharmaceuticals and Telecom",
+          "Steel and Cement"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "१८ राखीव उद्योगांवरून घटवत सध्या अणुऊर्जा व रेल्वे वाहतूक हीच प्रमुख राखीव क्षेत्रे (तसेच रेल्वेतही खाजगी मालवाहतूक/पीपीपी सहभागी आहेत) राहिली आहेत.",
+        "en": "From 18 reserved industries in 1956, only Atomic Energy and core Railway operations remain reserved for the public sector."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q065",
+      "section": "economy",
+      "topic": "gst-articles",
+      "topicName": {
+        "en": "GST Constitutional Framework",
+        "mr": "GST घटनात्मक तरतुदी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2017–2025 Trend",
+      "text": {
+        "mr": "भारतात १ जुलै २०१७ पासून लागू झालेली वस्तू व सेवा कर (GST) प्रणाली कोणत्या घटनादुरुस्ती अधिनियमान्वये आणली गेली?",
+        "en": "Under which Constitutional Amendment Act was the Goods and Services Tax (GST) rolled out in India on 1 July 2017?"
+      },
+      "options": {
+        "mr": [
+          "९९ वी घटनादुरुस्ती",
+          "१०१ वी घटनादुरुस्ती",
+          "१०० वी घटनादुरुस्ती",
+          "१०२ वी घटनादुरुस्ती"
+        ],
+        "en": [
+          "99th Amendment",
+          "101st Amendment",
+          "100th Amendment",
+          "102nd Amendment"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "१०१ व्या घटनादुरुस्ती अधिनियम, २०१६ (विधेयक १२२ वे) द्वारे GST लागू केले गेले (१०० वी: भारत-बांगलादेश भूमी करार, १०२ वी: NCBC).",
+        "en": "The 101st Constitutional Amendment Act, 2016 enabled GST (100th: Land Boundary Agreement; 102nd: NCBC)."
+      }
+    }
+  ]
+}

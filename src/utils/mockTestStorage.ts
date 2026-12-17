@@ -7,6 +7,7 @@ import type {
   SectionSummary,
   TopicWeaknessItem,
   AttemptHistoryItem,
+  MistakeNotebookItem,
   SectionId,
   LocalizedString,
 } from '../types/mockTest';
@@ -100,16 +101,152 @@ export function getAttemptHistory(): AttemptHistoryItem[] {
   }
 }
 
+export function getAttemptHistoryByExam(examId: string): AttemptHistoryItem[] {
+  return getAttemptHistory().filter(
+    (item) => item.exam === examId || item.testId.startsWith(`${examId}-`)
+  );
+}
+
 export function saveToHistory(item: AttemptHistoryItem): void {
   if (typeof window === 'undefined') return;
   try {
     const history = getAttemptHistory();
     history.unshift(item);
-    // keep latest 20 attempts
-    window.localStorage.setItem(HISTORY_KEY, JSON.stringify(history.slice(0, 20)));
+    // keep latest 40 attempts across exams
+    window.localStorage.setItem(HISTORY_KEY, JSON.stringify(history.slice(0, 40)));
   } catch (err) {
     console.error('Failed to save attempt to history', err);
   }
+}
+
+const MISTAKE_PREFIX = 'signresize_mock_mistakes_';
+const BOOKMARK_PREFIX = 'signresize_mock_bookmarks_';
+const BOOKMARK_SNAPSHOT_PREFIX = 'signresize_mock_bookmark_snapshots_';
+
+export function getMistakeNotebook(examId: string): MistakeNotebookItem[] {
+  if (typeof window === 'undefined') return [];
+  try {
+    const raw = window.localStorage.getItem(`${MISTAKE_PREFIX}${examId}`);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw) as MistakeNotebookItem[];
+    return Array.isArray(parsed) ? parsed : [];
+  } catch {
+    return [];
+  }
+}
+
+function writeMistakeNotebook(examId: string, items: MistakeNotebookItem[]): void {
+  if (typeof window === 'undefined') return;
+  try {
+    window.localStorage.setItem(`${MISTAKE_PREFIX}${examId}`, JSON.stringify(items.slice(0, 250)));
+  } catch (err) {
+    console.error('Failed to save mistake notebook', err);
+  }
+}
+
+export function recordMistakesFromSubmission(
+  manifest: TestManifest,
+  responses: Record<string, CandidateResponse>
+): void {
+  if (typeof window === 'undefined') return;
+  const existing = getMistakeNotebook(manifest.exam);
+  const byId = new Map<string, MistakeNotebookItem>(existing.map((m) => [m.id, m]));
+  const now = Date.now();
+
+  for (const q of manifest.questions) {
+    const resp = responses[q.id];
+    const isAnswered =
+      resp &&
+      (resp.state === 'ANSWERED' || resp.state === 'ANSWERED_AND_MARKED_FOR_REVIEW') &&
+      resp.chosenOption !== null &&
+      resp.chosenOption !== undefined;
+
+    if (!isAnswered) continue;
+
+    if (resp.chosenOption !== q.answer) {
+      const prev = byId.get(q.id);
+      byId.set(q.id, {
+        id: q.id,
+        exam: manifest.exam,
+        testId: manifest.id,
+        testTitle: manifest.title,
+        question: q,
+        chosenOption: resp.chosenOption,
+        wrongCount: (prev?.wrongCount || 0) + 1,
+        lastWrongAt: now,
+        mastered: false,
+      });
+    } else {
+      const prev = byId.get(q.id);
+      if (prev && !prev.mastered) {
+        byId.set(q.id, { ...prev, mastered: true });
+      }
+    }
+  }
+
+  const next = Array.from(byId.values()).sort((a, b) => b.lastWrongAt - a.lastWrongAt);
+  writeMistakeNotebook(manifest.exam, next);
+}
+
+export function setMistakeMastered(
+  examId: string,
+  questionId: string,
+  mastered: boolean
+): MistakeNotebookItem[] {
+  const next = getMistakeNotebook(examId).map((m) =>
+    m.id === questionId ? { ...m, mastered } : m
+  );
+  writeMistakeNotebook(examId, next);
+  return next;
+}
+
+export function removeMistakeItem(examId: string, questionId: string): MistakeNotebookItem[] {
+  const next = getMistakeNotebook(examId).filter((m) => m.id !== questionId);
+  writeMistakeNotebook(examId, next);
+  return next;
+}
+
+export function getBookmarks(examId: string): string[] {
+  if (typeof window === 'undefined') return [];
+  try {
+    const raw = window.localStorage.getItem(`${BOOKMARK_PREFIX}${examId}`);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed : [];
+  } catch {
+    return [];
+  }
+}
+
+export function getBookmarkSnapshots(examId: string): Record<string, Question> {
+  if (typeof window === 'undefined') return {};
+  try {
+    const raw = window.localStorage.getItem(`${BOOKMARK_SNAPSHOT_PREFIX}${examId}`);
+    if (!raw) return {};
+    return JSON.parse(raw) as Record<string, Question>;
+  } catch {
+    return {};
+  }
+}
+
+export function saveBookmarkSnapshot(examId: string, question: Question): void {
+  if (typeof window === 'undefined') return;
+  try {
+    const snapshots = getBookmarkSnapshots(examId);
+    snapshots[question.id] = question;
+    window.localStorage.setItem(
+      `${BOOKMARK_SNAPSHOT_PREFIX}${examId}`,
+      JSON.stringify(snapshots)
+    );
+  } catch {}
+}
+
+export function removeBookmarkById(examId: string, questionId: string): string[] {
+  const next = getBookmarks(examId).filter((id) => id !== questionId);
+  try {
+    window.localStorage.setItem(`${BOOKMARK_PREFIX}${examId}`, JSON.stringify(next));
+  } catch {}
+  return next;
 }
 
 /**

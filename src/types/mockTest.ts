@@ -241,9 +241,25 @@ export interface ExamInfo {
 
 export interface AttemptHistoryItem {
   testId: string;
+  exam?: string;
+  testTitle?: LocalizedString;
   submittedAt: number;
   netScore: number;
   maxMarks: number;
   accuracyPct: number;
   timeSpentSec: number;
+  qualifyingPct?: number;
+  qualified?: boolean;
+}
+
+export interface MistakeNotebookItem {
+  id: string;
+  exam: string;
+  testId: string;
+  testTitle: LocalizedString;
+  question: Question;
+  chosenOption: number | null;
+  wrongCount: number;
+  lastWrongAt: number;
+  mastered: boolean;
 }

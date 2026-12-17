@@ -1,0 +1,972 @@
+{
+  "id": "mpsc-rajyaseva-geography-sectional-test",
+  "slug": "geography-sectional-test",
+  "exam": "mpsc-rajyaseva",
+  "examTitle": {
+    "en": "MPSC Rajyaseva Prelims (GS Paper 1)",
+    "mr": "एमपीएससी राज्यसेवा पूर्व परीक्षा (सामान्य अध्ययन पेपर १)"
+  },
+  "title": {
+    "en": "Rajyaseva Geography (MH, India & World) Sectional Test (25 Qs)",
+    "mr": "राज्यसेवा भूगोल (महाराष्ट्र, भारत व जग) सराव चाचणी (२५ प्रश्न)"
+  },
+  "subtitle": {
+    "en": "25 questions · 50 marks · 30 minutes · +2 / −0.50 per wrong answer · Marathi & English",
+    "mr": "२५ प्रश्न · ५० गुण · ३० मिनिटे · बरोबर +२, चुकीस −०.५० · मराठी व इंग्रजी"
+  },
+  "type": "sectional",
+  "durationMin": 30,
+  "marksPerCorrect": 2,
+  "negativeMark": 0.5,
+  "languages": [
+    "mr",
+    "en"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "MPSC",
+  "sections": [
+    {
+      "id": "geography",
+      "name": {
+        "en": "Geography (Maharashtra, India & World)",
+        "mr": "भूगोल (महाराष्ट्र, भारत व जग)"
+      },
+      "questionCount": 25
+    }
+  ],
+  "categories": [
+    {
+      "id": "OPEN",
+      "label": {
+        "en": "Open (General)",
+        "mr": "खुला (सर्वसाधारण)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "OPEN-F",
+      "label": {
+        "en": "Open (Female)",
+        "mr": "खुला (महिला)"
+      },
+      "cutoff": 23
+    },
+    {
+      "id": "OBC",
+      "label": {
+        "en": "OBC",
+        "mr": "इतर मागास वर्ग (OBC)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "SEBC",
+      "label": {
+        "en": "SEBC",
+        "mr": "सामाजिक व शैक्षणिक मागास (SEBC)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "VJ-A",
+      "label": {
+        "en": "VJ (A) / DT (A)",
+        "mr": "विमुक्त जाती (अ)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "NT-B",
+      "label": {
+        "en": "NT (B)",
+        "mr": "भटक्या जमाती (ब)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "NT-C",
+      "label": {
+        "en": "NT (C)",
+        "mr": "भटक्या जमाती (क)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "NT-D",
+      "label": {
+        "en": "NT (D)",
+        "mr": "भटक्या जमाती (ड)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "SBC",
+      "label": {
+        "en": "SBC",
+        "mr": "विशेष मागास प्रवर्ग (SBC)"
+      },
+      "cutoff": 23.38
+    },
+    {
+      "id": "SC",
+      "label": {
+        "en": "SC",
+        "mr": "अनुसूचित जाती (SC)"
+      },
+      "cutoff": 23.5
+    },
+    {
+      "id": "ST",
+      "label": {
+        "en": "ST",
+        "mr": "अनुसूचित जमाती (ST)"
+      },
+      "cutoff": 21.63
+    },
+    {
+      "id": "EWS",
+      "label": {
+        "en": "EWS",
+        "mr": "आर्थिकदृष्ट्या दुर्बल घटक (EWS)"
+      },
+      "cutoff": 21.38
+    }
+  ],
+  "questions": [
+    {
+      "id": "mpsc-rj2-q016",
+      "section": "geography",
+      "topic": "mh-physiography",
+      "topicName": {
+        "en": "Maharashtra Physiography",
+        "mr": "महाराष्ट्राची प्राकृतिक रचना"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "महाराष्ट्रातील प्रमुख डोंगररांगा व नद्यांचा उत्तरेकडून दक्षिणेकडे योग्य क्रम लावा:\n1. सातपुडा पर्वत\n2. तापी नदी\n3. सातमाळा-अजिंठा रांग\n4. गोदावरी नदी\n5. हरिश्चंद्र-बालाघाट रांग",
+        "en": "Arrange the following mountain ranges and rivers of Maharashtra from North to South:\n1. Satpura Range\n2. Tapi River\n3. Satmala-Ajanta Range\n4. Godavari River\n5. Harishchandra-Balaghat Range"
+      },
+      "options": {
+        "mr": [
+          "1 - 2 - 3 - 4 - 5",
+          "1 - 3 - 2 - 4 - 5",
+          "2 - 1 - 3 - 4 - 5",
+          "1 - 2 - 4 - 3 - 5"
+        ],
+        "en": [
+          "1 - 2 - 3 - 4 - 5",
+          "1 - 3 - 2 - 4 - 5",
+          "2 - 1 - 3 - 4 - 5",
+          "1 - 2 - 4 - 3 - 5"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "उत्तरेकडून दक्षिणेकडे अचूक क्रम: सातपुडा पर्वत -> तापी खोरे -> सातमाळा-अजिंठा रांग -> गोदावरी खोरे -> हरिश्चंद्र-बालाघाट रांग -> भीमा खोरे -> महादेव डोंगररांग -> कृष्णा खोरे.",
+        "en": "North to South: Satpura -> Tapi -> Satmala-Ajanta -> Godavari -> Harishchandra-Balaghat."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q017",
+      "section": "geography",
+      "topic": "mh-ghats",
+      "topicName": {
+        "en": "Sahyadri Mountain Passes",
+        "mr": "सह्याद्रीतील प्रमुख घाट"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "सह्याद्रीतील घाट व ते जोडणारे मार्ग यांच्या जोड्या जुळवा:\nA. थळ घाट (कसारा) — 1. पुणे - महाड\nB. बोर घाट (खंडाळा) — 2. मुंबई - नाशिक\nC. वरंधा घाट — 3. मुंबई - पुणे\nD. आंबोली घाट — 4. कोल्हापूर/सावंतवाडी - बेळगाव",
+        "en": "Match the Sahyadri ghat passes with the routes they connect:\nA. Thal Ghat (Kasara) — 1. Pune - Mahad\nB. Bhor Ghat (Khandala) — 2. Mumbai - Nashik\nC. Varandha Ghat — 3. Mumbai - Pune\nD. Amboli Ghat — 4. Sawantwadi/Kolhapur - Belagavi"
+      },
+      "options": {
+        "mr": [
+          "A-4, B-3, C-1, D-2",
+          "A-3, B-2, C-1, D-4",
+          "A-2, B-1, C-3, D-4",
+          "A-2, B-3, C-1, D-4"
+        ],
+        "en": [
+          "A-4, B-3, C-1, D-2",
+          "A-3, B-2, C-1, D-4",
+          "A-2, B-1, C-3, D-4",
+          "A-2, B-3, C-1, D-4"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "थळ घाट (मुंबई-नाशिक), बोर घाट (मुंबई-पुणे), वरंधा घाट (पुणे/भोर-महाड), आंबोली घाट (सावंतवाडी-बेळगाव).",
+        "en": "Thal (Mumbai–Nashik), Bhor (Mumbai–Pune), Varandha (Pune–Mahad), Amboli (Sawantwadi–Belagavi)."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q018",
+      "section": "geography",
+      "topic": "mh-rivers",
+      "topicName": {
+        "en": "Rivers of Maharashtra",
+        "mr": "महाराष्ट्रातील नदीप्रणाली"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "खालीलपैकी कोणत्या नद्या पश्चिमवाहिनी असून अरबी समुद्राला जाऊन मिळतात?\n1. उल्हास\n2. वशिष्ठी\n3. पूर्णा (तापी उपनदी)\n4. मांजरा\n5. सावित्री",
+        "en": "Which of the following rivers flow westward into the Arabian Sea?\n1. Ulhas\n2. Vashishti\n3. Purna (tributary of Tapi)\n4. Manjra\n5. Savitri"
+      },
+      "options": {
+        "mr": [
+          "फक्त १, २, ३ आणि ५",
+          "फक्त १, २ आणि ५",
+          "फक्त ३ आणि ४",
+          "१, २, ४ आणि ५"
+        ],
+        "en": [
+          "1, 2, 3 and 5 only",
+          "1, 2 and 5 only",
+          "3 and 4 only",
+          "1, 2, 4 and 5"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "उल्हास, वशिष्ठी, सावित्री (कोकण) तसेच तापी-पूर्णा या पश्चिमवाहिनी असून अरबी समुद्राकडे जातात. मांजरा ही गोदावरीची उपनदी असून पूर्ववाहिनी आहे.",
+        "en": "Ulhas, Vashishti, Savitri, and Tapi-Purna drain westward toward the Arabian Sea; Manjra flows eastward into the Godavari."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q019",
+      "section": "geography",
+      "topic": "mh-minerals",
+      "topicName": {
+        "en": "Minerals & Energy in Maharashtra",
+        "mr": "महाराष्ट्रातील खनिजे व ऊर्जा"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "महाराष्ट्रातील खनिज संपत्तीबाबत खालीलपैकी कोणते विधान अयोग्य आहे?",
+        "en": "Which statement regarding mineral distribution in Maharashtra is INCORRECT?"
+      },
+      "options": {
+        "mr": [
+          "महाराष्ट्रात सर्वाधिक मँगनीज साठे मराठवाड्यात आढळतात",
+          "सिंधुदुर्ग व गडचिरोली जिल्ह्यांत लोहखनिजाचे साठे आढळतात",
+          "नागपूर, चंद्रपूर आणि यवतमाळ पट्ट्यात दगडी कोळशाचे साठे आहेत",
+          "कोल्हापूर जिल्हा बॉक्साईट उत्पादनात अग्रेसर आहे"
+        ],
+        "en": [
+          "Maharashtra's largest manganese reserves are found in Marathwada",
+          "Iron ore reserves are found in Sindhudurg and Gadchiroli districts",
+          "Coal deposits occur in the Nagpur, Chandrapur, and Yavatmal belt",
+          "Kolhapur district is a leading producer of bauxite"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "महाराष्ट्रातील प्रमुख मँगनीज साठे पूर्व विदर्भातील नागपूर (सावनेर-रामटेक) आणि भंडारा (तुमसर-डोंगरी बुद्रुक) जिल्ह्यांत आढळतात, मराठवाड्यात नाहीत.",
+        "en": "Maharashtra's primary manganese deposits lie in Nagpur and Bhandara districts (Vidarbha), not Marathwada."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q020",
+      "section": "geography",
+      "topic": "indian-monsoon",
+      "topicName": {
+        "en": "Indian Climate & Monsoon",
+        "mr": "भारतीय हवामान व मान्सून"
+      },
+      "difficulty": "hard",
+      "text": {
+        "mr": "भारतीय मान्सूनबाबत 'इंडियन ओशन डायपोल' (IOD) च्या सकारात्मक अवस्थेचा (Positive IOD) कोणता परिणाम दिसून येतो?",
+        "en": "Which effect is associated with a Positive 'Indian Ocean Dipole' (IOD) phase on the Indian Monsoon?"
+      },
+      "options": {
+        "mr": [
+          "पश्चिम हिंदी महासागर थंड होऊन भारतात तीव्र दुष्काळ पडतो",
+          "पश्चिम हिंदी महासागर (आफ्रिकेजवळ) पूर्व हिंदी महासागरापेक्षा उबदार होऊन भारतीय मान्सूनला बळ मिळते",
+          "बंगालच्या उपसागरातील चक्रीवादळे पूर्णपणे थांबतात",
+          "हिमालयातील हिमवृष्टी उन्हाळ्यात दुप्पट होते"
+        ],
+        "en": [
+          "The western Indian Ocean cools sharply, causing severe drought in India",
+          "The western Indian Ocean becomes warmer than the eastern Indian Ocean, strengthening Indian monsoon rainfall",
+          "Cyclones in the Bay of Bengal cease completely",
+          "Himalayan snowfall doubles during peak summer"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "सकारात्मक IOD मध्ये पश्चिम हिंदी महासागराचे तापमान पूर्वेपेक्षा जास्त असते, ज्यामुळे आर्द्रतायुक्त वारे भारताकडे खेचले जाऊन मान्सून बळकट होतो (अल निनोचा नकारात्मक परिणामही सौम्य होतो).",
+        "en": "During a Positive IOD, warmer western Indian Ocean waters relative to the east enhance moisture transport toward India, often offsetting El Nino."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q021",
+      "section": "geography",
+      "topic": "indian-soils",
+      "topicName": {
+        "en": "Soils of India & Maharashtra",
+        "mr": "भारत व महाराष्ट्रातील मृदा"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "कोकण आणि सह्याद्रीच्या अतिपर्जन्य भागांत 'लीचिंग' (निःसारण) प्रक्रियेमुळे कोणती मृदा तयार होते?",
+        "en": "Which soil type forms in heavy-rainfall zones of Konkan and the Sahyadri crest due to intense leaching?"
+      },
+      "options": {
+        "mr": [
+          "रेगूर (काळी) मृदा",
+          "तांबडी मृदा",
+          "जांभी (Laterite) मृदा",
+          "गाळाची मृदा"
+        ],
+        "en": [
+          "Regur (Black) soil",
+          "Red soil",
+          "Laterite soil",
+          "Alluvial soil"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "अतिपाऊस व उष्ण हवामानात सिलिका वाहून जाऊन लोह व अॅल्युमिनियम संयुगे शिल्लक राहतात, त्यातून रत्नागिरी-सिंधुदुर्ग व महाबळेश्वर भागात 'जांभी मृदा' तयार होते.",
+        "en": "Heavy rainfall leaches silica, leaving iron and aluminium oxides that form Laterite soil (Jambhi mruda) in Konkan and the Western Ghats."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q022",
+      "section": "geography",
+      "topic": "world-geography",
+      "topicName": {
+        "en": "World Geography: Straits & Currents",
+        "mr": "जगाचा भूगोल: सामुद्रधुनी व प्रवाह"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "खालीलपैकी कोणती सामुद्रधुनी भूमध्य समुद्राला अटलांटिक महासागराशी जोडते?",
+        "en": "Which strait connects the Mediterranean Sea to the Atlantic Ocean?"
+      },
+      "options": {
+        "mr": [
+          "होर्मुझ सामुद्रधुनी",
+          "बॉस्पोरस सामुद्रधुनी",
+          "बाब-अल-मंडेब सामुद्रधुनी",
+          "जिब्राल्टर सामुद्रधुनी"
+        ],
+        "en": [
+          "Strait of Hormuz",
+          "Bosporus Strait",
+          "Bab-el-Mandeb Strait",
+          "Strait of Gibraltar"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "जिब्राल्टर सामुद्रधुनी स्पेन (युरोप) आणि मोरोक्को (आफ्रिका) यांना वेगळे करते व भूमध्य समुद्राला अटलांटिक महासागराशी जोडते.",
+        "en": "The Strait of Gibraltar separates Spain from Morocco and links the Mediterranean Sea to the Atlantic Ocean."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q023",
+      "section": "geography",
+      "topic": "world-currents",
+      "topicName": {
+        "en": "Ocean Currents",
+        "mr": "सागरी प्रवाह"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "खालीलपैकी कोणता 'थंड' सागरी प्रवाह आहे?",
+        "en": "Which of the following is a COLD ocean current?"
+      },
+      "options": {
+        "mr": [
+          "बेंग्वेला प्रवाह",
+          "कुरोशिओ प्रवाह",
+          "गल्फ स्ट्रीम",
+          "अगुल्हास प्रवाह"
+        ],
+        "en": [
+          "Benguela Current",
+          "Kuroshio Current",
+          "Gulf Stream",
+          "Agulhas Current"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "बेंग्वेला प्रवाह (दक्षिण आफ्रिकेच्या पश्चिम किनाऱ्याजवळ) हा थंड सागरी प्रवाह आहे; तर गल्फ स्ट्रीम, कुरोशिओ व अगुल्हास हे उबदार प्रवाह आहेत.",
+        "en": "The Benguela Current (off southwest Africa) is cold, while Gulf Stream, Kuroshio, and Agulhas are warm currents."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q024",
+      "section": "geography",
+      "topic": "indian-agriculture",
+      "topicName": {
+        "en": "Indian & MH Crops",
+        "mr": "कृषी व पिके"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "महाराष्ट्रात कोणत्या जिल्ह्यात संत्रा उत्पादनाचे सर्वाधिक प्रमाण आढळते?",
+        "en": "Which district in Maharashtra is most famous for the highest orange (mandarin) production?"
+      },
+      "options": {
+        "mr": [
+          "जळगाव",
+          "नागपूर",
+          "नाशिक",
+          "सोलापूर"
+        ],
+        "en": [
+          "Jalgaon",
+          "Nagpur",
+          "Nashik",
+          "Solapur"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "नागपूर व अमरावती (वरुड-मोर्शी) पट्टा महाराष्ट्रातील संत्रा उत्पादनासाठी प्रसिद्ध आहे (जळगाव: केळी, नाशिक: द्राक्षे/कांदा, सोलापूर: डाळिंब).",
+        "en": "Nagpur (along with adjacent Amravati belt) is famous for oranges; Jalgaon for bananas, Nashik for grapes/onions, and Solapur for pomegranates."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q025",
+      "section": "geography",
+      "topic": "mh-census",
+      "topicName": {
+        "en": "Maharashtra Demographics",
+        "mr": "महाराष्ट्र जनगणना (२०११)"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "२०११ च्या जनगणनेनुसार महाराष्ट्रात सर्वाधिक लिंगगुणोत्तर (Sex Ratio) असणारा जिल्हा कोणता?",
+        "en": "According to Census 2011, which district in Maharashtra recorded the highest sex ratio?"
+      },
+      "options": {
+        "mr": [
+          "गोंदिया",
+          "सिंधुदुर्ग",
+          "रत्नागिरी",
+          "सातारा"
+        ],
+        "en": [
+          "Gondia",
+          "Sindhudurg",
+          "Ratnagiri",
+          "Satara"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "२०११ च्या जनगणनेनुसार रत्नागिरी जिल्ह्याचे लिंगगुणोत्तर १,१२२ (सर्वाधिक) असून त्यानंतर सिंधुदुर्ग (१,०३६) व गोंदिया (९९९) आहेत.",
+        "en": "Ratnagiri had the highest sex ratio in Maharashtra in Census 2011 (1,122 females per 1,000 males), followed by Sindhudurg (1,036)."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q026",
+      "section": "geography",
+      "topic": "plate-tectonics",
+      "topicName": {
+        "en": "Geomorphology",
+        "mr": "भूरूपशास्त्र"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "अवशिष्ट (Residual / Block) व गट पर्वतांबाबत विचार करता भारतातील 'विंध्य' आणि 'सातपुडा' पर्वतरांगांमधील खचदरीतून (Rift Valley) कोणती नदी वाहते?",
+        "en": "Which river flows through the rift valley lying between the Vindhya and Satpura ranges?"
+      },
+      "options": {
+        "mr": [
+          "चंबळ",
+          "बेतवा",
+          "सोन",
+          "नर्मदा"
+        ],
+        "en": [
+          "Chambal",
+          "Betwa",
+          "Son",
+          "Narmada"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "नर्मदा नदी विंध्य आणि सातपुडा पर्वतरांगांमधील खचदरीतून पश्चिमेकडे वाहते (सातपुड्याच्या दक्षिणेस तापी खचदरी आहे).",
+        "en": "The Narmada flows westward through the rift valley between the Vindhyas and Satpuras (while the Tapi flows south of the Satpuras)."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q027",
+      "section": "geography",
+      "topic": "indian-passes",
+      "topicName": {
+        "en": "Himalayan Passes",
+        "mr": "हिमालयातील खिंडी"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "पुढील हिमालयीन खिंडी व राज्य/केंद्रशासित प्रदेश यांच्या योग्य जोड्या ओळखा:\n1. झोजिला — लडाख\n2. शिपकी ला — हिमाचल प्रदेश\n3. नाथु ला — सिक्कीम\n4. बोमडी ला — अरुणाचल प्रदेश",
+        "en": "Identify the correctly matched Himalayan pass–region pairs:\n1. Zoji La — Ladakh\n2. Shipki La — Himachal Pradesh\n3. Nathu La — Sikkim\n4. Bomdi La — Arunachal Pradesh"
+      },
+      "options": {
+        "mr": [
+          "फक्त १ आणि ३",
+          "फक्त २ आणि ४",
+          "फक्त १, २ आणि ३",
+          "१, २, ३ आणि ४ सर्व"
+        ],
+        "en": [
+          "1 and 3 only",
+          "2 and 4 only",
+          "1, 2 and 3 only",
+          "1, 2, 3 and 4"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "चारही जोड्या अचूक आहेत: झोजिला (लडाख-काश्मीर मार्ग), शिपकी ला (हिमाचल-तिबेट), नाथु ला (सिक्कीम), बोमडी ला (अरुणाचल प्रदेश).",
+        "en": "All four passes are accurately matched to their respective regions."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q028",
+      "section": "geography",
+      "topic": "climatology",
+      "topicName": {
+        "en": "Atmosphere & Winds",
+        "mr": "वातावरण व वारे"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "पृथ्वीच्या वातावरणातील कोणत्या थरात बहुतेक हवामानविषयक घडामोडी (ढग, पाऊस, वादळे) घडतात?",
+        "en": "In which layer of Earth's atmosphere do almost all weather phenomena (clouds, rain, storms) occur?"
+      },
+      "options": {
+        "mr": [
+          "तपांबर (Troposphere)",
+          "स्थितांबर (Stratosphere)",
+          "दलांबर (Mesosphere)",
+          "आयनांबर (Ionosphere)"
+        ],
+        "en": [
+          "Troposphere",
+          "Stratosphere",
+          "Mesosphere",
+          "Ionosphere"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "तपांबर (Troposphere) हा सर्वात खालचा थर असून त्यात बाष्प व धूलिकण असल्याने सर्व हवामानविषयक घटना घडतात.",
+        "en": "The Troposphere contains nearly all atmospheric water vapour and aerosols, hosting all weather events."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q029",
+      "section": "geography",
+      "topic": "mh-districts",
+      "topicName": {
+        "en": "Maharashtra Districts",
+        "mr": "महाराष्ट्रातील जिल्हे व सीमा"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "महाराष्ट्रातील खालीलपैकी कोणत्या जिल्ह्याची सीमा मध्य प्रदेश आणि छत्तीसगड या दोन्ही राज्यांना लागून आहे?",
+        "en": "Which district of Maharashtra shares its border with BOTH Madhya Pradesh and Chhattisgarh?"
+      },
+      "options": {
+        "mr": [
+          "गडचिरोली",
+          "गोंदिया",
+          "नागपूर",
+          "भंडारा"
+        ],
+        "en": [
+          "Gadchiroli",
+          "Gondia",
+          "Nagpur",
+          "Bhandara"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "गोंदिया जिल्ह्याच्या उत्तरेस मध्य प्रदेश व पूर्वेस छत्तीसगड राज्याची सीमा लागते (गडचिरोलीला छत्तीसगड व तेलंगणाची सीमा लागते).",
+        "en": "Gondia borders Madhya Pradesh to the north and Chhattisgarh to the east (Gadchiroli borders Chhattisgarh and Telangana)."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q030",
+      "section": "geography",
+      "topic": "indian-ports",
+      "topicName": {
+        "en": "Ports & Transport",
+        "mr": "बंदरे व वाहतूक"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "महाराष्ट्रातील प्रस्तावित 'वाढवण' हे मोठे बंदर (Major Port) कोणत्या जिल्ह्यात विकसित केले जात आहे?",
+        "en": "In which district of Maharashtra is the Vadhavan Major Port being developed?"
+      },
+      "options": {
+        "mr": [
+          "रायगड",
+          "रत्नागिरी",
+          "पालघर",
+          "सिंधुदुर्ग"
+        ],
+        "en": [
+          "Raigad",
+          "Ratnagiri",
+          "Palghar",
+          "Sindhudurg"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "पालघर जिल्ह्यातील डहाणू तालुक्यात वाढवण येथे भारतातील १३ वे मोठे खोल समुद्रातील बंदर विकसित केले जात आहे.",
+        "en": "Vadhavan Port is being developed in Dahanu taluka of Palghar district as India's 13th major deep-draft port."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q016",
+      "section": "geography",
+      "topic": "mh-peaks",
+      "topicName": {
+        "en": "Highest Peaks of Maharashtra",
+        "mr": "महाराष्ट्रातील शिखरे व उंची"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2013–2024 Trend",
+      "text": {
+        "mr": "महाराष्ट्रातील पुढील शिखरांचा उंचीनुसार उतरता क्रम (सर्वात उंच ते कमी) लावा:\n1. कळसूबाई\n2. साल्हेर\n3. महाबळेश्वर\n4. हरिश्चंद्रगड",
+        "en": "Arrange the following peaks of Maharashtra in descending order of elevation (highest to lowest):\n1. Kalsubai\n2. Salher\n3. Mahabaleshwar\n4. Harishchandragad"
+      },
+      "options": {
+        "mr": [
+          "1 - 2 - 3 - 4",
+          "1 - 3 - 2 - 4",
+          "2 - 1 - 3 - 4",
+          "1 - 2 - 4 - 3"
+        ],
+        "en": [
+          "1 - 2 - 3 - 4",
+          "1 - 3 - 2 - 4",
+          "2 - 1 - 3 - 4",
+          "1 - 2 - 4 - 3"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "कळसूबाई (१,६४६ मी), साल्हेर (१,५६७ मी), महाबळेश्वर (१,४३८ मी), हरिश्चंद्रगड (१,४२४ मी). स्मरणसूत्री: 'कसा मिहा' (कळसूबाई, साल्हेर, महाबळेश्वर, हरिश्चंद्रगड).",
+        "en": "Kalsubai (1,646 m) > Salher (1,567 m) > Mahabaleshwar (1,438 m) > Harishchandragad (1,424 m)."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q017",
+      "section": "geography",
+      "topic": "mh-dams-projects",
+      "topicName": {
+        "en": "Irrigation Projects in MH",
+        "mr": "महाराष्ट्रातील धरणे व प्रकल्प"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2015–2025 Trend",
+      "text": {
+        "mr": "महाराष्ट्रातील प्रमुख प्रकल्प व नद्या यांच्या जोड्या जुळवा:\nA. जायकवाडी (नाथसागर) — 1. कोयना\nB. उजनी (यशवंतसागर) — 2. गोदावरी\nC. कोयना (शिवाजीसागर) — 3. भीमा\nD. तोतलाडोह — 4. पेंच",
+        "en": "Match Maharashtra's major reservoirs with their rivers:\nA. Jayakwadi (Nathsagar) — 1. Koyna\nB. Ujjani (Yashwantsagar) — 2. Godavari\nC. Koyna (Shivsagar) — 3. Bhima\nD. Totladoh — 4. Pench"
+      },
+      "options": {
+        "mr": [
+          "A-4, B-3, C-1, D-2",
+          "A-3, B-2, C-1, D-4",
+          "A-2, B-1, C-3, D-4",
+          "A-2, B-3, C-1, D-4"
+        ],
+        "en": [
+          "A-4, B-3, C-1, D-2",
+          "A-3, B-2, C-1, D-4",
+          "A-2, B-1, C-3, D-4",
+          "A-2, B-3, C-1, D-4"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "जायकवाडी (गोदावरी, पैठण), उजनी (भीमा, सोलापूर), कोयना (कोयना, सातारा), तोतलाडोह (पेंच, नागपूर).",
+        "en": "Jayakwadi (Godavari), Ujjani (Bhima), Koyna (Koyna), Totladoh (Pench)."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q018",
+      "section": "geography",
+      "topic": "mh-konkan-creeks",
+      "topicName": {
+        "en": "Konkan Creeks & Coast",
+        "mr": "कोकणातील खाड्या"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "Rajyaseva 2016–2024 Trend",
+      "text": {
+        "mr": "कोकणातील पुढील खाड्यांचा उत्तरेकडून दक्षिणेकडे अचूक भौगोलिक क्रम कोणता?",
+        "en": "Which is the correct North-to-South sequence of creeks along the Konkan coast?"
+      },
+      "options": {
+        "mr": [
+          "वसई खाडी -> धरमतर खाडी -> दाभोळ खाडी -> देवगड खाडी",
+          "धरमतर खाडी -> वसई खाडी -> देवगड खाडी -> दाभोळ खाडी",
+          "दाभोळ खाडी -> धरमतर खाडी -> वसई खाडी -> देवगड खाडी",
+          "वसई खाडी -> दाभोळ खाडी -> धरमतर खाडी -> देवगड खाडी"
+        ],
+        "en": [
+          "Vasai Creek -> Dharamtar Creek -> Dabhol Creek -> Devgad Creek",
+          "Dharamtar Creek -> Vasai Creek -> Devgad Creek -> Dabhol Creek",
+          "Dabhol Creek -> Dharamtar Creek -> Vasai Creek -> Devgad Creek",
+          "Vasai Creek -> Dabhol Creek -> Dharamtar Creek -> Devgad Creek"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "उत्तरेकडून दक्षिणेकडे: वसई (पालघर/ठाणे), धरमतर (रायगड), दाभोळ (रत्नागिरी), देवगड (सिंधुदुर्ग).",
+        "en": "North to South: Vasai (Palghar/Thane) -> Dharamtar (Raigad) -> Dabhol (Ratnagiri) -> Devgad (Sindhudurg)."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q019",
+      "section": "geography",
+      "topic": "indian-drainage",
+      "topicName": {
+        "en": "Peninsular Rivers",
+        "mr": "द्वीपकल्पीय नद्या"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2014–2024 Trend",
+      "text": {
+        "mr": "गोदावरी नदीच्या उपनद्यांचा विचार करता खालीलपैकी कोणत्या नद्या तिच्या 'उजव्या तीरावरून' (Right Bank) येऊन मिळतात?",
+        "en": "Which of the following are RIGHT-BANK tributaries of the Godavari River?"
+      },
+      "options": {
+        "mr": [
+          "पूर्णा, प्राणहिता आणि इंद्रावती",
+          "प्रवरा, सिंधफणा आणि मांजरा",
+          "वैनगंगा, वर्धा आणि पैनगंगा",
+          "शबरी आणि सिलेरू"
+        ],
+        "en": [
+          "Purna, Pranhita, and Indravati",
+          "Pravara, Sindphana, and Manjra",
+          "Wainganga, Wardha, and Penganga",
+          "Sabari and Sileru"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "गोदावरीच्या उजव्या तीरावरील (दक्षिणेकडून) उपनद्या: प्रवरा, मुळा, सिंधफणा, मांजरा, मनेर; तर डाव्या तीरावरील (उत्तरेकडून): दुधना, पूर्णा, प्राणहिता (वर्धा+वैनगंगा), इंद्रावती, शबरी.",
+        "en": "Pravara, Sindphana, and Manjra join Godavari from the right (south) bank; Purna, Pranhita, Indravati, and Sabari join from the left (north) bank."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q020",
+      "section": "geography",
+      "topic": "mh-rainfall",
+      "topicName": {
+        "en": "Maharashtra Climate & Rainfall",
+        "mr": "महाराष्ट्राचा पाऊस व हवामान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2015–2023 Trend",
+      "text": {
+        "mr": "महाराष्ट्राच्या पर्जन्य वितरणाबाबत खालील विधाने तपासा:\n1. कोकणात नैऋत्य मान्सूनपासून सर्वाधिक पाऊस पडतो व दक्षिणेकडून उत्तरेकडे जाताना कोकणात पावसाचे प्रमाण काहीसे घटते.\n2. सह्याद्रीच्या पूर्वेकडील मावळ व पुणे-सातारा-सोलापूरच्या काही भागात 'पर्जन्यछायेचा प्रदेश' (Rain-shadow zone) तयार होतो.",
+        "en": "Consider the rainfall distribution of Maharashtra:\n1. Konkan receives heavy southwest monsoon rain, generally decreasing slightly from south (Amboli/Sindhudurg) toward north (Palghar).\n2. Immediately east of the Sahyadri crest lies a rain-shadow zone affecting central Maharashtra (Madhya Maharashtra plateau)."
+      },
+      "options": {
+        "mr": [
+          "फक्त १",
+          "फक्त २",
+          "१ व २ दोन्ही बरोबर",
+          "दोन्ही चूक"
+        ],
+        "en": [
+          "1 only",
+          "2 only",
+          "Both 1 and 2",
+          "Neither 1 nor 2"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "दोन्ही विधाने बरोबर आहेत: सह्याद्रीच्या पश्चिम उतारावर (आंबोली/महाबळेश्वर) अतिवृष्टी होऊन पूर्वेकडे पर्जन्यछायेचा प्रदेश निर्माण होतो.",
+        "en": "Both statements are correct: intense orographic rain hits the western Sahyadri slope while a rain-shadow belt forms immediately to the east."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q021",
+      "section": "geography",
+      "topic": "india-islands",
+      "topicName": {
+        "en": "Indian Islands & Channels",
+        "mr": "भारतीय बेटे व खाड्या"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2014–2022 Trend",
+      "text": {
+        "mr": "'दहा अंश चॅनेल' (10° Channel) खालीलपैकी कोणत्या दोन बेट समूहांना वेगळे करते?",
+        "en": "The Ten Degree Channel (10° N) separates which two island groups?"
+      },
+      "options": {
+        "mr": [
+          "लक्षद्वीप आणि मालदीव",
+          "मिनीकॉय आणि लक्षद्वीप",
+          "लिटिल अंदमान आणि कार निकोबार (अंदमान व निकोबार)",
+          "भारत आणि श्रीलंका"
+        ],
+        "en": [
+          "Lakshadweep and Maldives",
+          "Minicoy and Lakshadweep",
+          "Little Andaman and Car Nicobar (Andaman and Nicobar groups)",
+          "India and Sri Lanka"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "१०° चॅनेल अंदमान (लिटिल अंदमान) व निकोबार (कार निकोबार) यांना वेगळे करते; ९° चॅनेल मिनीकॉय व लक्षद्वीपला, तर ८° चॅनेल मिनीकॉय व मालदीवला वेगळे करते.",
+        "en": "10° Channel separates Andaman from Nicobar; 9° separates Minicoy from Lakshadweep; 8° separates Minicoy from Maldives."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q022",
+      "section": "geography",
+      "topic": "world-plateaus",
+      "topicName": {
+        "en": "World Deserts & Grasslands",
+        "mr": "जागतिक वाळवंटे व गवताळ प्रदेश"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2016–2023 Trend",
+      "text": {
+        "mr": "समशीतोष्ण गवताळ प्रदेश व देश/प्रदेश यांच्या योग्य जोड्या लावा:\nA. प्रेअरीज (Prairies) — 1. दक्षिण आफ्रिका\nB. पंपास (Pampas) — 2. उत्तर अमेरिका\nC. वेल्ड (Veld) — 3. अर्जेंटिना\nD. डाऊन्स (Downs) — 4. ऑस्ट्रेलिया",
+        "en": "Match the temperate grasslands with their regions:\nA. Prairies — 1. South Africa\nB. Pampas — 2. North America\nC. Veld — 3. Argentina\nD. Downs — 4. Australia"
+      },
+      "options": {
+        "mr": [
+          "A-1, B-3, C-2, D-4",
+          "A-3, B-2, C-1, D-4",
+          "A-2, B-1, C-3, D-4",
+          "A-2, B-3, C-1, D-4"
+        ],
+        "en": [
+          "A-1, B-3, C-2, D-4",
+          "A-3, B-2, C-1, D-4",
+          "A-2, B-1, C-3, D-4",
+          "A-2, B-3, C-1, D-4"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "प्रेअरीज (उत्तर अमेरिका), पंपास (अर्जेंटिना), वेल्ड (दक्षिण आफ्रिका), डाऊन्स (ऑस्ट्रेलिया), स्टेप्स (युरेशिया).",
+        "en": "Prairies (North America), Pampas (Argentina), Veld (South Africa), Downs (Australia)."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q023",
+      "section": "geography",
+      "topic": "rocks-geology",
+      "topicName": {
+        "en": "Geology of Maharashtra",
+        "mr": "महाराष्ट्राची भूगर्भरचना"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2017–2025 Trend",
+      "text": {
+        "mr": "महाराष्ट्रातील सुमारे ८०% भूभाग व्यापणाऱ्या 'दख्खनच्या लाव्हा पठाराची' (Deccan Trap) निर्मिती प्रामुख्याने कोणत्या खडकापासून झाली आहे?",
+        "en": "The Deccan Trap plateau, covering roughly 80% of Maharashtra, was formed mainly from which volcanic rock?"
+      },
+      "options": {
+        "mr": [
+          "बेसाल्ट (Basalt)",
+          "ग्रॅनाईट",
+          "चुनखडी",
+          "संगमरवर"
+        ],
+        "en": [
+          "Basalt",
+          "Granite",
+          "Limestone",
+          "Marble"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "क्रिटेशियस काळाच्या अखेरीस झालेल्या भेगी उद्रेकातून बेसाल्ट लाव्हा थरांवर थर साचून दख्खनचे पठार व त्यातून काळी रेगूर मृदा तयार झाली.",
+        "en": "Fissure-type volcanic eruptions at the end of the Cretaceous laid down thick Basalt flows across the Deccan Plateau."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q024",
+      "section": "geography",
+      "topic": "indian-minerals",
+      "topicName": {
+        "en": "Indian Mineral Belts",
+        "mr": "भारतातील खनिज क्षेत्रे"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "Rajyaseva 2014–2022 Trend",
+      "text": {
+        "mr": "भारतातील 'कोडरमा' (झारखंड) आणि नेल्लोर (आंध्र प्रदेश) ही क्षेत्रे प्रामुख्याने कोणत्या खनिजाच्या उत्पादनासाठी ओळखली जातात?",
+        "en": "Koderma (Jharkhand) and Nellore (Andhra Pradesh) in India are famous primarily for producing which mineral?"
+      },
+      "options": {
+        "mr": [
+          "तांबे",
+          "अभ्रक (Mica)",
+          "युरेनियम",
+          "लिग्नाईट"
+        ],
+        "en": [
+          "Copper",
+          "Mica",
+          "Uranium",
+          "Lignite"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "कोडरमा-गया-हजारीबाग पट्टा व नेल्लोर हे भारतातील प्रमुख अभ्रक (Mica) उत्पादक पट्टे आहेत (जादुगोडा: युरेनियम; खेतडी: तांबे).",
+        "en": "Koderma and Nellore are India's historic Mica belts (Jaduguda is Uranium; Khetri is Copper)."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q025",
+      "section": "geography",
+      "topic": "earth-lat-long",
+      "topicName": {
+        "en": "Latitudes, Longitudes & IST",
+        "mr": "अक्षांश, रेखांश व प्रमाणवेळ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2015–2024 Trend",
+      "text": {
+        "mr": "भारताची प्रमाणवेळ (IST — 82°30' पूर्व रेखांश) खालीलपैकी कोणत्या राज्यातून जात नाही?",
+        "en": "India's Standard Meridian (82°30' E) does NOT pass through which of the following states?"
+      },
+      "options": {
+        "mr": [
+          "उत्तर प्रदेश",
+          "मध्य प्रदेश",
+          "झारखंड",
+          "छत्तीसगड"
+        ],
+        "en": [
+          "Uttar Pradesh",
+          "Madhya Pradesh",
+          "Jharkhand",
+          "Chhattisgarh"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "82°30' पूर्व रेखांश ५ राज्यांतून जातो: उत्तर प्रदेश, मध्य प्रदेश, छत्तीसगड, ओडिशा आणि आंध्र प्रदेश (झारखंडमधून जात नाही).",
+        "en": "The 82°30' E meridian crosses UP, MP, Chhattisgarh, Odisha, and Andhra Pradesh—not Jharkhand."
+      }
+    }
+  ]
+}

@@ -192,12 +192,19 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
                     `${examName} अनुभागीय अंकन: प्रत्येक खंड में 1/4 नकारात्मक अंक (+1.25/−0.3125, +1/−0.25, +0.5/−0.125)।`,
                     `${examName} विभागवार गुणदान: प्रत्येक विभागात 1/4 नकारात्मक गुण (+1.25/−0.3125, +1/−0.25, +0.5/−0.125).`
                   )
-                : tr(
-                    lang,
-                    `${examName} marking: ${plusMark} per correct answer, ${minusMark} per incorrect answer.`,
-                    `${examName} अंकन: सही उत्तर पर ${plusMark}, गलत उत्तर पर ${minusMark} अंक।`,
-                    `${examName} गुणदान: बरोबर उत्तरास ${plusMark}, चुकीच्या उत्तरास ${minusMark} गुण.`
-                  )}
+                : manifest.sections.some((s) => s.negativeMark !== undefined && s.negativeMark !== manifest.negativeMark)
+                  ? tr(
+                      lang,
+                      `${examName} marking: ${plusMark} per correct answer, ${minusMark} per wrong answer (0 negative marking in Decision Making).`,
+                      `${examName} अंकन: सही उत्तर पर ${plusMark}, गलत उत्तर पर ${minusMark} (निर्णय क्षमता में कोई नकारात्मक अंक नहीं)।`,
+                      `${examName} गुणदान: बरोबर उत्तरास ${plusMark}, चुकीस ${minusMark} (निर्णय क्षमता विभागात नकारात्मक गुण नाहीत).`
+                    )
+                  : tr(
+                      lang,
+                      `${examName} marking: ${plusMark} per correct answer, ${minusMark} per incorrect answer.`,
+                      `${examName} अंकन: सही उत्तर पर ${plusMark}, गलत उत्तर पर ${minusMark} अंक।`,
+                      `${examName} गुणदान: बरोबर उत्तरास ${plusMark}, चुकीच्या उत्तरास ${minusMark} गुण.`
+                    )}
             </p>
           </div>
 
@@ -273,7 +280,7 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
           <div>
             <span className="text-rose-400 font-bold">-{fmtMark(result.negativeMarks)}</span>{' '}
             {tr(lang, 'Negative Marking', 'नेगेटिव मार्किंग', 'नकारात्मक गुण')} (
-            {manifest.sections.some((s) => s.negativeMark !== undefined && s.negativeMark !== manifest.negativeMark)
+            {manifest.sections.some((s) => (s.negativeMark !== undefined && s.negativeMark !== manifest.negativeMark) || (s.marksPerCorrect !== undefined && s.marksPerCorrect !== manifest.marksPerCorrect))
               ? `${result.incorrect}`
               : `${minusMark} × ${result.incorrect}`}
             )

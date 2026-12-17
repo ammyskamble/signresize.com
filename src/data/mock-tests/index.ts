@@ -35,10 +35,22 @@ import mpscCombinedEconomy from './mpsc-combined-economy-sectional.json';
 import mpscCombinedScience from './mpsc-combined-science-sectional.json';
 import mpscCombinedCurrentAffairs from './mpsc-combined-current-affairs-sectional.json';
 
-// MPSC Rajyaseva Prelims (State Services GS Paper 1) manifests
+// MPSC Rajyaseva Prelims (State Services GS Paper 1 & CSAT Paper 2) manifests
 import mpscRajyasevaGs1Mock1 from './mpsc-rajyaseva-gs1-mock-1.json';
+import mpscRajyasevaGs1Mock2 from './mpsc-rajyaseva-gs1-mock-2.json';
+import mpscRajyasevaPyqMock from './mpsc-rajyaseva-pyq-pattern-mock.json';
+import mpscRajyasevaCsatMock1 from './mpsc-rajyaseva-csat-mock-1.json';
 import mpscRajyasevaEnvironment from './mpsc-rajyaseva-environment-sectional.json';
 import mpscRajyasevaMaharashtraGs from './mpsc-rajyaseva-maharashtra-gs-sectional.json';
+import mpscRajyasevaHistory from './mpsc-rajyaseva-history-sectional.json';
+import mpscRajyasevaGeography from './mpsc-rajyaseva-geography-sectional.json';
+import mpscRajyasevaPolity from './mpsc-rajyaseva-polity-sectional.json';
+import mpscRajyasevaEconomy from './mpsc-rajyaseva-economy-sectional.json';
+import mpscRajyasevaScience from './mpsc-rajyaseva-science-sectional.json';
+import mpscRajyasevaCurrentAffairs from './mpsc-rajyaseva-current-affairs-sectional.json';
+import mpscRajyasevaDailyCa from './mpsc-rajyaseva-daily-ca-quiz.json';
+import mpscRajyasevaCsatComp from './mpsc-rajyaseva-csat-comprehension-sectional.json';
+import mpscRajyasevaCsatApt from './mpsc-rajyaseva-csat-aptitude-sectional.json';
 
 // UPSC Defence (NDA I & CDS I) manifests
 import upscNdaCdsGkMock1 from './upsc-nda-cds-gk-mock-1.json';
@@ -89,8 +101,20 @@ export const allMockTests: Record<string, TestManifest> = {
   'mpsc-combined-science-sectional-test': mpscCombinedScience as unknown as TestManifest,
   'mpsc-combined-current-affairs-sectional-test': mpscCombinedCurrentAffairs as unknown as TestManifest,
   'mpsc-rajyaseva-gs1-mock-test-1': mpscRajyasevaGs1Mock1 as unknown as TestManifest,
+  'mpsc-rajyaseva-gs1-mock-test-2': mpscRajyasevaGs1Mock2 as unknown as TestManifest,
+  'mpsc-rajyaseva-pyq-pattern-mock': mpscRajyasevaPyqMock as unknown as TestManifest,
+  'mpsc-rajyaseva-csat-mock-1': mpscRajyasevaCsatMock1 as unknown as TestManifest,
   'mpsc-rajyaseva-environment-sectional-test': mpscRajyasevaEnvironment as unknown as TestManifest,
   'mpsc-rajyaseva-maharashtra-gs-sectional-test': mpscRajyasevaMaharashtraGs as unknown as TestManifest,
+  'mpsc-rajyaseva-history-sectional-test': mpscRajyasevaHistory as unknown as TestManifest,
+  'mpsc-rajyaseva-geography-sectional-test': mpscRajyasevaGeography as unknown as TestManifest,
+  'mpsc-rajyaseva-polity-sectional-test': mpscRajyasevaPolity as unknown as TestManifest,
+  'mpsc-rajyaseva-economy-sectional-test': mpscRajyasevaEconomy as unknown as TestManifest,
+  'mpsc-rajyaseva-science-sectional-test': mpscRajyasevaScience as unknown as TestManifest,
+  'mpsc-rajyaseva-current-affairs-sectional-test': mpscRajyasevaCurrentAffairs as unknown as TestManifest,
+  'mpsc-rajyaseva-daily-ca-quiz': mpscRajyasevaDailyCa as unknown as TestManifest,
+  'mpsc-rajyaseva-csat-comprehension-sectional-test': mpscRajyasevaCsatComp as unknown as TestManifest,
+  'mpsc-rajyaseva-csat-aptitude-sectional-test': mpscRajyasevaCsatApt as unknown as TestManifest,
   'upsc-nda-cds-gat-gs-mock-test-1': upscNdaCdsGkMock1 as unknown as TestManifest,
   'upsc-prelims-gs1-mock-test-1': upscGs1Mock1 as unknown as TestManifest,
   'upsc-prelims-gs1-mock-test-2': upscGs1Mock2 as unknown as TestManifest,
@@ -143,8 +167,20 @@ export const testsByExam: Record<string, TestManifest[]> = {
   ],
   'mpsc-rajyaseva': [
     mpscRajyasevaGs1Mock1 as unknown as TestManifest,
+    mpscRajyasevaGs1Mock2 as unknown as TestManifest,
+    mpscRajyasevaPyqMock as unknown as TestManifest,
+    mpscRajyasevaCsatMock1 as unknown as TestManifest,
     mpscRajyasevaEnvironment as unknown as TestManifest,
     mpscRajyasevaMaharashtraGs as unknown as TestManifest,
+    mpscRajyasevaHistory as unknown as TestManifest,
+    mpscRajyasevaGeography as unknown as TestManifest,
+    mpscRajyasevaPolity as unknown as TestManifest,
+    mpscRajyasevaEconomy as unknown as TestManifest,
+    mpscRajyasevaScience as unknown as TestManifest,
+    mpscRajyasevaCurrentAffairs as unknown as TestManifest,
+    mpscRajyasevaDailyCa as unknown as TestManifest,
+    mpscRajyasevaCsatComp as unknown as TestManifest,
+    mpscRajyasevaCsatApt as unknown as TestManifest,
   ],
   'upsc-nda-cds': [
     upscNdaCdsGkMock1 as unknown as TestManifest,

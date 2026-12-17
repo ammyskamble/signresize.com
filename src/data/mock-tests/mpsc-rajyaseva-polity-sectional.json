@@ -1,0 +1,972 @@
+{
+  "id": "mpsc-rajyaseva-polity-sectional-test",
+  "slug": "polity-sectional-test",
+  "exam": "mpsc-rajyaseva",
+  "examTitle": {
+    "en": "MPSC Rajyaseva Prelims (GS Paper 1)",
+    "mr": "एमपीएससी राज्यसेवा पूर्व परीक्षा (सामान्य अध्ययन पेपर १)"
+  },
+  "title": {
+    "en": "Rajyaseva Polity & Governance Sectional Test (25 Qs)",
+    "mr": "राज्यसेवा राज्यव्यवस्था व प्रशासन सराव चाचणी (२५ प्रश्न)"
+  },
+  "subtitle": {
+    "en": "25 questions · 50 marks · 30 minutes · +2 / −0.50 per wrong answer · Marathi & English",
+    "mr": "२५ प्रश्न · ५० गुण · ३० मिनिटे · बरोबर +२, चुकीस −०.५० · मराठी व इंग्रजी"
+  },
+  "type": "sectional",
+  "durationMin": 30,
+  "marksPerCorrect": 2,
+  "negativeMark": 0.5,
+  "languages": [
+    "mr",
+    "en"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "MPSC",
+  "sections": [
+    {
+      "id": "polity",
+      "name": {
+        "en": "Polity & Governance",
+        "mr": "राज्यव्यवस्था व प्रशासन"
+      },
+      "questionCount": 25
+    }
+  ],
+  "categories": [
+    {
+      "id": "OPEN",
+      "label": {
+        "en": "Open (General)",
+        "mr": "खुला (सर्वसाधारण)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "OPEN-F",
+      "label": {
+        "en": "Open (Female)",
+        "mr": "खुला (महिला)"
+      },
+      "cutoff": 23
+    },
+    {
+      "id": "OBC",
+      "label": {
+        "en": "OBC",
+        "mr": "इतर मागास वर्ग (OBC)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "SEBC",
+      "label": {
+        "en": "SEBC",
+        "mr": "सामाजिक व शैक्षणिक मागास (SEBC)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "VJ-A",
+      "label": {
+        "en": "VJ (A) / DT (A)",
+        "mr": "विमुक्त जाती (अ)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "NT-B",
+      "label": {
+        "en": "NT (B)",
+        "mr": "भटक्या जमाती (ब)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "NT-C",
+      "label": {
+        "en": "NT (C)",
+        "mr": "भटक्या जमाती (क)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "NT-D",
+      "label": {
+        "en": "NT (D)",
+        "mr": "भटक्या जमाती (ड)"
+      },
+      "cutoff": 24.5
+    },
+    {
+      "id": "SBC",
+      "label": {
+        "en": "SBC",
+        "mr": "विशेष मागास प्रवर्ग (SBC)"
+      },
+      "cutoff": 23.38
+    },
+    {
+      "id": "SC",
+      "label": {
+        "en": "SC",
+        "mr": "अनुसूचित जाती (SC)"
+      },
+      "cutoff": 23.5
+    },
+    {
+      "id": "ST",
+      "label": {
+        "en": "ST",
+        "mr": "अनुसूचित जमाती (ST)"
+      },
+      "cutoff": 21.63
+    },
+    {
+      "id": "EWS",
+      "label": {
+        "en": "EWS",
+        "mr": "आर्थिकदृष्ट्या दुर्बल घटक (EWS)"
+      },
+      "cutoff": 21.38
+    }
+  ],
+  "questions": [
+    {
+      "id": "mpsc-rj2-q031",
+      "section": "polity",
+      "topic": "fundamental-rights",
+      "topicName": {
+        "en": "Fundamental Rights",
+        "mr": "मूलभूत हक्क"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "भारतीय संविधानातील खालीलपैकी कोणते मूलभूत हक्क केवळ भारतीय नागरिकांनाच उपलब्ध आहेत (परकीयांना नाहीत)?\n1. अनुच्छेद १५ (धर्म, वंश, जात, लिंग, जन्मस्थान आधारे भेदभाव मनाई)\n2. अनुच्छेद १६ (सार्वजनिक रोजगारात समान संधी)\n3. अनुच्छेद १९ (स्वातंत्र्याचे सहा हक्क)\n4. अनुच्छेद २१ (जीवित व व्यक्तिगत स्वातंत्र्य)",
+        "en": "Which of the following Fundamental Rights are available ONLY to Indian citizens (and not to foreigners)?\n1. Article 15\n2. Article 16\n3. Article 19\n4. Article 21"
+      },
+      "options": {
+        "mr": [
+          "फक्त १, २ आणि ३",
+          "फक्त १ आणि ३",
+          "फक्त २, ३ आणि ४",
+          "१, २, ३ आणि ४ सर्व"
+        ],
+        "en": [
+          "1, 2 and 3 only",
+          "1 and 3 only",
+          "2, 3 and 4 only",
+          "1, 2, 3 and 4"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "अनुच्छेद १५, १६, १९, २९ आणि ३० हे केवळ भारतीय नागरिकांना उपलब्ध आहेत; तर अनुच्छेद १४, २०, २१, २१A, २३, २४, २५–२८ हे नागरिक व परकीय दोघांनाही मिळतात.",
+        "en": "Articles 15, 16, 19, 29, and 30 belong exclusively to citizens; Article 21 applies to both citizens and non-citizens."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q032",
+      "section": "polity",
+      "topic": "parliament",
+      "topicName": {
+        "en": "Parliament & Bills",
+        "mr": "संसद व विधेयके"
+      },
+      "difficulty": "hard",
+      "text": {
+        "mr": "संसदेच्या दोन्ही सभागृहांच्या 'संयुक्त बैठकी'बाबत (अनुच्छेद १०८) कोणते विधान चुकीचे आहे?",
+        "en": "Which statement regarding a Joint Sitting of both Houses of Parliament (Article 108) is INCORRECT?"
+      },
+      "options": {
+        "mr": [
+          "संयुक्त बैठक बोलावण्याचा अधिकार राष्ट्रपतींना असतो",
+          "संयुक्त बैठकीचे अध्यक्षस्थान लोकसभेचे अध्यक्ष भूषवतात",
+          "संयुक्त बैठकीत निर्णय उपस्थित व मतदान करणाऱ्या सदस्यांच्या साध्या बहुमताने घेतला जातो",
+          "संविधान दुरुस्ती विधेयकावरील मतभेद सोडवण्यासाठी संयुक्त बैठक बोलावता येते"
+        ],
+        "en": [
+          "The President summons the joint sitting",
+          "The Speaker of the Lok Sabha presides over the joint sitting",
+          "Decisions are taken by a simple majority of members present and voting",
+          "A joint sitting can be summoned to resolve a deadlock on a Constitutional Amendment Bill"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "अनुच्छेद १०८ नुसार संयुक्त बैठक फक्त 'सामान्य विधेयके' व 'वित्तीय विधेयके' यांसाठीच बोलावता येते; धनविधेयक (Money Bill) आणि संविधान दुरुस्ती विधेयकासाठी (अनुच्छेद ३६८) संयुक्त बैठकीची तरतूद नाही.",
+        "en": "Article 108 applies only to Ordinary Bills and Financial Bills—never to Money Bills or Constitutional Amendment Bills."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q033",
+      "section": "polity",
+      "topic": "state-legislature",
+      "topicName": {
+        "en": "Maharashtra Legislature",
+        "mr": "महाराष्ट्र विधिमंडळ"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "महाराष्ट्र विधान परिषदेबाबत (अनुच्छेद १७१) खालील विधानांचा विचार करा:\n1. महाराष्ट्र विधान परिषदेची एकूण सदस्यसंख्या ७८ आहे.\n2. विधान परिषदेचे १/६ सदस्य राज्यपालांमार्फत नामनिर्देशित केले जातात.\n3. विधान परिषदेला धनविधेयक जास्तीत जास्त १४ दिवसांपर्यंत रोखून ठेवता येते.",
+        "en": "Consider the following statements regarding the Maharashtra Legislative Council (Article 171):\n1. Its total strength is 78 members.\n2. 1/6th of its members are nominated by the Governor.\n3. It can detain a Money Bill for at most 14 days."
+      },
+      "options": {
+        "mr": [
+          "फक्त १ आणि २",
+          "फक्त २ आणि ३",
+          "फक्त १ आणि ३",
+          "१, २ आणि ३ सर्व"
+        ],
+        "en": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "तिन्ही विधाने बरोबर आहेत: महाराष्ट्र विधान परिषदेत ७८ सदस्य आहेत (३० विधानसभा, २२ स्थानिक स्वराज्य, ७ शिक्षक, ७ पदवीधर, १२ राज्यपाल नामनिर्देशित = १/६ जवळपास).",
+        "en": "All three statements are correct: Maharashtra Legislative Council has 78 members, 1/6th nominated by the Governor, and a 14-day limit on Money Bills."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q034",
+      "section": "polity",
+      "topic": "panchayati-raj",
+      "topicName": {
+        "en": "Panchayati Raj in Maharashtra",
+        "mr": "महाराष्ट्रातील पंचायतराज"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "महाराष्ट्रात त्रिस्तरीय पंचायतराज व्यवस्थेची शिफारस खालीलपैकी कोणत्या समितीने केली होती, जिच्या आधारे १९६१ चा महाराष्ट्र जिल्हा परिषद व पंचायत समिती अधिनियम संमत झाला?",
+        "en": "Which committee recommended the three-tier Panchayati Raj structure for Maharashtra, leading to the Maharashtra Zilla Parishads and Panchayat Samitis Act, 1961?"
+      },
+      "options": {
+        "mr": [
+          "वसंतराव नाईक समिती",
+          "ल. ना. बोंगिरवार समिती",
+          "पी. बी. पाटील समिती",
+          "जी. व्ही. के. राव समिती"
+        ],
+        "en": [
+          "Vasantrao Naik Committee",
+          "L. N. Bongirwar Committee",
+          "P. B. Patil Committee",
+          "G. V. K. Rao Committee"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "१९६० मध्ये नेमलेल्या वसंतराव नाईक समितीच्या शिफारशींनुसार १ मे १९६२ पासून महाराष्ट्रात जिल्हा परिषद केंद्रित त्रिस्तरीय पंचायतराज लागू झाले.",
+        "en": "Based on the Vasantrao Naik Committee (1960), Maharashtra implemented its Zilla Parishad-centric three-tier system on 1 May 1962."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q035",
+      "section": "polity",
+      "topic": "emergency",
+      "topicName": {
+        "en": "Emergency Provisions",
+        "mr": "आणीबाणी तरतुदी"
+      },
+      "difficulty": "hard",
+      "text": {
+        "mr": "अनुच्छेद ३५२ अंतर्गत 'राष्ट्रीय आणीबाणी' बाबत खालीलपैकी कोणते विधान ४४ व्या घटनादुरुस्तीने (१९७८) जोडले गेले?",
+        "en": "Which provision regarding National Emergency (Article 352) was introduced by the 44th Constitutional Amendment Act, 1978?"
+      },
+      "options": {
+        "mr": [
+          "'अंतर्गत अशांतता' ऐवजी 'सशस्त्र बंड' (Armed Rebellion) हा शब्दप्रयोग करण्यात आला",
+          "मंत्रिमंडळाच्या लेखी शिफारशीशिवाय राष्ट्रपती राष्ट्रीय आणीबाणी घोषित करू शकत नाहीत",
+          "राष्ट्रीय आणीबाणीच्या काळातही अनुच्छेद २० व २१ निलंबित करता येत नाहीत",
+          "वरीलपैकी सर्व विधाने बरोबर आहेत"
+        ],
+        "en": [
+          "Replaced 'internal disturbance' with 'armed rebellion'",
+          "The President cannot proclaim emergency without written recommendation of the Cabinet",
+          "Articles 20 and 21 cannot be suspended even during a National Emergency",
+          "All of the above"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "४४ व्या घटनादुरुस्तीने (१९७८) 'सशस्त्र बंड', मंत्रिमंडळाची लेखी शिफारस, १ महिन्यात विशेष बहुमताने मंजुरी आणि अनुच्छेद २०-२१ चे संरक्षण या सर्व तरतुदी केल्या.",
+        "en": "All three safeguards were enacted through the 44th Constitutional Amendment Act, 1978."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q036",
+      "section": "polity",
+      "topic": "constitutional-bodies",
+      "topicName": {
+        "en": "Constitutional Bodies",
+        "mr": "संवैधानिक संस्था"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "नियंत्रक व महालेखापरीक्षक (CAG — अनुच्छेद १४८ ते १५१) बाबत खालीलपैकी कोणते विधान अयोग्य आहे?",
+        "en": "Which statement about the Comptroller and Auditor General (CAG, Articles 148–151) is INCORRECT?"
+      },
+      "options": {
+        "mr": [
+          "CAG चा कार्यकाळ ६ वर्षे किंवा वयाची ६५ वर्षे (जे आधी घडेल) इतका असतो",
+          "निवृत्तीनंतर CAG केंद्र किंवा राज्य शासनाखालील कोणतेही पद स्वीकारण्यास पात्र नसतात",
+          "CAG ला केवळ राष्ट्रपतींच्या इच्छेनुसार (Pleasure of President) पदावरून हटवता येते",
+          "CAG केंद्र व राज्य दोघांच्याही खात्यांचे लेखापरीक्षण करतात"
+        ],
+        "en": [
+          "The CAG holds office for 6 years or until age 65, whichever is earlier",
+          "After retirement, the CAG is ineligible for further office under the Union or any State",
+          "The CAG holds office during the pleasure of the President and can be removed at will",
+          "The CAG audits accounts of both the Union and the States"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "CAG यांना सर्वोच्च न्यायालयाच्या न्यायाधीशाप्रमाणेच संसदेच्या विशेष बहुमताने (सिद्ध गैरवर्तन किंवा असमर्थता) पदावरून हटवता येते; ते राष्ट्रपतींच्या मर्जीवर अवलंबून नाहीत.",
+        "en": "The CAG has security of tenure and is removed in the same manner as a Supreme Court Judge—not at the President's pleasure."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q037",
+      "section": "polity",
+      "topic": "judiciary",
+      "topicName": {
+        "en": "Supreme Court & Writs",
+        "mr": "सर्वोच्च न्यायालय व प्राधिकरणांचे लेख"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "एखाद्या सार्वजनिक अधिकाऱ्याने कायदेशीर कर्तव्य पार पाडण्यास नकार दिल्यास न्यायालय कोणता रिट (Writ) जारी करते?",
+        "en": "Which writ is issued by a court to command a public official to perform a legal duty they have failed or refused to perform?"
+      },
+      "options": {
+        "mr": [
+          "बंदी प्रत्यक्षीकरण (Habeas Corpus)",
+          "महादेश / परमादेश (Mandamus)",
+          "प्रतिषेध (Prohibition)",
+          "अधिकारपृच्छा (Quo Warranto)"
+        ],
+        "en": [
+          "Habeas Corpus",
+          "Mandamus",
+          "Prohibition",
+          "Quo Warranto"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "'मँडॅमस' (Mandamus — आम्ही आज्ञा करतो) हा रिट सार्वजनिक अधिकाऱ्यास कायदेशीर कर्तव्य बजावण्याचा आदेश देण्यासाठी जारी केला जातो.",
+        "en": "Mandamus ('We command') directs a public authority or body to perform an obligatory public duty."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q038",
+      "section": "polity",
+      "topic": "dpsp",
+      "topicName": {
+        "en": "Directive Principles (DPSP)",
+        "mr": "राज्य धोरणाची मार्गदर्शक तत्त्वे"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "खालीलपैकी कोणते अनुच्छेद ४२ व्या घटनादुरुस्तीने (१९७६) मार्गदर्शक तत्त्वांमध्ये (भाग ४) जोडले गेले?\n1. अनुच्छेद ३९A (समान न्याय व मोफत कायदेशीर मदत)\n2. अनुच्छेद ४३A (उद्योगांच्या व्यवस्थापनात कामगारांचा सहभाग)\n3. अनुच्छेद ४८A (पर्यावरण व वनसंवर्धन)\n4. अनुच्छेद ४४ (समान नागरी संहिता)",
+        "en": "Which of the following DPSP Articles were added by the 42nd Constitutional Amendment Act, 1976?\n1. Article 39A\n2. Article 43A\n3. Article 48A\n4. Article 44"
+      },
+      "options": {
+        "mr": [
+          "फक्त १ आणि ३",
+          "फक्त १, २ आणि ३",
+          "फक्त २, ३ आणि ४",
+          "१, २, ३ आणि ४ सर्व"
+        ],
+        "en": [
+          "1 and 3 only",
+          "1, 2 and 3 only",
+          "2, 3 and 4 only",
+          "1, 2, 3 and 4"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "अनुच्छेद ३९A, ४३A, ४८A आणि ३९(f) मधील सुधारणा ४२ व्या घटनादुरुस्तीने (१९७६) केल्या; अनुच्छेद ४४ (समान नागरी संहिता) मूळ संविधानातच होता.",
+        "en": "Articles 39A, 43A, and 48A were inserted by the 42nd Amendment (1976); Article 44 was part of the original Constitution."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q039",
+      "section": "polity",
+      "topic": "amendments",
+      "topicName": {
+        "en": "Constitutional Amendments",
+        "mr": "महत्त्वाच्या घटनादुरुस्त्या"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "कोणत्या घटनादुरुस्तीने सहकारी संस्थांना संवैधानिक दर्जा व संरक्षण दिले आणि भाग ९-ब (Part IX-B) तसेच अनुच्छेद १९(१)(c) मध्ये 'सहकारी संस्था' शब्द समाविष्ट केले?",
+        "en": "Which Constitutional Amendment granted constitutional status to Cooperative Societies by inserting Part IX-B and amending Article 19(1)(c)?"
+      },
+      "options": {
+        "mr": [
+          "९१ वी घटनादुरुस्ती",
+          "१०१ वी घटनादुरुस्ती",
+          "९७ वी घटनादुरुस्ती",
+          "१०३ वी घटनादुरुस्ती"
+        ],
+        "en": [
+          "91st Amendment",
+          "101st Amendment",
+          "97th Amendment",
+          "103rd Amendment"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "९७ व्या घटनादुरुस्ती अधिनियम, २०११ ने अनुच्छेद १९(१)(c), ४३B आणि भाग ९-ब (२४३ZH ते २४३ZT) समाविष्ट केले.",
+        "en": "The 97th Amendment Act, 2011 added cooperative societies to Article 19(1)(c), added Article 43B, and inserted Part IX-B."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q040",
+      "section": "polity",
+      "topic": "schedules",
+      "topicName": {
+        "en": "Schedules of Constitution",
+        "mr": "संविधानाची परिशिष्टे"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "भारतीय संविधानातील १० वे परिशिष्ट (पक्षांतर बंदी कायदा) कोणत्या घटनादुरुस्तीद्वारे समाविष्ट केले गेले?",
+        "en": "Through which Constitutional Amendment was the Tenth Schedule (Anti-Defection Law) added to the Constitution?"
+      },
+      "options": {
+        "mr": [
+          "४२ वी (१९७६)",
+          "७३ वी (१९९२)",
+          "६१ वी (१९८८)",
+          "५२ वी (१९८५)"
+        ],
+        "en": [
+          "42nd (1976)",
+          "73rd (1992)",
+          "61st (1988)",
+          "52nd (1985)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "५२ व्या घटनादुरुस्ती अधिनियम, १९८५ द्वारे १० वे परिशिष्ट जोडले गेले (पुढे ९१ व्या घटनादुरुस्तीने यात सुधारणा केली).",
+        "en": "The 52nd Constitutional Amendment Act, 1985 introduced the Tenth Schedule."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q041",
+      "section": "polity",
+      "topic": "centre-state",
+      "topicName": {
+        "en": "Centre-State Relations",
+        "mr": "केंद्र-राज्य संबंध"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "आंतर-राज्य परिषद (Inter-State Council) स्थापन करण्याची तरतूद संविधानाच्या कोणत्या अनुच्छेदात आहे?",
+        "en": "Which Article of the Constitution provides for the establishment of an Inter-State Council?"
+      },
+      "options": {
+        "mr": [
+          "अनुच्छेद २६३",
+          "अनुच्छेद २६२",
+          "अनुच्छेद २८०",
+          "अनुच्छेद ३१२"
+        ],
+        "en": [
+          "Article 263",
+          "Article 262",
+          "Article 280",
+          "Article 312"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "अनुच्छेद २६३ नुसार राष्ट्रपती आंतर-राज्य परिषद स्थापन करू शकतात (सरकारिया आयोगाच्या शिफारशीनुसार १९९० मध्ये स्थापना झाली); तर २६२ आंतर-राज्य जलतंटे, २८० वित्त आयोग व ३१२ अखिल भारतीय सेवांशी संबंधित आहे.",
+        "en": "Article 263 provides for the Inter-State Council (set up in 1990 on Sarkaria Commission's recommendation)."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q042",
+      "section": "polity",
+      "topic": "president-governor",
+      "topicName": {
+        "en": "President & Governor",
+        "mr": "राष्ट्रपती व राज्यपाल"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "राज्यपालांच्या क्षमादानाच्या अधिकारांबाबत (अनुच्छेद १६१) खालीलपैकी कोणते विधान बरोबर आहे?",
+        "en": "Which statement is CORRECT regarding the Governor's pardoning power under Article 161?"
+      },
+      "options": {
+        "mr": [
+          "राज्यपाल कोर्ट मार्शलच्या (लष्करी न्यायालयाच्या) शिक्षेत माफी देऊ शकतात",
+          "राज्यपाल राज्याच्या कार्यकारी अधिकारांतर्गत येणाऱ्या कायद्याखालील शिक्षेची सूट, विराम किंवा लघुकरण करू शकतात, पण कोर्ट मार्शलमध्ये नाही",
+          "राज्यपाल राज्याच्या कायद्याखालील गुन्ह्यात मृत्युदंडाची शिक्षा पूर्णपणे माफ करू शकतात",
+          "राज्यपालांच्या क्षमादानावर कोणतेही न्यायिक पुनर्विलोकन होऊ शकत नाही"
+        ],
+        "en": [
+          "The Governor can pardon sentences inflicted by a Court Martial",
+          "The Governor can grant pardon/commutation for offences against state laws, but not Court Martial sentences or full death-sentence pardon",
+          "The Governor can grant absolute pardon for a death sentence",
+          "The Governor's clemency decision is immune from judicial review"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "अनुच्छेद १६१ अंतर्गत राज्यपाल मृत्युदंड पूर्णपणे माफ करू शकत नाहीत (लघुकरण/स्थगिती शक्य) आणि कोर्ट मार्शलवर त्यांना अधिकार नसतो; ते अधिकार अनुच्छेद ७२ नुसार राष्ट्रपतींकडे असतात.",
+        "en": "Under Article 161, the Governor cannot pardon Court Martial sentences or fully pardon a death sentence (exclusive to the President under Article 72)."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q043",
+      "section": "polity",
+      "topic": "election-commission",
+      "topicName": {
+        "en": "Elections & Voting",
+        "mr": "निवडणूक आयोग व मतदान"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "लोकसभा व विधानसभा निवडणुकांसाठी मतदानाचे किमान वय २१ वरून १८ वर्षे कोणत्या घटनादुरुस्तीने करण्यात आले?",
+        "en": "By which Constitutional Amendment was the minimum voting age lowered from 21 to 18 years?"
+      },
+      "options": {
+        "mr": [
+          "४४ वी घटनादुरुस्ती",
+          "७१ वी घटनादुरुस्ती",
+          "६१ वी घटनादुरुस्ती",
+          "८६ वी घटनादुरुस्ती"
+        ],
+        "en": [
+          "44th Amendment",
+          "71st Amendment",
+          "61st Amendment",
+          "86th Amendment"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "६१ व्या घटनादुरुस्ती अधिनियम, १९८८ (१९८९ पासून लागू) द्वारे अनुच्छेद ३२६ मध्ये सुधारणा करून मतदानाचे वय २१ वरून १८ वर्षे करण्यात आले.",
+        "en": "The 61st Amendment Act, 1988 amended Article 326 to lower the voting age from 21 to 18."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q044",
+      "section": "polity",
+      "topic": "committees",
+      "topicName": {
+        "en": "Parliamentary Committees",
+        "mr": "संसदीय समित्या"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "संसदेच्या खालीलपैकी कोणत्या समितीचे सर्व सदस्य केवळ लोकसभेतून निवडले जातात (राज्यसभेचा एकही सदस्य नसतो)?",
+        "en": "Which Parliamentary Committee consists EXCLUSIVELY of members from the Lok Sabha (with zero Rajya Sabha members)?"
+      },
+      "options": {
+        "mr": [
+          "लोकलेखा समिती (Public Accounts Committee)",
+          "व्यवसाय सल्लागार समिती",
+          "सार्वजनिक उपक्रम समिती (Public Undertakings Committee)",
+          "अंदाज समिती (Estimates Committee)"
+        ],
+        "en": [
+          "Public Accounts Committee",
+          "Business Advisory Committee",
+          "Committee on Public Undertakings",
+          "Estimates Committee"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "अंदाज समिती (Estimates Committee) मध्ये सर्व ३० सदस्य केवळ लोकसभेतून असतात. PAC (२२: १५+७) व COPU (२२: १५+७) मध्ये दोन्ही सभागृहांचे सदस्य असतात.",
+        "en": "The Estimates Committee has 30 members drawn solely from the Lok Sabha, unlike PAC and COPU (15 Lok Sabha + 7 Rajya Sabha)."
+      }
+    },
+    {
+      "id": "mpsc-rj2-q045",
+      "section": "polity",
+      "topic": "constitutional-bodies",
+      "topicName": {
+        "en": "UPSC & MPSC",
+        "mr": "लोकसेवा आयोग (UPSC व MPSC)"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "राज्य लोकसेवा आयोगाचे (उदा. MPSC) अध्यक्ष व सदस्य यांच्या नियुक्ती व पदच्युतीबाबत कोणते विधान अचूक आहे?",
+        "en": "Which statement is TRUE regarding the appointment and removal of the Chairman and Members of a State Public Service Commission (e.g., MPSC)?"
+      },
+      "options": {
+        "mr": [
+          "नियुक्ती राज्यपाल करतात, परंतु त्यांना पदावरून हटवण्याचा अधिकार केवळ राष्ट्रपतींना असतो",
+          "नियुक्ती राष्ट्रपती करतात आणि पदच्युती राज्यपाल करतात",
+          "नियुक्ती राज्यपाल करतात आणि पदच्युतीही राज्यपालच करतात",
+          "त्यांचा कार्यकाळ ५ वर्षे किंवा वयाची ६५ वर्षे असतो"
+        ],
+        "en": [
+          "Appointed by the Governor, but can be removed ONLY by the President",
+          "Appointed by the President and removed by the Governor",
+          "Appointed by the Governor and removed by the Governor",
+          "Tenure is 5 years or until age 65"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "अनुच्छेद ३१६ व ३१७ नुसार SPSC अध्यक्ष व सदस्यांची नियुक्ती राज्यपाल करतात (कार्यकाळ ६ वर्षे किंवा ६२ वर्षे वय), परंतु त्यांना केवळ राष्ट्रपतीच सर्वोच्च न्यायालयाच्या चौकशीनंतर हटवू शकतात.",
+        "en": "Under Articles 316–317, the Governor appoints SPSC members (6 yrs or 62 yrs age), but only the President can remove them."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q031",
+      "section": "polity",
+      "topic": "preamble",
+      "topicName": {
+        "en": "Preamble & Basic Structure",
+        "mr": "सरनामा व मूलभूत संरचना"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2013–2025 Trend",
+      "text": {
+        "mr": "भारतीय संविधानाच्या सरनाम्याबाबत (Preamble) खालील विधानांचा विचार करा:\n1. ४२ व्या घटनादुरुस्तीने (१९७६) 'समाजवादी', 'धर्मनिरपेक्ष' व 'एकात्मता' हे तीन शब्द जोडले गेले.\n2. केशवानंद भारती खटल्यात (१९७३) सर्वोच्च न्यायालयाने सरनामा हा संविधानाचा अविभाज्य भाग असल्याचे ठरवले.\n3. सरनामा हा थेट न्यायालयाद्वारे लागू करण्यायोग्य (Justiciable) आहे.",
+        "en": "Consider the following statements regarding the Preamble to the Constitution:\n1. The 42nd Amendment (1976) inserted the words 'Socialist', 'Secular', and 'Integrity'.\n2. In Kesavananda Bharati (1973), the Supreme Court held that the Preamble is an integral part of the Constitution.\n3. The Preamble is directly enforceable in a court of law."
+      },
+      "options": {
+        "mr": [
+          "फक्त १ आणि २",
+          "फक्त २ आणि ३",
+          "फक्त १ आणि ३",
+          "१, २ आणि ३ सर्व"
+        ],
+        "en": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "विधाने १ व २ बरोबर आहेत. परंतु सरनामा हा स्वतंत्रपणे न्यायालयातून लागू करण्यायोग्य (Justiciable) नसतो (विधान ३ चूक).",
+        "en": "Statements 1 and 2 are correct; however, the Preamble is non-justiciable and cannot by itself be enforced in court."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q032",
+      "section": "polity",
+      "topic": "money-bill",
+      "topicName": {
+        "en": "Money Bill (Art. 110)",
+        "mr": "धनविधेयक (अनुच्छेद ११०)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2015–2024 Trend",
+      "text": {
+        "mr": "धनविधेयकाबाबत (Money Bill — अनुच्छेद ११०) खालीलपैकी कोणते विधान अचूक नाही?",
+        "en": "Which of the following statements regarding a Money Bill (Article 110) is NOT correct?"
+      },
+      "options": {
+        "mr": [
+          "राज्यसभा धनविधेयकात सुधारणा किंवा ते नाकारू शकते आणि ते १४ दिवसांपेक्षा जास्त राखून ठेवू शकते",
+          "एखादे विधेयक धनविधेयक आहे की नाही याचा अंतिम निर्णय लोकसभेचे अध्यक्ष घेतात",
+          "ते केवळ लोकसभेतच, राष्ट्रपतींच्या पूर्वसंमतीने मांडता येते",
+          "राष्ट्रपती धनविधेयक पुनर्विचारासाठी संसदेकडे परत पाठवू शकत नाहीत"
+        ],
+        "en": [
+          "The Rajya Sabha can amend or reject a Money Bill and hold it beyond 14 days",
+          "The Speaker of the Lok Sabha certifies whether a bill is a Money Bill",
+          "It can be introduced only in the Lok Sabha with the President's prior recommendation",
+          "The President cannot return a Money Bill for reconsideration"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "राज्यसभा धनविधेयक नाकारू शकत नाही किंवा त्यात दुरुस्ती करू शकत नाही; ती फक्त १४ दिवसांच्या आत शिफारशी सुचवू शकते, ज्या मानणे लोकसभेवर बंधनकारक नसते.",
+        "en": "The Rajya Sabha cannot reject or amend a Money Bill; it can only recommend changes within 14 days."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q033",
+      "section": "polity",
+      "topic": "73rd-amendment",
+      "topicName": {
+        "en": "73rd & 74th Amendments",
+        "mr": "७३ वी व ७४ वी घटनादुरुस्ती"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2014–2024 Trend",
+      "text": {
+        "mr": "७३ व्या घटनादुरुस्तीनुसार (भाग ९) पंचायतराज संस्थांमध्ये खालीलपैकी कोणती तरतूद 'ऐच्छिक' (Voluntary) नसून 'अनिवार्य' (Compulsory) आहे?",
+        "en": "Under the 73rd Constitutional Amendment (Part IX), which provision is COMPULSORY (mandatory) for all states rather than voluntary?"
+      },
+      "options": {
+        "mr": [
+          "खासदार व आमदारांना पंचायतींमध्ये प्रतिनिधित्व देणे",
+          "प्रत्येक स्तरावर किमान १/३ जागा महिलांसाठी राखीव ठेवणे आणि दर ५ वर्षांनी नियमित निवडणुका घेणे",
+          "इतर मागासवर्गासाठी (OBC) आरक्षण देणे",
+          "पंचायतींना कर आकारणीचे स्वायत्त अधिकार देणे"
+        ],
+        "en": [
+          "Providing representation to MPs and MLAs in Panchayats",
+          "Reserving at least one-third seats for women at every tier and holding elections every 5 years",
+          "Providing reservation for Other Backward Classes (OBCs)",
+          "Granting independent taxation powers to Panchayats"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "महिलांसाठी किमान १/३ आरक्षण, SC/ST लोकसंख्येच्या प्रमाणात आरक्षण, दर ५ वर्षांनी निवडणूक, राज्य निवडणूक आयोग व राज्य वित्त आयोग या 'अनिवार्य' तरतुदी आहेत.",
+        "en": "Minimum 1/3rd women's reservation, SC/ST reservation, 5-year elections, SEC, and SFC are mandatory provisions; OBC reservation and MP/MLA membership are voluntary."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q034",
+      "section": "polity",
+      "topic": "president-election",
+      "topicName": {
+        "en": "President Election Electoral College",
+        "mr": "राष्ट्रपती निवडणूक निर्वाचक मंडळ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2016–2023 Trend",
+      "text": {
+        "mr": "भारताच्या राष्ट्रपतींच्या निवडणुकीतील निर्वाचक मंडळात (Electoral College — अनुच्छेद ५४) खालीलपैकी कोणाचा समावेश होतो?\n1. लोकसभा व राज्यसभेचे सर्व 'निर्वाचित' सदस्य\n2. सर्व राज्यांच्या विधानसभांचे 'निर्वाचित' सदस्य\n3. दिल्ली, पुद्दुचेरी व जम्मू-काश्मीर (जेव्हा विधानसभेसह कार्यरत) विधानसभांचे निर्वाचित सदस्य\n4. राज्यसभा व विधान परिषदांचे नामनिर्देशित सदस्य",
+        "en": "Who participates in the Electoral College for the election of the President of India (Article 54)?\n1. Elected members of Lok Sabha and Rajya Sabha\n2. Elected members of State Legislative Assemblies\n3. Elected members of Legislative Assemblies of Delhi and Puducherry\n4. Nominated members of Parliament and members of State Legislative Councils"
+      },
+      "options": {
+        "mr": [
+          "फक्त १ आणि २",
+          "फक्त १, २ आणि ३",
+          "फक्त २, ३ आणि ४",
+          "१, २, ३ आणि ४ सर्व"
+        ],
+        "en": [
+          "1 and 2 only",
+          "1, 2 and 3 only",
+          "2, 3 and 4 only",
+          "1, 2, 3 and 4"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "राष्ट्रपती निवडणुकीत केवळ 'निर्वाचित' खासदार व विधानसभा आमदार मतदान करतात; नामनिर्देशित सदस्य आणि विधान परिषद सदस्य भाग घेत नाहीत (महाभियोगात नामनिर्देशित खासदार भाग घेतात).",
+        "en": "Only elected MPs and elected MLAs (including Delhi and Puducherry) vote; nominated members and MLCs do not."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q035",
+      "section": "polity",
+      "topic": "attorney-general",
+      "topicName": {
+        "en": "Attorney General & Advocate General",
+        "mr": "महान्यायवादी व महाधिवक्ता"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2015–2023 Trend",
+      "text": {
+        "mr": "भारताचे महान्यायवादी (Attorney General — अनुच्छेद ७६) आणि राज्याचे महाधिवक्ता (Advocate General — अनुच्छेद १६५) यांबाबत कोणते विधान अचूक आहे?",
+        "en": "Which statement is CORRECT regarding the Attorney General of India (Article 76) and Advocate General of a State (Article 165)?"
+      },
+      "options": {
+        "mr": [
+          "महान्यायवादी यांना संसदेच्या दोन्ही सभागृहांत बोलण्याचा तसेच मतदान करण्याचा अधिकार असतो",
+          "महान्यायवादी यांना संसदेच्या कामकाजात व समित्यांमध्ये भाग घेण्याचा आणि बोलण्याचा अधिकार असतो, पण मतदानाचा अधिकार नसतो",
+          "त्यांचा कार्यकाळ संविधानाने ५ वर्षे निश्चित केला आहे",
+          "ते पूर्णवेळ सरकारी सेवक असल्याने खासगी वकिली करू शकत नाहीत"
+        ],
+        "en": [
+          "The Attorney General can speak and vote in both Houses of Parliament",
+          "The Attorney General has the right to speak and take part in proceedings of Parliament and its committees, without the right to vote",
+          "Their tenure is fixed at 5 years by the Constitution",
+          "They are barred from private legal practice"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "अनुच्छेद ८८ नुसार महान्यायवादी संसदेच्या कामकाजात व समित्यांत बोलू शकतात, पण मत देऊ शकत नाहीत; त्यांचा कार्यकाळ निश्चित नाही (राष्ट्रपतींच्या मर्जीपर्यंत).",
+        "en": "Under Article 88, the Attorney General can speak and participate in Parliament without voting rights; tenure is during the President's pleasure."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q036",
+      "section": "polity",
+      "topic": "fundamental-duties",
+      "topicName": {
+        "en": "Fundamental Duties (Art. 51A)",
+        "mr": "मूलभूत कर्तव्ये (अनुच्छेद ५१A)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2014–2024 Trend",
+      "text": {
+        "mr": "मूलभूत कर्तव्यांबाबत (भाग ४-अ, अनुच्छेद ५१A) खालील विधानांचा विचार करा:\n1. स्वर्णसिंग समितीच्या शिफारशीनुसार ४२ व्या घटनादुरुस्तीने (१९७६) १० मूलभूत कर्तव्ये जोडली गेली.\n2. ११ वे मूलभूत कर्तव्य (६ ते १४ वर्षे वयोगटातील मुलांना शिक्षणाची संधी) ८६ व्या घटनादुरुस्तीने (२००२) जोडले गेले.\n3. मूलभूत कर्तव्यांची संकल्पना अमेरिकेच्या संविधानातून घेतली आहे.",
+        "en": "Consider the following statements about Fundamental Duties (Part IV-A, Article 51A):\n1. Ten duties were added by the 42nd Amendment (1976) on the Swaran Singh Committee's recommendation.\n2. The 11th duty (education for children aged 6–14) was added by the 86th Amendment (2002).\n3. The concept was borrowed from the US Constitution."
+      },
+      "options": {
+        "mr": [
+          "फक्त १ आणि २",
+          "फक्त २ आणि ३",
+          "फक्त १ आणि ३",
+          "१, २ आणि ३ सर्व"
+        ],
+        "en": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "विधाने १ व २ बरोबर आहेत. मूलभूत कर्तव्ये पूर्वीच्या सोव्हिएत संघाच्या (USSR) संविधानातून घेतली आहेत, अमेरिकेतून नाहीत.",
+        "en": "Statements 1 and 2 are correct; Fundamental Duties were inspired by the Constitution of the former USSR, not the USA."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q037",
+      "section": "polity",
+      "topic": "anti-defection",
+      "topicName": {
+        "en": "10th Schedule & Speaker",
+        "mr": "पक्षांतर बंदी व पीठासीन अधिकारी"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "Rajyaseva 2018–2025 Trend",
+      "text": {
+        "mr": "१० व्या परिशिष्टाखालील पक्षांतर बंदी अपात्रतेबाबत सर्वोच्च न्यायालयाच्या 'किहोतो होलोहान' (Kihoto Hollohan, १९९२) खटल्याचा मुख्य निकाल कोणता होता?",
+        "en": "What was the landmark ruling of the Supreme Court in 'Kihoto Hollohan v. Zachillhu' (1992) regarding the 10th Schedule?"
+      },
+      "options": {
+        "mr": [
+          "पीठासीन अधिकाऱ्याचा (अध्यक्ष/सभापती) निर्णय अंतिम असून त्यावर न्यायिक पुनर्विलोकन करता येत नाही",
+          "अपात्रतेचा निर्णय केवळ निवडणूक आयोग घेईल",
+          "पीठासीन अधिकारी न्यायाधिकरण (Tribunal) म्हणून कार्य करतात आणि त्यांचा निर्णय न्यायिक पुनर्विलोकनाच्या (Judicial Review) अधीन असतो",
+          "संपूर्ण १० वे परिशिष्ट घटनाबाह्य ठरवले"
+        ],
+        "en": [
+          "The Presiding Officer's decision is final and immune from judicial review",
+          "Only the Election Commission can decide disqualification under the 10th Schedule",
+          "The Presiding Officer functions as a Tribunal, making their decision subject to judicial review",
+          "The entire 10th Schedule was struck down as unconstitutional"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "किहोतो होलोहान खटल्यात सर्वोच्च न्यायालयाने १० वे परिशिष्ट वैध ठरवले, पण पीठासीन अधिकाऱ्याचा निर्णय न्यायिक पुनर्विलोकनास (Judicial Review) पात्र असल्याचे स्पष्ट केले.",
+        "en": "In Kihoto Hollohan (1992), the SC upheld the 10th Schedule while holding that the Speaker/Chairman acts as a tribunal subject to judicial review."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q038",
+      "section": "polity",
+      "topic": "council-of-ministers",
+      "topicName": {
+        "en": "Council of Ministers Limit",
+        "mr": "मंत्रिमंडळ आकार मर्यादा"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "Rajyaseva 2015–2023 Trend",
+      "text": {
+        "mr": "९१ व्या घटनादुरुस्ती अधिनियमानुसार (२००३) केंद्र व राज्यातील मंत्रिमंडळाची कमाल सदस्यसंख्या (पंतप्रधान/मुख्यमंत्र्यांसह) अनुक्रमे लोकसभेच्या / विधानसभेच्या एकूण सदस्यसंख्येच्या किती टक्क्यांपेक्षा जास्त असू शकत नाही?",
+        "en": "Under the 91st Constitutional Amendment Act (2003), the total strength of the Council of Ministers (including PM/CM) at the Centre and in States cannot exceed what percentage of the Lok Sabha / Legislative Assembly?"
+      },
+      "options": {
+        "mr": [
+          "१०%",
+          "१२%",
+          "२०%",
+          "१५%"
+        ],
+        "en": [
+          "10%",
+          "12%",
+          "20%",
+          "15%"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "९१ व्या घटनादुरुस्तीनुसार केंद्र व राज्यातील मंत्रिमंडळाचा कमाल आकार १५% मर्यादित आहे (लहान राज्यांत किमान १२ मंत्री; दिल्लीसाठी १०%).",
+        "en": "The 91st Amendment caps the Council of Ministers at 15% of the lower house (with a minimum of 12 in states)."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q039",
+      "section": "polity",
+      "topic": "high-courts",
+      "topicName": {
+        "en": "Bombay High Court & Judiciary",
+        "mr": "मुंबई उच्च न्यायालय व न्यायव्यवस्था"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2016–2024 Trend",
+      "text": {
+        "mr": "मुंबई उच्च न्यायालयाच्या कार्यक्षेत्रात (Jurisdiction) खालीलपैकी कोणत्या राज्यांचा व केंद्रशासित प्रदेशांचा समावेश होतो?",
+        "en": "Which states and union territories fall under the territorial jurisdiction of the Bombay High Court?"
+      },
+      "options": {
+        "mr": [
+          "महाराष्ट्र, गोवा, आणि दादरा व नगर हवेली तथा दमण व दीव",
+          "फक्त महाराष्ट्र आणि गोवा",
+          "महाराष्ट्र, गोवा आणि पुद्दुचेरी",
+          "महाराष्ट्र, गुजरात आणि गोवा"
+        ],
+        "en": [
+          "Maharashtra, Goa, and Dadra & Nagar Haveli and Daman & Diu",
+          "Maharashtra and Goa only",
+          "Maharashtra, Goa, and Puducherry",
+          "Maharashtra, Gujarat, and Goa"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "मुंबई उच्च न्यायालयाची खंडपीठे नागपूर, छत्रपती संभाजीनगर आणि पणजी (गोवा) येथे असून महाराष्ट्र, गोवा व दादरा-नगर हवेली आणि दमण-दीव त्याखाली येतात (कोल्हापूर सर्किट बेंचचीही मागणी/चर्चा आहे).",
+        "en": "The Bombay High Court covers Maharashtra, Goa, and the UT of Dadra & Nagar Haveli and Daman & Diu, with benches at Nagpur, Chhatrapati Sambhajinagar, and Panaji."
+      }
+    },
+    {
+      "id": "mpsc-pyq-q040",
+      "section": "polity",
+      "topic": "citizenship",
+      "topicName": {
+        "en": "Citizenship Provisions",
+        "mr": "नागरिकत्व तरतुदी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "Rajyaseva 2014–2022 Trend",
+      "text": {
+        "mr": "भारतीय संविधानाच्या भाग २ (अनुच्छेद ५ ते ११) आणि नागरिकत्व अधिनियम, १९५५ नुसार भारतात नागरिकत्व संपादण्याचे पाच मार्ग कोणते आहेत?",
+        "en": "Under the Citizenship Act, 1955, which are the five modes of acquiring Indian citizenship?"
+      },
+      "options": {
+        "mr": [
+          "जन्म, शिक्षण, रोजगार, कर भरणे आणि मतदान",
+          "जन्म, वंश, नोंदणी, स्वीकृती (Naturalisation) आणि भूप्रदेश समाविष्टीकरण",
+          "दुहेरी नागरिकत्व, व्हिसा, पासपोर्ट, जन्म आणि नोकरी",
+          "केवळ जन्म आणि नोंदणी"
+        ],
+        "en": [
+          "Birth, Education, Employment, Taxation, and Voting",
+          "Birth, Descent, Registration, Naturalisation, and Incorporation of Territory",
+          "Dual citizenship, Visa, Passport, Birth, and Service",
+          "Birth and Registration only"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "नागरिकत्व कायदा १९५५ नुसार ५ मार्ग: जन्म (Birth), वंश (Descent), नोंदणी (Registration), देशीयकरण/स्वीकृती (Naturalisation), आणि भूप्रदेश विलीनीकरण (Incorporation of Territory).",
+        "en": "The Citizenship Act, 1955 specifies five acquisition modes: Birth, Descent, Registration, Naturalisation, and Incorporation of Territory."
+      }
+    }
+  ]
+}

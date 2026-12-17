@@ -18,6 +18,8 @@ import {
   saveToHistory,
   getSeenQuestions,
   markQuestionsSeen,
+  recordMistakesFromSubmission,
+  saveBookmarkSnapshot,
 } from '../../utils/mockTestStorage';
 import { createPaperOrder, applyPaperOrder } from '../../utils/paperShuffle';
 import { loadQuestionPool, hasQuestionBank, poolKey } from '../../utils/questionPool';
@@ -115,10 +117,17 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
 
   const toggleBookmark = (qId: string) => {
     setBookmarkedIds((prev) => {
-      const next = prev.includes(qId) ? prev.filter((id) => id !== qId) : [...prev, qId];
+      const adding = !prev.includes(qId);
+      const next = adding ? [...prev, qId] : prev.filter((id) => id !== qId);
       try {
         localStorage.setItem(`signresize_mock_bookmarks_${authoredManifest.exam}`, JSON.stringify(next));
       } catch {}
+      if (adding) {
+        const qObj =
+          manifest.questions.find((q) => q.id === qId) ||
+          pool.find((q) => q.id === qId);
+        if (qObj) saveBookmarkSnapshot(authoredManifest.exam, qObj);
+      }
       return next;
     });
   };
@@ -504,15 +513,24 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
     setPhase('result');
     setShowSubmitConfirm(false);
 
-    // Save to attempt history
+    // Save to attempt history & Mistake Notebook
+    const qualMarks =
+      manifest.qualifyingPct !== undefined
+        ? (computedResult.maxMarks * manifest.qualifyingPct) / 100
+        : null;
     saveToHistory({
       testId: manifest.id,
+      exam: manifest.exam,
+      testTitle: manifest.title,
       submittedAt: Date.now(),
       netScore: computedResult.netScore,
       maxMarks: computedResult.maxMarks,
       accuracyPct: computedResult.accuracyPct,
       timeSpentSec: totalTimeSpentSec,
+      qualifyingPct: manifest.qualifyingPct,
+      qualified: qualMarks !== null ? computedResult.netScore >= qualMarks : undefined,
     });
+    recordMistakesFromSubmission(manifest, responses);
 
     // Mark attempt as submitted in localStorage
     saveAttempt({
@@ -534,6 +552,9 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
 
   // Current Question & Active Section Marking helper
   const currentQ = manifest.questions[currentQuestionIndex] || manifest.questions[0];
+  const hasMixedPosMarks = manifest.sections.some(
+    (s) => s.marksPerCorrect !== undefined && s.marksPerCorrect !== manifest.marksPerCorrect
+  );
   const hasMixedSectionMarks = manifest.sections.some(
     (s) =>
       (s.marksPerCorrect !== undefined && s.marksPerCorrect !== manifest.marksPerCorrect) ||
@@ -720,15 +741,17 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
             <div className="rounded-xl border border-slate-100 bg-slate-50 p-3.5 dark:border-slate-800 dark:bg-slate-800/40">
               <span className="text-[11px] font-semibold text-slate-400">{tr(defaultLanguage, 'Marks per Question', 'प्रति प्रश्न अंक', 'प्रत्येक प्रश्नास गुण')}</span>
               <p className="mt-0.5 text-xl font-black text-emerald-600">
-                {hasMixedSectionMarks ? '+0.5 to +1.25' : `+${fmtMark(manifest.marksPerCorrect)}`}
+                {hasMixedPosMarks ? '+0.5 to +1.25' : `+${fmtMark(manifest.marksPerCorrect)}`}
               </p>
             </div>
             <div className="rounded-xl border border-slate-100 bg-slate-50 p-3.5 dark:border-slate-800 dark:bg-slate-800/40">
               <span className="text-[11px] font-semibold text-slate-400">{tr(defaultLanguage, 'Negative Penalty', 'नकारात्मक अंकन', 'नकारात्मक गुण')}</span>
               <p className="mt-0.5 text-xl font-black text-rose-600">
-                {hasMixedSectionMarks
+                {hasMixedPosMarks
                   ? tr(defaultLanguage, '1/4 of Q marks', 'प्रश्न अंक का 1/4', 'प्रश्नाच्या 1/4')
-                  : penaltyLabel(manifest, defaultLanguage)}
+                  : hasMixedSectionMarks
+                    ? `${penaltyLabel(manifest, defaultLanguage)}*`
+                    : penaltyLabel(manifest, defaultLanguage)}
               </p>
             </div>
           </div>
@@ -770,19 +793,26 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
             <p className="font-bold">⚠️ {tr(defaultLanguage, 'Exam Guidelines', 'परीक्षा दिशानिर्देश', 'परीक्षेचे नियम')} ({loc(manifest.examTitle, defaultLanguage)}):</p>
             <ul className="mt-1 list-inside list-disc space-y-1">
               <li>
-                {hasMixedSectionMarks
+                {hasMixedPosMarks
                   ? tr(
                       defaultLanguage,
                       'Marking & Penalty: Negative marking is 1/4 of each section’s marks per question (-0.3125 in Reasoning & Quant, -0.25 in GA & English/Hindi, -0.125 in Computer Knowledge).',
                       'अंकन एवं नकारात्मक अंक: प्रत्येक अनुभाग में प्रश्न के अंकों का 1/4 काटा जाएगा (रीजनिंग व क्वांट में -0.3125, जीए व अंग्रेजी/हिंदी में -0.25, कंप्यूटर में -0.125)।',
                       'गुणदान व नकारात्मक गुण: प्रत्येक विभागात प्रश्नाच्या 1/4 गुण वजा होतील.'
                     )
-                  : tr(
-                      defaultLanguage,
-                      `Marking & Penalty: +${fmtMark(manifest.marksPerCorrect)} per correct response; ${penaltyLabel(manifest, defaultLanguage)} per incorrect response.`,
-                      `अंकन: सही उत्तर पर +${fmtMark(manifest.marksPerCorrect)}; गलत उत्तर पर ${penaltyLabel(manifest, defaultLanguage)}।`,
-                      `गुणदान: बरोबर उत्तरास +${fmtMark(manifest.marksPerCorrect)}; चुकीच्या उत्तरास ${penaltyLabel(manifest, defaultLanguage)}.`
-                    )}
+                  : hasMixedSectionMarks
+                    ? tr(
+                        defaultLanguage,
+                        `Marking & Penalty: +${fmtMark(manifest.marksPerCorrect)} per correct answer; ${penaltyLabel(manifest, defaultLanguage)} per wrong answer (Decision Making carries 0 negative marking).`,
+                        `अंकन: सही उत्तर पर +${fmtMark(manifest.marksPerCorrect)}; गलत उत्तर पर ${penaltyLabel(manifest, defaultLanguage)} (निर्णय क्षमता में कोई नकारात्मक अंक नहीं)।`,
+                        `गुणदान: बरोबर उत्तरास +${fmtMark(manifest.marksPerCorrect)}; चुकीस ${penaltyLabel(manifest, defaultLanguage)} (निर्णय क्षमता विभागास नकारात्मक गुण नाहीत).`
+                      )
+                    : tr(
+                        defaultLanguage,
+                        `Marking & Penalty: +${fmtMark(manifest.marksPerCorrect)} per correct response; ${penaltyLabel(manifest, defaultLanguage)} per incorrect response.`,
+                        `अंकन: सही उत्तर पर +${fmtMark(manifest.marksPerCorrect)}; गलत उत्तर पर ${penaltyLabel(manifest, defaultLanguage)}।`,
+                        `गुणदान: बरोबर उत्तरास +${fmtMark(manifest.marksPerCorrect)}; चुकीच्या उत्तरास ${penaltyLabel(manifest, defaultLanguage)}.`
+                      )}
               </li>
               {manifest.qualifyingPct !== undefined && (
                 <li>

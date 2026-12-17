@@ -1,0 +1,1061 @@
+{
+  "id": "mpsc-rajyaseva-csat-aptitude-sectional-test",
+  "slug": "csat-reasoning-quant-sectional-test",
+  "exam": "mpsc-rajyaseva",
+  "examTitle": {
+    "en": "MPSC Rajyaseva Prelims (CSAT Paper 2)",
+    "mr": "एमपीएससी राज्यसेवा पूर्व परीक्षा (CSAT पेपर २)"
+  },
+  "title": {
+    "en": "Rajyaseva CSAT Reasoning, Quant & DI Speed Test (30 Qs)",
+    "mr": "राज्यसेवा CSAT तर्कशक्ती, अंकगणित व DI सराव चाचणी (३० प्रश्न)"
+  },
+  "subtitle": {
+    "en": "30 questions · 75 marks · 45 minutes · +2.5 / −0.625 · 33% Qualifying · Marathi & English",
+    "mr": "३० प्रश्न · ७५ गुण · ४५ मिनिटे · +२.५ / −०.६२५ · ३३% पात्रता · मराठी व इंग्रजी"
+  },
+  "type": "sectional",
+  "durationMin": 45,
+  "marksPerCorrect": 2.5,
+  "negativeMark": 0.625,
+  "qualifyingPct": 33,
+  "languages": [
+    "mr",
+    "en"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "MPSC",
+  "sections": [
+    {
+      "id": "reasoning",
+      "name": {
+        "en": "Logical Reasoning",
+        "mr": "तार्किक क्षमता"
+      },
+      "questionCount": 15
+    },
+    {
+      "id": "quant",
+      "name": {
+        "en": "Basic Numeracy",
+        "mr": "अंकगणित"
+      },
+      "questionCount": 10
+    },
+    {
+      "id": "di",
+      "name": {
+        "en": "Data Interpretation",
+        "mr": "माहितीचे अर्थनिर्वचन"
+      },
+      "questionCount": 5
+    }
+  ],
+  "categories": [
+    {
+      "id": "QUAL",
+      "label": {
+        "en": "CSAT Qualifying (33% Min)",
+        "mr": "CSAT पात्रता (३३%)"
+      },
+      "cutoff": 24.75
+    }
+  ],
+  "questions": [
+    {
+      "id": "mpsc-csat1-q031",
+      "section": "reasoning",
+      "topic": "coding-decoding",
+      "topicName": {
+        "en": "Coding & Decoding",
+        "mr": "सांकेतिक भाषा"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "एका सांकेतिक भाषेत 'NAGPUR' हा शब्द 'OBHQVS' असा लिहिला जातो, तर त्याच सांकेतिक भाषेत 'WARDHA' हा शब्द कसा लिहिला जाईल?",
+        "en": "In a certain code language, 'NAGPUR' is written as 'OBHQVS'. How will 'WARDHA' be written in the same code?"
+      },
+      "options": {
+        "mr": [
+          "XBSEIB",
+          "XBSFIB",
+          "YBSFIB",
+          "XCRFIB"
+        ],
+        "en": [
+          "XBSEIB",
+          "XBSFIB",
+          "YBSFIB",
+          "XCRFIB"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "प्रत्येक अक्षरात +1 केले आहे: N+1=O, A+1=B, G+1=H, P+1=Q, U+1=V, R+1=S. त्याचप्रमाणे W+1=X, A+1=B, R+1=S, D+1=E, H+1=I, A+1=B → XBSEIB.",
+        "en": "Each letter shifts by +1: W→X, A→B, R→S, D→E, H→I, A→B, giving XBSEIB."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q032",
+      "section": "reasoning",
+      "topic": "number-series",
+      "topicName": {
+        "en": "Number Series",
+        "mr": "संख्या मालिका"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "पुढील संख्या मालिकेत प्रश्नचिन्हाच्या (?) जागी कोणती संख्या येईल?\n5, 11, 23, 47, 95, ?",
+        "en": "What number should replace the question mark (?) in the series?\n5, 11, 23, 47, 95, ?"
+      },
+      "options": {
+        "mr": [
+          "189",
+          "191",
+          "190",
+          "193"
+        ],
+        "en": [
+          "189",
+          "191",
+          "190",
+          "193"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "नियम: (मागील संख्या × 2) + 1. 5×2+1=11; 11×2+1=23; 23×2+1=47; 47×2+1=95; म्हणून 95×2+1 = 191.",
+        "en": "Rule: (previous × 2) + 1. Thus 95 × 2 + 1 = 191."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q033",
+      "section": "reasoning",
+      "topic": "syllogism",
+      "topicName": {
+        "en": "Syllogisms",
+        "mr": "अनुमान व तर्क (Syllogism)"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "विधाने:\n1. सर्व नद्या तलाव आहेत.\n2. काही तलाव समुद्र आहेत.\n\nनिष्कर्ष:\nI. काही नद्या समुद्र आहेत.\nII. काही समुद्र तलाव आहेत.",
+        "en": "Statements:\n1. All rivers are lakes.\n2. Some lakes are seas.\n\nConclusions:\nI. Some rivers are seas.\nII. Some seas are lakes."
+      },
+      "options": {
+        "mr": [
+          "फक्त निष्कर्ष I बरोबर",
+          "फक्त निष्कर्ष II बरोबर",
+          "I व II दोन्ही बरोबर",
+          "दोन्हीपैकी एकही नाही"
+        ],
+        "en": [
+          "Only Conclusion I follows",
+          "Only Conclusion II follows",
+          "Both I and II follow",
+          "Neither I nor II follows"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "'काही तलाव समुद्र आहेत' यावरून 'काही समुद्र तलाव आहेत' (II) निश्चित निघते. परंतु नद्या व समुद्र यांच्यात थेट संबंध निश्चित नाही (I असत्य).",
+        "en": "'Some lakes are seas' directly implies 'Some seas are lakes' (II). No definite link exists between rivers and seas (I does not follow)."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q034",
+      "section": "reasoning",
+      "topic": "blood-relations",
+      "topicName": {
+        "en": "Blood Relations",
+        "mr": "नातेसंबंध"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "एका छायाचित्राकडे बोट दाखवून प्रिया म्हणाली, 'हा माझ्या आजोबांच्या एकुलत्या एक मुलाचा मुलगा आहे.' जर प्रियाला एकच भाऊ असेल, तर त्या छायाचित्रातील व्यक्ती प्रियाची कोण आहे?",
+        "en": "Pointing to a photograph, Priya said, 'He is the son of my grandfather's only son.' If Priya has only one sibling (a brother), how is the person in the photograph related to Priya?"
+      },
+      "options": {
+        "mr": [
+          "चुलत भाऊ",
+          "मामा",
+          "भाऊ",
+          "पुतण्या"
+        ],
+        "en": [
+          "Cousin",
+          "Maternal Uncle",
+          "Brother",
+          "Nephew"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "आजोबांचा एकुलता एक मुलगा म्हणजे प्रियाचे वडील. वडिलांचा मुलगा म्हणजे प्रियाचा भाऊ.",
+        "en": "Grandfather's only son = Priya's father. Father's son = Priya's brother."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q035",
+      "section": "reasoning",
+      "topic": "direction-sense",
+      "topicName": {
+        "en": "Direction Sense",
+        "mr": "दिशाज्ञान"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "रोहन उत्तरेकडे 8 किमी चालतो, नंतर उजवीकडे वळून 6 किमी चालतो. सुरुवातीच्या ठिकाणापासून तो आता किती अंतरावर व कोणत्या दिशेला आहे?",
+        "en": "Rohan walks 8 km north, then turns right and walks 6 km. How far and in which direction is he from his starting point?"
+      },
+      "options": {
+        "mr": [
+          "14 किमी, ईशान्य",
+          "12 किमी, पूर्व",
+          "10 किमी, वायव्य",
+          "10 किमी, ईशान्य"
+        ],
+        "en": [
+          "14 km, North-East",
+          "12 km, East",
+          "10 km, North-West",
+          "10 km, North-East"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "पायथागोरस प्रमेयानुसार अंतर = √(8² + 6²) = √(64 + 36) = √100 = 10 किमी, आणि दिशा उत्तर व पूर्व दरम्यान म्हणजे ईशान्य.",
+        "en": "By Pythagoras theorem, distance = √(8² + 6²) = √100 = 10 km, and direction is North-East."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q036",
+      "section": "reasoning",
+      "topic": "seating-arrangement",
+      "topicName": {
+        "en": "Seating Arrangement",
+        "mr": "बैठक व्यवस्था"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "A, B, C, D आणि E हे पाच मित्र एका रांगेत उत्तरेकडे तोंड करून बसले आहेत. C हा मध्यभागी बसला आहे. A हा E च्या लगेच डावीकडे आहे. B हा एका टोकावर असून C च्या शेजारी नाही. तर उजव्या टोकावर कोण बसले आहे? (जर E हा मध्यभागी नाही आणि B हा डाव्या टोकावर असेल तर)",
+        "en": "Five friends A, B, C, D, and E sit in a row facing North. C is in the exact middle. B sits at the extreme left end and is not adjacent to C. E sits to the immediate right of A. Who sits at the extreme right end?"
+      },
+      "options": {
+        "mr": [
+          "E",
+          "D",
+          "A",
+          "C"
+        ],
+        "en": [
+          "E",
+          "D",
+          "A",
+          "C"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "5 जागा: 1=B, 3=C. B नंतर जागा 2 वर D येईल (कारण A-E जोडी एकत्र बसायची आहे: E हा A च्या लगेच उजवीकडे). म्हणून क्रम B, D, C, A, E असा होतो. उजव्या टोकावर E आहे.",
+        "en": "Positions 1–5: 1=B, 3=C. The pair (A, E) must occupy positions 4 and 5, leaving 2=D. Order: B, D, C, A, E. So E is at the extreme right."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q037",
+      "section": "reasoning",
+      "topic": "statement-assumption",
+      "topicName": {
+        "en": "Statement & Assumption",
+        "mr": "विधान व गृहीतक"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "विधान: 'शहरातील हवेचे प्रदूषण कमी करण्यासाठी महानगरपालिकेने जुन्या डिझेल बसेसऐवजी इलेक्ट्रिक बसेस सुरू करण्याचा निर्णय घेतला.'\n\nगृहीतके:\nI. इलेक्ट्रिक बसेस जुन्या डिझेल बसेसपेक्षा कमी प्रदूषण करतात.\nII. नागरिक आता पूर्णपणे सायकल वापरणे बंद करतील.",
+        "en": "Statement: 'To reduce air pollution in the city, the municipal corporation decided to replace old diesel buses with electric buses.'\n\nAssumptions:\nI. Electric buses cause less air pollution than old diesel buses.\nII. Citizens will now completely stop using bicycles."
+      },
+      "options": {
+        "mr": [
+          "फक्त गृहीतक I अंतर्निहित आहे",
+          "फक्त गृहीतक II अंतर्निहित आहे",
+          "I व II दोन्ही अंतर्निहित आहेत",
+          "दोन्हीपैकी एकही नाही"
+        ],
+        "en": [
+          "Only Assumption I is implicit",
+          "Only Assumption II is implicit",
+          "Both I and II are implicit",
+          "Neither I nor II is implicit"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "प्रदूषण कमी करण्यासाठी इलेक्ट्रिक बसेस आणल्या, यामागे त्या कमी प्रदूषण करतात (I) हे स्पष्ट गृहीतक आहे. सायकलींबाबत कोणतेही गृहीतक नाही.",
+        "en": "Replacing diesel buses with electric ones to cut pollution assumes electric buses pollute less (I). II is unrelated."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q038",
+      "section": "reasoning",
+      "topic": "calendar",
+      "topicName": {
+        "en": "Calendar & Clocks",
+        "mr": "कॅलेंडर व घड्याळ"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "जर 15 ऑगस्ट 2024 रोजी गुरुवार होता, तर 15 ऑगस्ट 2026 रोजी कोणता वार असेल?",
+        "en": "If 15 August 2024 was a Thursday, what day of the week will 15 August 2026 be?"
+      },
+      "options": {
+        "mr": [
+          "शुक्रवार",
+          "शनिवार",
+          "रविवार",
+          "सोमवार"
+        ],
+        "en": [
+          "Friday",
+          "Saturday",
+          "Sunday",
+          "Monday"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "15 ऑगस्ट 2024 ते 15 ऑगस्ट 2025: 1 सामान्य वर्ष (फेब्रुवारी 2025 साधारण) = +1 दिवस (शुक्रवार). 15 ऑगस्ट 2025 ते 15 ऑगस्ट 2026: +1 दिवस = शनिवार.",
+        "en": "Both 2025 and 2026 are non-leap years after Feb 2024, so +1 + 1 = +2 days from Thursday → Saturday."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q039",
+      "section": "reasoning",
+      "topic": "clock",
+      "topicName": {
+        "en": "Calendar & Clocks",
+        "mr": "कॅलेंडर व घड्याळ"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "दुपारी 3 वाजून 30 मिनिटांनी घड्याळाच्या तास काटा व मिनिट काटा यांमधील लहान कोन किती अंशाचा असेल?",
+        "en": "What is the smaller angle between the hour hand and the minute hand of a clock at 3:30 PM?"
+      },
+      "options": {
+        "mr": [
+          "90°",
+          "82.5°",
+          "75°",
+          "60°"
+        ],
+        "en": [
+          "90°",
+          "82.5°",
+          "75°",
+          "60°"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "सूत्र: |30H − 5.5M| = |30(3) − 5.5(30)| = |90 − 165| = 75°.",
+        "en": "Formula: |30H − 5.5M| = |30×3 − 5.5×30| = |90 − 165| = 75°."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q040",
+      "section": "reasoning",
+      "topic": "ranking-order",
+      "topicName": {
+        "en": "Order & Ranking",
+        "mr": "क्रम व स्थान"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "45 विद्यार्थ्यांच्या वर्गात अमितचा क्रमांक वरून 16 वा आहे, तर खालून त्याचा क्रमांक कितवा असेल?",
+        "en": "In a class of 45 students, Amit's rank from the top is 16th. What is his rank from the bottom?"
+      },
+      "options": {
+        "mr": [
+          "29 वा",
+          "28 वा",
+          "31 वा",
+          "30 वा"
+        ],
+        "en": [
+          "29th",
+          "28th",
+          "31st",
+          "30th"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "खालून क्रमांक = एकूण विद्यार्थी − वरून क्रमांक + 1 = 45 − 16 + 1 = 30 वा.",
+        "en": "Rank from bottom = 45 − 16 + 1 = 30th."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q041",
+      "section": "reasoning",
+      "topic": "venn-diagram",
+      "topicName": {
+        "en": "Venn Diagrams",
+        "mr": "वेन आकृत्या"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "60 उमेदवारांच्या गटात 35 जण मराठी बोलतात, 30 जण इंग्रजी बोलतात आणि प्रत्येकजण यापैकी किमान एक भाषा बोलतो. तर दोन्ही भाषा बोलणारे किती उमेदवार आहेत?",
+        "en": "In a group of 60 candidates, 35 speak Marathi, 30 speak English, and everyone speaks at least one of the two languages. How many speak both languages?"
+      },
+      "options": {
+        "mr": [
+          "5",
+          "10",
+          "15",
+          "8"
+        ],
+        "en": [
+          "5",
+          "10",
+          "15",
+          "8"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "n(M ∩ E) = n(M) + n(E) − n(M ∪ E) = 35 + 30 − 60 = 5.",
+        "en": "Both = 35 + 30 − 60 = 5."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q042",
+      "section": "reasoning",
+      "topic": "letter-series",
+      "topicName": {
+        "en": "Alphabet Series",
+        "mr": "अक्षर मालिका"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "पुढील अक्षर मालिकेत प्रश्नचिन्हाच्या (?) जागी कोणता गट येईल?\nAZ, CX, EV, GT, ?",
+        "en": "Which letter pair replaces the question mark (?) in the series?\nAZ, CX, EV, GT, ?"
+      },
+      "options": {
+        "mr": [
+          "IQ",
+          "IR",
+          "JR",
+          "HS"
+        ],
+        "en": [
+          "IQ",
+          "IR",
+          "JR",
+          "HS"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "पहिले अक्षर +2 ने पुढे (A, C, E, G, I) आणि दुसरे अक्षर −2 ने मागे (Z, X, V, T, R). म्हणून IR.",
+        "en": "First letter advances +2 (A, C, E, G, I); second moves −2 (Z, X, V, T, R), giving IR."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q043",
+      "section": "reasoning",
+      "topic": "puzzles",
+      "topicName": {
+        "en": "Analytical Puzzle",
+        "mr": "विश्लेषणात्मक कोडे"
+      },
+      "difficulty": "hard",
+      "text": {
+        "mr": "चार पुस्तके — इतिहास, भूगोल, अर्थशास्त्र व राज्यशास्त्र — एकावर एक ठेवली आहेत. इतिहास सर्वात तळाशी नाही. राज्यशास्त्र हे भूगोलाच्या लगेच वर आहे. अर्थशास्त्र सर्वात वरच्या बाजूला आहे. तर सर्वात तळाशी कोणते पुस्तक आहे?",
+        "en": "Four books—History, Geography, Economics, and Polity—are stacked one above another. History is not at the bottom. Polity is immediately above Geography. Economics is at the very top. Which book is at the bottom?"
+      },
+      "options": {
+        "mr": [
+          "इतिहास",
+          "राज्यशास्त्र",
+          "भूगोल",
+          "अर्थशास्त्र"
+        ],
+        "en": [
+          "History",
+          "Polity",
+          "Geography",
+          "Economics"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "वरून खाली क्रम: 1=अर्थशास्त्र. राज्यशास्त्र व भूगोल जोडीने आहेत, आणि इतिहास तळाशी नाही; म्हणून 2=इतिहास, 3=राज्यशास्त्र, 4=भूगोल.",
+        "en": "Top to bottom: 1=Economics, 2=History (since not at bottom), 3=Polity, 4=Geography."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q044",
+      "section": "reasoning",
+      "topic": "data-sufficiency",
+      "topicName": {
+        "en": "Data Sufficiency",
+        "mr": "माहितीची पुरेसेपणा"
+      },
+      "difficulty": "hard",
+      "text": {
+        "mr": "प्रश्न: P, Q आणि R या तीन व्यक्तींपैकी सर्वात उंच कोण आहे?\nविधान I: P हा Q पेक्षा उंच आहे.\nविधान II: R हा P पेक्षा ठेंगणा आहे.",
+        "en": "Question: Who among P, Q, and R is the tallest?\nStatement I: P is taller than Q.\nStatement II: R is shorter than P."
+      },
+      "options": {
+        "mr": [
+          "फक्त विधान I पुरेसे आहे",
+          "फक्त विधान II पुरेसे आहे",
+          "I आणि II दोन्ही मिळून पुरेसे आहेत",
+          "दोन्ही विधाने मिळूनही उत्तर मिळत नाही"
+        ],
+        "en": [
+          "Statement I alone is sufficient",
+          "Statement II alone is sufficient",
+          "Both I and II together are sufficient",
+          "Both statements together are insufficient"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "विधान I वरून P > Q आणि II वरून P > R. दोन्हीवरून P हा Q आणि R दोघांपेक्षा उंच म्हणजेच सर्वात उंच आहे.",
+        "en": "From I, P > Q; from II, P > R. Together they prove P is the tallest."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q045",
+      "section": "reasoning",
+      "topic": "statement-course-of-action",
+      "topicName": {
+        "en": "Course of Action",
+        "mr": "उपाययोजना (Course of Action)"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "विधान: 'गेल्या तीन महिन्यांत राज्य महामार्गावर रात्रीच्या वेळी रस्ते अपघातांचे प्रमाण वाढले आहे.'\n\nउपाययोजना:\nI. अपघातप्रवण वळणांवर रिफ्लेक्टर, स्ट्रीट लाईट व चेतावणी फलक तात्काळ बसवावेत.\nII. रात्री सर्व राज्य महामार्ग वाहतुकीसाठी कायमचे बंद करावेत.",
+        "en": "Statement: 'Road accidents at night on the state highway have risen sharply over the last three months.'\n\nCourses of Action:\nI. Install reflectors, streetlights, and warning signage at accident-prone curves immediately.\nII. Permanently close all state highways to night traffic."
+      },
+      "options": {
+        "mr": [
+          "फक्त I योग्य आहे",
+          "फक्त II योग्य आहे",
+          "I व II दोन्ही योग्य आहेत",
+          "दोन्ही अयोग्य आहेत"
+        ],
+        "en": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither follows"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "पायाभूत सुविधा व सुरक्षितता उपाय (I) व्यवहार्य व प्रभावी आहेत; संपूर्ण महामार्ग बंद करणे (II) अव्यवहार्य आहे.",
+        "en": "Improving visibility and signage (I) is practical; shutting down highways permanently (II) is extreme and impractical."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q051",
+      "section": "quant",
+      "topic": "number-system",
+      "topicName": {
+        "en": "Number System",
+        "mr": "संख्या पद्धती"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "दोन संख्यांचा लसावि (LCM) 180 आणि मसावि (HCF) 15 आहे. जर त्यापैकी एक संख्या 45 असेल, तर दुसरी संख्या कोणती?",
+        "en": "The LCM of two numbers is 180 and their HCF is 15. If one of the numbers is 45, what is the other number?"
+      },
+      "options": {
+        "mr": [
+          "45",
+          "90",
+          "75",
+          "60"
+        ],
+        "en": [
+          "45",
+          "90",
+          "75",
+          "60"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "पहिली संख्या × दुसरी संख्या = लसावि × मसावि → 45 × x = 180 × 15 → x = (180 × 15) / 45 = 60.",
+        "en": "Product of numbers = LCM × HCF → 45 × x = 180 × 15 → x = 60."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q052",
+      "section": "quant",
+      "topic": "percentage",
+      "topicName": {
+        "en": "Percentages",
+        "mr": "शेकडेवारी"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "एका गावाची लोकसंख्या पहिल्या वर्षी 10% ने वाढते आणि दुसऱ्या वर्षी 10% ने कमी होते. दोन वर्षांनंतर लोकसंख्येत निव्वळ किती टक्के बदल होईल?",
+        "en": "The population of a village increases by 10% in the first year and decreases by 10% in the second year. What is the net percentage change after two years?"
+      },
+      "options": {
+        "mr": [
+          "1% घट",
+          "1% वाढ",
+          "0% (कोणताही बदल नाही)",
+          "2% घट"
+        ],
+        "en": [
+          "1% decrease",
+          "1% increase",
+          "0% (No change)",
+          "2% decrease"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "सलग बदल = +10 − 10 + (10 × −10)/100 = −1% म्हणजे 1% घट.",
+        "en": "Net change = +10 − 10 − (10×10)/100 = −1%, i.e., 1% decrease."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q053",
+      "section": "quant",
+      "topic": "profit-loss",
+      "topicName": {
+        "en": "Profit & Loss",
+        "mr": "नफा व तोटा"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "एक दुकानदार 20 वस्तूंच्या खरेदी किमतीएवढ्या किमतीत 16 वस्तू विकतो. तर त्याला होणारा नफा टक्केवारीत किती?",
+        "en": "A shopkeeper sells 16 articles at the cost price of 20 articles. What is his profit percentage?"
+      },
+      "options": {
+        "mr": [
+          "20%",
+          "25%",
+          "16%",
+          "30%"
+        ],
+        "en": [
+          "20%",
+          "25%",
+          "16%",
+          "30%"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "नफा % = [(20 − 16) / 16] × 100 = (4/16) × 100 = 25%.",
+        "en": "Profit % = [(20 − 16) / 16] × 100 = 25%."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q054",
+      "section": "quant",
+      "topic": "ratio-proportion",
+      "topicName": {
+        "en": "Ratio & Proportion",
+        "mr": "गुणोत्तर व प्रमाण"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "₹ 3,600 ही रक्कम A, B आणि C यांच्यात अनुक्रमे 2 : 3 : 4 या प्रमाणात वाटली, तर B ला C पेक्षा किती रुपये कमी मिळतील?",
+        "en": "If ₹ 3,600 is divided among A, B, and C in the ratio 2 : 3 : 4, how much less does B get compared to C?"
+      },
+      "options": {
+        "mr": [
+          "₹ 1,200",
+          "₹ 800",
+          "₹ 400",
+          "₹ 600"
+        ],
+        "en": [
+          "₹ 1,200",
+          "₹ 800",
+          "₹ 400",
+          "₹ 600"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "एकूण भाग = 2 + 3 + 4 = 9. 1 भाग = 3600 / 9 = ₹ 400. C − B = 4 − 3 = 1 भाग = ₹ 400.",
+        "en": "Total parts = 9, so 1 part = 3600/9 = ₹ 400. Difference (C − B) = 4 − 3 = 1 part = ₹ 400."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q055",
+      "section": "quant",
+      "topic": "time-work",
+      "topicName": {
+        "en": "Time & Work",
+        "mr": "काळ, काम, वेग"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "A एक काम 12 दिवसांत पूर्ण करतो आणि B तेच काम 18 दिवसांत पूर्ण करतो. दोघांनी मिळून 4 दिवस काम केले, तर कामाचा किती भाग शिल्लक राहील?",
+        "en": "A can complete a piece of work in 12 days and B can complete it in 18 days. If both work together for 4 days, what fraction of the work remains unfinished?"
+      },
+      "options": {
+        "mr": [
+          "5/9",
+          "2/3",
+          "1/3",
+          "4/9"
+        ],
+        "en": [
+          "5/9",
+          "2/3",
+          "1/3",
+          "4/9"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "दोघांचे 1 दिवसाचे काम = 1/12 + 1/18 = 5/36. 4 दिवसांत पूर्ण काम = 4 × (5/36) = 20/36 = 5/9. शिल्लक = 1 − 5/9 = 4/9.",
+        "en": "1-day combined work = 1/12 + 1/18 = 5/36. In 4 days = 20/36 = 5/9. Remaining = 1 − 5/9 = 4/9."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q056",
+      "section": "quant",
+      "topic": "speed-distance",
+      "topicName": {
+        "en": "Speed, Time & Distance",
+        "mr": "वेग, वेळ व अंतर"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "240 मीटर लांबीची एक रेल्वे 72 किमी/तास वेगाने धावते. ती 160 मीटर लांबीचा पूल किती सेकंदांत ओलांडेल?",
+        "en": "A 240-metre-long train runs at 72 km/h. How many seconds will it take to cross a 160-metre-long bridge?"
+      },
+      "options": {
+        "mr": [
+          "20 सेकंद",
+          "15 सेकंद",
+          "24 सेकंद",
+          "18 सेकंद"
+        ],
+        "en": [
+          "20 seconds",
+          "15 seconds",
+          "24 seconds",
+          "18 seconds"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "वेग = 72 × (5/18) = 20 मी/सेकंद. एकूण अंतर = 240 + 160 = 400 मीटर. वेळ = 400 / 20 = 20 सेकंद.",
+        "en": "Speed = 72 × 5/18 = 20 m/s. Total distance = 240 + 160 = 400 m. Time = 400/20 = 20 s."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q057",
+      "section": "quant",
+      "topic": "average",
+      "topicName": {
+        "en": "Averages",
+        "mr": "सरासरी"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "5 संख्यांची सरासरी 28 आहे. त्यातून एक संख्या वगळल्यास उर्वरित 4 संख्यांची सरासरी 25 होते, तर वगळलेली संख्या कोणती?",
+        "en": "The average of 5 numbers is 28. If one number is excluded, the average of the remaining 4 numbers becomes 25. Find the excluded number."
+      },
+      "options": {
+        "mr": [
+          "36",
+          "40",
+          "42",
+          "38"
+        ],
+        "en": [
+          "36",
+          "40",
+          "42",
+          "38"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "वगळलेली संख्या = (5 × 28) − (4 × 25) = 140 − 100 = 40.",
+        "en": "Excluded number = (5 × 28) − (4 × 25) = 140 − 100 = 40."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q058",
+      "section": "quant",
+      "topic": "simple-compound-interest",
+      "topicName": {
+        "en": "Simple & Compound Interest",
+        "mr": "सरळव्याज व चक्रवाढ व्याज"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "₹ 10,000 मुद्दलावर द.सा.द.शे. 10% दराने 2 वर्षांचे चक्रवाढ व्याज आणि सरळव्याज यांतील फरक किती असेल?",
+        "en": "What is the difference between compound interest and simple interest on ₹ 10,000 at 10% per annum for 2 years?"
+      },
+      "options": {
+        "mr": [
+          "₹ 150",
+          "₹ 200",
+          "₹ 100",
+          "₹ 50"
+        ],
+        "en": [
+          "₹ 150",
+          "₹ 200",
+          "₹ 100",
+          "₹ 50"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "2 वर्षांसाठी फरक = P(r/100)² = 10000 × (10/100)² = 10000 × 0.01 = ₹ 100.",
+        "en": "2-year CI − SI = P(r/100)² = 10000 × (0.1)² = ₹ 100."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q059",
+      "section": "quant",
+      "topic": "ages",
+      "topicName": {
+        "en": "Problems on Ages",
+        "mr": "वयवारी"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "वडिलांचे आजचे वय मुलाच्या आजच्या वयाच्या तिप्पट आहे. 10 वर्षांनंतर वडिलांचे वय मुलाच्या वयाच्या दुप्पट होईल, तर मुलाचे आजचे वय किती?",
+        "en": "A father's present age is three times his son's present age. After 10 years, the father's age will be twice the son's age. What is the son's present age?"
+      },
+      "options": {
+        "mr": [
+          "20 वर्षे",
+          "12 वर्षे",
+          "15 वर्षे",
+          "10 वर्षे"
+        ],
+        "en": [
+          "20 years",
+          "12 years",
+          "15 years",
+          "10 years"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "मुलाचे वय = x, वडिलांचे = 3x. 10 वर्षांनी: 3x + 10 = 2(x + 10) → 3x + 10 = 2x + 20 → x = 10 वर्षे.",
+        "en": "Let son = x, father = 3x. After 10 years: 3x + 10 = 2(x + 10) → x = 10 years."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q060",
+      "section": "quant",
+      "topic": "mensuration",
+      "topicName": {
+        "en": "Mensuration",
+        "mr": "क्षेत्रफळ व घनफळ"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "एका आयताची लांबी 20% ने वाढवली व रुंदी 10% ने कमी केली, तर त्याच्या क्षेत्रफळात किती टक्के बदल होईल?",
+        "en": "If the length of a rectangle is increased by 20% and its breadth is decreased by 10%, what is the percentage change in its area?"
+      },
+      "options": {
+        "mr": [
+          "8% वाढ",
+          "8% घट",
+          "10% वाढ",
+          "12% वाढ"
+        ],
+        "en": [
+          "8% increase",
+          "8% decrease",
+          "10% increase",
+          "12% increase"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "क्षेत्रफळातील बदल = +20 − 10 + (20 × −10)/100 = 10 − 2 = +8% (8% वाढ).",
+        "en": "Change in area = +20 − 10 − (20×10)/100 = +8% increase."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q066",
+      "section": "di",
+      "group": "csat1-di1",
+      "topic": "di-table",
+      "topicName": {
+        "en": "Data Interpretation: Crop Output",
+        "mr": "DI: कृषी उत्पादन तक्ता"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "माहिती तक्ता १ (प्रश्न ६६ ते ७०): महाराष्ट्रातील एका जिल्ह्यातील चार प्रमुख पिकांचे उत्पादन (हजार टन मध्ये):\nपीक | २०२३ | २०२४ | २०२५\nज्वारी | 120 | 150 | 135\nसोयाबीन | 200 | 240 | 260\nतूर | 80 | 100 | 120\nहरभरा | 100 | 110 | 125\n\nप्रश्न ६६: २०२४ मधील एकूण उत्पादन हे २०२३ च्या एकूण उत्पादनापेक्षा किती टक्क्यांनी जास्त होते?",
+        "en": "Data Table 1 (Q66–Q70): Crop production in a district of Maharashtra (in thousand tonnes):\nCrop | 2023 | 2024 | 2025\nJowar | 120 | 150 | 135\nSoybean | 200 | 240 | 260\nTur | 80 | 100 | 120\nGram | 100 | 110 | 125\n\nQ66: By what percentage was the total production in 2024 higher than that in 2023?"
+      },
+      "options": {
+        "mr": [
+          "15%",
+          "25%",
+          "20%",
+          "18%"
+        ],
+        "en": [
+          "15%",
+          "25%",
+          "20%",
+          "18%"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "२०२३ एकूण = 120+200+80+100 = 500. २०२४ एकूण = 150+240+100+110 = 600. वाढ % = [(600−500)/500] × 100 = 20%.",
+        "en": "2023 total = 500; 2024 total = 600. Increase = (100/500) × 100 = 20%."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q067",
+      "section": "di",
+      "group": "csat1-di1",
+      "topic": "di-table",
+      "topicName": {
+        "en": "Data Interpretation: Crop Output",
+        "mr": "DI: कृषी उत्पादन तक्ता"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "माहिती तक्ता १ संदर्भ (ज्वारी: 120, 150, 135 | सोयाबीन: 200, 240, 260 | तूर: 80, 100, 120 | हरभरा: 100, 110, 125).\n\nप्रश्न ६७: तीनही वर्षांत मिळून सर्वाधिक सरासरी उत्पादन कोणत्या पिकाचे झाले?",
+        "en": "Data Table 1 context (Jowar: 120,150,135 | Soybean: 200,240,260 | Tur: 80,100,120 | Gram: 100,110,125).\n\nQ67: Which crop recorded the highest three-year average production?"
+      },
+      "options": {
+        "mr": [
+          "ज्वारी",
+          "हरभरा",
+          "तूर",
+          "सोयाबीन"
+        ],
+        "en": [
+          "Jowar",
+          "Gram",
+          "Tur",
+          "Soybean"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "सोयाबीन तीन वर्षांची बेरीज = 200+240+260 = 700 (सरासरी 233.3 हजार टन), जी सर्वाधिक आहे.",
+        "en": "Soybean total = 700 thousand tonnes (avg 233.3), the highest among all four crops."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q068",
+      "section": "di",
+      "group": "csat1-di1",
+      "topic": "di-table",
+      "topicName": {
+        "en": "Data Interpretation: Crop Output",
+        "mr": "DI: कृषी उत्पादन तक्ता"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "माहिती तक्ता १ संदर्भ (ज्वारी: 120, 150, 135 | सोयाबीन: 200, 240, 260 | तूर: 80, 100, 120 | हरभरा: 100, 110, 125).\n\nप्रश्न ६८: २०२३ ते २०२५ या कालावधीत उत्पादन वाढीचा दर (टक्केवारीत) कोणत्या पिकासाठी सर्वाधिक होता?",
+        "en": "Data Table 1 context (Jowar: 120,150,135 | Soybean: 200,240,260 | Tur: 80,100,120 | Gram: 100,110,125).\n\nQ68: Which crop achieved the highest percentage growth in output from 2023 to 2025?"
+      },
+      "options": {
+        "mr": [
+          "तूर",
+          "सोयाबीन",
+          "ज्वारी",
+          "हरभरा"
+        ],
+        "en": [
+          "Tur",
+          "Soybean",
+          "Jowar",
+          "Gram"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "तूर: 80 वरून 120 म्हणजे (40/80)×100 = 50% वाढ. सोयाबीन: 30%, हरभरा: 25%, ज्वारी: 12.5%.",
+        "en": "Tur grew from 80 to 120, a 50% rise—higher than Soybean (30%), Gram (25%), and Jowar (12.5%)."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q069",
+      "section": "di",
+      "group": "csat1-di1",
+      "topic": "di-table",
+      "topicName": {
+        "en": "Data Interpretation: Crop Output",
+        "mr": "DI: कृषी उत्पादन तक्ता"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "माहिती तक्ता १ संदर्भ (२०२५: ज्वारी=135, सोयाबीन=260, तूर=120, हरभरा=125).\n\nप्रश्न ६९: २०२५ मध्ये तूर आणि हरभरा यांचे एकत्रित उत्पादन, २०२५ च्या एकूण उत्पादनाच्या जवळपास किती टक्के होते?",
+        "en": "Data Table 1 context (2025: Jowar=135, Soybean=260, Tur=120, Gram=125).\n\nQ69: In 2025, the combined production of Tur and Gram was approximately what percentage of total output in 2025?"
+      },
+      "options": {
+        "mr": [
+          "32.5%",
+          "38.3%",
+          "44.0%",
+          "28.5%"
+        ],
+        "en": [
+          "32.5%",
+          "38.3%",
+          "44.0%",
+          "28.5%"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "२०२५ एकूण = 135+260+120+125 = 640. तूर+हरभरा = 120+125 = 245. टक्के = (245/640) × 100 ≈ 38.28% ≈ 38.3%.",
+        "en": "2025 total = 640; Tur + Gram = 245. Percentage = (245/640) × 100 ≈ 38.28% ≈ 38.3%."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q070",
+      "section": "di",
+      "group": "csat1-di1",
+      "topic": "di-table",
+      "topicName": {
+        "en": "Data Interpretation: Crop Output",
+        "mr": "DI: कृषी उत्पादन तक्ता"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "माहिती तक्ता १ संदर्भ (ज्वारी: 120, 150, 135 | सोयाबीन: 200, 240, 260 | तूर: 80, 100, 120 | हरभरा: 100, 110, 125).\n\nप्रश्न ७०: २०२३ ते २०२५ या तीनही वर्षांतील ज्वारीच्या एकूण उत्पादनाचे तुरीच्या एकूण उत्पादनाशी असलेले गुणोत्तर किती?",
+        "en": "Data Table 1 context (Jowar: 120,150,135 | Tur: 80,100,120).\n\nQ70: What is the ratio of total Jowar output to total Tur output across all three years combined?"
+      },
+      "options": {
+        "mr": [
+          "15 : 11",
+          "4 : 3",
+          "27 : 20",
+          "9 : 8"
+        ],
+        "en": [
+          "15 : 11",
+          "4 : 3",
+          "27 : 20",
+          "9 : 8"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "ज्वारी एकूण = 120+150+135 = 405. तूर एकूण = 80+100+120 = 300. गुणोत्तर = 405 : 300 = 27 : 20 (15 ने भागून).",
+        "en": "Jowar total = 405; Tur total = 300. Dividing both by 15 gives 27 : 20."
+      }
+    }
+  ]
+}

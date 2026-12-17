@@ -1,0 +1,1070 @@
+{
+  "id": "mpsc-rajyaseva-csat-comprehension-sectional-test",
+  "slug": "csat-comprehension-sectional-test",
+  "exam": "mpsc-rajyaseva",
+  "examTitle": {
+    "en": "MPSC Rajyaseva Prelims (CSAT Paper 2)",
+    "mr": "एमपीएससी राज्यसेवा पूर्व परीक्षा (CSAT पेपर २)"
+  },
+  "title": {
+    "en": "Rajyaseva CSAT Comprehension Passages Sectional (30 Qs)",
+    "mr": "राज्यसेवा CSAT आकलन उतारे घटक चाचणी (३० प्रश्न)"
+  },
+  "subtitle": {
+    "en": "30 questions (6 bilingual passages) · 75 marks · 45 minutes · +2.5 / −0.625 · 33% Qualifying",
+    "mr": "३० प्रश्न (६ उतारे) · ७५ गुण · ४५ मिनिटे · +२.५ / −०.६२५ · ३३% पात्रता"
+  },
+  "type": "sectional",
+  "durationMin": 45,
+  "marksPerCorrect": 2.5,
+  "negativeMark": 0.625,
+  "qualifyingPct": 33,
+  "languages": [
+    "mr",
+    "en"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "MPSC",
+  "sections": [
+    {
+      "id": "comprehension",
+      "name": {
+        "en": "Comprehension (Marathi & English)",
+        "mr": "आकलन उतारे (मराठी व इंग्रजी)"
+      },
+      "questionCount": 30
+    }
+  ],
+  "categories": [
+    {
+      "id": "QUAL",
+      "label": {
+        "en": "CSAT Qualifying (33% Min)",
+        "mr": "CSAT पात्रता (३३%)"
+      },
+      "cutoff": 24.75
+    }
+  ],
+  "questions": [
+    {
+      "id": "mpsc-csat1-q001",
+      "section": "comprehension",
+      "group": "csat1-p1",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Watershed & Agriculture",
+        "mr": "आकलन: पाणलोट क्षेत्र व शेती"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा १ (प्रश्न १ ते ५): महाराष्ट्रातील अवर्षणप्रवण भागांत केवळ मोठ्या धरणांवर अवलंबून राहण्यापेक्षा विकेंद्रित पाणलोट विकास अधिक टिकाऊ ठरला आहे. गावपातळीवर समतल चर, सिमेंट नाला बांध आणि शेततळी उभारल्यास भूजल पातळी वाढते आणि रब्बी हंगामातील पिकांची शाश्वती निर्माण होते. तथापि, लोकसहभागाशिवाय बांधलेली जलसंधारण कामे गाळ साचल्यामुळे काही वर्षांतच निकामी होतात. त्यामुळे ग्रामसभांच्या माध्यमातून देखभाल निधी व पीकपद्धतीचे नियोजन (उदा. कमी पाण्याची कडधान्ये व भरडधान्ये) जोडले तरच पाणीटंचाईवर कायमस्वरूपी मात करता येते.\n\nप्रश्न १: उताऱ्यानुसार विकेंद्रित पाणलोट विकासाचा मुख्य फायदा कोणता?",
+        "en": "Passage 1 (Q1–Q5): In drought-prone regions of Maharashtra, decentralized watershed development has proven more sustainable than relying solely on large dams. Constructing contour trenches, cement nala bunds, and farm ponds at the village level raises groundwater tables and secures Rabi season crops. However, water conservation structures built without community participation fail within a few years due to siltation. Therefore, pairing maintenance funds through Gram Sabhas with crop planning—such as low-water pulses and millets—is essential for a lasting solution to water scarcity.\n\nQ1: According to the passage, what is the primary benefit of decentralized watershed development?"
+      },
+      "options": {
+        "mr": [
+          "मोठ्या धरणांची गरज पूर्णपणे संपुष्टात येते",
+          "ऊस लागवडीखालील क्षेत्र झपाट्याने वाढते",
+          "भूजल पातळी वाढून रब्बी पिकांना शाश्वती मिळते",
+          "गाळ उपसण्याचा खर्च पूर्णतः शून्य होतो"
+        ],
+        "en": [
+          "It completely eliminates the need for large dams",
+          "It rapidly expands sugarcane cultivation area",
+          "It raises groundwater tables and secures Rabi crops",
+          "It reduces desilting costs completely to zero"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "उताऱ्यात स्पष्ट नमूद केले आहे की समतल चर, नाला बांध व शेततळ्यांमुळे भूजल पातळी वाढते व रब्बी हंगामातील पिकांची शाश्वती मिळते.",
+        "en": "The passage explicitly states that contour trenches, nala bunds, and farm ponds raise groundwater tables and secure Rabi crops."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q002",
+      "section": "comprehension",
+      "group": "csat1-p1",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Watershed & Agriculture",
+        "mr": "आकलन: पाणलोट क्षेत्र व शेती"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा १ संदर्भ (अवर्षणप्रवण महाराष्ट्रातील विकेंद्रित पाणलोट विकास व ग्रामसभा सहभाग).\n\nप्रश्न २: जलसंधारण कामे काही वर्षांत निकामी होण्याचे मुख्य कारण उताऱ्यात कोणते सांगितले आहे?",
+        "en": "Passage 1 context (Decentralized watershed development & Gram Sabha participation in drought-prone Maharashtra).\n\nQ2: What is identified in the passage as the main reason water conservation works fail within a few years?"
+      },
+      "options": {
+        "mr": [
+          "सरकारी अनुदानाचा विलंब",
+          "कडधान्यांच्या बियाणांची कमतरता",
+          "अतिवृष्टीमुळे बंधारे वाहून जाणे",
+          "लोकसहभागाचा अभाव आणि साचणारा गाळ"
+        ],
+        "en": [
+          "Delay in government subsidies",
+          "Shortage of pulse seeds",
+          "Bunds washing away due to excessive rainfall",
+          "Lack of community participation and siltation"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "उताऱ्यात म्हटले आहे की लोकसहभागाशिवाय बांधलेली कामे गाळ साचल्यामुळे काही वर्षांतच निकामी होतात.",
+        "en": "The passage notes that structures built without community participation fail within a few years due to siltation."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q003",
+      "section": "comprehension",
+      "group": "csat1-p1",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Watershed & Agriculture",
+        "mr": "आकलन: पाणलोट क्षेत्र व शेती"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा १ संदर्भ (अवर्षणप्रवण महाराष्ट्रातील विकेंद्रित पाणलोट विकास व पीक नियोजन).\n\nप्रश्न ३: पाणीटंचाईवर कायमस्वरूपी मात करण्यासाठी लेखकाने कोणती दुहेरी उपाययोजना सुचवली आहे?",
+        "en": "Passage 1 context (Decentralized watershed development & crop planning).\n\nQ3: What dual strategy does the author recommend for a lasting solution to water scarcity?"
+      },
+      "options": {
+        "mr": [
+          "ग्रामसभांद्वारे देखभाल निधी व कमी पाण्याच्या पिकांचे नियोजन जोडणे",
+          "केवळ नवीन मोठी धरणे बांधणे आणि कालवे खोदणे",
+          "शेततळी बंद करून फक्त कूपनलिकांवर अवलंबून राहणे",
+          "रब्बी हंगामात सर्व शेती पडीक ठेवणे"
+        ],
+        "en": [
+          "Pairing Gram Sabha maintenance funds with low-water crop planning",
+          "Only building new large dams and digging canals",
+          "Closing farm ponds and relying only on borewells",
+          "Leaving all farmland fallow during the Rabi season"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "उताऱ्याच्या शेवटच्या वाक्यात ग्रामसभांच्या माध्यमातून देखभाल निधी आणि कडधान्ये-भरडधान्यांसारख्या कमी पाण्याच्या पिकांचे नियोजन जोडण्यास सांगितले आहे.",
+        "en": "The concluding sentence prescribes combining Gram Sabha maintenance funds with low-water crop planning (pulses and millets)."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q004",
+      "section": "comprehension",
+      "group": "csat1-p1",
+      "topic": "passage-assumption",
+      "topicName": {
+        "en": "Comprehension: Watershed & Agriculture",
+        "mr": "आकलन: पाणलोट क्षेत्र व शेती"
+      },
+      "difficulty": "hard",
+      "text": {
+        "mr": "उतारा १ संदर्भ (अवर्षणप्रवण भागातील जलसंधारण व पीकपद्धती).\n\nप्रश्न ४: उताऱ्यातून खालीलपैकी कोणते गृहीतक तार्किकदृष्ट्या काढता येते?",
+        "en": "Passage 1 context (Water conservation and cropping patterns in drought-prone areas).\n\nQ4: Which of the following assumptions can be logically inferred from the passage?"
+      },
+      "options": {
+        "mr": [
+          "कडधान्ये आणि भरडधान्ये यांना रब्बी हंगामात पाण्याची अजिबात गरज नसते",
+          "पाणलोट व्यवस्थापनात तांत्रिक बांधकामाइतकेच संस्थात्मक व पीक नियोजन महत्त्वाचे आहे",
+          "मोठी धरणे पर्यावरणाला नेहमीच हानिकारक असतात",
+          "ग्रामसभांना तांत्रिक कामांचे ज्ञान नसते"
+        ],
+        "en": [
+          "Pulses and millets require zero water during the Rabi season",
+          "Institutional and crop planning are as crucial as physical structures in watershed management",
+          "Large dams are always harmful to the environment",
+          "Gram Sabhas lack technical knowledge of civil works"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "बांधकामासोबत लोकसहभाग, देखभाल निधी आणि कमी पाण्याची पिके यांची जोड आवश्यक मानली आहे; म्हणून तांत्रिक बांधकामाइतकेच संस्थात्मक व पीक नियोजन महत्त्वाचे आहे.",
+        "en": "Since physical structures fail without community participation, maintenance, and crop planning, institutional and crop management are equally critical."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q005",
+      "section": "comprehension",
+      "group": "csat1-p1",
+      "topic": "passage-title",
+      "topicName": {
+        "en": "Comprehension: Watershed & Agriculture",
+        "mr": "आकलन: पाणलोट क्षेत्र व शेती"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "उतारा १ संदर्भ.\n\nप्रश्न ५: या उताऱ्याला सर्वाधिक समर्पक शीर्षक कोणते ठरेल?",
+        "en": "Passage 1 context.\n\nQ5: Which title best captures the central theme of this passage?"
+      },
+      "options": {
+        "mr": [
+          "महाराष्ट्रातील ऊस उत्पादनाचा इतिहास",
+          "मोठ्या धरणांचे आर्थिक फायदे",
+          "टिकाऊ जलसंधारण: लोकसहभाग आणि पीक नियोजन",
+          "जागतिक हवामान बदल आणि समुद्रपातळी"
+        ],
+        "en": [
+          "History of Sugarcane Production in Maharashtra",
+          "Economic Benefits of Large Dams",
+          "Sustainable Water Conservation: Community Participation and Crop Planning",
+          "Global Climate Change and Sea Levels"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "संपूर्ण उतारा विकेंद्रित जलसंधारण, ग्रामसभा सहभाग आणि पीक नियोजन यांवर केंद्रित आहे.",
+        "en": "The entire passage centers on decentralized water conservation, community participation, and appropriate crop planning."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q006",
+      "section": "comprehension",
+      "group": "csat1-p2",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: AI & Public Governance",
+        "mr": "आकलन: कृत्रिम बुद्धिमत्ता व प्रशासन"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा २ (प्रश्न ६ ते १०): सार्वजनिक प्रशासनात कृत्रिम बुद्धिमत्तेचा (AI) वापर वाढत असताना वेग आणि पारदर्शकता यांमध्ये मोठी वाढ झाली आहे. शिष्यवृत्ती पडताळणी, पीक विमा दावे किंवा नागरी तक्रार निवारण यांमध्ये स्वयंचलित प्रणालींमुळे मानवी विलंब कमी होतो. परंतु, ऐतिहासिक डेटावर प्रशिक्षित केलेले अल्गोरिदम समाजातील जुने पूर्वग्रह नकळत पुढे नेऊ शकतात. जर एखाद्या दुर्गम भागाची डिजिटल नोंद कमी असेल, तर AI प्रणाली त्या भागाला 'कमी गरज असलेला' ठरवून निधीपासून वंचित ठेवू शकते. म्हणूनच मानवी देखरेख (Human-in-the-loop) आणि अल्गोरिदमचे नियमित सामाजिक लेखापरीक्षण (Social Audit) अनिवार्य असले पाहिजे.\n\nप्रश्न ६: प्रशासनात AI वापरण्याचा कोणता सकारात्मक परिणाम उताऱ्यात सांगितला आहे?",
+        "en": "Passage 2 (Q6–Q10): As Artificial Intelligence (AI) adoption grows in public administration, speed and transparency have increased significantly. Automated systems cut human delays in scholarship verification, crop insurance claims, and citizen grievance redressal. However, algorithms trained on historical data can inadvertently perpetuate past social biases. If a remote region has sparse digital records, an AI model might misclassify it as 'low-need' and deprive it of funds. Hence, human-in-the-loop oversight and periodic social audits of algorithms must be mandatory.\n\nQ6: What positive outcome of using AI in governance is mentioned in the passage?"
+      },
+      "options": {
+        "mr": [
+          "अर्थसंकल्पीय तूट पूर्णपणे नाहीशी होणे",
+          "सर्व सरकारी कर्मचाऱ्यांची आवश्यकता संपुष्टात येणे",
+          "दुर्गम भागातील रस्ते आपोआप तयार होणे",
+          "योजनांच्या पडताळणीतील मानवी विलंब कमी होणे"
+        ],
+        "en": [
+          "Complete elimination of fiscal deficits",
+          "Complete elimination of all government employees",
+          "Automatic construction of roads in remote areas",
+          "Reduction of human delays in scheme verification and claims"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "शिष्यवृत्ती पडताळणी, पीक विमा दावे व तक्रार निवारणात मानवी विलंब कमी होतो असे उताऱ्यात नमूद आहे.",
+        "en": "The passage states automated systems reduce human delays in scholarship verification, crop insurance claims, and grievance redressal."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q007",
+      "section": "comprehension",
+      "group": "csat1-p2",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: AI & Public Governance",
+        "mr": "आकलन: कृत्रिम बुद्धिमत्ता व प्रशासन"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा २ संदर्भ (प्रशासनातील AI प्रणाली आणि डिजिटल डेटा).\n\nप्रश्न ७: दुर्गम भाग निधीपासून वंचित राहण्याचा धोका का निर्माण होतो?",
+        "en": "Passage 2 context (AI systems in public administration and digital data).\n\nQ7: Why does the risk arise of remote regions being deprived of funds?"
+      },
+      "options": {
+        "mr": [
+          "कमी डिजिटल नोंदींमुळे प्रणाली त्या भागाला 'कमी गरज असलेला' मानू शकते",
+          "तेथील लोक शिष्यवृत्तीसाठी अर्जच करत नाहीत",
+          "AI प्रणाली इंटरनेटशिवाय अधिक वेगाने चालते",
+          "दुर्गम भागात शेती केली जात नाही"
+        ],
+        "en": [
+          "Sparse digital records may cause the model to misclassify them as 'low-need'",
+          "Residents there never apply for scholarships",
+          "AI systems run faster without internet connectivity",
+          "Agriculture is not practiced in remote areas"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "दुर्गम भागाची डिजिटल नोंद कमी असल्यास AI प्रणाली त्या भागाला 'कमी गरज असलेला' ठरवून निधीपासून वंचित ठेवू शकते.",
+        "en": "Sparse digital records can lead the AI algorithm to misclassify a remote region as low-need and deny funds."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q008",
+      "section": "comprehension",
+      "group": "csat1-p2",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: AI & Public Governance",
+        "mr": "आकलन: कृत्रिम बुद्धिमत्ता व प्रशासन"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा २ संदर्भ (AI प्रणाली व पूर्वग्रह).\n\nप्रश्न ८: 'ऐतिहासिक डेटावर प्रशिक्षित अल्गोरिदम' याच्या मर्यादेबाबत कोणते विधान बरोबर आहे?",
+        "en": "Passage 2 context (AI models and bias).\n\nQ8: Which statement is true regarding the limitation of algorithms trained on historical data?"
+      },
+      "options": {
+        "mr": [
+          "ते भविष्यातील प्रत्येक आपत्ती अचूक वर्तवतात",
+          "ते समाजातील जुने पूर्वग्रह नकळत पुढे नेऊ शकतात",
+          "त्यांना कधीही अद्ययावत करण्याची गरज नसते",
+          "ते मानवी निर्णयापेक्षा नेहमीच अधिक संवेदनशील असतात"
+        ],
+        "en": [
+          "They accurately predict every future disaster",
+          "They can inadvertently perpetuate past social biases",
+          "They never need updating",
+          "They are always more empathetic than human judgment"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "ऐतिहासिक डेटावर प्रशिक्षित अल्गोरिदम जुने सामाजिक पूर्वग्रह नकळत पुढे नेऊ शकतात, असे उताऱ्यात स्पष्ट आहे.",
+        "en": "The passage notes algorithms trained on historical data can inadvertently perpetuate past social biases."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q009",
+      "section": "comprehension",
+      "group": "csat1-p2",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: AI & Public Governance",
+        "mr": "आकलन: कृत्रिम बुद्धिमत्ता व प्रशासन"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा २ संदर्भ.\n\nप्रश्न ९: लेखकाच्या मते सार्वजनिक प्रशासनात AI वापरताना कोणती दोन सुरक्षाकवचे आवश्यक आहेत?",
+        "en": "Passage 2 context.\n\nQ9: According to the author, which two safeguards are mandatory when deploying AI in public administration?"
+      },
+      "options": {
+        "mr": [
+          "पूर्ण गोपनीयता आणि तक्रार निवारण बंद करणे",
+          "केवळ खाजगी कंपन्यांकडे डेटा सोपवणे आणि शुल्क आकारणे",
+          "मानवी देखरेख (Human-in-the-loop) आणि अल्गोरिदमचे सामाजिक लेखापरीक्षण",
+          "सर्व कागदपत्रे केवळ इंग्रजीत ठेवणे"
+        ],
+        "en": [
+          "Complete secrecy and closing grievance portals",
+          "Handing all data solely to private firms and charging fees",
+          "Human-in-the-loop oversight and periodic social audits of algorithms",
+          "Keeping all public documents strictly in English"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "उताऱ्याचा अंतिम संदेश मानवी देखरेख आणि नियमित सामाजिक लेखापरीक्षण अनिवार्य असावे असा आहे.",
+        "en": "The passage concludes that human-in-the-loop oversight and periodic social audits of algorithms must be mandatory."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q010",
+      "section": "comprehension",
+      "group": "csat1-p2",
+      "topic": "passage-tone",
+      "topicName": {
+        "en": "Comprehension: AI & Public Governance",
+        "mr": "आकलन: कृत्रिम बुद्धिमत्ता व प्रशासन"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "उतारा २ संदर्भ.\n\nप्रश्न १०: या उताऱ्यातील लेखकाचा दृष्टिकोन कसा आहे?",
+        "en": "Passage 2 context.\n\nQ10: How can the author's tone/perspective in this passage best be described?"
+      },
+      "options": {
+        "mr": [
+          "तंत्रज्ञानाचा पूर्णपणे तिरस्कार करणारा",
+          "प्रशासनातील पारदर्शकतेला विरोध करणारा",
+          "केवळ तांत्रिक कोडिंग शिकवणारा",
+          "संतुलित — AI चे फायदे मान्य करून उत्तरदायित्वाची अट घालणारा"
+        ],
+        "en": [
+          "Completely hostile toward technology",
+          "Opposed to transparency in governance",
+          "Purely a technical coding tutorial",
+          "Balanced — acknowledging AI benefits while insisting on accountability"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "लेखक वेग व पारदर्शकतेचे फायदे मान्य करतो, पण पूर्वग्रह टाळण्यासाठी मानवी देखरेख व सोशल ऑडिटची अट सुचवतो.",
+        "en": "The author recognizes speed and transparency gains while demanding human oversight and social audits to prevent bias."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q011",
+      "section": "comprehension",
+      "group": "csat1-p3",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Western Ghats Ecology",
+        "mr": "आकलन: पश्चिम घाट पर्यावरण"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा ३ (प्रश्न ११ ते १५): पश्चिम घाट (सह्याद्री) हा जगातील प्रमुख जैवविविधता 'हॉटस्पॉट्स'पैकी एक असून महाराष्ट्रातील गोदावरी, कृष्णा व भीमा या प्रमुख नद्यांचे उगमस्थान आहे. अलीकडील काळात अनियंत्रित उत्खनन, जंगलतोड आणि घाटातील रस्त्यांचे चुकीचे रुंदीकरण यामुळे दरडी कोसळण्याच्या घटना वाढल्या आहेत. या पार्श्वभूमीवर विकासाचे प्रकल्प पूर्णपणे थांबवणे हा व्यवहार्य मार्ग नाही; तर पर्यावरणीय संवेदनशील क्षेत्रांचे (ESA) अचूक सीमांकन करून स्थानिक ग्रामस्थांना इको-टूरिझम व वनौषधी संवर्धनातून शाश्वत रोजगार देणे अधिक प्रभावी ठरते.\n\nप्रश्न ११: उताऱ्यानुसार पश्चिम घाटात दरडी कोसळण्याच्या घटना वाढण्यामागे कोणती कारणे आहेत?",
+        "en": "Passage 3 (Q11–Q15): The Western Ghats (Sahyadri) is one of the world's major biodiversity hotspots and the source of major Maharashtra rivers like the Godavari, Krishna, and Bhima. Recently, unregulated quarrying, deforestation, and poorly planned road widening in ghat sections have increased landslide incidents. Against this backdrop, halting all development is impractical; instead, accurately demarcating Ecologically Sensitive Areas (ESA) and providing local villagers sustainable livelihoods via eco-tourism and medicinal plant conservation is more effective.\n\nQ11: According to the passage, what factors have increased landslides in the Western Ghats?"
+      },
+      "options": {
+        "mr": [
+          "अनियंत्रित उत्खनन, जंगलतोड आणि चुकीचे रस्ते रुंदीकरण",
+          "वनौषधी लागवड आणि इको-टूरिझम",
+          "नद्यांवरचे नैसर्गिक धबधबे",
+          "केवळ समुद्रपातळीतील वाढ"
+        ],
+        "en": [
+          "Unregulated quarrying, deforestation, and poorly planned road widening",
+          "Medicinal plant cultivation and eco-tourism",
+          "Natural waterfalls along river courses",
+          "Solely rising global sea levels"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "उताऱ्यात अनियंत्रित उत्खनन, जंगलतोड आणि घाटातील रस्त्यांचे चुकीचे रुंदीकरण ही तीन कारणे दिली आहेत.",
+        "en": "The passage lists unregulated quarrying, deforestation, and poorly planned road widening as the causes."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q012",
+      "section": "comprehension",
+      "group": "csat1-p3",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Western Ghats Ecology",
+        "mr": "आकलन: पश्चिम घाट पर्यावरण"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा ३ संदर्भ (सह्याद्रीतील पर्यावरणीय संवेदनशील क्षेत्रे व स्थानिक रोजगार).\n\nप्रश्न १२: विकासाचे सर्व प्रकल्प पूर्णपणे थांबवण्याऐवजी लेखकाने कोणता मार्ग सुचवला आहे?",
+        "en": "Passage 3 context (ESA demarcation and local livelihoods in Sahyadri).\n\nQ12: Instead of halting all development projects, what approach does the author advocate?"
+      },
+      "options": {
+        "mr": [
+          "संपूर्ण सह्याद्रीतून मानवी वस्ती स्थलांतरित करणे",
+          "ESA चे अचूक सीमांकन आणि इको-टूरिझम व वनौषधी संवर्धनातून स्थानिक रोजगार",
+          "खाणकाम परवाने दुपटीने वाढवणे",
+          "पश्चिम घाटातील नद्यांचे प्रवाह वळवणे"
+        ],
+        "en": [
+          "Relocating all human settlements out of the Sahyadri",
+          "Precise ESA demarcation and local livelihoods via eco-tourism and medicinal plants",
+          "Doubling mining permits across ghat sections",
+          "Diverting river courses in the Western Ghats"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "ESA चे अचूक सीमांकन व स्थानिकांना इको-टूरिझम/वनौषधी संवर्धनातून शाश्वत रोजगार देणे हा मार्ग उताऱ्यात सुचवला आहे.",
+        "en": "The author recommends precise ESA demarcation combined with sustainable livelihoods through eco-tourism and medicinal plant conservation."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q013",
+      "section": "comprehension",
+      "group": "csat1-p3",
+      "topic": "passage-fact",
+      "topicName": {
+        "en": "Comprehension: Western Ghats Ecology",
+        "mr": "आकलन: पश्चिम घाट पर्यावरण"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "उतारा ३ संदर्भ.\n\nप्रश्न १३: महाराष्ट्रातील कोणत्या प्रमुख नद्यांचे उगमस्थान पश्चिम घाटात असल्याचे उताऱ्यात नमूद आहे?",
+        "en": "Passage 3 context.\n\nQ13: Which major Maharashtra rivers are mentioned in the passage as originating in the Western Ghats?"
+      },
+      "options": {
+        "mr": [
+          "गंगा, यमुना आणि ब्रह्मपुत्रा",
+          "नर्मदा, तापी आणि महानदी",
+          "गोदावरी, कृष्णा आणि भीमा",
+          "कावेरी, पेन्नार आणि वैगाई"
+        ],
+        "en": [
+          "Ganga, Yamuna, and Brahmaputra",
+          "Narmada, Tapi, and Mahanadi",
+          "Godavari, Krishna, and Bhima",
+          "Kaveri, Pennar, and Vaigai"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "उताऱ्याच्या पहिल्याच वाक्यात गोदावरी, कृष्णा व भीमा या नद्यांचा उल्लेख आहे.",
+        "en": "The opening sentence mentions Godavari, Krishna, and Bhima."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q014",
+      "section": "comprehension",
+      "group": "csat1-p3",
+      "topic": "passage-assumption",
+      "topicName": {
+        "en": "Comprehension: Western Ghats Ecology",
+        "mr": "आकलन: पश्चिम घाट पर्यावरण"
+      },
+      "difficulty": "hard",
+      "text": {
+        "mr": "उतारा ३ संदर्भ.\n\nप्रश्न १४: स्थानिक ग्रामस्थांना इको-टूरिझम व वनौषधी संवर्धनातून रोजगार देण्याचा दीर्घकालीन परिणाम कोणता अपेक्षित आहे?",
+        "en": "Passage 3 context.\n\nQ14: What is the expected long-term outcome of providing villagers livelihoods via eco-tourism and medicinal plant conservation?"
+      },
+      "options": {
+        "mr": [
+          "शासनाचा सर्व महसूल बंद होईल",
+          "पश्चिम घाटातील जैवविविधता कायमची नष्ट होईल",
+          "सर्व पर्यटकांना सह्याद्रीत प्रवेश नाकारला जाईल",
+          "स्थानिक समुदाय पर्यावरणाचे रक्षण करण्यास आर्थिकदृष्ट्या प्रेरित होतील"
+        ],
+        "en": [
+          "All government revenue will cease",
+          "Western Ghats biodiversity will permanently disappear",
+          "All tourists will be banned from the Sahyadri",
+          "Local communities gain an economic stake in protecting the ecosystem"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "शाश्वत उपजीविका संवर्धनाशी जोडल्यास स्थानिकांचा सहभाग व संरक्षण भावना वाढते, हाच या धोरणाचा गाभा आहे.",
+        "en": "Linking livelihoods to conservation creates an economic incentive for local communities to safeguard the ecosystem."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q015",
+      "section": "comprehension",
+      "group": "csat1-p3",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Western Ghats Ecology",
+        "mr": "आकलन: पश्चिम घाट पर्यावरण"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा ३ संदर्भ.\n\nप्रश्न १५: खालीलपैकी कोणते विधान उताऱ्याशी विसंगत आहे?",
+        "en": "Passage 3 context.\n\nQ15: Which of the following statements is INCONSISTENT with the passage?"
+      },
+      "options": {
+        "mr": [
+          "सह्याद्रीत विकासकामे पूर्णतः थांबवणे हाच एकमेव व्यवहार्य उपाय आहे",
+          "पश्चिम घाट हा जागतिक जैवविविधता हॉटस्पॉट आहे",
+          "मानवी हस्तक्षेपामुळे भूस्खलनाचा धोका वाढला आहे",
+          "पर्यावरण आणि उपजीविका यांचा समतोल साधता येतो"
+        ],
+        "en": [
+          "Halting all development in the Sahyadri is the only practical solution",
+          "The Western Ghats is a global biodiversity hotspot",
+          "Human interventions have heightened landslide risks",
+          "Environment and livelihoods can be balanced"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "उताऱ्यात स्पष्ट म्हटले आहे की विकास प्रकल्प पूर्णपणे थांबवणे हा व्यवहार्य मार्ग नाही; त्यामुळे पर्याय (B) विसंगत आहे.",
+        "en": "The passage explicitly states that halting all development is NOT practical, making option (B) inconsistent."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q016",
+      "section": "comprehension",
+      "group": "csat1-p4",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Urban Mobility & Cities",
+        "mr": "आकलन: नागरी वाहतूक व शहरे"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा ४ (प्रश्न १६ ते २०): पुणे व मुंबईसारख्या वेगाने वाढणाऱ्या महानगरांमध्ये वाहतूक कोंडी सोडवण्यासाठी केवळ उड्डाणपूल बांधणे हे तात्पुरते मलमपट्टीसारखे ठरते. रस्त्यांची रुंदी वाढवली की खाजगी वाहनांची संख्याही वाढते, याला वाहतूक शास्त्रात 'इंड्यूस्ड डिमांड' म्हणतात. खरा दिलासा तेव्हाच मिळतो जेव्हा मेट्रो, उपनगरी रेल्वे, बस जलद मार्ग आणि शेवटच्या टप्प्यातील पादचारी/सायकल मार्गिका अखंडपणे जोडल्या जातात. विशेषतः एकसंध तिकीट प्रणालीमुळे प्रवासी खाजगी गाड्यांऐवजी सार्वजनिक वाहतुकीकडे वळतात.\n\nप्रश्न १६: वाहतूक शास्त्रातील 'इंड्यूस्ड डिमांड' म्हणजे काय?",
+        "en": "Passage 4 (Q16–Q20): In rapidly growing metros like Pune and Mumbai, building more flyovers alone acts like a temporary bandage for traffic congestion. Widening roads induces even more private vehicle ownership—a phenomenon transport planners call 'induced demand'. Real relief comes only when metro rail, suburban trains, bus rapid transit, and last-mile pedestrian/cycle corridors are seamlessly integrated. In particular, unified ticketing encourages commuters to shift from private cars to public transit.\n\nQ16: In transport planning, what does 'induced demand' refer to?"
+      },
+      "options": {
+        "mr": [
+          "सार्वजनिक बस तिकिटांचे दर कमी होणे",
+          "रस्ते रुंदीकरण व पुलांमुळे खाजगी वाहनांची संख्या व वापर आणखी वाढणे",
+          "पायी चालणाऱ्या नागरिकांची संख्या वाढणे",
+          "मेट्रो प्रकल्पांचा खर्च कमी होणे"
+        ],
+        "en": [
+          "A drop in public bus ticket fares",
+          "Road expansion leading to an increase in private vehicle volume",
+          "An increase in pedestrian commuters",
+          "A reduction in metro rail construction costs"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "रस्त्यांची रुंदी वाढवली की खाजगी वाहनांची संख्या वाढते, यालाच 'इंड्यूस्ड डिमांड' म्हटले आहे.",
+        "en": "The passage defines induced demand as road expansion attracting even more private vehicles."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q017",
+      "section": "comprehension",
+      "group": "csat1-p4",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Urban Mobility & Cities",
+        "mr": "आकलन: नागरी वाहतूक व शहरे"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा ४ संदर्भ.\n\nप्रश्न १७: उड्डाणपूल बांधणे हे 'तात्पुरती मलमपट्टी' का ठरते?",
+        "en": "Passage 4 context.\n\nQ17: Why does the author compare building flyovers alone to a 'temporary bandage'?"
+      },
+      "options": {
+        "mr": [
+          "पुलांचे बांधकाम निकृष्ट दर्जाचे असते म्हणून",
+          "नागरिकांना पुलांवरून प्रवास करणे आवडत नाही",
+          "त्यामुळे वाढलेल्या क्षमतेसोबत नवीन खाजगी वाहने रस्त्यावर येऊन कोंडी पुन्हा होते",
+          "उड्डाणपुलांवर मेट्रो धावू शकत नाही"
+        ],
+        "en": [
+          "Because flyovers are poorly constructed",
+          "Because commuters dislike driving on flyovers",
+          "Because added road capacity attracts new private cars, recreating congestion",
+          "Because metro trains cannot cross flyovers"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "इंड्यूस्ड डिमांडमुळे रस्ते व पूल वाढवले तरी खाजगी वाहने वाढून कोंडी कायम राहते.",
+        "en": "Due to induced demand, extra road/flyover capacity invites more private traffic and congestion returns."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q018",
+      "section": "comprehension",
+      "group": "csat1-p4",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Urban Mobility & Cities",
+        "mr": "आकलन: नागरी वाहतूक व शहरे"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "उतारा ४ संदर्भ.\n\nप्रश्न १८: प्रवाशांना सार्वजनिक वाहतुकीकडे वळवण्यासाठी कोणती सुविधा विशेष प्रभावी ठरते असे उताऱ्यात म्हटले आहे?",
+        "en": "Passage 4 context.\n\nQ18: Which feature is specifically highlighted as encouraging commuters to shift to public transit?"
+      },
+      "options": {
+        "mr": [
+          "सर्व दुचाकींवर बंदी घालणे",
+          "खाजगी गाड्यांना मोफत पार्किंग देणे",
+          "महानगरातील उद्याने बंद करणे",
+          "एकसंध तिकीट प्रणाली आणि अखंड मल्टी-मोडल जोडणी"
+        ],
+        "en": [
+          "Banning all two-wheelers",
+          "Offering free parking for private cars",
+          "Closing public parks in metropolitan cities",
+          "Unified ticketing and seamless multi-modal connectivity"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "मेट्रो, रेल्वे, बस, पादचारी मार्गिका यांची अखंड जोडणी व एकसंध तिकीट प्रणाली यांचा स्पष्ट उल्लेख आहे.",
+        "en": "Seamless integration across transit modes plus unified ticketing is explicitly highlighted."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q019",
+      "section": "comprehension",
+      "group": "csat1-p4",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Urban Mobility & Cities",
+        "mr": "आकलन: नागरी वाहतूक व शहरे"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा ४ संदर्भ.\n\nप्रश्न १९: 'शेवटच्या टप्प्यातील पादचारी/सायकल मार्गिका' (Last-mile connectivity) का महत्त्वाच्या आहेत?",
+        "en": "Passage 4 context.\n\nQ19: Why are 'last-mile pedestrian/cycle corridors' important in the author's framework?"
+      },
+      "options": {
+        "mr": [
+          "ते मेट्रो किंवा बस स्थानकापासून घर/कार्यालयापर्यंतचा प्रवास अखंड करतात",
+          "ते केवळ क्रीडा स्पर्धांसाठी वापरले जातात",
+          "त्यामुळे रेल्वे रुळांची लांबी कमी होते",
+          "त्यामुळे टोल वसुली वाढते"
+        ],
+        "en": [
+          "They complete the commute seamlessly between transit stations and homes/offices",
+          "They are meant exclusively for sporting events",
+          "They shorten railway track lengths",
+          "They increase highway toll collection"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "सार्वजनिक वाहतूक यशस्वी होण्यासाठी स्थानकापासून अंतिम गंतव्यापर्यंतचा शेवटचा टप्पा पादचारी/सायकल मार्गाने जोडलेला असावा लागतो.",
+        "en": "Last-mile corridors bridge the gap between metro/bus stops and final destinations, making public transit practical."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q020",
+      "section": "comprehension",
+      "group": "csat1-p4",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Urban Mobility & Cities",
+        "mr": "आकलन: नागरी वाहतूक व शहरे"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा ४ संदर्भ.\n\nप्रश्न २०: या उताऱ्याचा मुख्य निष्कर्ष कोणता?",
+        "en": "Passage 4 context.\n\nQ20: What is the central takeaway of this passage?"
+      },
+      "options": {
+        "mr": [
+          "पुणे व मुंबईत मेट्रो सेवा आर्थिकदृष्ट्या अशक्य आहे",
+          "शहरी वाहतूक समस्येवर शाश्वत उपाय रस्ते रुंदीकरणात नसून एकात्मिक सार्वजनिक वाहतुकीत आहे",
+          "प्रत्येक घरात दोन कार असणे प्रगतीचे लक्षण आहे",
+          "वाहतूक नियोजनात पादचाऱ्यांचा विचार करू नये"
+        ],
+        "en": [
+          "Metro rail is financially impossible in Pune and Mumbai",
+          "Sustainable urban mobility lies in integrated public transit, not endless road widening",
+          "Two cars per household is the hallmark of urban progress",
+          "Pedestrians should be excluded from transport planning"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "उतारा स्पष्ट सांगतो की केवळ रस्ते/उड्डाणपूल न वाढवता एकात्मिक सार्वजनिक वाहतूक व्यवस्था निर्माण करणे हाच खरा उपाय आहे.",
+        "en": "The passage emphasizes integrated public transit over continuous road expansion."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q021",
+      "section": "comprehension",
+      "group": "csat1-p5",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Cooperative Economy",
+        "mr": "आकलन: सहकार चळवळ व ग्रामीण अर्थकारण"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा ५ (प्रश्न २१ ते २५): महाराष्ट्राच्या ग्रामीण अर्थव्यवस्थेत सहकार चळवळीने दूध संकलन, साखर कारखानदारी आणि पतपुरवठ्याच्या माध्यमातून ऐतिहासिक क्रांती घडवली. लहान शेतकऱ्यांना बाजारपेठेशी जोडण्याचे सामर्थ्य या रचनेत आहे. परंतु, काही संस्थांमध्ये व्यावसायिक व्यवस्थापनाचा अभाव, राजकीय हस्तक्षेप आणि लेखापरीक्षणातील दिरंगाई यामुळे आर्थिक अनियमितता वाढली. आधुनिक स्पर्धेत टिकायचे असेल तर सहकारी संस्थांनी डिजिटल पारदर्शकता, मूल्यवर्धित प्रक्रिया (Value Addition) आणि सदस्य-शेतकऱ्यांच्या प्रशिक्षणावर भर देणे गरजेचे आहे.\n\nप्रश्न २१: उताऱ्यानुसार महाराष्ट्रातील सहकार चळवळीने कोणत्या क्षेत्रांत मोलाची कामगिरी केली?",
+        "en": "Passage 5 (Q21–Q25): In Maharashtra's rural economy, the cooperative movement brought a historic transformation through milk procurement, sugar factories, and agricultural credit. This model has the strength to connect small farmers directly to markets. However, lack of professional management, political interference, and delayed audits in some institutions led to financial irregularities. To survive modern competition, cooperatives must focus on digital transparency, value-added processing, and training member-farmers.\n\nQ21: According to the passage, in which sectors did Maharashtra's cooperative movement achieve significant impact?"
+      },
+      "options": {
+        "mr": [
+          "माहिती तंत्रज्ञान आणि विमान वाहतूक",
+          "केवळ खनिज तेल शुद्धीकरण",
+          "दूध संकलन, साखर कारखानदारी आणि पतपुरवठा",
+          "परकीय चलन व्यापार"
+        ],
+        "en": [
+          "Information technology and civil aviation",
+          "Solely petroleum refining",
+          "Milk procurement, sugar factories, and agricultural credit",
+          "Foreign exchange trading"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "पहिल्या वाक्यात दूध संकलन, साखर कारखानदारी आणि पतपुरवठा या तीन क्षेत्रांचा स्पष्ट उल्लेख आहे.",
+        "en": "The first sentence highlights milk procurement, sugar factories, and credit."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q022",
+      "section": "comprehension",
+      "group": "csat1-p5",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Cooperative Economy",
+        "mr": "आकलन: सहकार चळवळ व ग्रामीण अर्थकारण"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा ५ संदर्भ.\n\nप्रश्न २२: काही सहकारी संस्थांमध्ये आर्थिक अनियमितता वाढण्यामागील कोणते कारण उताऱ्यात दिलेले नाही?",
+        "en": "Passage 5 context.\n\nQ22: Which of the following is NOT listed in the passage as a cause of financial irregularities in some cooperatives?"
+      },
+      "options": {
+        "mr": [
+          "व्यावसायिक व्यवस्थापनाचा अभाव",
+          "राजकीय हस्तक्षेप",
+          "लेखापरीक्षणातील दिरंगाई",
+          "शेतकऱ्यांची अतिरिक्त डिजिटल साक्षरता"
+        ],
+        "en": [
+          "Lack of professional management",
+          "Political interference",
+          "Delayed audits",
+          "Excessive digital literacy among farmers"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "उताऱ्यात व्यावसायिक व्यवस्थापनाचा अभाव, राजकीय हस्तक्षेप आणि लेखापरीक्षण दिरंगाई यांचा उल्लेख आहे; अतिरिक्त डिजिटल साक्षरतेचा नाही.",
+        "en": "Options (A), (B), and (C) are all mentioned; excessive digital literacy is not."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q023",
+      "section": "comprehension",
+      "group": "csat1-p5",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Cooperative Economy",
+        "mr": "आकलन: सहकार चळवळ व ग्रामीण अर्थकारण"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा ५ संदर्भ.\n\nप्रश्न २३: आधुनिक स्पर्धेत टिकण्यासाठी सहकारी संस्थांनी कोणती सुधारणा करणे गरजेचे आहे?",
+        "en": "Passage 5 context.\n\nQ23: What reforms do cooperatives need to survive modern market competition?"
+      },
+      "options": {
+        "mr": [
+          "डिजिटल पारदर्शकता, मूल्यवर्धित प्रक्रिया आणि सदस्य प्रशिक्षण",
+          "सदस्य-शेतकऱ्यांची संख्या कमी करणे",
+          "लेखापरीक्षण पूर्णपणे बंद करणे",
+          "केवळ कच्चा माल निर्यात करणे"
+        ],
+        "en": [
+          "Digital transparency, value-added processing, and member training",
+          "Reducing member-farmer participation",
+          "Abolishing financial audits",
+          "Exporting only unprocessed raw produce"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "उताऱ्याच्या शेवटच्या वाक्यात डिजिटल पारदर्शकता, मूल्यवर्धित प्रक्रिया आणि सदस्य प्रशिक्षण यांवर भर दिला आहे.",
+        "en": "The final sentence specifies digital transparency, value addition, and member-farmer training."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q024",
+      "section": "comprehension",
+      "group": "csat1-p5",
+      "topic": "passage-assumption",
+      "topicName": {
+        "en": "Comprehension: Cooperative Economy",
+        "mr": "आकलन: सहकार चळवळ व ग्रामीण अर्थकारण"
+      },
+      "difficulty": "hard",
+      "text": {
+        "mr": "उतारा ५ संदर्भ.\n\nप्रश्न २४: लहान शेतकऱ्यांसाठी सहकार रचना का उपयुक्त ठरते?",
+        "en": "Passage 5 context.\n\nQ24: Why is the cooperative model particularly valuable for small farmers?"
+      },
+      "options": {
+        "mr": [
+          "त्यामुळे जमिनीची मालकी शासनाकडे जाते",
+          "ती लहान उत्पादकांना एकत्र आणून बाजारपेठेशी जोडण्याचे सामर्थ्य देते",
+          "ती शेतीवरील पाऊस नियंत्रित करते",
+          "ती लहान शेतकऱ्यांना शेती सोडण्यास प्रवृत्त करते"
+        ],
+        "en": [
+          "It transfers land ownership to the state",
+          "It aggregates small producers and connects them directly to markets",
+          "It controls monsoon rainfall",
+          "It encourages small farmers to quit agriculture"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "लहान शेतकऱ्यांना बाजारपेठेशी जोडण्याचे सामर्थ्य या रचनेत आहे, असे उताऱ्यात म्हटले आहे.",
+        "en": "The passage notes that the cooperative structure has the strength to connect small farmers to markets."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q025",
+      "section": "comprehension",
+      "group": "csat1-p5",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Cooperative Economy",
+        "mr": "आकलन: सहकार चळवळ व ग्रामीण अर्थकारण"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "उतारा ५ संदर्भ.\n\nप्रश्न २५: 'मूल्यवर्धित प्रक्रिया' (Value Addition) म्हणजे या संदर्भात काय अभिप्रेत आहे?",
+        "en": "Passage 5 context.\n\nQ25: In this context, what does 'value addition' imply for agricultural cooperatives?"
+      },
+      "options": {
+        "mr": [
+          "उत्पादन प्रक्रिया पूर्णपणे बंद करणे",
+          "शेतीमालाची किंमत जबरदस्तीने शून्य करणे",
+          "कच्च्या कृषी मालावर प्रक्रिया करून अधिक उत्पन्न देणारी उत्पादने तयार करणे",
+          "शेतकऱ्यांकडून अतिरिक्त दंड आकारणे"
+        ],
+        "en": [
+          "Shutting down processing plants",
+          "Forcibly setting farm prices to zero",
+          "Processing raw farm produce into higher-value goods",
+          "Charging extra penalties from farmers"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "मूल्यवर्धित प्रक्रिया म्हणजे दूध/ऊस/शेतमालावर प्रक्रिया करून अधिक नफा देणारी उत्पादने तयार करणे.",
+        "en": "Value-added processing transforms raw commodities into higher-margin finished products."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q026",
+      "section": "comprehension",
+      "group": "csat1-p6",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Constitutional Morality",
+        "mr": "आकलन: संवैधानिक नैतिकता व शिक्षण"
+      },
+      "difficulty": "hard",
+      "text": {
+        "mr": "उतारा ६ (प्रश्न २६ ते ३०): लोकशाही केवळ पाच वर्षांनी होणाऱ्या निवडणुकांपुरती मर्यादित नसते; ती दैनंदिन संवादात, असहमतीच्या आदरात आणि कायद्याच्या राज्यात जिवंत राहते. डॉ. बाबासाहेब आंबेडकरांनी अधोरेखित केलेली 'संवैधानिक नैतिकता' (Constitutional Morality) ही स्वाभाविक नसून ती नागरिकांमध्ये जाणीवपूर्वक रुजवावी लागते. जेव्हा शिक्षण केवळ पाठांतरापुरते न राहता चिकित्सक विचार (Critical Thinking) आणि सहिष्णुता शिकवते, तेव्हाच भावी पिढी बहुसंख्याकवादाच्या आहारी न जाता संवैधानिक मूल्यांचे रक्षण करू शकते.\n\nप्रश्न २६: उताऱ्यानुसार लोकशाही कशामध्ये जिवंत राहते?",
+        "en": "Passage 6 (Q26–Q30): Democracy is not confined merely to elections held every five years; it thrives in everyday dialogue, respect for dissent, and the rule of law. 'Constitutional morality,' emphasized by Dr. B. R. Ambedkar, is not a natural sentiment—it must be consciously cultivated among citizens. Only when education moves beyond rote memorization to teach critical thinking and tolerance can future generations safeguard constitutional values without succumbing to majoritarianism.\n\nQ26: According to the passage, where does democracy truly thrive?"
+      },
+      "options": {
+        "mr": [
+          "केवळ पाच वर्षांनी होणाऱ्या निवडणुकांमध्ये",
+          "बहुसंख्याकवादाच्या पूर्ण अंमलबजावणीत",
+          "पाठांतरावर आधारित परीक्षा पद्धतीत",
+          "दैनंदिन संवाद, असहमतीचा आदर आणि कायद्याच्या राज्यात"
+        ],
+        "en": [
+          "Solely in five-yearly elections",
+          "In unchecked majoritarianism",
+          "In rote-memorization examinations",
+          "In everyday dialogue, respect for dissent, and the rule of law"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "लोकशाही दैनंदिन संवादात, असहमतीच्या आदरात आणि कायद्याच्या राज्यात जिवंत राहते, असे पहिल्या वाक्यात म्हटले आहे.",
+        "en": "The first sentence states democracy thrives in everyday dialogue, respect for dissent, and the rule of law."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q027",
+      "section": "comprehension",
+      "group": "csat1-p6",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Constitutional Morality",
+        "mr": "आकलन: संवैधानिक नैतिकता व शिक्षण"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा ६ संदर्भ.\n\nप्रश्न २७: 'संवैधानिक नैतिकता' बाबत खालीलपैकी कोणते विधान उताऱ्याशी सुसंगत आहे?",
+        "en": "Passage 6 context.\n\nQ27: Which statement about 'constitutional morality' aligns with the passage?"
+      },
+      "options": {
+        "mr": [
+          "ती जाणीवपूर्वक प्रयत्न व शिक्षणातून रुजवावी लागते",
+          "ती जन्मतः प्रत्येक व्यक्तीत आपोआप असते",
+          "तिचा शिक्षणाशी काहीही संबंध नाही",
+          "ती फक्त न्यायाधीशांची जबाबदारी आहे"
+        ],
+        "en": [
+          "It is not natural and must be consciously cultivated",
+          "It exists automatically by birth in every individual",
+          "It has no connection with education",
+          "It is solely the responsibility of judges"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "mr": "संवैधानिक नैतिकता स्वाभाविक नसून ती नागरिकांमध्ये जाणीवपूर्वक रुजवावी लागते, असे उताऱ्यात स्पष्ट आहे.",
+        "en": "The passage notes constitutional morality is not a natural sentiment and must be consciously cultivated."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q028",
+      "section": "comprehension",
+      "group": "csat1-p6",
+      "topic": "passage-inference",
+      "topicName": {
+        "en": "Comprehension: Constitutional Morality",
+        "mr": "आकलन: संवैधानिक नैतिकता व शिक्षण"
+      },
+      "difficulty": "moderate",
+      "text": {
+        "mr": "उतारा ६ संदर्भ.\n\nप्रश्न २८: संवैधानिक मूल्यांचे रक्षण करण्यासाठी शिक्षण पद्धतीत कोणता बदल अपेक्षित आहे?",
+        "en": "Passage 6 context.\n\nQ28: What shift in education is needed to safeguard constitutional values?"
+      },
+      "options": {
+        "mr": [
+          "केवळ तांत्रिक विषयांनाच प्राधान्य देणे",
+          "पाठांतराऐवजी चिकित्सक विचार व सहिष्णुता शिकवणे",
+          "सर्व चर्चासत्रे बंद करणे",
+          "इतिहास विषय अभ्यासक्रमातून काढून टाकणे"
+        ],
+        "en": [
+          "Focusing exclusively on technical subjects",
+          "Moving beyond rote learning to teach critical thinking and tolerance",
+          "Cancelling classroom debates",
+          "Removing history from the curriculum"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "mr": "शिक्षणाने पाठांतरापलीकडे जाऊन चिकित्सक विचार आणि सहिष्णुता शिकवावी, असा स्पष्ट मुद्दा मांडला आहे.",
+        "en": "The passage highlights moving beyond rote learning to cultivate critical thinking and tolerance."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q029",
+      "section": "comprehension",
+      "group": "csat1-p6",
+      "topic": "passage-assumption",
+      "topicName": {
+        "en": "Comprehension: Constitutional Morality",
+        "mr": "आकलन: संवैधानिक नैतिकता व शिक्षण"
+      },
+      "difficulty": "hard",
+      "text": {
+        "mr": "उतारा ६ संदर्भ.\n\nप्रश्न २९: 'असहमतीचा आदर' यातून लोकशाहीबद्दल कोणते तत्त्व सूचित होते?",
+        "en": "Passage 6 context.\n\nQ29: What democratic principle is implied by 'respect for dissent'?"
+      },
+      "options": {
+        "mr": [
+          "निवडणुकांनंतर चर्चा करण्याची गरज नसते",
+          "प्रत्येक नागरिकाने नेहमी शासनाशी सहमत असावे",
+          "अल्पमतातील किंवा भिन्न विचारांना शांततामय अभिव्यक्तीचा अधिकार असतो",
+          "कायद्यापेक्षा वैयक्तिक मते श्रेष्ठ असतात"
+        ],
+        "en": [
+          "Public debate is unnecessary once elections conclude",
+          "Every citizen must always agree with the ruling government",
+          "Minority or differing viewpoints deserve space for peaceful expression",
+          "Personal opinions override the rule of law"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "mr": "असहमतीचा आदर म्हणजे भिन्न किंवा विरोधी मतांनाही लोकशाहीत स्थान असणे होय.",
+        "en": "Respecting dissent means protecting space for peaceful differing and minority viewpoints."
+      }
+    },
+    {
+      "id": "mpsc-csat1-q030",
+      "section": "comprehension",
+      "group": "csat1-p6",
+      "topic": "passage-title",
+      "topicName": {
+        "en": "Comprehension: Constitutional Morality",
+        "mr": "आकलन: संवैधानिक नैतिकता व शिक्षण"
+      },
+      "difficulty": "easy",
+      "text": {
+        "mr": "उतारा ६ संदर्भ.\n\nप्रश्न ३०: खालीलपैकी कोणता संदेश उताऱ्याचा मुख्य गाभा आहे?",
+        "en": "Passage 6 context.\n\nQ30: Which statement best summarizes the core message of the passage?"
+      },
+      "options": {
+        "mr": [
+          "निवडणुका लोकशाहीसाठी निरुपयोगी आहेत",
+          "पाठांतर हीच सर्वोत्तम शिक्षणपद्धती आहे",
+          "डॉ. आंबेडकरांनी निवडणुकांना विरोध केला होता",
+          "सजग शिक्षण व संवैधानिक नैतिकतेशिवाय लोकशाही केवळ औपचारिक ठरते"
+        ],
+        "en": [
+          "Elections are useless for democracy",
+          "Rote memorization is the best pedagogical method",
+          "Dr. Ambedkar opposed holding elections",
+          "Without critical education and constitutional morality, democracy remains merely procedural"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "mr": "निवडणुकांपलीकडे संवैधानिक नैतिकता आणि चिकित्सक शिक्षण लोकशाही टिकवते, हा मुख्य आशय आहे.",
+        "en": "The passage argues democracy requires constitutional morality and critical education beyond mere elections."
+      }
+    }
+  ]
+}

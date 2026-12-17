@@ -41,8 +41,11 @@ while (sampleIndices.length < Math.min(5, qList.length)) {
 const sampleQuestions = sampleIndices.map((i) => qList[i]);
 
 const maxMarks = manifest.questions.length * manifest.marksPerCorrect;
+const isCsatPaper = manifest.qualifyingPct !== undefined;
 const pageTitle = `${manifest.title.mr} | ${manifest.title.en} — Free, No Login | SignResize`;
-const pageDescription = `${manifest.title.en}: ${manifest.questions.length} questions, ${maxMarks} marks, ${manifest.durationMin} minutes, +${manifest.marksPerCorrect} / −${manifest.negativeMark} per wrong answer, in Marathi and English. Free MPSC Rajyaseva Prelims GS Paper 1 test with 2026 cut-off comparison, topic-wise weakness report and worked solutions.`;
+const pageDescription = isCsatPaper
+  ? `${manifest.title.en}: ${manifest.questions.length} questions, ${maxMarks} marks, ${manifest.durationMin} minutes, +${manifest.marksPerCorrect} / −${manifest.negativeMark} (0 negative in Decision Making), ${manifest.qualifyingPct}% qualifying check, in Marathi and English. Free MPSC Rajyaseva CSAT Paper 2 test with worked solutions.`
+  : `${manifest.title.en}: ${manifest.questions.length} questions, ${maxMarks} marks, ${manifest.durationMin} minutes, +${manifest.marksPerCorrect} / −${manifest.negativeMark} per wrong answer, in Marathi and English. Free MPSC Rajyaseva Prelims GS Paper 1 test with 2026 cut-off comparison, topic-wise weakness report and worked solutions.`;
 const canonicalUrl = `https://signresize.in/mock-test/mpsc-rajyaseva/${manifest.slug}/`;
 ---
 
@@ -101,10 +104,21 @@ const canonicalUrl = `https://signresize.in/mock-test/mpsc-rajyaseva/${manifest.
             {manifest.title.mr} · {manifest.title.en}
           </h2>
           <p class="mt-1.5 leading-relaxed">
-            ही सराव चाचणी एमपीएससी राज्यसेवा पूर्व परीक्षा सामान्य अध्ययन पेपर १ (Maharashtra Gazetted Civil Services Prelims Paper 1) स्वरूपानुसार तयार केली आहे:
-            {manifest.questions.length} प्रश्न, {maxMarks} गुण, {manifest.durationMin} मिनिटे, बरोबर उत्तरास +{manifest.marksPerCorrect} व चुकीच्या उत्तरास −{manifest.negativeMark} गुण.
-            <br />
-            This free test follows the MPSC Rajyaseva Prelims Paper 1 pattern (+{manifest.marksPerCorrect} / −{manifest.negativeMark}) with zero login. CSAT Paper 2 is qualifying only (33%), so Paper 1 score decides Mains shortlisting.
+            {isCsatPaper ? (
+              <>
+                ही सराव चाचणी एमपीएससी राज्यसेवा पूर्व परीक्षा CSAT पेपर २ (Maharashtra Gazetted Civil Services Prelims Paper 2) स्वरूपानुसार तयार केली आहे:
+                {manifest.questions.length} प्रश्न, {maxMarks} गुण, {manifest.durationMin} मिनिटे, बरोबर उत्तरास +{manifest.marksPerCorrect} व चुकीच्या उत्तरास −{manifest.negativeMark} गुण (निर्णय क्षमता विभागास ० नकारात्मक गुण; {manifest.qualifyingPct}% पात्रता अनिवार्य).
+                <br />
+                This free test follows the MPSC Rajyaseva CSAT Paper 2 qualifying pattern (+{manifest.marksPerCorrect} / −{manifest.negativeMark}; 0 negative in Decision Making; {manifest.qualifyingPct}% qualifying score) with zero login.
+              </>
+            ) : (
+              <>
+                ही सराव चाचणी एमपीएससी राज्यसेवा पूर्व परीक्षा सामान्य अध्ययन पेपर १ (Maharashtra Gazetted Civil Services Prelims Paper 1) स्वरूपानुसार तयार केली आहे:
+                {manifest.questions.length} प्रश्न, {maxMarks} गुण, {manifest.durationMin} मिनिटे, बरोबर उत्तरास +{manifest.marksPerCorrect} व चुकीच्या उत्तरास −{manifest.negativeMark} गुण.
+                <br />
+                This free test follows the MPSC Rajyaseva Prelims Paper 1 pattern (+{manifest.marksPerCorrect} / −{manifest.negativeMark}) with zero login. CSAT Paper 2 is qualifying only (33%), so Paper 1 score decides Mains shortlisting.
+              </>
+            )}
           </p>
         </div>
 

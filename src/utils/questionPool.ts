@@ -24,10 +24,16 @@ const BANK_LOADERS: Record<string, () => Promise<Question[]>> = {
   'mpsc-rajyaseva': async () => {
     const parts = await Promise.all([
       import('../data/mock-tests/mpsc-rajyaseva-gs1-mock-1.json'),
+      import('../data/mock-tests/mpsc-rajyaseva-gs1-mock-2.json'),
+      import('../data/mock-tests/mpsc-rajyaseva-pyq-pattern-mock.json'),
       import('../data/mock-tests/mpsc-rajyaseva-environment-sectional.json'),
       import('../data/mock-tests/mpsc-rajyaseva-maharashtra-gs-sectional.json'),
     ]);
     return parts.flatMap((p) => (p.default as any).questions as Question[]);
+  },
+  'mpsc-rajyaseva-csat': async () => {
+    const csat1 = await import('../data/mock-tests/mpsc-rajyaseva-csat-mock-1.json');
+    return (csat1.default as any).questions as Question[];
   },
   'upsc-prelims': async () => {
     const parts = await Promise.all([
@@ -75,8 +81,20 @@ const SHARED_POOLS: Record<string, string> = {
   'mpsc-combined-science-sectional': 'mpsc-combined',
   'mpsc-combined-current-affairs-sectional': 'mpsc-combined',
   'mpsc-rajyaseva-gs1-mock-test-1': 'mpsc-rajyaseva',
+  'mpsc-rajyaseva-gs1-mock-test-2': 'mpsc-rajyaseva',
+  'mpsc-rajyaseva-pyq-pattern-mock': 'mpsc-rajyaseva',
   'mpsc-rajyaseva-environment-sectional-test': 'mpsc-rajyaseva',
   'mpsc-rajyaseva-maharashtra-gs-sectional-test': 'mpsc-rajyaseva',
+  'mpsc-rajyaseva-history-sectional-test': 'mpsc-rajyaseva',
+  'mpsc-rajyaseva-geography-sectional-test': 'mpsc-rajyaseva',
+  'mpsc-rajyaseva-polity-sectional-test': 'mpsc-rajyaseva',
+  'mpsc-rajyaseva-economy-sectional-test': 'mpsc-rajyaseva',
+  'mpsc-rajyaseva-science-sectional-test': 'mpsc-rajyaseva',
+  'mpsc-rajyaseva-current-affairs-sectional-test': 'mpsc-rajyaseva',
+  'mpsc-rajyaseva-daily-ca-quiz': 'mpsc-rajyaseva',
+  'mpsc-rajyaseva-csat-mock-1': 'mpsc-rajyaseva-csat',
+  'mpsc-rajyaseva-csat-comprehension-sectional-test': 'mpsc-rajyaseva-csat',
+  'mpsc-rajyaseva-csat-aptitude-sectional-test': 'mpsc-rajyaseva-csat',
   'rrb-ntpc-cbt1-mock-1': 'rrb-ntpc',
   'rrb-ntpc-cbt1-maths-sectional': 'rrb-ntpc',
   'rrb-ntpc-cbt1-reasoning-sectional': 'rrb-ntpc',
