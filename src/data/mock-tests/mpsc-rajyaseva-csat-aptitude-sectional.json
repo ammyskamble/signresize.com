@@ -296,7 +296,7 @@
     {
       "id": "mpsc-csat1-q038",
       "section": "reasoning",
-      "topic": "calendar",
+      "topic": "calendar-clocks",
       "topicName": {
         "en": "Calendar & Clocks",
         "mr": "कॅलेंडर व घड्याळ"
@@ -329,7 +329,7 @@
     {
       "id": "mpsc-csat1-q039",
       "section": "reasoning",
-      "topic": "clock",
+      "topic": "calendar-clocks",
       "topicName": {
         "en": "Calendar & Clocks",
         "mr": "कॅलेंडर व घड्याळ"
@@ -421,7 +421,7 @@
       },
       "answer": 0,
       "solution": {
-        "mr": "n(M ∩ E) = n(M) + n(E) − n(M ∪ E) = 35 + 30 − 60 = 5.",
+        "mr": "सूत्रानुसार दोन्ही भाषा बोलणारे उमेदवार: n(M ∩ E) = n(M) + n(E) − n(M ∪ E) = ३५ + ३० − ६० = ५.",
         "en": "Both = 35 + 30 − 60 = 5."
       }
     },

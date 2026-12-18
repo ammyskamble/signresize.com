@@ -11,6 +11,9 @@ import MockHubSyllabusFaq from '../../../components/mock-test/MockHubSyllabusFaq
 import MockHubSectionals from '../../../components/mock-test/MockHubSectionals.astro';
 import { RajyasevaPrepDashboard } from '../../../components/mock-test/RajyasevaPrepDashboard';
 import { RajyasevaMainsPractice } from '../../../components/mock-test/RajyasevaMainsPractice';
+import { RajyasevaPyqExplorer } from '../../../components/mock-test/RajyasevaPyqExplorer';
+import { RajyasevaCurrentAffairsCentre } from '../../../components/mock-test/RajyasevaCurrentAffairsCentre';
+import { RajyasevaFlashcards } from '../../../components/mock-test/RajyasevaFlashcards';
 import { MOCK_HUB_SEO_DATA, buildLearningResourceSchema } from '../../../data/mockHubSeoData';
 import type { Question } from '../../../types/mockTest';
 
@@ -20,7 +23,6 @@ const exam = getExamById('mpsc-rajyaseva')!;
 const tests = getTestsByExam('mpsc-rajyaseva');
 const fullGsMocks = tests.filter((t) => t.type === 'full' && t.qualifyingPct === undefined);
 const fullCsatMocks = tests.filter((t) => t.type === 'full' && t.qualifyingPct !== undefined);
-const dailyCaQuiz = tests.find((t) => t.id === 'mpsc-rajyaseva-daily-ca-quiz');
 const sectionals = tests.filter((t) => t.type === 'sectional' && t.id !== 'mpsc-rajyaseva-daily-ca-quiz');
 const categories = exam.categories ?? [];
 
@@ -69,52 +71,42 @@ const topicBreakdown = SECTION_ORDER.map((sec) => {
 });
 
 // 5 bilingual sample questions across GS Paper 1 + CSAT
-const sampleIds = ['mpsc-rj1-q011', 'mpsc-rj2-q001', 'mpsc-pyq-q032', 'mpsc-rj1-q061', 'mpsc-csat1-q076'];
+const sampleIds = ['mpsc-rj1-q011', 'mpsc-rj2-q001', 'mpsc-pyq-q032', 'mpsc-rj1-q086', 'mpsc-csat1-q076'];
 const sampleQuestions = sampleIds
   .map((id) => gsPoolMap.get(id) ?? csatPoolMap.get(id))
   .filter((q): q is Question => Boolean(q));
 
-const caMonths = gsPool.map((q) => q.asOf).filter(Boolean) as string[];
-const latestCa = caMonths.sort().at(-1);
-const latestCaText = latestCa
-  ? new Date(`${latestCa}-01T00:00:00Z`).toLocaleDateString('en-IN', { month: 'long', year: 'numeric', timeZone: 'UTC' })
-  : 'December 2026';
+const caUpdatedDate = '18 December 2026';
 
-const pyqYears = [2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017, 2016, 2015, 2014, 2013];
-
-const pageTitle = `MPSC Rajyaseva Mock Test Free (GS Paper 1 + CSAT Paper 2, ${bankTotal}Q Bank, MR/EN, No Login) | SignResize`;
+const pageTitle = `MPSC Rajyaseva Mock Test Free (GS-1, CSAT 80Q, PYQ Explorer, OMR, Mains, ${bankTotal}Q Bank) | SignResize`;
 const pageDescription =
-  `मोफत एमपीएससी राज्यसेवा पूर्व परीक्षा सराव चाचणी (${bankTotal} प्रश्नांची प्रश्नपेढी): GS Paper 1 (200 Marks), Full CSAT Paper 2 (80 Qs, 33% Qualifying), 2013–2026 PYQ-Pattern Mock, 10 Subject Sectionals, Daily Current Affairs Quiz, Mistake Notebook & Mains Answer Writing. No login.`;
+  `मोफत एमपीएससी राज्यसेवा पूर्व व मुख्य सराव मंच (${bankTotal} प्रश्नांची प्रश्नपेढी): GS Paper 1, Full CSAT Paper 2 (80 Qs, 33% Qualifying), Interactive PYQ-Pattern Explorer, Digital OMR Mode, Smart Adaptive Mock, Spaced-Repetition Flashcards & 7-Paper Mains Studio. Updated ${caUpdatedDate}. No login.`;
 const canonicalUrl = 'https://signresize.in/mock-test/mpsc-rajyaseva/';
 
 const faqs = [
   {
-    q: 'What is the MPSC Rajyaseva Prelims GS Paper 1 and CSAT Paper 2 exam pattern?',
-    a: 'MPSC State Services Prelims has two papers of 200 marks and 120 minutes each in Marathi & English. Paper 1 (General Studies) has 100 questions (+2 / −0.50) and decides the Mains cut-off. Paper 2 (CSAT) has 80 questions (+2.5 / −0.625, with 0 negative marking in Decision Making) and is qualifying at 33% (66/200 marks).',
+    q: 'Does MPSC prescribe a fixed subject-wise question split for Prelims GS Paper 1?',
+    a: 'No. MPSC only specifies the total for Prelims Paper 1: 100 questions, 200 marks, 120 minutes (+2 / −0.50). Subject-wise counts vary every exam cycle. The 15/15/15/15/10/15/15 practice breakdown shown on SignResize is an indicative template based on past paper trends.',
   },
   {
-    q: 'Is there a full 80-question MPSC Rajyaseva CSAT Paper 2 mock test included?',
-    a: `Yes! SignResize includes a complete 80-question, 120-minute CSAT Paper 2 mock test covering Marathi & English comprehension passages (30 Qs), Logical Reasoning (20 Qs), Quantitative Aptitude (15 Qs), Data Interpretation (10 Qs), and Decision Making with 0 negative marking (5 Qs), plus automatic 33% (66/200) qualifying status tracking and 2 dedicated CSAT sectionals.`,
+    q: 'What is included in the 7-paper MPSC Rajyaseva Mains studio?',
+    a: 'Aligned with MPSC’s 7-paper descriptive Mains framework (subject to the detailed 2027 notification), our studio covers Paper 1 Marathi Language (300M, 25% qualifying), Paper 2 English Language (300M, 25% qualifying), Paper 3 Essay (250M, two-essay Section A + Section B format), and Papers 4–7 GS 1–4 (250M each), complete with automatic keyword coverage detection and self-evaluation scoring.',
   },
   {
-    q: 'How many MPSC Rajyaseva tests and questions are available without login?',
-    a: `There are ${fullGsMocks.length} full 100-Q GS Paper 1 tests (Mock 1, Mock 2, and a 2013–2026 PYQ-Pattern Mock), ${fullCsatMocks.length} full 80-Q CSAT Paper 2 test, a 15-Q Daily Current Affairs Quiz, and ${sectionals.length} subject-wise & CSAT sectional speed tests—backed by a ${bankTotal}-question bilingual bank (${gsTotal} GS + ${csatTotal} CSAT). Zero login, zero OTP, and 100% free.`,
+    q: 'Is there a full 80-question CSAT Paper 2 mock test and Digital OMR Mode?',
+    a: 'Yes. SignResize includes a complete 80-question, 120-minute CSAT Paper 2 mock test (+2.5 / −0.625, with 0 negative marking in Decision Making) and 33% (66/200) qualifying tracking, plus a toggleable Digital OMR Sheet Mode so you can bubble A/B/C/D options just like the offline OMR exam.',
   },
   {
-    q: 'Are the online tests actual past papers or original PYQ-pattern questions?',
-    a: 'All online questions on SignResize are originally authored in bilingual Marathi + English MPSC statement and match-the-pair style modeled on 2013–2026 Rajyaseva trends (labeled "PYQ-Pattern"). Official verbatim MPSC previous-year question paper PDFs are linked directly at mpsc.gov.in/prev_que_papers/9.',
+    q: 'Are the online questions actual MPSC past papers or original PYQ-pattern questions?',
+    a: 'All online questions in our Interactive Explorer and Mock Tests are originally authored in bilingual Marathi + English MPSC style modeled on 2013–2026 trends ("PYQ-Pattern"). Official verbatim GS Paper 1 & CSAT Paper 2 PDFs and final answer keys are linked directly on mpsc.gov.in.',
   },
   {
-    q: 'Does SignResize save my test history, wrong answers (Mistake Notebook), and bookmarks?',
-    a: 'Yes. Every submitted test saves to your browser’s local storage (Test Performance History, Mistake Notebook, and Bookmarks) so your data persists across page refreshes on this device with zero login. Note that local browser storage is device-specific and does not sync automatically across different devices or browsers.',
-  },
-  {
-    q: 'Is MPSC Rajyaseva Mains descriptive answer-writing practice included?',
-    a: 'Yes. Under the descriptive Mains studio on this page, you can practice timed 10-mark (150-word), 15-mark (250-word), and 25-mark Essay prompts across GS 1–4 in Marathi or English with live word counts, local draft auto-save, and structured model answer rubrics.',
+    q: 'How do Smart Adaptive Tests, Mistake Notebook, and Flashcards work without login?',
+    a: 'All submitted scores, wrong answers (Mistake Notebook), bookmarks, 1/3/7/15-day spaced-repetition flashcard schedules, and Mains drafts are stored locally in your browser so they persist across refreshes. Smart Adaptive Mode automatically targets weak subjects from your Mistake Notebook and scales difficulty. Local browser storage is device-specific and does not sync across devices.',
   },
   {
     q: 'Is the MPSC Rajyaseva 2027 official notification published yet?',
-    a: 'As checked directly on mpsc.gov.in on 12 December 2026, no official 2027 Rajyaseva advertisement or 2027 tentative schedule has been published yet. The 2026 cycle (Advt. 132/2025) was notified late December 2025 with Prelims on 31 May 2026. Pattern & cut-offs reflect verified MPSC rules until MPSC releases the 2027 circular.',
+    a: 'As checked directly on mpsc.gov.in on 12 December 2026, no official 2027 Rajyaseva advertisement or tentative calendar has been published yet. The 2026 cycle (Advt. 132/2025) held Prelims on 31 May 2026. All 2027 details are clearly marked subject to MPSC’s official circular.',
   },
 ];
 ---
@@ -158,7 +150,7 @@ const faqs = [
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'SignResize', item: 'https://signresize.in/' },
         { '@type': 'ListItem', position: 2, name: 'Mock Tests', item: 'https://signresize.in/mock-test/' },
-        { '@type': 'ListItem', position: 3, name: 'MPSC Rajyaseva Prelims & Mains', item: canonicalUrl },
+        { '@type': 'ListItem', position: 3, name: 'MPSC Rajyaseva Smart Prep', item: canonicalUrl },
       ],
     })} />
     <script type="application/ld+json" set:html={JSON.stringify({
@@ -180,7 +172,7 @@ const faqs = [
         <span>/</span>
         <a href="/mock-test/" class="hover:text-sky-600">Mock Tests</a>
         <span>/</span>
-        <span class="font-semibold text-slate-700 dark:text-slate-300">MPSC Rajyaseva (GS-1, CSAT, PYQs &amp; Mains)</span>
+        <span class="font-semibold text-slate-700 dark:text-slate-300">MPSC Rajyaseva Smart Prep Platform</span>
       </nav>
 
       {/* Header Banner */}
@@ -197,17 +189,20 @@ const faqs = [
                 🔄 {bankTotal} Questions ({gsTotal} GS + {csatTotal} CSAT)
               </span>
               <span class="inline-flex items-center gap-1 rounded-full bg-sky-100 px-3 py-1 text-xs font-bold text-sky-800 dark:bg-sky-950 dark:text-sky-300">
-                📅 CA Updated: {latestCaText}
+                📅 CA Updated: {caUpdatedDate}
+              </span>
+              <span class="inline-flex items-center gap-1 rounded-full bg-purple-100 px-3 py-1 text-xs font-bold text-purple-800 dark:bg-purple-950 dark:text-purple-300">
+                📝 Digital OMR + Adaptive + SRS
               </span>
             </div>
             <h1 class="mt-3 text-2xl font-black text-slate-900 sm:text-4xl dark:text-white">
-              एमपीएससी राज्यसेवा संपूर्ण सराव मंच (GS-1 + CSAT + Mains)
+              एमपीएससी राज्यसेवा स्मार्ट सराव मंच (GS-1, CSAT, PYQ Explorer व Mains)
             </h1>
             <p class="mt-1 text-base font-bold text-slate-700 sm:text-lg dark:text-slate-300">
-              MPSC Rajyaseva Prelims (GS &amp; CSAT 80Q), PYQ-Pattern Practice, Daily CA &amp; Mains Writing
+              MPSC Rajyaseva Smart Preparation System — Free, Zero-Login, Bilingual (MR + EN)
             </p>
             <p class="mt-2 text-xs leading-relaxed text-slate-600 sm:text-sm dark:text-slate-400">
-              {fullGsMocks.length} पूर्ण GS पेपर १ चाचण्या + ८० प्रश्नांची पूर्ण CSAT पेपर २ चाचणी (३३% पात्रता तपासणीसह) + १० घटक चाचण्या + दैनिक चालू घडामोडी + चूक वही (Mistake Notebook) + मुख्य परीक्षा उत्तरलेखन सराव — १००% मोफत, लॉगिनशिवाय.
+              {fullGsMocks.length} पूर्ण GS पेपर १ चाचण्या + ८० प्रश्नांची CSAT पेपर २ चाचणी (३३% पात्रता व डिजिटल OMR मोडसह) + Interactive PYQ-Pattern Explorer + १/३/७/१५-दिवस स्मार्ट फ्लॅशकार्ड्स + ७-पेपर मुख्य परीक्षा उत्तरलेखन व स्व-मूल्यमापन.
             </p>
           </div>
 
@@ -229,44 +224,45 @@ const faqs = [
               </a>
             )}
             <a
-              href="/mock-test/mpsc-combined/"
-              class="inline-flex items-center justify-center rounded-xl border border-slate-300 bg-slate-50 px-5 py-2 text-xs font-bold text-slate-700 transition hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
+              href="/mock-test/mpsc-rajyaseva/gs-paper-1-mock-test-1/?adaptive=1"
+              class="inline-flex items-center justify-center rounded-xl border border-indigo-300 bg-indigo-50 px-5 py-2 text-xs font-bold text-indigo-900 transition hover:bg-indigo-100 dark:border-indigo-800 dark:bg-indigo-950/40 dark:text-indigo-200"
             >
-              Group B &amp; C Combined (100 Marks)? →
+              🧠 Launch Adaptive Weak-Topic Test →
             </a>
           </div>
         </div>
 
         {/* Quick Section Jump Navigation */}
         <div class="mt-6 flex flex-wrap gap-2 border-t border-slate-100 pt-4 text-xs dark:border-slate-800">
-          <a href="#gs-mocks" class="rounded-lg bg-amber-50 px-3 py-1.5 font-bold text-amber-900 hover:bg-amber-100 dark:bg-amber-950/50 dark:text-amber-200">GS-1 Full Mocks ({fullGsMocks.length})</a>
-          <a href="#csat-series" class="rounded-lg bg-indigo-50 px-3 py-1.5 font-bold text-indigo-900 hover:bg-indigo-100 dark:bg-indigo-950/50 dark:text-indigo-200">CSAT Paper 2 (80Q + Sectionals)</a>
-          <a href="#pyq-archive" class="rounded-lg bg-sky-50 px-3 py-1.5 font-bold text-sky-900 hover:bg-sky-100 dark:bg-sky-950/50 dark:text-sky-200">PYQ-Pattern &amp; Official PDFs</a>
-          <a href="#daily-ca" class="rounded-lg bg-emerald-50 px-3 py-1.5 font-bold text-emerald-900 hover:bg-emerald-100 dark:bg-emerald-950/50 dark:text-emerald-200">Daily Current Affairs</a>
-          <a href="#prep-tracker" class="rounded-lg bg-rose-50 px-3 py-1.5 font-bold text-rose-900 hover:bg-rose-100 dark:bg-rose-950/50 dark:text-rose-200">Mistake Notebook &amp; History</a>
-          <a href="#mains-practice" class="rounded-lg bg-purple-50 px-3 py-1.5 font-bold text-purple-900 hover:bg-purple-100 dark:bg-purple-950/50 dark:text-purple-200">Mains Answer Writing</a>
+          <a href="#gs-mocks" class="rounded-lg bg-amber-50 px-3 py-1.5 font-bold text-amber-900 hover:bg-amber-100 dark:bg-amber-950/50 dark:text-amber-200">GS-1 Mocks ({fullGsMocks.length})</a>
+          <a href="#csat-series" class="rounded-lg bg-indigo-50 px-3 py-1.5 font-bold text-indigo-900 hover:bg-indigo-100 dark:bg-indigo-950/50 dark:text-indigo-200">CSAT Paper 2 (80Q)</a>
+          <a href="#pyq-explorer" class="rounded-lg bg-sky-50 px-3 py-1.5 font-bold text-sky-900 hover:bg-sky-100 dark:bg-sky-950/50 dark:text-sky-200">Interactive Explorer ({bankTotal}Q)</a>
+          <a href="#daily-ca" class="rounded-lg bg-emerald-50 px-3 py-1.5 font-bold text-emerald-900 hover:bg-emerald-100 dark:bg-emerald-950/50 dark:text-emerald-200">Current Affairs Centre</a>
+          <a href="#flashcards" class="rounded-lg bg-orange-50 px-3 py-1.5 font-bold text-orange-900 hover:bg-orange-100 dark:bg-orange-950/50 dark:text-orange-200">SRS Flashcards</a>
+          <a href="#prep-tracker" class="rounded-lg bg-rose-50 px-3 py-1.5 font-bold text-rose-900 hover:bg-rose-100 dark:bg-rose-950/50 dark:text-rose-200">Mistake Notebook &amp; Adaptive</a>
+          <a href="#mains-practice" class="rounded-lg bg-purple-50 px-3 py-1.5 font-bold text-purple-900 hover:bg-purple-100 dark:bg-purple-950/50 dark:text-purple-200">7-Paper Mains Studio</a>
         </div>
 
         {/* Official Status & Pattern Verification Box */}
         <div class="mt-6 rounded-2xl border border-amber-200 bg-amber-50/70 p-4 sm:p-5 dark:border-amber-900/50 dark:bg-amber-950/20">
           <div class="flex flex-wrap items-center justify-between gap-2">
             <h2 class="text-sm font-extrabold text-amber-950 dark:text-amber-200">
-              📌 राज्यसेवा २०२७ अधिसूचना स्थिती व दोन-पेपर स्वरूप · Official 2027 Status &amp; Two-Paper Pattern
+              📌 राज्यसेवा २०२७ अधिसूचना स्थिती व दोन-पेपर स्वरूप · Official 2027 Status &amp; Two-Paper Scheme
             </h2>
             <span class="rounded-full bg-amber-600 px-2.5 py-0.5 text-[10px] font-bold text-white">
-              Checked on mpsc.gov.in · 12 Dec 2026
+              Notification Checked: 12 Dec 2026 · CA Updated: {caUpdatedDate}
             </span>
           </div>
           <div class="mt-3 grid grid-cols-1 gap-3 text-xs sm:grid-cols-2 lg:grid-cols-4">
             <div class="rounded-xl border border-amber-200/80 bg-white p-3 dark:border-amber-900/40 dark:bg-slate-900">
               <div class="text-[11px] font-semibold text-slate-500">२०२७ अधिसूचना · 2027 Notification</div>
               <div class="mt-1 text-base font-black text-amber-800 dark:text-amber-300">Not Yet Published</div>
-              <div class="text-[11px] text-slate-500">2027 Advt. expected late Dec 2026 (unconfirmed)</div>
+              <div class="text-[11px] text-slate-500">2027 Advt. expected late Dec 2026 (subject to circular)</div>
             </div>
             <div class="rounded-xl border border-amber-200/80 bg-white p-3 dark:border-amber-900/40 dark:bg-slate-900">
               <div class="text-[11px] font-semibold text-slate-500">पेपर १ (GS-1 Merit)</div>
               <div class="mt-1 text-sm font-bold text-slate-900 dark:text-white">100 Qs · 200 Marks · 120 Min</div>
-              <div class="text-[11px] text-slate-500">+2 / −0.50 (1/4th penalty) · Decides Mains cut-off</div>
+              <div class="text-[11px] text-slate-500">+2 / −0.50 (1/4th penalty) · Subject split varies</div>
             </div>
             <div class="rounded-xl border border-amber-200/80 bg-white p-3 dark:border-amber-900/40 dark:bg-slate-900">
               <div class="text-[11px] font-semibold text-slate-500">पेपर २ (CSAT Qualifying)</div>
@@ -287,17 +283,17 @@ const faqs = [
           </div>
         </div>
 
-        {/* Pattern Table */}
+        {/* Indicative Practice Distribution Table (NOT fixed official weightage) */}
         <div class="mt-8 overflow-hidden rounded-2xl border border-slate-200 dark:border-slate-800">
           <div class="bg-slate-100 px-4 py-2.5 text-xs font-bold text-slate-700 dark:bg-slate-800 dark:text-slate-200">
-            परीक्षेचे स्वरूप व गुणदान · Rajyaseva Prelims GS Paper 1 Pattern (200 Marks · OMR Offline)
+            अंदाजे विषयवार सराव विभागणी · Indicative Subject-Wise Practice Distribution (Based on Past Papers — Actual Weightage Varies)
           </div>
           <table class="w-full text-left text-xs">
             <thead class="border-b bg-white text-slate-500 dark:border-slate-800 dark:bg-slate-900">
               <tr>
                 <th class="p-3">विषय / Subject</th>
-                <th class="p-3 text-center">प्रश्न / Questions</th>
-                <th class="p-3 text-center">गुण / Marks</th>
+                <th class="p-3 text-center">अंदाजे सराव प्रश्न / Indicative Practice Qs</th>
+                <th class="p-3 text-center">अंदाजे गुण / Indicative Marks</th>
                 <th class="p-3 text-center">नकारात्मक / Negative</th>
               </tr>
             </thead>
@@ -307,28 +303,31 @@ const faqs = [
                   <td class="p-3 font-semibold text-slate-800 dark:text-white">
                     {row.sectionName.mr} <span class="font-normal text-slate-500">/ {row.sectionName.en}</span>
                   </td>
-                  <td class="p-3 text-center font-bold">{row.questions}</td>
-                  <td class="p-3 text-center font-bold">{row.marks}</td>
+                  <td class="p-3 text-center font-bold">~{row.questions}</td>
+                  <td class="p-3 text-center font-bold">~{row.marks}</td>
                   <td class="p-3 text-center font-bold text-rose-600">{row.negativeMarkText}</td>
                 </tr>
               ))}
               <tr class="bg-slate-50 font-bold dark:bg-slate-800/60">
-                <td class="p-3 text-slate-900 dark:text-white">एकूण / Total (GS Paper 1)</td>
+                <td class="p-3 text-slate-900 dark:text-white">अधिकृत एकूण / Official Paper 1 Total (Fixed)</td>
                 <td class="p-3 text-center">{exam.patternSummary.totalQuestions}</td>
                 <td class="p-3 text-center">{exam.patternSummary.totalMarks}</td>
                 <td class="p-3 text-center text-amber-700 dark:text-amber-400">{exam.patternSummary.durationMin} मिनिटे / Minutes</td>
               </tr>
             </tbody>
           </table>
+          <p class="border-t border-slate-100 bg-slate-50/70 px-4 py-2 text-[11px] text-slate-500 dark:border-slate-800 dark:bg-slate-900/60">
+            Note: MPSC does not prescribe fixed per-subject question counts for Paper 1—only the 100 Q / 200 Marks / 120 Min total is fixed. Actual question distribution varies by exam year.
+          </p>
         </div>
       </div>
 
-      {/* CSAT Paper 2 Dedicated Section (Critical Feature) */}
+      {/* CSAT Paper 2 Dedicated Section */}
       <section id="csat-series" class="mt-12 rounded-3xl border-2 border-indigo-500/40 bg-white p-6 shadow-md sm:p-8 dark:border-indigo-500/30 dark:bg-slate-900">
         <div class="flex flex-col justify-between gap-4 md:flex-row md:items-center">
           <div>
             <span class="inline-flex items-center gap-1.5 rounded-full bg-indigo-100 px-3 py-1 text-xs font-bold text-indigo-800 dark:bg-indigo-950 dark:text-indigo-300">
-              🎯 Paper 2 (CSAT) · 33% Qualifying Tracker (66 / 200 Marks)
+              🎯 Paper 2 (CSAT) · 33% Qualifying Tracker (66 / 200 Marks) · Digital OMR Supported
             </span>
             <h2 class="mt-2 text-2xl font-black text-slate-900 dark:text-white">
               CSAT पेपर २ संपूर्ण सराव संच · Complete CSAT Paper 2 Test Series
@@ -398,16 +397,15 @@ const faqs = [
               पूर्ण सराव चाचण्या · Full-Length GS Paper 1 &amp; PYQ-Pattern Mocks ({fullGsMocks.length} Free)
             </h2>
             <p class="mt-1 text-xs text-slate-500">
-              Original bilingual questions drawing unseen items first from our <strong>{gsTotal}-question GS Paper 1 pool</strong> (+2 / −0.50 marking).
-              {latestCaText && <> Current events updated up to <strong>{latestCaText}</strong>.</>}
+              Original bilingual questions drawing unseen items first from our <strong>{gsTotal}-question GS Paper 1 pool</strong> (+2 / −0.50 marking, Digital OMR toggle inside). Current affairs updated <strong>{caUpdatedDate}</strong>.
             </p>
           </div>
           <a
-            href="#pyq-archive"
+            href="#pyq-explorer"
             class="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-bold text-slate-700 shadow-2xs hover:border-amber-400 hover:text-amber-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200"
           >
-            <span>📜</span>
-            <span>PYQ-Pattern Mock &amp; Official PDFs ↓</span>
+            <span>🔍</span>
+            <span>Open Interactive Explorer &amp; Official PDFs ↓</span>
           </a>
         </div>
 
@@ -417,9 +415,9 @@ const faqs = [
               <div>
                 <div class="flex flex-wrap items-center justify-between gap-2">
                   <span class="rounded-full bg-amber-100 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-amber-800 dark:bg-amber-950 dark:text-amber-300">
-                    {test.id.includes('pyq') ? 'PYQ Trend Mock · 100 Qs' : `GS Paper 1 Mock ${index + 1} · ${test.questions.length} Qs`}
+                    {test.id.includes('pyq') ? 'PYQ-Pattern Trend · 100 Qs' : `GS Paper 1 Mock ${index + 1} · ${test.questions.length} Qs`}
                   </span>
-                  <span class="text-xs font-semibold text-emerald-600 dark:text-emerald-400">Free · No Login</span>
+                  <span class="text-xs font-semibold text-emerald-600 dark:text-emerald-400">Free · OMR Mode</span>
                 </div>
                 <h3 class="mt-3 text-base font-bold text-slate-900 dark:text-white">
                   {test.title.mr || test.title.en}
@@ -442,30 +440,8 @@ const faqs = [
         </div>
       </div>
 
-      {/* Daily Current Affairs Quiz Banner */}
-      {dailyCaQuiz && (
-        <section id="daily-ca" class="mt-12 rounded-3xl border border-emerald-200 bg-gradient-to-r from-emerald-50 via-white to-sky-50 p-6 shadow-sm sm:p-8 dark:border-emerald-900/50 dark:from-emerald-950/30 dark:via-slate-900 dark:to-sky-950/20">
-          <div class="flex flex-col justify-between gap-4 md:flex-row md:items-center">
-            <div>
-              <span class="inline-flex items-center gap-1.5 rounded-full bg-emerald-600 px-3 py-1 text-[11px] font-bold text-white">
-                📰 Daily Current Affairs Quiz · {latestCaText}
-              </span>
-              <h2 class="mt-2 text-xl font-black text-slate-900 dark:text-white">
-                {dailyCaQuiz.title.mr}
-              </h2>
-              <p class="mt-1 text-xs text-slate-600 dark:text-slate-300">
-                Maharashtra Governance, National Schemes, Supreme Court Verdicts, Defence, ISRO &amp; International Summits — 15 bilingual MCQs in 15 minutes with detailed explanations.
-              </p>
-            </div>
-            <a
-              href={`/mock-test/mpsc-rajyaseva/${dailyCaQuiz.slug}/`}
-              class="inline-flex shrink-0 items-center justify-center rounded-xl bg-emerald-600 px-6 py-3 text-sm font-bold text-white shadow transition hover:bg-emerald-700 active:scale-95"
-            >
-              Take Today's 15-Q CA Quiz →
-            </a>
-          </div>
-        </section>
-      )}
+      {/* Maharashtra Current Affairs Centre (with visible date, sources, topic filters, downloadable notes & archive) */}
+      <RajyasevaCurrentAffairsCentre client:load />
 
       {/* Subject-Wise GS Sectionals */}
       <MockHubSectionals
@@ -473,53 +449,68 @@ const faqs = [
         sectionals={sectionals.filter((t) => t.qualifyingPct === undefined)}
       />
 
-      {/* PYQ-Pattern Practice & Official Archive (2013-2026) */}
+      {/* Interactive PYQ-Pattern & Question Explorer */}
+      <RajyasevaPyqExplorer client:visible totalBankCount={bankTotal} examId="mpsc-rajyaseva" />
+
+      {/* Official MPSC Verbatim Question Papers & Final Answer Keys (GS-1 & CSAT Separated) */}
       <section id="pyq-archive" class="mt-12 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
         <div class="flex flex-col justify-between gap-3 md:flex-row md:items-center">
           <div>
             <h2 class="text-lg font-black text-slate-900 dark:text-white">
-              PYQ-पॅटर्न सराव व अधिकृत मागील प्रश्नपत्रिका दुवे (२०१३–२०२६) · PYQ-Pattern Practice &amp; Official MPSC PDFs
+              अधिकृत मागील प्रश्नपत्रिका व अंतिम उत्तरतालिका (२०१३–२०२६) · Official MPSC Verbatim Papers &amp; Keys
             </h2>
             <p class="mt-1 text-xs text-slate-500">
-              Our online <strong>PYQ-Pattern Mock Test</strong> features original bilingual questions modeled on 2013–2026 Rajyaseva trends (not verbatim official papers). Official verbatim MPSC PDFs are linked directly on <a href="https://mpsc.gov.in/prev_que_papers/9" target="_blank" rel="noopener nofollow" class="font-semibold text-sky-600 underline">mpsc.gov.in</a>.
+              SignResize hosts original PYQ-pattern practice questions above; official verbatim <strong>GS Paper 1</strong> and <strong>CSAT Paper 2</strong> PDFs (plus final answer keys) for 2013–2026 are published dynamically by MPSC on <code class="font-mono text-[11px]">mpsc.gov.in</code>.
             </p>
           </div>
-          <div class="flex flex-wrap gap-2">
-            <a
-              href="/mock-test/mpsc-rajyaseva/pyq-pattern-mock-test/"
-              class="rounded-xl bg-sky-600 px-4 py-2 text-xs font-bold text-white hover:bg-sky-700"
-            >
-              Launch PYQ-Pattern Mock (100 Qs) →
-            </a>
-            <a
-              href="https://mpsc.gov.in/prev_que_papers/9"
-              target="_blank"
-              rel="noopener nofollow"
-              class="rounded-xl border border-slate-300 bg-slate-50 px-4 py-2 text-xs font-bold text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
-            >
-              Official MPSC PDFs (mpsc.gov.in) ↗
-            </a>
-          </div>
+          <a
+            href="/mock-test/mpsc-rajyaseva/pyq-pattern-mock-test/"
+            class="shrink-0 rounded-xl bg-sky-600 px-4 py-2 text-xs font-bold text-white hover:bg-sky-700"
+          >
+            Launch 100-Q PYQ-Pattern Mock →
+          </a>
         </div>
 
-        <div class="mt-4 grid grid-cols-2 gap-2.5 sm:grid-cols-4 md:grid-cols-7">
-          {pyqYears.map((yr) => (
-            <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-3 text-center text-xs dark:border-slate-800 dark:bg-slate-800/40">
-              <div class="font-black text-slate-900 dark:text-white">Rajyaseva {yr}</div>
-              <div class="mt-1.5">
-                <a href="https://mpsc.gov.in/prev_que_papers/9" target="_blank" rel="noopener nofollow" class="font-semibold text-sky-600 hover:underline dark:text-sky-400">
-                  Official PDF ↗
-                </a>
-              </div>
-            </div>
-          ))}
+        <div class="mt-4 grid grid-cols-1 gap-4 md:grid-cols-3">
+          <div class="rounded-xl border border-amber-200 bg-amber-50/50 p-4 text-xs dark:border-amber-900/40 dark:bg-amber-950/20">
+            <div class="font-extrabold text-amber-950 dark:text-amber-200">📄 Official GS Paper 1 Archive (2013–2026)</div>
+            <p class="mt-1 text-slate-600 dark:text-slate-400">
+              Open MPSC’s official archive and select <em>State Services / Maharashtra Gazetted Civil Services Preliminary Examination — Paper I (General Studies)</em>.
+            </p>
+            <a href="https://mpsc.gov.in/prev_que_papers/9" target="_blank" rel="noopener nofollow" class="mt-3 inline-block font-bold text-amber-700 hover:underline dark:text-amber-400">
+              Open Official Paper I PDFs (mpsc.gov.in) ↗
+            </a>
+          </div>
+
+          <div class="rounded-xl border border-indigo-200 bg-indigo-50/50 p-4 text-xs dark:border-indigo-900/40 dark:bg-indigo-950/20">
+            <div class="font-extrabold text-indigo-950 dark:text-indigo-200">📄 Official CSAT Paper 2 Archive (2013–2026)</div>
+            <p class="mt-1 text-slate-600 dark:text-slate-400">
+              Filter by <em>State Services Preliminary Examination — Paper II (CSAT)</em> to download Marathi + English verbatim passages and aptitude sets.
+            </p>
+            <a href="https://mpsc.gov.in/prev_que_papers/9" target="_blank" rel="noopener nofollow" class="mt-3 inline-block font-bold text-indigo-700 hover:underline dark:text-indigo-400">
+              Open Official Paper II PDFs (mpsc.gov.in) ↗
+            </a>
+          </div>
+
+          <div class="rounded-xl border border-sky-200 bg-sky-50/50 p-4 text-xs dark:border-sky-900/40 dark:bg-sky-950/20">
+            <div class="font-extrabold text-sky-950 dark:text-sky-200">✅ Official Final Answer Keys (2013–2026)</div>
+            <p class="mt-1 text-slate-600 dark:text-slate-400">
+              Cross-check cancelled questions and final accepted keys directly in MPSC’s official Answer Key repository.
+            </p>
+            <a href="https://mpsc.gov.in/ans_key/10" target="_blank" rel="noopener nofollow" class="mt-3 inline-block font-bold text-sky-700 hover:underline dark:text-sky-400">
+              Open Official Answer Keys (mpsc.gov.in) ↗
+            </a>
+          </div>
         </div>
       </section>
 
-      {/* Interactive Local Study Vault: Mistake Notebook, Test History & Bookmarks */}
+      {/* Smart Revision Flashcards (1/3/7/15d Spaced Repetition) */}
+      <RajyasevaFlashcards client:load starterQuestions={sampleQuestions} examId="mpsc-rajyaseva" />
+
+      {/* Interactive Local Study Vault: Mistake Notebook, Adaptive Launcher, Test History & Bookmarks */}
       <RajyasevaPrepDashboard client:load examId="mpsc-rajyaseva" />
 
-      {/* Interactive Descriptive Mains Answer-Writing Practice */}
+      {/* Complete 7-Paper Descriptive Mains Studio & Self-Evaluation */}
       <RajyasevaMainsPractice client:load />
 
       {/* Topic-Wise Question Bank Map */}
@@ -710,11 +701,14 @@ const faqs = [
           <div class="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
             <h3 class="text-sm font-bold text-slate-900 dark:text-white">मागील वर्षांच्या प्रश्नपत्रिका · Official PYQs</h3>
             <p class="mt-1 text-xs text-slate-600 dark:text-slate-400">
-              Download official State Services previous question paper PDFs directly from MPSC.
+              Download official State Services previous question paper PDFs &amp; final keys directly from MPSC.
             </p>
             <div class="mt-3 flex flex-col gap-2 text-xs font-bold">
               <a href="https://mpsc.gov.in/prev_que_papers/9" target="_blank" rel="noopener nofollow" class="text-sky-600 hover:underline dark:text-sky-400">
                 Open mpsc.gov.in/prev_que_papers/9 ↗
+              </a>
+              <a href="https://mpsc.gov.in/ans_key/10" target="_blank" rel="noopener nofollow" class="text-emerald-700 hover:underline dark:text-emerald-400">
+                Open mpsc.gov.in/ans_key/10 ↗
               </a>
               <a href="/mock-test/mpsc-rajyaseva/csat-paper-2-mock-test-1/" class="text-indigo-700 hover:underline dark:text-indigo-400">
                 Full 80-Q CSAT Paper 2 Mock →

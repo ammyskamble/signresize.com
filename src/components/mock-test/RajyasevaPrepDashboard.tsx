@@ -34,6 +34,8 @@ export const RajyasevaPrepDashboard: React.FC<RajyasevaPrepDashboardProps> = ({
 
   useEffect(() => {
     refresh();
+    window.addEventListener('signresize:bookmark-sync', refresh);
+    return () => window.removeEventListener('signresize:bookmark-sync', refresh);
   }, [examId]);
 
   const pendingMistakes = mistakes.filter((m) => !m.mastered);
@@ -45,10 +47,25 @@ export const RajyasevaPrepDashboard: React.FC<RajyasevaPrepDashboardProps> = ({
         ? masteredMistakes
         : mistakes;
 
-  const avgAccuracy =
+  const avgAccuracyNum =
     history.length > 0
-      ? (history.reduce((s, h) => s + h.accuracyPct, 0) / history.length).toFixed(1)
-      : '—';
+      ? history.reduce((s, h) => s + h.accuracyPct, 0) / history.length
+      : null;
+  const avgAccuracy = avgAccuracyNum !== null ? avgAccuracyNum.toFixed(1) : '—';
+  const adaptiveTier =
+    avgAccuracyNum === null ? 'Moderate' : avgAccuracyNum < 50 ? 'Foundation (Easy)' : avgAccuracyNum >= 75 ? 'Advanced (Hard)' : 'Standard (Moderate)';
+  const weakSecCounts = new Map<string, number>();
+  for (const m of pendingMistakes) {
+    weakSecCounts.set(m.question.section, (weakSecCounts.get(m.question.section) || 0) + 1);
+  }
+  const topWeakSections = Array.from(weakSecCounts.entries())
+    .sort((a, b) => b[1] - a[1])
+    .map(([sec, count]) => `${sec} (${count})`)
+    .slice(0, 3);
+  const scoreImprovement =
+    history.length >= 2
+      ? Number((history[0].accuracyPct - history[1].accuracyPct).toFixed(1))
+      : null;
 
   const savedQuestions = bookmarkIds
     .map((id) => bookmarkSnapshots[id])
@@ -93,6 +110,36 @@ export const RajyasevaPrepDashboard: React.FC<RajyasevaPrepDashboardProps> = ({
             <div className="text-base font-black text-rose-600">{pendingMistakes.length}</div>
           </div>
         </div>
+      </div>
+
+      {/* Smart Adaptive Weak-Topic Mock Launcher */}
+      <div className="mt-5 flex flex-col justify-between gap-4 rounded-2xl border border-indigo-200 bg-indigo-50/50 p-4 text-xs sm:flex-row sm:items-center dark:border-indigo-900/50 dark:bg-indigo-950/20">
+        <div>
+          <div className="flex flex-wrap items-center gap-2">
+            <span className="rounded-full bg-indigo-600 px-2.5 py-0.5 text-[10px] font-bold text-white">
+              🧠 Smart Adaptive Practice (25 Qs · 30 Min)
+            </span>
+            <span className="font-bold text-indigo-900 dark:text-indigo-200">
+              Tier: {adaptiveTier}
+            </span>
+            {scoreImprovement !== null && (
+              <span className={`font-bold ${scoreImprovement >= 0 ? 'text-emerald-700 dark:text-emerald-400' : 'text-rose-600'}`}>
+                Latest Δ Accuracy: {scoreImprovement >= 0 ? `+${scoreImprovement}%` : `${scoreImprovement}%`}
+              </span>
+            )}
+          </div>
+          <p className="mt-1 text-slate-600 dark:text-slate-300">
+            {topWeakSections.length > 0
+              ? `Targeting your weak areas: ${topWeakSections.join(', ')}. Difficulty scales automatically as your accuracy rises.`
+              : 'Automatically identifies your weak GS subjects from your Mistake Notebook and scales difficulty as your accuracy improves.'}
+          </p>
+        </div>
+        <a
+          href={`/mock-test/${examId}/gs-paper-1-mock-test-1/?adaptive=1`}
+          className="inline-flex shrink-0 items-center justify-center rounded-xl bg-indigo-600 px-4 py-2.5 text-xs font-bold text-white shadow hover:bg-indigo-700"
+        >
+          Launch Adaptive Test →
+        </a>
       </div>
 
       {/* Tabs */}
@@ -354,7 +401,10 @@ export const RajyasevaPrepDashboard: React.FC<RajyasevaPrepDashboardProps> = ({
                     </span>
                     <button
                       type="button"
-                      onClick={() => setBookmarkIds(removeBookmarkById(examId, q.id))}
+                      onClick={() => {
+                        setBookmarkIds(removeBookmarkById(examId, q.id));
+                        window.dispatchEvent(new Event('signresize:bookmark-sync'));
+                      }}
                       className="rounded px-2 py-0.5 text-slate-500 hover:text-rose-600"
                     >
                       Remove ✕

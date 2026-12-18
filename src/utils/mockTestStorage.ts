@@ -16,6 +16,16 @@ import { getCategories } from '../components/mock-test/mockI18n';
 const ATTEMPT_PREFIX = 'signresize_mock_attempt_';
 const HISTORY_KEY = 'signresize_mock_history';
 
+function safeSetLocalStorage(key: string, value: string): boolean {
+  if (typeof window === 'undefined') return false;
+  try {
+    window.localStorage.setItem(key, value);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 export function getAttemptStorageKey(testId: string): string {
   return `${ATTEMPT_PREFIX}${testId}`;
 }
@@ -137,10 +147,10 @@ export function getMistakeNotebook(examId: string): MistakeNotebookItem[] {
 
 function writeMistakeNotebook(examId: string, items: MistakeNotebookItem[]): void {
   if (typeof window === 'undefined') return;
-  try {
-    window.localStorage.setItem(`${MISTAKE_PREFIX}${examId}`, JSON.stringify(items.slice(0, 250)));
-  } catch (err) {
-    console.error('Failed to save mistake notebook', err);
+  const key = `${MISTAKE_PREFIX}${examId}`;
+  // Retry with a smaller cap if browser storage quota is nearly full.
+  for (const limit of [250, 120, 50]) {
+    if (safeSetLocalStorage(key, JSON.stringify(items.slice(0, limit)))) return;
   }
 }
 
@@ -231,21 +241,28 @@ export function getBookmarkSnapshots(examId: string): Record<string, Question> {
 
 export function saveBookmarkSnapshot(examId: string, question: Question): void {
   if (typeof window === 'undefined') return;
-  try {
-    const snapshots = getBookmarkSnapshots(examId);
-    snapshots[question.id] = question;
-    window.localStorage.setItem(
-      `${BOOKMARK_SNAPSHOT_PREFIX}${examId}`,
-      JSON.stringify(snapshots)
-    );
-  } catch {}
+  const snapshots = getBookmarkSnapshots(examId);
+  snapshots[question.id] = question;
+  const key = `${BOOKMARK_SNAPSHOT_PREFIX}${examId}`;
+  if (safeSetLocalStorage(key, JSON.stringify(snapshots))) return;
+
+  // Trim oldest snapshot entries if storage quota is tight
+  const keys = Object.keys(snapshots);
+  const trimmed: Record<string, Question> = {};
+  for (const k of keys.slice(-80)) {
+    trimmed[k] = snapshots[k];
+  }
+  safeSetLocalStorage(key, JSON.stringify(trimmed));
 }
 
 export function removeBookmarkById(examId: string, questionId: string): string[] {
   const next = getBookmarks(examId).filter((id) => id !== questionId);
-  try {
-    window.localStorage.setItem(`${BOOKMARK_PREFIX}${examId}`, JSON.stringify(next));
-  } catch {}
+  safeSetLocalStorage(`${BOOKMARK_PREFIX}${examId}`, JSON.stringify(next));
+  const snapshots = getBookmarkSnapshots(examId);
+  if (snapshots[questionId]) {
+    delete snapshots[questionId];
+    safeSetLocalStorage(`${BOOKMARK_SNAPSHOT_PREFIX}${examId}`, JSON.stringify(snapshots));
+  }
   return next;
 }
 

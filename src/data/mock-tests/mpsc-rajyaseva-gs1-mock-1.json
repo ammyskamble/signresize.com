@@ -3087,8 +3087,8 @@
       "difficulty": "moderate",
       "pyqStyle": "MPSC Rajyaseva 2026-style",
       "text": {
-        "en": "Which provision is included in Maharashtra's Anti-Paper Leak Bill (Prevention of Unfair Means in Public Examinations) passed in 2026 to deter examination malpractices?",
-        "mr": "सार्वजनिक परीक्षांमधील पेपरफुटी व गैरप्रकार रोखण्यासाठी महाराष्ट्राने २०२६ मध्ये मंजूर केलेल्या पेपरफुटी प्रतिबंधक विधेयकात कोणत्या कडक शिक्षेची तरतूद आहे?"
+        "en": "Which provision is included in Maharashtra's Anti-Paper Leak Amendment Bill (Prevention of Unfair Means in Public Examinations), passed by the Legislative Assembly in December 2026?",
+        "mr": "सार्वजनिक परीक्षांमधील पेपरफुटी व गैरप्रकार रोखण्यासाठी डिसेंबर २०२६ मध्ये महाराष्ट्र विधानसभेने मंजूर केलेल्या पेपरफुटी प्रतिबंधक सुधारणा विधेयकात कोणत्या कडक शिक्षेची तरतूद आहे?"
       },
       "options": {
         "en": [
@@ -3106,8 +3106,8 @@
       },
       "answer": 1,
       "solution": {
-        "en": "Passed by the Maharashtra Legislature in 2026, the stringent anti-paper leak law prescribes 7–10 years jail and at least ₹10 crore penalty for organised paper-leak groups, and strict prison/fine up to ₹50 lakh for individual offenders.",
-        "mr": "२०२६ मध्ये महाराष्ट्र विधिमंडळाने मंजूर केलेल्या पेपरफुटी प्रतिबंधक विधेयकात संघटित गुन्हेगारी टोळ्यांसाठी ७–१० वर्षे कैद व किमान ₹१० कोटी दंड, तसेच वैयक्तिक दोषींना ₹५० लाखांपर्यंत दंडाची तरतूद आहे."
+        "en": "Passed by the Maharashtra Legislative Assembly on 10 December 2026 (pending Legislative Council approval as of 18 December 2026), the stringent anti-paper-leak amendment bill prescribes 7–10 years jail and at least ₹10 crore penalty for organised paper-leak groups, and up to ₹50 lakh fine for individual offenders.",
+        "mr": "१० डिसेंबर २०२६ रोजी महाराष्ट्र विधानसभेने मंजूर केलेल्या (१८ डिसेंबर २०२६ पर्यंत विधान परिषदेच्या मंजुरीच्या प्रतीक्षेत असलेल्या) पेपरफुटी प्रतिबंधक सुधारणा विधेयकात संघटित गुन्हेगारी टोळ्यांसाठी ७–१० वर्षे कैद व किमान ₹१० कोटी दंड, तसेच वैयक्तिक दोषींना ₹५० लाखांपर्यंत दंडाची तरतूद आहे."
       },
       "asOf": "2026-12"
     },
@@ -3554,7 +3554,7 @@
         ],
         "mr": [
           "पूर्व परीक्षा पेपर १ पूर्णपणे रद्द करणे",
-          "CSAT मध्ये ५०% मराठी अनिवार्य करणे",
+          "CSAT पेपर २ मध्ये ५०% भारांशासह मराठी अनिवार्य करणे",
           "२०२७ पासून सुधारित मुख्य परीक्षा पध्दतीतून वैकल्पिक विषय (Optional Subject) काढून मुलाखत गुणांत सुधारणा करणे",
           "मुख्य परीक्षा केवळ ५० बहुपर्यायी प्रश्नांची करणे"
         ]

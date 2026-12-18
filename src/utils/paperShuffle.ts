@@ -8,7 +8,7 @@ import type { PaperOrder, Question, TestManifest } from '../types/mockTest';
  * "12", "₹2,100" or "2 : 1" are shuffled.
  */
 const ORDER_DEPENDENT =
-  /\b(above|below|both|neither|none|all three|all four|all of|only one|only two|only three|pairs?)\b|^\d\s*[-–,]\s*\w|\d\s+and\s+\d/i;
+  /\b(above|below|both|neither|none|all three|all four|all of|only one|only two|only three|pairs?)\b|\bonly\s+(I|II|III|IV|\d)\b|\b(I|II|III|IV|\d)\s+only\b|^\d\s*[-–,]\s*\w|\d\s+and\s+\d/i;
 
 const DIFFICULTY_RANK: Record<Question['difficulty'], number> = { easy: 0, moderate: 1, hard: 2 };
 

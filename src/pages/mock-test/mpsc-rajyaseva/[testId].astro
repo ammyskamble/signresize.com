@@ -124,12 +124,15 @@ const canonicalUrl = `https://signresize.in/mock-test/mpsc-rajyaseva/${manifest.
 
         <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
           <div class="rounded-xl border border-slate-100 bg-slate-50 p-3.5 dark:border-slate-800 dark:bg-slate-800/40">
-            <h3 class="font-bold text-slate-800 dark:text-slate-200">विषय व प्रश्न विभागणी · Sections Covered</h3>
+            <h3 class="font-bold text-slate-800 dark:text-slate-200">सराव प्रश्न विभागणी (अंदाजे) · Practice Sections (Indicative)</h3>
             <ul class="mt-1.5 list-inside list-disc space-y-1">
               {manifest.sections.map((sec) => (
                 <li>{sec.name.mr} ({sec.name.en}) — {sec.questionCount} Qs</li>
               ))}
             </ul>
+            {!isCsatPaper && (
+              <p class="mt-2 text-[11px] text-slate-500">Note: MPSC does not fix subject-wise question counts for Paper 1; counts above are indicative practice splits.</p>
+            )}
           </div>
           <div class="rounded-xl border border-amber-200 bg-amber-50/60 p-3.5 dark:border-amber-900/40 dark:bg-amber-950/20">
             <h3 class="font-bold text-amber-950 dark:text-amber-200">Rajyaseva 2027 Status (Checked 12 Dec 2026)</h3>

@@ -50,7 +50,7 @@
       "id": "mpsc-csat1-q001",
       "section": "comprehension",
       "group": "csat1-p1",
-      "topic": "passage-inference",
+      "topic": "passage-watershed",
       "topicName": {
         "en": "Comprehension: Watershed & Agriculture",
         "mr": "आकलन: पाणलोट क्षेत्र व शेती"
@@ -84,7 +84,7 @@
       "id": "mpsc-csat1-q002",
       "section": "comprehension",
       "group": "csat1-p1",
-      "topic": "passage-inference",
+      "topic": "passage-watershed",
       "topicName": {
         "en": "Comprehension: Watershed & Agriculture",
         "mr": "आकलन: पाणलोट क्षेत्र व शेती"
@@ -118,7 +118,7 @@
       "id": "mpsc-csat1-q003",
       "section": "comprehension",
       "group": "csat1-p1",
-      "topic": "passage-inference",
+      "topic": "passage-watershed",
       "topicName": {
         "en": "Comprehension: Watershed & Agriculture",
         "mr": "आकलन: पाणलोट क्षेत्र व शेती"
@@ -152,7 +152,7 @@
       "id": "mpsc-csat1-q004",
       "section": "comprehension",
       "group": "csat1-p1",
-      "topic": "passage-assumption",
+      "topic": "passage-watershed",
       "topicName": {
         "en": "Comprehension: Watershed & Agriculture",
         "mr": "आकलन: पाणलोट क्षेत्र व शेती"
@@ -186,7 +186,7 @@
       "id": "mpsc-csat1-q005",
       "section": "comprehension",
       "group": "csat1-p1",
-      "topic": "passage-title",
+      "topic": "passage-watershed",
       "topicName": {
         "en": "Comprehension: Watershed & Agriculture",
         "mr": "आकलन: पाणलोट क्षेत्र व शेती"
@@ -220,7 +220,7 @@
       "id": "mpsc-csat1-q006",
       "section": "comprehension",
       "group": "csat1-p2",
-      "topic": "passage-inference",
+      "topic": "passage-ai-governance",
       "topicName": {
         "en": "Comprehension: AI & Public Governance",
         "mr": "आकलन: कृत्रिम बुद्धिमत्ता व प्रशासन"
@@ -254,7 +254,7 @@
       "id": "mpsc-csat1-q007",
       "section": "comprehension",
       "group": "csat1-p2",
-      "topic": "passage-inference",
+      "topic": "passage-ai-governance",
       "topicName": {
         "en": "Comprehension: AI & Public Governance",
         "mr": "आकलन: कृत्रिम बुद्धिमत्ता व प्रशासन"
@@ -288,7 +288,7 @@
       "id": "mpsc-csat1-q008",
       "section": "comprehension",
       "group": "csat1-p2",
-      "topic": "passage-inference",
+      "topic": "passage-ai-governance",
       "topicName": {
         "en": "Comprehension: AI & Public Governance",
         "mr": "आकलन: कृत्रिम बुद्धिमत्ता व प्रशासन"
@@ -322,7 +322,7 @@
       "id": "mpsc-csat1-q009",
       "section": "comprehension",
       "group": "csat1-p2",
-      "topic": "passage-inference",
+      "topic": "passage-ai-governance",
       "topicName": {
         "en": "Comprehension: AI & Public Governance",
         "mr": "आकलन: कृत्रिम बुद्धिमत्ता व प्रशासन"
@@ -356,7 +356,7 @@
       "id": "mpsc-csat1-q010",
       "section": "comprehension",
       "group": "csat1-p2",
-      "topic": "passage-tone",
+      "topic": "passage-ai-governance",
       "topicName": {
         "en": "Comprehension: AI & Public Governance",
         "mr": "आकलन: कृत्रिम बुद्धिमत्ता व प्रशासन"
@@ -390,7 +390,7 @@
       "id": "mpsc-csat1-q011",
       "section": "comprehension",
       "group": "csat1-p3",
-      "topic": "passage-inference",
+      "topic": "passage-western-ghats",
       "topicName": {
         "en": "Comprehension: Western Ghats Ecology",
         "mr": "आकलन: पश्चिम घाट पर्यावरण"
@@ -424,7 +424,7 @@
       "id": "mpsc-csat1-q012",
       "section": "comprehension",
       "group": "csat1-p3",
-      "topic": "passage-inference",
+      "topic": "passage-western-ghats",
       "topicName": {
         "en": "Comprehension: Western Ghats Ecology",
         "mr": "आकलन: पश्चिम घाट पर्यावरण"
@@ -458,7 +458,7 @@
       "id": "mpsc-csat1-q013",
       "section": "comprehension",
       "group": "csat1-p3",
-      "topic": "passage-fact",
+      "topic": "passage-western-ghats",
       "topicName": {
         "en": "Comprehension: Western Ghats Ecology",
         "mr": "आकलन: पश्चिम घाट पर्यावरण"
@@ -492,7 +492,7 @@
       "id": "mpsc-csat1-q014",
       "section": "comprehension",
       "group": "csat1-p3",
-      "topic": "passage-assumption",
+      "topic": "passage-western-ghats",
       "topicName": {
         "en": "Comprehension: Western Ghats Ecology",
         "mr": "आकलन: पश्चिम घाट पर्यावरण"
@@ -526,7 +526,7 @@
       "id": "mpsc-csat1-q015",
       "section": "comprehension",
       "group": "csat1-p3",
-      "topic": "passage-inference",
+      "topic": "passage-western-ghats",
       "topicName": {
         "en": "Comprehension: Western Ghats Ecology",
         "mr": "आकलन: पश्चिम घाट पर्यावरण"
@@ -560,7 +560,7 @@
       "id": "mpsc-csat1-q016",
       "section": "comprehension",
       "group": "csat1-p4",
-      "topic": "passage-inference",
+      "topic": "passage-urban-mobility",
       "topicName": {
         "en": "Comprehension: Urban Mobility & Cities",
         "mr": "आकलन: नागरी वाहतूक व शहरे"
@@ -594,7 +594,7 @@
       "id": "mpsc-csat1-q017",
       "section": "comprehension",
       "group": "csat1-p4",
-      "topic": "passage-inference",
+      "topic": "passage-urban-mobility",
       "topicName": {
         "en": "Comprehension: Urban Mobility & Cities",
         "mr": "आकलन: नागरी वाहतूक व शहरे"
@@ -628,7 +628,7 @@
       "id": "mpsc-csat1-q018",
       "section": "comprehension",
       "group": "csat1-p4",
-      "topic": "passage-inference",
+      "topic": "passage-urban-mobility",
       "topicName": {
         "en": "Comprehension: Urban Mobility & Cities",
         "mr": "आकलन: नागरी वाहतूक व शहरे"
@@ -662,7 +662,7 @@
       "id": "mpsc-csat1-q019",
       "section": "comprehension",
       "group": "csat1-p4",
-      "topic": "passage-inference",
+      "topic": "passage-urban-mobility",
       "topicName": {
         "en": "Comprehension: Urban Mobility & Cities",
         "mr": "आकलन: नागरी वाहतूक व शहरे"
@@ -696,7 +696,7 @@
       "id": "mpsc-csat1-q020",
       "section": "comprehension",
       "group": "csat1-p4",
-      "topic": "passage-inference",
+      "topic": "passage-urban-mobility",
       "topicName": {
         "en": "Comprehension: Urban Mobility & Cities",
         "mr": "आकलन: नागरी वाहतूक व शहरे"
@@ -730,7 +730,7 @@
       "id": "mpsc-csat1-q021",
       "section": "comprehension",
       "group": "csat1-p5",
-      "topic": "passage-inference",
+      "topic": "passage-cooperatives",
       "topicName": {
         "en": "Comprehension: Cooperative Economy",
         "mr": "आकलन: सहकार चळवळ व ग्रामीण अर्थकारण"
@@ -764,7 +764,7 @@
       "id": "mpsc-csat1-q022",
       "section": "comprehension",
       "group": "csat1-p5",
-      "topic": "passage-inference",
+      "topic": "passage-cooperatives",
       "topicName": {
         "en": "Comprehension: Cooperative Economy",
         "mr": "आकलन: सहकार चळवळ व ग्रामीण अर्थकारण"
@@ -798,7 +798,7 @@
       "id": "mpsc-csat1-q023",
       "section": "comprehension",
       "group": "csat1-p5",
-      "topic": "passage-inference",
+      "topic": "passage-cooperatives",
       "topicName": {
         "en": "Comprehension: Cooperative Economy",
         "mr": "आकलन: सहकार चळवळ व ग्रामीण अर्थकारण"
@@ -832,7 +832,7 @@
       "id": "mpsc-csat1-q024",
       "section": "comprehension",
       "group": "csat1-p5",
-      "topic": "passage-assumption",
+      "topic": "passage-cooperatives",
       "topicName": {
         "en": "Comprehension: Cooperative Economy",
         "mr": "आकलन: सहकार चळवळ व ग्रामीण अर्थकारण"
@@ -866,7 +866,7 @@
       "id": "mpsc-csat1-q025",
       "section": "comprehension",
       "group": "csat1-p5",
-      "topic": "passage-inference",
+      "topic": "passage-cooperatives",
       "topicName": {
         "en": "Comprehension: Cooperative Economy",
         "mr": "आकलन: सहकार चळवळ व ग्रामीण अर्थकारण"
@@ -900,7 +900,7 @@
       "id": "mpsc-csat1-q026",
       "section": "comprehension",
       "group": "csat1-p6",
-      "topic": "passage-inference",
+      "topic": "passage-constitutional-morality",
       "topicName": {
         "en": "Comprehension: Constitutional Morality",
         "mr": "आकलन: संवैधानिक नैतिकता व शिक्षण"
@@ -934,7 +934,7 @@
       "id": "mpsc-csat1-q027",
       "section": "comprehension",
       "group": "csat1-p6",
-      "topic": "passage-inference",
+      "topic": "passage-constitutional-morality",
       "topicName": {
         "en": "Comprehension: Constitutional Morality",
         "mr": "आकलन: संवैधानिक नैतिकता व शिक्षण"
@@ -968,7 +968,7 @@
       "id": "mpsc-csat1-q028",
       "section": "comprehension",
       "group": "csat1-p6",
-      "topic": "passage-inference",
+      "topic": "passage-constitutional-morality",
       "topicName": {
         "en": "Comprehension: Constitutional Morality",
         "mr": "आकलन: संवैधानिक नैतिकता व शिक्षण"
@@ -1002,7 +1002,7 @@
       "id": "mpsc-csat1-q029",
       "section": "comprehension",
       "group": "csat1-p6",
-      "topic": "passage-assumption",
+      "topic": "passage-constitutional-morality",
       "topicName": {
         "en": "Comprehension: Constitutional Morality",
         "mr": "आकलन: संवैधानिक नैतिकता व शिक्षण"
@@ -1036,7 +1036,7 @@
       "id": "mpsc-csat1-q030",
       "section": "comprehension",
       "group": "csat1-p6",
-      "topic": "passage-title",
+      "topic": "passage-constitutional-morality",
       "topicName": {
         "en": "Comprehension: Constitutional Morality",
         "mr": "आकलन: संवैधानिक नैतिकता व शिक्षण"

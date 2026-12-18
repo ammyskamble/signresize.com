@@ -358,10 +358,14 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
 
           {/* Category Dropdown */}
           <div className="flex items-center gap-2">
-            <span className="text-xs font-semibold text-slate-600 dark:text-slate-300">
+            <label
+              htmlFor="mock-result-category-select"
+              className="text-xs font-semibold text-slate-600 dark:text-slate-300"
+            >
               {tr(lang, 'Category:', 'श्रेणी (Category):', 'प्रवर्ग:')}
-            </span>
+            </label>
             <select
+              id="mock-result-category-select"
               value={selectedCategory}
               onChange={(e) => setSelectedCategory(e.target.value)}
               className="rounded-lg border border-slate-300 bg-slate-50 px-3 py-1.5 text-xs font-bold text-slate-800 dark:border-slate-700 dark:bg-slate-800 dark:text-white"
@@ -554,6 +558,9 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
               const chosen = resp?.chosenOption;
               const isCorrect = chosen === q.answer;
               const isUnattempted = chosen === null || chosen === undefined;
+              const secDef = manifest.sections.find((sec) => sec.id === q.section);
+              const qPos = secDef?.marksPerCorrect ?? manifest.marksPerCorrect;
+              const qNeg = secDef?.negativeMark ?? manifest.negativeMark;
 
               return (
                 <div
@@ -600,16 +607,18 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
                         className={`font-bold ${
                           isCorrect
                             ? 'text-emerald-600'
-                            : isUnattempted
+                            : isUnattempted || qNeg === 0
                               ? 'text-slate-500'
                               : 'text-rose-600'
                         }`}
                       >
                         {isCorrect
-                          ? `${plusMark} ${tr(lang, 'Marks', 'अंक', 'गुण')}`
+                          ? `+${fmtMark(qPos)} ${tr(lang, 'Marks', 'अंक', 'गुण')}`
                           : isUnattempted
                             ? tr(lang, 'Skipped (0)', 'छोड़ा (0)', 'सोडला (0)')
-                            : `${minusMark} ${tr(lang, 'Negative', 'नकारात्मक', 'नकारात्मक')}`}
+                            : qNeg === 0
+                              ? tr(lang, '0 Negative', '0 नकारात्मक', '0 नकारात्मक')
+                              : `-${fmtMark(qNeg)} ${tr(lang, 'Negative', 'नकारात्मक', 'नकारात्मक')}`}
                       </span>
                     </div>
                   </div>

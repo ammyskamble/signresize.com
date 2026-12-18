@@ -20,10 +20,13 @@ import {
   markQuestionsSeen,
   recordMistakesFromSubmission,
   saveBookmarkSnapshot,
+  getMistakeNotebook,
+  getAttemptHistoryByExam,
 } from '../../utils/mockTestStorage';
 import { createPaperOrder, applyPaperOrder } from '../../utils/paperShuffle';
 import { loadQuestionPool, hasQuestionBank, poolKey } from '../../utils/questionPool';
 import { TcsIonPalette } from './TcsIonPalette';
+import { DigitalOmrSheet } from './DigitalOmrSheet';
 import {
   InstructionsModal,
   QuestionPaperModal,
@@ -69,6 +72,7 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
       ...electiveManifest,
       sections,
       questions: customSubset,
+      omitCutoffComparison: true,
       durationMin: Math.max(
         5,
         Math.round((customSubset.length / Math.max(1, electiveManifest.questions.length)) * electiveManifest.durationMin)
@@ -104,6 +108,15 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
   const [showQuestionPaper, setShowQuestionPaper] = useState<boolean>(false);
   const [showSubmitConfirm, setShowSubmitConfirm] = useState<boolean>(false);
   const [isPaletteOpenMobile, setIsPaletteOpenMobile] = useState<boolean>(false);
+  const [omrMode, setOmrMode] = useState<boolean>(false);
+  const [isAdaptiveMode, setIsAdaptiveMode] = useState<boolean>(() => {
+    if (typeof window === 'undefined') return false;
+    return new URLSearchParams(window.location.search).get('adaptive') === '1';
+  });
+  const [adaptiveSummary, setAdaptiveSummary] = useState<{
+    tier: 'easy' | 'moderate' | 'hard';
+    weakSections: string[];
+  } | null>(null);
   const [isPaused, setIsPaused] = useState<boolean>(false);
   const [isFullscreen, setIsFullscreen] = useState<boolean>(false);
   const [bookmarkedIds, setBookmarkedIds] = useState<string[]>(() => {
@@ -181,6 +194,59 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
     const eligiblePool = authoredManifest.hasElectiveLanguage
       ? questions.filter((q) => !q.langVariant || q.langVariant === electiveLang)
       : questions;
+
+    if (isAdaptiveMode && eligiblePool.length >= 15) {
+      const mistakes = getMistakeNotebook(authoredManifest.exam).filter((m) => !m.mastered);
+      const history = getAttemptHistoryByExam(authoredManifest.exam);
+      const avgAcc =
+        history.length > 0
+          ? history.reduce((sum, h) => sum + h.accuracyPct, 0) / history.length
+          : 55;
+      const tier: 'easy' | 'moderate' | 'hard' =
+        avgAcc < 50 ? 'easy' : avgAcc >= 75 ? 'hard' : 'moderate';
+      const weakSecCounts = new Map<string, number>();
+      for (const m of mistakes) {
+        weakSecCounts.set(m.question.section, (weakSecCounts.get(m.question.section) || 0) + 1);
+      }
+      const weakSections = Array.from(weakSecCounts.entries())
+        .sort((a, b) => b[1] - a[1])
+        .map(([sec]) => sec)
+        .slice(0, 3);
+      const { lastSeen } = getSeenQuestions(poolKey(authoredManifest));
+      const scored = [...eligiblePool].sort((a, b) => {
+        const aWeak = weakSections.includes(a.section) ? 0 : 1;
+        const bWeak = weakSections.includes(b.section) ? 0 : 1;
+        if (aWeak !== bWeak) return aWeak - bWeak;
+        const aTier = a.difficulty === tier ? 0 : 1;
+        const bTier = b.difficulty === tier ? 0 : 1;
+        if (aTier !== bTier) return aTier - bTier;
+        return (lastSeen[a.id] ?? -1) - (lastSeen[b.id] ?? -1);
+      });
+      const adaptiveQs = scored.slice(0, Math.min(25, scored.length));
+      markQuestionsSeen(poolKey(authoredManifest), adaptiveQs.map((q) => q.id));
+      const initResp: Record<string, CandidateResponse> = {};
+      adaptiveQs.forEach((q, idx) => {
+        initResp[q.id] = {
+          chosenOption: null,
+          state: idx === 0 ? 'NOT_ANSWERED' : 'NOT_VISITED',
+          timeSpentSec: 0,
+        };
+      });
+      setAdaptiveSummary({ tier, weakSections });
+      setCustomSubset(adaptiveQs);
+      setPaperOrder(null);
+      setPool(eligiblePool);
+      setFinalResult(null);
+      setIsPaused(false);
+      setResponses(initResp);
+      setCurrentSectionId(adaptiveQs[0]?.section || manifest.sections[0]?.id || 'history');
+      setCurrentQuestionIndex(0);
+      setRemainingSec(30 * 60);
+      setActiveLang(defaultLanguage);
+      setPhase('running');
+      return;
+    }
+
     const order = createPaperOrder(
       electiveManifest,
       eligiblePool,
@@ -269,8 +335,22 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
 
     // Older saves have no paperOrder: their answers refer to the authored paper.
     // If a saved question no longer exists, the attempt can't be restored, so start fresh.
-    if (saved.paperOrder && !applyPaperOrder(resumedManifest, saved.paperOrder, eligiblePool)) {
-      return startFreshTest();
+    if (saved.customSubsetIds?.length) {
+      const subsetMap = new Map(eligiblePool.map((q) => [q.id, q]));
+      const restoredSubset = saved.customSubsetIds
+        .map((id) => subsetMap.get(id))
+        .filter((q): q is Question => Boolean(q));
+      if (restoredSubset.length !== saved.customSubsetIds.length) {
+        return startFreshTest();
+      }
+      setCustomSubset(restoredSubset);
+      setPaperOrder(null);
+    } else {
+      if (saved.paperOrder && !applyPaperOrder(resumedManifest, saved.paperOrder, eligiblePool)) {
+        return startFreshTest();
+      }
+      setCustomSubset(null);
+      setPaperOrder(saved.paperOrder ?? null);
     }
 
     totalElapsedRef.current =
@@ -278,7 +358,7 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
       Object.values(saved.responses).reduce((sum, r) => sum + (r.timeSpentSec || 0), 0);
 
     setPool(eligiblePool);
-    setPaperOrder(saved.paperOrder ?? null);
+    setOmrMode(Boolean(saved.omrMode));
     setResponses(saved.responses);
     setCurrentSectionId(saved.currentSectionId);
     setCurrentQuestionIndex(saved.currentQuestionIndex);
@@ -374,9 +454,11 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
       isSubmitted: false,
       electiveLang: authoredManifest.hasElectiveLanguage ? electiveLang : undefined,
       elapsedSec: totalElapsedRef.current,
+      customSubsetIds: customSubset ? customSubset.map((q) => q.id) : undefined,
+      omrMode: omrMode || undefined,
     };
     saveAttempt(attemptState);
-  }, [phase, paperOrder, remainingSec, currentSectionId, currentQuestionIndex, responses, activeLang, electiveLang]);
+  }, [phase, paperOrder, customSubset, omrMode, remainingSec, currentSectionId, currentQuestionIndex, responses, activeLang, electiveLang]);
 
   // Navigate to Question
   const goToQuestion = (index: number) => {
@@ -498,15 +580,31 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
     }));
   };
 
+  // Digital OMR Bubble Click (marks ANSWERED directly & jumps to question)
+  const handleOmrBubble = (qIdx: number, optionIndex: number) => {
+    const targetQ = manifest.questions[qIdx];
+    if (!targetQ) return;
+    setResponses((prev) => ({
+      ...prev,
+      [targetQ.id]: {
+        ...prev[targetQ.id],
+        chosenOption: optionIndex,
+        state: 'ANSWERED',
+      },
+    }));
+    setCurrentSectionId(targetQ.section);
+    setCurrentQuestionIndex(qIdx);
+  };
+
   // Final Submit
   const handleFinalSubmit = () => {
-    const totalTimeSpentSec = manifest.sectionalTiming
+    const totalTimeSpentSec = manifest.sectionalTiming || customSubset
       ? Math.max(
           1,
           totalElapsedRef.current ||
             Object.values(responses).reduce((sum, r) => sum + (r.timeSpentSec || 0), 0)
         )
-      : manifest.durationMin * 60 - remainingSec;
+      : Math.max(1, manifest.durationMin * 60 - remainingSec);
     const computedResult = calculateTestResult(manifest, responses, totalTimeSpentSec);
 
     setFinalResult(computedResult);
@@ -547,6 +645,8 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
       result: computedResult,
       electiveLang: authoredManifest.hasElectiveLanguage ? electiveLang : undefined,
       elapsedSec: totalTimeSpentSec,
+      customSubsetIds: customSubset ? customSubset.map((q) => q.id) : undefined,
+      omrMode: omrMode || undefined,
     });
   };
 
@@ -629,10 +729,14 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
             {/* Language Preference */}
             <div className="flex flex-wrap items-center gap-3">
               <div className="flex items-center gap-2">
-                <label className="text-xs font-semibold text-slate-600 dark:text-slate-300">
+                <label
+                  htmlFor="mock-default-language"
+                  className="text-xs font-semibold text-slate-600 dark:text-slate-300"
+                >
                   {tr(defaultLanguage, 'Default Language:', 'डिफ़ॉल्ट भाषा:', 'प्रश्नांची भाषा:')}
                 </label>
                 <select
+                  id="mock-default-language"
                   value={defaultLanguage}
                   onChange={(e) => {
                     const val = e.target.value as MockLang;
@@ -649,10 +753,14 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
 
               {authoredManifest.hasElectiveLanguage && (
                 <div className="flex items-center gap-2 rounded-lg border border-sky-200 bg-sky-50/70 px-3 py-1.5 dark:border-sky-800 dark:bg-sky-950/30">
-                  <label className="text-xs font-bold text-sky-900 dark:text-sky-200">
+                  <label
+                    htmlFor="mock-elective-language"
+                    className="text-xs font-bold text-sky-900 dark:text-sky-200"
+                  >
                     {tr(defaultLanguage, 'Language Section (Section 4):', 'भाषा अनुभाग (खंड 4):', 'भाषा विभाग (विभाग 4):')}
                   </label>
                   <select
+                    id="mock-elective-language"
                     value={electiveLang}
                     onChange={(e) => setElectiveLang(e.target.value as 'en' | 'hi')}
                     className="rounded border border-sky-300 bg-white px-2.5 py-1 text-xs font-bold text-slate-900 dark:border-sky-700 dark:bg-slate-800 dark:text-white"
@@ -666,7 +774,27 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
           </div>
 
           {/* Resume Incomplete Attempt Prompt */}
-          {hasSavedAttempt && (
+          {isAdaptiveMode && (
+            <div className="mt-6 rounded-xl border border-indigo-300 bg-indigo-50 p-4 text-xs text-indigo-950 dark:border-indigo-900 dark:bg-indigo-950/40 dark:text-indigo-200">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <span className="font-extrabold">🧠 Smart Adaptive Practice Mode Active (25 Qs · 30 Min)</span>
+                  <p className="mt-1">
+                    Automatically selects questions from your weakest Mistake Notebook sections and scales difficulty based on your recent test accuracy.
+                  </p>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => setIsAdaptiveMode(false)}
+                  className="rounded-lg border border-indigo-300 bg-white px-3 py-1 font-bold text-indigo-900 dark:border-indigo-700 dark:bg-slate-900 dark:text-indigo-200"
+                >
+                  Switch to Full {authoredManifest.questions.length}-Q Test
+                </button>
+              </div>
+            </div>
+          )}
+
+          {hasSavedAttempt && !isAdaptiveMode && (
             <div className="mt-6 flex flex-col items-start justify-between gap-4 rounded-xl border border-amber-300 bg-amber-50 p-4 sm:flex-row sm:items-center dark:border-amber-900 dark:bg-amber-950/40">
               <div className="flex items-center gap-3">
                 <span className="text-2xl">💾</span>
@@ -729,13 +857,13 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
             <div className="rounded-xl border border-slate-100 bg-slate-50 p-3.5 dark:border-slate-800 dark:bg-slate-800/40">
               <span className="text-[11px] font-semibold text-slate-400">{tr(defaultLanguage, 'Total Questions', 'कुल प्रश्न', 'एकूण प्रश्न')}</span>
               <p className="mt-0.5 text-xl font-black text-slate-800 dark:text-white">
-                {manifest.questions.length}
+                {isAdaptiveMode ? Math.min(25, pool.length) : manifest.questions.length}
               </p>
             </div>
             <div className="rounded-xl border border-slate-100 bg-slate-50 p-3.5 dark:border-slate-800 dark:bg-slate-800/40">
               <span className="text-[11px] font-semibold text-slate-400">{tr(defaultLanguage, 'Total Duration', 'कुल समय', 'एकूण वेळ')}</span>
               <p className="mt-0.5 text-xl font-black text-slate-800 dark:text-white">
-                {manifest.durationMin} {tr(defaultLanguage, 'Minutes', 'मिनट', 'मिनिटे')}
+                {isAdaptiveMode ? 30 : manifest.durationMin} {tr(defaultLanguage, 'Minutes', 'मिनट', 'मिनिटे')}
               </p>
             </div>
             <div className="rounded-xl border border-slate-100 bg-slate-50 p-3.5 dark:border-slate-800 dark:bg-slate-800/40">
@@ -861,6 +989,31 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
           </div>
 
           {/* Agreement Checkbox */}
+          {/* Agreement Checkbox & OMR Mode Option */}
+          {isNeutral && (
+            <div className="mt-5 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-amber-200 bg-amber-50/70 px-4 py-3 text-xs dark:border-amber-900/40 dark:bg-amber-950/20">
+              <div>
+                <span className="font-bold text-amber-950 dark:text-amber-200">
+                  📝 {tr(defaultLanguage, 'Digital OMR Sheet Practice Mode', 'डिजिटल OMR शीट मोड', 'डिजिटल OMR उत्तरपत्रिका मोड')}
+                </span>
+                <p className="text-[11px] text-amber-900/80 dark:text-amber-300/80">
+                  {tr(defaultLanguage, 'Fill A/B/C/D OMR circles directly on screen just like the offline exam.', 'ऑफलाइन परीक्षा की तरह डिजिटल OMR गोले भरकर अभ्यास करें।', 'मूळ ऑफलाइन परीक्षेप्रमाणे A/B/C/D गोळे भरून सराव करा.')}
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => setOmrMode((m) => !m)}
+                className={`rounded-lg px-3.5 py-1.5 font-bold transition ${
+                  omrMode
+                    ? 'bg-amber-600 text-white shadow'
+                    : 'border border-amber-300 bg-white text-amber-900 dark:border-amber-800 dark:bg-slate-900 dark:text-amber-200'
+                }`}
+              >
+                {omrMode ? '✓ OMR Mode Enabled' : 'Enable OMR Mode'}
+              </button>
+            </div>
+          )}
+
           <div className="mt-6 flex items-start gap-3 border-t pt-4 dark:border-slate-800">
             <input
               type="checkbox"
@@ -971,8 +1124,12 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
             </span>
           ) : (
             <div className="flex items-center gap-1">
-              <span className="hidden text-xs text-slate-300 md:inline">{tr(activeLang, 'View In:', 'भाषा:', 'भाषा:')}</span>
+              <label htmlFor="mock-active-language" className="hidden text-xs text-slate-300 md:inline">
+                {tr(activeLang, 'View In:', 'भाषा:', 'भाषा:')}
+              </label>
               <select
+                id="mock-active-language"
+                aria-label="Question language switcher"
                 value={activeLang}
                 onChange={(e) => setActiveLang(e.target.value as MockLang)}
                 className="rounded border border-slate-600 bg-slate-700 px-2 py-1 text-xs font-semibold text-white focus:outline-none"
@@ -1001,6 +1158,19 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
           </button>
 
           {/* Pause / Resume Toggle */}
+          {isNeutral && (
+            <button
+              type="button"
+              onClick={() => setOmrMode((m) => !m)}
+              className={`rounded px-2.5 py-1 text-xs font-bold transition ${
+                omrMode ? 'bg-amber-500 text-slate-950' : 'bg-slate-700 text-slate-200 hover:bg-slate-600'
+              }`}
+              title={tr(activeLang, 'Toggle Digital OMR Sheet Mode', 'डिजिटल OMR मोड बदलें', 'डिजिटल OMR मोड')}
+            >
+              {omrMode ? '📝 OMR On' : '📝 OMR'}
+            </button>
+          )}
+
           <button
             type="button"
             onClick={() => setIsPaused((p) => !p)}
@@ -1124,6 +1294,7 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
                       }`}
                     >
                       <input
+                        id={`q_${currentQ.id}_opt_${oIdx}`}
                         type="radio"
                         name={`q_${currentQ.id}`}
                         checked={isChecked}
@@ -1177,34 +1348,50 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
           </div>
         </main>
 
-        {/* Right Rail: TCS iON Question Palette */}
+        {/* Right Rail: TCS iON Question Palette OR Digital OMR Sheet */}
         {/* Desktop permanent rail */}
         <div className="hidden w-80 lg:block">
-          <TcsIonPalette
-            sections={manifest.sections}
-            activeSectionId={currentSectionId}
-            onSelectSection={(secId) => {
-              if (manifest.sectionalTiming && !customSubset) return;
-              const firstIdx = manifest.questions.findIndex((q) => q.section === secId);
-              if (firstIdx !== -1) goToQuestion(firstIdx);
-            }}
-            questions={manifest.questions}
-            currentQuestionIndex={currentQuestionIndex}
-            onSelectQuestion={goToQuestion}
-            responses={responses}
-            onSubmitClick={() => setShowSubmitConfirm(true)}
-            lang={activeLang}
-            examTitle={manifest.examTitle}
-            examId={manifest.exam}
-            sectionalTiming={Boolean(manifest.sectionalTiming && !customSubset)}
-          />
+          {omrMode ? (
+            <DigitalOmrSheet
+              questions={manifest.questions}
+              currentQuestionIndex={currentQuestionIndex}
+              responses={responses}
+              onBubbleClick={handleOmrBubble}
+              onJumpToQuestion={goToQuestion}
+              onSubmitClick={() => setShowSubmitConfirm(true)}
+              lang={activeLang}
+            />
+          ) : (
+            <TcsIonPalette
+              sections={manifest.sections}
+              activeSectionId={currentSectionId}
+              onSelectSection={(secId) => {
+                if (manifest.sectionalTiming && !customSubset) return;
+                const firstIdx = manifest.questions.findIndex((q) => q.section === secId);
+                if (firstIdx !== -1) goToQuestion(firstIdx);
+              }}
+              questions={manifest.questions}
+              currentQuestionIndex={currentQuestionIndex}
+              onSelectQuestion={goToQuestion}
+              responses={responses}
+              onSubmitClick={() => setShowSubmitConfirm(true)}
+              lang={activeLang}
+              examTitle={manifest.examTitle}
+              examId={manifest.exam}
+              sectionalTiming={Boolean(manifest.sectionalTiming && !customSubset)}
+            />
+          )}
         </div>
 
         {/* Mobile slide-over drawer */}
         {isPaletteOpenMobile && (
           <div className="absolute inset-0 z-30 flex flex-col bg-white lg:hidden dark:bg-slate-900">
             <div className="flex items-center justify-between border-b p-3 dark:border-slate-800">
-              <span className="font-bold text-slate-800 dark:text-white">{tr(activeLang, 'Question Palette', 'प्रश्न सूची', 'प्रश्न सूची')}</span>
+              <span className="font-bold text-slate-800 dark:text-white">
+                {omrMode
+                  ? tr(activeLang, 'Digital OMR Sheet', 'डिजिटल OMR शीट', 'डिजिटल OMR उत्तरपत्रिका')
+                  : tr(activeLang, 'Question Palette', 'प्रश्न सूची', 'प्रश्न सूची')}
+              </span>
               <button
                 onClick={() => setIsPaletteOpenMobile(false)}
                 className="rounded p-1 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800"
@@ -1213,24 +1400,36 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
               </button>
             </div>
             <div className="flex-1 overflow-hidden">
-              <TcsIonPalette
-                sections={manifest.sections}
-                activeSectionId={currentSectionId}
-                onSelectSection={(secId) => {
-                  if (manifest.sectionalTiming && !customSubset) return;
-                  const firstIdx = manifest.questions.findIndex((q) => q.section === secId);
-                  if (firstIdx !== -1) goToQuestion(firstIdx);
-                }}
-                questions={manifest.questions}
-                currentQuestionIndex={currentQuestionIndex}
-                onSelectQuestion={goToQuestion}
-                responses={responses}
-                onSubmitClick={() => setShowSubmitConfirm(true)}
-                lang={activeLang}
-                examTitle={manifest.examTitle}
-                examId={manifest.exam}
-                sectionalTiming={Boolean(manifest.sectionalTiming && !customSubset)}
-              />
+              {omrMode ? (
+                <DigitalOmrSheet
+                  questions={manifest.questions}
+                  currentQuestionIndex={currentQuestionIndex}
+                  responses={responses}
+                  onBubbleClick={handleOmrBubble}
+                  onJumpToQuestion={goToQuestion}
+                  onSubmitClick={() => setShowSubmitConfirm(true)}
+                  lang={activeLang}
+                />
+              ) : (
+                <TcsIonPalette
+                  sections={manifest.sections}
+                  activeSectionId={currentSectionId}
+                  onSelectSection={(secId) => {
+                    if (manifest.sectionalTiming && !customSubset) return;
+                    const firstIdx = manifest.questions.findIndex((q) => q.section === secId);
+                    if (firstIdx !== -1) goToQuestion(firstIdx);
+                  }}
+                  questions={manifest.questions}
+                  currentQuestionIndex={currentQuestionIndex}
+                  onSelectQuestion={goToQuestion}
+                  responses={responses}
+                  onSubmitClick={() => setShowSubmitConfirm(true)}
+                  lang={activeLang}
+                  examTitle={manifest.examTitle}
+                  examId={manifest.exam}
+                  sectionalTiming={Boolean(manifest.sectionalTiming && !customSubset)}
+                />
+              )}
             </div>
           </div>
         )}

@@ -199,6 +199,10 @@ export interface AttemptState {
   electiveLang?: 'en' | 'hi';
   /** Total active elapsed seconds across sections (used with sectionalTiming). */
   elapsedSec?: number;
+  /** Question IDs when attempting an adaptive or wrong-only custom subset. */
+  customSubsetIds?: string[];
+  /** Whether Digital OMR sheet mode was active. */
+  omrMode?: boolean;
 }
 
 export interface ExamInfo {
