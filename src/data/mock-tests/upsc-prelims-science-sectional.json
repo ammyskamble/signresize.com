@@ -1,0 +1,945 @@
+{
+  "id": "upsc-prelims-science-sectional-test",
+  "slug": "science-tech-sectional-test",
+  "exam": "upsc-prelims",
+  "examTitle": {
+    "en": "UPSC Civil Services Prelims",
+    "hi": "यूपीएससी सिविल सेवा प्रारंभिक परीक्षा"
+  },
+  "title": {
+    "en": "UPSC Prelims Science & Technology Sectional Test (25 Qs)",
+    "hi": "यूपीएससी प्रारंभिक परीक्षा विज्ञान एवं प्रौद्योगिकी सेक्शनल टेस्ट (25 प्रश्न)"
+  },
+  "subtitle": {
+    "en": "25 questions · 50 marks · 30 minutes · +2 / −0.67 per wrong answer · EN & HI",
+    "hi": "25 प्रश्न · 50 अंक · 30 मिनट · प्रत्येक गलत उत्तर पर −0.67 · अंग्रेज़ी व हिंदी"
+  },
+  "type": "sectional",
+  "durationMin": 30,
+  "marksPerCorrect": 2,
+  "negativeMark": 0.6666666666666666,
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "UPSC",
+  "sections": [
+    {
+      "id": "science",
+      "name": {
+        "en": "Science & Technology",
+        "hi": "विज्ञान एवं प्रौद्योगिकी"
+      },
+      "questionCount": 25
+    }
+  ],
+  "categories": [
+    {
+      "id": "GEN",
+      "label": {
+        "en": "General",
+        "hi": "सामान्य"
+      },
+      "cutoff": 23.16
+    },
+    {
+      "id": "EWS",
+      "label": {
+        "en": "EWS",
+        "hi": "आर्थिक रूप से कमज़ोर वर्ग (EWS)"
+      },
+      "cutoff": 22.34
+    },
+    {
+      "id": "OBC",
+      "label": {
+        "en": "OBC",
+        "hi": "अन्य पिछड़ा वर्ग (OBC)"
+      },
+      "cutoff": 23
+    },
+    {
+      "id": "SC",
+      "label": {
+        "en": "SC",
+        "hi": "अनुसूचित जाति (SC)"
+      },
+      "cutoff": 21
+    },
+    {
+      "id": "ST",
+      "label": {
+        "en": "ST",
+        "hi": "अनुसूचित जनजाति (ST)"
+      },
+      "cutoff": 20.66
+    }
+  ],
+  "cutoffNote": {
+    "en": "Proportionally scaled target (out of 50) for a 25-question sectional test, derived from official UPSC CSE 2025 GS Paper I cut-offs (/200). Verify PDFs on upsc.gov.in.",
+    "hi": "25 प्रश्नों (50 अंक) के सेक्शनल टेस्ट हेतु UPSC CSE 2025 GS पेपर-I कट-ऑफ़ (200 में से) का आनुपातिक लक्ष्य। आधिकारिक PDF upsc.gov.in पर देखें।"
+  },
+  "questions": [
+    {
+      "id": "upsc-gs1-m2-q082",
+      "section": "science",
+      "topic": "car-t-cell-cancer",
+      "topicName": {
+        "en": "Biotech: CAR-T Cell Therapy",
+        "hi": "जैवप्रौद्योगिकी: CAR-T सेल थेरेपी"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE PYQ-style",
+      "text": {
+        "en": "In modern cancer immunotherapy such as India's indigenous 'NexCAR19' developed by IIT Bombay and Tata Memorial Centre, how does CAR-T cell therapy operate?",
+        "hi": "IIT बॉम्बे व टाटा मेमोरियल सेंटर द्वारा विकसित स्वदेशी 'NexCAR19' जैसी आधुनिक 'CAR-T सेल थेरेपी' कैंसर का उपचार कैसे करती है?"
+      },
+      "options": {
+        "en": [
+          "High-dose external X-ray burns all cells equally",
+          "Patient's own T-lymphocytes are extracted, genetically engineered to express Chimeric Antigen Receptors (CARs) targeting specific cancer surface markers (like CD19), expanded, and re-infused to seek and destroy tumour cells",
+          "Bacteria eat red blood cells",
+          "Ultrasonic sound waves freeze veins"
+        ],
+        "hi": [
+          "तेज एक्स-रे से सभी कोशिकाएं जलाना",
+          "रोगी की अपनी T-कोशिकाओं को निकालकर उन्हें कैंसर एंटीजन (जैसे CD19) पहचानने वाले 'काइमेरिक एंटीजन रिसेप्टर (CAR)' से आनुवंशिक रूप से तैयार कर वापस शरीर में प्रवेशित करना",
+          "जीवाणुओं द्वारा रक्त शोधन",
+          "ध्वनि तरंगों से जमाना"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Approved by CDSCO (Actalycabtagene autoleucel / NexCAR19 for B-cell lymphomas/leukemias), CAR-T is a personalised 'living drug' using modified autologous T-cells.",
+        "hi": "CAR-T थेरेपी में रोगी की ही T-कोशिकाओं को आनुवंशिक रूप से परिष्कृत कर कैंसर कोशिकाओं पर सटीक प्रहार करने वाली 'जीवित दवा' के रूप में वापस दिया जाता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q048",
+      "section": "science",
+      "topic": "small-modular-reactors",
+      "topicName": {
+        "en": "Small Modular Reactors (SMRs)",
+        "hi": "लघु मॉड्यूलर रिएक्टर (SMRs)"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2024-pattern",
+      "text": {
+        "en": "Why are Small Modular Reactors (SMRs, typically up to 300 MWe per unit) gaining policy support globally and in India's Bharat Small Reactor roadmap?",
+        "hi": "लघु मॉड्यूलर रिएक्टर (SMRs — सामान्यतः <=300 MWe प्रति इकाई) वैश्विक स्तर पर और भारत के 'भारत स्मॉल रिएक्टर' रोडमैप में क्यों प्रमुखता पा रहे हैं?"
+      },
+      "options": {
+        "en": [
+          "They operate with zero uranium/thorium at 0°C",
+          "They explode safely like firecrackers",
+          "They float exclusively in mid-Pacific oceans without containment",
+          "Factory-prefabricated modular design reduces construction timelines/upfront capital, allows passive safety shutdowns without external power, and fits retiring coal-plant sites or industrial clusters"
+        ],
+        "hi": [
+          "ये बिना परमाणु ईंधन के चलते हैं",
+          "इन्हें किसी नियंत्रण कक्ष की जरूरत नहीं",
+          "ये केवल समुद्र में तैरते हैं",
+          "फैक्ट्री में निर्मित मॉड्यूलर डिजाइन से निर्माण समय व पूंजी घटती है, इनमें निष्क्रिय (Passive) सुरक्षा प्रणाली होती है और इन्हें पुराने कोयला संयंत्रों या औद्योगिक क्लस्टरों के पास स्थापित किया जा सकता है"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "SMRs combine lower unit output (<=300 MWe) with modular assembly, passive natural-circulation decay heat cooling, and brownfield coal-site grid reuse.",
+        "hi": "SMRs फैक्ट्री-मॉड्यूलर निर्माण, निष्क्रिय सुरक्षा प्रणालियों और कम स्थान आवश्यकता के कारण औद्योगिक डीकार्बोनाइजेशन व पुराने थर्मल स्थलों के लिए उपयुक्त हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q082",
+      "section": "science",
+      "topic": "three-parent-ivf-mt",
+      "topicName": {
+        "en": "Mitochondrial Replacement Therapy",
+        "hi": "माइटोकॉन्ड्रियल रिप्लेसमेंट थेरेपी"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2021-pattern",
+      "text": {
+        "en": "In Mitochondrial Replacement Therapy ('three-parent baby' IVF), why does genetic material from a healthy donor egg remain strictly tiny (~0.1% of total DNA) while eliminating maternal mitochondrial disorders?",
+        "hi": "माइटोकॉन्ड्रियल रिप्लेसमेंट थेरेपी ('तीन-माता-पिता शिशु') में स्वस्थ दाता अंडे से आने वाला डीएनए कुल डीएनए का मात्र ~0.1% होते हुए भी गंभीर आनुवंशिक रोग कैसे रोकता है?"
+      },
+      "options": {
+        "en": [
+          "The donor supplies 99% of nuclear chromosomes",
+          "Nuclear chromosomes (99.9% traits: appearance, height, intellect) come solely from the intended parents, while only the defective cytoplasmic mitochondria (inherited solely via the mother) are replaced with healthy donor mitochondria",
+          "Bacteria replace cell nuclei",
+          "Mitochondria reside inside fathers' blood plasma only"
+        ],
+        "hi": [
+          "दाता 99% गुणसूत्र देता है",
+          "शिशु के 99.9% नाभिकीय गुणसूत्र (रूप, कद आदि) माता-पिता से आते हैं; केवल माता से संचरित होने वाले दोषपूर्ण कोशिकाद्रव्यी माइटोकॉन्ड्रिया को स्वस्थ दाता माइटोकॉन्ड्रिया से बदला जाता है",
+          "जीवाणु नाभिक बदलते हैं",
+          "माइटोकॉन्ड्रिया केवल पिता से आते हैं"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Mitochondria carry 37 maternally inherited genes solely for cellular respiration; replacing defective maternal mitochondria spares the child fatal metabolic disorders while keeping 99.9% nuclear DNA from parents.",
+        "hi": "नाभिकीय DNA (99.9%) जैविक माता-पिता का ही रहता है; केवल ऊर्जा केंद्र माइटोकॉन्ड्रिया (जो सदैव माता से आता है) का स्वस्थ प्रतिस्थापन किया जाता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q077",
+      "section": "science",
+      "topic": "bio-health",
+      "topicName": {
+        "en": "Biotechnology & Health",
+        "hi": "जैव प्रौद्योगिकी एवं स्वास्थ्य"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "CRISPR-Cas9 is best described as a:",
+        "hi": "CRISPR-Cas9 का सबसे उपयुक्त वर्णन क्या है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Gene-editing technology",
+          "Vaccine delivery system",
+          "Type of stem cell",
+          "Diagnostic imaging technique"
+        ],
+        "hi": [
+          "जीन-संपादन तकनीक",
+          "टीका वितरण प्रणाली",
+          "एक प्रकार की स्टेम कोशिका",
+          "नैदानिक इमेजिंग तकनीक"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "CRISPR-Cas9 uses a guide RNA to lead the Cas9 enzyme to a specific DNA sequence and cut it, allowing genes to be removed or changed. Emmanuelle Charpentier and Jennifer Doudna received the 2020 Nobel Prize in Chemistry for it.",
+        "hi": "CRISPR-Cas9 में एक गाइड RNA, Cas9 एंज़ाइम को DNA के किसी विशिष्ट अनुक्रम तक ले जाता है और उसे काटता है, जिससे जीन हटाए या बदले जा सकते हैं। इसके लिए इमैनुएल शार्पेंटियर और जेनिफ़र डाउडना को 2020 का रसायन नोबेल मिला।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q081",
+      "section": "science",
+      "topic": "bio-health",
+      "topicName": {
+        "en": "Biotechnology & Health",
+        "hi": "जैव प्रौद्योगिकी एवं स्वास्थ्य"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Antibiotics such as penicillin are effective against:",
+        "hi": "पेनिसिलिन जैसे प्रतिजैविक (एंटीबायोटिक) किसके विरुद्ध प्रभावी हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Bacteria",
+          "Viruses",
+          "Prions",
+          "All microbes equally"
+        ],
+        "hi": [
+          "जीवाणु",
+          "विषाणु",
+          "प्रायॉन",
+          "सभी सूक्ष्मजीवों पर समान रूप से"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Antibiotics target structures found in bacteria, such as the cell wall, so they do not work against viruses like those causing the common cold or influenza. Using them needlessly drives antimicrobial resistance.",
+        "hi": "प्रतिजैविक जीवाणुओं की संरचनाओं, जैसे कोशिका भित्ति, को निशाना बनाते हैं, इसलिए वे सर्दी-ज़ुकाम या इन्फ़्लुएंज़ा जैसे विषाणुओं पर काम नहीं करते। इनके अनावश्यक उपयोग से रोगाणुरोधी प्रतिरोध बढ़ता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q082",
+      "section": "science",
+      "topic": "emerging-tech",
+      "topicName": {
+        "en": "Emerging Technologies",
+        "hi": "उभरती प्रौद्योगिकियाँ"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Graphene is:",
+        "hi": "ग्राफ़ीन क्या है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "An alloy of graphite and iron",
+          "A single layer of carbon atoms arranged in a hexagonal lattice",
+          "A form of silicon used in solar cells",
+          "A polymer made from petroleum"
+        ],
+        "hi": [
+          "ग्रेफ़ाइट और लोहे की मिश्रधातु",
+          "षट्कोणीय जालक में व्यवस्थित कार्बन परमाणुओं की एकल परत",
+          "सौर सेलों में प्रयुक्त सिलिकॉन का एक रूप",
+          "पेट्रोलियम से बना एक बहुलक"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Graphene is a one-atom-thick sheet of carbon; graphite is many such sheets stacked. It is very strong, light and an excellent conductor. Andre Geim and Konstantin Novoselov received the 2010 Nobel Prize in Physics for isolating it.",
+        "hi": "ग्राफ़ीन कार्बन की एक परमाणु मोटी परत है; ग्रेफ़ाइट ऐसी अनेक परतों से बनता है। यह अत्यंत मज़बूत, हल्का और उत्कृष्ट चालक है। इसे अलग करने के लिए आंद्रे गीम और कॉन्स्टेंटिन नोवोसेलोव को 2010 का भौतिकी नोबेल मिला।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q083",
+      "section": "science",
+      "topic": "emerging-tech",
+      "topicName": {
+        "en": "Emerging Technologies",
+        "hi": "उभरती प्रौद्योगिकियाँ"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "A blockchain is best described as:",
+        "hi": "ब्लॉकचेन का सबसे उपयुक्त वर्णन क्या है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "A central database controlled by a single bank",
+          "A type of computer virus",
+          "A distributed ledger in which linked blocks of records are hard to alter",
+          "A high-speed internet cable"
+        ],
+        "hi": [
+          "एक बैंक द्वारा नियंत्रित केंद्रीय डेटाबेस",
+          "एक प्रकार का कंप्यूटर वायरस",
+          "एक वितरित बहीखाता जिसमें अभिलेखों के जुड़े हुए ब्लॉकों को बदलना कठिन होता है",
+          "एक तीव्र गति वाली इंटरनेट केबल"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Each block stores a cryptographic hash of the previous block and copies of the ledger are held by many participants, so changing past records would require changing every later block across the network. It underlies cryptocurrencies and is also used for supply-chain and land-record systems.",
+        "hi": "हर ब्लॉक पिछले ब्लॉक का क्रिप्टोग्राफ़िक हैश रखता है और बहीखाते की प्रतियाँ अनेक प्रतिभागियों के पास होती हैं, इसलिए पुराने अभिलेख बदलने के लिए पूरे नेटवर्क में बाद के हर ब्लॉक को बदलना होगा। यह क्रिप्टोकरेंसी का आधार है और आपूर्ति शृंखला व भूमि अभिलेखों में भी प्रयुक्त होता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q085",
+      "section": "science",
+      "topic": "space-energy",
+      "topicName": {
+        "en": "Space & Energy",
+        "hi": "अंतरिक्ष एवं ऊर्जा"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "“Green hydrogen” is produced by:",
+        "hi": "\"ग्रीन हाइड्रोजन\" कैसे उत्पादित होता है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Electrolysis of water using renewable electricity",
+          "Steam reforming of natural gas with carbon capture",
+          "Gasification of coal",
+          "Steam reforming of natural gas"
+        ],
+        "hi": [
+          "नवीकरणीय बिजली से पानी के विद्युत अपघटन द्वारा",
+          "कार्बन कैप्चर के साथ प्राकृतिक गैस के भाप सुधार द्वारा",
+          "कोयले के गैसीकरण द्वारा",
+          "प्राकृतिक गैस के भाप सुधार द्वारा"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Green hydrogen comes from splitting water with renewable power and so has almost no emissions. Hydrogen from natural gas is called grey, from natural gas with carbon capture blue, and from coal brown or black. India’s National Green Hydrogen Mission was launched in 2023.",
+        "hi": "ग्रीन हाइड्रोजन नवीकरणीय बिजली से पानी को विघटित करके बनता है, इसलिए लगभग उत्सर्जन-रहित है। प्राकृतिक गैस से बना हाइड्रोजन ग्रे, कार्बन कैप्चर सहित प्राकृतिक गैस से ब्लू, और कोयले से ब्राउन या ब्लैक कहलाता है। भारत का राष्ट्रीय ग्रीन हाइड्रोजन मिशन 2023 में शुरू हुआ।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q076",
+      "section": "science",
+      "topic": "bio-health",
+      "topicName": {
+        "en": "Biotechnology & Health",
+        "hi": "जैव प्रौद्योगिकी एवं स्वास्थ्य"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "mRNA vaccines work by:",
+        "hi": "mRNA टीके कैसे काम करते हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Supplying ready-made antibodies against the virus",
+          "Injecting a live but weakened form of the virus",
+          "Permanently changing the DNA of the recipient’s cells",
+          "Giving cells instructions to make a harmless viral protein that trains the immune system"
+        ],
+        "hi": [
+          "वायरस के विरुद्ध तैयार एंटीबॉडी देकर",
+          "वायरस का जीवित पर कमज़ोर रूप डालकर",
+          "प्राप्तकर्ता की कोशिकाओं के DNA को स्थायी रूप से बदलकर",
+          "कोशिकाओं को एक हानिरहित वायरल प्रोटीन बनाने का निर्देश देकर, जिससे प्रतिरक्षा तंत्र प्रशिक्षित होता है"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The mRNA is translated in the cytoplasm into an antigen (such as the coronavirus spike protein); it never enters the nucleus or alters DNA, and it breaks down within days. Live attenuated vaccines use weakened pathogens, and ready-made antibodies give passive immunity.",
+        "hi": "mRNA कोशिका द्रव्य में एक प्रतिजन (जैसे कोरोनावायरस का स्पाइक प्रोटीन) में अनूदित होता है; यह न केंद्रक में जाता है न DNA बदलता है, और कुछ दिनों में नष्ट हो जाता है। जीवित क्षीण टीकों में कमज़ोर रोगाणु होते हैं, और तैयार एंटीबॉडी निष्क्रिय प्रतिरक्षा देती हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q078",
+      "section": "science",
+      "topic": "emerging-tech",
+      "topicName": {
+        "en": "Emerging Technologies",
+        "hi": "उभरती प्रौद्योगिकियाँ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "A qubit differs from a classical bit because it:",
+        "hi": "क्यूबिट एक पारंपरिक बिट से किस प्रकार भिन्न है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Can store only the value 1",
+          "Can exist in a superposition of 0 and 1",
+          "Cannot be entangled with other qubits",
+          "Works only at room temperature"
+        ],
+        "hi": [
+          "यह केवल मान 1 संग्रहीत कर सकता है",
+          "यह 0 और 1 की अध्यारोपण (सुपरपोज़िशन) अवस्था में हो सकता है",
+          "यह अन्य क्यूबिट्स के साथ उलझ (एंटैंगल) नहीं सकता",
+          "यह केवल कमरे के तापमान पर काम करता है"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "A qubit can be in a combination of 0 and 1 until measured, and qubits can be entangled, which lets quantum computers work on many possibilities at once. Most qubits today need temperatures near absolute zero.",
+        "hi": "मापे जाने तक क्यूबिट 0 और 1 के संयोजन में हो सकता है, और क्यूबिट्स उलझ सकते हैं, जिससे क्वांटम कंप्यूटर कई संभावनाओं पर एक साथ काम कर पाते हैं। आज अधिकांश क्यूबिट्स को परम शून्य के निकट तापमान चाहिए।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q079",
+      "section": "science",
+      "topic": "space-energy",
+      "topicName": {
+        "en": "Space & Energy",
+        "hi": "अंतरिक्ष एवं ऊर्जा"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "A cryogenic rocket engine typically uses:",
+        "hi": "क्रायोजेनिक रॉकेट इंजन में सामान्यतः क्या प्रयुक्त होता है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Kerosene as fuel and liquid oxygen as oxidiser",
+          "UDMH as fuel and nitrogen tetroxide as oxidiser",
+          "Liquid hydrogen as fuel and liquid oxygen as oxidiser",
+          "A solid propellant such as HTPB"
+        ],
+        "hi": [
+          "ईंधन के रूप में केरोसिन और ऑक्सीकारक के रूप में द्रव ऑक्सीजन",
+          "ईंधन के रूप में UDMH और ऑक्सीकारक के रूप में नाइट्रोजन टेट्रॉक्साइड",
+          "ईंधन के रूप में द्रव हाइड्रोजन और ऑक्सीकारक के रूप में द्रव ऑक्सीजन",
+          "HTPB जैसा ठोस प्रणोदक"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Cryogenic stages store hydrogen at about −253 °C and oxygen at about −183 °C and give high efficiency; ISRO’s CE-20 powers the LVM3 upper stage. Kerosene with liquid oxygen is a semi-cryogenic engine, UDMH with N₂O₄ is the storable propellant of the Vikas engine, and HTPB is a solid propellant.",
+        "hi": "क्रायोजेनिक चरणों में हाइड्रोजन लगभग −253 °C और ऑक्सीजन लगभग −183 °C पर रखी जाती है, जिससे उच्च दक्षता मिलती है; ISRO का CE-20 LVM3 के ऊपरी चरण को शक्ति देता है। केरोसिन व द्रव ऑक्सीजन अर्ध-क्रायोजेनिक इंजन है, UDMH व N₂O₄ विकास इंजन का भंडारण योग्य प्रणोदक है और HTPB ठोस प्रणोदक है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q080",
+      "section": "science",
+      "topic": "space-energy",
+      "topicName": {
+        "en": "Space & Energy",
+        "hi": "अंतरिक्ष एवं ऊर्जा"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Why is the Sun–Earth Lagrange point L1 a preferred location for a solar observatory?",
+        "hi": "सूर्य–पृथ्वी लैग्रेंज बिंदु L1 सौर वेधशाला के लिए पसंदीदा स्थान क्यों है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "It is the point closest to the Sun in the Solar System",
+          "It lies inside the Earth’s atmosphere",
+          "Spacecraft there need no communication with the Earth",
+          "A spacecraft there can view the Sun continuously without being blocked by the Earth or Moon"
+        ],
+        "hi": [
+          "यह सौरमंडल में सूर्य का निकटतम बिंदु है",
+          "यह पृथ्वी के वायुमंडल के भीतर है",
+          "वहाँ के अंतरिक्ष यान को पृथ्वी से संचार की आवश्यकता नहीं होती",
+          "वहाँ स्थित अंतरिक्ष यान पृथ्वी या चंद्रमा की बाधा के बिना सूर्य को लगातार देख सकता है"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "L1 lies about 1.5 million km from the Earth towards the Sun, where the pull of the two bodies lets a spacecraft keep pace with the Earth. From a halo orbit around it, the Sun is never eclipsed. India’s Aditya-L1 and NASA–ESA’s SOHO observe the Sun from there.",
+        "hi": "L1 पृथ्वी से सूर्य की ओर लगभग 15 लाख किमी पर है, जहाँ दोनों पिंडों का आकर्षण अंतरिक्ष यान को पृथ्वी के साथ चलने देता है। इसके चारों ओर की हेलो कक्षा से सूर्य कभी ग्रहण में नहीं आता। भारत का आदित्य-L1 और NASA–ESA का SOHO वहीं से सूर्य का अध्ययन करते हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q084",
+      "section": "science",
+      "topic": "space-energy",
+      "topicName": {
+        "en": "Space & Energy",
+        "hi": "अंतरिक्ष एवं ऊर्जा"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The third stage of India’s three-stage nuclear power programme is based on:",
+        "hi": "भारत के त्रि-चरणीय परमाणु ऊर्जा कार्यक्रम का तीसरा चरण किस पर आधारित है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Natural uranium in pressurised heavy water reactors",
+          "Nuclear fusion",
+          "Plutonium in fast breeder reactors",
+          "Thorium"
+        ],
+        "hi": [
+          "दाबित भारी जल रिएक्टरों में प्राकृतिक यूरेनियम",
+          "नाभिकीय संलयन",
+          "फ़ास्ट ब्रीडर रिएक्टरों में प्लूटोनियम",
+          "थोरियम"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Homi Bhabha’s plan uses natural uranium in PHWRs (stage 1), plutonium in fast breeder reactors (stage 2), and thorium-based reactors (stage 3) to use India’s large thorium reserves, much of it in monazite sands.",
+        "hi": "होमी भाभा की योजना में PHWR में प्राकृतिक यूरेनियम (चरण 1), फ़ास्ट ब्रीडर रिएक्टरों में प्लूटोनियम (चरण 2) और थोरियम-आधारित रिएक्टर (चरण 3) हैं, ताकि मोनाज़ाइट रेत में मौजूद भारत के विशाल थोरियम भंडार का उपयोग हो सके।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m2-q046",
+      "section": "science",
+      "topic": "space-lvm3-payload",
+      "topicName": {
+        "en": "Space Propulsion & Orbits",
+        "hi": "अंतरिक्ष प्रक्षेपण एवं कक्षाएं"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE PYQ-style",
+      "text": {
+        "en": "How does a Sun-Synchronous Polar Orbit (SSPO), widely used by Earth-observation satellites like Cartosat and NISAR, benefit remote sensing?",
+        "hi": "कार्टोसैट और निसार जैसे पृथ्वी अवलोकन उपग्रहों द्वारा उपयोग की जाने वाली 'सूर्य-तुल्यकालिक ध्रुवीय कक्षा (SSPO)' सुदूर संवेदन में क्या लाभ देती है?"
+      },
+      "options": {
+        "en": [
+          "The satellite hovers fixed over Mumbai 24 hours a day",
+          "The satellite passes over any given latitude at roughly the same local solar time each day, ensuring consistent illumination and shadows for comparison",
+          "It avoids passing near the poles",
+          "It eliminates all gravity"
+        ],
+        "hi": [
+          "उपग्रह 24 घंटे मुंबई के ऊपर स्थिर रहता है",
+          "उपग्रह प्रत्येक दिन किसी निश्चित अक्षांश से लगभग एक ही स्थानीय सौर समय पर गुजरता है, जिससे तुलना हेतु समान सूर्य प्रकाश व छाया मिलती है",
+          "यह ध्रुवों के पास नहीं जाता",
+          "यह गुरुत्व समाप्त कर देता है"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "In an SSPO (~600–800 km altitude), orbital precession matches Earth's yearly orbit (~1°/day), giving constant lighting angles across multi-date images for forestry/disaster/crop tracking.",
+        "hi": "SSPO में उपग्रह हर पास पर समान स्थानीय सौर समय पर किसी स्थान के ऊपर से गुजरता है, जिससे समान प्रकाश में भू-परिवर्तनों की सटीक तुलना संभव होती है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m2-q047",
+      "section": "science",
+      "topic": "mrna-vs-vector-vaccines",
+      "topicName": {
+        "en": "Immunology & Vaccines",
+        "hi": "प्रतिरक्षा विज्ञान एवं टीके"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE PYQ-style",
+      "text": {
+        "en": "How does an mRNA vaccine elicit protective immunity without introducing live or whole inactivated pathogen into the body?",
+        "hi": "एक mRNA वैक्सीन शरीर में जीवित या संपूर्ण निष्क्रिय रोगजनक डाले बिना सुरक्षात्मक प्रतिरक्षा कैसे उत्पन्न करती है?"
+      },
+      "options": {
+        "en": [
+          "It injects live antibiotics directly",
+          "It permanently rewrites human nuclear chromosomes",
+          "It delivers synthetic messenger RNA instructions so host cells temporarily translate a harmless viral antigen protein (like spike), triggering B-cell antibodies and T-cell immunity before the mRNA degrades",
+          "It kills bone marrow stem cells"
+        ],
+        "hi": [
+          "यह एंटीबायोटिक पहुंचाती है",
+          "यह मानव DNA को स्थायी रूप से बदल देती है",
+          "यह सिंथेटिक मैसेंजर RNA द्वारा कोशिकाओं को हानिरहित वायरल प्रोटीन बनाने का अस्थायी निर्देश देती है, जिससे एंटीबॉडी व टी-कोशिका प्रतिरक्षा बनती है और mRNA शीघ्र नष्ट हो जाता है",
+          "यह अस्थिमज्जा नष्ट करती है"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Encapsulated in lipid nanoparticles, synthetic mRNA stays in the cytoplasm (never enters the cell nucleus/genome), encodes a single target protein briefly, and primes adaptive immunity.",
+        "hi": "mRNA कोशिका के नाभिक (DNA) में प्रवेश किए बिना कोशिकाद्रव्य में अस्थायी एंटीजन प्रोटीन बनवाता है, जो प्रतिरक्षा प्रणाली को प्रशिक्षित करता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m2-q048",
+      "section": "science",
+      "topic": "hydrogen-colours",
+      "topicName": {
+        "en": "Green Hydrogen & Clean Fuel",
+        "hi": "हरित हाइड्रोजन एवं स्वच्छ ईंधन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE PYQ-style",
+      "text": {
+        "en": "Under the National Green Hydrogen Mission classification, what defines 'Green Hydrogen' vs 'Blue Hydrogen'?",
+        "hi": "राष्ट्रीय हरित हाइड्रोजन मिशन के वर्गीकरण में 'ग्रीन हाइड्रोजन' और 'ब्लू हाइड्रोजन' के बीच मुख्य अंतर क्या है?"
+      },
+      "options": {
+        "en": [
+          "Green is liquid helium",
+          "Green uses coal without capture; Blue uses ocean plastic",
+          "Both are extracted directly from crude oil wells",
+          "Green Hydrogen is split from water via electrolysis powered by renewable energy (solar/wind); Blue Hydrogen is produced from natural gas/fossil fuel with Carbon Capture, Utilisation and Storage (CCUS)"
+        ],
+        "hi": [
+          "ग्रीन तरल हीलियम है",
+          "ग्रीन कोयले से बनती है",
+          "दोनों तेल कुओं से निकलती हैं",
+          "ग्रीन हाइड्रोजन नवीकरणीय ऊर्जा से जल के विद्युत-अपघटन से बनती है; ब्लू हाइड्रोजन जीवाश्म गैस से CCUS (कार्बन कैप्चर) सहित बनती है"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Green = electrolysis with renewables; Grey = steam methane reforming (fossil) with CO2 vented; Blue = SMR with CCUS.",
+        "hi": "नवीकरणीय ऊर्जा से जल-विद्युत अपघटन द्वारा बनी हाइड्रोजन 'ग्रीन', जबकि कार्बन कैप्चर के साथ जीवाश्म ईंधन से बनी 'ब्लू' कहलाती है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m2-q049",
+      "section": "science",
+      "topic": "antimicrobial-resistance",
+      "topicName": {
+        "en": "Public Health & AMR",
+        "hi": "रोगाणुरोधी प्रतिरोध (AMR)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE PYQ-style",
+      "text": {
+        "en": "Why does incomplete or unnecessary antibiotic courses accelerate Antimicrobial Resistance (AMR)?",
+        "hi": "एंटीबायोटिक दवाओं का अधूरा कोर्स या अनावश्यक उपयोग 'रोगाणुरोधी प्रतिरोध' (AMR) को क्यों बढ़ाता है?"
+      },
+      "options": {
+        "en": [
+          "Sub-lethal or misused doses eliminate susceptible bacteria while allowing bacteria carrying random/acquired resistance genes to survive and multiply selectively",
+          "Human white blood cells absorb the drugs",
+          "Viruses transform into fungi",
+          "Antibiotics turn into sugar in liver"
+        ],
+        "hi": [
+          "गलत या अधूरी खुराक संवेदनशील जीवाणुओं को मारती है, लेकिन प्रतिरोधी जीन वाले जीवाणुओं को जीवित रहकर तेजी से फैलने का चयन-लाभ दे देती है",
+          "श्वेत रक्त कणिकाएं दवा सोख लेती हैं",
+          "विषाणु कवक में बदल जाते हैं",
+          "दवा शर्करा बन जाती है"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Antibiotics do not treat viral infections (colds/flu); misuse drives Darwinian selective pressure, fostering multidrug-resistant 'superbugs' via plasmids/mutations.",
+        "hi": "एंटीबायोटिक के दुरुपयोग से संवेदनशील बैक्टीरिया मर जाते हैं और दवा-प्रतिरोधी 'सुपरबग्स' जीवित बचकर तेजी से गुणा करते हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m2-q050",
+      "section": "science",
+      "topic": "sodium-vs-lithium-battery",
+      "topicName": {
+        "en": "Energy Storage & Batteries",
+        "hi": "ऊर्जा भंडारण एवं बैटरी तकनीक"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE PYQ-style",
+      "text": {
+        "en": "What key comparative advantage do Sodium-ion (Na-ion) batteries offer over Lithium-ion batteries for stationary grid storage and affordable EVs, despite lower energy density?",
+        "hi": "लिथियम-आयन बैटरी की तुलना में अपेक्षाकृत कम ऊर्जा घनत्व के बावजूद सोडियम-आयन (Na-ion) बैटरियां ग्रिड भंडारण व सस्ते EV के लिए क्यों आकर्षक हैं?"
+      },
+      "options": {
+        "en": [
+          "Sodium weighs more than uranium per watt",
+          "Sodium is far more abundant and cheaper globally than lithium, eliminates thermal runaway risk more easily (can ship at 0V), and relies less on scarce cobalt/nickel",
+          "Sodium batteries never require cathodes",
+          "They operate only at 500°C"
+        ],
+        "hi": [
+          "सोडियम यूरेनियम से भारी है",
+          "पृथ्वी पर सोडियम लिथियम की तुलना में अत्यधिक प्रचुर व सस्ता है, तापीय दुर्घटना जोखिम कम है और दुर्लभ कोबाल्ट/निकेल पर निर्भरता कम रहती है",
+          "इनमें कैथोड नहीं होता",
+          "केवल 500°C पर चलती हैं"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Sodium is widely abundant (sea salt/soda ash), uses cheaper aluminium current collectors on both electrodes, tolerates 0V discharge transport, and reduces supply-chain bottleneck dependence on lithium/cobalt.",
+        "hi": "सोडियम की प्रचुर उपलब्धता, कम लागत, सुरक्षित तापीय स्थिरता (0V परिवहन संभव) व कोबाल्ट-लिथियम से स्वतंत्रता इसके प्रमुख लाभ हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m2-q081",
+      "section": "science",
+      "topic": "satellite-navic-irnss",
+      "topicName": {
+        "en": "India's NavIC Navigation",
+        "hi": "भारत की NavIC नेविगेशन प्रणाली"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE PYQ-style",
+      "text": {
+        "en": "What area does India's regional navigation satellite constellation 'NavIC' (IRNSS) officially cover with positioning accuracy better than 20 metres?",
+        "hi": "भारत की क्षेत्रीय नेविगेशन उपग्रह प्रणाली 'नाविक' (NavIC) मुख्यतः किस भौगोलिक क्षेत्र में सटीक स्थिति सेवा प्रदान करती है?"
+      },
+      "options": {
+        "en": [
+          "India and a surrounding primary region extending up to 1,500 km beyond India's land boundaries",
+          "Only the Himalayan passes",
+          "Antarctica and South America exclusively",
+          "Geostationary orbit above Europe only"
+        ],
+        "hi": [
+          "संपूर्ण भारत तथा भारतीय सीमाओं से 1,500 किमी दूर तक का निकटवर्ती क्षेत्र",
+          "केवल हिमालयी दर्रे",
+          "केवल अंटार्क्टिका व दक्षिण अमेरिका",
+          "केवल यूरोप"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "NavIC (7-satellite mix in GEO & GSO plus NVS second-generation satellites on L1/L5/S bands) delivers Standard Positioning Service (civilian) and Restricted Service (encrypted) over India + 1,500 km.",
+        "hi": "NavIC भारत और उसकी सीमाओं से लगभग 1,500 किमी आगे तक के क्षेत्र में उच्च सटीकता वाली स्थिति व समय सेवा (SPS व RS) देता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m2-q083",
+      "section": "science",
+      "topic": "scramjet-ramjet-propulsion",
+      "topicName": {
+        "en": "Aerospace Propulsion",
+        "hi": "अंतरिक्ष प्रणोदन: रैमजेट व स्क्रैमजेट"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE PYQ-style",
+      "text": {
+        "en": "What distinguishes an air-breathing 'Scramjet' engine from conventional liquid/solid rocket engines in launch vehicles?",
+        "hi": "प्रक्षेपण यानों में प्रयुक्त एयर-ब्रीदिंग 'स्क्रैमजेट' (Scramjet) इंजन पारंपरिक रॉकेट इंजनों से कैसे भिन्न होता है?"
+      },
+      "options": {
+        "en": [
+          "Scramjet carries both solid coal and ocean water onboard",
+          "Scramjet works strictly in deep-space vacuum",
+          "Scramjet breathes atmospheric oxygen during supersonic flight through the atmosphere, achieving combustion at SUPERSONIC airflow without carrying heavy liquid oxidiser tanks onboard for that stage",
+          "Scramjet rotates helicopter blades"
+        ],
+        "hi": [
+          "यह कोयला और समुद्री जल ले जाता है",
+          "यह केवल अंतरिक्ष के निर्वात में चलता है",
+          "यह वायुमंडल से ही ऑक्सीजन ग्रहण करता है और बिना भारी ऑनबोर्ड ऑक्सीकारक टैंक ले जाए सुपरसोनिक वायुप्रवाह में ही दहन करता है",
+          "यह हेलीकॉप्टर ब्लेड चलाता है"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "In a Ramjet incoming air is slowed to subsonic speed before combustion; in a Supersonic Combustion Ramjet (Scramjet), combustion occurs at supersonic internal flow, cutting oxidiser mass (~70% of rocket propellant).",
+        "hi": "स्क्रैमजेट (सुपरसोनिक कम्बशन रैमजेट) उड़ान के दौरान वायुमंडल से ऑक्सीजन लेकर सुपरसोनिक गति पर ही दहन करता है, जिससे यान का वजन काफी कम हो जाता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m2-q084",
+      "section": "science",
+      "topic": "web-3-blockchain-hash",
+      "topicName": {
+        "en": "Digital Tech & Cryptography",
+        "hi": "डिजिटल तकनीक एवं क्रिप्टोग्राफी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE PYQ-style",
+      "text": {
+        "en": "What makes a cryptographic Hash function (like SHA-256) fundamental to blockchain integrity and digital signatures?",
+        "hi": "SHA-256 जैसा क्रिप्टोग्राफिक हैश फंक्शन (Hash Function) ब्लॉकचेन की अखंडता और डिजिटल हस्ताक्षर के लिए मूलभूत क्यों होता है?"
+      },
+      "options": {
+        "en": [
+          "It encrypts videos into MP3 audio",
+          "It translates Hindi into Sanskrit automatically",
+          "It doubles internet download bandwidth",
+          "It deterministically maps arbitrary-length data to a fixed-length fingerprint that is one-way (irreversible) and collision-resistant — even a 1-bit tamper changes the hash completely"
+        ],
+        "hi": [
+          "यह वीडियो को MP3 में बदलता है",
+          "यह भाषा अनुवाद करता है",
+          "यह इंटरनेट की गति दोगुनी करता है",
+          "यह किसी भी डेटा से एक निश्चित लंबाई का अद्वितीय डिजिटल फिंगरप्रिंट (One-way) बनाता है; डेटा में 1-बिट का बदलाव भी पूरा हैश बदल देता है"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Cryptographic hashes ensure tamper-evidence across linked blockchain blocks and allow digital signature signing over compact digests.",
+        "hi": "हैश फंक्शन एक-तरफा (irreversible) डिजिटल फिंगरप्रिंट बनाता है, जिससे डेटा में सूक्ष्म छेड़छाड़ भी तुरंत पकड़ी जाती है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m2-q085",
+      "section": "science",
+      "topic": "radiation-non-ionising-5g",
+      "topicName": {
+        "en": "Electromagnetic Spectrum",
+        "hi": "विद्युतचुंबकीय स्पेक्ट्रम एवं 5G"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE PYQ-style",
+      "text": {
+        "en": "Arrange the following electromagnetic waves in INCREASING order of frequency (and photon energy):\n1. Radio waves\n2. Infrared\n3. Visible light\n4. Gamma rays",
+        "hi": "निम्नलिखित विद्युतचुंबकीय तरंगों को उनकी आवृत्ति (Frequency) और फोटॉन ऊर्जा के बढ़ते क्रम में व्यवस्थित करें:\n1. रेडियो तरंगें\n2. अवरक्त (Infrared)\n3. दृश्य प्रकाश (Visible light)\n4. गामा किरणें"
+      },
+      "options": {
+        "en": [
+          "1 - 2 - 3 - 4",
+          "4 - 3 - 2 - 1",
+          "2 - 1 - 3 - 4",
+          "1 - 3 - 2 - 4"
+        ],
+        "hi": [
+          "1 - 2 - 3 - 4",
+          "4 - 3 - 2 - 1",
+          "2 - 1 - 3 - 4",
+          "1 - 3 - 2 - 4"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Electromagnetic spectrum (lowest frequency/longest wavelength to highest frequency/shortest wavelength): Radio < Microwave < Infrared < Visible < UV < X-ray < Gamma rays.",
+        "hi": "विद्युतचुंबकीय स्पेक्ट्रम में आवृत्ति का बढ़ता क्रम: रेडियो < सूक्ष्म तरंग < अवरक्त < दृश्य प्रकाश < पराबैंगनी < एक्स-रे < गामा किरणें।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q046",
+      "section": "science",
+      "topic": "pslv-vs-gslv-cryogenic",
+      "topicName": {
+        "en": "ISRO Launch Vehicles",
+        "hi": "इसरो के प्रक्षेपण यान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2022-pattern",
+      "text": {
+        "en": "What propellant combination fuels the upper Cryogenic stage (CUS / C25) of ISRO's GSLV Mk-II and LVM3 rockets?",
+        "hi": "इसरो के GSLV Mk-II और LVM3 रॉकेटों के ऊपरी क्रायोजेनिक चरण (Cryogenic Stage) में किस प्रणोदक संयोजन का उपयोग होता है?"
+      },
+      "options": {
+        "en": [
+          "Solid HTPB and Ammonium Perchlorate",
+          "Liquid Hydrogen (LH2 fuel at ~−253°C) and Liquid Oxygen (LOX oxidiser at ~−183°C)",
+          "Kerosene and Nitric Acid only",
+          "Enriched Uranium pellets"
+        ],
+        "hi": [
+          "ठोस HTPB व अमोनियम परक्लोरेट",
+          "तरल हाइड्रोजन (~−253°C ईंधन) व तरल ऑक्सीजन (~−183°C ऑक्सीकारक)",
+          "मिट्टी का तेल व नाइट्रिक अम्ल",
+          "यूरेनियम"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Cryogenic engines burn ultra-cold Liquid Hydrogen and Liquid Oxygen (yielding highest specific impulse ~450 seconds), powering heavier GTO and lunar payloads (Chandrayaan-3 on LVM3).",
+        "hi": "क्रायोजेनिक चरण अत्यंत निम्न तापमान पर तरल हाइड्रोजन (LH2) व तरल ऑक्सीजन (LOX) का उपयोग कर सर्वाधिक प्रणोदन दक्षता देता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q047",
+      "section": "science",
+      "topic": "genome-india-project",
+      "topicName": {
+        "en": "Genomics & Biotech India",
+        "hi": "जीनोम इंडिया एवं जैवप्रौद्योगिकी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2024-pattern",
+      "text": {
+        "en": "The 'GenomeIndia Project', led by DBT and 20 national research institutes (including IISc Bengaluru and CSIR-IGIB), successfully achieved what milestone?",
+        "hi": "जैव प्रौद्योगिकी विभाग (DBT) व IISc सहित 20 संस्थानों के नेतृत्व वाली 'जीनोम इंडिया परियोजना' (GenomeIndia) की प्रमुख उपलब्धि क्या रही?"
+      },
+      "options": {
+        "en": [
+          "Cloning 10,000 Himalayan tigers",
+          "Replacing Aadhaar with blood groups",
+          "Whole-genome sequencing of 10,000 diverse healthy Indian individuals to build an indigenous population-specific genetic reference database for precision medicine",
+          "Growing wheat in Antarctica"
+        ],
+        "hi": [
+          "10,000 बाघों की क्लोनिंग",
+          "रक्त समूह से आधार बदलना",
+          "विविध भारतीय आबादी के 10,000 स्वस्थ नागरिकों का संपूर्ण जीनोम अनुक्रमण (Sequencing) कर सटीक चिकित्सा हेतु स्वदेशी आनुवंशिक डेटाबेस तैयार करना",
+          "अंटार्क्टिका में गेहूं उगाना"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "GenomeIndia captures genetic diversity across India's 4,600+ population groups to map rare hereditary disorders, drug-metabolism variants, and precision healthcare.",
+        "hi": "जीनोम इंडिया के अंतर्गत 10,000 भारतीयों की जीनोम सीक्वेंसिंग से स्वदेशी आनुवंशिक विविधता डेटाबेस तैयार किया गया है, जो सटीक चिकित्सा (Precision Medicine) में सहायक है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q049",
+      "section": "science",
+      "topic": "wolbachia-dengue-control",
+      "topicName": {
+        "en": "Biocontrol & Public Health Tech",
+        "hi": "जैव-नियंत्रण एवं जन स्वास्थ्य"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "How does the 'Wolbachia method', deployed in global public health trials, suppress the transmission of Dengue, Zika, and Chikungunya?",
+        "hi": "वैश्विक जन-स्वास्थ्य परीक्षणों में प्रयुक्त 'वोलबाचिया विधि' (Wolbachia Method) डेंगू, जीका और चिकनगुनिया के प्रसार को कैसे नियंत्रित करती है?"
+      },
+      "options": {
+        "en": [
+          "A harmless naturally occurring insect bacterium (Wolbachia) introduced into Aedes aegypti mosquitoes blocks viral replication inside the mosquito without harming humans or ecosystems",
+          "Wolbachia sprays toxic mercury over lakes",
+          "It edits human lung chromosomes",
+          "It eliminates rainstorms"
+        ],
+        "hi": [
+          "Aedes aegypti मच्छरों में प्राकृतिक रूप से पाया जाने वाला हानिरहित जीवाणु 'वोलबाचिया' प्रवेशित करने पर मच्छर के भीतर डेंगू/जीका वायरस का गुणन अवरुद्ध हो जाता है",
+          "तालाबों में पारा छिड़कती है",
+          "मानव जीन बदलती है",
+          "बारिश रोकती है"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Wolbachia-carrying Aedes aegypti mosquitoes outcompete viruses inside mosquito vectors and pass the harmless endosymbiont maternally to offspring.",
+        "hi": "मच्छरों में वोलबाचिया जीवाणु की उपस्थिति डेंगू और चिकनगुनिया विषाणुओं को पनपने से रोकती है, जिससे बिना रासायनिक कीटनाशक छिड़के रोग संचरण घटता है।"
+      }
+    }
+  ]
+}

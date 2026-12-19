@@ -1,0 +1,2790 @@
+{
+  "id": "upsc-prelims-csat-full-mock-1",
+  "slug": "csat-paper-2-full-mock-test-1",
+  "exam": "upsc-prelims",
+  "examTitle": {
+    "en": "UPSC Civil Services Prelims (IAS / IPS / IFS)",
+    "hi": "यूपीएससी सिविल सेवा प्रारंभिक परीक्षा (IAS / IPS / IFS)"
+  },
+  "title": {
+    "en": "UPSC Prelims CSAT Paper-II — Full-Length Mock Test 1 (80 Qs)",
+    "hi": "यूपीएससी प्रारंभिक CSAT पेपर-II — पूर्ण मॉक टेस्ट 1 (80 प्रश्न)"
+  },
+  "subtitle": {
+    "en": "80 questions · 200 marks · 120 minutes · +2.5 / −0.83 per wrong answer · 33% qualifying (66.67/200) · English & Hindi",
+    "hi": "80 प्रश्न · 200 अंक · 120 मिनट · +2.5 / −0.83 · 33% क्वालीफाइंग (66.67/200) · अंग्रेज़ी व हिंदी"
+  },
+  "type": "full",
+  "interfaceStyle": "neutral",
+  "brandShort": "UPSC",
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "durationMin": 120,
+  "marksPerCorrect": 2.5,
+  "negativeMark": 0.8333333333333334,
+  "qualifyingPct": 33,
+  "sections": [
+    {
+      "id": "comprehension",
+      "name": {
+        "en": "Reading Comprehension",
+        "hi": "बोधात्मक पठन (कॉम्प्रिहेंशन)"
+      },
+      "questionCount": 25
+    },
+    {
+      "id": "quant",
+      "name": {
+        "en": "Basic Numeracy & DI",
+        "hi": "आधारभूत संख्यात्मक एवं DI"
+      },
+      "questionCount": 30
+    },
+    {
+      "id": "reasoning",
+      "name": {
+        "en": "Logical Reasoning & Analytical Ability",
+        "hi": "तार्किक एवं विश्लेषणात्मक क्षमता"
+      },
+      "questionCount": 25
+    }
+  ],
+  "categories": [
+    {
+      "id": "QUAL",
+      "label": {
+        "en": "CSAT Qualifying (33% Min)",
+        "hi": "CSAT पात्रता (न्यूनतम 33%)"
+      },
+      "cutoff": 66.67
+    }
+  ],
+  "cutoffNote": {
+    "en": "CSAT Paper II is qualifying in nature: candidates must score at least 33% (66.67 out of 200) to have their GS Paper I evaluated.",
+    "hi": "CSAT पेपर-II केवल अर्हकारी (क्वालीफाइंग) है: GS पेपर-I के मूल्यांकन हेतु न्यूनतम 33% (200 में से 66.67 अंक) अनिवार्य हैं।"
+  },
+  "questions": [
+    {
+      "id": "upsc-csat-f1-q001",
+      "section": "comprehension",
+      "topic": "rc-inference",
+      "topicName": {
+        "en": "Reading Comprehension",
+        "hi": "बोधात्मक पठन (अनुच्छेद)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Read the passage and answer the question:\n\"Urban heat islands arise not only because concrete absorbs solar radiation, but also because narrow street canyons trap outgoing long-wave heat and reduce natural ventilation. Expanding tree cover helps, yet without permeable pavements and cool roofs, street-level temperatures remain persistently elevated.\"\nWhich of the following is the most logical inference from the passage?",
+        "hi": "अनुच्छेद पढ़कर प्रश्न का उत्तर दीजिए:\n\"शहरी ऊष्मा द्वीप (अर्बन हीट आइलैंड) केवल इसलिए नहीं बनते कि कंक्रीट सौर विकिरण को अवशोषित करता है, बल्कि इसलिए भी क्योंकि संकरी गलियाँ बाहर जाने वाली दीर्घ-तरंग ऊष्मा को फँसा लेती हैं और प्राकृतिक वायु-प्रवाह घटाती हैं। वृक्षारोपण से लाभ होता है, परंतु पारगम्य फुटपाथ और कूल रूफ के बिना सड़क-स्तर का तापमान लगातार ऊँचा बना रहता है।\"\nअनुच्छेद से निम्नलिखित में से सबसे तार्किक निष्कर्ष कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "Mitigating urban heat requires a combination of design interventions rather than tree planting alone.",
+          "Tree cover has no measurable effect on urban street-level temperatures.",
+          "Concrete buildings must be completely banned in tropical cities.",
+          "Long-wave radiation is absent in areas with permeable pavements."
+        ],
+        "hi": [
+          "शहरी ऊष्मा को कम करने के लिए केवल वृक्षारोपण नहीं, बल्कि डिज़ाइन उपायों के संयोजन की आवश्यकता है।",
+          "वृक्षारोपण का शहरी सड़क-स्तर के तापमान पर कोई मापने योग्य प्रभाव नहीं पड़ता।",
+          "उष्णकटिबंधीय शहरों में कंक्रीट भवनों पर पूर्ण प्रतिबंध लगाया जाना चाहिए।",
+          "पारगम्य फुटपाथ वाले क्षेत्रों में दीर्घ-तरंग विकिरण अनुपस्थित होता है।"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The passage states tree cover helps, yet without permeable pavements and cool roofs temperatures stay high—directly supporting a combined intervention approach.",
+        "hi": "अनुच्छेद कहता है कि वृक्षारोपण मदद करता है, पर पारगम्य फुटपाथ और कूल रूफ के बिना तापमान ऊँचा रहता है—अर्थात् संयुक्त उपायों की आवश्यकता है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q002",
+      "section": "comprehension",
+      "topic": "rc-assumption",
+      "topicName": {
+        "en": "Reading Comprehension",
+        "hi": "बोधात्मक पठन (अनुच्छेद)"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Read the passage and answer the question:\n\"Public trust in digital welfare delivery grows when beneficiaries can contest an erroneous exclusion offline without losing their place in the queue. Efficiency metrics that count only transaction speed overlook the human cost of silent failures.\"\nWhich assumption underlies the author's argument?",
+        "hi": "अनुच्छेद पढ़कर प्रश्न का उत्तर दीजिए:\n\"डिजिटल कल्याण वितरण में जन-विश्वास तब बढ़ता है जब लाभार्थी अपनी बारी खोए बिना ऑफ़लाइन माध्यम से गलत बहिष्करण पर आपत्ति दर्ज कर सकें। केवल लेन-देन की गति मापने वाले दक्षता संकेतक मौन विफलताओं की मानवीय लागत को नज़रअंदाज़ करते हैं।\"\nलेखक के तर्क में कौन-सी मान्यता निहित है?"
+      },
+      "options": {
+        "en": [
+          "Transaction speed is irrelevant to public administration.",
+          "All welfare beneficiaries prefer cash transfers over in-kind subsidies.",
+          "Offline grievance mechanisms are always faster than digital portals.",
+          "Automated welfare systems can occasionally produce incorrect exclusions."
+        ],
+        "hi": [
+          "लोक प्रशासन में लेन-देन की गति अप्रासंगिक है।",
+          "सभी कल्याण लाभार्थी वस्तु-सब्सिडी के बजाय नकद हस्तांतरण पसंद करते हैं।",
+          "ऑफ़लाइन शिकायत तंत्र हमेशा डिजिटल पोर्टल से तेज़ होते हैं।",
+          "स्वचालित कल्याण प्रणालियाँ कभी-कभी गलत बहिष्करण कर सकती हैं।"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Recommending a way to contest \"erroneous exclusion\" assumes automated systems can make such mistakes.",
+        "hi": "\"गलत बहिष्करण\" पर आपत्ति के उपाय की बात करना यह मानता है कि स्वचालित प्रणालियाँ ऐसी त्रुटियाँ कर सकती हैं।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q003",
+      "section": "comprehension",
+      "topic": "rc-main-idea",
+      "topicName": {
+        "en": "Reading Comprehension",
+        "hi": "बोधात्मक पठन (अनुच्छेद)"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Read the passage and answer the question:\n\"Groundwater depletion in semi-arid regions is driven less by drinking-water demand and more by water-intensive cropping patterns encouraged by guaranteed procurement and free electricity. Reforming incentives is therefore central to aquifer recovery.\"\nWhat is the central message of the passage?",
+        "hi": "अनुच्छेद पढ़कर प्रश्न का उत्तर दीजिए:\n\"अर्ध-शुष्क क्षेत्रों में भूजल का दोहन पेयजल माँग की तुलना में अधिक जल-खपत वाली फ़सलों के कारण होता है, जिन्हें सुनिश्चित खरीद और मुफ़्त बिजली से प्रोत्साहन मिलता है। इसलिए जलभृतों के पुनरुद्धार के लिए प्रोत्साहनों में सुधार केंद्रीय है।\"\nअनुच्छेद का मुख्य संदेश क्या है?"
+      },
+      "options": {
+        "en": [
+          "Guaranteed procurement programmes should be extended to all crops.",
+          "Drinking water should be rationed strictly in semi-arid districts.",
+          "Economic incentives shape cropping choices that critically affect groundwater sustainability.",
+          "Groundwater cannot recharge naturally in semi-arid climates."
+        ],
+        "hi": [
+          "सुनिश्चित खरीद कार्यक्रमों का विस्तार सभी फ़सलों तक किया जाना चाहिए।",
+          "अर्ध-शुष्क ज़िलों में पेयजल की सख़्त राशनिंग की जानी चाहिए।",
+          "आर्थिक प्रोत्साहन फ़सल चयन को आकार देते हैं, जो भूजल स्थिरता को गंभीर रूप से प्रभावित करता है।",
+          "अर्ध-शुष्क जलवायु में भूजल प्राकृतिक रूप से रिचार्ज नहीं हो सकता।"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The passage explicitly links procurement/electricity incentives to water-intensive crops and concludes incentive reform is central.",
+        "hi": "अनुच्छेद स्पष्ट रूप से खरीद व बिजली प्रोत्साहनों को अधिक जल-खपत वाली फ़सलों से जोड़ता है और प्रोत्साहन सुधार को केंद्रीय मानता है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q004",
+      "section": "comprehension",
+      "topic": "rc-corollary",
+      "topicName": {
+        "en": "Reading Comprehension",
+        "hi": "बोधात्मक पठन (अनुच्छेद)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Read the passage and answer the question:\n\"A country that invests heavily in higher education while neglecting foundational literacy often ends up with credentialed graduates who struggle with analytical reading and basic numeracy. Productivity gains remain elusive until the base of the learning pyramid is strengthened.\"\nWhich of the following is the best corollary to the passage?",
+        "hi": "अनुच्छेद पढ़कर प्रश्न का उत्तर दीजिए:\n\"जो देश बुनियादी साक्षरता की उपेक्षा करते हुए उच्च शिक्षा में भारी निवेश करता है, उसके पास अक्सर ऐसे डिग्रीधारी स्नातक होते हैं जो विश्लेषणात्मक पठन और बुनियादी संख्यात्मकता में संघर्ष करते हैं। जब तक सीखने के पिरामिड का आधार मज़बूत नहीं होता, उत्पादकता में लाभ दूर रहता है।\"\nअनुच्छेद का सर्वोत्तम परिणाम (कोरोलरी) कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "Higher education budgets should be halted until adult literacy reaches 100%.",
+          "Strengthening primary education is essential for reaping the full benefits of higher education spending.",
+          "Degrees automatically guarantee workplace productivity.",
+          "Foundational numeracy is useful only for engineering students."
+        ],
+        "hi": [
+          "वयस्क साक्षरता 100% होने तक उच्च शिक्षा बजट रोक दिया जाना चाहिए।",
+          "उच्च शिक्षा व्यय का पूरा लाभ पाने के लिए प्राथमिक शिक्षा को मज़बूत करना आवश्यक है।",
+          "डिग्रियाँ स्वतः ही कार्यस्थल उत्पादकता की गारंटी देती हैं।",
+          "बुनियादी संख्यात्मकता केवल इंजीनियरिंग छात्रों के लिए उपयोगी है।"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Strengthening the learning pyramid base enables higher education investments to translate into real productivity.",
+        "hi": "सीखने के आधार को मज़बूत करना उच्च शिक्षा निवेश को वास्तविक उत्पादकता में बदलने के लिए आवश्यक है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q005",
+      "section": "comprehension",
+      "topic": "rc-inference",
+      "topicName": {
+        "en": "Reading Comprehension",
+        "hi": "बोधात्मक पठन (अनुच्छेद)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Read the passage and answer the question:\n\"Wetlands act as natural sponges during monsoons and as water purifiers during dry spells. Yet urban master plans frequently classify seasonal wetlands as 'vacant land', inviting real-estate encroachment that later amplifies flood damage.\"\nWhat does the passage imply about urban master plans?",
+        "hi": "अनुच्छेद पढ़कर प्रश्न का उत्तर दीजिए:\n\"आर्द्रभूमियाँ मानसून के दौरान प्राकृतिक स्पंज और शुष्क मौसम में जल शोधक का काम करती हैं। फिर भी शहरी मास्टर प्लान अक्सर मौसमी आर्द्रभूमियों को 'खाली ज़मीन' के रूप में वर्गीकृत करते हैं, जिससे अतिक्रमण बढ़ता है और बाद में बाढ़ का नुकसान कई गुना हो जाता है।\"\nअनुच्छेद शहरी मास्टर प्लानों के बारे में क्या संकेत देता है?"
+      },
+      "options": {
+        "en": [
+          "Seasonal wetlands have no ecological function during dry months.",
+          "Misclassification of ecological land uses increases long-term urban flood vulnerability.",
+          "Flood damage in cities is caused solely by excessive rainfall.",
+          "Real-estate development eliminates the need for drainage infrastructure."
+        ],
+        "hi": [
+          "शुष्क महीनों में मौसमी आर्द्रभूमियों का कोई पारिस्थितिक कार्य नहीं होता।",
+          "पारिस्थितिक भूमि-उपयोग का गलत वर्गीकरण दीर्घकालिक शहरी बाढ़ संवेदनशीलता को बढ़ाता है।",
+          "शहरों में बाढ़ से नुकसान केवल अत्यधिक वर्षा के कारण होता है।",
+          "रियल एस्टेट विकास जल-निकासी अवसंरचना की आवश्यकता को समाप्त कर देता है।"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Classifying seasonal wetlands as vacant land leads to encroachment that amplifies flood damage.",
+        "hi": "मौसमी आर्द्रभूमियों को खाली ज़मीन मानने से अतिक्रमण होता है और बाढ़ से नुकसान बढ़ता है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q006",
+      "section": "comprehension",
+      "topic": "rc-assumption",
+      "topicName": {
+        "en": "Reading Comprehension",
+        "hi": "बोधात्मक पठन (अनुच्छेद)"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Read the passage and answer the question:\n\"Decentralising climate adaptation funds directly to local bodies works only when paired with technical capacity building; otherwise, grants either remain unspent or fund poorly designed assets that fail under extreme weather.\"\nWhich assumption is most necessary for the statement to hold?",
+        "hi": "अनुच्छेद पढ़कर प्रश्न का उत्तर दीजिए:\n\"जलवायु अनुकूलन निधि को सीधे स्थानीय निकायों को विकेंद्रीकृत करना तभी प्रभावी होता है जब इसके साथ तकनीकी क्षमता निर्माण भी हो; अन्यथा अनुदान या तो खर्च नहीं हो पाते या ऐसी कमज़ोर संपत्तियाँ बनती हैं जो चरम मौसम में विफल हो जाती हैं।\"\nयह कथन सत्य होने के लिए कौन-सी मान्यता सबसे आवश्यक है?"
+      },
+      "options": {
+        "en": [
+          "Some local bodies currently lack sufficient technical expertise to design resilient climate projects independently.",
+          "Central governments always design flood-proof assets everywhere.",
+          "Local bodies have no interest in addressing local climate risks.",
+          "Extreme weather events can be prevented through funding alone."
+        ],
+        "hi": [
+          "कुछ स्थानीय निकायों में स्वतंत्र रूप से लचीली जलवायु परियोजनाएँ बनाने की पर्याप्त तकनीकी विशेषज्ञता की कमी है।",
+          "केंद्र सरकारें हर जगह हमेशा बाढ़-रोधी संपत्तियाँ बनाती हैं।",
+          "स्थानीय निकायों को स्थानीय जलवायु जोखिमों से निपटने में कोई रुचि नहीं है।",
+          "केवल धन उपलब्ध कराकर चरम मौसम की घटनाओं को रोका जा सकता है।"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Warning that funds fail without technical capacity building assumes local bodies do not already possess adequate technical capacity.",
+        "hi": "क्षमता निर्माण के बिना अनुदान की विफलता की चेतावनी यह मानती है कि स्थानीय निकायों में अभी पर्याप्त तकनीकी क्षमता नहीं है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q007",
+      "section": "comprehension",
+      "topic": "rc-inference",
+      "topicName": {
+        "en": "Reading Comprehension",
+        "hi": "बोधात्मक पठन (अनुच्छेद)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Read the passage and answer the question:\n\"Antibiotic resistance spreads faster when patients discontinue courses early upon feeling better and when antibiotics are used routinely as growth promoters in livestock. Because resistant bacteria cross borders through trade and travel, local stewardship benefits the entire world.\"\nWhich statement best reflects the passage?",
+        "hi": "अनुच्छेद पढ़कर प्रश्न का उत्तर दीजिए:\n\"एंटीबायोटिक प्रतिरोध तब तेज़ी से फैलता है जब मरीज़ थोड़ा ठीक महसूस होने पर दवा का कोर्स बीच में छोड़ देते हैं और जब पशुधन में विकास वर्धक के रूप में एंटीबायोटिक का नियमित उपयोग होता है। चूँकि प्रतिरोधी जीवाणु व्यापार और यात्रा से सीमाओं के पार पहुँच जाते हैं, स्थानीय संयम पूरी दुनिया को लाभ पहुँचाता है।\"\nकौन-सा कथन अनुच्छेद को सर्वोत्तम रूप से दर्शाता है?"
+      },
+      "options": {
+        "en": [
+          "International travel is the sole cause of bacterial resistance.",
+          "Antibiotic resistance is strictly a problem of developing countries.",
+          "Stopping antibiotics early helps preserve immunity naturally.",
+          "Tackling antibiotic resistance requires coordinated human, veterinary, and international responsibility."
+        ],
+        "hi": [
+          "जीवाणु प्रतिरोध का एकमात्र कारण अंतरराष्ट्रीय यात्रा है।",
+          "एंटीबायोटिक प्रतिरोध केवल विकासशील देशों की समस्या है।",
+          "दवा जल्दी बंद करने से प्राकृतिक प्रतिरक्षा बनी रहती है।",
+          "एंटीबायोटिक प्रतिरोध से निपटने के लिए मानव, पशु-चिकित्सा और अंतरराष्ट्रीय समन्वित ज़िम्मेदारी आवश्यक है।"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The passage explicitly links human compliance, livestock usage, and cross-border spread.",
+        "hi": "अनुच्छेद स्पष्ट रूप से मानव दवा-उपयोग, पशुधन उपयोग और सीमा-पार फैलाव को जोड़ता है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q008",
+      "section": "comprehension",
+      "topic": "rc-main-idea",
+      "topicName": {
+        "en": "Reading Comprehension",
+        "hi": "बोधात्मक पठन (अनुच्छेद)"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Read the passage and answer the question:\n\"Solar and wind generation are intermittent, yet pairing them with pumped-hydro storage, grid-scale batteries, and flexible demand pricing can deliver reliable round-the-clock power without relying heavily on coal.\"\nWhat is the author primarily arguing?",
+        "hi": "अनुच्छेद पढ़कर प्रश्न का उत्तर दीजिए:\n\"सौर और पवन ऊर्जा अनिरंतर (इंटरमिटेंट) हैं, परंतु उन्हें पंप्ड-हाइड्रो स्टोरेज, ग्रिड-स्केल बैटरी और लचीली माँग मूल्य-निर्धारण के साथ जोड़ने पर कोयले पर भारी निर्भरता के बिना चौबीसों घंटे विश्वसनीय बिजली मिल सकती है।\"\nलेखक मुख्य रूप से क्या तर्क दे रहा है?"
+      },
+      "options": {
+        "en": [
+          "Coal power plants are completely unnecessary today without any storage.",
+          "Renewable energy can never replace fossil fuels for evening demand.",
+          "Storage and demand flexibility make renewable grids reliable despite intermittency.",
+          "Electricity pricing should stay fixed throughout the day."
+        ],
+        "hi": [
+          "आज बिना किसी स्टोरेज के भी कोयला संयंत्र पूरी तरह अनावश्यक हैं।",
+          "नवीकरणीय ऊर्जा शाम की माँग के लिए कभी भी जीवाश्म ईंधन का स्थान नहीं ले सकती।",
+          "अनिरंतरता के बावजूद स्टोरेज और लचीली माँग से नवीकरणीय ग्रिड विश्वसनीय बन सकता है।",
+          "दिन भर बिजली की कीमत स्थिर रहनी चाहिए।"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The passage directly says storage and demand pricing overcome intermittency for reliable 24×7 power.",
+        "hi": "अनुच्छेद सीधे कहता है कि भंडारण और माँग मूल्य-निर्धारण अनिरंतरता को दूर कर विश्वसनीय बिजली दे सकते हैं।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q009",
+      "section": "comprehension",
+      "topic": "rc-inference",
+      "topicName": {
+        "en": "Reading Comprehension",
+        "hi": "बोधात्मक पठन (अनुच्छेद)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Read the passage and answer the question:\n\"When judicial delays stretch across decades, litigants face a silent penalty: evidence degrades, witnesses relocate, and small enterprises run out of working capital long before a decree arrives. Speed without fairness harms justice, but delay itself often denies justice.\"\nWhich inference is best supported by the passage?",
+        "hi": "अनुच्छेद पढ़कर प्रश्न का उत्तर दीजिए:\n\"जब न्यायिक देरी दशकों तक खिंचती है, तो वादकारियों को एक मौन दंड भुगतना पड़ता है: साक्ष्य कमज़ोर हो जाते हैं, गवाह स्थान बदल देते हैं और छोटे उद्यमों की कार्यशील पूँजी निर्णय आने से बहुत पहले समाप्त हो जाती है। निष्पक्षता के बिना तेज़ी न्याय को हानि पहुँचाती है, पर स्वयं देरी भी अक्सर न्याय से वंचित कर देती है।\"\nअनुच्छेद द्वारा कौन-सा निष्कर्ष सर्वाधिक समर्थित है?"
+      },
+      "options": {
+        "en": [
+          "Small enterprises are unaffected by contract enforcement timelines.",
+          "Courts should eliminate witness cross-examination to save time.",
+          "Timely adjudication is essential to substantive justice, especially for resource-constrained litigants.",
+          "Slow trials always produce fairer outcomes than timely ones."
+        ],
+        "hi": [
+          "छोटे उद्यम अनुबंध प्रवर्तन की समय-सीमा से अप्रभावित रहते हैं।",
+          "समय बचाने के लिए न्यायालयों को गवाहों से जिरह समाप्त कर देनी चाहिए।",
+          "समयबद्ध न्यायनिर्णयन विशेष रूप से सीमित संसाधन वाले वादकारियों के लिए वास्तविक न्याय हेतु आवश्यक है।",
+          "धीमी सुनवाई हमेशा समयबद्ध सुनवाई से अधिक निष्पक्ष परिणाम देती है।"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The passage balances speed and fairness while showing severe practical costs of long delays on litigants and small firms.",
+        "hi": "अनुच्छेद गति और निष्पक्षता का संतुलन बनाते हुए लंबी देरी की गंभीर व्यावहारिक लागत दर्शाता है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q010",
+      "section": "comprehension",
+      "topic": "rc-assumption",
+      "topicName": {
+        "en": "Reading Comprehension",
+        "hi": "बोधात्मक पठन (अनुच्छेद)"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Read the passage and answer the question:\n\"Expanding rural roads raises farm incomes mainly when complemented by cold-chain storage and transparent mandi pricing; otherwise, farmers merely reach oversupplied markets faster and still sell below cost.\"\nWhich assumption is implied by the author?",
+        "hi": "अनुच्छेद पढ़कर प्रश्न का उत्तर दीजिए:\n\"ग्रामीण सड़कों का विस्तार किसानों की आय मुख्यतः तब बढ़ाता है जब इसके साथ कोल्ड-चेन भंडारण और पारदर्शी मंडी मूल्य-निर्धारण भी हो; अन्यथा किसान केवल अधिक आपूर्ति वाले बाज़ारों तक तेज़ी से पहुँचते हैं और फिर भी लागत से कम पर बेचते हैं।\"\nलेखक द्वारा कौन-सी मान्यता निहित है?"
+      },
+      "options": {
+        "en": [
+          "Rural roads reduce the shelf life of horticultural crops.",
+          "Physical connectivity alone does not ensure fair price discovery for perishable agricultural produce.",
+          "Farmers prefer selling their produce directly to consumers in distant cities.",
+          "Cold storage eliminates the need for transport infrastructure."
+        ],
+        "hi": [
+          "ग्रामीण सड़कें बागवानी फ़सलों की शेल्फ लाइफ घटा देती हैं।",
+          "केवल भौतिक संपर्क शीघ्र खराब होने वाले कृषि उत्पादों के लिए उचित मूल्य प्राप्ति सुनिश्चित नहीं करता।",
+          "किसान दूर शहरों में उपभोक्ताओं को सीधे उपज बेचना पसंद करते हैं।",
+          "कोल्ड स्टोरेज परिवहन अवसंरचना की आवश्यकता समाप्त कर देता है।"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Arguing roads need cold chains and transparent pricing assumes roads by themselves cannot guarantee fair prices.",
+        "hi": "सड़कों के साथ कोल्ड-चेन व पारदर्शी मूल्य की बात यह मानती है कि अकेली सड़क उचित मूल्य सुनिश्चित नहीं कर सकती।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q011",
+      "section": "comprehension",
+      "topic": "rc-inference",
+      "topicName": {
+        "en": "Reading Comprehension",
+        "hi": "बोधात्मक पठन (अनुच्छेद)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Read the passage and answer the question:\n\"Language preservation is not merely about keeping old dictionaries alive. Each language encodes local ecological knowledge—names of medicinal plants, monsoon indicators, and soil types—that disappears when speakers shift rapidly to dominant global tongues.\"\nWhich statement follows logically from the passage?",
+        "hi": "अनुच्छेद पढ़कर प्रश्न का उत्तर दीजिए:\n\"भाषा संरक्षण केवल पुराने शब्दकोशों को जीवित रखने तक सीमित नहीं है। प्रत्येक भाषा स्थानीय पारिस्थितिक ज्ञान—औषधीय पौधों के नाम, मानसून संकेतक और मिट्टी के प्रकार—को समेटे रहती है, जो तब लुप्त हो जाता है जब बोलने वाले तेज़ी से प्रमुख वैश्विक भाषाओं की ओर मुड़ जाते हैं।\"\nअनुच्छेद से कौन-सा कथन तार्किक रूप से निकलता है?"
+      },
+      "options": {
+        "en": [
+          "Loss of linguistic diversity can lead to the erosion of traditional environmental knowledge.",
+          "Dominant global languages carry more medicinal plant terminology than local dialects.",
+          "Dictionaries are sufficient to preserve all ecological practices of a community.",
+          "Speakers should be prohibited from learning international languages."
+        ],
+        "hi": [
+          "भाषाई विविधता की हानि से पारंपरिक पर्यावरणीय ज्ञान का क्षरण हो सकता है।",
+          "प्रमुख वैश्विक भाषाओं में स्थानीय बोलियों की तुलना में अधिक औषधीय पौधों की शब्दावली होती है।",
+          "किसी समुदाय की सभी पारिस्थितिक प्रथाओं को बचाने के लिए केवल शब्दकोश पर्याप्त हैं।",
+          "बोलने वालों को अंतरराष्ट्रीय भाषाएँ सीखने से रोक दिया जाना चाहिए।"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The passage clearly states local ecological knowledge disappears as speakers shift away from native languages.",
+        "hi": "अनुच्छेद स्पष्ट कहता है कि मातृभाषाओं से हटने पर स्थानीय पारिस्थितिक ज्ञान लुप्त हो जाता है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q012",
+      "section": "comprehension",
+      "topic": "rc-main-idea",
+      "topicName": {
+        "en": "Reading Comprehension",
+        "hi": "बोधात्मक पठन (अनुच्छेद)"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Read the passage and answer the question:\n\"Circular economy practices—repair, refurbishment, and component recycling—lower both raw-material import bills and landfill pressure. Yet poorly designed products with glued batteries and proprietary screws discourage repair long before components wear out.\"\nWhat is the primary obstacle highlighted in the passage?",
+        "hi": "अनुच्छेद पढ़कर प्रश्न का उत्तर दीजिए:\n\"चक्रीय अर्थव्यवस्था (सर्कुलर इकोनॉमी) की प्रथाएँ—मरम्मत, नवीनीकरण और पुर्जों का पुनर्चक्रण—कच्चे माल के आयात बिल और लैंडफिल दबाव दोनों को घटाती हैं। फिर भी चिपकी बैटरियों और विशिष्ट स्क्रू वाले खराब डिज़ाइन के उत्पाद, पुर्जों के घिसने से बहुत पहले ही मरम्मत को हतोत्साहित कर देते हैं।\"\nअनुच्छेद में प्रमुख बाधा क्या बताई गई है?"
+      },
+      "options": {
+        "en": [
+          "Landfills generate more revenue than refurbished goods.",
+          "Consumers always prefer buying brand-new products even when repair is cheap.",
+          "Recycling consumes more raw materials than primary mining.",
+          "Product designs that inhibit easy repair and disassembly undermine circularity."
+        ],
+        "hi": [
+          "लैंडफिल से नवीनीकृत वस्तुओं की तुलना में अधिक राजस्व मिलता है।",
+          "सस्ती मरम्मत होने पर भी उपभोक्ता हमेशा नया उत्पाद ही खरीदना पसंद करते हैं।",
+          "पुनर्चक्रण में प्राथमिक खनन की तुलना में अधिक कच्चा माल लगता है।",
+          "ऐसे उत्पाद डिज़ाइन जो आसान मरम्मत और खोलने में बाधा डालते हैं, चक्रीयता को कमज़ोर करते हैं।"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Glued batteries and proprietary screws illustrate design barriers to repair and reuse.",
+        "hi": "चिपकी बैटरियाँ और विशिष्ट स्क्रू मरम्मत व पुनरुपयोग के डिज़ाइन-जनित अवरोध दर्शाते हैं।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q013",
+      "section": "comprehension",
+      "topic": "rc-inference",
+      "topicName": {
+        "en": "Reading Comprehension",
+        "hi": "बोधात्मक पठन (अनुच्छेद)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Read the passage and answer the question:\n\"Demographic dividends do not materialize automatically from having a large working-age population. Countries convert youth cohorts into growth engines only when health, vocational skilling, and female labour-force participation expand in tandem.\"\nWhich of the following is most valid based on the passage?",
+        "hi": "अनुच्छेद पढ़कर प्रश्न का उत्तर दीजिए:\n\"जनसांख्यिकीय लाभांश केवल बड़ी कार्यशील-आयु आबादी होने से स्वतः प्राप्त नहीं होता। देश युवा पीढ़ी को विकास का इंजन तभी बना पाते हैं जब स्वास्थ्य, व्यावसायिक कौशल विकास और महिला श्रम-बल भागीदारी एक साथ बढ़ें।\"\nअनुच्छेद के आधार पर निम्नलिखित में से कौन-सा सर्वाधिक वैध है?"
+      },
+      "options": {
+        "en": [
+          "Female labour-force participation slows down GDP growth.",
+          "Countries with ageing populations always grow faster than young nations.",
+          "Vocational skilling can substitute completely for basic healthcare.",
+          "A young population becomes an economic advantage only with complementary human-capital policies."
+        ],
+        "hi": [
+          "महिला श्रम-बल भागीदारी जीडीपी वृद्धि को धीमा करती है।",
+          "वृद्ध होती आबादी वाले देश हमेशा युवा देशों से तेज़ बढ़ते हैं।",
+          "व्यावसायिक कौशल विकास बुनियादी स्वास्थ्य सेवा का पूर्ण विकल्प हो सकता है।",
+          "युवा आबादी केवल पूरक मानव-पूँजी नीतियों के साथ ही आर्थिक लाभ बनती है।"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The passage makes health, skilling, and women’s participation conditions for converting youth numbers into growth.",
+        "hi": "अनुच्छेद स्वास्थ्य, कौशल और महिला भागीदारी को जनसांख्यिकीय लाभांश भुनाने की आवश्यक शर्तें बताता है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q014",
+      "section": "comprehension",
+      "topic": "rc-assumption",
+      "topicName": {
+        "en": "Reading Comprehension",
+        "hi": "बोधात्मक पठन (अनुच्छेद)"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Read the passage and answer the question:\n\"Publishing open government datasets increases accountability only when journalists, civil society, and citizens can interpret them; releasing scanned, unsearchable PDFs meets transparency requirements on paper while obstructing real scrutiny.\"\nWhat is the author assuming?",
+        "hi": "अनुच्छेद पढ़कर प्रश्न का उत्तर दीजिए:\n\"खुले सरकारी डेटासेट प्रकाशित करने से जवाबदेही तभी बढ़ती है जब पत्रकार, नागरिक समाज और नागरिक उन्हें समझ सकें; स्कैन की हुई, खोज-अयोग्य PDF जारी करना कागज़ पर पारदर्शिता पूरी करता है पर वास्तविक जाँच में बाधा डालता है।\"\nलेखक क्या मान रहा है?"
+      },
+      "options": {
+        "en": [
+          "Only professional statisticians are allowed to read government budgets.",
+          "Scanned PDFs are illegal under every freedom-of-information statute.",
+          "Format and usability of public data determine whether transparency leads to accountability.",
+          "Unpublished internal memos are easier to audit than machine-readable tables."
+        ],
+        "hi": [
+          "केवल पेशेवर सांख्यिकीविदों को ही सरकारी बजट पढ़ने की अनुमति है।",
+          "प्रत्येक सूचना-स्वतंत्रता कानून के तहत स्कैन की गई PDF अवैध हैं।",
+          "सार्वजनिक डेटा का प्रारूप और उपयोगिता तय करते हैं कि पारदर्शिता से जवाबदेही आती है या नहीं।",
+          "अप्रकाशित आंतरिक मेमो मशीन-पठनीय तालिकाओं की तुलना में ऑडिट करने में आसान हैं।"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Contrasting searchable data with scanned PDFs assumes machine-readability/usability enables scrutiny.",
+        "hi": "खोज-योग्य डेटा और स्कैन PDF की तुलना यह मानती है कि डेटा का उपयोगी प्रारूप जाँच को संभव बनाता है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q015",
+      "section": "comprehension",
+      "topic": "rc-inference",
+      "topicName": {
+        "en": "Reading Comprehension",
+        "hi": "बोधात्मक पठन (अनुच्छेद)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Read the passage and answer the question:\n\"Coastal mangroves dissipate wave energy during cyclones and sequester carbon in deep organic soils at rates far exceeding terrestrial forests per hectare. Protecting existing mangroves is typically cheaper and more effective than building concrete seawalls.\"\nWhich inference follows from the passage?",
+        "hi": "अनुच्छेद पढ़कर प्रश्न का उत्तर दीजिए:\n\"तटीय मैंग्रोव चक्रवात के समय लहरों की ऊर्जा को कम करते हैं और प्रति हेक्टेयर स्थलीय वनों की तुलना में कहीं अधिक दर से गहरी जैविक मिट्टी में कार्बन संचित करते हैं। मौजूदा मैंग्रोव की रक्षा करना आमतौर पर कंक्रीट समुद्री दीवारें बनाने से सस्ता और अधिक प्रभावी है।\"\nअनुच्छेद से कौन-सा निष्कर्ष निकलता है?"
+      },
+      "options": {
+        "en": [
+          "Concrete seawalls sequester more carbon than organic mangrove soils.",
+          "Conserving mangroves provides simultaneous disaster-reduction and climate-mitigation benefits.",
+          "Terrestrial forests are entirely ineffective at carbon absorption.",
+          "Mangroves worsen cyclone damage by trapping seawater inland."
+        ],
+        "hi": [
+          "कंक्रीट समुद्री दीवारें जैविक मैंग्रोव मिट्टी से अधिक कार्बन संचित करती हैं।",
+          "मैंग्रोव संरक्षण से आपदा-निवारण और जलवायु-शमन दोनों के संयुक्त लाभ मिलते हैं।",
+          "स्थलीय वन कार्बन अवशोषण में पूरी तरह अप्रभावी होते हैं।",
+          "मैंग्रोव समुद्र के पानी को भीतर रोककर चक्रवात से नुकसान बढ़ाते हैं।"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Mangroves deliver both wave attenuation (disaster reduction) and high carbon sequestration (climate mitigation).",
+        "hi": "मैंग्रोव लहरों की ऊर्जा घटाने (आपदा प्रबंधन) और कार्बन संचय (जलवायु शमन) दोनों में योगदान देते हैं।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q016",
+      "section": "comprehension",
+      "topic": "rc-corollary",
+      "topicName": {
+        "en": "Reading Comprehension",
+        "hi": "बोधात्मक पठन (अनुच्छेद)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Read the passage and answer the question:\n\"Financial inclusion cannot stop at opening bank accounts. If households lack nearby cash-in points, clear fee disclosures, and affordable small-ticket insurance, dormant accounts proliferate while informal moneylenders retain their grip.\"\nWhich of the following follows most logically?",
+        "hi": "अनुच्छेद पढ़कर प्रश्न का उत्तर दीजिए:\n\"वित्तीय समावेशन केवल बैंक खाते खोलने तक सीमित नहीं रह सकता। यदि परिवारों के पास नज़दीकी नकद-जमा केंद्र, स्पष्ट शुल्क जानकारी और किफ़ायती छोटे बीमे की सुविधा नहीं है, तो निष्क्रिय खाते बढ़ते जाते हैं जबकि अनौपचारिक साहूकारों की पकड़ बनी रहती है।\"\nनिम्नलिखित में से कौन-सा सर्वाधिक तार्किक रूप से अनुसरण करता है?"
+      },
+      "options": {
+        "en": [
+          "Meaningful financial inclusion requires active usage, consumer protection, and accessible support services.",
+          "Opening zero-balance accounts automatically eliminates informal borrowing.",
+          "Informal moneylenders are banned wherever bank branches exist.",
+          "Small-ticket insurance encourages households to keep accounts dormant."
+        ],
+        "hi": [
+          "सार्थक वित्तीय समावेशन के लिए सक्रिय उपयोग, उपभोक्ता संरक्षण और सुलभ सहायक सेवाएँ आवश्यक हैं।",
+          "शून्य-बैलेंस खाते खोलने से अनौपचारिक ऋण स्वतः समाप्त हो जाता है।",
+          "जहाँ बैंक शाखाएँ होती हैं वहाँ अनौपचारिक साहूकार प्रतिबंधित होते हैं।",
+          "छोटे बीमा से परिवार खातों को निष्क्रिय रखने के लिए प्रेरित होते हैं।"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The passage explicitly links active account usage, transparency, and insurance to displacing informal lenders.",
+        "hi": "अनुच्छेद स्पष्ट रूप से सक्रिय उपयोग, पारदर्शिता और छोटे बीमे को साहूकारों पर निर्भरता घटाने से जोड़ता है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q017",
+      "section": "comprehension",
+      "topic": "rc-inference",
+      "topicName": {
+        "en": "Reading Comprehension",
+        "hi": "बोधात्मक पठन (अनुच्छेद)"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Read the passage and answer the question:\n\"Precision agriculture uses soil sensors and satellite imagery to apply water and fertilizer only where crops actually need them. By curbing excess urea runoff, farmers lower input expenses while protecting nearby rivers from eutrophication.\"\nWhat dual benefit does the passage describe?",
+        "hi": "अनुच्छेद पढ़कर प्रश्न का उत्तर दीजिए:\n\"सटीक कृषि (प्रिसिशन एग्रीकल्चर) मिट्टी के सेंसर और उपग्रह चित्रों का उपयोग करके केवल वहीं पानी और उर्वरक देती है जहाँ फ़सलों को वास्तव में आवश्यकता हो। अतिरिक्त यूरिया बहाव को रोककर किसान लागत घटाते हैं और नज़दीकी नदियों को सुपोषण (यूट्रोफिकेशन) से बचाते हैं।\"\nअनुच्छेद किस दोहरे लाभ का वर्णन करता है?"
+      },
+      "options": {
+        "en": [
+          "Reduced farm input costs alongside lower aquatic pollution.",
+          "Higher chemical fertilizer sales alongside wider canal networks.",
+          "Elimination of all irrigation needs alongside faster urbanization.",
+          "Replacement of soil testing with manual guesswork."
+        ],
+        "hi": [
+          "कम कृषि लागत के साथ-साथ जलीय प्रदूषण में कमी।",
+          "अधिक रासायनिक उर्वरक बिक्री और चौड़े नहर नेटवर्क।",
+          "सभी सिंचाई आवश्यकताओं का अंत और तेज़ शहरीकरण।",
+          "मिट्टी परीक्षण की जगह मैनुअल अनुमान।"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Lower input expenses and protecting rivers from eutrophication are the two benefits explicitly stated.",
+        "hi": "लागत में कमी और नदियों को सुपोषण से बचाना—यही दो लाभ स्पष्ट रूप से दिए गए हैं।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q018",
+      "section": "comprehension",
+      "topic": "rc-assumption",
+      "topicName": {
+        "en": "Reading Comprehension",
+        "hi": "बोधात्मक पठन (अनुच्छेद)"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Read the passage and answer the question:\n\"Carbon border taxes can encourage cleaner manufacturing globally, yet if implemented without technology transfer or transition windows, they risk penalizing lower-income exporters whose emissions per capita remain far below industrialized nations.\"\nWhich assumption underpins this caution?",
+        "hi": "अनुच्छेद पढ़कर प्रश्न का उत्तर दीजिए:\n\"कार्बन बॉर्डर टैक्स वैश्विक स्तर पर स्वच्छ विनिर्माण को बढ़ावा दे सकते हैं, परंतु यदि इन्हें प्रौद्योगिकी हस्तांतरण या संक्रमण अवधि के बिना लागू किया जाए, तो ये कम आय वाले निर्यातकों को दंडित करने का जोखिम उठाते हैं जिनका प्रति व्यक्ति उत्सर्जन औद्योगीकृत देशों से कहीं कम है।\"\nइस सावधानी में कौन-सी मान्यता निहित है?"
+      },
+      "options": {
+        "en": [
+          "Clean manufacturing technologies are free and universally available.",
+          "Lower-income nations already emit more carbon per capita than rich countries.",
+          "Carbon border taxes immediately eliminate global trade completely.",
+          "Transitioning to low-carbon manufacturing requires time and access to clean technology."
+        ],
+        "hi": [
+          "स्वच्छ विनिर्माण प्रौद्योगिकियाँ मुफ़्त और सर्वत्र उपलब्ध हैं।",
+          "कम आय वाले देशों का प्रति व्यक्ति उत्सर्जन पहले से ही अमीर देशों से अधिक है।",
+          "कार्बन बॉर्डर टैक्स वैश्विक व्यापार को तुरंत पूरी तरह समाप्त कर देते हैं।",
+          "कम-कार्बन विनिर्माण की ओर संक्रमण के लिए समय और स्वच्छ प्रौद्योगिकी तक पहुँच आवश्यक है।"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Calling for transition windows and technology transfer assumes countries need time and tech access to decarbonize.",
+        "hi": "संक्रमण अवधि और प्रौद्योगिकी हस्तांतरण की माँग यह मानती है कि डिकार्बनाइज़ेशन के लिए समय और तकनीक तक पहुँच चाहिए।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q019",
+      "section": "comprehension",
+      "topic": "rc-inference",
+      "topicName": {
+        "en": "Reading Comprehension",
+        "hi": "बोधात्मक पठन (अनुच्छेद)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Read the passage and answer the question:\n\"Public transit succeeds not simply by adding buses, but by ensuring reliable frequency, safe last-mile walking paths, and integrated ticketing across metro and feeder routes. Commuters tolerate slight detours far more readily than unpredictable waits.\"\nWhich conclusion is best supported?",
+        "hi": "अनुच्छेद पढ़कर प्रश्न का उत्तर दीजिए:\n\"सार्वजनिक परिवहन केवल बसों की संख्या बढ़ाने से सफल नहीं होता, बल्कि विश्वसनीय आवृत्ति, सुरक्षित अंतिम-मील पैदल मार्ग और मेट्रो व फीडर रूटों के बीच एकीकृत टिकटिंग से सफल होता है। यात्री अनिश्चित प्रतीक्षा की तुलना में थोड़े लंबे मार्ग को अधिक आसानी से सहन कर लेते हैं।\"\nकौन-सा निष्कर्ष सर्वाधिक समर्थित है?"
+      },
+      "options": {
+        "en": [
+          "Integrated ticketing increases total waiting times at bus stops.",
+          "Commuters always choose the geographically shortest route regardless of wait time.",
+          "Predictability and seamless transfers matter greatly for sustaining public transit ridership.",
+          "Safe pavements are unrelated to metro ridership."
+        ],
+        "hi": [
+          "एकीकृत टिकटिंग बस स्टॉप पर प्रतीक्षा समय बढ़ाती है।",
+          "यात्री प्रतीक्षा समय की परवाह किए बिना हमेशा सबसे छोटा भौगोलिक मार्ग चुनते हैं।",
+          "सार्वजनिक परिवहन की उपयोगिता बनाए रखने में पूर्वानुमेयता और सुगम कनेक्शन अत्यधिक महत्वपूर्ण हैं।",
+          "सुरक्षित फुटपाथों का मेट्रो यात्रियों की संख्या से कोई संबंध नहीं है।"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The passage highlights frequency, safe walking paths, integrated ticketing, and commuters disliking unpredictable waits.",
+        "hi": "अनुच्छेद आवृत्ति, सुरक्षित पैदल मार्ग, एकीकृत टिकटिंग और अनिश्चित प्रतीक्षा के प्रति यात्री की असहजता पर बल देता है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q020",
+      "section": "comprehension",
+      "topic": "rc-main-idea",
+      "topicName": {
+        "en": "Reading Comprehension",
+        "hi": "बोधात्मक पठन (अनुच्छेद)"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Read the passage and answer the question:\n\"Scientific progress relies as much on publishing failed experiments as positive breakthroughs. When null results stay hidden in lab drawers, researchers waste funding repeating dead-end trials.\"\nWhat is the main point of the passage?",
+        "hi": "अनुच्छेद पढ़कर प्रश्न का उत्तर दीजिए:\n\"वैज्ञानिक प्रगति उतनी ही विफल प्रयोगों के प्रकाशन पर निर्भर करती है जितनी सकारात्मक खोजों पर। जब नकारात्मक परिणाम प्रयोगशाला की दराजों में छिपे रहते हैं, तो शोधकर्ता व्यर्थ परीक्षण दोहराकर धन बर्बाद करते हैं।\"\nअनुच्छेद का मुख्य बिंदु क्या है?"
+      },
+      "options": {
+        "en": [
+          "Only positive findings should be submitted to peer-reviewed journals.",
+          "Sharing null or failed results improves research efficiency by preventing duplication.",
+          "Failed experiments prove that funding scientific labs is wasteful.",
+          "Null results occur only in poorly funded institutions."
+        ],
+        "hi": [
+          "पीयर-रिव्यूड जर्नलों में केवल सकारात्मक निष्कर्ष ही भेजे जाने चाहिए।",
+          "शून्य या विफल परिणामों को साझा करने से दोहराव रुकता है और शोध दक्षता बढ़ती है।",
+          "विफल प्रयोग यह सिद्ध करते हैं कि प्रयोगशालाओं को वित्त देना व्यर्थ है।",
+          "नकारात्मक परिणाम केवल कम वित्तपोषित संस्थानों में आते हैं।"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The passage explicitly links hiding null results to wasted funding from repeating dead-end trials.",
+        "hi": "अनुच्छेद स्पष्ट रूप से शून्य परिणाम छिपाने को व्यर्थ दोहराव और धन की बर्बादी से जोड़ता है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q021",
+      "section": "comprehension",
+      "topic": "rc-inference",
+      "topicName": {
+        "en": "Reading Comprehension",
+        "hi": "बोधात्मक पठन (अनुच्छेद)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Read the passage and answer the question:\n\"Artificial intelligence can accelerate medical screening in underserved districts, yet training datasets skewed toward urban hospitals risk misdiagnosing rural populations whose disease burdens and genetic profiles differ.\"\nWhich caution does the passage convey?",
+        "hi": "अनुच्छेद पढ़कर प्रश्न का उत्तर दीजिए:\n\"कृत्रिम बुद्धिमत्ता वंचित ज़िलों में चिकित्सा जाँच को तेज़ कर सकती है, किंतु शहरी अस्पतालों की ओर झुके प्रशिक्षण डेटासेट ग्रामीण आबादी के गलत निदान का जोखिम पैदा करते हैं, जिनके रोग-भार और आनुवंशिक प्रोफ़ाइल भिन्न होते हैं।\"\nअनुच्छेद कौन-सी चेतावनी देता है?"
+      },
+      "options": {
+        "en": [
+          "AI tools cannot process any diagnostic images accurately.",
+          "Representative, diverse training data is crucial for equitable AI deployment in healthcare.",
+          "Urban hospitals should stop sharing anonymized data.",
+          "Rural populations experience identical disease patterns to urban centres."
+        ],
+        "hi": [
+          "एआई उपकरण किसी भी नैदानिक छवि का सटीक विश्लेषण नहीं कर सकते।",
+          "स्वास्थ्य सेवा में न्यायसंगत एआई उपयोग के लिए प्रतिनिधि और विविध प्रशिक्षण डेटा आवश्यक है।",
+          "शहरी अस्पतालों को अनाम डेटा साझा करना बंद कर देना चाहिए।",
+          "ग्रामीण आबादी का रोग पैटर्न शहरी केंद्रों के बिल्कुल समान होता है।"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Skewed training data leads to misdiagnosis risks for underrepresented rural populations.",
+        "hi": "असंतुलित प्रशिक्षण डेटा ग्रामीण आबादी के गलत निदान का जोखिम बढ़ाता है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q022",
+      "section": "comprehension",
+      "topic": "rc-assumption",
+      "topicName": {
+        "en": "Reading Comprehension",
+        "hi": "बोधात्मक पठन (अनुच्छेद)"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Read the passage and answer the question:\n\"Evaluating municipal corporations solely by revenue collected ignores the quality of basic services delivered. A city with soaring property-tax receipts yet contaminated tap water has achieved fiscal buoyancy, not good governance.\"\nWhich statement best captures the author's assumption?",
+        "hi": "अनुच्छेद पढ़कर प्रश्न का उत्तर दीजिए:\n\"नगर निगमों का मूल्यांकन केवल एकत्रित राजस्व से करना बुनियादी सेवाओं की गुणवत्ता को नज़रअंदाज़ करता है। जिस शहर में संपत्ति-कर की आय बढ़ रही हो लेकिन नल का पानी दूषित हो, वहाँ वित्तीय उछाल तो है, सुशासन नहीं।\"\nलेखक की मान्यता को कौन-सा कथन सर्वोत्तम दर्शाता है?"
+      },
+      "options": {
+        "en": [
+          "Service-delivery outcomes are a core criterion for assessing municipal governance.",
+          "Property-tax collection is always a sign of corruption.",
+          "Clean tap water can be supplied without any municipal revenue.",
+          "Cities with low revenue automatically provide superior sanitation."
+        ],
+        "hi": [
+          "सेवा-वितरण के परिणाम नगरपालिका सुशासन के मूल्यांकन का मुख्य मानदंड हैं।",
+          "संपत्ति-कर संग्रह हमेशा भ्रष्टाचार का संकेत होता है।",
+          "बिना किसी नगरपालिका राजस्व के स्वच्छ नल का पानी दिया जा सकता है।",
+          "कम राजस्व वाले शहर स्वतः बेहतर स्वच्छता प्रदान करते हैं।"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Calling contaminated water despite high tax revenue \"not good governance\" assumes service outcomes define good governance.",
+        "hi": "उच्च राजस्व के बावजूद दूषित पानी को \"सुशासन नहीं\" कहना यह मानता है कि सेवा गुणवत्ता ही सुशासन की पहचान है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q023",
+      "section": "comprehension",
+      "topic": "rc-inference",
+      "topicName": {
+        "en": "Reading Comprehension",
+        "hi": "बोधात्मक पठन (अनुच्छेद)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Read the passage and answer the question:\n\"Millets require far less irrigation than paddy and tolerate heat stress well, making them climate-resilient crops. However, unless household preparation becomes convenient and institutional procurement remains steady, farmers will hesitate to shift acreage.\"\nWhich inference is valid?",
+        "hi": "अनुच्छेद पढ़कर प्रश्न का उत्तर दीजिए:\n\"मोटे अनाज (मिलेट्स) को धान की तुलना में कहीं कम सिंचाई की आवश्यकता होती है और ये ताप तनाव को अच्छी तरह सहन करते हैं, जिससे ये जलवायु-लचीली फ़सलें हैं। फिर भी, जब तक घरेलू तैयारी सुविधाजनक न हो और संस्थागत खरीद स्थिर न रहे, किसान रकबा बदलने में संकोच करेंगे।\"\nकौन-सा निष्कर्ष वैध है?"
+      },
+      "options": {
+        "en": [
+          "Heat stress destroys millet harvests more severely than paddy.",
+          "Millets consume more water per hectare than rice.",
+          "Institutional procurement discourages farmers from growing climate-resilient crops.",
+          "Agronomic suitability alone does not guarantee widespread farmer adoption without reliable demand."
+        ],
+        "hi": [
+          "ताप तनाव धान की तुलना में मोटे अनाज की फ़सल को अधिक नुकसान पहुँचाता है।",
+          "मोटे अनाज प्रति हेक्टेयर धान से अधिक पानी लेते हैं।",
+          "संस्थागत खरीद किसानों को जलवायु-लचीली फ़सलें उगाने से रोकती है।",
+          "विश्वसनीय माँग के बिना केवल कृषि-उपयुक्तता किसानों द्वारा व्यापक अपनाने की गारंटी नहीं देती।"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Even with resilience advantages, adoption hinges on consumer convenience and stable procurement demand.",
+        "hi": "जलवायु लचीलापन होने पर भी अपनाना उपभोक्ता सुविधा और स्थिर खरीद माँग पर निर्भर करता है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q024",
+      "section": "comprehension",
+      "topic": "rc-corollary",
+      "topicName": {
+        "en": "Reading Comprehension",
+        "hi": "बोधात्मक पठन (अनुच्छेद)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Read the passage and answer the question:\n\"When regulation lags behind rapid digital lending, borrowers often confront opaque penalty clauses and aggressive recovery tactics. Consumer trust in fintech flourishes best under clear disclosure rules and swift dispute redressal.\"\nWhich corollary follows?",
+        "hi": "अनुच्छेद पढ़कर प्रश्न का उत्तर दीजिए:\n\"जब नियमन तेज़ डिजिटल ऋण से पिछड़ जाता है, तो उधारकर्ताओं को अक्सर अस्पष्ट दंड शर्तों और आक्रामक वसूली तरीकों का सामना करना पड़ता है। फिनटेक में उपभोक्ता विश्वास स्पष्ट प्रकटीकरण नियमों और त्वरित विवाद निवारण के तहत सबसे अच्छा पनपता है।\"\nकौन-सा परिणाम निकलता है?"
+      },
+      "options": {
+        "en": [
+          "Aggressive recovery tactics improve long-term borrower loyalty.",
+          "Digital lending should be banned permanently across all banks.",
+          "Proactive, transparent regulation strengthens rather than stifles sustainable fintech adoption.",
+          "Borrowers prefer opaque fee structures over standardized disclosures."
+        ],
+        "hi": [
+          "आक्रामक वसूली तरीके दीर्घकालिक उधारकर्ता निष्ठा बढ़ाते हैं।",
+          "सभी बैंकों में डिजिटल ऋण पर स्थायी प्रतिबंध लगाया जाना चाहिए।",
+          "सक्रिय और पारदर्शी नियमन सतत फिनटेक अपनाने को बाधित करने के बजाय मज़बूत करता है।",
+          "उधारकर्ता मानकीकृत प्रकटीकरण के बजाय अस्पष्ट शुल्क संरचना पसंद करते हैं।"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Clear disclosure and redressal are explicitly tied to flourishing consumer trust in fintech.",
+        "hi": "स्पष्ट प्रकटीकरण और त्वरित निवारण सीधे फिनटेक में उपभोक्ता विश्वास को बढ़ाने से जुड़े हैं।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q025",
+      "section": "comprehension",
+      "topic": "rc-inference",
+      "topicName": {
+        "en": "Reading Comprehension",
+        "hi": "बोधात्मक पठन (अनुच्छेद)"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Read the passage and answer the question:\n\"Biodiversity corridors reconnect fragmented habitats so wildlife can migrate, find mates, and adapt to shifting climates. Without these corridors, isolated reserves gradually lose genetic vitality even when poaching is strictly controlled.\"\nWhat does the passage emphasize?",
+        "hi": "अनुच्छेद पढ़कर प्रश्न का उत्तर दीजिए:\n\"जैव-विविधता गलियारे खंडित आवासों को पुनः जोड़ते हैं ताकि वन्यजीव प्रवास कर सकें, साथी ढूँढ सकें और बदलती जलवायु के अनुकूल हो सकें। इन गलियारों के बिना, शिकार पर सख़्त नियंत्रण होने पर भी अलग-थलग अभयारण्य धीरे-धीरे आनुवंशिक जीवंतता खो देते हैं।\"\nअनुच्छेद किस बात पर ज़ोर देता है?"
+      },
+      "options": {
+        "en": [
+          "Fragmented habitats help species adapt faster to climate shifts.",
+          "Anti-poaching laws alone guarantee genetic diversity in small reserves.",
+          "Habitat connectivity is vital for long-term wildlife survival alongside anti-poaching enforcement.",
+          "Wildlife corridors increase isolation between populations."
+        ],
+        "hi": [
+          "खंडित आवास प्रजातियों को जलवायु परिवर्तन के अनुकूल तेज़ी से ढलने में मदद करते हैं।",
+          "छोटे अभयारण्यों में केवल शिकार-रोधी कानून आनुवंशिक विविधता सुनिश्चित करते हैं।",
+          "शिकार-रोधी प्रवर्तन के साथ-साथ आवास संयोजकता दीर्घकालिक वन्यजीव अस्तित्व के लिए महत्वपूर्ण है।",
+          "वन्यजीव गलियारे आबादियों के बीच अलगाव बढ़ाते हैं।"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Isolated reserves lose genetic vitality even with strict anti-poaching, highlighting the need for corridors.",
+        "hi": "शिकार नियंत्रण के बावजूद अलग-थलग अभयारण्य आनुवंशिक जीवंतता खो देते हैं, जिससे गलियारों का महत्व स्पष्ट है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q026",
+      "section": "quant",
+      "topic": "number-system",
+      "topicName": {
+        "en": "Number System",
+        "hi": "संख्या पद्धति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "What is the least 4-digit number that is exactly divisible by 12, 15, and 18?",
+        "hi": "4 अंकों की सबसे छोटी संख्या कौन-सी है जो 12, 15 और 18 से पूर्णतः विभाज्य हो?"
+      },
+      "options": {
+        "en": [
+          "1020",
+          "1080",
+          "1140",
+          "1260"
+        ],
+        "hi": [
+          "1020",
+          "1080",
+          "1140",
+          "1260"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "LCM(12, 15, 18) = 180. Smallest 4-digit multiple of 180 is 180 × 6 = 1080.",
+        "hi": "LCM(12, 15, 18) = 180। 180 का सबसे छोटा 4-अंकीय गुणज 180 × 6 = 1080 है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q027",
+      "section": "quant",
+      "topic": "number-system",
+      "topicName": {
+        "en": "Number System",
+        "hi": "संख्या पद्धति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "What is the remainder when 3^40 is divided by 7?",
+        "hi": "जब 3^40 को 7 से विभाजित किया जाता है, तो शेषफल क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "4",
+          "2",
+          "1",
+          "6"
+        ],
+        "hi": [
+          "4",
+          "2",
+          "1",
+          "6"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "By Fermat’s Little Theorem, 3^6 ≡ 1 (mod 7). 40 = 6×6 + 4, so 3^40 ≡ 3^4 = 81 ≡ 4 (mod 7).",
+        "hi": "फ़र्मा प्रमेय से 3^6 ≡ 1 (mod 7)। 40 = 6×6 + 4, अतः 3^40 ≡ 3^4 = 81 ≡ 4 (mod 7)।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q028",
+      "section": "quant",
+      "topic": "number-system",
+      "topicName": {
+        "en": "Number System",
+        "hi": "संख्या पद्धति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "How many numbers between 1 and 200 are divisible by both 4 and 6?",
+        "hi": "1 और 200 के बीच कितनी संख्याएँ 4 और 6 दोनों से विभाज्य हैं?"
+      },
+      "options": {
+        "en": [
+          "14",
+          "20",
+          "18",
+          "16"
+        ],
+        "hi": [
+          "14",
+          "20",
+          "18",
+          "16"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "LCM(4, 6) = 12. Count = floor(200 / 12) = 16.",
+        "hi": "LCM(4, 6) = 12। संख्या = floor(200 / 12) = 16।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q029",
+      "section": "quant",
+      "topic": "number-system",
+      "topicName": {
+        "en": "Number System",
+        "hi": "संख्या पद्धति"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "What is the unit digit of 13^2027?",
+        "hi": "13^2027 का इकाई अंक क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "1",
+          "3",
+          "9",
+          "7"
+        ],
+        "hi": [
+          "1",
+          "3",
+          "9",
+          "7"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Cycle of unit digits of 3^n is 3, 9, 7, 1 (period 4). 2027 mod 4 = 3, so unit digit is 7.",
+        "hi": "3^n के इकाई अंक का चक्र 3, 9, 7, 1 (अवधि 4) है। 2027 mod 4 = 3, अतः इकाई अंक 7 है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q030",
+      "section": "quant",
+      "topic": "number-system",
+      "topicName": {
+        "en": "Number System",
+        "hi": "संख्या पद्धति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "What is the sum of the first 25 odd natural numbers?",
+        "hi": "प्रथम 25 विषम प्राकृत संख्याओं का योग कितना है?"
+      },
+      "options": {
+        "en": [
+          "525",
+          "600",
+          "625",
+          "650"
+        ],
+        "hi": [
+          "525",
+          "600",
+          "625",
+          "650"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Sum of first n odd numbers = n^2. Here 25^2 = 625.",
+        "hi": "प्रथम n विषम संख्याओं का योग = n^2। यहाँ 25^2 = 625।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q031",
+      "section": "quant",
+      "topic": "percentage",
+      "topicName": {
+        "en": "Percentage",
+        "hi": "प्रतिशत"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "A number is increased by 20% and then decreased by 20%. What is the net percentage change?",
+        "hi": "एक संख्या में 20% की वृद्धि और फिर 20% की कमी की जाती है। शुद्ध प्रतिशत परिवर्तन क्या है?"
+      },
+      "options": {
+        "en": [
+          "No change",
+          "4% decrease",
+          "4% increase",
+          "2% decrease"
+        ],
+        "hi": [
+          "कोई परिवर्तन नहीं",
+          "4% कमी",
+          "4% वृद्धि",
+          "2% कमी"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "100 → 120 → 96. Net change = −4% (4% decrease).",
+        "hi": "100 → 120 → 96। शुद्ध परिवर्तन = −4% (4% कमी)।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q032",
+      "section": "quant",
+      "topic": "percentage",
+      "topicName": {
+        "en": "Percentage",
+        "hi": "प्रतिशत"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "In an exam, 70% passed in English, 65% in Maths, and 27% failed in both. What percentage passed in both subjects?",
+        "hi": "एक परीक्षा में 70% अंग्रेज़ी में उत्तीर्ण हुए, 65% गणित में, और 27% दोनों में अनुत्तीर्ण हुए। कितने प्रतिशत दोनों विषयों में उत्तीर्ण हुए?"
+      },
+      "options": {
+        "en": [
+          "62%",
+          "58%",
+          "52%",
+          "65%"
+        ],
+        "hi": [
+          "62%",
+          "58%",
+          "52%",
+          "65%"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "At least one passed = 100 − 27 = 73%. Both passed = 70 + 65 − 73 = 62%.",
+        "hi": "कम से कम एक में उत्तीर्ण = 100 − 27 = 73%। दोनों में उत्तीर्ण = 70 + 65 − 73 = 62%।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q033",
+      "section": "quant",
+      "topic": "profit-loss",
+      "topicName": {
+        "en": "Profit & Loss",
+        "hi": "लाभ एवं हानि"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "A shopkeeper sells an article at ₹960 and earns a 20% profit. What is the cost price?",
+        "hi": "एक दुकानदार एक वस्तु ₹960 में बेचकर 20% लाभ कमाता है। क्रय मूल्य क्या है?"
+      },
+      "options": {
+        "en": [
+          "₹800",
+          "₹768",
+          "₹820",
+          "₹840"
+        ],
+        "hi": [
+          "₹800",
+          "₹768",
+          "₹820",
+          "₹840"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "CP = 960 / 1.20 = ₹800.",
+        "hi": "CP = 960 / 1.20 = ₹800।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q034",
+      "section": "quant",
+      "topic": "ratio",
+      "topicName": {
+        "en": "Ratio & Proportion",
+        "hi": "अनुपात एवं समानुपात"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "If ₹1,800 is divided among A, B, and C in the ratio 2:3:4, what is C’s share?",
+        "hi": "यदि ₹1,800 को A, B और C में 2:3:4 के अनुपात में बाँटा जाए, तो C का हिस्सा क्या है?"
+      },
+      "options": {
+        "en": [
+          "₹400",
+          "₹600",
+          "₹900",
+          "₹800"
+        ],
+        "hi": [
+          "₹400",
+          "₹600",
+          "₹900",
+          "₹800"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Total parts = 2 + 3 + 4 = 9. C’s share = (4/9) × 1800 = ₹800.",
+        "hi": "कुल भाग = 2 + 3 + 4 = 9। C का हिस्सा = (4/9) × 1800 = ₹800।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q035",
+      "section": "quant",
+      "topic": "ratio",
+      "topicName": {
+        "en": "Mixture & Alligation",
+        "hi": "मिश्रण"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "A 60-litre mixture has milk and water in the ratio 2:1. How many litres of water must be added to make the ratio 1:2?",
+        "hi": "60 लीटर के मिश्रण में दूध और पानी का अनुपात 2:1 है। अनुपात 1:2 करने के लिए कितना लीटर पानी मिलाना होगा?"
+      },
+      "options": {
+        "en": [
+          "40 L",
+          "50 L",
+          "60 L",
+          "80 L"
+        ],
+        "hi": [
+          "40 ली.",
+          "50 ली.",
+          "60 ली.",
+          "80 ली."
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Milk = 40 L, Water = 20 L. For 1:2, Water needed = 80 L. Add 80 − 20 = 60 L.",
+        "hi": "दूध = 40 ली., पानी = 20 ली.। 1:2 अनुपात के लिए 80 ली. पानी चाहिए। अतः 80 − 20 = 60 ली. मिलाएँ।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q036",
+      "section": "quant",
+      "topic": "average",
+      "topicName": {
+        "en": "Averages",
+        "hi": "औसत"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "The average of 5 consecutive odd numbers is 27. What is the largest number?",
+        "hi": "5 क्रमागत विषम संख्याओं का औसत 27 है। सबसे बड़ी संख्या कौन-सी है?"
+      },
+      "options": {
+        "en": [
+          "29",
+          "31",
+          "33",
+          "35"
+        ],
+        "hi": [
+          "29",
+          "31",
+          "33",
+          "35"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The numbers are 23, 25, 27, 29, 31. Largest = 31.",
+        "hi": "संख्याएँ 23, 25, 27, 29, 31 हैं। सबसे बड़ी = 31।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q037",
+      "section": "quant",
+      "topic": "average",
+      "topicName": {
+        "en": "Averages",
+        "hi": "औसत"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "The average age of 24 students is 15 years. When the teacher’s age is included, the average rises to 16 years. What is the teacher’s age?",
+        "hi": "24 छात्रों की औसत आयु 15 वर्ष है। शिक्षक की आयु शामिल करने पर औसत 16 वर्ष हो जाता है। शिक्षक की आयु क्या है?"
+      },
+      "options": {
+        "en": [
+          "38 years",
+          "40 years",
+          "39 years",
+          "41 years"
+        ],
+        "hi": [
+          "38 वर्ष",
+          "40 वर्ष",
+          "39 वर्ष",
+          "41 वर्ष"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Teacher = (25 × 16) − (24 × 15) = 400 − 360 = 40 years.",
+        "hi": "शिक्षक = (25 × 16) − (24 × 15) = 400 − 360 = 40 वर्ष।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q038",
+      "section": "quant",
+      "topic": "time-work",
+      "topicName": {
+        "en": "Time & Work",
+        "hi": "समय एवं कार्य"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "A can do a job in 10 days and B in 15 days. Working together, in how many days will they finish it?",
+        "hi": "A एक कार्य 10 दिनों में और B 15 दिनों में कर सकता है। दोनों मिलकर कितने दिनों में पूरा करेंगे?"
+      },
+      "options": {
+        "en": [
+          "6 days",
+          "5 days",
+          "7.5 days",
+          "8 days"
+        ],
+        "hi": [
+          "6 दिन",
+          "5 दिन",
+          "7.5 दिन",
+          "8 दिन"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "1/10 + 1/15 = 5/30 = 1/6 → 6 days.",
+        "hi": "1/10 + 1/15 = 5/30 = 1/6 → 6 दिन।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q039",
+      "section": "quant",
+      "topic": "time-work",
+      "topicName": {
+        "en": "Pipes & Cisterns",
+        "hi": "नल एवं टंकी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Pipe A fills a tank in 6 hours and Pipe B empties it in 12 hours. If both are opened together, in how many hours will the tank fill?",
+        "hi": "नल A एक टंकी 6 घंटे में भरता है और नल B उसे 12 घंटे में खाली करता है। दोनों एक साथ खोलने पर टंकी कितने घंटे में भरेगी?"
+      },
+      "options": {
+        "en": [
+          "9 hours",
+          "10 hours",
+          "18 hours",
+          "12 hours"
+        ],
+        "hi": [
+          "9 घंटे",
+          "10 घंटे",
+          "18 घंटे",
+          "12 घंटे"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Net rate = 1/6 − 1/12 = 1/12 per hour → 12 hours.",
+        "hi": "शुद्ध दर = 1/6 − 1/12 = 1/12 प्रति घंटा → 12 घंटे।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q040",
+      "section": "quant",
+      "topic": "speed-distance",
+      "topicName": {
+        "en": "Speed, Time & Distance",
+        "hi": "चाल, समय एवं दूरी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "A train 150 m long passes a pole in 6 seconds. What is its speed in km/h?",
+        "hi": "150 मीटर लंबी ट्रेन एक खंभे को 6 सेकंड में पार करती है। उसकी चाल किमी/घंटा में क्या है?"
+      },
+      "options": {
+        "en": [
+          "72 km/h",
+          "80 km/h",
+          "90 km/h",
+          "108 km/h"
+        ],
+        "hi": [
+          "72 किमी/घं",
+          "80 किमी/घं",
+          "90 किमी/घं",
+          "108 किमी/घं"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Speed = 150 / 6 = 25 m/s = 25 × 18/5 = 90 km/h.",
+        "hi": "चाल = 150 / 6 = 25 मी/से = 25 × 18/5 = 90 किमी/घंटा।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q041",
+      "section": "quant",
+      "topic": "speed-distance",
+      "topicName": {
+        "en": "Speed, Time & Distance",
+        "hi": "चाल, समय एवं दूरी"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Walking at 3/4 of his usual speed, a man reaches his office 20 minutes late. What is his usual time?",
+        "hi": "अपनी सामान्य चाल की 3/4 चाल से चलकर एक व्यक्ति कार्यालय 20 मिनट देर से पहुँचता है। उसका सामान्य समय क्या है?"
+      },
+      "options": {
+        "en": [
+          "45 min",
+          "50 min",
+          "60 min",
+          "80 min"
+        ],
+        "hi": [
+          "45 मिनट",
+          "50 मिनट",
+          "60 मिनट",
+          "80 मिनट"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Time becomes 4/3 of usual, so extra 1/3 T = 20 min → T = 60 min.",
+        "hi": "समय सामान्य का 4/3 हो जाता है, अतः अतिरिक्त 1/3 T = 20 मिनट → T = 60 मिनट।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q042",
+      "section": "quant",
+      "topic": "speed-distance",
+      "topicName": {
+        "en": "Boats & Streams",
+        "hi": "नाव एवं धारा"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "A boat goes 24 km downstream in 2 hours and 16 km upstream in 2 hours. What is the speed of the stream?",
+        "hi": "एक नाव धारा की दिशा में 24 किमी 2 घंटे में और विपरीत दिशा में 16 किमी 2 घंटे में जाती है। धारा की चाल क्या है?"
+      },
+      "options": {
+        "en": [
+          "1 km/h",
+          "2 km/h",
+          "3 km/h",
+          "4 km/h"
+        ],
+        "hi": [
+          "1 किमी/घं",
+          "2 किमी/घं",
+          "3 किमी/घं",
+          "4 किमी/घं"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Downstream = 12 km/h, Upstream = 8 km/h. Stream = (12 − 8)/2 = 2 km/h.",
+        "hi": "अनुकूल = 12 किमी/घं, प्रतिकूल = 8 किमी/घं। धारा = (12 − 8)/2 = 2 किमी/घं।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q043",
+      "section": "quant",
+      "topic": "simple-interest",
+      "topicName": {
+        "en": "Simple & Compound Interest",
+        "hi": "साधारण एवं चक्रवृद्धि ब्याज"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "What is the simple interest on ₹5,000 at 8% per annum for 3 years?",
+        "hi": "₹5,000 पर 8% वार्षिक दर से 3 वर्षों का साधारण ब्याज कितना है?"
+      },
+      "options": {
+        "en": [
+          "₹1,200",
+          "₹1,000",
+          "₹1,400",
+          "₹1,500"
+        ],
+        "hi": [
+          "₹1,200",
+          "₹1,000",
+          "₹1,400",
+          "₹1,500"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "SI = (5000 × 8 × 3) / 100 = ₹1,200.",
+        "hi": "SI = (5000 × 8 × 3) / 100 = ₹1,200।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q044",
+      "section": "quant",
+      "topic": "simple-interest",
+      "topicName": {
+        "en": "Simple & Compound Interest",
+        "hi": "साधारण एवं चक्रवृद्धि ब्याज"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "What is the difference between compound interest (annually) and simple interest on ₹10,000 at 10% per annum for 2 years?",
+        "hi": "₹10,000 पर 10% वार्षिक दर से 2 वर्षों के लिए चक्रवृद्धि ब्याज और साधारण ब्याज का अंतर कितना है?"
+      },
+      "options": {
+        "en": [
+          "₹50",
+          "₹200",
+          "₹150",
+          "₹100"
+        ],
+        "hi": [
+          "₹50",
+          "₹200",
+          "₹150",
+          "₹100"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "CI − SI for 2 years = P(R/100)^2 = 10000 × (0.1)^2 = ₹100.",
+        "hi": "2 वर्षों का CI − SI = P(R/100)^2 = 10000 × 0.01 = ₹100।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q045",
+      "section": "quant",
+      "topic": "combinatorics",
+      "topicName": {
+        "en": "Permutations & Combinations",
+        "hi": "क्रमचय एवं संचय"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "In how many ways can a committee of 3 people be selected from 6 people?",
+        "hi": "6 लोगों में से 3 लोगों की समिति कितने तरीकों से चुनी जा सकती है?"
+      },
+      "options": {
+        "en": [
+          "15",
+          "18",
+          "120",
+          "20"
+        ],
+        "hi": [
+          "15",
+          "18",
+          "120",
+          "20"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "C(6, 3) = (6 × 5 × 4) / (3 × 2 × 1) = 20.",
+        "hi": "C(6, 3) = (6 × 5 × 4) / (3 × 2 × 1) = 20।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q046",
+      "section": "quant",
+      "topic": "combinatorics",
+      "topicName": {
+        "en": "Permutations & Combinations",
+        "hi": "क्रमचय एवं संचय"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "In how many ways can the letters of the word \"LEVEL\" be arranged?",
+        "hi": "\"LEVEL\" शब्द के अक्षरों को कितने तरीकों से व्यवस्थित किया जा सकता है?"
+      },
+      "options": {
+        "en": [
+          "24",
+          "60",
+          "30",
+          "120"
+        ],
+        "hi": [
+          "24",
+          "60",
+          "30",
+          "120"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "5! / (2! × 2!) = 120 / 4 = 30.",
+        "hi": "5! / (2! × 2!) = 120 / 4 = 30।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q047",
+      "section": "quant",
+      "topic": "probability",
+      "topicName": {
+        "en": "Probability",
+        "hi": "प्रायिकता"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Three fair coins are tossed simultaneously. What is the probability of getting at least one head?",
+        "hi": "तीन निष्पक्ष सिक्के एक साथ उछाले जाते हैं। कम से कम एक चित (हेड) आने की प्रायिकता क्या है?"
+      },
+      "options": {
+        "en": [
+          "3/8",
+          "7/8",
+          "3/4",
+          "1/2"
+        ],
+        "hi": [
+          "3/8",
+          "7/8",
+          "3/4",
+          "1/2"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "P(at least one H) = 1 − P(TTT) = 1 − 1/8 = 7/8.",
+        "hi": "P(कम से कम एक H) = 1 − P(TTT) = 1 − 1/8 = 7/8।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q048",
+      "section": "quant",
+      "topic": "probability",
+      "topicName": {
+        "en": "Probability",
+        "hi": "प्रायिकता"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "A bag contains 4 red and 6 blue balls. One ball is drawn at random. What is the probability that it is red?",
+        "hi": "एक थैले में 4 लाल और 6 नीली गेंदें हैं। यादृच्छया एक गेंद निकाली जाती है। उसके लाल होने की प्रायिकता क्या है?"
+      },
+      "options": {
+        "en": [
+          "2/5",
+          "1/5",
+          "3/5",
+          "2/3"
+        ],
+        "hi": [
+          "2/5",
+          "1/5",
+          "3/5",
+          "2/3"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "4 / (4 + 6) = 4/10 = 2/5.",
+        "hi": "4 / (4 + 6) = 4/10 = 2/5।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q049",
+      "section": "quant",
+      "topic": "mensuration",
+      "topicName": {
+        "en": "Mensuration",
+        "hi": "क्षेत्रमिति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "A rectangle has length 12 cm and breadth 5 cm. What is the length of its diagonal?",
+        "hi": "एक आयत की लंबाई 12 सेमी और चौड़ाई 5 सेमी है। उसके विकर्ण की लंबाई क्या है?"
+      },
+      "options": {
+        "en": [
+          "13 cm",
+          "14 cm",
+          "15 cm",
+          "17 cm"
+        ],
+        "hi": [
+          "13 सेमी",
+          "14 सेमी",
+          "15 सेमी",
+          "17 सेमी"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Diagonal = √(12^2 + 5^2) = √(144 + 25) = √169 = 13 cm.",
+        "hi": "विकर्ण = √(12^2 + 5^2) = √169 = 13 सेमी।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q050",
+      "section": "quant",
+      "topic": "mensuration",
+      "topicName": {
+        "en": "Mensuration",
+        "hi": "क्षेत्रमिति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "A cube of side 6 cm is melted and recast into small cubes of side 2 cm. How many small cubes are formed?",
+        "hi": "6 सेमी भुजा वाले घन को पिघलाकर 2 सेमी भुजा वाले छोटे घन बनाए जाते हैं। कितने छोटे घन बनेंगे?"
+      },
+      "options": {
+        "en": [
+          "9",
+          "18",
+          "36",
+          "27"
+        ],
+        "hi": [
+          "9",
+          "18",
+          "36",
+          "27"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Number of cubes = 6^3 / 2^3 = 216 / 8 = 27.",
+        "hi": "छोटे घनों की संख्या = 6^3 / 2^3 = 216 / 8 = 27।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q051",
+      "section": "quant",
+      "topic": "algebra",
+      "topicName": {
+        "en": "Algebra",
+        "hi": "बीजगणित"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "If x + 1/x = 5, what is the value of x^2 + 1/x^2?",
+        "hi": "यदि x + 1/x = 5 हो, तो x^2 + 1/x^2 का मान क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "21",
+          "25",
+          "23",
+          "27"
+        ],
+        "hi": [
+          "21",
+          "25",
+          "23",
+          "27"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "x^2 + 1/x^2 = (x + 1/x)^2 − 2 = 25 − 2 = 23.",
+        "hi": "x^2 + 1/x^2 = (x + 1/x)^2 − 2 = 25 − 2 = 23।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q052",
+      "section": "quant",
+      "topic": "data-interpretation",
+      "topicName": {
+        "en": "Data Interpretation",
+        "hi": "आँकड़ा निर्वचन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "A company’s quarterly revenue (in ₹ crore) was Q1: 40, Q2: 50, Q3: 60, Q4: 50. What is the percentage growth from Q1 to Q3?",
+        "hi": "एक कंपनी का तिमाही राजस्व (₹ करोड़ में) Q1: 40, Q2: 50, Q3: 60, Q4: 50 था। Q1 से Q3 तक प्रतिशत वृद्धि कितनी है?"
+      },
+      "options": {
+        "en": [
+          "25%",
+          "50%",
+          "40%",
+          "60%"
+        ],
+        "hi": [
+          "25%",
+          "50%",
+          "40%",
+          "60%"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "((60 − 40) / 40) × 100 = 50%.",
+        "hi": "((60 − 40) / 40) × 100 = 50%।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q053",
+      "section": "quant",
+      "topic": "data-interpretation",
+      "topicName": {
+        "en": "Data Interpretation",
+        "hi": "आँकड़ा निर्वचन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Using the quarterly revenue Q1: 40, Q2: 50, Q3: 60, Q4: 50 (in ₹ crore), what is the central angle of Q3 in a pie chart?",
+        "hi": "तिमाही राजस्व Q1: 40, Q2: 50, Q3: 60, Q4: 50 (₹ करोड़ में) के आधार पर पाई चार्ट में Q3 का केंद्रीय कोण क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "72°",
+          "108°",
+          "90°",
+          "120°"
+        ],
+        "hi": [
+          "72°",
+          "108°",
+          "90°",
+          "120°"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Total = 200. Angle of Q3 = (60 / 200) × 360° = 108°.",
+        "hi": "कुल = 200। Q3 का कोण = (60 / 200) × 360° = 108°।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q054",
+      "section": "quant",
+      "topic": "number-system",
+      "topicName": {
+        "en": "Number System",
+        "hi": "संख्या पद्धति"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "What is the LCM of 2/3, 4/9, and 5/6?",
+        "hi": "2/3, 4/9 और 5/6 का लघुत्तम समापवर्त्य (LCM) क्या है?"
+      },
+      "options": {
+        "en": [
+          "20/3",
+          "10/3",
+          "20/9",
+          "1/18"
+        ],
+        "hi": [
+          "20/3",
+          "10/3",
+          "20/9",
+          "1/18"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "LCM of fractions = LCM(numerators) / HCF(denominators) = LCM(2,4,5) / HCF(3,9,6) = 20/3.",
+        "hi": "भिन्नों का LCM = अंशों का LCM / हरों का HCF = LCM(2,4,5) / HCF(3,9,6) = 20/3।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q055",
+      "section": "quant",
+      "topic": "ratio",
+      "topicName": {
+        "en": "Age Problems",
+        "hi": "आयु संबंधी प्रश्न"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "The present ages of A and B are in the ratio 3:5. After 6 years, their ratio becomes 2:3. What is A’s present age?",
+        "hi": "A और B की वर्तमान आयु का अनुपात 3:5 है। 6 वर्ष बाद यह अनुपात 2:3 हो जाता है। A की वर्तमान आयु क्या है?"
+      },
+      "options": {
+        "en": [
+          "12 years",
+          "15 years",
+          "24 years",
+          "18 years"
+        ],
+        "hi": [
+          "12 वर्ष",
+          "15 वर्ष",
+          "24 वर्ष",
+          "18 वर्ष"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "(3x + 6)/(5x + 6) = 2/3 → 9x + 18 = 10x + 12 → x = 6. A = 3×6 = 18 years.",
+        "hi": "(3x + 6)/(5x + 6) = 2/3 → 9x + 18 = 10x + 12 → x = 6। A = 18 वर्ष।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q056",
+      "section": "reasoning",
+      "topic": "series",
+      "topicName": {
+        "en": "Number Series",
+        "hi": "संख्या श्रृंखला"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Find the next term in the series: 3, 7, 15, 31, 63, ?",
+        "hi": "श्रृंखला का अगला पद ज्ञात कीजिए: 3, 7, 15, 31, 63, ?"
+      },
+      "options": {
+        "en": [
+          "95",
+          "125",
+          "127",
+          "129"
+        ],
+        "hi": [
+          "95",
+          "125",
+          "127",
+          "129"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Each term is (previous × 2) + 1. 63 × 2 + 1 = 127.",
+        "hi": "प्रत्येक पद = (पिछला पद × 2) + 1। 63 × 2 + 1 = 127।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q057",
+      "section": "reasoning",
+      "topic": "series",
+      "topicName": {
+        "en": "Number Series",
+        "hi": "संख्या श्रृंखला"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Find the missing term: 4, 9, 19, 39, ?, 159",
+        "hi": "लुप्त पद ज्ञात कीजिए: 4, 9, 19, 39, ?, 159"
+      },
+      "options": {
+        "en": [
+          "69",
+          "89",
+          "79",
+          "99"
+        ],
+        "hi": [
+          "69",
+          "89",
+          "79",
+          "99"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Differences double: +5, +10, +20, +40, +80. 39 + 40 = 79.",
+        "hi": "अंतर दोगुने होते हैं: +5, +10, +20, +40, +80। 39 + 40 = 79।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q058",
+      "section": "reasoning",
+      "topic": "series",
+      "topicName": {
+        "en": "Alphabet Series",
+        "hi": "अक्षर श्रृंखला"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Find the next letter: B, D, G, K, P, ?",
+        "hi": "अगला अक्षर ज्ञात कीजिए: B, D, G, K, P, ?"
+      },
+      "options": {
+        "en": [
+          "U",
+          "V",
+          "W",
+          "X"
+        ],
+        "hi": [
+          "U",
+          "V",
+          "W",
+          "X"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Positions: 2, 4, 7, 11, 16 → differences +2, +3, +4, +5, +6 → 22 = V.",
+        "hi": "स्थान: 2, 4, 7, 11, 16 → अंतर +2, +3, +4, +5, +6 → 22 = V।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q059",
+      "section": "reasoning",
+      "topic": "coding",
+      "topicName": {
+        "en": "Coding-Decoding",
+        "hi": "कूटलेखन-कूटवाचन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "If CAT is coded as DBU, how is DOG coded in the same code?",
+        "hi": "यदि किसी कूट में CAT को DBU लिखा जाता है, तो DOG को क्या लिखा जाएगा?"
+      },
+      "options": {
+        "en": [
+          "EPH",
+          "EPG",
+          "FPH",
+          "DPH"
+        ],
+        "hi": [
+          "EPH",
+          "EPG",
+          "FPH",
+          "DPH"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Each letter shifts +1: D→E, O→P, G→H → EPH.",
+        "hi": "प्रत्येक अक्षर +1 आगे बढ़ता है: D→E, O→P, G→H → EPH।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q060",
+      "section": "reasoning",
+      "topic": "coding",
+      "topicName": {
+        "en": "Coding-Decoding",
+        "hi": "कूटलेखन-कूटवाचन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "If A = 1, B = 2, ..., Z = 26, and SUN = 54, what is the code for MOON?",
+        "hi": "यदि A = 1, B = 2, ..., Z = 26 और SUN = 54 है, तो MOON का कूट क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "55",
+          "61",
+          "59",
+          "57"
+        ],
+        "hi": [
+          "55",
+          "61",
+          "59",
+          "57"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "M(13) + O(15) + O(15) + N(14) = 57.",
+        "hi": "M(13) + O(15) + O(15) + N(14) = 57।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q061",
+      "section": "reasoning",
+      "topic": "blood-relations",
+      "topicName": {
+        "en": "Blood Relations",
+        "hi": "रक्त संबंध"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "A is B’s brother. C is A’s mother. D is C’s father. How is B related to D?",
+        "hi": "A, B का भाई है। C, A की माता है। D, C के पिता हैं। B का D से क्या संबंध है?"
+      },
+      "options": {
+        "en": [
+          "Cousin",
+          "Child",
+          "Nephew",
+          "Grandchild (Grandson/Granddaughter)"
+        ],
+        "hi": [
+          "चचेरा भाई",
+          "संतान",
+          "भतीजा",
+          "नाती / नातिन"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "D is the maternal grandfather of A and B, so B is D’s grandchild.",
+        "hi": "D, A और B के नाना हैं, अतः B, D का नाती या नातिन है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q062",
+      "section": "reasoning",
+      "topic": "blood-relations",
+      "topicName": {
+        "en": "Blood Relations",
+        "hi": "रक्त संबंध"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Pointing to a woman, Amit said, \"She is the daughter of the only son of my grandfather.\" How is the woman related to Amit?",
+        "hi": "एक महिला की ओर इशारा करते हुए अमित ने कहा, \"वह मेरे दादाजी के इकलौते बेटे की बेटी है।\" महिला का अमित से क्या संबंध है?"
+      },
+      "options": {
+        "en": [
+          "Aunt",
+          "Mother",
+          "Sister",
+          "Cousin"
+        ],
+        "hi": [
+          "चाची/बुआ",
+          "माता",
+          "बहन",
+          "चचेरी बहन"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Only son of Amit’s grandfather is Amit’s father; his daughter is Amit’s sister.",
+        "hi": "अमित के दादाजी के इकलौते बेटे अमित के पिता हैं; उनकी बेटी अमित की बहन है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q063",
+      "section": "reasoning",
+      "topic": "direction",
+      "topicName": {
+        "en": "Direction Sense",
+        "hi": "दिशा ज्ञान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Ravi walks 5 km East, turns left and walks 4 km, then turns left and walks 5 km. How far is he from the starting point?",
+        "hi": "रवि 5 किमी पूर्व की ओर चलता है, बाएँ मुड़कर 4 किमी चलता है, फिर बाएँ मुड़कर 5 किमी चलता है। वह प्रारंभिक बिंदु से कितनी दूर है?"
+      },
+      "options": {
+        "en": [
+          "2 km",
+          "4 km",
+          "5 km",
+          "9 km"
+        ],
+        "hi": [
+          "2 किमी",
+          "4 किमी",
+          "5 किमी",
+          "9 किमी"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "East 5 and West 5 cancel out; net displacement is 4 km North.",
+        "hi": "पूर्व 5 और पश्चिम 5 निरस्त हो जाते हैं; शुद्ध दूरी 4 किमी उत्तर है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q064",
+      "section": "reasoning",
+      "topic": "direction",
+      "topicName": {
+        "en": "Direction Sense",
+        "hi": "दिशा ज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "A person faces South. He turns 90° clockwise, then 180° anticlockwise, and finally 90° clockwise. Which direction is he facing now?",
+        "hi": "एक व्यक्ति दक्षिण की ओर मुख करके खड़ा है। वह 90° दक्षिणावर्त, फिर 180° वामावर्त और अंत में 90° दक्षिणावर्त घूमता है। अब उसका मुख किस दिशा में है?"
+      },
+      "options": {
+        "en": [
+          "South",
+          "North",
+          "East",
+          "West"
+        ],
+        "hi": [
+          "दक्षिण",
+          "उत्तर",
+          "पूर्व",
+          "पश्चिम"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Net rotation = +90 − 180 + 90 = 0°, so he still faces South.",
+        "hi": "कुल घूर्णन = +90 − 180 + 90 = 0°, अतः वह अभी भी दक्षिण की ओर देख रहा है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q065",
+      "section": "reasoning",
+      "topic": "clocks",
+      "topicName": {
+        "en": "Clocks",
+        "hi": "घड़ी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "At what acute angle do the hour and minute hands meet at 6:30?",
+        "hi": "6:30 बजे घंटे और मिनट की सुइयों के बीच कितने डिग्री का न्यून कोण बनता है?"
+      },
+      "options": {
+        "en": [
+          "15°",
+          "0°",
+          "30°",
+          "45°"
+        ],
+        "hi": [
+          "15°",
+          "0°",
+          "30°",
+          "45°"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Angle = |30H − 5.5M| = |180 − 165| = 15°.",
+        "hi": "कोण = |30H − 5.5M| = |180 − 165| = 15°।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q066",
+      "section": "reasoning",
+      "topic": "clocks",
+      "topicName": {
+        "en": "Clocks",
+        "hi": "घड़ी"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "How many times in 24 hours do the hour and minute hands of a clock coincide?",
+        "hi": "24 घंटे में घड़ी की घंटे और मिनट की सुइयाँ कितनी बार एक-दूसरे से मिलती हैं?"
+      },
+      "options": {
+        "en": [
+          "20",
+          "24",
+          "23",
+          "22"
+        ],
+        "hi": [
+          "20",
+          "24",
+          "23",
+          "22"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Hands coincide 11 times in 12 hours, so 22 times in 24 hours.",
+        "hi": "सुइयाँ 12 घंटे में 11 बार मिलती हैं, अतः 24 घंटे में 22 बार मिलती हैं।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q067",
+      "section": "reasoning",
+      "topic": "calendar",
+      "topicName": {
+        "en": "Calendar",
+        "hi": "कैलेंडर"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "If 15th August 2026 is a Saturday, what day of the week is 15th August 2027?",
+        "hi": "यदि 15 अगस्त 2026 को शनिवार है, तो 15 अगस्त 2027 को सप्ताह का कौन-सा दिन होगा?"
+      },
+      "options": {
+        "en": [
+          "Saturday",
+          "Monday",
+          "Sunday",
+          "Friday"
+        ],
+        "hi": [
+          "शनिवार",
+          "सोमवार",
+          "रविवार",
+          "शुक्रवार"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "2027 is not a leap year, so adding 1 odd day gives Sunday.",
+        "hi": "2027 अधिवर्ष नहीं है, अतः 1 विषम दिन जोड़ने पर रविवार होगा।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q068",
+      "section": "reasoning",
+      "topic": "calendar",
+      "topicName": {
+        "en": "Calendar",
+        "hi": "कैलेंडर"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Which of the following is NOT a leap year?",
+        "hi": "निम्नलिखित में से कौन-सा अधिवर्ष (लीप वर्ष) नहीं है?"
+      },
+      "options": {
+        "en": [
+          "1600",
+          "1900",
+          "2000",
+          "2024"
+        ],
+        "hi": [
+          "1600",
+          "1900",
+          "2000",
+          "2024"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Century years must be divisible by 400 to be leap years. 1900 is not divisible by 400.",
+        "hi": "शताब्दी वर्ष को लीप वर्ष होने के लिए 400 से विभाज्य होना चाहिए। 1900, 400 से विभाज्य नहीं है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q069",
+      "section": "reasoning",
+      "topic": "syllogism",
+      "topicName": {
+        "en": "Syllogism",
+        "hi": "न्याय-निगमन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Statements: All roses are flowers. All flowers are plants.\nConclusions: I. All roses are plants. II. Some plants are roses.",
+        "hi": "कथन: सभी गुलाब फूल हैं। सभी फूल पौधे हैं।\nनिष्कर्ष: I. सभी गुलाब पौधे हैं। II. कुछ पौधे गुलाब हैं।"
+      },
+      "options": {
+        "en": [
+          "Only I follows",
+          "Both I and II follow",
+          "Only II follows",
+          "Neither follows"
+        ],
+        "hi": [
+          "केवल I",
+          "I और II दोनों",
+          "केवल II",
+          "कोई नहीं"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Roses ⊂ Flowers ⊂ Plants, so both conclusions I and II necessarily follow.",
+        "hi": "गुलाब ⊂ फूल ⊂ पौधे, अतः दोनों निष्कर्ष I और II अनिवार्य रूप से सत्य हैं।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q070",
+      "section": "reasoning",
+      "topic": "syllogism",
+      "topicName": {
+        "en": "Syllogism",
+        "hi": "न्याय-निगमन"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Statements: Some doctors are teachers. No teacher is a singer.\nConclusions: I. Some doctors are not singers. II. All singers are doctors.",
+        "hi": "कथन: कुछ डॉक्टर शिक्षक हैं। कोई शिक्षक गायक नहीं है।\nनिष्कर्ष: I. कुछ डॉक्टर गायक नहीं हैं। II. सभी गायक डॉक्टर हैं।"
+      },
+      "options": {
+        "en": [
+          "Only I follows",
+          "Only II follows",
+          "Both follow",
+          "Neither follows"
+        ],
+        "hi": [
+          "केवल I",
+          "केवल II",
+          "दोनों",
+          "कोई नहीं"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Doctors who are teachers cannot be singers (I follows). II is unsupported.",
+        "hi": "जो डॉक्टर शिक्षक हैं वे गायक नहीं हो सकते (I सत्य)। II असंगत है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q071",
+      "section": "reasoning",
+      "topic": "data-sufficiency",
+      "topicName": {
+        "en": "Data Sufficiency",
+        "hi": "आँकड़ा पर्याप्तता"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Question: What is the value of integer x?\nStatement I: x^2 = 16\nStatement II: x is a positive integer.",
+        "hi": "प्रश्न: पूर्णांक x का मान क्या है?\nकथन I: x^2 = 16\nकथन II: x एक धनात्मक पूर्णांक है।"
+      },
+      "options": {
+        "en": [
+          "I alone is sufficient",
+          "II alone is sufficient",
+          "Even both together are not sufficient",
+          "Both I and II together are needed"
+        ],
+        "hi": [
+          "केवल I पर्याप्त है",
+          "केवल II पर्याप्त है",
+          "दोनों मिलकर भी पर्याप्त नहीं हैं",
+          "I और II दोनों आवश्यक हैं"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "I gives x = ±4; II narrows it to positive, uniquely giving x = 4.",
+        "hi": "I से x = ±4 मिलता है; II धनात्मक निर्धारित कर x = 4 अद्वितीय बनाता है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q072",
+      "section": "reasoning",
+      "topic": "data-sufficiency",
+      "topicName": {
+        "en": "Data Sufficiency",
+        "hi": "आँकड़ा पर्याप्तता"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Question: Is a > c?\nStatement I: a > b\nStatement II: b > c",
+        "hi": "प्रश्न: क्या a > c है?\nकथन I: a > b\nकथन II: b > c"
+      },
+      "options": {
+        "en": [
+          "I alone is sufficient",
+          "II alone is sufficient",
+          "Both I and II together are needed",
+          "Neither is sufficient"
+        ],
+        "hi": [
+          "केवल I पर्याप्त है",
+          "केवल II पर्याप्त है",
+          "I और II दोनों आवश्यक हैं",
+          "कोई पर्याप्त नहीं"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "By transitivity, combining a > b and b > c establishes a > c.",
+        "hi": "संक्रामकता से a > b और b > c मिलाकर a > c सिद्ध होता है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q073",
+      "section": "reasoning",
+      "topic": "ranking",
+      "topicName": {
+        "en": "Order & Ranking",
+        "hi": "क्रम एवं रैंकिंग"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "In a row of 40 students, Rohan is 15th from the left. What is his position from the right?",
+        "hi": "40 छात्रों की एक पंक्ति में रोहन बाएँ से 15वें स्थान पर है। दाएँ से उसका स्थान क्या है?"
+      },
+      "options": {
+        "en": [
+          "24th",
+          "25th",
+          "26th",
+          "27th"
+        ],
+        "hi": [
+          "24वाँ",
+          "25वाँ",
+          "26वाँ",
+          "27वाँ"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Position from right = (40 − 15) + 1 = 26th.",
+        "hi": "दाएँ से स्थान = (40 − 15) + 1 = 26वाँ।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q074",
+      "section": "reasoning",
+      "topic": "ranking",
+      "topicName": {
+        "en": "Seating Arrangement",
+        "hi": "बैठक व्यवस्था"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Five friends P, Q, R, S, T sit in a row facing North. R is exactly in the middle. P is at the left end. T is immediately to the right of R. Q is not next to P. Who sits at the right end?",
+        "hi": "पाँच मित्र P, Q, R, S, T उत्तर की ओर मुख करके एक पंक्ति में बैठे हैं। R ठीक मध्य में है। P बाएँ छोर पर है। T, R के ठीक दाएँ है। Q, P के बगल में नहीं है। दाएँ छोर पर कौन बैठा है?"
+      },
+      "options": {
+        "en": [
+          "S",
+          "Q",
+          "T",
+          "R"
+        ],
+        "hi": [
+          "S",
+          "Q",
+          "T",
+          "R"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Order: P (1), S (2), R (3), T (4), Q (5). So Q sits at the right end.",
+        "hi": "क्रम: P (1), S (2), R (3), T (4), Q (5)। अतः Q दाएँ छोर पर बैठा है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q075",
+      "section": "reasoning",
+      "topic": "venn-diagram",
+      "topicName": {
+        "en": "Venn Diagram",
+        "hi": "वेन आरेख"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "In a group of 50 people, 30 speak Hindi, 25 speak English, and 10 speak both. How many speak neither language?",
+        "hi": "50 लोगों के समूह में 30 हिंदी, 25 अंग्रेज़ी और 10 दोनों भाषाएँ बोलते हैं। कितने लोग कोई भी भाषा नहीं बोलते?"
+      },
+      "options": {
+        "en": [
+          "5",
+          "10",
+          "15",
+          "20"
+        ],
+        "hi": [
+          "5",
+          "10",
+          "15",
+          "20"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "At least one = 30 + 25 − 10 = 45. Neither = 50 − 45 = 5.",
+        "hi": "कम से कम एक = 30 + 25 − 10 = 45। कोई नहीं = 50 − 45 = 5।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q076",
+      "section": "reasoning",
+      "topic": "puzzle",
+      "topicName": {
+        "en": "Logical Deduction",
+        "hi": "तार्किक निगमन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "If all A are B, and no B is C, which of the following MUST be true?",
+        "hi": "यदि सभी A, B हैं और कोई भी B, C नहीं है, तो निम्नलिखित में से कौन-सा अवश्य सत्य होगा?"
+      },
+      "options": {
+        "en": [
+          "Some A are C",
+          "Some C are B",
+          "All C are A",
+          "No A is C"
+        ],
+        "hi": [
+          "कुछ A, C हैं",
+          "कुछ C, B हैं",
+          "सभी C, A हैं",
+          "कोई A, C नहीं है"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Since A lies completely inside B and B is disjoint from C, no A can be C.",
+        "hi": "चूँकि A पूर्णतः B के भीतर है और B का C से कोई संबंध नहीं, अतः कोई A, C नहीं है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q077",
+      "section": "reasoning",
+      "topic": "cubes",
+      "topicName": {
+        "en": "Cubes & Dice",
+        "hi": "घन एवं पासा"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "A large cube painted red on all faces is cut into 27 equal smaller cubes. How many smaller cubes have NO face painted?",
+        "hi": "सभी फलकों पर लाल रंग से रंगे एक बड़े घन को 27 बराबर छोटे घनों में काटा जाता है। कितने छोटे घनों पर कोई रंग नहीं होगा?"
+      },
+      "options": {
+        "en": [
+          "0",
+          "8",
+          "6",
+          "1"
+        ],
+        "hi": [
+          "0",
+          "8",
+          "6",
+          "1"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "n = 3. Unpainted interior cubes = (n − 2)^3 = (3 − 2)^3 = 1.",
+        "hi": "n = 3। बिना रंगे आंतरिक घन = (n − 2)^3 = 1।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q078",
+      "section": "reasoning",
+      "topic": "cubes",
+      "topicName": {
+        "en": "Cubes & Dice",
+        "hi": "घन एवं पासा"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "In the same 3×3×3 painted cube cut into 27 small cubes, how many small cubes have exactly 2 faces painted?",
+        "hi": "उसी 3×3×3 रंगे हुए घन में कितने छोटे घनों के ठीक 2 फलक रंगे होंगे?"
+      },
+      "options": {
+        "en": [
+          "6",
+          "8",
+          "12",
+          "16"
+        ],
+        "hi": [
+          "6",
+          "8",
+          "12",
+          "16"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Edge middle cubes = 12 × (n − 2) = 12 × 1 = 12.",
+        "hi": "किनारों के मध्य घन = 12 × (n − 2) = 12।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q079",
+      "section": "reasoning",
+      "topic": "analogy",
+      "topicName": {
+        "en": "Analogy",
+        "hi": "सादृश्यता"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Book : Author :: Painting : ?",
+        "hi": "पुस्तक : लेखक :: चित्रकला : ?"
+      },
+      "options": {
+        "en": [
+          "Canvas",
+          "Painter",
+          "Brush",
+          "Museum"
+        ],
+        "hi": [
+          "कैनवास",
+          "चित्रकार",
+          "ब्रश",
+          "संग्रहालय"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "An author creates a book; a painter creates a painting.",
+        "hi": "लेखक पुस्तक की रचना करता है; चित्रकार चित्र बनाता है।"
+      }
+    },
+    {
+      "id": "upsc-csat-f1-q080",
+      "section": "reasoning",
+      "topic": "odd-one-out",
+      "topicName": {
+        "en": "Classification",
+        "hi": "वर्गीकरण"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
+      "text": {
+        "en": "Which number does NOT belong to the group: 16, 25, 36, 48, 64?",
+        "hi": "कौन-सी संख्या समूह से भिन्न है: 16, 25, 36, 48, 64?"
+      },
+      "options": {
+        "en": [
+          "48",
+          "25",
+          "16",
+          "64"
+        ],
+        "hi": [
+          "48",
+          "25",
+          "16",
+          "64"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "16, 25, 36, 64 are perfect squares; 48 is not a perfect square.",
+        "hi": "16, 25, 36, 64 पूर्ण वर्ग हैं; 48 पूर्ण वर्ग नहीं है।"
+      }
+    }
+  ]
+}

@@ -9,6 +9,7 @@ import ThemeScript from '../../../components/ThemeScript.astro';
 import { getTestsByExam, getExamById } from '../../../data/mock-tests';
 import MockHubSyllabusFaq from '../../../components/mock-test/MockHubSyllabusFaq.astro';
 import MockHubSectionals from '../../../components/mock-test/MockHubSectionals.astro';
+import { UpscPrepDashboard } from '../../../components/mock-test/UpscPrepDashboard';
 import { MOCK_HUB_SEO_DATA, buildLearningResourceSchema } from '../../../data/mockHubSeoData';
 import type { Question } from '../../../types/mockTest';
 
@@ -16,20 +17,28 @@ const seoEntry = MOCK_HUB_SEO_DATA['upsc-prelims'];
 
 const exam = getExamById('upsc-prelims')!;
 const tests = getTestsByExam('upsc-prelims');
-const fullMocks = tests.filter((t) => t.type === 'full');
+const fullGsMocks = tests.filter((t) => t.type === 'full' && t.qualifyingPct === undefined);
+const fullCsatMock = tests.find((t) => t.type === 'full' && t.qualifyingPct !== undefined);
+const csatMiniMock = tests.find((t) => t.type === 'sectional' && t.qualifyingPct !== undefined);
 const sectionals = tests.filter((t) => t.type === 'sectional');
 const categories = exam.categories ?? [];
 
-// Deduplicate the GS Paper I pool (3 full mocks + 3 GS sectionals = 375 unique GS questions)
-const gsTests = tests.filter((t) => t.id !== 'upsc-prelims-csat-mock-1');
-const csatTest = tests.find((t) => t.id === 'upsc-prelims-csat-mock-1');
+// Deduplicate the GS Paper I pool (375 unique GS questions) and CSAT pool (100 unique CSAT questions)
+const gsTests = tests.filter((t) => t.qualifyingPct === undefined);
+const csatTests = tests.filter((t) => t.qualifyingPct !== undefined);
+const csatTest = fullCsatMock ?? csatMiniMock;
 const gsPoolMap = new Map<string, Question>();
 for (const q of gsTests.flatMap((t) => t.questions)) {
   if (!gsPoolMap.has(q.id)) gsPoolMap.set(q.id, q);
 }
+const csatPoolMap = new Map<string, Question>();
+for (const q of csatTests.flatMap((t) => t.questions)) {
+  if (!csatPoolMap.has(q.id)) csatPoolMap.set(q.id, q);
+}
 const uniqueGsPool = Array.from(gsPoolMap.values());
 const gsBankTotal = uniqueGsPool.length;
-const csatCount = csatTest?.questions.length ?? 20;
+const csatCount = csatPoolMap.size;
+const totalBankQuestions = gsBankTotal + csatCount;
 
 const SECTION_ORDER: Array<{ id: string; en: string; hi: string }> = [
   { id: 'history', en: 'History & Culture', hi: 'इतिहास एवं संस्कृति' },
@@ -78,9 +87,9 @@ const latestCaText = latestCa
   ? new Date(`${latestCa}-01T00:00:00Z`).toLocaleDateString('en-IN', { month: 'long', year: 'numeric', timeZone: 'UTC' })
   : 'December 2026';
 
-const pageTitle = `UPSC Prelims Mock Test 2027 Free (No Login, ${gsBankTotal}Q Bank) — GS Paper 1 & CSAT | SignResize`;
+const pageTitle = `UPSC Prelims Mock Test 2027 Free (No Login, ${totalBankQuestions}Q Bank) — GS Paper 1 & CSAT | SignResize`;
 const pageDescription =
-  `Free UPSC Civil Services Prelims 2027 mock tests in English & Hindi (${gsBankTotal} GS Qs + ${csatCount} CSAT Qs): 3 full GS Paper I mocks (+2 / −0.67), 3 GS sectionals, CSAT mini-mock, Current Affairs to ${latestCaText}, official 2025 cut-offs (92.66 Gen) & 23 May 2027 dates. No login.`;
+  `Free UPSC Civil Services Prelims 2027 mock tests in English & Hindi (${gsBankTotal} unique GS Qs + ${csatCount} unique CSAT Qs = ${totalBankQuestions} total): ${fullGsMocks.length} full GS Paper I mocks (+2 / −0.67), 1 full 80-Q CSAT Paper II mock (+2.5 / −0.833), ${sectionals.length - 1} GS sectionals, 1 CSAT 20-Q mini-mock, official 2025 cut-offs (92.66 Gen) & 23 May 2027 dates. No login.`;
 const canonicalUrl = 'https://signresize.in/mock-test/upsc-prelims/';
 
 const faqs = [
@@ -90,7 +99,7 @@ const faqs = [
   },
   {
     q: 'How many free UPSC Prelims mock tests are available, and is it really free with no login?',
-    a: `All ${fullMocks.length} full-length 100-question GS Paper I mocks (Mock Test 1, Mock Test 2, and PYQ-Pattern Mock), ${sectionals.length - 1} subject-wise GS sectional tests (Polity, Economy, Environment & Geography), and the CSAT Paper-II qualifying mini-mock draw from our ${gsBankTotal}-question GS bank (plus ${csatCount} CSAT questions) — fresh unseen questions first on every attempt. 100% free with zero login or OTP.`,
+    a: `All ${fullGsMocks.length} full-length 100-question GS Paper I mocks (Mock Test 1, Mock Test 2, and PYQ-Pattern Mock), 1 full-length 80-question CSAT Paper II mock (120 min, 200 marks), ${sectionals.length - 1} subject-wise GS sectional tests, and 1 CSAT 20-question mini-mock draw from our ${gsBankTotal} unique GS questions and ${csatCount} unique CSAT questions (${totalBankQuestions} total unique questions). 100% free with zero login or OTP.`,
   },
   {
     q: 'How is negative marking calculated in GS Paper I vs CSAT Paper II?',
@@ -190,7 +199,7 @@ const faqs = [
                 <span>English + हिंदी</span>
               </div>
               <span class="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-3 py-1 text-xs font-bold text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">
-                🔄 {gsBankTotal} GS Questions (+ {csatCount} CSAT) — Fresh Draw Every Attempt
+                🔄 {gsBankTotal} Unique GS + {csatCount} Unique CSAT = {totalBankQuestions} Total Questions
               </span>
               <span class="inline-flex items-center gap-1 rounded-full bg-sky-100 px-3 py-1 text-xs font-bold text-sky-800 dark:bg-sky-950 dark:text-sky-300">
                 📅 CA Updated: {latestCaText}
@@ -203,32 +212,40 @@ const faqs = [
               यूपीएससी प्रारंभिक परीक्षा मॉक टेस्ट 2027 — {gsBankTotal} प्रश्न बैंक (बिना लॉगिन, निःशुल्क)
             </p>
             <p class="mt-2 text-xs leading-relaxed text-slate-600 sm:text-sm dark:text-slate-400">
-              100 Questions · 200 Marks · 2 Hours · −0.67 (1/3 of 2 marks) per wrong answer · {fullMocks.length} Full GS Mocks + {sectionals.length - 1} GS Sectionals + CSAT Paper-II Mini-Mock · Bilingual EN+HI, official CSE 2025 cut-offs, zero login.
+              {gsBankTotal} unique GS questions + {csatCount} unique CSAT questions ({totalBankQuestions} total unique questions) · {fullGsMocks.length} full-length GS mocks + 1 full-length 80-Q CSAT mock + 1 CSAT 20-Q mini-mock + {sectionals.length - 1} GS sectionals · Bilingual EN+HI, official CSE 2025 cut-offs, zero login.
             </p>
           </div>
 
-          {fullMocks[0] && (
+          {fullGsMocks[0] && (
             <div class="flex shrink-0 flex-col gap-2">
               <a
-                href={`/mock-test/upsc-prelims/${fullMocks[0].slug}/`}
+                href={`/mock-test/upsc-prelims/${fullGsMocks[0].slug}/`}
                 class="inline-flex items-center justify-center rounded-xl bg-violet-600 px-6 py-3.5 text-sm font-bold text-white shadow-lg transition hover:bg-violet-500 active:scale-95"
               >
                 Start GS Mock Test 1 →
               </a>
-              {fullMocks[1] && (
+              {fullGsMocks[1] && (
                 <a
-                  href={`/mock-test/upsc-prelims/${fullMocks[1].slug}/`}
+                  href={`/mock-test/upsc-prelims/${fullGsMocks[1].slug}/`}
                   class="inline-flex items-center justify-center rounded-xl border border-violet-300 bg-violet-50 px-5 py-2 text-xs font-bold text-violet-900 transition hover:bg-violet-100 dark:border-violet-800 dark:bg-violet-950/40 dark:text-violet-200"
                 >
                   GS Mock Test 2 (New 2026 CA) →
                 </a>
               )}
-              {csatTest && (
+              {fullCsatMock && (
                 <a
-                  href={`/mock-test/upsc-prelims/${csatTest.slug}/`}
+                  href={`/mock-test/upsc-prelims/${fullCsatMock.slug}/`}
+                  class="inline-flex items-center justify-center rounded-xl border border-indigo-300 bg-indigo-50 px-5 py-2 text-xs font-bold text-indigo-900 transition hover:bg-indigo-100 dark:border-indigo-800 dark:bg-indigo-950/40 dark:text-indigo-200"
+                >
+                  Full CSAT Paper-II Mock (80Q) →
+                </a>
+              )}
+              {csatMiniMock && (
+                <a
+                  href={`/mock-test/upsc-prelims/${csatMiniMock.slug}/`}
                   class="inline-flex items-center justify-center rounded-xl border border-slate-300 bg-slate-50 px-5 py-2 text-xs font-bold text-slate-800 transition hover:bg-slate-100 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200"
                 >
-                  CSAT Paper-II Mini-Mock (20Q) →
+                  CSAT Mini-Mock (20Q · 30 min) →
                 </a>
               )}
             </div>
@@ -339,26 +356,113 @@ const faqs = [
               CSAT (Paper II) Separate Qualifying Paper — 33% Minimum (66.67 / 200 Marks)
             </div>
             <p class="mt-0.5 text-indigo-900/85 dark:text-indigo-300">
-              Official Paper II sets <strong>80 questions</strong> for <strong>200 marks</strong> in <strong>2 hours</strong> (<strong>+2.5</strong> per right answer, <strong>−0.83</strong> / 1/3rd negative mark). Below you can practice our free 20-question (30-min, 50-mark) CSAT Numeracy &amp; Reasoning qualifying mini-mock directly with zero login.
+              <strong>100 unique CSAT questions</strong> available: take the full-length <strong>80-question, 200-mark, 120-minute CSAT Paper II mock</strong> (<strong>+2.5</strong> correct, <strong>−0.833</strong> incorrect, 33% qualifying threshold, English &amp; Hindi with detailed solutions) or the quick <strong>20-question (30-min) CSAT mini-mock</strong>.
             </p>
           </div>
-          {csatTest && (
-            <a
-              href={`/mock-test/upsc-prelims/${csatTest.slug}/`}
-              class="shrink-0 rounded-xl bg-indigo-600 px-4 py-2 text-center font-bold text-white transition hover:bg-indigo-500"
-            >
-              Launch CSAT Mini-Mock (20Q) →
-            </a>
-          )}
+          <div class="flex shrink-0 flex-col gap-2 sm:flex-row">
+            {fullCsatMock && (
+              <a
+                href={`/mock-test/upsc-prelims/${fullCsatMock.slug}/`}
+                class="rounded-xl bg-indigo-600 px-4 py-2 text-center font-bold text-white transition hover:bg-indigo-500"
+              >
+                Start Full CSAT Mock (80Q) →
+              </a>
+            )}
+            {csatMiniMock && (
+              <a
+                href={`/mock-test/upsc-prelims/${csatMiniMock.slug}/`}
+                class="rounded-xl border border-indigo-300 bg-white px-4 py-2 text-center font-bold text-indigo-800 transition hover:bg-indigo-50 dark:border-indigo-700 dark:bg-slate-900 dark:text-indigo-200"
+              >
+                Mini-Mock (20Q) →
+              </a>
+            )}
+          </div>
+        </div>
+
+        {/* Question Bank Snapshot Stats */}
+        <div class="mt-4 grid grid-cols-2 gap-2.5 text-center sm:grid-cols-3 lg:grid-cols-6">
+          <div class="rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 dark:border-slate-800 dark:bg-slate-800/50">
+            <div class="text-lg font-black text-violet-700 dark:text-violet-400">{gsBankTotal}</div>
+            <div class="text-[10px] font-bold text-slate-600 dark:text-slate-400">Unique GS Qs</div>
+          </div>
+          <div class="rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 dark:border-slate-800 dark:bg-slate-800/50">
+            <div class="text-lg font-black text-indigo-700 dark:text-indigo-400">{csatCount}</div>
+            <div class="text-[10px] font-bold text-slate-600 dark:text-slate-400">Unique CSAT Qs</div>
+          </div>
+          <div class="rounded-xl border border-emerald-200 bg-emerald-50/70 px-3 py-2.5 dark:border-emerald-900/50 dark:bg-emerald-950/30">
+            <div class="text-lg font-black text-emerald-700 dark:text-emerald-400">{totalBankQuestions}</div>
+            <div class="text-[10px] font-bold text-emerald-800 dark:text-emerald-300">Total Unique Qs</div>
+          </div>
+          <div class="rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 dark:border-slate-800 dark:bg-slate-800/50">
+            <div class="text-lg font-black text-slate-900 dark:text-white">{fullGsMocks.length}</div>
+            <div class="text-[10px] font-bold text-slate-600 dark:text-slate-400">Full GS Mocks</div>
+          </div>
+          <div class="rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 dark:border-slate-800 dark:bg-slate-800/50">
+            <div class="text-lg font-black text-slate-900 dark:text-white">1</div>
+            <div class="text-[10px] font-bold text-slate-600 dark:text-slate-400">Full CSAT (80Q)</div>
+          </div>
+          <div class="rounded-xl border border-slate-200 bg-slate-50 px-3 py-2.5 dark:border-slate-800 dark:bg-slate-800/50">
+            <div class="text-lg font-black text-slate-900 dark:text-white">1</div>
+            <div class="text-[10px] font-bold text-slate-600 dark:text-slate-400">CSAT Mini (20Q)</div>
+          </div>
         </div>
       </div>
+
+      {/* Prominent Full-Length CSAT Paper II Card */}
+      {fullCsatMock && (
+        <div class="mt-10 rounded-3xl border-2 border-indigo-300 bg-gradient-to-br from-indigo-50 via-white to-violet-50 p-6 shadow-sm sm:p-8 dark:border-indigo-800 dark:from-indigo-950/40 dark:via-slate-900 dark:to-violet-950/30">
+          <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-center">
+            <div class="space-y-2">
+              <div class="flex flex-wrap items-center gap-2">
+                <span class="rounded-full bg-indigo-600 px-3 py-0.5 text-[11px] font-bold uppercase tracking-wide text-white">
+                  NEW · Full-Length Paper II
+                </span>
+                <span class="rounded-full bg-emerald-100 px-2.5 py-0.5 text-[11px] font-bold text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300">
+                  33% Qualifying Threshold (66.67 / 200)
+                </span>
+                <span class="rounded-full bg-white px-2.5 py-0.5 text-[11px] font-bold text-slate-700 ring-1 ring-slate-200 dark:bg-slate-800 dark:text-slate-200 dark:ring-slate-700">
+                  English &amp; हिंदी
+                </span>
+              </div>
+              <h2 class="text-xl font-black text-slate-900 sm:text-2xl dark:text-white">
+                {fullCsatMock.title.en}
+              </h2>
+              <p class="text-xs font-semibold text-slate-600 dark:text-slate-400">
+                {fullCsatMock.title.hi}
+              </p>
+              <div class="flex flex-wrap gap-x-5 gap-y-1.5 pt-1 text-xs font-semibold text-slate-700 dark:text-slate-300">
+                <span>• 80 Questions (25 RC + 30 Quant &amp; DI + 25 Reasoning)</span>
+                <span>• 200 Marks · 120 Minutes</span>
+                <span>• +2.5 Correct / −0.833 Incorrect</span>
+                <span>• Detailed bilingual solutions &amp; topic analysis</span>
+              </div>
+            </div>
+            <div class="flex shrink-0 flex-col gap-2.5 sm:flex-row lg:flex-col">
+              <a
+                href={`/mock-test/upsc-prelims/${fullCsatMock.slug}/`}
+                class="inline-flex items-center justify-center rounded-xl bg-indigo-600 px-6 py-3.5 text-sm font-bold text-white shadow-md transition hover:bg-indigo-700 active:scale-95"
+              >
+                Start Full CSAT Mock (80 Qs) →
+              </a>
+              {csatMiniMock && (
+                <a
+                  href={`/mock-test/upsc-prelims/${csatMiniMock.slug}/`}
+                  class="inline-flex items-center justify-center rounded-xl border border-indigo-300 bg-white px-5 py-2.5 text-xs font-bold text-indigo-800 transition hover:bg-indigo-50 dark:border-indigo-700 dark:bg-slate-900 dark:text-indigo-200"
+                >
+                  Or take 20-Q CSAT Mini-Mock (30 min) →
+                </a>
+              )}
+            </div>
+          </div>
+        </div>
+      )}
 
       {/* Full Mock Tests */}
       <div class="mt-12">
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h2 class="text-xl font-black text-slate-900 dark:text-white">
-              Full-Length GS Paper I Mock Tests ({fullMocks.length} Free Tests)
+              Full-Length GS Paper I Mock Tests ({fullGsMocks.length} Free Tests)
             </h2>
             <p class="mt-1 text-xs text-slate-500">
               Original bilingual questions from our <strong>{gsBankTotal}-question GS pool</strong> (fresh unseen questions first on every attempt).
@@ -377,7 +481,7 @@ const faqs = [
         </div>
 
         <div class="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {fullMocks.map((test, idx) => (
+          {fullGsMocks.map((test, idx) => (
             <div class="flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-violet-500/50 hover:shadow-md dark:border-slate-800 dark:bg-slate-900">
               <div>
                 <div class="flex flex-wrap items-center justify-between gap-2">
@@ -544,6 +648,9 @@ const faqs = [
           </div>
         </div>
       </section>
+
+      {/* Local Performance Dashboard (History, Mistake Notebook, Bookmarks) */}
+      <UpscPrepDashboard client:load examId="upsc-prelims" />
 
       {/* Official CSE 2025 Cut-off Reference */}
       {categories.length > 0 && (

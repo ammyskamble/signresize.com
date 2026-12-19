@@ -1,0 +1,960 @@
+{
+  "id": "upsc-prelims-current-affairs-sectional-test",
+  "slug": "current-affairs-sectional-test",
+  "exam": "upsc-prelims",
+  "examTitle": {
+    "en": "UPSC Civil Services Prelims",
+    "hi": "यूपीएससी सिविल सेवा प्रारंभिक परीक्षा"
+  },
+  "title": {
+    "en": "UPSC Prelims Current Affairs & IR Sectional Test (25 Qs)",
+    "hi": "यूपीएससी प्रारंभिक परीक्षा समसामयिकी एवं अंतरराष्ट्रीय संबंध सेक्शनल टेस्ट (25 प्रश्न)"
+  },
+  "subtitle": {
+    "en": "25 questions · 50 marks · 30 minutes · +2 / −0.67 per wrong answer · EN & HI",
+    "hi": "25 प्रश्न · 50 अंक · 30 मिनट · प्रत्येक गलत उत्तर पर −0.67 · अंग्रेज़ी व हिंदी"
+  },
+  "type": "sectional",
+  "durationMin": 30,
+  "marksPerCorrect": 2,
+  "negativeMark": 0.6666666666666666,
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "UPSC",
+  "sections": [
+    {
+      "id": "current",
+      "name": {
+        "en": "Current Affairs & IR",
+        "hi": "समसामयिकी एवं अंतरराष्ट्रीय संबंध"
+      },
+      "questionCount": 25
+    }
+  ],
+  "categories": [
+    {
+      "id": "GEN",
+      "label": {
+        "en": "General",
+        "hi": "सामान्य"
+      },
+      "cutoff": 23.16
+    },
+    {
+      "id": "EWS",
+      "label": {
+        "en": "EWS",
+        "hi": "आर्थिक रूप से कमज़ोर वर्ग (EWS)"
+      },
+      "cutoff": 22.34
+    },
+    {
+      "id": "OBC",
+      "label": {
+        "en": "OBC",
+        "hi": "अन्य पिछड़ा वर्ग (OBC)"
+      },
+      "cutoff": 23
+    },
+    {
+      "id": "SC",
+      "label": {
+        "en": "SC",
+        "hi": "अनुसूचित जाति (SC)"
+      },
+      "cutoff": 21
+    },
+    {
+      "id": "ST",
+      "label": {
+        "en": "ST",
+        "hi": "अनुसूचित जनजाति (ST)"
+      },
+      "cutoff": 20.66
+    }
+  ],
+  "cutoffNote": {
+    "en": "Proportionally scaled target (out of 50) for a 25-question sectional test, derived from official UPSC CSE 2025 GS Paper I cut-offs (/200). Verify PDFs on upsc.gov.in.",
+    "hi": "25 प्रश्नों (50 अंक) के सेक्शनल टेस्ट हेतु UPSC CSE 2025 GS पेपर-I कट-ऑफ़ (200 में से) का आनुपातिक लक्ष्य। आधिकारिक PDF upsc.gov.in पर देखें।"
+  },
+  "questions": [
+    {
+      "id": "upsc-gs1-m1-q089",
+      "section": "current",
+      "topic": "ca-governance-economy",
+      "topicName": {
+        "en": "Nuclear Energy Legislation 2025–2026",
+        "hi": "परमाणु ऊर्जा सुधार 2025–2026"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "Consider the following statements regarding the SHANTI Bill/Act (Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India), 2025:\n1. It overhauls the Atomic Energy Act, 1962 and Civil Liability framework to allow regulated Indian private and JV participation toward a 100 GW nuclear target by 2047.\n2. It confers explicit statutory standing on the Atomic Energy Regulatory Board (AERB).\nWhich statement(s) is/are correct?",
+        "hi": "SHANTI विधेयक/अधिनियम, 2025 के संदर्भ में निम्नलिखित कथनों पर विचार करें:\n1. यह 2047 तक 100 GW परमाणु ऊर्जा लक्ष्य हेतु विनियमित भारतीय निजी व संयुक्त उद्यम भागीदारी की अनुमति देता है।\n2. यह परमाणु ऊर्जा नियामक बोर्ड (AERB) को स्पष्ट वैधानिक दर्जा प्रदान करता है।\nकौन-सा/से कथन सही है/हैं?"
+      },
+      "options": {
+        "en": [
+          "Both 1 and 2",
+          "Only 2",
+          "Only 1",
+          "Neither 1 nor 2"
+        ],
+        "hi": [
+          "1 और 2 दोनों",
+          "केवल 2",
+          "केवल 1",
+          "न तो 1 और न ही 2"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Both statements are correct. Passed in late 2025, the framework enables domestic private/JV roles while retaining strategic fuel control and strengthening statutory AERB oversight.",
+        "hi": "दोनों कथन सही हैं: यह अधिनियम 2047 तक 100 GW परमाणु ऊर्जा लक्ष्य के लिए नियंत्रित निजी भागीदारी खोलता है तथा AERB को वैधानिक दर्जा देता है।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-m1-q098",
+      "section": "current",
+      "topic": "ca-governance-economy",
+      "topicName": {
+        "en": "Waqf Governance Act 2025",
+        "hi": "वक्फ (संशोधन) अधिनियम 2025"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "Which key administrative reform was introduced by Parliament through the Waqf (Amendment) Act, 2025?",
+        "hi": "संसद द्वारा पारित वक्फ (संशोधन) अधिनियम, 2025 द्वारा निम्नलिखित में से कौन-सा प्रमुख प्रशासनिक प्रावधान किया गया?"
+      },
+      "options": {
+        "en": [
+          "Abolition of all State Waqf Boards completely",
+          "Digitised registration/records, mandatory audits, and streamlined appellate/tribunal oversight of Waqf properties",
+          "Transfer of Waqf properties exclusively to municipal corporations",
+          "Exemption of Waqf accounts from any audit"
+        ],
+        "hi": [
+          "सभी राज्य वक्फ बोर्डों को पूरी तरह समाप्त करना",
+          "वक्फ संपत्तियों का डिजिटलीकृत पंजीकरण/अभिलेख, अनिवार्य लेखापरीक्षा और सुव्यवस्थित न्यायाधिकरण/अपीलीय व्यवस्था",
+          "सभी संपत्तियों को नगरपालिका को सौंपना",
+          "लेखापरीक्षा से पूर्ण छूट"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The Waqf (Amendment) Act, 2025 strengthened property verification, digital mutation/registration transparency, audit discipline, and stakeholder/appellate mechanisms.",
+        "hi": "वक्फ (संशोधन) अधिनियम, 2025 संपत्ति सत्यापन, डिजिटल अभिलेख, अनिवार्य ऑडिट और अपीलीय पारदर्शिता को मजबूत करता है।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-m2-q088",
+      "section": "current",
+      "topic": "ca-science-nisar-bands",
+      "topicName": {
+        "en": "ISRO–NASA NISAR Mission",
+        "hi": "इसरो–नासा निसार मिशन"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "Why does the joint NASA–ISRO NISAR satellite (launched 30 July 2025 onboard GSLV-F16) carry BOTH an L-band (~24 cm wavelength) and an S-band (~12 cm wavelength) SAR radar?",
+        "hi": "जुलाई 2025 में GSLV-F16 से प्रक्षेपित संयुक्त NASA–ISRO उपग्रह 'निसार' (NISAR) में L-बैंड और S-बैंड दोनों SAR रडार एक साथ क्यों लगाए गए हैं?"
+      },
+      "options": {
+        "en": [
+          "To bounce radar off Jupiter",
+          "One is for solar heating and one for lunar communication",
+          "S-band carries Wi-Fi to smartphones",
+          "L-band penetrates dense forest canopies/ice deeply while S-band resolves fine surface crops/vegetation and moisture structures, enabling comprehensive 3D change detection in all weather"
+        ],
+        "hi": [
+          "बृहस्पति ग्रह हेतु",
+          "एक चंद्रमा हेतु है",
+          "स्मार्टफोन वाई-फाई हेतु",
+          "L-बैंड घने वन कैनोपी व बर्फ के भीतर गहराई तक भेदता है जबकि S-बैंड फसलों व सतही नमी के बारीक लक्षण स्पष्ट करता है, जिससे हर मौसम में सटीक 3D निगरानी होती है"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Combining NASA's L-band (24 cm) and ISRO's S-band (10–12 cm) SweptSAR gives unmatched foliage-penetrating biomass, Himalayan deformation, and wetland mapping every 12 days.",
+        "hi": "L-बैंड की गहन प्रवेश क्षमता व S-बैंड की उच्च सतह संवेदनशीलता मिलकर हर 12 दिनों में संपूर्ण पृथ्वी की निगरानी करती है।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-m2-q090",
+      "section": "current",
+      "topic": "ca-culture-maratha-unesco",
+      "topicName": {
+        "en": "UNESCO World Heritage 2025–26",
+        "hi": "युनेस्को विश्व धरोहर 2025–26"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "Which one of the following forts is located in Tamil Nadu and yet forms part of the 12-fort serial UNESCO World Heritage property 'Maratha Military Landscapes of India' (inscribed July 2025)?",
+        "hi": "जुलाई 2025 में युनेस्को विश्व धरोहर सूची में शामिल 12 किलों की श्रृंखला 'भारत के मराठा सैन्य भूप्रदेश' में तमिलनाडु में स्थित एकमात्र किला कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "Vellore Fort",
+          "Gingee Fort (Senji Fort)",
+          "Golconda Fort",
+          "Bekal Fort"
+        ],
+        "hi": [
+          "वेल्लोर किला",
+          "जिंजी किला (Gingee Fort)",
+          "गोलकुंडा किला",
+          "बेकल किला"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Eleven forts in Maharashtra (Salher, Shivneri, Lohagad, Khanderi, Raigad, Rajgad, Pratapgad, Suvarnadurg, Panhala, Vijaydurg, Sindhudurg) plus Gingee Fort in Villupuram district, Tamil Nadu form India's 44th World Heritage Site.",
+        "hi": "इस श्रृंखला में महाराष्ट्र के 11 किलों के साथ तमिलनाडु का ऐतिहासिक 'जिंजी किला' शामिल है।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-pyq-q087",
+      "section": "current",
+      "topic": "ca-brics-members-2025",
+      "topicName": {
+        "en": "BRICS Membership Expansion",
+        "hi": "ब्रिक्स सदस्यता विस्तार 2025–26"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "Counting Brazil, Russia, India, China, and South Africa alongside Egypt, Ethiopia, Iran, the UAE (joined Jan 2024), and Indonesia (inducted at Rio Summit July 2025), how many FULL member countries currently belong to BRICS as of India's 18th BRICS Summit (2026)?",
+        "hi": "ब्राजील, रूस, भारत, चीन, दक्षिण अफ्रीका तथा मिस्र, इथियोपिया, ईरान, UAE और इंडोनेशिया (जुलाई 2025 में शामिल) को मिलाकर 2026 के 18वें ब्रिक्स शिखर सम्मेलन तक ब्रिक्स में कुल कितने पूर्ण सदस्य देश हैं?"
+      },
+      "options": {
+        "en": [
+          "6 full members",
+          "8 full members",
+          "10 full members",
+          "15 full members"
+        ],
+        "hi": [
+          "6 पूर्ण सदस्य",
+          "8 पूर्ण सदस्य",
+          "10 पूर्ण सदस्य",
+          "15 पूर्ण सदस्य"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "BRICS grew from 5 to 9 in Jan 2024 (Egypt, Ethiopia, Iran, UAE; Saudi Arabia stayed invited pending confirmation/Brazil 2025 welcomed Indonesia officially as 10th member).",
+        "hi": "इंडोनेशिया के 10वें पूर्ण सदस्य बनने के बाद (ब्राजील, रूस, भारत, चीन, द. अफ्रीका, मिस्र, इथियोपिया, ईरान, UAE, इंडोनेशिया) कुल 10 पूर्ण सदस्य देश हैं।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-pyq-q091",
+      "section": "current",
+      "topic": "ca-atomic-aerb-statutory",
+      "topicName": {
+        "en": "Nuclear Safety & Statutory Status 2025",
+        "hi": "परमाणु सुरक्षा एवं AERB वैधानिकता"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "Historically constituted in November 1983 under an executive notification under the Atomic Energy Act, 1962, which national nuclear safety watchdog was granted explicit independent statutory status by India's 2025 nuclear sector legislative overhaul (SHANTI)?",
+        "hi": "1962 के परमाणु ऊर्जा अधिनियम की अधिसूचना से 1983 में गठित किस परमाणु सुरक्षा नियामक संस्था को 2025 के SHANTI अधिनियम द्वारा स्पष्ट स्वतंत्र वैधानिक दर्जा दिया गया?"
+      },
+      "options": {
+        "en": [
+          "NPCIL",
+          "BARC",
+          "Atomic Energy Regulatory Board (AERB)",
+          "UCIL"
+        ],
+        "hi": [
+          "NPCIL",
+          "BARC",
+          "परमाणु ऊर्जा नियामक बोर्ड (AERB)",
+          "UCIL"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Granting statutory independence to AERB satisfies long-standing CAG/IAEA governance recommendations while facilitating private/JV nuclear expansion.",
+        "hi": "AERB को स्वतंत्र वैधानिक दर्जा मिलने से परमाणु सुरक्षा विनियमन की पारदर्शिता व विश्वसनीयता सुदृढ़ हुई है।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-pyq-q096",
+      "section": "current",
+      "topic": "ca-sabka-bima-statutes",
+      "topicName": {
+        "en": "Insurance Laws Consolidation 2025",
+        "hi": "बीमा कानून संशोधन 2025"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "The Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025 amended which THREE principal statutes simultaneously?",
+        "hi": "सबका बीमा सबकी रक्षा (बीमा कानून संशोधन) अधिनियम, 2025 ने एक साथ किन तीन प्रमुख बीमा कानूनों में संशोधन किया?"
+      },
+      "options": {
+        "en": [
+          "SEBI Act 1992, FEMA 1999, RBI Act 1934",
+          "Customs Act 1962, GST Act 2017, FRBM Act 2003",
+          "Companies Act 2013, Banking Regulation Act 1949, DICGC Act 1961",
+          "Insurance Act 1938, Life Insurance Corporation (LIC) Act 1956, and IRDAI Act 1999"
+        ],
+        "hi": [
+          "SEBI, FEMA और RBI अधिनियम",
+          "सीमा शुल्क व जीएसटी अधिनियम",
+          "कंपनी व बैंकिंग अधिनियम",
+          "बीमा अधिनियम 1938, LIC अधिनियम 1956 और IRDAI अधिनियम 1999"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Enacted in Dec 2025, the Act amended the Insurance Act 1938, LIC Act 1956, and IRDAI Act 1999 to usher in 100% FDI and enhanced policyholder protection.",
+        "hi": "2025 के इस संशोधन अधिनियम ने बीमा अधिनियम 1938, LIC अधिनियम 1956 और IRDAI अधिनियम 1999 तीनों को संशोधित किया।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-m1-q086",
+      "section": "current",
+      "topic": "ca-international",
+      "topicName": {
+        "en": "Current Affairs & IR",
+        "hi": "समसामयिकी एवं अंतरराष्ट्रीय संबंध"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2025/2026-style",
+      "text": {
+        "en": "With reference to BRICS expansion and recent summits, consider the following statements:\n1. Indonesia joined BRICS as a full member at the 17th BRICS Summit hosted by Brazil in July 2025, becoming its 10th full member.\n2. India hosted the 18th BRICS Summit in New Delhi in September 2026.\nWhich statement(s) is/are correct?",
+        "hi": "BRICS के विस्तार और हालिया शिखर सम्मेलनों के संदर्भ में निम्नलिखित कथनों पर विचार करें:\n1. जुलाई 2025 में ब्राजील द्वारा आयोजित 17वें ब्रिक्स शिखर सम्मेलन के दौरान इंडोनेशिया 10वें पूर्ण सदस्य के रूप में शामिल हुआ।\n2. भारत ने सितंबर 2026 में नई दिल्ली में 18वें ब्रिक्स शिखर सम्मेलन की मेजबानी की।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?"
+      },
+      "options": {
+        "en": [
+          "Only 1",
+          "Both 1 and 2",
+          "Only 2",
+          "Neither 1 nor 2"
+        ],
+        "hi": [
+          "केवल 1",
+          "1 और 2 दोनों",
+          "केवल 2",
+          "न तो 1 और न ही 2"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Both statements are correct: Indonesia became the 10th full member under Brazil's 2025 presidency, and India chaired the 18th BRICS Summit at Bharat Mandapam, New Delhi in September 2026.",
+        "hi": "दोनों कथन सही हैं: इंडोनेशिया 2025 में ब्रिक्स का 10वां पूर्ण सदस्य बना और भारत ने सितंबर 2026 में नई दिल्ली में 18वें ब्रिक्स शिखर सम्मेलन की अध्यक्षता की।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-m1-q087",
+      "section": "current",
+      "topic": "ca-env-sci-culture",
+      "topicName": {
+        "en": "Science & Space 2025–2026",
+        "hi": "विज्ञान एवं अंतरिक्ष 2025–2026"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "With reference to the NISAR (NASA–ISRO Synthetic Aperture Radar) Earth-observation mission launched aboard GSLV-F16 in July 2025, which statement is correct?",
+        "hi": "जुलाई 2025 में GSLV-F16 से प्रक्षेपित 'निसार' (NISAR) उपग्रह मिशन के संदर्भ में निम्नलिखित में से कौन-सा कथन सही है?"
+      },
+      "options": {
+        "en": [
+          "It is a geostationary communication satellite operating only in Ka-band",
+          "It orbits the Sun at Lagrange point L2",
+          "It is the first radar satellite carrying dual frequencies (NASA's L-band and ISRO's S-band) in Sun-synchronous orbit to map biomass, ice sheets, and crustal deformation",
+          "It is designed solely for lunar helium-3 mining"
+        ],
+        "hi": [
+          "यह केवल Ka-बैंड में कार्य करने वाला भूस्थिर संचार उपग्रह है",
+          "यह सूर्य के L2 बिंदु की परिक्रमा करता है",
+          "यह सूर्य-तुल्यकालिक कक्षा में दोहरी आवृत्ति (NASA का L-बैंड और ISRO का S-बैंड) ले जाने वाला पहला रडार उपग्रह है",
+          "यह केवल चंद्रमा पर खनन हेतु बनाया गया है"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Launched on 30 July 2025 by GSLV-F16, NISAR combines L-band and S-band SAR sensors for all-weather global Earth surface monitoring.",
+        "hi": "30 जुलाई 2025 को GSLV-F16 द्वारा प्रक्षेपित निसार (NISAR) पृथ्वी की सतह, हिमनद और पारिस्थितिकी बदलावों की निगरानी के लिए L-बैंड और S-बैंड रडार का उपयोग करता है।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-m1-q088",
+      "section": "current",
+      "topic": "ca-governance-economy",
+      "topicName": {
+        "en": "Governance & Finance 2025–2026",
+        "hi": "शासन एवं अर्थव्यवस्था 2025–2026"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "The 'Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025' passed by Parliament raised the Foreign Direct Investment (FDI) cap in Indian insurance companies from 74% to:",
+        "hi": "संसद द्वारा पारित 'सबका बीमा सबकी रक्षा (बीमा कानून संशोधन) अधिनियम, 2025' ने भारतीय बीमा कंपनियों में प्रत्यक्ष विदेशी निवेश (FDI) सीमा को 74% से बढ़ाकर कितना कर दिया है?"
+      },
+      "options": {
+        "en": [
+          "85%",
+          "90%",
+          "79%",
+          "100%"
+        ],
+        "hi": [
+          "85%",
+          "90%",
+          "79%",
+          "100%"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Passed in December 2025, the Act amended the Insurance Act 1938, LIC Act 1956, and IRDAI Act 1999, allowing 100% FDI in Indian insurance companies and lowering foreign reinsurer NOF norms from ₹5,000 crore to ₹1,000 crore.",
+        "hi": "दिसंबर 2025 में पारित इस अधिनियम ने बीमा क्षेत्र में FDI सीमा को 74% से बढ़ाकर 100% कर दिया और विदेशी पुनर्बीमा कंपनियों की नेट-ओन्ड फंड आवश्यकता ₹5,000 करोड़ से घटाकर ₹1,000 करोड़ की।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-m1-q090",
+      "section": "current",
+      "topic": "ca-env-sci-culture",
+      "topicName": {
+        "en": "Culture & Heritage 2025–2026",
+        "hi": "संस्कृति एवं विरासत 2025–2026"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "Inscribed in July 2025 at the 47th World Heritage Committee session as India's 44th UNESCO World Heritage Site, 'Maratha Military Landscapes of India' comprises how many forts across Maharashtra and Tamil Nadu?",
+        "hi": "जुलाई 2025 में भारत के 44वें युनेस्को विश्व धरोहर स्थल के रूप में अंकित 'भारत के मराठा सैन्य भूप्रदेश' में महाराष्ट्र और तमिलनाडु के कुल कितने किले शामिल हैं?"
+      },
+      "options": {
+        "en": [
+          "8 forts (7 Maharashtra, 1 Tamil Nadu)",
+          "12 forts (11 Maharashtra, 1 Tamil Nadu — Gingee Fort)",
+          "15 forts (all in Maharashtra)",
+          "10 forts (8 Maharashtra, 2 Karnataka)"
+        ],
+        "hi": [
+          "8 किले (7 महाराष्ट्र, 1 तमिलनाडु)",
+          "12 किले (11 महाराष्ट्र, 1 तमिलनाडु — जिंजी किला)",
+          "15 किले (सभी महाराष्ट्र में)",
+          "10 किले (8 महाराष्ट्र, 2 कर्नाटक)"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The 44th UNESCO World Heritage entry includes 12 Maratha forts (Salher, Shivneri, Lohagad, Khanderi, Raigad, Rajgad, Pratapgad, Suvarnadurg, Panhala, Vijaydurg, Sindhudurg in Maharashtra; plus Gingee Fort in Tamil Nadu).",
+        "hi": "इस श्रृंखला में कुल 12 किले शामिल हैं: महाराष्ट्र के 11 किले (रायगड, शिवनेरी, प्रतापगड, पन्हाळा, सिंधुदुर्ग आदि) और तमिलनाडु का जिंजी किला।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-m1-q091",
+      "section": "current",
+      "topic": "ca-env-sci-culture",
+      "topicName": {
+        "en": "Research & Education 2025–2026",
+        "hi": "अनुसंधान एवं शिक्षा 2025–2026"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "With reference to India's 'One Nation One Subscription (ONOS)' scheme launched from January 1, 2025, which statement is accurate?",
+        "hi": "1 जनवरी 2025 से लागू 'वन नेशन वन सब्सक्रिप्शन (ONOS)' योजना के बारे में कौन-सा कथन सही है?"
+      },
+      "options": {
+        "en": [
+          "It is an OTT streaming aggregator run by Doordarshan",
+          "It replaces UGC NET with a single entrance exam",
+          "It provides free international scholarly journal access under a single national licence across government-funded HEIs and public R&D labs",
+          "It mandates private schools to adopt NCERT textbooks only"
+        ],
+        "hi": [
+          "यह दूरदर्शन का OTT प्लेटफॉर्म है",
+          "यह UGC NET के स्थान पर एक नई परीक्षा है",
+          "यह सरकारी उच्च शिक्षण संस्थानों और सार्वजनिक R&D प्रयोगशालाओं को एक राष्ट्रीय लाइसेंस के तहत हजारों अंतरराष्ट्रीय शोध पत्रिकाओं की मुफ्त डिजिटल पहुंच प्रदान करती है",
+          "यह केवल निजी स्कूलों के लिए पाठ्यपुस्तक योजना है"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "With ~₹6,000 crore Phase-1 allocation (2025–2027), ONOS grants centralised access to ~13,000+ journals from major global publishers via a unified portal coordinated by INFLIBNET.",
+        "hi": "ONOS के अंतर्गत लगभग ₹6,000 करोड़ के आवंटन के साथ सरकारी विश्वविद्यालयों व शोध संस्थानों को ~13,000 अंतरराष्ट्रीय जर्नल्स की निःशुल्क पहुंच दी जाती है।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-m1-q092",
+      "section": "current",
+      "topic": "ca-env-sci-culture",
+      "topicName": {
+        "en": "Climate Diplomacy 2026",
+        "hi": "जलवायु कूटनीति 2026"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "Which country hosted the 31st United Nations Climate Change Conference (UNFCCC COP31) in November 2026?",
+        "hi": "नवंबर 2026 में आयोजित 31वें संयुक्त राष्ट्र जलवायु परिवर्तन सम्मेलन (UNFCCC COP31) की मेजबानी किस देश ने की?"
+      },
+      "options": {
+        "en": [
+          "Brazil (Belém)",
+          "Australia (Adelaide)",
+          "Azerbaijan (Baku)",
+          "Türkiye (Antalya)"
+        ],
+        "hi": [
+          "ब्राजील (बेलेम)",
+          "ऑस्ट्रेलिया (एडिलेड)",
+          "अज़रबैजान (बाकू)",
+          "तुर्किये (अंतालिया)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "COP30 was held in Belém (Brazil, Nov 2025) and COP31 took place in Antalya, Türkiye in November 2026.",
+        "hi": "नवंबर 2025 में COP30 बेलेम (ब्राजील) में हुआ था, जबकि नवंबर 2026 में COP31 का आयोजन अंतालिया (तुर्किये) में हुआ।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-m1-q093",
+      "section": "current",
+      "topic": "ca-governance-economy",
+      "topicName": {
+        "en": "Union Budget & Fiscal Path 2026",
+        "hi": "केंद्रीय बजट एवं राजकोषीय नीति 2026"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "In the Union Budget 2026–27 (presented February 2026), what central fiscal deficit target was budgeted as a percentage of GDP?",
+        "hi": "केंद्रीय बजट 2026–27 में केंद्र सरकार ने राजकोषीय घाटे (Fiscal Deficit) का लक्ष्य जीडीपी के कितने प्रतिशत निर्धारित किया?"
+      },
+      "options": {
+        "en": [
+          "4.3% of GDP",
+          "4.8% of GDP",
+          "3.9% of GDP",
+          "5.1% of GDP"
+        ],
+        "hi": [
+          "जीडीपी का 4.3%",
+          "जीडीपी का 4.8%",
+          "जीडीपी का 3.9%",
+          "जीडीपी का 5.1%"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "After targeting 4.4% in FY26, Union Budget 2026–27 budgeted fiscal deficit at 4.3% of GDP while pivoting toward multi-year central debt-to-GDP consolidation.",
+        "hi": "केंद्रीय बजट 2026–27 में राजकोषीय घाटे को जीडीपी के 4.3% तक रखने का लक्ष्य निर्धारित किया गया।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-m1-q094",
+      "section": "current",
+      "topic": "ca-governance-economy",
+      "topicName": {
+        "en": "Biomanufacturing & BioE3",
+        "hi": "जैव-विनिर्माण एवं BioE3 नीति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "What does 'E3' stand for in India's BioE3 Policy championed by the Department of Biotechnology?",
+        "hi": "जैव प्रौद्योगिकी विभाग की 'BioE3' नीति में 'E3' का पूर्ण रूप क्या है?"
+      },
+      "options": {
+        "en": [
+          "Energy, Ecology, and Exports",
+          "Economy, Environment, and Employment",
+          "Education, Engineering, and Electronics",
+          "Equity, Efficiency, and Ethics"
+        ],
+        "hi": [
+          "एनर्जी, इकोलॉजी एवं एक्सपोर्ट्स",
+          "इकोनॉमी, एनवायरनमेंट एवं एम्प्लॉयमेंट (अर्थव्यवस्था, पर्यावरण एवं रोजगार)",
+          "एजुकेशन, इंजीनियरिंग एवं इलेक्ट्रॉनिक्स",
+          "इक्विटी, एफिशिएंसी एवं एथिक्स"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "BioE3 stands for Biotechnology for Economy, Environment, and Employment — focusing on high-performance biomanufacturing (smart proteins, biopolymers, precision biotherapeutics).",
+        "hi": "BioE3 का अर्थ 'अर्थव्यवस्था, पर्यावरण और रोजगार के लिए जैव प्रौद्योगिकी' (Biotechnology for Economy, Environment, and Employment) है।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-m1-q095",
+      "section": "current",
+      "topic": "ca-international",
+      "topicName": {
+        "en": "Nobel Peace Prize 2026",
+        "hi": "नोबेल शांति पुरस्कार 2026"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "Who was awarded the 2026 Nobel Peace Prize?",
+        "hi": "2026 का नोबेल शांति पुरस्कार किसे प्रदान किया गया?"
+      },
+      "options": {
+        "en": [
+          "Nihon Hidankyo",
+          "María Corina Machado",
+          "Navi Pillay",
+          "Narges Mohammadi"
+        ],
+        "hi": [
+          "निहोन हिदांक्यो",
+          "मारिया कोरिना मचाडो",
+          "नवी पिल्ले",
+          "नरगिस मोहम्मदी"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "South African jurist and former UN High Commissioner for Human Rights Navi Pillay won the 2026 Nobel Peace Prize.",
+        "hi": "दक्षिण अफ्रीकी न्यायविद एवं संयुक्त राष्ट्र की पूर्व मानवाधिकार उच्चायुक्त नवी पिल्ले को 2026 का नोबेल शांति पुरस्कार प्रदान किया गया।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-m1-q096",
+      "section": "current",
+      "topic": "ca-governance-economy",
+      "topicName": {
+        "en": "Constitutional Finance 2026",
+        "hi": "16वां वित्त आयोग एवं संवैधानिक नियुक्तियां"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "Whose recommendations cover the five-year devolution award period beginning 1 April 2026 under Article 280 of the Constitution?",
+        "hi": "संविधान के अनुच्छेद 280 के अंतर्गत 1 अप्रैल 2026 से प्रारंभ होने वाली पांच-वर्षीय कर-हस्तांतरण अवधि किसकी अनुशंसाओं से आच्छादित है?"
+      },
+      "options": {
+        "en": [
+          "15th Finance Commission (N.K. Singh)",
+          "GST Appellate Authority",
+          "NITI Aayog Fiscal Committee",
+          "16th Finance Commission (Dr. Arvind Panagariya)"
+        ],
+        "hi": [
+          "15वां वित्त आयोग (एन.के. सिंह)",
+          "जीएसटी अपीलीय प्राधिकरण",
+          "नीति आयोग राजकोषीय समिति",
+          "16वां वित्त आयोग (डॉ. अरविंद पनगड़िया)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The 16th Finance Commission chaired by Dr. Arvind Panagariya covers the five-year award cycle commencing 1 April 2026.",
+        "hi": "डॉ. अरविंद पनगड़िया की अध्यक्षता वाला 16वां वित्त आयोग 1 अप्रैल 2026 से पांच वर्षों की अवधि के लिए गठित है।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-m1-q097",
+      "section": "current",
+      "topic": "ca-env-sci-culture",
+      "topicName": {
+        "en": "Navigation & Space Tech 2026",
+        "hi": "नौवहन एवं अंतरिक्ष प्रौद्योगिकी 2026"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "Which second-generation NavIC satellite did ISRO place in orbit using GSLV-F18 in October 2026?",
+        "hi": "अक्टूबर 2026 में इसरो (ISRO) ने GSLV-F18 द्वारा किस दूसरी पीढ़ी के NavIC उपग्रह का प्रक्षेपण किया?"
+      },
+      "options": {
+        "en": [
+          "NVS-03",
+          "IRNSS-1A",
+          "CMS-02",
+          "Cartosat-3B"
+        ],
+        "hi": [
+          "NVS-03",
+          "IRNSS-1A",
+          "CMS-02",
+          "कार्टोसैट-3B"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "ISRO launched NVS-03 aboard GSLV-F18 in October 2026 to reinforce the regional NavIC navigation constellation.",
+        "hi": "अक्टूबर 2026 में इसरो ने GSLV-F18 प्रक्षेपण यान से NVS-03 नेविगेशन उपग्रह प्रक्षेपित किया।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-m1-q099",
+      "section": "current",
+      "topic": "ca-env-sci-culture",
+      "topicName": {
+        "en": "Civilian Honours 2026",
+        "hi": "राष्ट्रीय सम्मान 2026"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "At the 72nd National Film Awards (conferred in September 2026), which veteran actor received the Dadasaheb Phalke Award?",
+        "hi": "सितंबर 2026 में प्रदान किए गए 72वें राष्ट्रीय फिल्म पुरस्कारों में किस वरिष्ठ अभिनेता को दादासाहेब फाल्के पुरस्कार से सम्मानित किया गया?"
+      },
+      "options": {
+        "en": [
+          "Mammootty",
+          "Kamal Haasan",
+          "Anant Nag",
+          "Naseeruddin Shah"
+        ],
+        "hi": [
+          "ममूटी",
+          "कमल हासन",
+          "अनंत नाग",
+          "नसीरुद्दीन शाह"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Veteran actor Anant Nag received the Dadasaheb Phalke Award at the 72nd National Film Awards in September 2026 (alongside 131 Padma Awards approved earlier on Republic Day 2026).",
+        "hi": "वरिष्ठ अभिनेता अनंत नाग को सितंबर 2026 में 72वें राष्ट्रीय फिल्म पुरस्कार समारोह में दादासाहेब फाल्के पुरस्कार से सम्मानित किया गया।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-m1-q100",
+      "section": "current",
+      "topic": "ca-international",
+      "topicName": {
+        "en": "Sports & Diplomacy 2026",
+        "hi": "खेल एवं प्रमुख आयोजन 2026"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "With reference to major Indian sports developments in late 2026, consider the following pairs:\n1. Indian Olympic Association (IOA) President (elected Dec 2026) — Gagan Narang\n2. India's 100th Chess Grandmaster (Nov 2026) — Anuj Shrivatri\n3. Host of 8th Khelo India Youth Games (Dec 2026) — Telangana\nHow many pairs are correctly matched?",
+        "hi": "वर्ष 2026 के अंत की प्रमुख भारतीय खेल उपलब्धियों के संदर्भ में निम्नलिखित युग्मों पर विचार करें:\n1. भारतीय ओलंपिक संघ (IOA) अध्यक्ष (दिसंबर 2026) — गगन नारंग\n2. भारत के 100वें शतरंज ग्रैंडमास्टर (नवंबर 2026) — अनुज श्रीवात्री\n3. 8वें खेलो इंडिया यूथ गेम्स (दिसंबर 2026) का मेजबान — तेलंगाना\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?"
+      },
+      "options": {
+        "en": [
+          "Only one pair",
+          "Only two pairs",
+          "None",
+          "All three pairs"
+        ],
+        "hi": [
+          "केवल एक युग्म",
+          "केवल दो युग्म",
+          "कोई नहीं",
+          "तीनों युग्म"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "All three late-2026 milestones are accurately matched.",
+        "hi": "तीनों युग्म सही सुमेलित हैं: गगन नारंग (IOA अध्यक्ष, दिसंबर 2026), अनुज श्रीवात्री (100वें GM, नवंबर 2026) और तेलंगाना (8वां खेलो इंडिया यूथ गेम्स, दिसंबर 2026)।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-m2-q086",
+      "section": "current",
+      "topic": "ca-ir-un-2025-2026",
+      "topicName": {
+        "en": "International Years & UN Initiatives",
+        "hi": "संयुक्त राष्ट्र अंतरराष्ट्रीय वर्ष 2025–2026"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "Which combination of UN International Years has been observed recently across 2025 and 2026?",
+        "hi": "2025 और 2026 के लिए संयुक्त राष्ट्र द्वारा घोषित अंतरराष्ट्रीय वर्षों के संबंध में निम्नलिखित में से कौन-सा युग्म सही है?"
+      },
+      "options": {
+        "en": [
+          "2025: Year of Coal Mining only; 2026: Year of Plastics",
+          "2025: International Year of Quantum Science & Technology (and Year of Cooperatives / Glaciers' Preservation); 2026: International Year of Rangelands and Pastoralists (and Woman Farmer)",
+          "2025: Year of Cryptocurrencies; 2026: Year of Satellites",
+          "None declared after 2023 Millets"
+        ],
+        "hi": [
+          "2025: कोयला खनन वर्ष; 2026: प्लास्टिक वर्ष",
+          "2025: क्वांटम विज्ञान एवं प्रौद्योगिकी / सहकारिता / हिमनद संरक्षण का अंतरराष्ट्रीय वर्ष; 2026: चारागाह एवं पशुपालक (तथा महिला किसान) का अंतरराष्ट्रीय वर्ष",
+          "2025: क्रिप्टो वर्ष",
+          "2023 के बाद कोई घोषणा नहीं"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "UN designated 2025 as International Year of Quantum Science & Technology, Cooperatives, and Glaciers' Preservation; 2026 is International Year of Rangelands and Pastoralists (and Woman Farmer).",
+        "hi": "संयुक्त राष्ट्र ने 2025 को क्वांटम विज्ञान/सहकारिता/हिमनद संरक्षण वर्ष और 2026 को चारागाह व पशुपालक (तथा महिला किसान) अंतरराष्ट्रीय वर्ष घोषित किया।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-m2-q087",
+      "section": "current",
+      "topic": "ca-economy-fdi-insurance",
+      "topicName": {
+        "en": "Insurance & Financial Sector Reforms",
+        "hi": "बीमा एवं वित्तीय क्षेत्र सुधार 2025–26"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "Under the Sabka Bima Sabki Raksha (Amendment of Insurance Laws) Act, 2025, what reduction was enacted in Net Owned Fund (NOF) requirement for foreign re-insurers setting up branches in India to deepen domestic reinsurance capacity?",
+        "hi": "सबका बीमा सबकी रक्षा (बीमा कानून संशोधन) अधिनियम, 2025 के तहत भारत में शाखा खोलने वाली विदेशी पुनर्बीमा (Re-insurers) कंपनियों के लिए नेट-ओन्ड फंड (NOF) आवश्यकता को घटाकर कितना किया गया?"
+      },
+      "options": {
+        "en": [
+          "Reduced to ₹10 crore",
+          "₹10,000 crore increased to ₹25,000 crore",
+          "₹5,000 crore reduced to ₹1,000 crore",
+          "Kept unchanged at ₹5,000 crore"
+        ],
+        "hi": [
+          "₹10 करोड़",
+          "₹10,000 करोड़ से ₹25,000 करोड़",
+          "₹5,000 करोड़ से घटाकर ₹1,000 करोड़",
+          "₹5,000 करोड़ अपरिवर्तित"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Alongside raising insurer FDI limit to 100%, the 2025 amendment cut foreign reinsurer NOF requirements from ₹5,000 crore to ₹1,000 crore and strengthened policyholder protection.",
+        "hi": "100% बीमा FDI के साथ विदेशी पुनर्बीमा कंपनियों की NOF सीमा ₹5,000 करोड़ से घटाकर ₹1,000 करोड़ कर दी गई।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-m2-q089",
+      "section": "current",
+      "topic": "ca-nuclear-shanti-2025",
+      "topicName": {
+        "en": "Nuclear Governance Reform 2025–26",
+        "hi": "परमाणु ऊर्जा शासन सुधार"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "The SHANTI legislation (Sustainable Harnessing and Advancement of Nuclear Energy for Transforming India, 2025) aligns India's clean baseload expansion with which long-term national capacity target by 2047?",
+        "hi": "SHANTI अधिनियम, 2025 भारत की स्वच्छ ऊर्जा विस्तार योजना को वर्ष 2047 तक किस राष्ट्रीय परमाणु विद्युत क्षमता लक्ष्य के साथ जोड़ता है?"
+      },
+      "options": {
+        "en": [
+          "100 GW by 2047",
+          "25 GW by 2047",
+          "5 GW by 2047",
+          "500 GW nuclear only by 2030"
+        ],
+        "hi": [
+          "2047 तक 100 GW",
+          "2047 तक 25 GW",
+          "2047 तक 5 GW",
+          "2030 तक 500 GW केवल परमाणु"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Replacing legacy barriers in the Atomic Energy Act 1962 framework while preserving sovereign strategic oversight and statutory AERB regulation, SHANTI backs India's 100 GW nuclear roadmap for 2047.",
+        "hi": "SHANTI अधिनियम 2047 तक 100 GW परमाणु ऊर्जा क्षमता के राष्ट्रीय लक्ष्य को साकार करने हेतु विनियमित ढांचा प्रदान करता है।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-m2-q091",
+      "section": "current",
+      "topic": "ca-brics-18th-delhi",
+      "topicName": {
+        "en": "BRICS India Presidency 2026",
+        "hi": "ब्रिक्स 2026 भारत की अध्यक्षता"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "What was the official overarching theme of India's 2026 BRICS Chairship leading into the 18th BRICS Summit held in New Delhi (September 2026)?",
+        "hi": "सितंबर 2026 में नई दिल्ली में आयोजित 18वें ब्रिक्स शिखर सम्मेलन के लिए भारत की 2026 अध्यक्षता का मुख्य विषय (Theme) क्या था?"
+      },
+      "options": {
+        "en": [
+          "Arctic Connectivity First",
+          "One Earth, Zero Tariffs",
+          "Building for Resilience, Innovation, Cooperation and Sustainability",
+          "Post-Industrial Transition 2035"
+        ],
+        "hi": [
+          "आर्कटिक संपर्क",
+          "एक पृथ्वी शून्य शुल्क",
+          "लचीलापन, नवाचार, सहयोग और स्थिरता के लिए निर्माण (Building for Resilience, Innovation, Cooperation and Sustainability)",
+          "उत्तर-औद्योगिक संक्रमण"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Under India's 2026 Chairship, the 18th BRICS Summit at Bharat Mandapam adopted the acronym-aligned theme 'Building for Resilience, Innovation, Cooperation and Sustainability'.",
+        "hi": "भारत की 2026 अध्यक्षता की थीम 'Building for Resilience, Innovation, Cooperation and Sustainability' (BRICS) थी।"
+      },
+      "asOf": "2026-12"
+    },
+    {
+      "id": "upsc-gs1-m2-q092",
+      "section": "current",
+      "topic": "ca-onos-research-2025",
+      "topicName": {
+        "en": "One Nation One Subscription (ONOS)",
+        "hi": "वन नेशन वन सब्सक्रिप्शन 2025–26"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE 2026-style",
+      "text": {
+        "en": "India's 'One Nation One Subscription (ONOS)' initiative benefits scholars primarily across which category of institutions?",
+        "hi": "'वन नेशन वन सब्सक्रिप्शन (ONOS)' पहल मुख्यतः किस श्रेणी के भारतीय संस्थानों के शोधकर्ताओं व विद्यार्थियों को लाभान्वित करती है?"
+      },
+      "options": {
+        "en": [
+          "Private commercial coaching apps",
+          "Hospitality and hotel chains",
+          "Only foreign embassies in Delhi",
+          "Central & State Government-managed Higher Education Institutions and public R&D laboratories across India"
+        ],
+        "hi": [
+          "निजी कोचिंग ऐप्स",
+          "होटल उद्योग",
+          "केवल विदेशी दूतावास",
+          "संपूर्ण भारत के केंद्र व राज्य सरकार द्वारा संचालित उच्च शिक्षण संस्थान (HEIs) तथा सार्वजनिक R&D प्रयोगशालाएं"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Launched 1 Jan 2025 with ₹6,000 crore initial funding, ONOS democratises access to 13,000+ academic journals for students and researchers at public universities, NITs, IITs, central/state colleges, and R&D centres.",
+        "hi": "ONOS देशभर के सरकारी उच्च शिक्षण संस्थानों (केंद्रीय व राज्य विश्वविद्यालय/कॉलेज) व शोध प्रयोगशालाओं को एक मंच पर अंतरराष्ट्रीय शोध जर्नल सुलभ कराता है।"
+      },
+      "asOf": "2026-12"
+    }
+  ]
+}

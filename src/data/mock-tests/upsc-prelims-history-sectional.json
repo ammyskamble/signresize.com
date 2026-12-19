@@ -1,0 +1,950 @@
+{
+  "id": "upsc-prelims-history-sectional-test",
+  "slug": "history-culture-sectional-test",
+  "exam": "upsc-prelims",
+  "examTitle": {
+    "en": "UPSC Civil Services Prelims",
+    "hi": "यूपीएससी सिविल सेवा प्रारंभिक परीक्षा"
+  },
+  "title": {
+    "en": "UPSC Prelims History & Culture Sectional Test (25 Qs)",
+    "hi": "यूपीएससी प्रारंभिक परीक्षा इतिहास एवं संस्कृति सेक्शनल टेस्ट (25 प्रश्न)"
+  },
+  "subtitle": {
+    "en": "25 questions · 50 marks · 30 minutes · +2 / −0.67 per wrong answer · EN & HI",
+    "hi": "25 प्रश्न · 50 अंक · 30 मिनट · प्रत्येक गलत उत्तर पर −0.67 · अंग्रेज़ी व हिंदी"
+  },
+  "type": "sectional",
+  "durationMin": 30,
+  "marksPerCorrect": 2,
+  "negativeMark": 0.6666666666666666,
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "UPSC",
+  "sections": [
+    {
+      "id": "history",
+      "name": {
+        "en": "History & Culture",
+        "hi": "इतिहास एवं संस्कृति"
+      },
+      "questionCount": 25
+    }
+  ],
+  "categories": [
+    {
+      "id": "GEN",
+      "label": {
+        "en": "General",
+        "hi": "सामान्य"
+      },
+      "cutoff": 23.16
+    },
+    {
+      "id": "EWS",
+      "label": {
+        "en": "EWS",
+        "hi": "आर्थिक रूप से कमज़ोर वर्ग (EWS)"
+      },
+      "cutoff": 22.34
+    },
+    {
+      "id": "OBC",
+      "label": {
+        "en": "OBC",
+        "hi": "अन्य पिछड़ा वर्ग (OBC)"
+      },
+      "cutoff": 23
+    },
+    {
+      "id": "SC",
+      "label": {
+        "en": "SC",
+        "hi": "अनुसूचित जाति (SC)"
+      },
+      "cutoff": 21
+    },
+    {
+      "id": "ST",
+      "label": {
+        "en": "ST",
+        "hi": "अनुसूचित जनजाति (ST)"
+      },
+      "cutoff": 20.66
+    }
+  ],
+  "cutoffNote": {
+    "en": "Proportionally scaled target (out of 50) for a 25-question sectional test, derived from official UPSC CSE 2025 GS Paper I cut-offs (/200). Verify PDFs on upsc.gov.in.",
+    "hi": "25 प्रश्नों (50 अंक) के सेक्शनल टेस्ट हेतु UPSC CSE 2025 GS पेपर-I कट-ऑफ़ (200 में से) का आनुपातिक लक्ष्य। आधिकारिक PDF upsc.gov.in पर देखें।"
+  },
+  "questions": [
+    {
+      "id": "upsc-gs1-m1-q003",
+      "section": "history",
+      "topic": "ancient-medieval",
+      "topicName": {
+        "en": "Ancient & Medieval India",
+        "hi": "प्राचीन एवं मध्यकालीन भारत"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Consider the following statements about the inscriptions of Ashoka:\n1. Most of them are in Prakrit.\n2. The inscriptions in the north-west of the subcontinent use the Kharosthi script.\n3. A bilingual inscription at Kandahar is in Greek and Aramaic.\nHow many of the statements given above are correct?",
+        "hi": "अशोक के अभिलेखों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. उनमें से अधिकांश प्राकृत भाषा में हैं।\n2. उपमहाद्वीप के उत्तर-पश्चिम के अभिलेखों में खरोष्ठी लिपि का प्रयोग हुआ है।\n3. कंधार का एक द्विभाषी अभिलेख यूनानी और अरामाई भाषा में है।\nउपर्युक्त में से कितने कथन सही हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Only one",
+          "Only two",
+          "All three",
+          "None"
+        ],
+        "hi": [
+          "केवल एक",
+          "केवल दो",
+          "सभी तीन",
+          "कोई भी नहीं"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "All three are correct. Most edicts are in Prakrit written in Brahmi; those at Shahbazgarhi and Mansehra (north-west) use Kharosthi; and the Kandahar bilingual rock inscription is in Greek and Aramaic.",
+        "hi": "तीनों कथन सही हैं। अधिकांश अभिलेख ब्राह्मी लिपि में प्राकृत भाषा में हैं; शाहबाज़गढ़ी और मानसेहरा (उत्तर-पश्चिम) के अभिलेख खरोष्ठी में हैं; और कंधार का द्विभाषी शिलालेख यूनानी व अरामाई में है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m2-q002",
+      "section": "history",
+      "topic": "buddhism-sects",
+      "topicName": {
+        "en": "Buddhism & Jainism Philosophy",
+        "hi": "बौद्ध एवं जैन दर्शन"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE PYQ-style",
+      "text": {
+        "en": "Consider the following terms associated with ancient Indian philosophical traditions:\n1. Syadvada — Doctrine of conditional predication in Jainism\n2. Bodhisattva — Compassionate being who delays final liberation to assist others in Mahayana Buddhism\n3. Sautrantika — A Buddhist school rejecting scriptural authority of Abhidhamma and relying on Sutras\nHow many of the above pairs are correctly matched?",
+        "hi": "प्राचीन भारतीय दार्शनिक परंपराओं से जुड़े निम्नलिखित युग्मों पर विचार करें:\n1. स्याद्वाद — जैन धर्म में सापेक्ष/सशर्त कथन का सिद्धांत\n2. बोधिसत्व — महायान बौद्ध धर्म में करुणामय साधक जो दूसरों की मुक्ति में सहायता हेतु अपना निर्वाण टालता है\n3. सौत्रांतिक — बौद्ध संप्रदाय जो अभिधम्म के बजाय सूत्रों को प्रमाण मानता है\nकितने युग्म सही सुमेलित हैं?"
+      },
+      "options": {
+        "en": [
+          "Only one pair",
+          "All three pairs",
+          "Only two pairs",
+          "None"
+        ],
+        "hi": [
+          "केवल एक युग्म",
+          "तीनों युग्म",
+          "केवल दो युग्म",
+          "कोई नहीं"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "All three foundational terms belong accurately to Jainism (Syadvada / Anekantavada) and Buddhism (Mahayana Bodhisattva ideal; Hinayana-branch Sautrantika emphasising Sutta Pitaka).",
+        "hi": "तीनों युग्म सही सुमेलित हैं: स्याद्वाद (जैन धर्म), बोधिसत्व (महायान बौद्ध), तथा सौत्रांतिक (सुत्त पिटक आधारित बौद्ध मत)।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m2-q005",
+      "section": "history",
+      "topic": "gupta-terms",
+      "topicName": {
+        "en": "Gupta Administration & Society",
+        "hi": "गुप्तकालीन प्रशासन"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE PYQ-style",
+      "text": {
+        "en": "During the Gupta period, what were 'Vishti' and 'Udranga' in revenue administration?",
+        "hi": "गुप्तकालीन राजस्व प्रशासन में 'विष्टि' (Vishti) और 'उद्रंग' (Udranga) शब्द किससे संबंधित थे?"
+      },
+      "options": {
+        "en": [
+          "Vishti was forced/corvee labour extracted as tax-in-labour; Udranga was a land tax on permanent cultivators",
+          "Both were guild banks in Pataliputra",
+          "Vishti was maritime port toll; Udranga was gold coin weight",
+          "Both were military cavalry titles"
+        ],
+        "hi": [
+          "विष्टि बेगार (अनिवार्य श्रम कर) था और उद्रंग स्थायी किसानों पर लगने वाला भूमि कर था",
+          "दोनों पाटलिपुत्र के श्रेणी बैंक थे",
+          "विष्टि बंदरगाह शुल्क था",
+          "दोनों घुड़सवार सेना की उपाधियां थीं"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Epigraphic charters of Gupta/Vakataka India frequently mention 'Vishti' (forced unpaid labour) and 'Udranga'/'Uparikara' (regular and irregular agrarian land levies).",
+        "hi": "गुप्त-वाकाटक अभिलेखों में विष्टि से तात्पर्य बेगार/अनिवार्य श्रम तथा उद्रंग से स्थायी काश्तकारों पर भूमि कर से है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m2-q011",
+      "section": "history",
+      "topic": "tribal-uprisings",
+      "topicName": {
+        "en": "Peasant & Tribal Uprisings",
+        "hi": "किसान एवं जनजातीय विद्रोह"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE PYQ-style",
+      "text": {
+        "en": "Arrange the following 19th-century Indian anti-colonial / tribal-peasant uprisings in chronological order:\n1. Santhal Hool (Sidhu and Kanhu)\n2. Kol Uprising (Buddhu Bhagat)\n3. Indigo Revolt in Bengal (Digambar & Bishnu Biswas)\n4. Munda Ulgulan (Birsa Munda)",
+        "hi": "19वीं सदी के निम्नलिखित जन/जनजातीय विद्रोहों का सही कालानुक्रम लगाएं:\n1. संथाल हूल (सिद्धू एवं कान्हू)\n2. कोल विद्रोह (बुद्धू भगत)\n3. बंगाल का नील विद्रोह (दिगंबर व विष्णु विश्वास)\n4. मुंडा उलगुलान (बिरसा मुंडा)"
+      },
+      "options": {
+        "en": [
+          "2 - 3 - 1 - 4",
+          "1 - 2 - 3 - 4",
+          "2 - 1 - 3 - 4",
+          "3 - 2 - 1 - 4"
+        ],
+        "hi": [
+          "2 - 3 - 1 - 4",
+          "1 - 2 - 3 - 4",
+          "2 - 1 - 3 - 4",
+          "3 - 2 - 1 - 4"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Chronology: Kol Uprising (1831–32), Santhal Hool (1855–56), Indigo Revolt (1859–60), Munda Ulgulan (1899–1900).",
+        "hi": "कालानुक्रम: कोल (1831–32) -> संथाल (1855–56) -> नील विद्रोह (1859–60) -> मुंडा उलगुलान (1899–1900)।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m2-q014",
+      "section": "history",
+      "topic": "cabinet-mission-1946",
+      "topicName": {
+        "en": "Constitutional Negotiations: 1940–47",
+        "hi": "संवैधानिक वार्ता: 1940–47"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE PYQ-style",
+      "text": {
+        "en": "With reference to the Cabinet Mission Plan (1946), which proposal was put forward regarding the political structure of India?",
+        "hi": "कैबिनेट मिशन योजना (1946) के संदर्भ में भारत के राजनीतिक ढांचे को लेकर क्या प्रस्ताव रखा गया था?"
+      },
+      "options": {
+        "en": [
+          "Immediate partition into two sovereign Dominions with separate armies",
+          "A three-tier loose federal Union covering Defence, Foreign Affairs, and Communications, with provinces grouped into Sections A, B, and C, and a Constituent Assembly",
+          "Conversion of British India into direct Crown Colony permanently",
+          "Disbanding all provincial legislatures"
+        ],
+        "hi": [
+          "तत्काल दो संप्रभु राष्ट्रों में विभाजन",
+          "रक्षा, विदेश और संचार विषयों के साथ त्रिस्तरीय संघ (प्रांतों को ग्रुप A, B, C में बांटकर) तथा संविधान सभा का गठन",
+          "स्थायी क्राउन कॉलोनी",
+          "सभी प्रांतीय विधानसभाओं का विघटन"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Cabinet Mission (Pethick-Lawrence, Stafford Cripps, A.V. Alexander) rejected sovereign Pakistan and proposed a weak Centre + three provincial groups + indirect Constituent Assembly election.",
+        "hi": "कैबिनेट मिशन ने विभाजन की मांग अस्वीकार करते हुए कमजोर केंद्र, प्रांतों के तीन समूह (A, B, C) और संविधान सभा का प्रस्ताव दिया।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q001",
+      "section": "history",
+      "topic": "vedic-texts-terms",
+      "topicName": {
+        "en": "Vedic Literature & Terminology",
+        "hi": "वैदिक साहित्य एवं शब्दावली"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "Consider the following pairs of ancient Indian texts and their subject domains:\n1. Sulbasutras — Geometry and altar construction measurements\n2. Grihyasutras — Domestic rituals and household samskaras\n3. Dharmasutras — Sacred law, duties of varnas, and judicial norms\nHow many of the above pairs are correctly matched?",
+        "hi": "प्राचीन भारतीय ग्रंथों व उनके विषय-क्षेत्रों के निम्नलिखित युग्मों पर विचार करें:\n1. शुल्बसूत्र — ज्यामिति एवं यज्ञवेदी निर्माण की माप\n2. गृह्यसूत्र — पारिवारिक अनुष्ठान व गृहस्थ संस्कार\n3. धर्मसूत्र — सामाजिक कर्तव्य, विधि एवं आचार संहिता\nकितने युग्म सही सुमेलित हैं?"
+      },
+      "options": {
+        "en": [
+          "All three",
+          "Only two",
+          "Only one",
+          "None"
+        ],
+        "hi": [
+          "तीनों",
+          "केवल दो",
+          "केवल एक",
+          "कोई नहीं"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "All three Kalpasutra divisions (Srauta, Grihya, Dharma, plus Sulbasutra geometric manuals attached to Srautasutras) are correctly matched.",
+        "hi": "तीनों युग्म सही सुमेलित हैं: शुल्बसूत्र (ज्यामिति), गृह्यसूत्र (घरेलू संस्कार) और धर्मसूत्र (विधि एवं कर्तव्य)।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q002",
+      "section": "history",
+      "topic": "jain-tirthankaras-councils",
+      "topicName": {
+        "en": "Jain Councils & Canon",
+        "hi": "जैन संगीतियां एवं आगम"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "With reference to the two major historical Jain Councils, consider the following statements:\nI. The First Jain Council was held at Pataliputra under the leadership of Sthulabhadra around the 3rd century BCE.\nII. The Second Jain Council at Vallabhi (Gujarat, c. 512 CE) under Devardhi Kshamashramana completed the final written compilation of the twelve Angas.\nWhich of the following applies?",
+        "hi": "दो प्रमुख ऐतिहासिक जैन संगीतियों के संदर्भ में विचार करें:\nI. प्रथम जैन संगीति पाटलिपुत्र में स्थूलभद्र के नेतृत्व में लगभग तीसरी शताब्दी ईसा पूर्व में हुई।\nII. वल्लभी (गुजरात, लगभग 512 ई.) में देवर्धि क्षमाश्रमण की अध्यक्षता में द्वितीय संगीति ने द्वादश अंगों का अंतिम लिखित संकलन किया।\nसही विकल्प चुनें:"
+      },
+      "options": {
+        "en": [
+          "Only I is correct",
+          "Both I and II are correct",
+          "Only II is correct",
+          "Neither I nor II is correct"
+        ],
+        "hi": [
+          "केवल I सही है",
+          "I और II दोनों सही हैं",
+          "केवल II सही है",
+          "न तो I और न ही II सही है"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Both statements match Jain canonical history: Pataliputra (First Council, 12 Angas compiled orally) and Vallabhi (Second Council, final redaction into Ardhamagadhi texts).",
+        "hi": "दोनों कथन सही हैं: पाटलिपुत्र में प्रथम संगीति (स्थूलभद्र) तथा वल्लभी में द्वितीय संगीति (देवर्धि क्षमाश्रमण) हुई थी।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q002",
+      "section": "history",
+      "topic": "ancient-medieval",
+      "topicName": {
+        "en": "Ancient & Medieval India",
+        "hi": "प्राचीन एवं मध्यकालीन भारत"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Fourth Buddhist Council was held during the reign of:",
+        "hi": "चतुर्थ बौद्ध संगीति किसके शासनकाल में आयोजित हुई थी?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Ashoka",
+          "Kanishka",
+          "Kalashoka",
+          "Ajatashatru"
+        ],
+        "hi": [
+          "अशोक",
+          "कनिष्क",
+          "कालाशोक",
+          "अजातशत्रु"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The Fourth Council met in Kashmir under the Kushana ruler Kanishka (1st–2nd century CE). The First Council was held at Rajagriha under Ajatashatru, the Second at Vaishali under Kalashoka, and the Third at Pataliputra under Ashoka.",
+        "hi": "चतुर्थ संगीति कुषाण शासक कनिष्क के काल (पहली–दूसरी शताब्दी ई.) में कश्मीर में हुई। प्रथम संगीति अजातशत्रु के काल में राजगृह में, द्वितीय कालाशोक के काल में वैशाली में और तृतीय अशोक के काल में पाटलिपुत्र में हुई थी।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q007",
+      "section": "history",
+      "topic": "modern-national",
+      "topicName": {
+        "en": "Modern India & National Movement",
+        "hi": "आधुनिक भारत एवं राष्ट्रीय आंदोलन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Permanent Settlement of land revenue in Bengal (1793) was introduced by:",
+        "hi": "बंगाल में भू-राजस्व का स्थायी बंदोबस्त (1793) किसने लागू किया?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Lord Wellesley",
+          "Warren Hastings",
+          "Lord Cornwallis",
+          "Lord Dalhousie"
+        ],
+        "hi": [
+          "लॉर्ड वेलेज़ली",
+          "वॉरेन हेस्टिंग्स",
+          "लॉर्ड कॉर्नवालिस",
+          "लॉर्ड डलहौज़ी"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Lord Cornwallis introduced the Permanent Settlement in 1793, fixing revenue permanently and recognising zamindars as owners of the land. Wellesley is known for the Subsidiary Alliance and Dalhousie for the Doctrine of Lapse.",
+        "hi": "लॉर्ड कॉर्नवालिस ने 1793 में स्थायी बंदोबस्त लागू किया, जिसमें राजस्व स्थायी रूप से तय किया गया और ज़मींदारों को भूमि का स्वामी माना गया। वेलेज़ली सहायक संधि और डलहौज़ी व्यपगत सिद्धांत के लिए जाने जाते हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q009",
+      "section": "history",
+      "topic": "modern-national",
+      "topicName": {
+        "en": "Modern India & National Movement",
+        "hi": "आधुनिक भारत एवं राष्ट्रीय आंदोलन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The split of the Indian National Congress into Moderates and Extremists took place at which session?",
+        "hi": "भारतीय राष्ट्रीय कांग्रेस का नरमपंथियों और गरमपंथियों में विभाजन किस अधिवेशन में हुआ?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Surat, 1907",
+          "Calcutta, 1906",
+          "Lahore, 1929",
+          "Lucknow, 1916"
+        ],
+        "hi": [
+          "सूरत, 1907",
+          "कलकत्ता, 1906",
+          "लाहौर, 1929",
+          "लखनऊ, 1916"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The Congress split at the Surat session (1907), presided over by Rash Behari Ghosh. The two groups reunited at Lucknow (1916), and the Lahore session (1929) adopted Purna Swaraj as the goal.",
+        "hi": "कांग्रेस का विभाजन रासबिहारी घोष की अध्यक्षता में सूरत अधिवेशन (1907) में हुआ। दोनों गुट लखनऊ (1916) में फिर एक हुए, और लाहौर अधिवेशन (1929) में पूर्ण स्वराज को लक्ष्य घोषित किया गया।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q010",
+      "section": "history",
+      "topic": "modern-national",
+      "topicName": {
+        "en": "Modern India & National Movement",
+        "hi": "आधुनिक भारत एवं राष्ट्रीय आंदोलन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Arrange the following in chronological order:\n1. Champaran Satyagraha\n2. Rowlatt Satyagraha\n3. Non-Cooperation Movement\n4. Dandi March",
+        "hi": "निम्नलिखित को कालानुक्रम में व्यवस्थित कीजिए:\n1. चंपारण सत्याग्रह\n2. रौलट सत्याग्रह\n3. असहयोग आंदोलन\n4. दांडी यात्रा"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "2-1-3-4",
+          "1-2-3-4",
+          "1-3-2-4",
+          "2-3-1-4"
+        ],
+        "hi": [
+          "2-1-3-4",
+          "1-2-3-4",
+          "1-3-2-4",
+          "2-3-1-4"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Champaran (1917) was Gandhi’s first satyagraha in India, the Rowlatt Satyagraha followed in 1919, the Non-Cooperation Movement began in 1920, and the Dandi March was in 1930.",
+        "hi": "चंपारण (1917) भारत में गांधीजी का पहला सत्याग्रह था; इसके बाद 1919 में रौलट सत्याग्रह, 1920 में असहयोग आंदोलन और 1930 में दांडी यात्रा हुई।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q013",
+      "section": "history",
+      "topic": "art-culture",
+      "topicName": {
+        "en": "Art & Culture",
+        "hi": "कला एवं संस्कृति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Sattriya, recognised as a classical dance by the Sangeet Natak Akademi in 2000, originated in which State?",
+        "hi": "वर्ष 2000 में संगीत नाटक अकादमी द्वारा शास्त्रीय नृत्य के रूप में मान्य सत्रिया किस राज्य से उत्पन्न हुआ?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Assam",
+          "Odisha",
+          "Manipur",
+          "Kerala"
+        ],
+        "hi": [
+          "असम",
+          "ओडिशा",
+          "मणिपुर",
+          "केरल"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Sattriya was developed in the sattras (Vaishnava monasteries) of Assam by Srimanta Sankardeva in the 15th–16th centuries. Odissi is from Odisha, Manipuri from Manipur, and Kathakali and Mohiniyattam from Kerala.",
+        "hi": "सत्रिया का विकास 15वीं–16वीं शताब्दी में श्रीमंत शंकरदेव ने असम के सत्रों (वैष्णव मठों) में किया। ओडिसी ओडिशा से, मणिपुरी मणिपुर से, तथा कथकली और मोहिनीअट्टम केरल से हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q001",
+      "section": "history",
+      "topic": "ancient-medieval",
+      "topicName": {
+        "en": "Ancient & Medieval India",
+        "hi": "प्राचीन एवं मध्यकालीन भारत"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Consider the following statements about the Harappan civilisation:\n1. Dholavira had an elaborate system of reservoirs for water conservation.\n2. A structure interpreted as a dockyard has been found at Lothal.\n3. Iron tools were widely used by the Harappans.\nHow many of the statements given above are correct?",
+        "hi": "हड़प्पा सभ्यता के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. धोलावीरा में जल संरक्षण के लिए जलाशयों की एक विस्तृत प्रणाली थी।\n2. लोथल में गोदीवाड़ा (डॉकयार्ड) मानी जाने वाली एक संरचना मिली है।\n3. हड़प्पावासी लोहे के औज़ारों का व्यापक उपयोग करते थे।\nउपर्युक्त में से कितने कथन सही हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Only two",
+          "Only one",
+          "All three",
+          "None"
+        ],
+        "hi": [
+          "केवल दो",
+          "केवल एक",
+          "सभी तीन",
+          "कोई भी नहीं"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Statements 1 and 2 are correct: Dholavira (Gujarat) is known for its reservoirs and channels, and Lothal has a brick basin widely read as a dockyard. Statement 3 is wrong: the Harappans used copper and bronze; iron came into use in India much later, around 1200–1000 BCE.",
+        "hi": "कथन 1 और 2 सही हैं: धोलावीरा (गुजरात) अपने जलाशयों व नालियों के लिए प्रसिद्ध है, और लोथल की ईंटों की संरचना को सामान्यतः गोदीवाड़ा माना जाता है। कथन 3 गलत है: हड़प्पावासी ताँबे और काँसे का उपयोग करते थे; भारत में लोहे का प्रयोग बहुत बाद, लगभग 1200–1000 ई.पू. में शुरू हुआ।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q004",
+      "section": "history",
+      "topic": "ancient-medieval",
+      "topicName": {
+        "en": "Ancient & Medieval India",
+        "hi": "प्राचीन एवं मध्यकालीन भारत"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Uttaramerur inscriptions are an important source of information about:",
+        "hi": "उत्तरमेरूर अभिलेख किसके बारे में जानकारी का एक महत्वपूर्ण स्रोत हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Temple grants of the Pallava kings",
+          "Maritime trade of the Pandyas with Rome",
+          "Land revenue system of the Chalukyas of Badami",
+          "The election and working of village assemblies under the Cholas"
+        ],
+        "hi": [
+          "पल्लव राजाओं द्वारा मंदिरों को दिए गए अनुदान",
+          "पांड्यों का रोम के साथ समुद्री व्यापार",
+          "बादामी के चालुक्यों की भू-राजस्व व्यवस्था",
+          "चोलों के अधीन ग्राम सभाओं का चुनाव और कार्यप्रणाली"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Inscriptions of Parantaka I (10th century) at Uttaramerur (Tamil Nadu) describe how members of the village sabha were chosen by lot (the kudavolai system), their qualifications and their committees, showing local self-government under the Cholas.",
+        "hi": "उत्तरमेरूर (तमिलनाडु) में परांतक प्रथम (10वीं शताब्दी) के अभिलेख बताते हैं कि ग्राम सभा के सदस्य पर्चियाँ डालकर (कुडवोलै प्रणाली) कैसे चुने जाते थे, उनकी योग्यताएँ क्या थीं और उनकी समितियाँ कैसी थीं। यह चोलों के अधीन स्थानीय स्वशासन का प्रमाण है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q005",
+      "section": "history",
+      "topic": "ancient-medieval",
+      "topicName": {
+        "en": "Ancient & Medieval India",
+        "hi": "प्राचीन एवं मध्यकालीन भारत"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Consider the following pairs:\nBhakti saint — Region\n1. Sankardeva — Assam\n2. Basavanna — Karnataka\n3. Chaitanya Mahaprabhu — Gujarat\nHow many of the pairs given above are correctly matched?",
+        "hi": "निम्नलिखित युग्मों पर विचार कीजिए:\nभक्ति संत — क्षेत्र\n1. शंकरदेव — असम\n2. बसवन्ना — कर्नाटक\n3. चैतन्य महाप्रभु — गुजरात\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Only two pairs",
+          "Only one pair",
+          "All three pairs",
+          "None of the pairs"
+        ],
+        "hi": [
+          "केवल दो युग्म",
+          "केवल एक युग्म",
+          "सभी तीनों युग्म",
+          "कोई भी युग्म नहीं"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Pairs 1 and 2 are correct: Sankardeva founded the Ekasarana tradition in Assam, and Basavanna led the Virashaiva (Lingayat) movement in Karnataka. Pair 3 is wrong: Chaitanya Mahaprabhu was active in Bengal and Odisha (Puri).",
+        "hi": "युग्म 1 और 2 सही हैं: शंकरदेव ने असम में एकशरण परंपरा की स्थापना की, और बसवन्ना ने कर्नाटक में वीरशैव (लिंगायत) आंदोलन का नेतृत्व किया। युग्म 3 गलत है: चैतन्य महाप्रभु बंगाल और ओडिशा (पुरी) में सक्रिय थे।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q006",
+      "section": "history",
+      "topic": "ancient-medieval",
+      "topicName": {
+        "en": "Ancient & Medieval India",
+        "hi": "प्राचीन एवं मध्यकालीन भारत"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Consider the following statements about the Mughal mansabdari system:\n1. It was introduced by Akbar.\n2. The “sawar” rank indicated the number of cavalrymen a mansabdar had to maintain.\n3. Mansabs were hereditary and passed automatically to the holder’s son.\nWhich of the statements given above are correct?",
+        "hi": "मुगल मनसबदारी व्यवस्था के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसे अकबर ने शुरू किया था।\n2. \"सवार\" पद यह दर्शाता था कि मनसबदार को कितने घुड़सवार रखने होते थे।\n3. मनसब वंशानुगत थे और अपने-आप धारक के पुत्र को मिल जाते थे।\nउपर्युक्त में से कौन-से कथन सही हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "2 and 3 only",
+          "1 and 2 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "hi": [
+          "केवल 2 और 3",
+          "केवल 1 और 2",
+          "केवल 1 और 3",
+          "1, 2 और 3"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Akbar introduced the mansabdari system, with a “zat” rank (personal status and pay) and a “sawar” rank (cavalry to be maintained). Mansabs were not hereditary; the emperor granted, changed and withdrew them, and a mansabdar’s assets could revert to the state on death.",
+        "hi": "अकबर ने मनसबदारी व्यवस्था शुरू की, जिसमें \"ज़ात\" पद (व्यक्तिगत दर्जा व वेतन) और \"सवार\" पद (रखे जाने वाले घुड़सवार) होता था। मनसब वंशानुगत नहीं थे; बादशाह उन्हें देता, बदलता और वापस लेता था, और मृत्यु पर मनसबदार की संपत्ति राज्य को लौट सकती थी।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q008",
+      "section": "history",
+      "topic": "modern-national",
+      "topicName": {
+        "en": "Modern India & National Movement",
+        "hi": "आधुनिक भारत एवं राष्ट्रीय आंदोलन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Ryotwari system of land revenue was first introduced in which region?",
+        "hi": "भू-राजस्व की रैयतवाड़ी व्यवस्था सबसे पहले किस क्षेत्र में लागू की गई थी?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Bengal Presidency",
+          "Punjab",
+          "Central Provinces",
+          "Madras Presidency"
+        ],
+        "hi": [
+          "बंगाल प्रेसीडेंसी",
+          "पंजाब",
+          "मध्य प्रांत",
+          "मद्रास प्रेसीडेंसी"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Thomas Munro and Alexander Read introduced Ryotwari in the Madras Presidency (around 1792–1820), settling revenue directly with the cultivator (ryot). It was later extended to Bombay. Bengal had the Permanent Settlement, and the Mahalwari system was used in north-western provinces and Punjab.",
+        "hi": "टॉमस मुनरो और अलेक्ज़ेंडर रीड ने मद्रास प्रेसीडेंसी में (लगभग 1792–1820) रैयतवाड़ी व्यवस्था लागू की, जिसमें राजस्व सीधे किसान (रैयत) से तय होता था। बाद में इसे बंबई तक बढ़ाया गया। बंगाल में स्थायी बंदोबस्त था, और पश्चिमोत्तर प्रांतों व पंजाब में महालवाड़ी व्यवस्था थी।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q011",
+      "section": "history",
+      "topic": "modern-national",
+      "topicName": {
+        "en": "Modern India & National Movement",
+        "hi": "आधुनिक भारत एवं राष्ट्रीय आंदोलन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Cripps Mission (1942) offered India:",
+        "hi": "क्रिप्स मिशन (1942) ने भारत को क्या प्रस्ताव दिया था?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Immediate and complete independence",
+          "Partition into two dominions, India and Pakistan",
+          "Dominion status after the war, with an elected body to frame a constitution",
+          "Separate electorates for the depressed classes"
+        ],
+        "hi": [
+          "तत्काल और पूर्ण स्वतंत्रता",
+          "भारत और पाकिस्तान, दो डोमिनियनों में विभाजन",
+          "युद्ध के बाद डोमिनियन दर्जा और संविधान बनाने के लिए एक निर्वाचित निकाय",
+          "दलित वर्गों के लिए पृथक निर्वाचन"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Stafford Cripps proposed dominion status after the Second World War and a constitution-making body, with provinces free to stay out; Gandhi called it a “post-dated cheque”. Partition into two dominions came with the Mountbatten Plan (1947), and separate electorates for depressed classes with the Communal Award (1932).",
+        "hi": "स्टैफ़ोर्ड क्रिप्स ने द्वितीय विश्वयुद्ध के बाद डोमिनियन दर्जा और संविधान निर्मात्री निकाय का प्रस्ताव रखा, जिसमें प्रांतों को अलग रहने की छूट थी; गांधीजी ने इसे \"पोस्ट-डेटेड चेक\" कहा। दो डोमिनियनों में विभाजन माउंटबेटन योजना (1947) से और दलित वर्गों के लिए पृथक निर्वाचन सांप्रदायिक पंचाट (1932) से आया।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q012",
+      "section": "history",
+      "topic": "modern-national",
+      "topicName": {
+        "en": "Modern India & National Movement",
+        "hi": "आधुनिक भारत एवं राष्ट्रीय आंदोलन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Who among the following was NOT a member of the Cabinet Mission (1946)?",
+        "hi": "निम्नलिखित में से कौन कैबिनेट मिशन (1946) का सदस्य नहीं था?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Lord Pethick-Lawrence",
+          "Sir Stafford Cripps",
+          "A. V. Alexander",
+          "Lord Mountbatten"
+        ],
+        "hi": [
+          "लॉर्ड पेथिक-लॉरेंस",
+          "सर स्टैफ़ोर्ड क्रिप्स",
+          "ए. वी. अलेक्ज़ेंडर",
+          "लॉर्ड माउंटबेटन"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The Cabinet Mission had three British Cabinet ministers: Pethick-Lawrence (Secretary of State for India), Stafford Cripps and A. V. Alexander. Lord Mountbatten came to India as Viceroy in 1947.",
+        "hi": "कैबिनेट मिशन में तीन ब्रिटिश कैबिनेट मंत्री थे: पेथिक-लॉरेंस (भारत सचिव), स्टैफ़ोर्ड क्रिप्स और ए. वी. अलेक्ज़ेंडर। लॉर्ड माउंटबेटन 1947 में वायसराय बनकर भारत आए।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q014",
+      "section": "history",
+      "topic": "art-culture",
+      "topicName": {
+        "en": "Art & Culture",
+        "hi": "कला एवं संस्कृति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "In the Nagara style of temple architecture, the tower rising above the sanctum is called the:",
+        "hi": "मंदिर स्थापत्य की नागर शैली में गर्भगृह के ऊपर उठने वाले शिखर को क्या कहा जाता है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Vimana",
+          "Shikhara",
+          "Gopuram",
+          "Mandapa"
+        ],
+        "hi": [
+          "विमान",
+          "शिखर",
+          "गोपुरम",
+          "मंडप"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "In the northern Nagara style, the curvilinear tower over the garbhagriha is the shikhara. In the southern Dravida style, the pyramidal tower over the sanctum is the vimana, and the monumental gateway is the gopuram. A mandapa is a pillared hall.",
+        "hi": "उत्तर भारतीय नागर शैली में गर्भगृह के ऊपर का वक्ररेखीय शिखर \"शिखर\" कहलाता है। दक्षिण की द्रविड़ शैली में गर्भगृह के ऊपर का पिरामिडनुमा भाग \"विमान\" और विशाल प्रवेश द्वार \"गोपुरम\" कहलाता है। मंडप स्तंभयुक्त सभागार है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q015",
+      "section": "history",
+      "topic": "ancient-medieval",
+      "topicName": {
+        "en": "Ancient & Medieval India",
+        "hi": "प्राचीन एवं मध्यकालीन भारत"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Telugu work “Amuktamalyada” was composed by:",
+        "hi": "तेलुगु रचना \"आमुक्तमाल्यदा\" की रचना किसने की?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Harihara I",
+          "Devaraya II",
+          "Krishnadevaraya",
+          "Tenali Ramakrishna"
+        ],
+        "hi": [
+          "हरिहर प्रथम",
+          "देवराय द्वितीय",
+          "कृष्णदेवराय",
+          "तेनाली रामकृष्ण"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Vijayanagara ruler Krishnadevaraya (1509–1529) wrote Amuktamalyada in Telugu; it also contains ideas on statecraft. Tenali Ramakrishna, a poet in his court, wrote Panduranga Mahatyam.",
+        "hi": "विजयनगर शासक कृष्णदेवराय (1509–1529) ने तेलुगु में आमुक्तमाल्यदा लिखी; इसमें राज्य-शासन संबंधी विचार भी हैं। उनके दरबारी कवि तेनाली रामकृष्ण ने पांडुरंग माहात्म्यम् लिखा।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m2-q001",
+      "section": "history",
+      "topic": "indus-cities",
+      "topicName": {
+        "en": "Indus Valley Civilization",
+        "hi": "सिंधु घाटी सभ्यता"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE PYQ-style",
+      "text": {
+        "en": "Which Harappan site is famous for its stepped water conservation reservoirs hewn out of rock and the world's earliest surviving monumental signboard of ten large Indus script glyphs?",
+        "hi": "कौन-सा हड़प्पा स्थल चट्टानों को काटकर बनाए गए सीढ़ीदार जल संरक्षण जलाशयों और दस बड़े सिंधु लिपि चिह्नों वाले प्राचीनतम साइनबोर्ड के लिए प्रसिद्ध है?"
+      },
+      "options": {
+        "en": [
+          "Dholavira",
+          "Kalibangan",
+          "Banawali",
+          "Rakhigarhi"
+        ],
+        "hi": [
+          "धोलावीरा",
+          "कालीबंगन",
+          "बनावली",
+          "राखीगढ़ी"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Dholavira (Khadir Bet island, Rann of Kutch) displays tripartite urban planning, stone water reservoirs, and the 10-character signboard near the north gate.",
+        "hi": "धोलावीरा (कच्छ) में त्रिस्तरीय नगर योजना, पत्थर के जल कुंड और 10 अक्षरों का विशाल साइनबोर्ड प्राप्त हुआ है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m2-q003",
+      "section": "history",
+      "topic": "ashoka-edicts",
+      "topicName": {
+        "en": "Mauryan Epigraphy",
+        "hi": "मौर्य अभिलेख"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE PYQ-style",
+      "text": {
+        "en": "In which of Ashoka's Major Rock Edicts does the Emperor explicitly mention his personal remorse after the Kalinga War and announce the policy of Dhamma-vijaya (conquest by Dharma) over Bheri-ghosha?",
+        "hi": "सम्राट अशोक के किस प्रमुख शिलालेख में कलिंग युद्ध के पश्चाताप और 'भेरीघोष' के स्थान पर 'धम्मविजय' (धम्मघोष) की नीति का स्पष्ट उल्लेख मिलता है?"
+      },
+      "options": {
+        "en": [
+          "Major Rock Edict II",
+          "Major Rock Edict VII",
+          "Major Rock Edict XIII",
+          "Pillar Edict VII"
+        ],
+        "hi": [
+          "प्रमुख शिलालेख II",
+          "प्रमुख शिलालेख VII",
+          "प्रमुख शिलालेख XIII (तेरहवां)",
+          "स्तंभ लेख VII"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Major Rock Edict XIII (found at Shahbazgarhi, Mansehra, Kalsi, Girnar, Erragudi) contains Ashoka's detailed account of the Kalinga conquest (~261 BCE) and his turn toward Dhamma.",
+        "hi": "प्रमुख शिलालेख XIII में कलिंग युद्ध के संहार, अशोक के पश्चाताप और धम्मविजय नीति का विस्तृत विवरण है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m2-q004",
+      "section": "history",
+      "topic": "sangam-terminology",
+      "topicName": {
+        "en": "Sangam Age & Literature",
+        "hi": "संगम युग एवं साहित्य"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE PYQ-style",
+      "text": {
+        "en": "In early Tamilakam (Sangam poems), the ecological zones called 'Tinai' included five landscapes. What did the tinai 'Marutam' represent?",
+        "hi": "प्राचीन तमिलकम के संगम साहित्य में वर्णित पांच पारिस्थितिक क्षेत्रों ('तिनै') में से 'मरुतम' (Marutam) किस भू-भाग का प्रतीक था?"
+      },
+      "options": {
+        "en": [
+          "Mountainous forest tract",
+          "Coastal littoral tract",
+          "Arid arid/wasteland tract",
+          "Fertile agricultural riverine plains"
+        ],
+        "hi": [
+          "पर्वतीय वन क्षेत्र",
+          "तटीय समुद्री क्षेत्र",
+          "शुष्क/मरुस्थलीय क्षेत्र",
+          "उपजाऊ कृषि व नदी मैदानी क्षेत्र"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The five Sangam tinais were: Kurinji (hills), Mullai (pastoral forests), Marutam (fertile agricultural plains), Neytal (coast), and Palai (dry wasteland).",
+        "hi": "संगम साहित्य में मरुतम (Marutam) उपजाऊ कृषि व नदी तटीय मैदानी क्षेत्र को दर्शाता था (कुरिंजी-पर्वत, मुल्लै-वन, नेय्तल-तट, पालै-मरुस्थल)।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m2-q006",
+      "section": "history",
+      "topic": "temple-styles",
+      "topicName": {
+        "en": "Indian Temple Architecture",
+        "hi": "मंदिर स्थापत्य शैली"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE PYQ-style",
+      "text": {
+        "en": "Consider the following pairs of architectural terms and their temple traditions:\n1. Antarala & Amalaka — Nagara style\n2. Gopuram & Vimana — Dravida style\n3. Stellate (star-shaped) ground plan on elevated jagati — Hoysala Vesara temples (e.g. Belur, Halebidu)\nHow many pairs are correctly matched?",
+        "hi": "भारतीय मंदिर स्थापत्य से जुड़े युग्मों पर विचार करें:\n1. अंतराल एवं आमलक — नागर शैली\n2. गोपुरम एवं विमान — द्रविड़ शैली\n3. ऊंचे जगती मंच पर ताराकार (Stellate) तल-नक्शा — होयसल वेसर मंदिर (बेलूर, हलेबिदु)\nकितने युग्म सही सुमेलित हैं?"
+      },
+      "options": {
+        "en": [
+          "Only one",
+          "All three",
+          "Only two",
+          "None"
+        ],
+        "hi": [
+          "केवल एक",
+          "तीनों",
+          "केवल दो",
+          "कोई नहीं"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "All three architectural mappings match standard NCERT/CCRT descriptions cleanly (and Hoysala Sacred Ensembles at Belur, Halebidu, Somanathapura became UNESCO World Heritage in 2023).",
+        "hi": "तीनों स्थापत्य युग्म सही सुमेलित हैं: नागर (आमलक/कलश), द्रविड़ (गोपुरम/विमान) और होयसल (ताराकार योजना, जगती)।"
+      }
+    }
+  ]
+}

@@ -69,6 +69,11 @@ import upscPyqPatternMock from './upsc-prelims-pyq-pattern-mock.json';
 import upscPolitySectional from './upsc-prelims-polity-sectional.json';
 import upscEconomySectional from './upsc-prelims-economy-sectional.json';
 import upscEnvironmentSectional from './upsc-prelims-environment-sectional.json';
+import upscHistorySectional from './upsc-prelims-history-sectional.json';
+import upscGeographySectional from './upsc-prelims-geography-sectional.json';
+import upscScienceSectional from './upsc-prelims-science-sectional.json';
+import upscCurrentAffairsSectional from './upsc-prelims-current-affairs-sectional.json';
+import upscCsatFullMock1 from './upsc-prelims-csat-full-mock-1.json';
 import upscCsatMock1 from './upsc-prelims-csat-mock-1.json';
 
 // UPTET 2026 manifests
@@ -122,6 +127,11 @@ export const allMockTests: Record<string, TestManifest> = {
   'upsc-prelims-polity-sectional-test': upscPolitySectional as unknown as TestManifest,
   'upsc-prelims-economy-sectional-test': upscEconomySectional as unknown as TestManifest,
   'upsc-prelims-environment-sectional-test': upscEnvironmentSectional as unknown as TestManifest,
+  'upsc-prelims-history-sectional-test': upscHistorySectional as unknown as TestManifest,
+  'upsc-prelims-geography-sectional-test': upscGeographySectional as unknown as TestManifest,
+  'upsc-prelims-science-sectional-test': upscScienceSectional as unknown as TestManifest,
+  'upsc-prelims-current-affairs-sectional-test': upscCurrentAffairsSectional as unknown as TestManifest,
+  'upsc-prelims-csat-full-mock-1': upscCsatFullMock1 as unknown as TestManifest,
   'upsc-prelims-csat-paper-2-mock-test-1': upscCsatMock1 as unknown as TestManifest,
   'uptet-2026-paper-1-mock-test-1': uptetPaper1Mock1 as unknown as TestManifest,
   'ibps-sbi-clerk-prelims-mock-test-1': ibpsSbiClerkMock1 as unknown as TestManifest,
@@ -192,6 +202,11 @@ export const testsByExam: Record<string, TestManifest[]> = {
     upscPolitySectional as unknown as TestManifest,
     upscEconomySectional as unknown as TestManifest,
     upscEnvironmentSectional as unknown as TestManifest,
+    upscHistorySectional as unknown as TestManifest,
+    upscGeographySectional as unknown as TestManifest,
+    upscScienceSectional as unknown as TestManifest,
+    upscCurrentAffairsSectional as unknown as TestManifest,
+    upscCsatFullMock1 as unknown as TestManifest,
     upscCsatMock1 as unknown as TestManifest,
   ],
   'uptet-2026': [

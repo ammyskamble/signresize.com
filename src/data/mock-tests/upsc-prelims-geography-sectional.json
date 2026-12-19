@@ -1,0 +1,950 @@
+{
+  "id": "upsc-prelims-geography-sectional-test",
+  "slug": "geography-sectional-test",
+  "exam": "upsc-prelims",
+  "examTitle": {
+    "en": "UPSC Civil Services Prelims",
+    "hi": "यूपीएससी सिविल सेवा प्रारंभिक परीक्षा"
+  },
+  "title": {
+    "en": "UPSC Prelims Geography Sectional Test (25 Qs)",
+    "hi": "यूपीएससी प्रारंभिक परीक्षा भूगोल सेक्शनल टेस्ट (25 प्रश्न)"
+  },
+  "subtitle": {
+    "en": "25 questions · 50 marks · 30 minutes · +2 / −0.67 per wrong answer · EN & HI",
+    "hi": "25 प्रश्न · 50 अंक · 30 मिनट · प्रत्येक गलत उत्तर पर −0.67 · अंग्रेज़ी व हिंदी"
+  },
+  "type": "sectional",
+  "durationMin": 30,
+  "marksPerCorrect": 2,
+  "negativeMark": 0.6666666666666666,
+  "languages": [
+    "en",
+    "hi"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "UPSC",
+  "sections": [
+    {
+      "id": "geography",
+      "name": {
+        "en": "Geography",
+        "hi": "भूगोल"
+      },
+      "questionCount": 25
+    }
+  ],
+  "categories": [
+    {
+      "id": "GEN",
+      "label": {
+        "en": "General",
+        "hi": "सामान्य"
+      },
+      "cutoff": 23.16
+    },
+    {
+      "id": "EWS",
+      "label": {
+        "en": "EWS",
+        "hi": "आर्थिक रूप से कमज़ोर वर्ग (EWS)"
+      },
+      "cutoff": 22.34
+    },
+    {
+      "id": "OBC",
+      "label": {
+        "en": "OBC",
+        "hi": "अन्य पिछड़ा वर्ग (OBC)"
+      },
+      "cutoff": 23
+    },
+    {
+      "id": "SC",
+      "label": {
+        "en": "SC",
+        "hi": "अनुसूचित जाति (SC)"
+      },
+      "cutoff": 21
+    },
+    {
+      "id": "ST",
+      "label": {
+        "en": "ST",
+        "hi": "अनुसूचित जनजाति (ST)"
+      },
+      "cutoff": 20.66
+    }
+  ],
+  "cutoffNote": {
+    "en": "Proportionally scaled target (out of 50) for a 25-question sectional test, derived from official UPSC CSE 2025 GS Paper I cut-offs (/200). Verify PDFs on upsc.gov.in.",
+    "hi": "25 प्रश्नों (50 अंक) के सेक्शनल टेस्ट हेतु UPSC CSE 2025 GS पेपर-I कट-ऑफ़ (200 में से) का आनुपातिक लक्ष्य। आधिकारिक PDF upsc.gov.in पर देखें।"
+  },
+  "questions": [
+    {
+      "id": "upsc-gs1-m1-q016",
+      "section": "geography",
+      "topic": "climatology",
+      "topicName": {
+        "en": "Climatology",
+        "hi": "जलवायु विज्ञान"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Consider the following statements:\n1. El Niño refers to the abnormal warming of surface waters in the central and eastern equatorial Pacific Ocean.\n2. La Niña years are generally associated with drought in India.\n3. A positive Indian Ocean Dipole is generally favourable for the Indian summer monsoon.\nWhich of the statements given above are correct?",
+        "hi": "निम्नलिखित कथनों पर विचार कीजिए:\n1. एल नीनो मध्य और पूर्वी विषुवतीय प्रशांत महासागर के सतही जल के असामान्य रूप से गर्म होने को कहते हैं।\n2. ला नीना वर्ष सामान्यतः भारत में सूखे से जुड़े होते हैं।\n3. धनात्मक हिंद महासागर द्विध्रुव सामान्यतः भारतीय ग्रीष्मकालीन मानसून के लिए अनुकूल होता है।\nउपर्युक्त में से कौन-से कथन सही हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3",
+          "1 and 3 only"
+        ],
+        "hi": [
+          "केवल 1 और 2",
+          "केवल 2 और 3",
+          "1, 2 और 3",
+          "केवल 1 और 3"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Statements 1 and 3 are correct. El Niño warms the central–eastern equatorial Pacific and tends to weaken the Indian monsoon, while a positive IOD (warmer western Indian Ocean) tends to strengthen it. Statement 2 is wrong: La Niña years usually bring normal or above-normal monsoon rain to India.",
+        "hi": "कथन 1 और 3 सही हैं। एल नीनो मध्य-पूर्वी विषुवतीय प्रशांत को गर्म करता है और भारतीय मानसून को कमज़ोर करता है, जबकि धनात्मक IOD (पश्चिमी हिंद महासागर का गर्म होना) उसे मज़बूत करता है। कथन 2 गलत है: ला नीना वर्षों में भारत में प्रायः सामान्य या उससे अधिक वर्षा होती है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m2-q018",
+      "section": "geography",
+      "topic": "earth-pressure-belts",
+      "topicName": {
+        "en": "Global Wind & Pressure Belts",
+        "hi": "वैश्विक पवन एवं दाब पेटियां"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE PYQ-style",
+      "text": {
+        "en": "With reference to the Inter-Tropical Convergence Zone (ITCZ) and planetary winds:\n1. The ITCZ is a thermally induced low-pressure belt near the Equator where Northeast and Southeast Trade Winds converge and air ascends.\n2. In July over India, the ITCZ shifts northward to roughly 20°N–25°N over the Gangetic plain (monsoon trough).\nWhich statement(s) is/are correct?",
+        "hi": "अंतर-उष्णकटिबंधीय अभिसरण क्षेत्र (ITCZ) के संदर्भ में कथनों पर विचार करें:\n1. ITCZ भूमध्य रेखा के निकट निम्न दाब की पेटी है जहां व्यापारिक पवनें मिलती हैं और हवा ऊपर उठती है।\n2. जुलाई में यह पेटी उत्तर की ओर खिसककर भारत के गंगा के मैदान (20°N–25°N) के ऊपर मानसून द्रोणी बनाती है।\nकौन-सा कथन सही है?"
+      },
+      "options": {
+        "en": [
+          "Only 1",
+          "Both 1 and 2",
+          "Only 2",
+          "Neither 1 nor 2"
+        ],
+        "hi": [
+          "केवल 1",
+          "1 और 2 दोनों",
+          "केवल 2",
+          "कोई नहीं"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Both statements accurately explain the thermal migration of ITCZ driving cross-equatorial trade wind deflection into the Indian Southwest Monsoon.",
+        "hi": "दोनों कथन सही हैं: ITCZ के जुलाई में गंगा के मैदान तक उत्तर की ओर खिसकने से दक्षिण-पूर्वी व्यापारिक पवनें विषुवत वृत्त पार कर मानसून का रूप लेती हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m2-q020",
+      "section": "geography",
+      "topic": "black-sea-borders",
+      "topicName": {
+        "en": "World Map: Strategic Regions",
+        "hi": "विश्व मानचित्र: रणनीतिक क्षेत्र"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE PYQ-style",
+      "text": {
+        "en": "Which of the following countries have a direct coastline bordering the BLACK SEA?\n1. Türkiye\n2. Ukraine\n3. Romania\n4. Belarus",
+        "hi": "निम्नलिखित में से किन देशों की तटीय सीमा सीधे 'काला सागर' (Black Sea) से लगती है?\n1. तुर्किये\n2. यूक्रेन\n3. रोमानिया\n4. बेलारूस"
+      },
+      "options": {
+        "en": [
+          "Only 1 and 2",
+          "1, 2, 3 and 4",
+          "Only 2, 3 and 4",
+          "Only 1, 2 and 3"
+        ],
+        "hi": [
+          "केवल 1 और 2",
+          "1, 2, 3 और 4",
+          "केवल 2, 3 और 4",
+          "केवल 1, 2 और 3"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Six countries border the Black Sea: Ukraine, Russia, Georgia, Türkiye, Bulgaria, and Romania. Belarus is completely landlocked.",
+        "hi": "काला सागर की सीमा 6 देशों से लगती है: यूक्रेन, रूस, जॉर्जिया, तुर्किये, बुल्गारिया और रोमानिया। बेलारूस स्थलरूद्ध देश है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q017",
+      "section": "geography",
+      "topic": "indus-water-treaty-tribs",
+      "topicName": {
+        "en": "Indus River System",
+        "hi": "सिंधु नदी प्रणाली"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2022-pattern",
+      "text": {
+        "en": "Arrange the five tributaries of the Indus (Panjnad) from NORTH to SOUTH across Punjab:",
+        "hi": "सिंधु की पांच प्रमुख सहायक नदियों को उत्तर से दक्षिण (North to South) सही क्रम में व्यवस्थित करें:"
+      },
+      "options": {
+        "en": [
+          "Jhelum – Chenab – Ravi – Beas – Sutlej",
+          "Chenab – Jhelum – Ravi – Sutlej – Beas",
+          "Jhelum – Ravi – Chenab – Beas – Sutlej",
+          "Sutlej – Beas – Ravi – Chenab – Jhelum"
+        ],
+        "hi": [
+          "झेलम – चिनाब – रावी – ब्यास – सतलज",
+          "चिनाब – झेलम – रावी – सतलज – ब्यास",
+          "झेलम – रावी – चिनाब – ब्यास – सतलज",
+          "सतलज – ब्यास – रावी – चिनाब – झेलम"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "North to South order: Indus -> Jhelum (Vitasta) -> Chenab (Askini, largest tributary) -> Ravi (Parushni) -> Beas (Vipasa, merges with Sutlej at Harike inside India) -> Sutlej (Shutudri).",
+        "hi": "उत्तर से दक्षिण सही क्रम: झेलम – चिनाब – रावी – ब्यास – सतलज।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q018",
+      "section": "geography",
+      "topic": "red-sea-bab-mandeb",
+      "topicName": {
+        "en": "World Straits & Chokepoints",
+        "hi": "विश्व जलसंधियां एवं सागर"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "Which of the following countries have a coastline along the RED SEA?\n1. Saudi Arabia\n2. Egypt\n3. Eritrea\n4. Jordan\nSelect the correct answer:",
+        "hi": "निम्नलिखित में से किन देशों की तटीय सीमा लाल सागर (Red Sea) से लगती है?\n1. सऊदी अरब\n2. मिस्र\n3. इरिट्रिया\n4. जॉर्डन\nसही उत्तर चुनें:"
+      },
+      "options": {
+        "en": [
+          "Only 1, 2 and 3",
+          "1, 2, 3 and 4",
+          "Only 2, 3 and 4",
+          "Only 1 and 2"
+        ],
+        "hi": [
+          "केवल 1, 2 और 3",
+          "1, 2, 3 और 4",
+          "केवल 2, 3 और 4",
+          "केवल 1 और 2"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Six countries border the Red Sea proper/Gulf of Aqaba: Egypt, Sudan, Eritrea, Djibouti, Saudi Arabia, and Yemen — plus Israel and Jordan via the Gulf of Aqaba (Red Sea's northeastern arm at Aqaba/Eilat).",
+        "hi": "मिस्र, सूडान, इरिट्रिया, जिबूती, सऊदी अरब, यमन (तथा अकाबा की खाड़ी के माध्यम से जॉर्डन व इज़राइल) की सीमा लाल सागर से लगती है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q024",
+      "section": "geography",
+      "topic": "kaveri-tributaries",
+      "topicName": {
+        "en": "Southern River Tributaries",
+        "hi": "दक्षिण भारत की नदियां"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2023-pattern",
+      "text": {
+        "en": "Consider the following rivers: Kabini, Bhavani, Hemavati, Amaravati. All four are tributaries of which major peninsular river?",
+        "hi": "काबिनी, भवानी, हेमावती और अमरावती — ये चारों नदियां दक्षिण भारत की किस प्रमुख नदी की सहायक नदियां हैं?"
+      },
+      "options": {
+        "en": [
+          "Godavari",
+          "Krishna",
+          "Mahanadi",
+          "Kaveri"
+        ],
+        "hi": [
+          "गोदावरी",
+          "कृष्णा",
+          "महानदी",
+          "कावेरी"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Harangi, Hemavati, Shimsha, Arkavathi (left) and Lakshmana Tirtha, Kabini, Bhavani, Noyyal, Amaravati (right) are classic tributaries of the Kaveri (rising in Brahmagiri hills, Kodagu).",
+        "hi": "काबिनी, भवानी, हेमावती व अमरावती सभी कावेरी नदी की प्रमुख सहायक नदियां हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-pyq-q028",
+      "section": "geography",
+      "topic": "rare-earths-critical-minerals",
+      "topicName": {
+        "en": "Critical Minerals & Geography",
+        "hi": "महत्वपूर्ण खनिज (Critical Minerals)"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UPSC CSE 2024-pattern",
+      "text": {
+        "en": "India joined which US-led multilateral initiative alongside Australia, Japan, UK, and EU partners to build resilient, diversified supply chains for Critical Minerals (lithium, cobalt, rare earths)?",
+        "hi": "लिथियम, कोबाल्ट व दुर्लभ मृदा तत्वों जैसे क्रिटिकल मिनरल्स की सुरक्षित आपूर्ति श्रृंखला बनाने हेतु भारत किस बहुपक्षीय पहल में शामिल हुआ है?"
+      },
+      "options": {
+        "en": [
+          "North Sea Oil Forum",
+          "Arctic Council Coal Compact",
+          "OPEC+ Uranium Cartel",
+          "Minerals Security Partnership (MSP)"
+        ],
+        "hi": [
+          "उत्तरी सागर तेल मंच",
+          "आर्कटिक कोयला संधि",
+          "ओपेक+ कार्टेल",
+          "मिनरल्स सिक्योरिटी पार्टनरशिप (MSP)"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "India joined the Minerals Security Partnership (MSP) in 2023 alongside founding KABIL joint ventures for overseas lithium/cobalt blocks in Argentina and Australia.",
+        "hi": "भारत ने क्रिटिकल मिनरल्स आपूर्ति श्रृंखला सुदृढ़ करने हेतु मिनरल्स सिक्योरिटी पार्टनरशिप (MSP) की सदस्यता ली है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q018",
+      "section": "geography",
+      "topic": "india-rivers-physical",
+      "topicName": {
+        "en": "Indian Rivers & Physical Geography",
+        "hi": "भारत की नदियाँ एवं भौतिक भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Which pair of rivers flows westward through rift valleys into the Arabian Sea?",
+        "hi": "नदियों का कौन-सा युग्म भ्रंश घाटियों से होकर पश्चिम की ओर अरब सागर में गिरता है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Godavari and Krishna",
+          "Narmada and Tapi",
+          "Mahanadi and Brahmani",
+          "Kaveri and Tungabhadra"
+        ],
+        "hi": [
+          "गोदावरी और कृष्णा",
+          "नर्मदा और तापी",
+          "महानदी और ब्राह्मणी",
+          "कावेरी और तुंगभद्रा"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The Narmada (between the Vindhyas and Satpuras) and the Tapi flow west through rift valleys and form estuaries, not deltas. The other pairs flow east into the Bay of Bengal.",
+        "hi": "नर्मदा (विंध्य और सतपुड़ा के बीच) और तापी भ्रंश घाटियों से होकर पश्चिम की ओर बहती हैं और डेल्टा के बजाय ज्वारनदमुख बनाती हैं। अन्य युग्म पूर्व की ओर बंगाल की खाड़ी में गिरते हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q019",
+      "section": "geography",
+      "topic": "india-rivers-physical",
+      "topicName": {
+        "en": "Indian Rivers & Physical Geography",
+        "hi": "भारत की नदियाँ एवं भौतिक भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Bhitarkanika mangroves are located in which State?",
+        "hi": "भितरकनिका मैंग्रोव किस राज्य में स्थित हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "West Bengal",
+          "Andhra Pradesh",
+          "Odisha",
+          "Gujarat"
+        ],
+        "hi": [
+          "पश्चिम बंगाल",
+          "आंध्र प्रदेश",
+          "ओडिशा",
+          "गुजरात"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Bhitarkanika, in the Brahmani–Baitarani delta of Odisha, is India’s second largest mangrove ecosystem and a Ramsar site known for saltwater crocodiles. The Sundarbans, the largest, are in West Bengal.",
+        "hi": "ओडिशा के ब्राह्मणी–बैतरणी डेल्टा में स्थित भितरकनिका भारत का दूसरा सबसे बड़ा मैंग्रोव पारितंत्र और खारे पानी के मगरमच्छों के लिए प्रसिद्ध रामसर स्थल है। सबसे बड़ा, सुंदरबन, पश्चिम बंगाल में है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q021",
+      "section": "geography",
+      "topic": "world-economic-geo",
+      "topicName": {
+        "en": "World & Economic Geography",
+        "hi": "विश्व एवं आर्थिक भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Which one of the following is a cold ocean current?",
+        "hi": "निम्नलिखित में से कौन-सी एक ठंडी महासागरीय धारा है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Labrador Current",
+          "Gulf Stream",
+          "Kuroshio Current",
+          "Brazil Current"
+        ],
+        "hi": [
+          "लैब्राडोर धारा",
+          "गल्फ स्ट्रीम",
+          "क्यूरोशियो धारा",
+          "ब्राज़ील धारा"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The Labrador Current carries cold Arctic water south along Canada; where it meets the warm Gulf Stream, dense fog forms near Newfoundland’s Grand Banks. The Gulf Stream, Kuroshio and Brazil currents are warm.",
+        "hi": "लैब्राडोर धारा आर्कटिक का ठंडा जल कनाडा के साथ दक्षिण की ओर ले जाती है; गर्म गल्फ स्ट्रीम से मिलने पर न्यूफ़ाउंडलैंड के ग्रैंड बैंक्स के पास घना कोहरा बनता है। गल्फ स्ट्रीम, क्यूरोशियो और ब्राज़ील धाराएँ गर्म हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q024",
+      "section": "geography",
+      "topic": "india-rivers-physical",
+      "topicName": {
+        "en": "Indian Rivers & Physical Geography",
+        "hi": "भारत की नदियाँ एवं भौतिक भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "“Phumdis”, floating masses of vegetation and soil, are a feature of which lake?",
+        "hi": "\"फुमदी\", यानी वनस्पति और मिट्टी के तैरते हुए समूह, किस झील की विशेषता हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Chilika Lake",
+          "Wular Lake",
+          "Dal Lake",
+          "Loktak Lake"
+        ],
+        "hi": [
+          "चिल्का झील",
+          "वुलर झील",
+          "डल झील",
+          "लोकटक झील"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Loktak Lake in Manipur is known for phumdis. Keibul Lamjao, on these floating mats, is the world’s only floating national park and the home of the sangai (brow-antlered deer).",
+        "hi": "मणिपुर की लोकटक झील फुमदी के लिए प्रसिद्ध है। इन तैरते हुए समूहों पर स्थित केइबुल लामजाओ विश्व का एकमात्र तैरता राष्ट्रीय उद्यान है और संगाई हिरण का निवास है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q025",
+      "section": "geography",
+      "topic": "world-economic-geo",
+      "topicName": {
+        "en": "World & Economic Geography",
+        "hi": "विश्व एवं आर्थिक भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Jharia coalfield is located in:",
+        "hi": "झरिया कोयला क्षेत्र कहाँ स्थित है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Jharkhand",
+          "Chhattisgarh",
+          "Odisha",
+          "West Bengal"
+        ],
+        "hi": [
+          "झारखंड",
+          "छत्तीसगढ़",
+          "ओडिशा",
+          "पश्चिम बंगाल"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Jharia, in Dhanbad district of Jharkhand in the Damodar valley, is India’s main source of coking coal and is known for long-burning underground mine fires. Raniganj is in West Bengal and Talcher in Odisha.",
+        "hi": "दामोदर घाटी में झारखंड के धनबाद ज़िले का झरिया भारत में कोकिंग कोयले का मुख्य स्रोत है और लंबे समय से जल रही भूमिगत खदान की आग के लिए जाना जाता है। रानीगंज पश्चिम बंगाल में और तालचेर ओडिशा में है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q026",
+      "section": "geography",
+      "topic": "world-economic-geo",
+      "topicName": {
+        "en": "World & Economic Geography",
+        "hi": "विश्व एवं आर्थिक भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Which one of the following is a kharif crop?",
+        "hi": "निम्नलिखित में से कौन-सी एक खरीफ़ फ़सल है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Wheat",
+          "Rice",
+          "Mustard",
+          "Gram"
+        ],
+        "hi": [
+          "गेहूँ",
+          "धान (चावल)",
+          "सरसों",
+          "चना"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Kharif crops are sown with the onset of the south-west monsoon (June–July) and harvested in autumn: rice, maize, cotton, soybean. Wheat, mustard and gram are rabi crops sown in winter.",
+        "hi": "खरीफ़ फ़सलें दक्षिण-पश्चिम मानसून के आगमन (जून–जुलाई) के साथ बोई जाती हैं और शरद ऋतु में काटी जाती हैं: धान, मक्का, कपास, सोयाबीन। गेहूँ, सरसों और चना सर्दियों में बोई जाने वाली रबी फ़सलें हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q027",
+      "section": "geography",
+      "topic": "india-rivers-physical",
+      "topicName": {
+        "en": "Indian Rivers & Physical Geography",
+        "hi": "भारत की नदियाँ एवं भौतिक भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Majuli, one of the largest river islands in the world, lies in which river?",
+        "hi": "विश्व के सबसे बड़े नदी द्वीपों में से एक, माजुली, किस नदी में स्थित है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Ganga",
+          "Godavari",
+          "Brahmaputra",
+          "Mahanadi"
+        ],
+        "hi": [
+          "गंगा",
+          "गोदावरी",
+          "ब्रह्मपुत्र",
+          "महानदी"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Majuli is in the Brahmaputra in Assam and is a centre of neo-Vaishnavite sattras. In 2016 it became India’s first island district. It is shrinking because of riverbank erosion.",
+        "hi": "माजुली असम में ब्रह्मपुत्र नदी में स्थित है और नव-वैष्णव सत्रों का केंद्र है। 2016 में यह भारत का पहला द्वीप ज़िला बना। नदी कटाव के कारण इसका आकार घट रहा है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q017",
+      "section": "geography",
+      "topic": "india-rivers-physical",
+      "topicName": {
+        "en": "Indian Rivers & Physical Geography",
+        "hi": "भारत की नदियाँ एवं भौतिक भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Which one of the following rivers does NOT originate in the Western Ghats?",
+        "hi": "निम्नलिखित में से कौन-सी नदी पश्चिमी घाट से नहीं निकलती?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Mahanadi",
+          "Krishna",
+          "Kaveri",
+          "Godavari"
+        ],
+        "hi": [
+          "महानदी",
+          "कृष्णा",
+          "कावेरी",
+          "गोदावरी"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The Mahanadi rises near Sihawa in Chhattisgarh (Dandakaranya region). The Godavari (Trimbakeshwar), Krishna (Mahabaleshwar) and Kaveri (Talakaveri, Brahmagiri hills) all rise in the Western Ghats.",
+        "hi": "महानदी छत्तीसगढ़ में सिहावा के पास (दंडकारण्य क्षेत्र) से निकलती है। गोदावरी (त्र्यंबकेश्वर), कृष्णा (महाबलेश्वर) और कावेरी (तालकावेरी, ब्रह्मगिरि पहाड़ियाँ) पश्चिमी घाट से निकलती हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q020",
+      "section": "geography",
+      "topic": "india-rivers-physical",
+      "topicName": {
+        "en": "Indian Rivers & Physical Geography",
+        "hi": "भारत की नदियाँ एवं भौतिक भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Laterite soils in India are mainly formed by:",
+        "hi": "भारत में लैटेराइट मृदा मुख्य रूप से कैसे बनती है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Deposition of sand by wind in arid regions",
+          "Deposition of silt by rivers in flood plains",
+          "Weathering of basalt under low rainfall",
+          "Intense leaching under high temperature and heavy rainfall"
+        ],
+        "hi": [
+          "शुष्क क्षेत्रों में हवा द्वारा रेत के जमाव से",
+          "बाढ़ के मैदानों में नदियों द्वारा गाद के जमाव से",
+          "कम वर्षा में बेसाल्ट के अपक्षय से",
+          "उच्च तापमान और भारी वर्षा में तीव्र निक्षालन से"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Heavy rain and high temperatures leach away silica and bases, leaving iron and aluminium oxides, which give laterite its red colour. Alluvial soils come from river deposits, black soil from Deccan basalt, and desert soils from wind deposition.",
+        "hi": "भारी वर्षा और उच्च तापमान सिलिका व क्षारों को बहा ले जाते हैं और लोहा व एल्युमिनियम के ऑक्साइड बच जाते हैं, जिनसे लैटेराइट लाल रंग की होती है। जलोढ़ मृदा नदी जमाव से, काली मृदा दक्कन के बेसाल्ट से और मरुस्थलीय मृदा हवा के जमाव से बनती है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q022",
+      "section": "geography",
+      "topic": "world-economic-geo",
+      "topicName": {
+        "en": "World & Economic Geography",
+        "hi": "विश्व एवं आर्थिक भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The Strait of Hormuz connects:",
+        "hi": "होर्मुज़ जलडमरूमध्य किन्हें जोड़ता है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "The Red Sea and the Gulf of Aden",
+          "The Persian Gulf and the Gulf of Oman",
+          "The Mediterranean Sea and the Atlantic Ocean",
+          "The Black Sea and the Sea of Marmara"
+        ],
+        "hi": [
+          "लाल सागर और अदन की खाड़ी",
+          "फ़ारस की खाड़ी और ओमान की खाड़ी",
+          "भूमध्य सागर और अटलांटिक महासागर",
+          "काला सागर और मरमरा सागर"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Hormuz, between Iran and Oman, links the Persian Gulf to the Gulf of Oman and is a key route for oil exports. Bab-el-Mandeb links the Red Sea and Gulf of Aden, Gibraltar links the Mediterranean and Atlantic, and the Bosporus links the Black Sea and Sea of Marmara.",
+        "hi": "ईरान और ओमान के बीच स्थित होर्मुज़ फ़ारस की खाड़ी को ओमान की खाड़ी से जोड़ता है और तेल निर्यात का प्रमुख मार्ग है। बाब-अल-मंदेब लाल सागर व अदन की खाड़ी को, जिब्राल्टर भूमध्य सागर व अटलांटिक को, और बोस्पोरस काला सागर व मरमरा सागर को जोड़ता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q023",
+      "section": "geography",
+      "topic": "climatology",
+      "topicName": {
+        "en": "Climatology",
+        "hi": "जलवायु विज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Consider the following statements about tropical cyclones:\n1. In the Northern Hemisphere they rotate clockwise.\n2. They generally need sea-surface temperatures above about 26–27 °C to form.\n3. They rarely form within about 5° of the Equator because the Coriolis force there is too weak.\nWhich of the statements given above are correct?",
+        "hi": "उष्णकटिबंधीय चक्रवातों के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n1. उत्तरी गोलार्ध में वे दक्षिणावर्त (क्लॉकवाइज़) घूमते हैं।\n2. उनके बनने के लिए सामान्यतः समुद्री सतह का तापमान लगभग 26–27 °C से अधिक होना चाहिए।\n3. विषुवत रेखा के लगभग 5° के भीतर वे कम बनते हैं, क्योंकि वहाँ कोरिऑलिस बल बहुत कमज़ोर होता है।\nउपर्युक्त में से कौन-से कथन सही हैं?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "1 and 2 only",
+          "1 and 3 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ],
+        "hi": [
+          "केवल 1 और 2",
+          "केवल 1 और 3",
+          "केवल 2 और 3",
+          "1, 2 और 3"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Statements 2 and 3 are correct: cyclones draw energy from warm ocean water and need a Coriolis force to start spinning. Statement 1 is wrong: Northern Hemisphere cyclones rotate anticlockwise; those in the Southern Hemisphere rotate clockwise.",
+        "hi": "कथन 2 और 3 सही हैं: चक्रवात गर्म समुद्री जल से ऊर्जा लेते हैं और घूमना शुरू करने के लिए कोरिऑलिस बल आवश्यक है। कथन 1 गलत है: उत्तरी गोलार्ध में चक्रवात वामावर्त (एंटीक्लॉकवाइज़) और दक्षिणी गोलार्ध में दक्षिणावर्त घूमते हैं।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q028",
+      "section": "geography",
+      "topic": "india-rivers-physical",
+      "topicName": {
+        "en": "Indian Rivers & Physical Geography",
+        "hi": "भारत की नदियाँ एवं भौतिक भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "India’s only confirmed active volcano is located on:",
+        "hi": "भारत का एकमात्र पुष्ट सक्रिय ज्वालामुखी कहाँ स्थित है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Narcondam Island",
+          "Havelock Island",
+          "Minicoy Island",
+          "Barren Island"
+        ],
+        "hi": [
+          "नारकोंडम द्वीप",
+          "हैवलॉक द्वीप",
+          "मिनिकॉय द्वीप",
+          "बैरन द्वीप"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Barren Island in the Andaman Sea is India’s only active volcano and has erupted several times since 1991. Narcondam Island is a dormant volcano. Havelock is in the Andamans, and Minicoy is a coral island in Lakshadweep.",
+        "hi": "अंडमान सागर का बैरन द्वीप भारत का एकमात्र सक्रिय ज्वालामुखी है, जो 1991 से कई बार फटा है। नारकोंडम द्वीप एक सुप्त ज्वालामुखी है। हैवलॉक अंडमान में है और मिनिकॉय लक्षद्वीप का प्रवाल द्वीप है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q029",
+      "section": "geography",
+      "topic": "climatology",
+      "topicName": {
+        "en": "Climatology",
+        "hi": "जलवायु विज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "The troposphere is thickest over:",
+        "hi": "क्षोभमंडल (ट्रोपोस्फ़ियर) सबसे अधिक मोटा कहाँ होता है?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "The Equator",
+          "The Poles",
+          "The Tropic of Cancer",
+          "60° latitudes"
+        ],
+        "hi": [
+          "विषुवत रेखा पर",
+          "ध्रुवों पर",
+          "कर्क रेखा पर",
+          "60° अक्षांशों पर"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Strong heating at the Equator lifts air convectively, so the troposphere reaches about 16–18 km there, against about 8 km over the poles.",
+        "hi": "विषुवत रेखा पर तीव्र तापन से हवा संवहन द्वारा ऊपर उठती है, इसलिए वहाँ क्षोभमंडल लगभग 16–18 किमी तक होता है, जबकि ध्रुवों पर लगभग 8 किमी।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m1-q030",
+      "section": "geography",
+      "topic": "world-economic-geo",
+      "topicName": {
+        "en": "World & Economic Geography",
+        "hi": "विश्व एवं आर्थिक भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE Prelims GS Paper I style",
+      "text": {
+        "en": "Which one of the following countries does NOT border the Caspian Sea?",
+        "hi": "निम्नलिखित में से कौन-सा देश कैस्पियन सागर की सीमा से नहीं लगता?"
+      },
+      "image": null,
+      "options": {
+        "en": [
+          "Azerbaijan",
+          "Armenia",
+          "Kazakhstan",
+          "Turkmenistan"
+        ],
+        "hi": [
+          "अज़रबैजान",
+          "आर्मेनिया",
+          "कज़ाख़स्तान",
+          "तुर्कमेनिस्तान"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The five Caspian littoral states are Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan. Armenia is landlocked and does not touch the Caspian.",
+        "hi": "कैस्पियन सागर के पाँच तटीय देश रूस, कज़ाख़स्तान, तुर्कमेनिस्तान, ईरान और अज़रबैजान हैं। आर्मेनिया स्थलरुद्ध है और कैस्पियन से नहीं लगता।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m2-q016",
+      "section": "geography",
+      "topic": "himalayan-rivers-confluence",
+      "topicName": {
+        "en": "Himalayan River System",
+        "hi": "हिमालयी नदी प्रणाली"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE PYQ-style",
+      "text": {
+        "en": "In the Panch Prayag system of Uttarakhand, Devprayag is the sacred confluence of which two rivers that subsequently flow onward under the name 'Ganga'?",
+        "hi": "उत्तराखंड के पंच प्रयागों में देवप्रयाग किन दो नदियों का संगम स्थल है, जिसके बाद संयुक्त धारा को 'गंगा' कहा जाता है?"
+      },
+      "options": {
+        "en": [
+          "Alaknanda and Mandakini",
+          "Alaknanda and Dhauliganga",
+          "Alaknanda and Pindar",
+          "Alaknanda and Bhagirathi"
+        ],
+        "hi": [
+          "अलकनंदा और मंदाकिनी",
+          "अलकनंदा और धौलीगंगा",
+          "अलकनंदा और पिंडर",
+          "अलकनंदा और भागीरथी"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Panch Prayags along Alaknanda north-to-south: Vishnuprayag (+Dhauliganga), Nandaprayag (+Nandakini), Karnaprayag (+Pindar), Rudraprayag (+Mandakini), and Devprayag (+Bhagirathi -> Ganga).",
+        "hi": "देवप्रयाग में अलकनंदा और भागीरथी के संगम के बाद नदी का नाम 'गंगा' पड़ता है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m2-q017",
+      "section": "geography",
+      "topic": "western-eastern-ghats",
+      "topicName": {
+        "en": "Peninsular Hills & Passes",
+        "hi": "प्रायद्वीपीय पहाड़ियां व दर्रे"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE PYQ-style",
+      "text": {
+        "en": "Where do the Western Ghats and Eastern Ghats geographically converge in southern India?",
+        "hi": "दक्षिण भारत में पश्चिमी घाट और पूर्वी घाट भौगोलिक रूप से किस पर्वत गांठ पर आपस में मिलते हैं?"
+      },
+      "options": {
+        "en": [
+          "Nilgiri Hills",
+          "Cardamom Hills",
+          "Shevaroy Hills",
+          "Nallamala Hills"
+        ],
+        "hi": [
+          "नीलगिरि की पहाड़ियां",
+          "इलायची की पहाड़ियां",
+          "शेवरॉय पहाड़ियां",
+          "नल्लामला पहाड़ियां"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "The Nilgiri Plateau (junction of Tamil Nadu, Kerala, Karnataka; highest peak Doddabetta 2,637 m) connects the Western and Eastern Ghats.",
+        "hi": "नीलगिरि पर्वत श्रृंखला (डोडाबेट्टा शिखर) पश्चिमी घाट और पूर्वी घाट का मिलन बिंदु है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m2-q019",
+      "section": "geography",
+      "topic": "volcanic-rocks-deccan",
+      "topicName": {
+        "en": "Rocks & Deccan Volcanism",
+        "hi": "चट्टानें एवं दख्खन लावा"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE PYQ-style",
+      "text": {
+        "en": "The Black Cotton Soil (Regur) covering vast tracts of Maharashtra, Gujarat, and western Madhya Pradesh has developed predominantly from the weathering of:",
+        "hi": "महाराष्ट्र, गुजरात व पश्चिमी मध्य प्रदेश में पाई जाने वाली काली कपास मिट्टी (रेगुर) मुख्यतः किस चट्टान के अपक्षय से निर्मित हुई है?"
+      },
+      "options": {
+        "en": [
+          "Granite-gneiss Archaean basement",
+          "Marine coral limestone",
+          "Basaltic fissure lava rocks of the Cretaceous–Paleogene Deccan Traps",
+          "Glacial tillite"
+        ],
+        "hi": [
+          "आर्कियन ग्रेनाइट नीस",
+          "प्रवाल चूना पत्थर",
+          "दख्खन ट्रैप (Deccan Traps) की बेसाल्टिक लावा चट्टानें",
+          "हिमनद निक्षेप"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Subaerial basaltic lava flows (~66 Ma) weathered into iron-rich smectite/montmorillonite clays giving black soil its self-ploughing shrink-swell character and high moisture retention.",
+        "hi": "दख्खन ट्रैप के बेसाल्टिक लावा चट्टानों के अपक्षय से काली कपास मिट्टी (रेगुर) बनी है, जिसमें नमी धारण की उच्च क्षमता होती है।"
+      }
+    },
+    {
+      "id": "upsc-gs1-m2-q021",
+      "section": "geography",
+      "topic": "mediterranean-climate",
+      "topicName": {
+        "en": "World Climatic Regions",
+        "hi": "विश्व के जलवायु प्रदेश"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UPSC CSE PYQ-style",
+      "text": {
+        "en": "Which major global climate biome is uniquely characterised by hot dry summers and mild rainy winters due to seasonal shifting of subtropical highs and mid-latitude westerlies (ideal for citrus, olives, and vineyards)?",
+        "hi": "कौन-सा जलवायु प्रदेश उपोष्ण उच्च दाब व पछुआ पवनों के मौसमी खिसकाव के कारण 'गर्म शुष्क ग्रीष्मकाल और हल्के वर्षा वाले शीतकाल' (रसदार फलों के लिए आदर्श) की अनूठी विशेषता रखता है?"
+      },
+      "options": {
+        "en": [
+          "Mediterranean Climate",
+          "Equatorial Rainforest Climate",
+          "Tundra Climate",
+          "Laurentian Cool Temperate Climate"
+        ],
+        "hi": [
+          "भूमध्यसागरीय जलवायु (Mediterranean Climate)",
+          "विषुवतीय वर्षावन जलवायु",
+          "टुंड्रा जलवायु",
+          "लॉरेंशियन जलवायु"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Between 30°–45° on western continental margins (Mediterranean basin, California, central Chile, Cape Town, SW Australia), shifting pressure belts bring dry summers and westerly winter rain.",
+        "hi": "भूमध्यसागरीय जलवायु में शीत ऋतु में पछुआ पवनों से वर्षा होती है तथा ग्रीष्म ऋतु शुष्क रहती है।"
+      }
+    }
+  ]
+}
