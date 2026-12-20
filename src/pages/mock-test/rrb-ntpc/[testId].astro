@@ -6,6 +6,7 @@ import Header from '../../../components/Header.astro';
 import Footer from '../../../components/Footer.astro';
 import GoogleAnalytics from '../../../components/GoogleAnalytics.astro';
 import ThemeScript from '../../../components/ThemeScript.astro';
+import ScrollToTop from '../../../components/ScrollToTop.astro';
 import { getNtpcTests, getMockTestBySlug } from '../../../data/mock-tests';
 import { MockTestEngine } from '../../../components/mock-test/MockTestEngine';
 
@@ -141,5 +142,6 @@ const canonicalUrl = `https://signresize.in/mock-test/rrb-ntpc/${manifest.slug}/
         )}
       </div>
     </aside>
+    <ScrollToTop />
   </body>
 </html>

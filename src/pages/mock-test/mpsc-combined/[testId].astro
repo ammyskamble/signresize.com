@@ -4,6 +4,7 @@ import '../../../styles/global.css';
 import '../../../styles/minimal-borders.css';
 import GoogleAnalytics from '../../../components/GoogleAnalytics.astro';
 import ThemeScript from '../../../components/ThemeScript.astro';
+import ScrollToTop from '../../../components/ScrollToTop.astro';
 import { getTestsByExam } from '../../../data/mock-tests';
 import { MockTestEngine } from '../../../components/mock-test/MockTestEngine';
 
@@ -189,5 +190,6 @@ const canonicalUrl = `https://signresize.in/mock-test/mpsc-combined/${manifest.s
         </div>
       </div>
     </aside>
+    <ScrollToTop />
   </body>
 </html>
