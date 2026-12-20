@@ -132,16 +132,16 @@
       },
       "options": {
         "en": [
-          "Abolition of all State Waqf Boards completely",
-          "Digitised registration/records, mandatory audits, and streamlined appellate/tribunal oversight of Waqf properties",
-          "Transfer of Waqf properties exclusively to municipal corporations",
-          "Exemption of Waqf accounts from any audit"
+          "Complete abolition of all State Waqf Boards nationwide",
+          "Digitised records, mandatory audits, and tribunal oversight",
+          "Automatic transfer of Waqf land to municipal corporations",
+          "Permanent exemption of Waqf accounts from public audits"
         ],
         "hi": [
-          "सभी राज्य वक्फ बोर्डों को पूरी तरह समाप्त करना",
-          "वक्फ संपत्तियों का डिजिटलीकृत पंजीकरण/अभिलेख, अनिवार्य लेखापरीक्षा और सुव्यवस्थित न्यायाधिकरण/अपीलीय व्यवस्था",
-          "सभी संपत्तियों को नगरपालिका को सौंपना",
-          "लेखापरीक्षा से पूर्ण छूट"
+          "देश भर में सभी राज्य वक्फ बोर्डों का पूर्ण उन्मूलन",
+          "डिजिटल अभिलेख, अनिवार्य ऑडिट और न्यायाधिकरण निगरानी",
+          "वक्फ भूमि का नगर निगमों को स्वतः हस्तांतरण",
+          "सार्वजनिक ऑडिट से वक्फ खातों को स्थायी छूट"
         ]
       },
       "answer": 1,
@@ -167,16 +167,16 @@
       },
       "options": {
         "en": [
-          "To bounce radar off Jupiter",
-          "One is for solar heating and one for lunar communication",
-          "S-band carries Wi-Fi to smartphones",
-          "L-band penetrates dense forest canopies/ice deeply while S-band resolves fine surface crops/vegetation and moisture structures, enabling comprehensive 3D change detection in all weather"
+          "L-band broadcasts weather radio; S-band measures deep ocean salinity",
+          "Both bands operate strictly in clear daylight without cloud penetration",
+          "L-band tracks lunar craters; S-band maps distant exoplanet atmospheres",
+          "L-band pierces forest/ice deeply; S-band resolves fine surface crops"
         ],
         "hi": [
-          "बृहस्पति ग्रह हेतु",
-          "एक चंद्रमा हेतु है",
-          "स्मार्टफोन वाई-फाई हेतु",
-          "L-बैंड घने वन कैनोपी व बर्फ के भीतर गहराई तक भेदता है जबकि S-बैंड फसलों व सतही नमी के बारीक लक्षण स्पष्ट करता है, जिससे हर मौसम में सटीक 3D निगरानी होती है"
+          "L-बैंड मौसम रेडियो प्रसारित करता है; S-बैंड समुद्री लवणता मापता है",
+          "दोनों बैंड बिना बादल भेदे केवल साफ दिन के प्रकाश में काम करते हैं",
+          "L-बैंड चंद्र क्रेटर ट्रैक करता है; S-बैंड दूरस्थ ग्रहों के वायुमंडल मापता है",
+          "L-बैंड घने जंगल/बर्फ भेदता है; S-बैंड सतही फसलों का सूक्ष्म विवरण देता है"
         ]
       },
       "answer": 3,
@@ -309,14 +309,14 @@
         "en": [
           "SEBI Act 1992, FEMA 1999, RBI Act 1934",
           "Customs Act 1962, GST Act 2017, FRBM Act 2003",
-          "Companies Act 2013, Banking Regulation Act 1949, DICGC Act 1961",
-          "Insurance Act 1938, Life Insurance Corporation (LIC) Act 1956, and IRDAI Act 1999"
+          "Companies Act 2013, BR Act 1949, DICGC Act 1961",
+          "Insurance Act 1938, LIC Act 1956, IRDAI Act 1999"
         ],
         "hi": [
-          "SEBI, FEMA और RBI अधिनियम",
-          "सीमा शुल्क व जीएसटी अधिनियम",
-          "कंपनी व बैंकिंग अधिनियम",
-          "बीमा अधिनियम 1938, LIC अधिनियम 1956 और IRDAI अधिनियम 1999"
+          "SEBI अधिनियम 1992, FEMA 1999, RBI अधिनियम 1934",
+          "सीमा शुल्क अधिनियम 1962, GST 2017, FRBM 2003",
+          "कंपनी अधिनियम 2013, BR 1949, DICGC 1961",
+          "बीमा अधिनियम 1938, LIC अधिनियम 1956, IRDAI अधिनियम 1999"
         ]
       },
       "answer": 3,
@@ -377,16 +377,16 @@
       },
       "options": {
         "en": [
-          "It is a geostationary communication satellite operating only in Ka-band",
-          "It orbits the Sun at Lagrange point L2",
-          "It is the first radar satellite carrying dual frequencies (NASA's L-band and ISRO's S-band) in Sun-synchronous orbit to map biomass, ice sheets, and crustal deformation",
-          "It is designed solely for lunar helium-3 mining"
+          "Geostationary communication satellite operating in Ka-band",
+          "Solar-corona observatory stationed at Lagrange point L2",
+          "Dual-frequency L- and S-band radar for Earth monitoring",
+          "Lunar lander mapping polar water-ice deposits directly"
         ],
         "hi": [
-          "यह केवल Ka-बैंड में कार्य करने वाला भूस्थिर संचार उपग्रह है",
-          "यह सूर्य के L2 बिंदु की परिक्रमा करता है",
-          "यह सूर्य-तुल्यकालिक कक्षा में दोहरी आवृत्ति (NASA का L-बैंड और ISRO का S-बैंड) ले जाने वाला पहला रडार उपग्रह है",
-          "यह केवल चंद्रमा पर खनन हेतु बनाया गया है"
+          "Ka-बैंड में कार्य करने वाला भूस्थिर संचार उपग्रह",
+          "लैग्रेंज बिंदु L2 पर स्थित सौर-कोरोना वेधशाला",
+          "पृथ्वी निगरानी हेतु दोहरे L- और S-बैंड रडार मिशन",
+          "चंद्र ध्रुवीय जल-बर्फ का प्रत्यक्ष मानचित्रण करने वाला लैंडर"
         ]
       },
       "answer": 2,
@@ -448,14 +448,14 @@
       "options": {
         "en": [
           "8 forts (7 Maharashtra, 1 Tamil Nadu)",
-          "12 forts (11 Maharashtra, 1 Tamil Nadu — Gingee Fort)",
-          "15 forts (all in Maharashtra)",
+          "12 forts (11 Maharashtra, 1 Tamil Nadu)",
+          "15 forts (13 Maharashtra, 2 Gujarat)",
           "10 forts (8 Maharashtra, 2 Karnataka)"
         ],
         "hi": [
           "8 किले (7 महाराष्ट्र, 1 तमिलनाडु)",
-          "12 किले (11 महाराष्ट्र, 1 तमिलनाडु — जिंजी किला)",
-          "15 किले (सभी महाराष्ट्र में)",
+          "12 किले (11 महाराष्ट्र, 1 तमिलनाडु)",
+          "15 किले (13 महाराष्ट्र, 2 गुजरात)",
           "10 किले (8 महाराष्ट्र, 2 कर्नाटक)"
         ]
       },
@@ -482,16 +482,16 @@
       },
       "options": {
         "en": [
-          "It is an OTT streaming aggregator run by Doordarshan",
-          "It replaces UGC NET with a single entrance exam",
-          "It provides free international scholarly journal access under a single national licence across government-funded HEIs and public R&D labs",
-          "It mandates private schools to adopt NCERT textbooks only"
+          "Single national portal replacing state-level NET exams",
+          "Centralized digital library for private school textbooks",
+          "Unified national licence for scholarly journals at public HEIs",
+          "Public streaming platform airing university lectures free"
         ],
         "hi": [
-          "यह दूरदर्शन का OTT प्लेटफॉर्म है",
-          "यह UGC NET के स्थान पर एक नई परीक्षा है",
-          "यह सरकारी उच्च शिक्षण संस्थानों और सार्वजनिक R&D प्रयोगशालाओं को एक राष्ट्रीय लाइसेंस के तहत हजारों अंतरराष्ट्रीय शोध पत्रिकाओं की मुफ्त डिजिटल पहुंच प्रदान करती है",
-          "यह केवल निजी स्कूलों के लिए पाठ्यपुस्तक योजना है"
+          "राज्य-स्तरीय NET परीक्षाओं की जगह एकल राष्ट्रीय पोर्टल",
+          "निजी स्कूल पाठ्यपुस्तकों के लिए केंद्रीकृत डिजिटल पुस्तकालय",
+          "सरकारी उच्च शिक्षण संस्थानों हेतु शोध पत्रिकाओं का एकल लाइसेंस",
+          "विश्वविद्यालय व्याख्यान प्रसारित करने वाला निःशुल्क स्ट्रीमिंग मंच"
         ]
       },
       "answer": 2,
@@ -657,16 +657,16 @@
       },
       "options": {
         "en": [
-          "15th Finance Commission (N.K. Singh)",
-          "GST Appellate Authority",
-          "NITI Aayog Fiscal Committee",
-          "16th Finance Commission (Dr. Arvind Panagariya)"
+          "15th Finance Commission",
+          "14th Finance Commission",
+          "GST Council Secretariat",
+          "16th Finance Commission"
         ],
         "hi": [
-          "15वां वित्त आयोग (एन.के. सिंह)",
-          "जीएसटी अपीलीय प्राधिकरण",
-          "नीति आयोग राजकोषीय समिति",
-          "16वां वित्त आयोग (डॉ. अरविंद पनगड़िया)"
+          "15वाँ वित्त आयोग",
+          "14वाँ वित्त आयोग",
+          "GST परिषद सचिवालय",
+          "16वाँ वित्त आयोग"
         ]
       },
       "answer": 3,
@@ -797,16 +797,16 @@
       },
       "options": {
         "en": [
-          "2025: Year of Coal Mining only; 2026: Year of Plastics",
-          "2025: International Year of Quantum Science & Technology (and Year of Cooperatives / Glaciers' Preservation); 2026: International Year of Rangelands and Pastoralists (and Woman Farmer)",
-          "2025: Year of Cryptocurrencies; 2026: Year of Satellites",
-          "None declared after 2023 Millets"
+          "2025: Deep-Sea Mining; 2026: Digital Currencies and Fintech",
+          "2025: Quantum Science & Tech; 2026: Rangelands and Pastoralists",
+          "2025: Space Tourism; 2026: Synthetic Biology and AI Ethics",
+          "2025: Urban Highways; 2026: Fossil Fuel Exploration Rights"
         ],
         "hi": [
-          "2025: कोयला खनन वर्ष; 2026: प्लास्टिक वर्ष",
-          "2025: क्वांटम विज्ञान एवं प्रौद्योगिकी / सहकारिता / हिमनद संरक्षण का अंतरराष्ट्रीय वर्ष; 2026: चारागाह एवं पशुपालक (तथा महिला किसान) का अंतरराष्ट्रीय वर्ष",
-          "2025: क्रिप्टो वर्ष",
-          "2023 के बाद कोई घोषणा नहीं"
+          "2025: गहन-समुद्री खनन; 2026: डिजिटल मुद्रा और फिनटेक वर्ष",
+          "2025: क्वांटम विज्ञान एवं प्रौद्योगिकी; 2026: चरागाह और पशुपालक वर्ष",
+          "2025: अंतरिक्ष पर्यटन; 2026: सिंथेटिक बायोलॉजी और एआई नैतिकता",
+          "2025: शहरी राजमार्ग; 2026: जीवाश्म ईंधन अन्वेषण अधिकार"
         ]
       },
       "answer": 1,
@@ -902,16 +902,16 @@
       },
       "options": {
         "en": [
-          "Arctic Connectivity First",
-          "One Earth, Zero Tariffs",
+          "Accelerating Trade Tariffs, Borders, Security and Industrial Growth",
+          "Expanding Fossil Exports, Coal Mining, Ports and Maritime Tolls",
           "Building for Resilience, Innovation, Cooperation and Sustainability",
-          "Post-Industrial Transition 2035"
+          "Advancing Military Alliances, Airspace Control and Arms Co-Production"
         ],
         "hi": [
-          "आर्कटिक संपर्क",
-          "एक पृथ्वी शून्य शुल्क",
-          "लचीलापन, नवाचार, सहयोग और स्थिरता के लिए निर्माण (Building for Resilience, Innovation, Cooperation and Sustainability)",
-          "उत्तर-औद्योगिक संक्रमण"
+          "व्यापार शुल्क, सीमाएँ, सुरक्षा और औद्योगिक वृद्धि में तेजी",
+          "जीवाश्म निर्यात, कोयला खनन, बंदरगाह और समुद्री शुल्क का विस्तार",
+          "लचीलापन, नवाचार, सहयोग और स्थिरता के लिए निर्माण",
+          "सैन्य गठबंधन, हवाई क्षेत्र नियंत्रण और हथियार सह-उत्पादन"
         ]
       },
       "answer": 2,
@@ -937,16 +937,16 @@
       },
       "options": {
         "en": [
-          "Private commercial coaching apps",
-          "Hospitality and hotel chains",
-          "Only foreign embassies in Delhi",
-          "Central & State Government-managed Higher Education Institutions and public R&D laboratories across India"
+          "Private corporate law firms and commercial media agencies",
+          "Municipal primary schools and district vocational centres",
+          "Foreign embassies and international aviation training units",
+          "Government Higher Education Institutions and public R&D labs"
         ],
         "hi": [
-          "निजी कोचिंग ऐप्स",
-          "होटल उद्योग",
-          "केवल विदेशी दूतावास",
-          "संपूर्ण भारत के केंद्र व राज्य सरकार द्वारा संचालित उच्च शिक्षण संस्थान (HEIs) तथा सार्वजनिक R&D प्रयोगशालाएं"
+          "निजी कॉर्पोरेट लॉ फर्म और व्यावसायिक मीडिया एजेंसियाँ",
+          "नगरपालिका प्राथमिक विद्यालय और जिला व्यावसायिक केंद्र",
+          "विदेशी दूतावास और अंतरराष्ट्रीय विमानन प्रशिक्षण इकाइयाँ",
+          "सरकारी उच्च शिक्षण संस्थान और सार्वजनिक अनुसंधान प्रयोगशालाएँ"
         ]
       },
       "answer": 3,

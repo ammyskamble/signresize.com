@@ -97,16 +97,16 @@
       },
       "options": {
         "en": [
-          "High-dose external X-ray burns all cells equally",
-          "Patient's own T-lymphocytes are extracted, genetically engineered to express Chimeric Antigen Receptors (CARs) targeting specific cancer surface markers (like CD19), expanded, and re-infused to seek and destroy tumour cells",
-          "Bacteria eat red blood cells",
-          "Ultrasonic sound waves freeze veins"
+          "Donor red blood cells are irradiated and infused to replace bone marrow",
+          "Patient’s own T-cells are engineered with CARs to target and destroy tumour cells",
+          "Synthetic antibiotics dissolve solid tumours directly inside blood vessels",
+          "Modified stem cells permanently halt white blood cell division in plasma"
         ],
         "hi": [
-          "तेज एक्स-रे से सभी कोशिकाएं जलाना",
-          "रोगी की अपनी T-कोशिकाओं को निकालकर उन्हें कैंसर एंटीजन (जैसे CD19) पहचानने वाले 'काइमेरिक एंटीजन रिसेप्टर (CAR)' से आनुवंशिक रूप से तैयार कर वापस शरीर में प्रवेशित करना",
-          "जीवाणुओं द्वारा रक्त शोधन",
-          "ध्वनि तरंगों से जमाना"
+          "अस्थि मज्जा बदलने हेतु दाता की लाल रक्त कोशिकाएँ विकिरणित की जाती हैं",
+          "रोगी की टी-कोशिकाओं को CAR से संवर्धित कर कैंसर कोशिकाएँ नष्ट की जाती हैं",
+          "कृत्रिम एंटीबायोटिक रक्त वाहिकाओं में ठोस ट्यूमर को सीधे घोल देते हैं",
+          "संशोधित स्टेम सेल प्लाज्मा में श्वेत रक्त कोशिका विभाजन स्थायी रोकते हैं"
         ]
       },
       "answer": 1,
@@ -131,16 +131,16 @@
       },
       "options": {
         "en": [
-          "They operate with zero uranium/thorium at 0°C",
-          "They explode safely like firecrackers",
-          "They float exclusively in mid-Pacific oceans without containment",
-          "Factory-prefabricated modular design reduces construction timelines/upfront capital, allows passive safety shutdowns without external power, and fits retiring coal-plant sites or industrial clusters"
+          "Small reactors operate without fissile fuel and require zero radiation shielding onsite",
+          "Modular designs replace statutory AERB oversight with self-certified private audits",
+          "Each unit generates above 1,500 MWe, eliminating the need for regional grid backups",
+          "Factory-built modules cut build time, add passive safety, and fit retiring coal sites"
         ],
         "hi": [
-          "ये बिना परमाणु ईंधन के चलते हैं",
-          "इन्हें किसी नियंत्रण कक्ष की जरूरत नहीं",
-          "ये केवल समुद्र में तैरते हैं",
-          "फैक्ट्री में निर्मित मॉड्यूलर डिजाइन से निर्माण समय व पूंजी घटती है, इनमें निष्क्रिय (Passive) सुरक्षा प्रणाली होती है और इन्हें पुराने कोयला संयंत्रों या औद्योगिक क्लस्टरों के पास स्थापित किया जा सकता है"
+          "छोटे रिएक्टर विखंडनीय ईंधन के बिना चलते हैं और उन्हें किसी विकिरण कवच की आवश्यकता नहीं",
+          "मॉड्यूलर डिज़ाइन AERB की वैधानिक निगरानी को निजी स्व-प्रमाणन से प्रतिस्थापित करते हैं",
+          "प्रत्येक इकाई 1,500 MWe से अधिक बिजली बनाती है, जिससे क्षेत्रीय ग्रिड बैकअप की जरूरत नहीं",
+          "फैक्ट्री-निर्मित मॉड्यूल निर्माण समय घटाते हैं, निष्क्रिय सुरक्षा देते हैं और पुराने कोयला स्थलों पर उपयुक्त हैं"
         ]
       },
       "answer": 3,
@@ -165,16 +165,16 @@
       },
       "options": {
         "en": [
-          "The donor supplies 99% of nuclear chromosomes",
-          "Nuclear chromosomes (99.9% traits: appearance, height, intellect) come solely from the intended parents, while only the defective cytoplasmic mitochondria (inherited solely via the mother) are replaced with healthy donor mitochondria",
-          "Bacteria replace cell nuclei",
-          "Mitochondria reside inside fathers' blood plasma only"
+          "The donor provides nuclear chromosomes while parents contribute egg cytoplasm",
+          "Nuclear DNA comes from intended parents; only defective mitochondria are replaced",
+          "Mitochondrial genes are inherited solely from the father across human generations",
+          "Synthetic bacterial DNA replaces both maternal and paternal chromosomes equally"
         ],
         "hi": [
-          "दाता 99% गुणसूत्र देता है",
-          "शिशु के 99.9% नाभिकीय गुणसूत्र (रूप, कद आदि) माता-पिता से आते हैं; केवल माता से संचरित होने वाले दोषपूर्ण कोशिकाद्रव्यी माइटोकॉन्ड्रिया को स्वस्थ दाता माइटोकॉन्ड्रिया से बदला जाता है",
-          "जीवाणु नाभिक बदलते हैं",
-          "माइटोकॉन्ड्रिया केवल पिता से आते हैं"
+          "दाता नाभिकीय गुणसूत्र देता है जबकि माता-पिता केवल अंड कोशिकाद्रव्य देते हैं",
+          "नाभिकीय डीएनए वास्तविक माता-पिता से आता है; केवल दोषपूर्ण माइटोकॉन्ड्रिया बदला जाता है",
+          "माइटोकॉन्ड्रियल जीन मानव पीढ़ियों में केवल पिता से संतान को विरासत में मिलते हैं",
+          "कृत्रिम जीवाणु डीएनए माता और पिता दोनों के गुणसूत्रों को समान रूप से बदल देता है"
         ]
       },
       "answer": 1,
@@ -270,16 +270,16 @@
       "image": null,
       "options": {
         "en": [
-          "An alloy of graphite and iron",
-          "A single layer of carbon atoms arranged in a hexagonal lattice",
-          "A form of silicon used in solar cells",
-          "A polymer made from petroleum"
+          "Crystalline alloy of graphite and iron",
+          "Single hexagonal layer of carbon atoms",
+          "Purified silicon wafer for solar cells",
+          "Lightweight synthetic petroleum polymer"
         ],
         "hi": [
-          "ग्रेफ़ाइट और लोहे की मिश्रधातु",
-          "षट्कोणीय जालक में व्यवस्थित कार्बन परमाणुओं की एकल परत",
-          "सौर सेलों में प्रयुक्त सिलिकॉन का एक रूप",
-          "पेट्रोलियम से बना एक बहुलक"
+          "ग्रेफाइट और लोहे का क्रिस्टलीय मिश्र धातु",
+          "षट्कोणीय जाली में कार्बन परमाणुओं की एकल परत",
+          "सौर सेल हेतु शुद्ध सिलिकॉन वेफर",
+          "हल्का कृत्रिम पेट्रोलियम बहुलक"
         ]
       },
       "answer": 1,
@@ -305,16 +305,16 @@
       "image": null,
       "options": {
         "en": [
-          "A central database controlled by a single bank",
-          "A type of computer virus",
-          "A distributed ledger in which linked blocks of records are hard to alter",
-          "A high-speed internet cable"
+          "Centralized database owned by a single bank",
+          "Cloud storage folder encrypted with one key",
+          "Tamper-resistant distributed ledger of linked blocks",
+          "High-speed optical cable routing web traffic"
         ],
         "hi": [
-          "एक बैंक द्वारा नियंत्रित केंद्रीय डेटाबेस",
-          "एक प्रकार का कंप्यूटर वायरस",
-          "एक वितरित बहीखाता जिसमें अभिलेखों के जुड़े हुए ब्लॉकों को बदलना कठिन होता है",
-          "एक तीव्र गति वाली इंटरनेट केबल"
+          "एक ही बैंक द्वारा नियंत्रित केंद्रीकृत डेटाबेस",
+          "एक कुंजी से एन्क्रिप्टेड क्लाउड स्टोरेज फ़ोल्डर",
+          "जुड़े ब्लॉकों का छेड़छाड़-रोधी वितरित लेजर",
+          "वेब ट्रैफिक ले जाने वाला उच्च-गति ऑप्टिकल केबल"
         ]
       },
       "answer": 2,
@@ -378,13 +378,13 @@
           "Supplying ready-made antibodies against the virus",
           "Injecting a live but weakened form of the virus",
           "Permanently changing the DNA of the recipient’s cells",
-          "Giving cells instructions to make a harmless viral protein that trains the immune system"
+          "Instructing cells to make a harmless viral protein"
         ],
         "hi": [
           "वायरस के विरुद्ध तैयार एंटीबॉडी देकर",
           "वायरस का जीवित पर कमज़ोर रूप डालकर",
           "प्राप्तकर्ता की कोशिकाओं के DNA को स्थायी रूप से बदलकर",
-          "कोशिकाओं को एक हानिरहित वायरल प्रोटीन बनाने का निर्देश देकर, जिससे प्रतिरक्षा तंत्र प्रशिक्षित होता है"
+          "कोशिकाओं को हानिरहित वायरल प्रोटीन बनाने का निर्देश देकर"
         ]
       },
       "answer": 3,
@@ -411,13 +411,13 @@
       "options": {
         "en": [
           "Can store only the value 1",
-          "Can exist in a superposition of 0 and 1",
+          "Exists in superposition of 0 and 1",
           "Cannot be entangled with other qubits",
           "Works only at room temperature"
         ],
         "hi": [
           "यह केवल मान 1 संग्रहीत कर सकता है",
-          "यह 0 और 1 की अध्यारोपण (सुपरपोज़िशन) अवस्था में हो सकता है",
+          "0 और 1 के सुपरपोज़िशन में रह सकता है",
           "यह अन्य क्यूबिट्स के साथ उलझ (एंटैंगल) नहीं सकता",
           "यह केवल कमरे के तापमान पर काम करता है"
         ]
@@ -447,13 +447,13 @@
         "en": [
           "Kerosene as fuel and liquid oxygen as oxidiser",
           "UDMH as fuel and nitrogen tetroxide as oxidiser",
-          "Liquid hydrogen as fuel and liquid oxygen as oxidiser",
+          "Liquid hydrogen and liquid oxygen",
           "A solid propellant such as HTPB"
         ],
         "hi": [
           "ईंधन के रूप में केरोसिन और ऑक्सीकारक के रूप में द्रव ऑक्सीजन",
           "ईंधन के रूप में UDMH और ऑक्सीकारक के रूप में नाइट्रोजन टेट्रॉक्साइड",
-          "ईंधन के रूप में द्रव हाइड्रोजन और ऑक्सीकारक के रूप में द्रव ऑक्सीजन",
+          "तरल हाइड्रोजन और तरल ऑक्सीजन",
           "HTPB जैसा ठोस प्रणोदक"
         ]
       },
@@ -480,16 +480,16 @@
       "image": null,
       "options": {
         "en": [
-          "It is the point closest to the Sun in the Solar System",
-          "It lies inside the Earth’s atmosphere",
-          "Spacecraft there need no communication with the Earth",
-          "A spacecraft there can view the Sun continuously without being blocked by the Earth or Moon"
+          "Point closest to the Sun inside Mercury’s orbit",
+          "Zone located inside Earth’s upper atmosphere",
+          "Spot needing zero radio communication with Earth",
+          "Continuous unobstructed view of the Sun"
         ],
         "hi": [
-          "यह सौरमंडल में सूर्य का निकटतम बिंदु है",
-          "यह पृथ्वी के वायुमंडल के भीतर है",
-          "वहाँ के अंतरिक्ष यान को पृथ्वी से संचार की आवश्यकता नहीं होती",
-          "वहाँ स्थित अंतरिक्ष यान पृथ्वी या चंद्रमा की बाधा के बिना सूर्य को लगातार देख सकता है"
+          "बुध की कक्षा के भीतर सूर्य के सबसे निकट बिंदु",
+          "पृथ्वी के ऊपरी वायुमंडल के भीतर स्थित क्षेत्र",
+          "पृथ्वी से बिना किसी रेडियो संपर्क वाला स्थान",
+          "पृथ्वी या चंद्रमा की बाधा बिना सूर्य का निरंतर अवलोकन"
         ]
       },
       "answer": 3,
@@ -549,16 +549,16 @@
       },
       "options": {
         "en": [
-          "The satellite hovers fixed over Mumbai 24 hours a day",
-          "The satellite passes over any given latitude at roughly the same local solar time each day, ensuring consistent illumination and shadows for comparison",
-          "It avoids passing near the poles",
-          "It eliminates all gravity"
+          "Remains stationary over one equatorial point to relay continuous TV signals",
+          "Passes any latitude at roughly the same local solar time for even lighting",
+          "Flies strictly above the Equator to avoid crossing polar magnetic belts",
+          "Matches the Moon’s orbital period to capture monthly tidal variations"
         ],
         "hi": [
-          "उपग्रह 24 घंटे मुंबई के ऊपर स्थिर रहता है",
-          "उपग्रह प्रत्येक दिन किसी निश्चित अक्षांश से लगभग एक ही स्थानीय सौर समय पर गुजरता है, जिससे तुलना हेतु समान सूर्य प्रकाश व छाया मिलती है",
-          "यह ध्रुवों के पास नहीं जाता",
-          "यह गुरुत्व समाप्त कर देता है"
+          "निरंतर टीवी सिग्नल हेतु एक भूमध्यरेखीय बिंदु पर स्थिर रहता है",
+          "समान प्रकाश हेतु प्रत्येक अक्षांश को लगभग एक ही स्थानीय सौर समय पर पार करता है",
+          "ध्रुवीय चुंबकीय क्षेत्रों से बचने हेतु केवल भूमध्य रेखा के ऊपर उड़ता है",
+          "मासिक ज्वार मापने हेतु चंद्रमा के परिक्रमण काल से मेल खाता है"
         ]
       },
       "answer": 1,
@@ -583,16 +583,16 @@
       },
       "options": {
         "en": [
-          "It injects live antibiotics directly",
-          "It permanently rewrites human nuclear chromosomes",
-          "It delivers synthetic messenger RNA instructions so host cells temporarily translate a harmless viral antigen protein (like spike), triggering B-cell antibodies and T-cell immunity before the mRNA degrades",
-          "It kills bone marrow stem cells"
+          "Inserts weakened viral DNA permanently into the host cell’s nuclear genome",
+          "Injects laboratory-grown antibodies directly to neutralize toxins for decades",
+          "Delivers mRNA so cells make a harmless viral protein that trains immunity",
+          "Suppresses bone-marrow T-cell production to prevent inflammatory reactions"
         ],
         "hi": [
-          "यह एंटीबायोटिक पहुंचाती है",
-          "यह मानव DNA को स्थायी रूप से बदल देती है",
-          "यह सिंथेटिक मैसेंजर RNA द्वारा कोशिकाओं को हानिरहित वायरल प्रोटीन बनाने का अस्थायी निर्देश देती है, जिससे एंटीबॉडी व टी-कोशिका प्रतिरक्षा बनती है और mRNA शीघ्र नष्ट हो जाता है",
-          "यह अस्थिमज्जा नष्ट करती है"
+          "कमजोर वायरल डीएनए को स्थायी रूप से कोशिका के नाभिकीय जीनोम में जोड़ता है",
+          "दशकों तक विषाक्त पदार्थ निष्क्रिय करने हेतु सीधे बने एंटीबॉडी इंजेक्ट करता है",
+          "mRNA निर्देश देकर कोशिकाओं से हानिरहित वायरल प्रोटीन बनवाकर प्रतिरक्षा तैयार करता है",
+          "सूजन रोकने के लिए अस्थि मज्जा में टी-सेल उत्पादन को दबा देता है"
         ]
       },
       "answer": 2,
@@ -617,16 +617,16 @@
       },
       "options": {
         "en": [
-          "Green is liquid helium",
-          "Green uses coal without capture; Blue uses ocean plastic",
-          "Both are extracted directly from crude oil wells",
-          "Green Hydrogen is split from water via electrolysis powered by renewable energy (solar/wind); Blue Hydrogen is produced from natural gas/fossil fuel with Carbon Capture, Utilisation and Storage (CCUS)"
+          "Green is extracted from coal gasification; Blue uses nuclear thermal splitting",
+          "Green requires offshore methane drilling; Blue comes from solar water splitting",
+          "Both come from biomass pyrolysis without differing in carbon capture methods",
+          "Green uses renewable electrolysis; Blue uses natural gas with carbon capture"
         ],
         "hi": [
-          "ग्रीन तरल हीलियम है",
-          "ग्रीन कोयले से बनती है",
-          "दोनों तेल कुओं से निकलती हैं",
-          "ग्रीन हाइड्रोजन नवीकरणीय ऊर्जा से जल के विद्युत-अपघटन से बनती है; ब्लू हाइड्रोजन जीवाश्म गैस से CCUS (कार्बन कैप्चर) सहित बनती है"
+          "ग्रीन कोयला गैसीकरण से; ब्लू परमाणु तापीय विखंडन से प्राप्त की जाती है",
+          "ग्रीन समुद्री मीथेन ड्रिलिंग से; ब्लू सौर जल विखंडन से बनाई जाती है",
+          "दोनों बिना कार्बन कैप्चर के अंतर के बायोमास पायरोलिसिस से बनाई जाती हैं",
+          "ग्रीन नवीकरणीय इलेक्ट्रोलिसिस से; ब्लू कार्बन कैप्चर सहित प्राकृतिक गैस से बनती है"
         ]
       },
       "answer": 3,
@@ -651,16 +651,16 @@
       },
       "options": {
         "en": [
-          "Sub-lethal or misused doses eliminate susceptible bacteria while allowing bacteria carrying random/acquired resistance genes to survive and multiply selectively",
-          "Human white blood cells absorb the drugs",
-          "Viruses transform into fungi",
-          "Antibiotics turn into sugar in liver"
+          "Kills susceptible bacteria while letting resistant strains survive and multiply",
+          "Converts harmless human antibodies permanently into bacterial cell walls",
+          "Weakens stomach enzymes so antibiotics evaporate before reaching infections",
+          "Triggers spontaneous viral replication inside dormant fungal spores"
         ],
         "hi": [
-          "गलत या अधूरी खुराक संवेदनशील जीवाणुओं को मारती है, लेकिन प्रतिरोधी जीन वाले जीवाणुओं को जीवित रहकर तेजी से फैलने का चयन-लाभ दे देती है",
-          "श्वेत रक्त कणिकाएं दवा सोख लेती हैं",
-          "विषाणु कवक में बदल जाते हैं",
-          "दवा शर्करा बन जाती है"
+          "संवेदनशील जीवाणु नष्ट कर प्रतिरोधी उपभेदों को जीवित व गुणित होने देता है",
+          "हानिरहित मानव एंटीबॉडी को स्थायी रूप से जीवाणु कोशिका भित्ति में बदलता है",
+          "पेट के एंजाइम कमजोर कर देता है जिससे एंटीबायोटिक संक्रमण तक नहीं पहुँचता",
+          "निष्क्रिय कवक बीजाणुओं के भीतर स्वतः वायरल प्रतिकृति शुरू करता है"
         ]
       },
       "answer": 0,
@@ -685,16 +685,16 @@
       },
       "options": {
         "en": [
-          "Sodium weighs more than uranium per watt",
-          "Sodium is far more abundant and cheaper globally than lithium, eliminates thermal runaway risk more easily (can ship at 0V), and relies less on scarce cobalt/nickel",
-          "Sodium batteries never require cathodes",
-          "They operate only at 500°C"
+          "Higher energy density per kilogram than the best solid-state lithium cells",
+          "Abundant cheaper sodium, lower thermal-runaway risk, less cobalt/nickel need",
+          "Requires zero separator membranes inside high-voltage grid storage racks",
+          "Operates solely with liquid mercury anodes across tropical power stations"
         ],
         "hi": [
-          "सोडियम यूरेनियम से भारी है",
-          "पृथ्वी पर सोडियम लिथियम की तुलना में अत्यधिक प्रचुर व सस्ता है, तापीय दुर्घटना जोखिम कम है और दुर्लभ कोबाल्ट/निकेल पर निर्भरता कम रहती है",
-          "इनमें कैथोड नहीं होता",
-          "केवल 500°C पर चलती हैं"
+          "सर्वश्रेष्ठ सॉलिड-स्टेट लिथियम सेल से प्रति किलोग्राम अधिक ऊर्जा घनत्व",
+          "सस्ता प्रचुर सोडियम, कम थर्मल-रनअवे जोखिम व कोबाल्ट/निकल पर कम निर्भरता",
+          "उच्च-वोल्टेज ग्रिड स्टोरेज रैक के भीतर किसी विभाजक झिल्ली की जरूरत नहीं",
+          "उष्णकटिबंधीय बिजली स्टेशनों में केवल तरल पारा एनोड के साथ काम करता है"
         ]
       },
       "answer": 1,
@@ -719,16 +719,16 @@
       },
       "options": {
         "en": [
-          "India and a surrounding primary region extending up to 1,500 km beyond India's land boundaries",
-          "Only the Himalayan passes",
-          "Antarctica and South America exclusively",
-          "Geostationary orbit above Europe only"
+          "India plus 1,500 km beyond its land boundaries",
+          "Entire globe including both polar ice caps",
+          "India plus 500 km coastal territorial waters",
+          "All of Asia, Europe, and North America"
         ],
         "hi": [
-          "संपूर्ण भारत तथा भारतीय सीमाओं से 1,500 किमी दूर तक का निकटवर्ती क्षेत्र",
-          "केवल हिमालयी दर्रे",
-          "केवल अंटार्क्टिका व दक्षिण अमेरिका",
-          "केवल यूरोप"
+          "भारत और इसकी सीमा से 1,500 किमी तक का क्षेत्र",
+          "दोनों ध्रुवों सहित संपूर्ण पृथ्वी",
+          "भारत और 500 किमी तटीय समुद्री क्षेत्र",
+          "संपूर्ण एशिया, यूरोप और उत्तरी अमेरिका"
         ]
       },
       "answer": 0,
@@ -753,16 +753,16 @@
       },
       "options": {
         "en": [
-          "Scramjet carries both solid coal and ocean water onboard",
-          "Scramjet works strictly in deep-space vacuum",
-          "Scramjet breathes atmospheric oxygen during supersonic flight through the atmosphere, achieving combustion at SUPERSONIC airflow without carrying heavy liquid oxidiser tanks onboard for that stage",
-          "Scramjet rotates helicopter blades"
+          "Carries double liquid oxygen tanks to burn solid fuel inside deep space",
+          "Uses nuclear fission rods to generate thrust strictly below Mach 1 speed",
+          "Breathes atmospheric oxygen for supersonic combustion without heavy oxidiser tanks",
+          "Operates solely in lunar vacuum by capturing solar-wind plasma particles"
         ],
         "hi": [
-          "यह कोयला और समुद्री जल ले जाता है",
-          "यह केवल अंतरिक्ष के निर्वात में चलता है",
-          "यह वायुमंडल से ही ऑक्सीजन ग्रहण करता है और बिना भारी ऑनबोर्ड ऑक्सीकारक टैंक ले जाए सुपरसोनिक वायुप्रवाह में ही दहन करता है",
-          "यह हेलीकॉप्टर ब्लेड चलाता है"
+          "गहरे अंतरिक्ष में ठोस ईंधन जलाने हेतु दोहरे तरल ऑक्सीजन टैंक रखता है",
+          "मैक 1 से कम गति पर प्रणोदन हेतु परमाणु विखंडन छड़ों का उपयोग करता है",
+          "भारी ऑक्सीकारक टैंक बिना सुपरसोनिक दहन हेतु वायुमंडलीय ऑक्सीजन लेता है",
+          "सौर-पवन प्लाज्मा कण पकड़कर केवल चंद्र निर्वात में कार्य करता है"
         ]
       },
       "answer": 2,
@@ -787,16 +787,16 @@
       },
       "options": {
         "en": [
-          "It encrypts videos into MP3 audio",
-          "It translates Hindi into Sanskrit automatically",
-          "It doubles internet download bandwidth",
-          "It deterministically maps arbitrary-length data to a fixed-length fingerprint that is one-way (irreversible) and collision-resistant — even a 1-bit tamper changes the hash completely"
+          "Compresses video files reversibly so original frames rebuild without loss",
+          "Encrypts bank passwords using a public key shared across social networks",
+          "Replaces physical internet routers by broadcasting blocks over radio bands",
+          "Creates a one-way, fixed-length, collision-resistant digital fingerprint"
         ],
         "hi": [
-          "यह वीडियो को MP3 में बदलता है",
-          "यह भाषा अनुवाद करता है",
-          "यह इंटरनेट की गति दोगुनी करता है",
-          "यह किसी भी डेटा से एक निश्चित लंबाई का अद्वितीय डिजिटल फिंगरप्रिंट (One-way) बनाता है; डेटा में 1-बिट का बदलाव भी पूरा हैश बदल देता है"
+          "वीडियो फ़ाइलों को इस तरह संपीड़ित करता है कि मूल फ़्रेम वापस मिल सकें",
+          "सोशल नेटवर्क पर साझा सार्वजनिक कुंजी से बैंक पासवर्ड एन्क्रिप्ट करता है",
+          "रेडियो बैंड पर ब्लॉक प्रसारित कर भौतिक इंटरनेट राउटर की जगह लेता है",
+          "एक-तरफा, निश्चित-लंबाई और टकराव-रोधी डिजिटल फिंगरप्रिंट बनाता है"
         ]
       },
       "answer": 3,
@@ -856,15 +856,15 @@
       "options": {
         "en": [
           "Solid HTPB and Ammonium Perchlorate",
-          "Liquid Hydrogen (LH2 fuel at ~−253°C) and Liquid Oxygen (LOX oxidiser at ~−183°C)",
-          "Kerosene and Nitric Acid only",
-          "Enriched Uranium pellets"
+          "Liquid Hydrogen and Liquid Oxygen",
+          "Refined Kerosene and Liquid Oxygen",
+          "UDMH fuel and Nitrogen Tetroxide"
         ],
         "hi": [
-          "ठोस HTPB व अमोनियम परक्लोरेट",
-          "तरल हाइड्रोजन (~−253°C ईंधन) व तरल ऑक्सीजन (~−183°C ऑक्सीकारक)",
-          "मिट्टी का तेल व नाइट्रिक अम्ल",
-          "यूरेनियम"
+          "ठोस HTPB और अमोनियम परक्लोरेट",
+          "तरल हाइड्रोजन और तरल ऑक्सीजन",
+          "परिष्कृत केरोसिन और तरल ऑक्सीजन",
+          "UDMH ईंधन और नाइट्रोजन टेट्रॉक्साइड"
         ]
       },
       "answer": 1,
@@ -889,16 +889,16 @@
       },
       "options": {
         "en": [
-          "Cloning 10,000 Himalayan tigers",
-          "Replacing Aadhaar with blood groups",
-          "Whole-genome sequencing of 10,000 diverse healthy Indian individuals to build an indigenous population-specific genetic reference database for precision medicine",
-          "Growing wheat in Antarctica"
+          "Mapping staple crop genomes to accelerate drought-tolerant cereal breeding",
+          "Editing germline human embryos to eliminate inherited blood disorders statewide",
+          "Sequencing 10,000 diverse Indian genomes to build a precision-medicine database",
+          "Replacing clinical blood grouping with mandatory DNA profiling at district hospitals"
         ],
         "hi": [
-          "10,000 बाघों की क्लोनिंग",
-          "रक्त समूह से आधार बदलना",
-          "विविध भारतीय आबादी के 10,000 स्वस्थ नागरिकों का संपूर्ण जीनोम अनुक्रमण (Sequencing) कर सटीक चिकित्सा हेतु स्वदेशी आनुवंशिक डेटाबेस तैयार करना",
-          "अंटार्क्टिका में गेहूं उगाना"
+          "सूखा-सहिष्णु अनाज प्रजनन हेतु प्रमुख खाद्य फसलों के जीनोम का मानचित्रण",
+          "वंशानुगत रक्त विकार हटाने हेतु मानव भ्रूण के जर्मलाइन संपादन का कार्यक्रम",
+          "सटीक चिकित्सा डेटाबेस हेतु 10,000 विविध भारतीय नागरिकों की संपूर्ण जीनोम अनुक्रमण",
+          "जिला अस्पतालों में रक्त समूह परीक्षण के स्थान पर अनिवार्य डीएनए प्रोफाइलिंग"
         ]
       },
       "answer": 2,
@@ -923,16 +923,16 @@
       },
       "options": {
         "en": [
-          "A harmless naturally occurring insect bacterium (Wolbachia) introduced into Aedes aegypti mosquitoes blocks viral replication inside the mosquito without harming humans or ecosystems",
-          "Wolbachia sprays toxic mercury over lakes",
-          "It edits human lung chromosomes",
-          "It eliminates rainstorms"
+          "An insect bacterium in Aedes aegypti blocks viral replication inside the mosquito",
+          "A genetically engineered fungus eliminates standing rainwater inside urban drains",
+          "An oral human vaccine blocks mosquito saliva proteins immediately after every bite",
+          "A targeted insecticide sterilizes male larvae without entering the insect microbiome"
         ],
         "hi": [
-          "Aedes aegypti मच्छरों में प्राकृतिक रूप से पाया जाने वाला हानिरहित जीवाणु 'वोलबाचिया' प्रवेशित करने पर मच्छर के भीतर डेंगू/जीका वायरस का गुणन अवरुद्ध हो जाता है",
-          "तालाबों में पारा छिड़कती है",
-          "मानव जीन बदलती है",
-          "बारिश रोकती है"
+          "Aedes aegypti में प्रविष्ट हानिरहित जीवाणु मच्छर के भीतर वायरस का गुणन रोकता है",
+          "आनुवंशिक रूप से संवर्धित कवक शहरी नालों में जमा वर्षा जल को नष्ट कर देता है",
+          "मौखिक मानव टीका प्रत्येक डंक के तुरंत बाद मच्छर की लार के प्रोटीन रोकता है",
+          "लक्षित कीटनाशक कीट माइक्रोबायोम में गए बिना केवल नर लार्वा को निष्क्रिय करता है"
         ]
       },
       "answer": 0,

@@ -106,7 +106,7 @@
         "en": "OBC",
         "hi": "अन्य पिछड़ा वर्ग (OBC)"
       },
-      "cutoff": 92.0
+      "cutoff": 92
     },
     {
       "id": "SC",
@@ -114,7 +114,7 @@
         "en": "SC",
         "hi": "अनुसूचित जाति (SC)"
       },
-      "cutoff": 84.0
+      "cutoff": 84
     },
     {
       "id": "ST",
@@ -248,16 +248,16 @@
       },
       "options": {
         "en": [
-          "Sail exclusively to Europe",
-          "Convert all temple lands into Buddhist stupas",
-          "Abolish internal trade guilds completely",
-          "Maintain stipulated contingents of foot soldiers, horses, and elephants for the Raya's army and remit annual tribute"
+          "Collect maritime customs duties and maintain a coastal fleet for foreign trade",
+          "Administer temple endowments and appoint priests across all provincial shrines",
+          "Mint sovereign gold coinage independently without seeking approval from the Raya",
+          "Maintain infantry, cavalry, and elephants for the Raya and remit annual tribute"
         ],
         "hi": [
-          "केवल यूरोप यात्रा करना",
-          "मंदिर भूमि समाप्त करना",
-          "व्यापारिक श्रेणियां बंद करना",
-          "राजा की सेना के लिए निर्धारित पैदल, अश्व व हाथी सैन्य दल रखना तथा वार्षिक नजराना भेजना"
+          "समुद्री सीमा शुल्क वसूलना और विदेशी व्यापार हेतु तटीय नौसेना बनाए रखना",
+          "मंदिर की संपत्तियों का प्रबंधन करना और सभी प्रांतीय मंदिरों में पुजारी नियुक्त करना",
+          "राजा की अनुमति के बिना स्वतंत्र रूप से राज्य के स्वर्ण सिक्के ढालना",
+          "राजा की सेना के लिए पैदल, अश्व व हाथी दल रखना और वार्षिक नजराना भेजना"
         ]
       },
       "answer": 3,
@@ -317,15 +317,15 @@
       "options": {
         "en": [
           "Tamralipti, Sonargaon, and Saptagram",
-          "Surat, Chaul, and Dabhol (with Calicut/Kozhikode farther south)",
+          "Surat, Chaul, and Dabhol",
           "Kaveripattinam, Korkai, and Arikamedu",
           "Masulipatnam, Pulicat, and Balasore"
         ],
         "hi": [
-          "ताम्रलिप्ति, सोनारगांव व सप्तग्राम",
-          "सूरत, चौल और दाभोल (तथा दक्षिण में कालीकट)",
-          "कावेरीपट्टनम व अरिकमेडु",
-          "मसूलीपट्टनम व पुलीकट"
+          "ताम्रलिप्ति, सोनारगाँव और सप्तग्राम",
+          "सूरत, चौल और दाभोल",
+          "कावेरीपट्टिनम, कोरकई और अरिकमेडु",
+          "मसुलीपट्टनम, पुलिकट और बालासोर"
         ]
       },
       "answer": 1,
@@ -418,16 +418,16 @@
       },
       "options": {
         "en": [
-          "Re-admission of Extremists led by Tilak into the Congress AND the Congress–Muslim League Lucknow Pact",
-          "Partition of Bengal and Partition of Punjab",
-          "Gandhi–Irwin Pact and Poona Pact",
-          "Merger of Swaraj Party and Forward Bloc"
+          "Re-admission of Extremists and the Congress–Muslim League Lucknow Pact",
+          "Launch of Non-Cooperation and the endorsement of the Khilafat movement",
+          "Adoption of Poorna Swaraj and the authorization of Civil Disobedience",
+          "Formation of the Swaraj Party and the suspension of council boycotts"
         ],
         "hi": [
-          "तिलक के नेतृत्व वाले गरम दल का कांग्रेस में पुनः प्रवेश तथा कांग्रेस–मुस्लिम लीग लखनऊ समझौता",
-          "बंगाल विभाजन",
-          "गांधी-इर्विन व पूना पैक्ट",
-          "स्वराज पार्टी व फॉरवर्ड ब्लॉक विलय"
+          "गरम दल का कांग्रेस में पुनः प्रवेश और कांग्रेस–मुस्लिम लीग लखनऊ समझौता",
+          "असहयोग आंदोलन की शुरुआत और खिलाफत आंदोलन का औपचारिक समर्थन",
+          "पूर्ण स्वराज का प्रस्ताव और सविनय अवज्ञा आंदोलन की स्वीकृति",
+          "स्वराज पार्टी का गठन और विधान परिषद बहिष्कार का निलंबन"
         ]
       },
       "answer": 0,
@@ -453,15 +453,15 @@
       "options": {
         "en": [
           "Rajendra Prasad and C. Rajagopalachari",
-          "C.R. Das (President) and Motilal Nehru (Secretary)",
+          "C.R. Das and Motilal Nehru",
           "Jawaharlal Nehru and Subhas Chandra Bose",
           "Vallabhbhai Patel and M.A. Ansari"
         ],
         "hi": [
-          "राजेंद्र प्रसाद व सी. राजगोपालाचारी",
-          "सी.आर. दास (अध्यक्ष) और मोतीलाल नेहरू (सचिव)",
-          "जवाहरलाल नेहरू व सुभाष बोस",
-          "वल्लभभाई पटेल व अंसारी"
+          "राजेंद्र प्रसाद और सी. राजगोपालाचारी",
+          "सी.आर. दास और मोतीलाल नेहरू",
+          "जवाहरलाल नेहरू और सुभाष चंद्र बोस",
+          "वल्लभभाई पटेल और एम.ए. अंसारी"
         ]
       },
       "answer": 1,
@@ -486,16 +486,16 @@
       },
       "options": {
         "en": [
-          "Because it demanded joining World War II immediately without talks",
-          "Because it proposed immediate single-party monarchy",
-          "Because it provided for a plebiscite of ALL inhabitants (not just Muslims) in Muslim-majority NW and East districts after independence and offered a 'moth-eaten' truncated Pakistan with joint defence/commerce links",
-          "Because the British Cabinet had enacted it into law first"
+          "It delayed any discussion on partition until the British Parliament passed a new Act",
+          "It mandated separate electorates in every province while rejecting boundary demarcation",
+          "It required a plebiscite of all inhabitants in Muslim-majority areas and kept joint defence",
+          "It sought immediate League withdrawal from the interim cabinet without constitutional talks"
         ],
         "hi": [
-          "तुरंत विश्व युद्ध में शामिल होने के कारण",
-          "राजशाही प्रस्ताव के कारण",
-          "क्योंकि इसमें स्वतंत्रता के बाद उत्तर-पश्चिम व पूर्वी मुस्लिम-बहुल जिलों के सभी निवासियों (न कि केवल मुसलमानों) से जनमत-संग्रह व साझा रक्षा/संचार की शर्त थी, जिसे जिन्ना ने 'कटा-छंटा पाकिस्तान' कहकर नकारा",
-          "ब्रिटिश कानून के कारण"
+          "इसने ब्रिटिश संसद द्वारा नया कानून बनने तक विभाजन की चर्चा स्थगित कर दी थी",
+          "इसने सीमा निर्धारण अस्वीकार कर सभी प्रांतों में पृथक निर्वाचिका अनिवार्य कर दी थी",
+          "इसमें सभी निवासियों के जनमत-संग्रह व साझा रक्षा और संचार की शर्त रखी गई थी",
+          "इसने संवैधानिक वार्ता के बिना अंतरिम मंत्रिमंडल से लीग के हटने की माँग की थी"
         ]
       },
       "answer": 2,
@@ -758,16 +758,16 @@
       },
       "options": {
         "en": [
-          "Atlantic Ocean freezes before Russia",
-          "Mountains block every winter wind",
-          "Landmasses lose heat far more rapidly than oceans in winter (continentality), while warm North Atlantic Drift keeps coastal waters milder than the same latitude on land",
-          "Southern hemisphere winds stop north of Equator"
+          "Oceans lose heat rapidly at night while land retains solar warmth beneath snow cover",
+          "Polar easterlies push cold marine air southward only over the central Atlantic basin",
+          "Continents cool faster in winter while warm ocean currents keep coastal waters milder",
+          "Mountain ranges along the coast block subtropical high-pressure belts over Eurasia"
         ],
         "hi": [
-          "अटलांटिक महासागर जम जाता है",
-          "पहाड़ पवनें रोकते हैं",
-          "शीतकाल में महाद्वीप समुद्रों की तुलना में बहुत तेजी से ठंडे होते हैं, जबकि गर्म उत्तरी अटलांटिक प्रवाह उच्च अक्षांश पर भी समुद्री तापमान अपेक्षाकृत अधिक रखता है",
-          "दक्षिणी पवनें रुक जाती हैं"
+          "समुद्र रात में तेजी से ठंडे होते हैं जबकि हिम के नीचे भूमि सौर ऊष्मा रोके रखती है",
+          "ध्रुवीय पूर्वी पवनें केवल मध्य अटलांटिक में ठंडी समुद्री हवा को दक्षिण धकेलती हैं",
+          "शीतकाल में महाद्वीप तेजी से ठंडे होते हैं और गर्म धाराएँ समुद्र को अपेक्षाकृत गर्म रखती हैं",
+          "तटीय पर्वत श्रृंखलाएँ यूरेशिया पर उपोष्णकटिबंधीय उच्च दाब पेटियों को रोक देती हैं"
         ]
       },
       "answer": 2,
@@ -792,16 +792,16 @@
       },
       "options": {
         "en": [
-          "Trade winds weaken across the Pacific and India faces severe drought",
-          "Trade winds reverse eastward permanently",
-          "Arctic glaciers melt in 2 days",
-          "Pacific Trade Winds intensify, pushing warm surface water west toward Indonesia/Australia and cooling the eastern Pacific off Peru — generally favouring stronger Indian monsoon rainfall"
+          "Weakened trade winds shift warm water eastward, suppressing rainfall over western India",
+          "Cold currents intensify near Indonesia while warm water pools off the coast of Peru",
+          "Trade winds reverse fully across the Pacific, causing severe drought across Southeast Asia",
+          "Stronger trade winds push warm water west, cooling the eastern Pacific and aiding monsoons"
         ],
         "hi": [
-          "व्यापारिक पवनें कमजोर होती हैं और भारत में अकाल पड़ता है",
-          "पवनें पूर्व दिशा में उलट जाती हैं",
-          "आर्कटिक तुरंत पिघलता है",
-          "प्रशांत व्यापारिक पवनें प्रबल होकर गर्म जल को इंडोनेशिया/ऑस्ट्रेलिया की ओर धकेलती हैं और पेरू तट पर ठंडा जल ऊपर आता है — जिससे सामान्यतः भारतीय मानसून मजबूत होता है"
+          "कमजोर व्यापारिक पवनें गर्म जल पूर्व ले जाती हैं और पश्चिम भारत में वर्षा घटती है",
+          "इंडोनेशिया के पास ठंडी धाराएँ बढ़ती हैं और पेरू तट के पास गर्म जल जमा हो जाता है",
+          "प्रशांत में व्यापारिक पवनें पूरी तरह उलट जाती हैं और दक्षिण-पूर्व एशिया में सूखा पड़ता है",
+          "प्रबल व्यापारिक पवनें गर्म जल को पश्चिम धकेलकर पूर्वी प्रशांत ठंडा करती हैं और मानसून मजबूत होता है"
         ]
       },
       "answer": 3,
@@ -826,16 +826,16 @@
       },
       "options": {
         "en": [
-          "Thermosphere (specifically Ionosphere)",
-          "Stratosphere",
-          "Troposphere",
-          "Exosphere vacuum alone"
+          "Thermosphere (Ionosphere)",
+          "Stratosphere (Ozone layer)",
+          "Troposphere (Weather zone)",
+          "Mesosphere (Meteoric zone)"
         ],
         "hi": [
-          "तापमंडल / आयनमंडल (Thermosphere / Ionosphere)",
-          "समतापमंडल",
-          "क्षोभमंडल",
-          "बहिर्मंडल"
+          "तापमंडल (आयनमंडल)",
+          "समतापमंडल (ओज़ोन परत)",
+          "क्षोभमंडल (मौसम क्षेत्र)",
+          "मध्यमंडल (उल्का क्षेत्र)"
         ]
       },
       "answer": 0,
@@ -996,16 +996,16 @@
       },
       "options": {
         "en": [
-          "Because the Pacific ocean sits solely on a mid-ocean spreading ridge",
-          "Because the Pacific rim is dominated by active oceanic–oceanic and oceanic–continental SUBDUCTION zones where dense oceanic lithosphere sinks into the mantle",
-          "Because the Equator passes vertically across Japan",
-          "Because polar icebergs weigh down Peru"
+          "Divergent mid-ocean ridges circle the rim and force continental crust upward steadily",
+          "Active oceanic subduction zones around the rim trigger melting and seismic stress",
+          "Transform faults dominate the entire rim and generate deep shield volcanoes evenly",
+          "Stationary mantle hotspots sit beneath every Pacific coastline causing basaltic floods"
         ],
         "hi": [
-          "केवल मध्य-महासागरीय कटक के कारण",
-          "क्योंकि प्रशांत के किनारों पर सक्रिय 'सबडक्शन जोन' (अधःक्षेपण क्षेत्र) हैं जहां सघन महासागरीय प्लेटें मेंटल में धंसती हैं",
-          "भूमध्य रेखा के कारण",
-          "हिमखंडों के भार से"
+          "अपसारी मध्य-महासागरीय कटक परिधि को घेरकर महाद्वीपीय भूपर्पटी को लगातार ऊपर उठाते हैं",
+          "किनारों पर सक्रिय महासागरीय सबडक्शन ज़ोन मैग्मा निर्माण और भूकंपीय तनाव उत्पन्न करते हैं",
+          "रूपांतरण भ्रंश पूरी परिधि पर हावी हैं और समान रूप से शील्ड ज्वालामुखी बनाते हैं",
+          "स्थिर मेंटल हॉटस्पॉट प्रत्येक प्रशांत तट के नीचे स्थित होकर बेसाल्ट प्रवाह करते हैं"
         ]
       },
       "answer": 1,
@@ -1032,14 +1032,14 @@
         "en": [
           "21 June and 22 December",
           "3 January and 4 July",
-          "21 March (Vernal Equinox) and 23 September (Autumnal Equinox)",
-          "1 May and 15 August"
+          "21 March and 23 September",
+          "21 February and 23 August"
         ],
         "hi": [
-          "21 जून व 22 दिसंबर",
-          "3 जनवरी व 4 जुलाई",
-          "21 मार्च (वसंत विषुव) और 23 सितंबर (शरद विषुव)",
-          "1 मई व 15 अगस्त"
+          "21 जून और 22 दिसंबर",
+          "3 जनवरी और 4 जुलाई",
+          "21 मार्च और 23 सितंबर",
+          "21 फरवरी और 23 अगस्त"
         ]
       },
       "answer": 2,
@@ -1064,15 +1064,15 @@
       },
       "options": {
         "en": [
-          "North Sea Oil Forum",
-          "Arctic Council Coal Compact",
-          "OPEC+ Uranium Cartel",
-          "Minerals Security Partnership (MSP)"
+          "Global Critical Materials Forum",
+          "Indo-Pacific Strategic Ore Pact",
+          "Clean Energy Supply Compact",
+          "Minerals Security Partnership"
         ],
         "hi": [
-          "उत्तरी सागर तेल मंच",
-          "आर्कटिक कोयला संधि",
-          "ओपेक+ कार्टेल",
+          "ग्लोबल क्रिटिकल मैटेरियल्स फोरम",
+          "इंडो-पैसिफिक स्ट्रैटेजिक ओर पैक्ट",
+          "क्लीन एनर्जी सप्लाई कॉम्पैक्ट",
           "मिनरल्स सिक्योरिटी पार्टनरशिप (MSP)"
         ]
       },
@@ -1098,16 +1098,16 @@
       },
       "options": {
         "en": [
-          "8 States (Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram)",
+          "8 States",
           "6 States",
-          "10 States",
-          "7 States including Odisha"
+          "7 States",
+          "9 States"
         ],
         "hi": [
-          "8 राज्य (गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा, मिजोरम)",
+          "8 राज्य",
           "6 राज्य",
-          "10 राज्य",
-          "ओडिशा सहित 7 राज्य"
+          "7 राज्य",
+          "9 राज्य"
         ]
       },
       "answer": 0,
@@ -1132,16 +1132,16 @@
       },
       "options": {
         "en": [
-          "Western Rajasthan Thar Desert (BWhw)",
-          "Northern Ganga Plains, eastern Rajasthan, northern MP, and most of Northeast India (excluding Arunachal mountains)",
-          "Coromandel Coast of Tamil Nadu (As)",
-          "High Ladakh Mountains (E)"
+          "Western Rajasthan arid Thar desert and adjoining Kutch plains",
+          "Northern Ganga Plains, eastern Rajasthan, and most of Northeast India",
+          "Coromandel Coast of Tamil Nadu and coastal Andhra Pradesh delta",
+          "High-altitude Ladakh plateau and upper Greater Himalayan ranges"
         ],
         "hi": [
-          "थार मरुस्थल (BWhw)",
-          "उत्तरी गंगा का मैदान, पूर्वी राजस्थान, उत्तरी मध्य प्रदेश व पूर्वोत्तर के अधिकांश मैदान",
-          "तमिलनाडु का कोरोमंडल तट (As)",
-          "लद्दाख पर्वत (E)"
+          "पश्चिमी राजस्थान का शुष्क थार मरुस्थल और संलग्न कच्छ के मैदान",
+          "उत्तरी गंगा के मैदान, पूर्वी राजस्थान और अधिकांश पूर्वोत्तर भारत",
+          "तमिलनाडु का कोरोमंडल तट और तटीय आंध्र प्रदेश डेल्टा क्षेत्र",
+          "उच्च-ऊँचाई वाला लद्दाख पठार और वृहत हिमालयी श्रेणियाँ"
         ]
       },
       "answer": 1,
@@ -1166,16 +1166,16 @@
       },
       "options": {
         "en": [
-          "Merely having a long written book regardless of state power limits",
-          "A system where Parliament's simple act overrides every court and election forever",
-          "A 'limited government' in which state authority itself is bound, checked, and restrained by fundamental legal limits and separated powers",
-          "Centralisation of legislative, executive, and judicial roles in one council"
+          "Existence of a detailed written constitution regardless of limits on state power",
+          "Parliamentary supremacy allowing simple statutes to override judicial review",
+          "Limited government where state power is restrained by fundamental legal checks",
+          "Centralization of legislative, executive, and judicial powers in one cabinet"
         ],
         "hi": [
-          "केवल एक लंबा लिखित दस्तावेज होना",
-          "संसद की असीमित निरंकुशता",
-          "एक 'सीमित सरकार' जिसमें राज्य की शक्ति स्वयं मौलिक संवैधानिक सीमाओं, शक्ति पृथक्करण और विधि के शासन से मर्यादित रहती है",
-          "सभी शक्तियों का एक व्यक्ति में केंद्रीकरण"
+          "राज्य शक्ति पर सीमा के बिना केवल एक विस्तृत लिखित संविधान का अस्तित्व",
+          "संसदीय सर्वोच्चता जिससे साधारण कानून न्यायिक समीक्षा को निरस्त कर सकें",
+          "सीमित सरकार जहाँ राज्य की शक्ति मूलभूत कानूनी सीमाओं से बंधी होती है",
+          "एक ही मंत्रिमंडल में विधायी, कार्यपालिका और न्यायिक शक्तियों का केंद्रीकरण"
         ]
       },
       "answer": 2,
@@ -1200,16 +1200,16 @@
       },
       "options": {
         "en": [
-          "Held any arbitrary procedure passed by Parliament is valid so long as form exists",
-          "Abolished passport laws forever",
-          "Restricted Article 21 exclusively to detention indoors",
-          "Ruled that procedure depriving life or personal liberty must be 'fair, just, and reasonable' — not fanciful, oppressive, or arbitrary — effectively reading substantive Due Process into Article 21 and linking Articles 14, 19, and 21 (Golden Triangle)"
+          "Any duly enacted statutory procedure suffices regardless of fairness or arbitrariness",
+          "Article 21 protects solely against executive action and excludes legislative enactments",
+          "Personal liberty covers only physical detention and excludes freedom to travel abroad",
+          "Procedure must be fair, just, and reasonable, linking Articles 14, 19, and 21"
         ],
         "hi": [
-          "किसी भी मनमानी संसदीय प्रक्रिया को वैध माना",
-          "पासपोर्ट रद्द किया",
-          "अनुच्छेद 21 को सीमित किया",
-          "निर्णय दिया कि प्रक्रिया मनमानी व दमनकारी न होकर 'न्यायपूर्ण, उचित व तर्कसंगत' होनी चाहिए, जिससे अनुच्छेद 14, 19 व 21 का स्वर्णिम त्रिकोण बना और 'सम्यक प्रक्रिया' (Due Process) का सार जुड़ा"
+          "विधिवत पारित कोई भी कानूनी प्रक्रिया निष्पक्षता की परवाह किए बिना पर्याप्त है",
+          "अनुच्छेद 21 केवल कार्यपालिका के विरुद्ध रक्षा करता है, विधायिका के विरुद्ध नहीं",
+          "व्यक्तिगत स्वतंत्रता केवल भौतिक बंदीकरण तक सीमित है, विदेश यात्रा इसमें नहीं आती",
+          "प्रक्रिया निष्पक्ष, न्यायसंगत व युक्तिसंगत होनी चाहिए और अनुच्छेद 14, 19, 21 परस्पर जुड़े हैं"
         ]
       },
       "answer": 3,
@@ -1268,16 +1268,16 @@
       },
       "options": {
         "en": [
-          "Elected MPs of Lok Sabha",
-          "NOMINATED members of Lok Sabha / Rajya Sabha (e.g., 12 Rajya Sabha nominated members)",
-          "Elected MLAs of Delhi and Puducherry",
-          "Elected MPs of Rajya Sabha"
+          "Elected members of the Lok Sabha",
+          "Nominated members of Parliament",
+          "Elected members of the Rajya Sabha",
+          "Elected MLAs of Delhi and Puducherry"
         ],
         "hi": [
           "लोकसभा के निर्वाचित सदस्य",
-          "संसद के मनोनीत (Nominated) सदस्य (जैसे राज्यसभा के 12 मनोनीत सदस्य)",
-          "दिल्ली व पुडुचेरी के निर्वाचित विधायक",
-          "राज्यसभा के निर्वाचित सदस्य"
+          "संसद के मनोनीत सदस्य",
+          "राज्यसभा के निर्वाचित सदस्य",
+          "दिल्ली और पुडुचेरी के निर्वाचित विधायक"
         ]
       },
       "answer": 1,
@@ -1302,16 +1302,16 @@
       },
       "options": {
         "en": [
-          "Because States failed to pass it",
-          "Because NJAC banned High Courts",
-          "Because inclusion of the Union Law Minister and two 'eminent persons' inside judicial appointments compromised judicial independence — a pillar of Basic Structure",
-          "Because President rejected assent"
+          "Fewer than half the State Legislatures had ratified the 99th Amendment as required",
+          "Parliament lacked competence to pass the amendment without a prior joint sitting",
+          "Executive presence in appointments compromised judicial independence under Basic Structure",
+          "The NJAC statute removed the Chief Justice of India from all High Court transfers"
         ],
         "hi": [
-          "राज्यों के अनुसमर्थन की कमी से",
-          "NJAC ने उच्च न्यायालय बंद किए",
-          "क्योंकि नियुक्ति पैनल में केंद्रीय विधि मंत्री और दो अन्य सदस्यों की उपस्थिति न्यायपालिका की स्वतंत्रता (मूल ढांचे) को प्रभावित करती थी",
-          "राष्ट्रपति ने हस्ताक्षर नहीं किए"
+          "अनिवार्य शर्त के अनुसार आधे से कम राज्य विधानसभाओं ने 99वें संशोधन का अनुसमर्थन किया",
+          "संसद को पूर्व संयुक्त बैठक के बिना संशोधन पारित करने की संवैधानिक क्षमता नहीं थी",
+          "नियुक्तियों में कार्यपालिका की उपस्थिति से मूल ढांचे के तहत न्यायिक स्वतंत्रता प्रभावित हुई",
+          "NJAC कानून ने सभी उच्च न्यायालय तबादलों से मुख्य न्यायाधीश की भूमिका समाप्त कर दी"
         ]
       },
       "answer": 2,
@@ -1336,16 +1336,16 @@
       },
       "options": {
         "en": [
-          "Introduction of Money Bills and passing No-Confidence Motion",
-          "Electing the Prime Minister exclusively",
-          "Controlling Consolidated Fund Demands for Grants directly",
-          "Authorising Parliament to legislate on a State List subject in national interest (Art. 249) and creating a new All-India Service (Art. 312)"
+          "Introducing Money Bills (Art. 110) and moving a motion of no-confidence in government",
+          "Voting on Demands for Grants (Art. 113) and approving the Finance Bill exclusively",
+          "Ratifying a national emergency (Art. 352) and initiating Presidential impeachment alone",
+          "Legislating on a State subject (Art. 249) and creating All-India Services (Art. 312)"
         ],
         "hi": [
-          "धन विधेयक व अविश्वास प्रस्ताव",
-          "केवल प्रधानमंत्री का चयन",
-          "अनुदान मांगों पर मतदान",
-          "राष्ट्रीय हित में राज्य सूची के विषय पर संसद को कानून बनाने का अधिकार देना (अनुच्छेद 249) व नई अखिल भारतीय सेवा सृजित करना (अनुच्छेद 312)"
+          "धन विधेयक प्रस्तुत करना (अनु. 110) और सरकार के विरुद्ध अविश्वास प्रस्ताव लाना",
+          "अनुदान माँगों पर मतदान (अनु. 113) और केवल वित्त विधेयक को अंतिम स्वीकृति देना",
+          "राष्ट्रीय आपातकाल का अनुमोदन (अनु. 352) और अकेले महाभियोग प्रस्ताव प्रारंभ करना",
+          "राज्य सूची के विषय पर कानून की अनुमति (अनु. 249) और अखिल भारतीय सेवा का सृजन (अनु. 312)"
         ]
       },
       "answer": 3,
@@ -1370,16 +1370,16 @@
       },
       "options": {
         "en": [
-          "To the Deputy Speaker of the Lok Sabha (and Deputy Speaker resigns to the Speaker)",
-          "To the Prime Minister",
-          "To the President of India",
-          "To the Chief Justice of India"
+          "Deputy Speaker of the Lok Sabha",
+          "President of India",
+          "Prime Minister of India",
+          "Chief Justice of India"
         ],
         "hi": [
-          "लोकसभा उपाध्यक्ष को (और उपाध्यक्ष अपना त्यागपत्र अध्यक्ष को देते हैं)",
-          "प्रधानमंत्री को",
-          "भारत के राष्ट्रपति को",
-          "मुख्य न्यायाधीश को"
+          "लोकसभा के उपाध्यक्ष",
+          "भारत के राष्ट्रपति",
+          "भारत के प्रधानमंत्री",
+          "भारत के मुख्य न्यायाधीश"
         ]
       },
       "answer": 0,
@@ -1438,16 +1438,16 @@
       },
       "options": {
         "en": [
-          "Direct elections to all seats in Panchayats at village, intermediate, and district levels",
-          "Minimum 1/3rd reservation of seats for women in Panchayats",
-          "Giving representation to MPs and MLAs in Panchayats at intermediate/district levels and reserving seats for Backward Classes (OBCs)",
-          "Five-year fixed tenure and State Election Commission"
+          "Direct elections to all seats at village, intermediate, and district levels",
+          "Minimum one-third reservation of seats and offices for women in Panchayats",
+          "Representation of MPs/MLAs and reserving seats for Backward Classes",
+          "Five-year fixed tenure and constitution of a State Election Commission"
         ],
         "hi": [
-          "तीनों स्तरों पर प्रत्यक्ष चुनाव",
-          "महिलाओं के लिए कम से कम 1/3 आरक्षण",
-          "मध्यवर्ती व जिला पंचायतों में सांसदों/विधायकों को प्रतिनिधित्व देना और पिछड़े वर्गों (OBC) को आरक्षण प्रदान करना",
-          "5-वर्षीय कार्यकाल व राज्य चुनाव आयोग"
+          "ग्राम, मध्यवर्ती और जिला स्तर की सभी सीटों के लिए प्रत्यक्ष चुनाव",
+          "पंचायतों में महिलाओं के लिए कम से कम एक-तिहाई सीटों का आरक्षण",
+          "सांसदों/विधायकों को प्रतिनिधित्व देना और पिछड़े वर्गों हेतु आरक्षण",
+          "पाँच वर्ष का निश्चित कार्यकाल और राज्य चुनाव आयोग का गठन"
         ]
       },
       "answer": 2,
@@ -1506,16 +1506,16 @@
       },
       "options": {
         "en": [
-          "A Constitutional / Legal Right under Article 300A (stating no person shall be deprived of property save by authority of law), no longer a Fundamental Right enforceable directly via Article 32",
-          "Still a Fundamental Right under Article 31",
-          "An absolute right immune from Land Acquisition Acts",
-          "Only a Directive Principle"
+          "Constitutional legal right under Article 300A, outside Fundamental Rights",
+          "Fundamental Right under Article 31, directly enforceable via Article 32",
+          "Directive Principle under Part IV, non-justiciable in all High Courts",
+          "Statutory right under ordinary law, revocable only by State Legislatures"
         ],
         "hi": [
-          "अनुच्छेद 300A के तहत एक संवैधानिक/विधिक अधिकार (मौलिक अधिकार नहीं, अतः सीधे अनुच्छेद 32 में रिट योग्य नहीं)",
-          "अभी भी अनुच्छेद 31 के तहत मौलिक अधिकार",
-          "भूमि अधिग्रहण से मुक्त पूर्ण अधिकार",
-          "केवल नीति निदेशक तत्व"
+          "अनुच्छेद 300A के तहत संवैधानिक कानूनी अधिकार, जो मूल अधिकार नहीं है",
+          "अनुच्छेद 31 के तहत मूल अधिकार, जो अनुच्छेद 32 द्वारा सीधे प्रवर्तनीय है",
+          "भाग IV के तहत नीति निदेशक तत्व, जो सभी उच्च न्यायालयों में अप्रवर्तनीय है",
+          "साधारण कानून के तहत वैधानिक अधिकार, जिसे केवल राज्य विधानसभाएँ बदल सकें"
         ]
       },
       "answer": 0,
@@ -1542,13 +1542,13 @@
         "en": [
           "Qualified Veto",
           "Pocket Veto",
-          "Suspensive Veto (requiring 14-day return)",
+          "Suspensive Veto (return for reconsideration)",
           "Absolute Veto on Constitutional Amendment Bills"
         ],
         "hi": [
           "योग्यता प्राप्त वीटो (Qualified Veto)",
           "पॉकेट वीटो (जेबी वीटो / Pocket Veto)",
-          "निलंबनकारी वीटो",
+          "निलंबनकारी वीटो (पुनर्विचार हेतु वापसी)",
           "संविधान संशोधन विधेयक पर पूर्ण वीटो"
         ]
       },
@@ -1574,16 +1574,16 @@
       },
       "options": {
         "en": [
-          "Bribe-taking for a House vote is permanently shielded by Article 105(2) and 194(2)",
-          "Courts cannot try corruption by MPs ever",
-          "Articles 105(2) and 194(2) do NOT grant immunity from criminal bribery prosecution to MPs/MLAs (overruling P.V. Narasimha Rao, 1998), as bribery is complete the moment illegal gratification is accepted",
-          "Only the Speaker can try criminal IPC offences"
+          "Bribe-taking for a House vote remains immune under Articles 105(2) and 194(2)",
+          "Criminal prosecution requires prior consent from the Speaker of the concerned House",
+          "Articles 105(2) and 194(2) do not shield MPs or MLAs from bribery prosecution",
+          "Immunity applies only when a member votes as promised after accepting illegal payment"
         ],
         "hi": [
-          "सदन में वोट हेतु रिश्वत को अनुच्छेद 105(2) से पूर्ण संरक्षण प्राप्त है",
-          "अदालतें सांसदों पर मुकदमा नहीं चला सकतीं",
-          "अनुच्छेद 105(2) व 194(2) सांसदों/विधायकों को रिश्वतखोरी के आपराधिक मुकदमे से उन्मुक्ति नहीं देते (1998 का नरसिम्हा राव निर्णय पलटा गया)",
-          "केवल अध्यक्ष मुकदमा चला सकते हैं"
+          "सदन में मतदान हेतु रिश्वत को अनुच्छेद 105(2) और 194(2) से उन्मुक्ति जारी रहेगी",
+          "आपराधिक मुकदमा चलाने के लिए संबंधित सदन के अध्यक्ष की पूर्व अनुमति अनिवार्य है",
+          "अनुच्छेद 105(2) और 194(2) सांसदों/विधायकों को रिश्वत के मुकदमे से उन्मुक्ति नहीं देते",
+          "उन्मुक्ति केवल तभी लागू होगी जब सदस्य रिश्वत लेने के बाद वादे अनुसार मतदान करे"
         ]
       },
       "answer": 2,
@@ -1608,16 +1608,16 @@
       },
       "options": {
         "en": [
-          "Directly from Article 315 of the Constitution",
-          "Unlawful Activities (Prevention) Act solely",
-          "Lokpal Act only",
-          "Delhi Special Police Establishment (DSPE) Act, 1946"
+          "Central Vigilance Commission Act, 2003",
+          "Lokpal and Lokayuktas Act, 2013",
+          "Prevention of Corruption Act, 1988",
+          "Delhi Special Police Establishment Act, 1946"
         ],
         "hi": [
-          "संविधान के अनुच्छेद 315 से",
-          "केवल UAPA",
-          "केवल लोकपाल अधिनियम",
-          "दिल्ली विशेष पुलिस स्थापना (DSPE) अधिनियम, 1946"
+          "केंद्रीय सतर्कता आयोग अधिनियम, 2003",
+          "लोकपाल और लोकायुक्त अधिनियम, 2013",
+          "भ्रष्टाचार निवारण अधिनियम, 1988",
+          "दिल्ली विशेष पुलिस स्थापना अधिनियम, 1946"
         ]
       },
       "answer": 3,
@@ -1677,15 +1677,15 @@
       "options": {
         "en": [
           "Solid HTPB and Ammonium Perchlorate",
-          "Liquid Hydrogen (LH2 fuel at ~−253°C) and Liquid Oxygen (LOX oxidiser at ~−183°C)",
-          "Kerosene and Nitric Acid only",
-          "Enriched Uranium pellets"
+          "Liquid Hydrogen and Liquid Oxygen",
+          "Refined Kerosene and Liquid Oxygen",
+          "UDMH fuel and Nitrogen Tetroxide"
         ],
         "hi": [
-          "ठोस HTPB व अमोनियम परक्लोरेट",
-          "तरल हाइड्रोजन (~−253°C ईंधन) व तरल ऑक्सीजन (~−183°C ऑक्सीकारक)",
-          "मिट्टी का तेल व नाइट्रिक अम्ल",
-          "यूरेनियम"
+          "ठोस HTPB और अमोनियम परक्लोरेट",
+          "तरल हाइड्रोजन और तरल ऑक्सीजन",
+          "परिष्कृत केरोसिन और तरल ऑक्सीजन",
+          "UDMH ईंधन और नाइट्रोजन टेट्रॉक्साइड"
         ]
       },
       "answer": 1,
@@ -1710,16 +1710,16 @@
       },
       "options": {
         "en": [
-          "Cloning 10,000 Himalayan tigers",
-          "Replacing Aadhaar with blood groups",
-          "Whole-genome sequencing of 10,000 diverse healthy Indian individuals to build an indigenous population-specific genetic reference database for precision medicine",
-          "Growing wheat in Antarctica"
+          "Mapping staple crop genomes to accelerate drought-tolerant cereal breeding",
+          "Editing germline human embryos to eliminate inherited blood disorders statewide",
+          "Sequencing 10,000 diverse Indian genomes to build a precision-medicine database",
+          "Replacing clinical blood grouping with mandatory DNA profiling at district hospitals"
         ],
         "hi": [
-          "10,000 बाघों की क्लोनिंग",
-          "रक्त समूह से आधार बदलना",
-          "विविध भारतीय आबादी के 10,000 स्वस्थ नागरिकों का संपूर्ण जीनोम अनुक्रमण (Sequencing) कर सटीक चिकित्सा हेतु स्वदेशी आनुवंशिक डेटाबेस तैयार करना",
-          "अंटार्क्टिका में गेहूं उगाना"
+          "सूखा-सहिष्णु अनाज प्रजनन हेतु प्रमुख खाद्य फसलों के जीनोम का मानचित्रण",
+          "वंशानुगत रक्त विकार हटाने हेतु मानव भ्रूण के जर्मलाइन संपादन का कार्यक्रम",
+          "सटीक चिकित्सा डेटाबेस हेतु 10,000 विविध भारतीय नागरिकों की संपूर्ण जीनोम अनुक्रमण",
+          "जिला अस्पतालों में रक्त समूह परीक्षण के स्थान पर अनिवार्य डीएनए प्रोफाइलिंग"
         ]
       },
       "answer": 2,
@@ -1744,16 +1744,16 @@
       },
       "options": {
         "en": [
-          "They operate with zero uranium/thorium at 0°C",
-          "They explode safely like firecrackers",
-          "They float exclusively in mid-Pacific oceans without containment",
-          "Factory-prefabricated modular design reduces construction timelines/upfront capital, allows passive safety shutdowns without external power, and fits retiring coal-plant sites or industrial clusters"
+          "Small reactors operate without fissile fuel and require zero radiation shielding onsite",
+          "Modular designs replace statutory AERB oversight with self-certified private audits",
+          "Each unit generates above 1,500 MWe, eliminating the need for regional grid backups",
+          "Factory-built modules cut build time, add passive safety, and fit retiring coal sites"
         ],
         "hi": [
-          "ये बिना परमाणु ईंधन के चलते हैं",
-          "इन्हें किसी नियंत्रण कक्ष की जरूरत नहीं",
-          "ये केवल समुद्र में तैरते हैं",
-          "फैक्ट्री में निर्मित मॉड्यूलर डिजाइन से निर्माण समय व पूंजी घटती है, इनमें निष्क्रिय (Passive) सुरक्षा प्रणाली होती है और इन्हें पुराने कोयला संयंत्रों या औद्योगिक क्लस्टरों के पास स्थापित किया जा सकता है"
+          "छोटे रिएक्टर विखंडनीय ईंधन के बिना चलते हैं और उन्हें किसी विकिरण कवच की आवश्यकता नहीं",
+          "मॉड्यूलर डिज़ाइन AERB की वैधानिक निगरानी को निजी स्व-प्रमाणन से प्रतिस्थापित करते हैं",
+          "प्रत्येक इकाई 1,500 MWe से अधिक बिजली बनाती है, जिससे क्षेत्रीय ग्रिड बैकअप की जरूरत नहीं",
+          "फैक्ट्री-निर्मित मॉड्यूल निर्माण समय घटाते हैं, निष्क्रिय सुरक्षा देते हैं और पुराने कोयला स्थलों पर उपयुक्त हैं"
         ]
       },
       "answer": 3,
@@ -1778,16 +1778,16 @@
       },
       "options": {
         "en": [
-          "A harmless naturally occurring insect bacterium (Wolbachia) introduced into Aedes aegypti mosquitoes blocks viral replication inside the mosquito without harming humans or ecosystems",
-          "Wolbachia sprays toxic mercury over lakes",
-          "It edits human lung chromosomes",
-          "It eliminates rainstorms"
+          "An insect bacterium in Aedes aegypti blocks viral replication inside the mosquito",
+          "A genetically engineered fungus eliminates standing rainwater inside urban drains",
+          "An oral human vaccine blocks mosquito saliva proteins immediately after every bite",
+          "A targeted insecticide sterilizes male larvae without entering the insect microbiome"
         ],
         "hi": [
-          "Aedes aegypti मच्छरों में प्राकृतिक रूप से पाया जाने वाला हानिरहित जीवाणु 'वोलबाचिया' प्रवेशित करने पर मच्छर के भीतर डेंगू/जीका वायरस का गुणन अवरुद्ध हो जाता है",
-          "तालाबों में पारा छिड़कती है",
-          "मानव जीन बदलती है",
-          "बारिश रोकती है"
+          "Aedes aegypti में प्रविष्ट हानिरहित जीवाणु मच्छर के भीतर वायरस का गुणन रोकता है",
+          "आनुवंशिक रूप से संवर्धित कवक शहरी नालों में जमा वर्षा जल को नष्ट कर देता है",
+          "मौखिक मानव टीका प्रत्येक डंक के तुरंत बाद मच्छर की लार के प्रोटीन रोकता है",
+          "लक्षित कीटनाशक कीट माइक्रोबायोम में गए बिना केवल नर लार्वा को निष्क्रिय करता है"
         ]
       },
       "answer": 0,
@@ -1812,16 +1812,16 @@
       },
       "options": {
         "en": [
-          "Silicon Carbide brown bulbs",
-          "Gallium Nitride (GaN) efficient Blue LED",
-          "Liquid Mercury filaments",
-          "Vacuum Tungsten tubes"
+          "Silicon Carbide (SiC) Red Diode",
+          "Gallium Nitride (GaN) Blue LED",
+          "Organic Polymer (OLED) Green Cell",
+          "Gallium Arsenide (GaAs) IR Diode"
         ],
         "hi": [
-          "सिलिकॉन कार्बाइड",
-          "गैलियम नाइट्राइड (GaN) आधारित कुशल नीली LED",
-          "पारा तंतु",
-          "वैक्यूम टंगस्टन ट्यूब"
+          "सिलिकॉन कार्बाइड (SiC) लाल डायोड",
+          "गैलियम नाइट्राइड (GaN) नीली LED",
+          "ऑर्गेनिक पॉलीमर (OLED) हरा सेल",
+          "गैलियम आर्सेनाइड (GaAs) IR डायोड"
         ]
       },
       "answer": 1,
@@ -1846,16 +1846,16 @@
       },
       "options": {
         "en": [
-          "Hyperinflation forces interest rates above 30%",
-          "Commercial banks refuse all gold deposits",
-          "Short-term nominal interest rates are near zero, so further central bank money-supply expansion is simply hoarded as idle cash/liquidity rather than lowering rates or stimulating borrowing/investment",
-          "Tax revenues exceed GDP"
+          "Rapid hyperinflation drives policy rates higher while credit demand keeps surging",
+          "High reserve requirements stop banks from buying government bonds during recessions",
+          "Near-zero interest rates cause extra money supply to be held as idle cash",
+          "Falling tax collections force central banks to raise deposit rates above bond yields"
         ],
         "hi": [
-          "ब्याज दरें 30% से ऊपर चली जाती हैं",
-          "बैंक सोना अस्वीकार करते हैं",
-          "ब्याज दरें लगभग शून्य के निकट पहुंच जाती हैं, जिससे केंद्रीय बैंक द्वारा मुद्रा आपूर्ति बढ़ाने पर भी लोग/बैंक निवेश करने के बजाय नकदी अपने पास दबा लेते हैं और मौद्रिक नीति निष्प्रभावी हो जाती है",
-          "कर राजस्व जीडीपी से अधिक होता है"
+          "तेज अति-मुद्रास्फीति नीतिगत दरों को बढ़ाती है और ऋण माँग निरंतर बढ़ती रहती है",
+          "उच्च आरक्षित अनुपात मंदी के दौरान बैंकों को सरकारी बॉन्ड खरीदने से रोकते हैं",
+          "लगभग शून्य ब्याज दरों पर अतिरिक्त मुद्रा आपूर्ति निवेश के बजाय नकदी के रूप में जमा रहती है",
+          "घटते कर संग्रह केंद्रीय बैंकों को जमा दरें बॉन्ड यील्ड से ऊपर रखने को बाध्य करते हैं"
         ]
       },
       "answer": 2,
@@ -1880,16 +1880,16 @@
       },
       "options": {
         "en": [
-          "Private investment rises exponentially",
-          "Commercial banks stop charging interest",
-          "Exports double immediately",
-          "Heavy government borrowing absorbs finite loanable funds and pushes up market interest rates, squeezing out private corporate investment"
+          "Lower fiscal deficits raise bond yields and sharply reduce household savings",
+          "Higher private credit pushes government borrowing costs above inflation targets",
+          "Increased export subsidies replace domestic consumption inside open economies",
+          "Heavy public borrowing raises interest rates and squeezes private investment"
         ],
         "hi": [
-          "निजी निवेश तेजी से बढ़ता है",
-          "ब्याज दर शून्य हो जाती है",
-          "निर्यात दोगुना होता है",
-          "सरकार की भारी उधारी से उपलब्ध ऋण निधि सिमटती है और बाजार ब्याज दरें बढ़ती हैं, जिससे निजी कॉर्पोरेट निवेश हतोत्साहित/बाहर हो जाता है"
+          "कम राजकोषीय घाटा बॉन्ड यील्ड बढ़ाकर घरेलू बचत को तीव्रता से घटा देता है",
+          "अधिक निजी ऋण सरकारी उधारी की लागत को मुद्रास्फीति लक्ष्य से ऊपर धकेलता है",
+          "बढ़ी हुई निर्यात सब्सिडी खुली अर्थव्यवस्थाओं में घरेलू उपभोग का स्थान लेती है",
+          "भारी सरकारी उधारी ब्याज दरें बढ़ाती है और निजी कॉर्पोरेट निवेश को कम करती है"
         ]
       },
       "answer": 3,
@@ -1948,16 +1948,16 @@
       },
       "options": {
         "en": [
-          "Both lend solely to college students",
-          "NARCL (majority PSU-owned) acquires stressed legacy loans from banks via 15% cash + 85% Government-guaranteed Security Receipts, while IDRCL acts as the operational asset-management/turnaround agent",
-          "IDRCL prints sovereign currency",
-          "NARCL fixes repo rates"
+          "NARCL prints sovereign bonds for retail buyers; IDRCL sets quarterly repo targets",
+          "NARCL acquires bad loans via cash and guaranteed receipts; IDRCL manages resolution",
+          "IDRCL buys NPAs with equity swaps directly; NARCL supervises commercial bank KYC",
+          "Both entities lend directly to MSMEs and replace the Insolvency Code tribunals"
         ],
         "hi": [
-          "दोनों केवल छात्र ऋण देते हैं",
-          "NARCL (सरकारी बैंक बहुमत) 15% नकद व 85% सरकारी गारंटी वाले सिक्योरिटी रिसीट्स देकर बैंकों से फंसा कर्ज खरीदती है, जबकि IDRCL पेशेवर परिसंपत्ति प्रबंधन/वसूली एजेंट के रूप में कार्य करती है",
-          "IDRCL मुद्रा छापती है",
-          "NARCL रेपो दर तय करती है"
+          "NARCL खुदरा खरीदारों हेतु बॉन्ड छापती है; IDRCL तिमाही रेपो दर निर्धारित करती है",
+          "NARCL नकद व गारंटीड रिसीट्स से फंसा कर्ज खरीदती है; IDRCL परिसंपत्ति प्रबंधन करती है",
+          "IDRCL सीधे इक्विटी स्वैप से NPA खरीदती है; NARCL वाणिज्यिक बैंकों का KYC देखती है",
+          "दोनों इकाइयाँ सीधे MSME को ऋण देती हैं और दिवालिया न्यायाधिकरण का स्थान लेती हैं"
         ]
       },
       "answer": 1,
@@ -1982,16 +1982,16 @@
       },
       "options": {
         "en": [
-          "Mandatory migration to mega cities",
-          "Exemption from needing irrigation water",
-          "Aggregation of input purchases (seeds/fertilisers) and collective grading/storage/marketing of output to boost bargaining power and cut middlemen margins",
-          "Transfer of farmland ownership abroad"
+          "Mandatory land pooling converts smallholdings into state-owned corporate estates",
+          "Automatic exemption from quality grading standards inside regulated wholesale mandis",
+          "Collective input buying and output marketing boost farmer bargaining power",
+          "Guaranteed minimum export pricing regardless of global commodity market movements"
         ],
         "hi": [
-          "शहरों में अनिवार्य पलायन",
-          "सिंचाई से मुक्ति",
-          "बीज/खाद की सामूहिक खरीद व उपज के एकत्रीकरण, ग्रेडिंग व विपणन से मोलभाव की क्षमता बढ़ना तथा बिचौलियों की लागत कम होना",
-          "भूमि का विदेशी स्वामित्व"
+          "अनिवार्य भूमि एकीकरण छोटी जोतों को सरकारी कॉर्पोरेट संपदा में बदल देता है",
+          "विनियमित थोक मंडियों में गुणवत्ता ग्रेडिंग मानकों से स्वतः छूट प्राप्त होना",
+          "सामूहिक इनपुट खरीद व उपज विपणन से किसानों की मोलभाव क्षमता बढ़ती है",
+          "वैश्विक वस्तु बाजार के उतार-चढ़ाव की परवाह किए बिना सुनिश्चित न्यूनतम निर्यात मूल्य"
         ]
       },
       "answer": 2,
@@ -2050,16 +2050,16 @@
       },
       "options": {
         "en": [
-          "Finished imported goods attract LOWER customs duty than raw materials/intermediate inputs needed to manufacture them domestically, hurting local value-addition",
-          "Exports pay 100% penalty tax",
-          "Consumers get zero imported choices",
-          "Agricultural output freezes"
+          "Finished imports face lower duties than raw inputs, hurting domestic manufacturing",
+          "Raw inputs face zero customs duty while finished imports pay punitive tariff rates",
+          "Exported goods attract higher GST rates than identical items sold inside India",
+          "Intermediate components are banned whenever domestic factories seek tariff relief"
         ],
         "hi": [
-          "जब घरेलू निर्माण में प्रयुक्त कच्चे माल/मध्यवर्ती वस्तुओं पर आयात शुल्क तैयार आयातित अंतिम उत्पाद की तुलना में अधिक हो, जिससे घरेलू विनिर्माण हतोत्साहित होता है",
-          "निर्यात पर 100% दंड लगता है",
-          "आयात पूरी तरह रुक जाता है",
-          "कृषि रुक जाती है"
+          "तैयार आयात पर कच्चे माल से कम शुल्क लगता है, जिससे घरेलू विनिर्माण को नुकसान होता है",
+          "कच्चे माल पर शून्य शुल्क लगता है जबकि तैयार आयात पर दंडात्मक शुल्क लगाया जाता है",
+          "निर्यातित वस्तुओं पर भारत में बिकने वाले समान उत्पादों से अधिक जीएसटी लगता है",
+          "जब घरेलू कारखाने शुल्क राहत माँगते हैं तब मध्यवर्ती पुर्जों पर प्रतिबंध लग जाता है"
         ]
       },
       "answer": 0,
@@ -2084,16 +2084,16 @@
       },
       "options": {
         "en": [
-          "0 = Complete inequality; 1 = Complete equality",
-          "0 = Perfect equality (everyone earns the exact same share); 1 = Maximum/total inequality (one entity holds all income)",
-          "0 = Zero GDP; 1 = Zero inflation",
-          "Both represent unemployment rates"
+          "0 = Complete inequality; 1 = Perfect equality",
+          "0 = Perfect equality; 1 = Maximum inequality",
+          "0 = Zero inflation; 1 = Full employment",
+          "0 = Fiscal balance; 1 = Maximum deficit"
         ],
         "hi": [
           "0 = पूर्ण असमानता; 1 = पूर्ण समानता",
-          "0 = पूर्ण समानता (सभी की आय बराबर); 1 = पूर्ण असमानता (संपूर्ण आय एक ही व्यक्ति के पास)",
-          "0 = शून्य जीडीपी",
-          "बेरोजगारी दर"
+          "0 = पूर्ण समानता; 1 = अधिकतम असमानता",
+          "0 = शून्य मुद्रास्फीति; 1 = पूर्ण रोजगार",
+          "0 = राजकोषीय संतुलन; 1 = अधिकतम घाटा"
         ]
       },
       "answer": 1,
@@ -2118,16 +2118,16 @@
       },
       "options": {
         "en": [
-          "Import of crude oil",
-          "Crop pest attacks",
-          "Contagious bank runs and systemic financial panic across the wider banking system",
-          "Exchange rate printing errors"
+          "Sharp appreciation of the domestic rupee",
+          "Persistent surplus in current account",
+          "Contagious bank runs and systemic panic",
+          "Sudden surge in foreign direct inflows"
         ],
         "hi": [
-          "तेल आयात",
-          "फसल कीट हमला",
-          "बैंकिंग प्रणाली में 'बैंक रन' (जमाकर्ताओं द्वारा घबराहट में पैसा निकालना) और प्रणालीगत वित्तीय संकट को फैलने से रोकना",
-          "छपाई त्रुटि"
+          "घरेलू रुपये का तीव्र अधिमूल्यन",
+          "चालू खाते में निरंतर अधिशेष",
+          "व्यापक बैंक रन और प्रणालीगत वित्तीय घबराहट",
+          "प्रत्यक्ष विदेशी निवेश में अचानक उछाल"
         ]
       },
       "answer": 2,
@@ -2152,16 +2152,16 @@
       },
       "options": {
         "en": [
-          "Domestic state electricity subsidies",
-          "Small farmers selling vegetables in weekly haats",
-          "Retail UPI micro-payments under ₹500",
-          "Multinational enterprises artificially shifting profits to ultra-low-tax jurisdictions ('tax havens') to erode domestic corporate tax bases"
+          "State governments offering electricity subsidies to attract domestic textile units",
+          "Exporters claiming input tax credits against verified shipments of farm produce",
+          "Commercial banks adjusting deposit interest rates after domestic repo rate cuts",
+          "Multinationals shifting profits to low-tax havens to erode domestic tax bases"
         ],
         "hi": [
-          "बिजली सब्सिडी",
-          "साप्ताहिक हाट में सब्जी बिक्री",
-          "छोटे UPI भुगतान",
-          "बहुराष्ट्रीय कंपनियों द्वारा कर से बचने हेतु अपने मुनाफे को कृत्रिम रूप से 'टैक्स हेवन' (शून्य/अति-न्यून कर देशों) में स्थानांतरित करना"
+          "घरेलू कपड़ा इकाइयों को आकर्षित करने हेतु राज्यों द्वारा बिजली सब्सिडी देना",
+          "सत्यापित कृषि निर्यात पर निर्यातकों द्वारा इनपुट टैक्स क्रेडिट का दावा करना",
+          "रेपो दर कटौती के बाद वाणिज्यिक बैंकों द्वारा जमा ब्याज दरों में संशोधन करना",
+          "बहुराष्ट्रीय कंपनियों द्वारा लाभ को कम-कर देशों में भेजकर घरेलू कर आधार घटाना"
         ]
       },
       "answer": 3,
@@ -2186,16 +2186,16 @@
       },
       "options": {
         "en": [
-          "They allow banks that over-achieve PSL targets to sell shortfall-covering certificates to banks that fell short — WITHOUT transferring the actual underlying loan assets/credit risk",
-          "They convert equity shares into farm tractors",
-          "They abolish KYC requirements completely",
-          "They insure gold mines abroad"
+          "Surplus PSL banks sell certificates to deficit banks without transferring loans",
+          "Deficit banks transfer actual farm loans permanently to regional rural banks",
+          "Non-bank lenders issue tax-free bonds to waive priority-sector lending quotas",
+          "Cooperative banks securitize gold reserves to satisfy quarterly CRR obligations"
         ],
         "hi": [
-          "जिन बैंकों ने PSL लक्ष्य से अधिक ऋण दिया है, वे कम ऋण वाले बैंकों को बिना मूल ऋण/जोखिम हस्तांतरित किए प्रमाणपत्र बेचकर लक्ष्य पूर्ति में मदद करते हैं",
-          "इक्विटी को ट्रैक्टर में बदलते हैं",
-          "KYC हटाते हैं",
-          "सोने की खदान का बीमा"
+          "अधिशेष PSL बैंक बिना ऋण हस्तांतरित किए कमी वाले बैंकों को प्रमाणपत्र बेचते हैं",
+          "कमी वाले बैंक वास्तविक कृषि ऋण स्थायी रूप से क्षेत्रीय ग्रामीण बैंकों को सौंपते हैं",
+          "गैर-बैंकिंग ऋणदाता प्राथमिकता-क्षेत्र कोटा माफ़ करने हेतु कर-मुक्त बॉन्ड जारी करते हैं",
+          "सहकारी बैंक तिमाही CRR दायित्व पूरा करने हेतु स्वर्ण भंडार का प्रतिभूतिकरण करते हैं"
         ]
       },
       "answer": 0,
@@ -2220,16 +2220,16 @@
       },
       "options": {
         "en": [
-          "Provides high-interest unsecured payday loans directly",
-          "Acts as a consent-based encrypted 'data blind' conduit enabling individuals/MSMEs to securely share verified financial data from banks/GST/tax to lenders for fast cash-flow underwriting without storing or reading the data",
-          "Prints physical cheque books",
-          "Regulates mutual fund IPO pricing"
+          "Digital lender providing unsecured short-term credit directly to rural households",
+          "Encrypted consent-based conduit sharing financial data without storing or reading it",
+          "Credit bureau assigning permanent risk scores to borrowers using social media posts",
+          "Public clearinghouse replacing commercial banks for cheque and RTGS settlements"
         ],
         "hi": [
-          "उच्च ब्याज पर असुरक्षित कर्ज देना",
-          "उपयोगकर्ता की स्पष्ट सहमति (Consent) पर आधारित एन्क्रिप्टेड डिजिटल डेटा मध्यस्थ के रूप में सुरक्षित वित्तीय डेटा साझा करना (बिना डेटा पढ़े या संग्रहित किए)",
-          "चेक बुक छापना",
-          "म्यूचुअल फंड IPO तय करना"
+          "ग्रामीण परिवारों को सीधे असुरक्षित अल्पकालिक ऋण प्रदान करने वाला डिजिटल ऋणदाता",
+          "डेटा संग्रहित या पढ़े बिना सहमति-आधारित एन्क्रिप्टेड माध्यम से वित्तीय डेटा साझा करना",
+          "सोशल मीडिया पोस्ट से उधारकर्ताओं को स्थायी जोखिम स्कोर देने वाला क्रेडिट ब्यूरो",
+          "चेक और RTGS निपटान हेतु वाणिज्यिक बैंकों की जगह लेने वाला सार्वजनिक क्लियरिंगहाउस"
         ]
       },
       "answer": 1,
@@ -2254,16 +2254,16 @@
       },
       "options": {
         "en": [
-          "High growth with falling prices (deflation)",
-          "Zero inflation with 12% GDP growth",
-          "Persistent high inflation occurring SIMULTANEOUSLY with stagnant/slow economic growth and high unemployment",
-          "Pure agricultural surplus"
+          "Rapid GDP expansion alongside falling consumer prices and deflation",
+          "Low steady inflation alongside shrinking fiscal and trade deficits",
+          "High inflation alongside stagnant growth and rising unemployment",
+          "High industrial output alongside zero wage growth and full employment"
         ],
         "hi": [
-          "तेज विकास के साथ कीमतों में गिरावट",
-          "शून्य मुद्रास्फीति के साथ 12% वृद्धि",
-          "धीमी/स्थिर आर्थिक वृद्धि और उच्च बेरोजगारी के साथ-साथ लगातार उच्च मुद्रास्फीति बने रहना",
-          "अतिरिक्त कृषि उपज"
+          "गिरती उपभोक्ता कीमतों और अपस्फीति के साथ तीव्र जीडीपी विस्तार",
+          "घटते राजकोषीय और व्यापार घाटे के साथ कम एवं स्थिर मुद्रास्फीति",
+          "स्थिर/धीमी वृद्धि और बढ़ती बेरोजगारी के साथ उच्च मुद्रास्फीति",
+          "शून्य वेतन वृद्धि और पूर्ण रोजगार के साथ उच्च औद्योगिक उत्पादन"
         ]
       },
       "answer": 2,
@@ -2288,16 +2288,16 @@
       },
       "options": {
         "en": [
-          "IBRD (International Bank for Reconstruction and Development)",
-          "IDA (International Development Association)",
-          "IFC (International Finance Corporation)",
-          "ICSID (International Centre for Settlement of Investment Disputes)"
+          "IBRD (Development Lending Bank)",
+          "IDA (Concessional Lending Arm)",
+          "IFC (Private Sector Finance Arm)",
+          "ICSID (Dispute Settlement Centre)"
         ],
         "hi": [
-          "IBRD",
-          "IDA",
-          "IFC",
-          "ICSID (अंतरराष्ट्रीय निवेश विवाद निपटान केंद्र)"
+          "IBRD (विकास ऋण बैंक)",
+          "IDA (रियायती ऋण इकाई)",
+          "IFC (निजी क्षेत्र वित्त इकाई)",
+          "ICSID (निवेश विवाद निपटान केंद्र)"
         ]
       },
       "answer": 3,
@@ -2362,10 +2362,10 @@
           "Morocco and Botswana"
         ],
         "hi": [
-          "केन्या व तंजानिया",
+          "केन्या और तंजानिया",
           "नामीबिया और दक्षिण अफ्रीका",
-          "इथियोपिया व मिस्र",
-          "मोरक्को व बोत्सवाना"
+          "इथियोपिया और मिस्र",
+          "मोरक्को और बोत्सवाना"
         ]
       },
       "answer": 1,
@@ -2390,16 +2390,16 @@
       },
       "options": {
         "en": [
-          "Stopping all fish migration downstream permanently",
-          "Diverting 100% of river flow into coal mines",
-          "A minimum continuous quantity and seasonal regime of water release necessary to sustain aquatic biodiversity, river morphology, self-purification, and downstream ecosystems",
-          "Replacing freshwater with brackish seawater"
+          "Full diversion of dry-season river flow into regional thermal cooling towers",
+          "Uniform constant discharge year-round removing natural monsoon flood pulses",
+          "Minimum seasonal water release sustaining aquatic life and river ecosystems",
+          "Release of reservoir water solely for commercial navigation during winter"
         ],
         "hi": [
-          "मछली प्रवास पूर्णतः रोकना",
-          "कोयला खदानों को सारा जल देना",
-          "जलीय जैवविविधता, नदी की आकृति, स्व-शुद्धीकरण क्षमता और नदी पारिस्थितिकी को जीवित रखने हेतु बांध से न्यूनतम निरंतर जल प्रवाह जारी रखना",
-          "मीठे जल को खारा बनाना"
+          "शुष्क मौसम के संपूर्ण नदी प्रवाह को तापीय कूलिंग टावरों की ओर मोड़ना",
+          "प्राकृतिक मानसून प्रवाह को हटाकर वर्ष भर एकसमान स्थिर जल निकासी करना",
+          "जलीय जीवन व नदी पारिस्थितिकी तंत्र को बनाए रखने हेतु न्यूनतम मौसमी जल प्रवाह",
+          "केवल शीतकालीन व्यावसायिक नौवहन के लिए जलाशय का पानी छोड़ना"
         ]
       },
       "answer": 2,
@@ -2424,16 +2424,16 @@
       },
       "options": {
         "en": [
-          "It pollinates cactus flowers exclusively in Thar Desert",
-          "It survives only inside eucalyptus monocultures",
-          "It nests solely in urban concrete rooftops",
-          "It feeds on large canopy fruits (wild figs/nutmegs) and disperses viable intact seeds across kilometres while requiring giant mature old-growth hollow trees for cavity nesting"
+          "Pollinates alpine conifers exclusively along upper Himalayan snowlines",
+          "Controls aquatic algae blooms by feeding strictly inside shallow wetlands",
+          "Stabilizes coastal sand dunes by nesting inside underground tidal burrows",
+          "Disperses large canopy-tree seeds and nests in old-growth hollow trees"
         ],
         "hi": [
-          "यह थार मरुस्थल में कैक्टस उगाता है",
-          "यह केवल यूकेलिप्टस बागानों में रहता है",
-          "यह शहरी छतों पर घोंसला बनाता है",
-          "यह बड़े जंगली फलों के बीजों का मीलों दूर प्रसार करता है और घोंसले बनाने के लिए केवल विशाल परिपक्व प्राचीन वृक्षों के कोटरों पर निर्भर रहता है"
+          "ऊपरी हिमालयी हिमरेखा के पास केवल अल्पाइन शंकुधारी पेड़ों का परागण करता है",
+          "केवल उथली आर्द्रभूमियों में रहकर जलीय शैवाल के फैलाव को नियंत्रित करता है",
+          "तटीय ज्वारीय बिलों में घोंसला बनाकर समुद्री रेत के टीलों को स्थिर करता है",
+          "बड़े वृक्षों के बीज फैलाता है और पुराने खोखले पेड़ों में घोंसला बनाता है"
         ]
       },
       "answer": 3,
@@ -2458,16 +2458,16 @@
       },
       "options": {
         "en": [
-          "State Wetland Authority (chaired by State Environment Minister)",
-          "Securities and Exchange Board of India",
-          "National Highways Authority of India",
-          "Comptroller and Auditor General"
+          "State Wetland Authority",
+          "National Green Tribunal",
+          "Central Pollution Control Board",
+          "National Biodiversity Authority"
         ],
         "hi": [
-          "राज्य आर्द्रभूमि प्राधिकरण (State Wetland Authority — राज्य पर्यावरण मंत्री की अध्यक्षता में)",
-          "सेबी",
-          "NHAI",
-          "CAG"
+          "राज्य आर्द्रभूमि प्राधिकरण",
+          "राष्ट्रीय हरित अधिकरण (NGT)",
+          "केंद्रीय प्रदूषण नियंत्रण बोर्ड",
+          "राष्ट्रीय जैव विविधता प्राधिकरण"
         ]
       },
       "answer": 0,
@@ -2492,16 +2492,16 @@
       },
       "options": {
         "en": [
-          "Seawater becomes strongly alkaline (pH jumps to 11)",
-          "CO2 reacts with water to form carbonic acid (lowering ocean pH) and consumes carbonate ions (CO3^2-), making it harder for corals, oysters, and pteropods to build calcium carbonate shells",
-          "Ocean water freezes into methane crystals",
-          "Dissolved nitrogen triples"
+          "CO2 raises ocean pH rapidly, accelerating coral skeleton buildup worldwide",
+          "CO2 lowers ocean pH and reduces carbonate ions needed for calcifying shells",
+          "CO2 increases dissolved oxygen levels, suffocating deep-sea cold-water reefs",
+          "CO2 converts surface seawater into freshwater near polar continental shelves"
         ],
         "hi": [
-          "समुद्री जल अत्यधिक क्षारीय हो जाता है",
-          "CO2 जल से मिलकर कार्बोनिक अम्ल बनाता है (pH घटता है) और कार्बोनेट आयनों की उपलब्धता घटती है, जिससे प्रवाळ व शंख-सीप जीवों के कैल्शियम कार्बोनेट कवच निर्माण में बाधा आती है",
-          "समुद्र जम जाता है",
-          "नाइट्रोजन तिगुनी होती है"
+          "CO2 समुद्री pH को तेजी से बढ़ाकर विश्व भर में प्रवाल कंकाल निर्माण तेज करता है",
+          "CO2 समुद्री pH घटाकर कवच निर्माण हेतु आवश्यक कार्बोनेट आयनों को कम करता है",
+          "CO2 घुली ऑक्सीजन की मात्रा बढ़ाकर गहरे समुद्र की चट्टानों को प्रभावित करता है",
+          "CO2 ध्रुवीय महाद्वीपीय शेल्फ के पास समुद्री जल को मीठे पानी में बदल देता है"
         ]
       },
       "answer": 1,
@@ -2594,16 +2594,16 @@
       },
       "options": {
         "en": [
-          "Habitat loss & fragmentation, Over-exploitation, Invasive alien species, and Co-extinctions",
-          "Solar eclipses, tides, winds, and frost",
-          "Earthquakes, tornadoes, asteroids, and auroras",
-          "Rainforests, rivers, estuaries, and reefs"
+          "Habitat loss, Over-exploitation, Invasive species, Co-extinctions",
+          "Solar flares, Ocean tides, Plate drift, Glacial retreat",
+          "Deforestation, Soil salinity, Urban sprawl, Noise pollution",
+          "Acid rain, Ozone thinning, Light pollution, Coral bleaching"
         ],
         "hi": [
-          "आवास क्षति एवं विखंडन, अति-दोहन, आक्रामक विदेशी प्रजातियां और सह-विलुप्तिकरण (Co-extinctions)",
-          "सूर्य ग्रहण, ज्वार, पवनें और पाला",
-          "भूकंप, बवंडर व उल्का",
-          "वर्षावन व नदियां"
+          "आवास क्षति, अति-दोहन, आक्रामक प्रजातियाँ और सह-विलुप्ति",
+          "सौर ज्वालाएँ, समुद्री ज्वार, प्लेट गति और हिमनद वापसी",
+          "वनों की कटाई, मृदा लवणता, शहरी फैलाव और ध्वनि प्रदूषण",
+          "अम्लीय वर्षा, ओज़ोन क्षरण, प्रकाश प्रदूषण और प्रवाल विरंजन"
         ]
       },
       "answer": 0,
@@ -2628,16 +2628,16 @@
       },
       "options": {
         "en": [
-          "They grow fastest inside petrol exhaust pipes",
-          "They absorb Sulphur Dioxide (SO2) and heavy metals directly across their thallus without protective cuticles, dying out quickly in SO2-polluted cities",
-          "They eat particulate plastic daily",
-          "They only live indoors"
+          "Their deep taproots accumulate groundwater nitrates over several decades",
+          "They absorb SO2 and heavy metals directly due to lacking a protective cuticle",
+          "They thrive mainly in high-sulphur industrial zones while dying in clean air",
+          "They convert airborne particulate dust into edible sugars during dry winters"
         ],
         "hi": [
-          "पेट्रोल धुएं में बढ़ते हैं",
-          "इनमें सुरक्षात्मक आवरण न होने से ये सीधे वायु से सल्फर डाइऑक्साइड (SO2) सोख लेते हैं और SO2-प्रदूषित क्षेत्रों में तेजी से समाप्त हो जाते हैं",
-          "प्लास्टिक खाते हैं",
-          "केवल घरों में उगते हैं"
+          "उनकी गहरी जड़ें कई दशकों तक भूजल के नाइट्रेट को संचित करती रहती हैं",
+          "सुरक्षात्मक क्यूटिकल न होने से ये SO2 और भारी धातुएँ सीधे अवशोषित करते हैं",
+          "ये स्वच्छ हवा में मर जाते हैं और उच्च-सल्फर औद्योगिक क्षेत्रों में पनपते हैं",
+          "ये शुष्क सर्दियों के दौरान वायुजनित धूल को खाद्य शर्करा में बदल देते हैं"
         ]
       },
       "answer": 1,
@@ -2696,16 +2696,16 @@
       },
       "options": {
         "en": [
-          "Coal stove distribution",
-          "Mandatory disconnection from electricity DISCOM grid forever",
-          "Diesel generator rebates",
-          "Central capital subsidy up to ₹78,000 for 3 kW+ rooftop solar (via National Portal) paired with up to 300 units free monthly power generation and net-metering surplus feed-in"
+          "Complete waiver of electricity bills for industrial factories using grid power",
+          "Mandatory battery storage subsidies strictly limited to rural diesel generators",
+          "Direct annual cash grants for households purchasing imported solar lanterns",
+          "Up to ₹78,000 subsidy for 3 kW+ rooftop solar and 300 free monthly units"
         ],
         "hi": [
-          "कोयला चूल्हा वितरण",
-          "ग्रिड से स्थायी विच्छेदन",
-          "डीजल जनरेटर छूट",
-          "3 kW+ तक ₹78,000 तक केंद्रीय सब्सिडी, प्रतिमाह 300 यूनिट तक मुफ्त बिजली का लाभ और अतिरिक्त बिजली ग्रिड में बेचने की सुविधा"
+          "ग्रिड बिजली का उपयोग करने वाले औद्योगिक कारखानों के बिजली बिल की पूर्ण माफ़ी",
+          "केवल ग्रामीण डीजल जनरेटरों तक सीमित अनिवार्य बैटरी भंडारण सब्सिडी",
+          "आयातित सौर लालटेन खरीदने वाले परिवारों को सीधा वार्षिक नकद अनुदान",
+          "3 kW+ रूफटॉप सोलर पर ₹78,000 तक सब्सिडी और 300 यूनिट तक मुफ्त बिजली"
         ]
       },
       "answer": 3,
@@ -2730,16 +2730,16 @@
       },
       "options": {
         "en": [
-          "Conservation and sustainable use of Marine Biological Diversity of Areas Beyond National Jurisdiction (BBNJ — international high seas ~64% of global oceans)",
-          "Private river canals inside cities",
-          "Territorial airspace above capitals",
-          "Articulating Exclusive Economic Zones solely for submarines"
+          "Conservation and sustainable use of marine biodiversity beyond national jurisdiction",
+          "Exclusive regulation of deep-sea oil drilling within territorial coastal waters",
+          "Mandatory phase-out of commercial container shipping across the Indian Ocean",
+          "Joint management of transboundary freshwater rivers shared by neighbouring states"
         ],
         "hi": [
-          "राष्ट्रीय अधिकार क्षेत्र से परे के क्षेत्रों (High Seas — वैश्विक महासागर का ~64%) की समुद्री जैवविविधता का संरक्षण, समुद्री आनुवंशिक संसाधनों का न्यायसंगत साझाकरण व समुद्री संरक्षित क्षेत्र",
-          "शहरी नहरें",
-          "वायु क्षेत्र",
-          "केवल पनडुब्बी मार्ग"
+          "राष्ट्रीय अधिकार क्षेत्र से परे समुद्री जैव विविधता का संरक्षण व सतत उपयोग",
+          "प्रादेशिक तटीय जल के भीतर गहरे समुद्र के तेल खनन का विशेष विनियमन",
+          "हिंद महासागर में वाणिज्यिक कंटेनर जहाजों की चरणबद्ध समाप्ति का प्रावधान",
+          "पड़ोसी देशों द्वारा साझा सीमा-पार मीठे पानी की नदियों का संयुक्त प्रबंधन"
         ]
       },
       "answer": 0,
@@ -2764,16 +2764,16 @@
       },
       "options": {
         "en": [
-          "Gold coinage weights",
-          "Community-protected Sacred Groves preserving relict endemic flora/fauna out of spiritual reverence",
-          "Terrace rice varieties",
-          "Ancient bronze weapons"
+          "Traditional stepwell systems used for desert rainwater storage",
+          "Community-protected sacred groves preserving endemic flora",
+          "High-altitude pastoral meadows managed under village commons",
+          "Coastal tidal embankments protecting paddy from saltwater entry"
         ],
         "hi": [
-          "सोने के सिक्कों का वजन",
-          "धार्मिक व सांस्कृतिक आस्था से समुदायों द्वारा संरक्षित 'पवित्र उपवन' (Sacred Groves)",
-          "चावल की किस्में",
-          "कांस्य हथियार"
+          "मरुस्थल में वर्षा जल भंडारण हेतु पारंपरिक बावड़ी प्रणालियाँ",
+          "समुदाय-संरक्षित पवित्र उपवन जो स्थानीय वनस्पतियाँ बचाते हैं",
+          "ग्राम सामुदायिक नियंत्रण वाले उच्च-ऊँचाई के चरागाह क्षेत्र",
+          "खारे पानी को धान के खेतों में जाने से रोकने वाले तटीय बांध"
         ]
       },
       "answer": 1,
@@ -2832,16 +2832,16 @@
       },
       "options": {
         "en": [
-          "Insure private fossil-fuel oil tankers",
-          "Fund Antarctic mineral drilling",
-          "Replace all domestic agriculture subsidies",
-          "Provide financial assistance to developing countries particularly vulnerable to irreversible climate-change harms (both extreme disasters and slow-onset sea-level rise/desertification)"
+          "Concessional export credits for developed nations building LNG import terminals",
+          "Mandatory carbon border levies imposed on all agricultural imports from Asia",
+          "Direct subsidies compensating fossil-fuel producers for stranded coal reserves",
+          "Financial aid to vulnerable developing nations for irreversible climate damage"
         ],
         "hi": [
-          "तेल टैंकरों का बीमा करना",
-          "अंटार्क्टिक खनन",
-          "कृषि सब्सिडी समाप्त करना",
-          "जलवायु परिवर्तन के अपरिवर्तनीय दुष्प्रभावों (चरम आपदाओं व समुद्र स्तर वृद्धि) से सर्वाधिक प्रभावित विकासशील देशों को वित्तीय सहायता देना"
+          "LNG आयात टर्मिनल बनाने वाले विकसित देशों हेतु रियायती निर्यात ऋण",
+          "एशिया से होने वाले सभी कृषि आयात पर लगाया जाने वाला अनिवार्य कार्बन कर",
+          "फंसे हुए कोयला भंडारों की भरपाई हेतु जीवाश्म-ईंधन उत्पादकों को सब्सिडी",
+          "संवेदनशील विकासशील देशों को अपरिवर्तनीय जलवायु क्षति हेतु वित्तीय सहायता"
         ]
       },
       "answer": 3,
@@ -2866,16 +2866,16 @@
       },
       "options": {
         "en": [
-          "Because cosmic expansion stretches (cosmologically redshifts) ancient ultraviolet/visible light from the early universe into infrared wavelengths, AND infrared penetrates dense cosmic dust clouds",
-          "Infrared passes cleanly through Earth's core",
-          "Visible light does not exist in space",
-          "Infrared travels faster than light"
+          "Cosmic expansion redshifts ancient UV/visible light into infrared wavelengths",
+          "Visible light is absorbed completely by Earth’s upper atmosphere before orbit",
+          "Infrared waves travel faster than visible light across expanding galaxy clusters",
+          "Early stars emitted solely X-ray pulses that cool into radio waves in space"
         ],
         "hi": [
-          "क्योंकि ब्रह्मांड के विस्तार (Cosmological Redshift) से प्राचीन आकाशगंगाओं का प्रकाश अवरक्त तरंगों में खिंच जाता है और अवरक्त किरणें घने ब्रह्मांडीय धूल के बादलों को भेद पाती हैं",
-          "अवरक्त किरणें पृथ्वी के आर-पार जाती हैं",
-          "अंतरिक्ष में दृश्य प्रकाश नहीं होता",
-          "अवरक्त तेज चलता है"
+          "ब्रह्मांडीय विस्तार प्राचीन प्रकाश को रेडशिफ्ट करके अवरक्त तरंगों में बदल देता है",
+          "पृथ्वी का ऊपरी वायुमंडल कक्षा में पहुँचने से पहले ही दृश्य प्रकाश सोख लेता है",
+          "फैलते आकाशगंगा समूहों में अवरक्त तरंगें दृश्य प्रकाश से अधिक तेज चलती हैं",
+          "प्रारंभिक तारे केवल एक्स-रे उत्सर्जित करते थे जो अंतरिक्ष में रेडियो तरंग बनती हैं"
         ]
       },
       "answer": 0,
@@ -2900,16 +2900,16 @@
       },
       "options": {
         "en": [
-          "The donor supplies 99% of nuclear chromosomes",
-          "Nuclear chromosomes (99.9% traits: appearance, height, intellect) come solely from the intended parents, while only the defective cytoplasmic mitochondria (inherited solely via the mother) are replaced with healthy donor mitochondria",
-          "Bacteria replace cell nuclei",
-          "Mitochondria reside inside fathers' blood plasma only"
+          "The donor provides nuclear chromosomes while parents contribute egg cytoplasm",
+          "Nuclear DNA comes from intended parents; only defective mitochondria are replaced",
+          "Mitochondrial genes are inherited solely from the father across human generations",
+          "Synthetic bacterial DNA replaces both maternal and paternal chromosomes equally"
         ],
         "hi": [
-          "दाता 99% गुणसूत्र देता है",
-          "शिशु के 99.9% नाभिकीय गुणसूत्र (रूप, कद आदि) माता-पिता से आते हैं; केवल माता से संचरित होने वाले दोषपूर्ण कोशिकाद्रव्यी माइटोकॉन्ड्रिया को स्वस्थ दाता माइटोकॉन्ड्रिया से बदला जाता है",
-          "जीवाणु नाभिक बदलते हैं",
-          "माइटोकॉन्ड्रिया केवल पिता से आते हैं"
+          "दाता नाभिकीय गुणसूत्र देता है जबकि माता-पिता केवल अंड कोशिकाद्रव्य देते हैं",
+          "नाभिकीय डीएनए वास्तविक माता-पिता से आता है; केवल दोषपूर्ण माइटोकॉन्ड्रिया बदला जाता है",
+          "माइटोकॉन्ड्रियल जीन मानव पीढ़ियों में केवल पिता से संतान को विरासत में मिलते हैं",
+          "कृत्रिम जीवाणु डीएनए माता और पिता दोनों के गुणसूत्रों को समान रूप से बदल देता है"
         ]
       },
       "answer": 1,
@@ -2934,16 +2934,16 @@
       },
       "options": {
         "en": [
-          "Because photons carry steel locks",
-          "Because fibre cables burn intruders",
-          "Under quantum mechanics, any unauthorised measurement/interception of quantum photon states inevitably disturbs their state (No-Cloning & Wavefunction Collapse), immediately alerting sender and receiver",
-          "Because messages have zero encryption keys"
+          "Quantum photons carry classical AES keys stored inside optical fibre repeaters",
+          "Satellite links physically block unauthorized receivers from detecting radio waves",
+          "Any interception disturbs photon quantum states, alerting sender and receiver",
+          "Entangled signals transmit data faster than light, bypassing interception windows"
         ],
         "hi": [
-          "फोटॉन में लोहे के ताले होते हैं",
-          "केबल जल जाते हैं",
-          "क्वांटम यांत्रिकी के अनुसार किसी फोटॉन की अनधिकृत माप/ताकझांक उसकी क्वांटम अवस्था को तुरंत विकृत कर देती है, जिससे प्रेषक व प्राप्तकर्ता को जासूसी की तत्काल भनक लग जाती है",
-          "कोई कुंजी नहीं होती"
+          "क्वांटम फोटॉन ऑप्टिकल फाइबर रिपीटर के भीतर संग्रहीत पारंपरिक AES कुंजियाँ ले जाते हैं",
+          "उपग्रह लिंक अनधिकृत रिसीवरों को रेडियो तरंगों का पता लगाने से भौतिक रूप से रोकते हैं",
+          "किसी भी अवरोधन से फोटॉन की क्वांटम अवस्था बदलती है और प्रेषक-प्राप्तकर्ता को पता चलता है",
+          "उलझे हुए सिग्नल प्रकाश से तेज डेटा भेजकर अवरोधन की समय-सीमा को पार कर जाते हैं"
         ]
       },
       "answer": 2,
@@ -2968,16 +2968,16 @@
       },
       "options": {
         "en": [
-          "Beneficial marine seaweeds",
-          "Fungus-killing chemical sprays",
-          "Synthetic heavy metal nanoparticles",
-          "Viruses that specifically infect, replicate inside, and lyse target bacteria without infecting human cells or wiping out beneficial gut flora indiscriminately"
+          "Broad-spectrum antibiotics derived synthetically from marine algae",
+          "Soil fungi that stimulate rapid plant root nitrogen fixation",
+          "Beneficial human proteins that neutralize viral toxins in plasma",
+          "Viruses that specifically infect and destroy targeted bacteria"
         ],
         "hi": [
-          "समुद्री शैवाल",
-          "फफूंदनाशक रसायन",
-          "धातु नैनोकण",
-          "ऐसे विषाणु (Viruses) जो मानव कोशिकाओं या लाभदायक आंत जीवाणुओं को नुकसान पहुंचाए बिना विशिष्ट रोगजनक जीवाणुओं को संक्रमित कर नष्ट करते हैं"
+          "समुद्री शैवाल से कृत्रिम रूप से प्राप्त व्यापक-स्पेक्ट्रम एंटीबायोटिक",
+          "मृदा कवक जो पौधों की जड़ों में तीव्र नाइट्रोजन स्थिरीकरण बढ़ाते हैं",
+          "लाभदायक मानव प्रोटीन जो प्लाज्मा में वायरल विषाक्त पदार्थों को निष्क्रिय करते हैं",
+          "ऐसे वायरस जो केवल लक्षित जीवाणुओं को संक्रमित कर नष्ट करते हैं"
         ]
       },
       "answer": 3,
@@ -3002,16 +3002,16 @@
       },
       "options": {
         "en": [
-          "LiDAR emits rapid laser pulses whose later returns penetrate tiny gaps between leaves, accurately separating canopy height from bare-earth 3D elevation models even below dense jungle",
-          "LiDAR uses loud sonar waves in outer space",
-          "LiDAR dissolves forest leaves chemically",
-          "LiDAR only works underground in mines"
+          "Laser returns pierce canopy gaps to map bare-earth 3D elevation",
+          "Thermal radar signals penetrate rock strata to map deep aquifers",
+          "Passive optical sensors reconstruct terrain solely from leaf colour",
+          "Acoustic sonar pulses bounce off cloud layers to measure rainfall"
         ],
         "hi": [
-          "LiDAR तेज लेजर स्पंद भेजती है जो पत्तों के सूक्ष्म अंतरालों से गुजरकर वन छतरी व नीचे की वास्तविक 3D भूमि सतह का सटीक मॉडल बनाती है",
-          "सोनार का उपयोग करती है",
-          "पत्ते हटा देती है",
-          "केवल खदान में चलती है"
+          "लेज़र किरणें पत्तियों के बीच से गुजरकर भूमि का सटीक 3D मॉडल बनाती हैं",
+          "तापीय रडार सिग्नल चट्टानों को भेदकर गहरे जलभृतों का मानचित्र बनाते हैं",
+          "निष्क्रिय ऑप्टिकल सेंसर केवल पत्तियों के रंग से भू-आकृति बनाते हैं",
+          "ध्वनिक सोनार तरंगें बादलों से टकराकर वर्षा की मात्रा मापती हैं"
         ]
       },
       "answer": 0,
@@ -3106,16 +3106,16 @@
       },
       "options": {
         "en": [
-          "All indirect tax collections to zero",
-          "Agricultural exports to zero",
-          "Foreign tourist arrivals",
-          "Central Government Debt-to-GDP ratio over a multi-year glide path toward ~50%±1% by FY 2030–31"
+          "Revenue deficit elimination under a fixed one-year cap",
+          "Primary surplus equivalent to 5% of nominal GDP yearly",
+          "External sovereign debt capped at zero across all sectors",
+          "Central Debt-to-GDP ratio toward ~50%±1% by FY 2030–31"
         ],
         "hi": [
-          "अप्रत्यक्ष कर समाप्त करने पर",
-          "कृषि निर्यात शून्य करने पर",
-          "विदेशी पर्यटन रोकने पर",
-          "2030–31 तक केंद्र सरकार के ऋण-जीडीपी अनुपात (Debt-to-GDP) को क्रमिक रूप से लगभग 50%±1% तक लाने पर"
+          "एक-वर्षीय निश्चित सीमा के भीतर राजस्व घाटे का पूर्ण उन्मूलन",
+          "प्रतिवर्ष नाममात्र जीडीपी के 5% के बराबर प्राथमिक अधिशेष",
+          "सभी क्षेत्रों में बाहरी संप्रभु ऋण को शून्य पर सीमित करना",
+          "2030–31 तक केंद्र का ऋण-जीडीपी अनुपात लगभग 50%±1% तक लाना"
         ]
       },
       "answer": 3,
@@ -3141,16 +3141,16 @@
       },
       "options": {
         "en": [
-          "The President of India, who causes it (with a memorandum explaining any non-acceptance of advice) to be laid before each House of Parliament",
-          "The Prime Minister's Office",
-          "The Chief Justice of India",
-          "The Speaker of Lok Sabha directly"
+          "President of India",
+          "Prime Minister of India",
+          "Speaker of the Lok Sabha",
+          "Chief Justice of India"
         ],
         "hi": [
-          "भारत के राष्ट्रपति को, जो सलाह न मानने के कारणों के ज्ञापन सहित इसे संसद के दोनों सदनों के समक्ष रखवाते हैं",
-          "प्रधानमंत्री कार्यालय को",
-          "मुख्य न्यायाधीश को",
-          "सीधे लोकसभा अध्यक्ष को"
+          "भारत के राष्ट्रपति",
+          "भारत के प्रधानमंत्री",
+          "लोकसभा के अध्यक्ष",
+          "भारत के मुख्य न्यायाधीश"
         ]
       },
       "answer": 0,
@@ -3176,16 +3176,16 @@
       },
       "options": {
         "en": [
-          "Canada",
-          "Australia (leading the Pacific Island co-bid arrangement)",
+          "Brazil",
+          "Australia",
           "Norway",
-          "South Africa"
+          "Canada"
         ],
         "hi": [
-          "कनाडा",
-          "ऑस्ट्रेलिया (प्रशांत द्वीप सह-दावेदारी के संदर्भ में)",
+          "ब्राज़ील",
+          "ऑस्ट्रेलिया",
           "नॉर्वे",
-          "दक्षिण अफ्रीका"
+          "कनाडा"
         ]
       },
       "answer": 1,
@@ -3281,16 +3281,16 @@
       },
       "options": {
         "en": [
-          "Satish Dhawan Space Centre, Sriharikota — GSLV-F16",
+          "Sriharikota — GSLV-F16",
           "Thumba — PSLV-C58",
-          "Chandipur — Agni-V",
-          "Mahendragiri — SSLV-D3"
+          "Sriharikota — LVM3-M5",
+          "Sriharikota — SSLV-D3"
         ],
         "hi": [
-          "सतीश धवन अंतरिक्ष केंद्र, श्रीहरिकोटा — GSLV-F16",
+          "श्रीहरिकोटा — GSLV-F16",
           "थुम्बा — PSLV-C58",
-          "चांदीपुर — अग्नि-V",
-          "महेंद्रगिरि — SSLV-D3"
+          "श्रीहरिकोटा — LVM3-M5",
+          "श्रीहरिकोटा — SSLV-D3"
         ]
       },
       "answer": 0,
@@ -3316,16 +3316,16 @@
       },
       "options": {
         "en": [
-          "Santiniketan (43rd) and Nalanda (44th)",
-          "Moidams — Mound-Burial System of Ahom Dynasty in Assam (43rd) and Maratha Military Landscapes of India (44th)",
+          "Santiniketan (43rd) and Nalanda Mahavihara (44th)",
+          "Moidams of Assam (43rd) and Maratha Military Landscapes (44th)",
           "Dholavira (43rd) and Ramappa Temple (44th)",
           "Hoysala Temples (43rd) and Ajanta Caves (44th)"
         ],
         "hi": [
-          "शांतिनिकेतन व नालंदा",
-          "असम के अहोम राजवंश के मोइदम्स (43वां) और भारत के मराठा सैन्य भूप्रदेश (44वां)",
-          "धोलावीरा व रामप्पा",
-          "होयसल व अजिंठा"
+          "शांतिनिकेतन (43वाँ) और नालंदा महाविहार (44वाँ)",
+          "असम के मोइदम्स (43वाँ) और मराठा सैन्य भूप्रदेश (44वाँ)",
+          "धोलावीरा (43वाँ) और रामप्पा मंदिर (44वाँ)",
+          "होयसल मंदिर (43वाँ) और अजंता गुफाएँ (44वाँ)"
         ]
       },
       "answer": 1,
@@ -3388,14 +3388,14 @@
         "en": [
           "SEBI Act 1992, FEMA 1999, RBI Act 1934",
           "Customs Act 1962, GST Act 2017, FRBM Act 2003",
-          "Companies Act 2013, Banking Regulation Act 1949, DICGC Act 1961",
-          "Insurance Act 1938, Life Insurance Corporation (LIC) Act 1956, and IRDAI Act 1999"
+          "Companies Act 2013, BR Act 1949, DICGC Act 1961",
+          "Insurance Act 1938, LIC Act 1956, IRDAI Act 1999"
         ],
         "hi": [
-          "SEBI, FEMA और RBI अधिनियम",
-          "सीमा शुल्क व जीएसटी अधिनियम",
-          "कंपनी व बैंकिंग अधिनियम",
-          "बीमा अधिनियम 1938, LIC अधिनियम 1956 और IRDAI अधिनियम 1999"
+          "SEBI अधिनियम 1992, FEMA 1999, RBI अधिनियम 1934",
+          "सीमा शुल्क अधिनियम 1962, GST 2017, FRBM 2003",
+          "कंपनी अधिनियम 2013, BR 1949, DICGC 1961",
+          "बीमा अधिनियम 1938, LIC अधिनियम 1956, IRDAI अधिनियम 1999"
         ]
       },
       "answer": 3,
@@ -3456,16 +3456,16 @@
       },
       "options": {
         "en": [
-          "IMF Managing Director and WTO Chair",
-          "UN High Commissioner for Human Rights (2008–2014) and Judge/President of the International Criminal Tribunal for Rwanda (plus ICJ ad-hoc judge)",
-          "NATO Secretary-General",
-          "OPEC Executive Secretary"
+          "IMF Managing Director and WTO General Council Chair",
+          "UN High Commissioner for Human Rights and ICTR President",
+          "NATO Secretary-General and OSCE Parliamentary Head",
+          "UNESCO Director-General and WHO Executive Chair"
         ],
         "hi": [
-          "IMF प्रबंध निदेशक",
-          "संयुक्त राष्ट्र मानवाधिकार उच्चायुक्त (UNHCHR, 2008–14) तथा रवांडा हेतु अंतरराष्ट्रीय आपराधिक न्यायाधिकरण की न्यायाधीश/अध्यक्ष",
-          "नाटो महासचिव",
-          "ओपेक सचिव"
+          "IMF प्रबंध निदेशक और WTO जनरल काउंसिल अध्यक्ष",
+          "UN मानवाधिकार उच्चायुक्त और ICTR की अध्यक्ष",
+          "नाटो महासचिव और OSCE संसदीय प्रमुख",
+          "यूनेस्को महानिदेशक और WHO कार्यकारी अध्यक्ष"
         ]
       },
       "answer": 1,
@@ -3491,16 +3491,16 @@
       },
       "options": {
         "en": [
-          "Orbiting the planet Mars",
-          "Operating strictly without atomic clocks",
-          "Addition of a new civilian L1 navigation signal band (improving smartphone & wearable compatibility) alongside an indigenous Rubidium atomic clock",
-          "Broadcasting commercial television channels only"
+          "Dedicated Mars-orbit relay and deep-space optical beacon",
+          "Analog UHF voice channels without onboard atomic timing",
+          "Civilian L1 signal band and indigenous Rubidium atomic clock",
+          "Direct geostationary television uplink replacing Ku-band"
         ],
         "hi": [
-          "मंगल ग्रह की कक्षा",
-          "बिना परमाणु घड़ी के संचालन",
-          "स्मार्टफोन व वियरेबल्स के अनुकूल नया सिविलियन L1 सिग्नल बैंड तथा स्वदेशी रुबिडियम परमाणु घड़ी का समावेश",
-          "केवल टीवी प्रसारण"
+          "समर्पित मंगल-कक्षा रिले और गहन-अंतरिक्ष ऑप्टिकल बीकन",
+          "बिना परमाणु घड़ी के एनालॉग UHF वॉयस चैनल",
+          "नागरिक L1 सिग्नल बैंड और स्वदेशी रुबिडियम परमाणु घड़ी",
+          "Ku-बैंड की जगह प्रत्यक्ष भूस्थिर टेलीविज़न अपलिंक"
         ]
       },
       "answer": 2,

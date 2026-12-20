@@ -105,7 +105,7 @@
         "en": "OBC",
         "hi": "अन्य पिछड़ा वर्ग (OBC)"
       },
-      "cutoff": 92.0
+      "cutoff": 92
     },
     {
       "id": "SC",
@@ -113,7 +113,7 @@
         "en": "SC",
         "hi": "अनुसूचित जाति (SC)"
       },
-      "cutoff": 84.0
+      "cutoff": 84
     },
     {
       "id": "ST",
@@ -316,13 +316,13 @@
           "Temple grants of the Pallava kings",
           "Maritime trade of the Pandyas with Rome",
           "Land revenue system of the Chalukyas of Badami",
-          "The election and working of village assemblies under the Cholas"
+          "Election and working of Chola village assemblies"
         ],
         "hi": [
           "पल्लव राजाओं द्वारा मंदिरों को दिए गए अनुदान",
           "पांड्यों का रोम के साथ समुद्री व्यापार",
           "बादामी के चालुक्यों की भू-राजस्व व्यवस्था",
-          "चोलों के अधीन ग्राम सभाओं का चुनाव और कार्यप्रणाली"
+          "चोल ग्राम सभाओं के चुनाव और कार्यप्रणाली"
         ]
       },
       "answer": 3,
@@ -560,13 +560,13 @@
         "en": [
           "Immediate and complete independence",
           "Partition into two dominions, India and Pakistan",
-          "Dominion status after the war, with an elected body to frame a constitution",
+          "Dominion status and elected constituent body post-war",
           "Separate electorates for the depressed classes"
         ],
         "hi": [
           "तत्काल और पूर्ण स्वतंत्रता",
           "भारत और पाकिस्तान, दो डोमिनियनों में विभाजन",
-          "युद्ध के बाद डोमिनियन दर्जा और संविधान बनाने के लिए एक निर्वाचित निकाय",
+          "युद्ध के बाद डोमिनियन स्टेटस और निर्वाचित संविधान सभा",
           "दलित वर्गों के लिए पृथक निर्वाचन"
         ]
       },
@@ -876,13 +876,13 @@
           "Deposition of sand by wind in arid regions",
           "Deposition of silt by rivers in flood plains",
           "Weathering of basalt under low rainfall",
-          "Intense leaching under high temperature and heavy rainfall"
+          "Intense leaching in hot, high-rainfall areas"
         ],
         "hi": [
           "शुष्क क्षेत्रों में हवा द्वारा रेत के जमाव से",
           "बाढ़ के मैदानों में नदियों द्वारा गाद के जमाव से",
           "कम वर्षा में बेसाल्ट के अपक्षय से",
-          "उच्च तापमान और भारी वर्षा में तीव्र निक्षालन से"
+          "उच्च तापमान व भारी वर्षा में तीव्र निक्षालन"
         ]
       },
       "answer": 3,
@@ -1400,13 +1400,13 @@
         "en": [
           "Produce a detained person before the court",
           "Direct a public official to perform a legal duty",
-          "Inquire into the legality of a person’s claim to a public office",
+          "Inquire into legality of claim to public office",
           "Stop a lower court from exceeding its jurisdiction"
         ],
         "hi": [
           "हिरासत में रखे व्यक्ति को अदालत के समक्ष पेश करने के लिए",
           "किसी लोक अधिकारी को कानूनी कर्तव्य निभाने का निर्देश देने के लिए",
-          "किसी व्यक्ति के लोक पद पर दावे की वैधता की जाँच के लिए",
+          "किसी सार्वजनिक पद के दावे की वैधता जाँचना",
           "किसी अधीनस्थ न्यायालय को अधिकार क्षेत्र से बाहर जाने से रोकने के लिए"
         ]
       },
@@ -1644,13 +1644,13 @@
       "options": {
         "en": [
           "The Prime Minister, the Leader of the Opposition in the Lok Sabha and the Chief Justice of India",
-          "The Prime Minister, the Leader of the Opposition in the Lok Sabha and a Union Cabinet Minister nominated by the Prime Minister",
+          "Prime Minister, Leader of Opposition (Lok Sabha), and a Union Cabinet Minister",
           "The Prime Minister, the Chief Justice of India and the Speaker of the Lok Sabha",
           "The President, the Prime Minister and the Speaker of the Lok Sabha"
         ],
         "hi": [
           "प्रधानमंत्री, लोकसभा में विपक्ष के नेता और भारत के मुख्य न्यायाधीश",
-          "प्रधानमंत्री, लोकसभा में विपक्ष के नेता और प्रधानमंत्री द्वारा नामित एक केंद्रीय कैबिनेट मंत्री",
+          "प्रधानमंत्री, लोकसभा में नेता प्रतिपक्ष और एक केंद्रीय कैबिनेट मंत्री",
           "प्रधानमंत्री, भारत के मुख्य न्यायाधीश और लोकसभा अध्यक्ष",
           "राष्ट्रपति, प्रधानमंत्री और लोकसभा अध्यक्ष"
         ]
@@ -1783,16 +1783,16 @@
       "image": null,
       "options": {
         "en": [
-          "GDP minus depreciation",
-          "GDP plus net factor income from abroad",
-          "GDP plus indirect taxes",
-          "GDP minus subsidies"
+          "GDP − depreciation of fixed capital",
+          "GDP + net factor income from abroad",
+          "GDP + indirect taxes − subsidies",
+          "GDP − direct corporate tax receipts"
         ],
         "hi": [
-          "GDP − मूल्यह्रास",
+          "GDP − स्थिर पूँजी का मूल्यह्रास",
           "GDP + विदेश से प्राप्त शुद्ध कारक आय",
-          "GDP + अप्रत्यक्ष कर",
-          "GDP − सब्सिडी"
+          "GDP + अप्रत्यक्ष कर − सब्सिडी",
+          "GDP − प्रत्यक्ष कॉर्पोरेट कर प्राप्तियाँ"
         ]
       },
       "answer": 1,
@@ -1820,13 +1820,13 @@
         "en": [
           "Kept as cash balance with the Reserve Bank of India",
           "Lent to priority sectors such as agriculture",
-          "Held in liquid assets such as cash, gold and approved government securities",
+          "Liquid assets like cash, gold, and approved securities",
           "Paid as deposit insurance premium to DICGC"
         ],
         "hi": [
           "भारतीय रिज़र्व बैंक के पास नकद शेष के रूप में रखना होता है",
           "कृषि जैसे प्राथमिकता क्षेत्रों को उधार देना होता है",
-          "नकदी, सोना और अनुमोदित सरकारी प्रतिभूतियों जैसी तरल परिसंपत्तियों में रखना होता है",
+          "नकद, स्वर्ण और अनुमोदित प्रतिभूतियों जैसी तरल संपत्तियाँ",
           "DICGC को जमा बीमा प्रीमियम के रूप में देना होता है"
         ]
       },
@@ -1958,16 +1958,16 @@
       "image": null,
       "options": {
         "en": [
-          "18% of total deposits",
+          "18% of Adjusted Net Bank Credit",
           "75% of Adjusted Net Bank Credit",
-          "40% of Adjusted Net Bank Credit or credit equivalent of off-balance-sheet exposure, whichever is higher",
-          "25% of net profit"
+          "40% of Adjusted Net Bank Credit",
+          "25% of Adjusted Net Bank Credit"
         ],
         "hi": [
-          "कुल जमा का 18%",
+          "समायोजित शुद्ध बैंक ऋण का 18%",
           "समायोजित शुद्ध बैंक ऋण का 75%",
-          "समायोजित शुद्ध बैंक ऋण या तुलन-पत्र से इतर एक्सपोज़र के ऋण समतुल्य का 40%, जो भी अधिक हो",
-          "शुद्ध लाभ का 25%"
+          "समायोजित शुद्ध बैंक ऋण का 40%",
+          "समायोजित शुद्ध बैंक ऋण का 25%"
         ]
       },
       "answer": 2,
@@ -1993,16 +1993,16 @@
       "image": null,
       "options": {
         "en": [
-          "Workers lose jobs during an economic slowdown",
-          "Workers are unemployed during the off-season",
-          "Workers’ skills do not match available jobs",
-          "More people are engaged in work than needed, so the marginal productivity of the extra workers is close to zero"
+          "Workers lose jobs during cyclical slowdowns",
+          "Workers remain jobless in agricultural off-seasons",
+          "Workers’ skills mismatch available modern jobs",
+          "Extra workers add near-zero marginal output"
         ],
         "hi": [
-          "आर्थिक मंदी में श्रमिकों की नौकरी चली जाए",
-          "श्रमिक बेमौसम के समय बेरोज़गार रहें",
-          "श्रमिकों के कौशल उपलब्ध नौकरियों से मेल न खाएँ",
-          "आवश्यकता से अधिक लोग काम में लगे हों, जिससे अतिरिक्त श्रमिकों की सीमांत उत्पादकता लगभग शून्य हो"
+          "चक्रीय मंदी के दौरान श्रमिकों का रोजगार छिन जाए",
+          "कृषि के गैर-मौसम में श्रमिक बेरोजगार रहें",
+          "श्रमिकों का कौशल उपलब्ध आधुनिक नौकरियों से मेल न खाए",
+          "अतिरिक्त श्रमिकों की सीमांत उत्पादकता लगभग शून्य हो"
         ]
       },
       "answer": 3,
@@ -2028,16 +2028,16 @@
       "image": null,
       "options": {
         "en": [
-          "Inequality in the distribution of income or wealth",
-          "The rate of inflation",
-          "The growth rate of GDP",
-          "The level of unemployment"
+          "Income or wealth inequality",
+          "Consumer price inflation rate",
+          "Annual real GDP growth rate",
+          "Structural unemployment rate"
         ],
         "hi": [
-          "आय या संपत्ति के वितरण में असमानता",
-          "मुद्रास्फीति की दर",
-          "GDP की वृद्धि दर",
-          "बेरोज़गारी का स्तर"
+          "आय या संपत्ति की असमानता",
+          "उपभोक्ता मूल्य मुद्रास्फीति दर",
+          "वार्षिक वास्तविक जीडीपी वृद्धि दर",
+          "संरचनात्मक बेरोजगारी दर"
         ]
       },
       "answer": 0,
@@ -2134,15 +2134,15 @@
       "options": {
         "en": [
           "NABARD",
-          "The Food Corporation of India",
+          "FCI",
           "NITI Aayog",
-          "The Commission for Agricultural Costs and Prices (CACP)"
+          "CACP"
         ],
         "hi": [
-          "नाबार्ड",
-          "भारतीय खाद्य निगम",
+          "NABARD",
+          "FCI",
           "नीति आयोग",
-          "कृषि लागत और मूल्य आयोग (CACP)"
+          "CACP"
         ]
       },
       "answer": 3,
@@ -2483,16 +2483,16 @@
       "image": null,
       "options": {
         "en": [
-          "Excess dissolved oxygen",
-          "Excess nutrients such as nitrates and phosphates",
-          "A fall in water temperature",
-          "Excess salinity"
+          "Excess dissolved oxygen levels",
+          "Excess nitrates and phosphates",
+          "Sharp drop in water temperature",
+          "High coastal mineral salinity"
         ],
         "hi": [
-          "अतिरिक्त घुलित ऑक्सीजन से",
-          "नाइट्रेट और फ़ॉस्फ़ेट जैसे अतिरिक्त पोषक तत्वों से",
-          "पानी के तापमान में गिरावट से",
-          "अतिरिक्त लवणता से"
+          "अतिरिक्त घुली ऑक्सीजन स्तर",
+          "अतिरिक्त नाइट्रेट और फॉस्फेट",
+          "जल तापमान में तीव्र गिरावट",
+          "उच्च तटीय खनिज लवणता"
         ]
       },
       "answer": 1,
@@ -2518,16 +2518,16 @@
       "image": null,
       "options": {
         "en": [
-          "The increase in the number of species in an ecosystem over time",
-          "The growth of algae due to excess nutrients",
-          "The increase in concentration of persistent toxins such as DDT at successive trophic levels",
-          "The breakdown of pollutants by microbes"
+          "Gradual rise in species richness over time",
+          "Rapid algal bloom from excess water nutrients",
+          "Rising toxin concentration across trophic levels",
+          "Natural breakdown of organic waste by microbes"
         ],
         "hi": [
-          "समय के साथ किसी पारितंत्र में प्रजातियों की संख्या बढ़ना",
-          "अतिरिक्त पोषक तत्वों से शैवाल का बढ़ना",
-          "DDT जैसे स्थायी विषैले पदार्थों की सांद्रता का क्रमिक पोषी स्तरों पर बढ़ना",
-          "सूक्ष्मजीवों द्वारा प्रदूषकों का विघटन"
+          "समय के साथ प्रजाति विविधता में क्रमिक वृद्धि",
+          "अतिरिक्त पोषक तत्वों से शैवाल की तीव्र वृद्धि",
+          "पोषण स्तरों में विषाक्त पदार्थों की बढ़ती सांद्रता",
+          "सूक्ष्मजीवों द्वारा जैविक कचरे का प्राकृतिक विघटन"
         ]
       },
       "answer": 2,
@@ -2556,13 +2556,13 @@
           "The Biological Diversity Act, 2002",
           "The Environment (Protection) Act, 1986",
           "The Forest (Conservation) Act, 1980",
-          "The Wildlife (Protection) Act, 1972, as amended in 2006"
+          "Wildlife (Protection) Act, 1972"
         ],
         "hi": [
           "जैविक विविधता अधिनियम, 2002",
           "पर्यावरण (संरक्षण) अधिनियम, 1986",
           "वन (संरक्षण) अधिनियम, 1980",
-          "वन्यजीव (संरक्षण) अधिनियम, 1972, जैसा 2006 में संशोधित"
+          "वन्यजीव (संरक्षण) अधिनियम, 1972"
         ]
       },
       "answer": 3,
@@ -2588,16 +2588,16 @@
       "image": null,
       "options": {
         "en": [
-          "Corals expelling their symbiotic algae (zooxanthellae) under heat stress",
-          "A fall in ocean salinity due to melting ice",
-          "Overgrowth of seaweed on reefs",
-          "Corals being covered by sand during storms"
+          "Expulsion of symbiotic zooxanthellae under stress",
+          "Falling ocean salinity from melting polar ice",
+          "Seasonal overgrowth of deep-sea kelp forests",
+          "Coastal sand deposition following winter tides"
         ],
         "hi": [
-          "ताप तनाव के कारण प्रवालों द्वारा अपने सहजीवी शैवाल (ज़ूज़ैंथेली) को बाहर निकाल देना",
-          "बर्फ़ पिघलने से समुद्री लवणता का घटना",
-          "भित्तियों पर समुद्री शैवाल की अधिक वृद्धि",
-          "तूफ़ानों में प्रवालों का रेत से ढक जाना"
+          "तनाव में सहजीवी ज़ूज़ैन्थेली शैवाल का निष्कासन",
+          "पिघलती ध्रुवीय बर्फ से समुद्री लवणता में गिरावट",
+          "गहरे समुद्र में केल्प वनों की मौसमी अतिवृद्धि",
+          "शीतकालीन ज्वार के बाद तटीय रेत का जमाव"
         ]
       },
       "answer": 0,
@@ -2624,13 +2624,13 @@
       "options": {
         "en": [
           "Trans-boundary movement of hazardous wastes",
-          "International trade in endangered species of wild fauna and flora",
+          "International trade in endangered flora and fauna",
           "Emissions of greenhouse gases",
           "Conservation of migratory species"
         ],
         "hi": [
           "ख़तरनाक कचरे के सीमा-पार आवागमन का",
-          "वन्य जीवों और वनस्पतियों की संकटग्रस्त प्रजातियों के अंतरराष्ट्रीय व्यापार का",
+          "संकटग्रस्त वनस्पतियों व जीवों का अंतरराष्ट्रीय व्यापार",
           "ग्रीनहाउस गैसों के उत्सर्जन का",
           "प्रवासी प्रजातियों के संरक्षण का"
         ]
@@ -2836,13 +2836,13 @@
           "Supplying ready-made antibodies against the virus",
           "Injecting a live but weakened form of the virus",
           "Permanently changing the DNA of the recipient’s cells",
-          "Giving cells instructions to make a harmless viral protein that trains the immune system"
+          "Instructing cells to make a harmless viral protein"
         ],
         "hi": [
           "वायरस के विरुद्ध तैयार एंटीबॉडी देकर",
           "वायरस का जीवित पर कमज़ोर रूप डालकर",
           "प्राप्तकर्ता की कोशिकाओं के DNA को स्थायी रूप से बदलकर",
-          "कोशिकाओं को एक हानिरहित वायरल प्रोटीन बनाने का निर्देश देकर, जिससे प्रतिरक्षा तंत्र प्रशिक्षित होता है"
+          "कोशिकाओं को हानिरहित वायरल प्रोटीन बनाने का निर्देश देकर"
         ]
       },
       "answer": 3,
@@ -2904,13 +2904,13 @@
       "options": {
         "en": [
           "Can store only the value 1",
-          "Can exist in a superposition of 0 and 1",
+          "Exists in superposition of 0 and 1",
           "Cannot be entangled with other qubits",
           "Works only at room temperature"
         ],
         "hi": [
           "यह केवल मान 1 संग्रहीत कर सकता है",
-          "यह 0 और 1 की अध्यारोपण (सुपरपोज़िशन) अवस्था में हो सकता है",
+          "0 और 1 के सुपरपोज़िशन में रह सकता है",
           "यह अन्य क्यूबिट्स के साथ उलझ (एंटैंगल) नहीं सकता",
           "यह केवल कमरे के तापमान पर काम करता है"
         ]
@@ -2940,13 +2940,13 @@
         "en": [
           "Kerosene as fuel and liquid oxygen as oxidiser",
           "UDMH as fuel and nitrogen tetroxide as oxidiser",
-          "Liquid hydrogen as fuel and liquid oxygen as oxidiser",
+          "Liquid hydrogen and liquid oxygen",
           "A solid propellant such as HTPB"
         ],
         "hi": [
           "ईंधन के रूप में केरोसिन और ऑक्सीकारक के रूप में द्रव ऑक्सीजन",
           "ईंधन के रूप में UDMH और ऑक्सीकारक के रूप में नाइट्रोजन टेट्रॉक्साइड",
-          "ईंधन के रूप में द्रव हाइड्रोजन और ऑक्सीकारक के रूप में द्रव ऑक्सीजन",
+          "तरल हाइड्रोजन और तरल ऑक्सीजन",
           "HTPB जैसा ठोस प्रणोदक"
         ]
       },
@@ -2973,16 +2973,16 @@
       "image": null,
       "options": {
         "en": [
-          "It is the point closest to the Sun in the Solar System",
-          "It lies inside the Earth’s atmosphere",
-          "Spacecraft there need no communication with the Earth",
-          "A spacecraft there can view the Sun continuously without being blocked by the Earth or Moon"
+          "Point closest to the Sun inside Mercury’s orbit",
+          "Zone located inside Earth’s upper atmosphere",
+          "Spot needing zero radio communication with Earth",
+          "Continuous unobstructed view of the Sun"
         ],
         "hi": [
-          "यह सौरमंडल में सूर्य का निकटतम बिंदु है",
-          "यह पृथ्वी के वायुमंडल के भीतर है",
-          "वहाँ के अंतरिक्ष यान को पृथ्वी से संचार की आवश्यकता नहीं होती",
-          "वहाँ स्थित अंतरिक्ष यान पृथ्वी या चंद्रमा की बाधा के बिना सूर्य को लगातार देख सकता है"
+          "बुध की कक्षा के भीतर सूर्य के सबसे निकट बिंदु",
+          "पृथ्वी के ऊपरी वायुमंडल के भीतर स्थित क्षेत्र",
+          "पृथ्वी से बिना किसी रेडियो संपर्क वाला स्थान",
+          "पृथ्वी या चंद्रमा की बाधा बिना सूर्य का निरंतर अवलोकन"
         ]
       },
       "answer": 3,
@@ -3043,16 +3043,16 @@
       "image": null,
       "options": {
         "en": [
-          "An alloy of graphite and iron",
-          "A single layer of carbon atoms arranged in a hexagonal lattice",
-          "A form of silicon used in solar cells",
-          "A polymer made from petroleum"
+          "Crystalline alloy of graphite and iron",
+          "Single hexagonal layer of carbon atoms",
+          "Purified silicon wafer for solar cells",
+          "Lightweight synthetic petroleum polymer"
         ],
         "hi": [
-          "ग्रेफ़ाइट और लोहे की मिश्रधातु",
-          "षट्कोणीय जालक में व्यवस्थित कार्बन परमाणुओं की एकल परत",
-          "सौर सेलों में प्रयुक्त सिलिकॉन का एक रूप",
-          "पेट्रोलियम से बना एक बहुलक"
+          "ग्रेफाइट और लोहे का क्रिस्टलीय मिश्र धातु",
+          "षट्कोणीय जाली में कार्बन परमाणुओं की एकल परत",
+          "सौर सेल हेतु शुद्ध सिलिकॉन वेफर",
+          "हल्का कृत्रिम पेट्रोलियम बहुलक"
         ]
       },
       "answer": 1,
@@ -3078,16 +3078,16 @@
       "image": null,
       "options": {
         "en": [
-          "A central database controlled by a single bank",
-          "A type of computer virus",
-          "A distributed ledger in which linked blocks of records are hard to alter",
-          "A high-speed internet cable"
+          "Centralized database owned by a single bank",
+          "Cloud storage folder encrypted with one key",
+          "Tamper-resistant distributed ledger of linked blocks",
+          "High-speed optical cable routing web traffic"
         ],
         "hi": [
-          "एक बैंक द्वारा नियंत्रित केंद्रीय डेटाबेस",
-          "एक प्रकार का कंप्यूटर वायरस",
-          "एक वितरित बहीखाता जिसमें अभिलेखों के जुड़े हुए ब्लॉकों को बदलना कठिन होता है",
-          "एक तीव्र गति वाली इंटरनेट केबल"
+          "एक ही बैंक द्वारा नियंत्रित केंद्रीकृत डेटाबेस",
+          "एक कुंजी से एन्क्रिप्टेड क्लाउड स्टोरेज फ़ोल्डर",
+          "जुड़े ब्लॉकों का छेड़छाड़-रोधी वितरित लेजर",
+          "वेब ट्रैफिक ले जाने वाला उच्च-गति ऑप्टिकल केबल"
         ]
       },
       "answer": 2,
@@ -3217,16 +3217,16 @@
       },
       "options": {
         "en": [
-          "It is a geostationary communication satellite operating only in Ka-band",
-          "It orbits the Sun at Lagrange point L2",
-          "It is the first radar satellite carrying dual frequencies (NASA's L-band and ISRO's S-band) in Sun-synchronous orbit to map biomass, ice sheets, and crustal deformation",
-          "It is designed solely for lunar helium-3 mining"
+          "Geostationary communication satellite operating in Ka-band",
+          "Solar-corona observatory stationed at Lagrange point L2",
+          "Dual-frequency L- and S-band radar for Earth monitoring",
+          "Lunar lander mapping polar water-ice deposits directly"
         ],
         "hi": [
-          "यह केवल Ka-बैंड में कार्य करने वाला भूस्थिर संचार उपग्रह है",
-          "यह सूर्य के L2 बिंदु की परिक्रमा करता है",
-          "यह सूर्य-तुल्यकालिक कक्षा में दोहरी आवृत्ति (NASA का L-बैंड और ISRO का S-बैंड) ले जाने वाला पहला रडार उपग्रह है",
-          "यह केवल चंद्रमा पर खनन हेतु बनाया गया है"
+          "Ka-बैंड में कार्य करने वाला भूस्थिर संचार उपग्रह",
+          "लैग्रेंज बिंदु L2 पर स्थित सौर-कोरोना वेधशाला",
+          "पृथ्वी निगरानी हेतु दोहरे L- और S-बैंड रडार मिशन",
+          "चंद्र ध्रुवीय जल-बर्फ का प्रत्यक्ष मानचित्रण करने वाला लैंडर"
         ]
       },
       "answer": 2,
@@ -3323,14 +3323,14 @@
       "options": {
         "en": [
           "8 forts (7 Maharashtra, 1 Tamil Nadu)",
-          "12 forts (11 Maharashtra, 1 Tamil Nadu — Gingee Fort)",
-          "15 forts (all in Maharashtra)",
+          "12 forts (11 Maharashtra, 1 Tamil Nadu)",
+          "15 forts (13 Maharashtra, 2 Gujarat)",
           "10 forts (8 Maharashtra, 2 Karnataka)"
         ],
         "hi": [
           "8 किले (7 महाराष्ट्र, 1 तमिलनाडु)",
-          "12 किले (11 महाराष्ट्र, 1 तमिलनाडु — जिंजी किला)",
-          "15 किले (सभी महाराष्ट्र में)",
+          "12 किले (11 महाराष्ट्र, 1 तमिलनाडु)",
+          "15 किले (13 महाराष्ट्र, 2 गुजरात)",
           "10 किले (8 महाराष्ट्र, 2 कर्नाटक)"
         ]
       },
@@ -3357,16 +3357,16 @@
       },
       "options": {
         "en": [
-          "It is an OTT streaming aggregator run by Doordarshan",
-          "It replaces UGC NET with a single entrance exam",
-          "It provides free international scholarly journal access under a single national licence across government-funded HEIs and public R&D labs",
-          "It mandates private schools to adopt NCERT textbooks only"
+          "Single national portal replacing state-level NET exams",
+          "Centralized digital library for private school textbooks",
+          "Unified national licence for scholarly journals at public HEIs",
+          "Public streaming platform airing university lectures free"
         ],
         "hi": [
-          "यह दूरदर्शन का OTT प्लेटफॉर्म है",
-          "यह UGC NET के स्थान पर एक नई परीक्षा है",
-          "यह सरकारी उच्च शिक्षण संस्थानों और सार्वजनिक R&D प्रयोगशालाओं को एक राष्ट्रीय लाइसेंस के तहत हजारों अंतरराष्ट्रीय शोध पत्रिकाओं की मुफ्त डिजिटल पहुंच प्रदान करती है",
-          "यह केवल निजी स्कूलों के लिए पाठ्यपुस्तक योजना है"
+          "राज्य-स्तरीय NET परीक्षाओं की जगह एकल राष्ट्रीय पोर्टल",
+          "निजी स्कूल पाठ्यपुस्तकों के लिए केंद्रीकृत डिजिटल पुस्तकालय",
+          "सरकारी उच्च शिक्षण संस्थानों हेतु शोध पत्रिकाओं का एकल लाइसेंस",
+          "विश्वविद्यालय व्याख्यान प्रसारित करने वाला निःशुल्क स्ट्रीमिंग मंच"
         ]
       },
       "answer": 2,
@@ -3532,16 +3532,16 @@
       },
       "options": {
         "en": [
-          "15th Finance Commission (N.K. Singh)",
-          "GST Appellate Authority",
-          "NITI Aayog Fiscal Committee",
-          "16th Finance Commission (Dr. Arvind Panagariya)"
+          "15th Finance Commission",
+          "14th Finance Commission",
+          "GST Council Secretariat",
+          "16th Finance Commission"
         ],
         "hi": [
-          "15वां वित्त आयोग (एन.के. सिंह)",
-          "जीएसटी अपीलीय प्राधिकरण",
-          "नीति आयोग राजकोषीय समिति",
-          "16वां वित्त आयोग (डॉ. अरविंद पनगड़िया)"
+          "15वाँ वित्त आयोग",
+          "14वाँ वित्त आयोग",
+          "GST परिषद सचिवालय",
+          "16वाँ वित्त आयोग"
         ]
       },
       "answer": 3,
@@ -3602,16 +3602,16 @@
       },
       "options": {
         "en": [
-          "Abolition of all State Waqf Boards completely",
-          "Digitised registration/records, mandatory audits, and streamlined appellate/tribunal oversight of Waqf properties",
-          "Transfer of Waqf properties exclusively to municipal corporations",
-          "Exemption of Waqf accounts from any audit"
+          "Complete abolition of all State Waqf Boards nationwide",
+          "Digitised records, mandatory audits, and tribunal oversight",
+          "Automatic transfer of Waqf land to municipal corporations",
+          "Permanent exemption of Waqf accounts from public audits"
         ],
         "hi": [
-          "सभी राज्य वक्फ बोर्डों को पूरी तरह समाप्त करना",
-          "वक्फ संपत्तियों का डिजिटलीकृत पंजीकरण/अभिलेख, अनिवार्य लेखापरीक्षा और सुव्यवस्थित न्यायाधिकरण/अपीलीय व्यवस्था",
-          "सभी संपत्तियों को नगरपालिका को सौंपना",
-          "लेखापरीक्षा से पूर्ण छूट"
+          "देश भर में सभी राज्य वक्फ बोर्डों का पूर्ण उन्मूलन",
+          "डिजिटल अभिलेख, अनिवार्य ऑडिट और न्यायाधिकरण निगरानी",
+          "वक्फ भूमि का नगर निगमों को स्वतः हस्तांतरण",
+          "सार्वजनिक ऑडिट से वक्फ खातों को स्थायी छूट"
         ]
       },
       "answer": 1,

@@ -166,16 +166,16 @@
       },
       "options": {
         "en": [
-          "Vishti was forced/corvee labour extracted as tax-in-labour; Udranga was a land tax on permanent cultivators",
-          "Both were guild banks in Pataliputra",
-          "Vishti was maritime port toll; Udranga was gold coin weight",
-          "Both were military cavalry titles"
+          "Vishti was forced labour tax; Udranga was a land tax on permanent cultivators",
+          "Vishti was a port customs levy; Udranga was a tax on artisan guilds",
+          "Vishti was a royal mint fee; Udranga was an emergency wartime cattle cess",
+          "Vishti was a forest produce toll; Udranga was a fee for temple land grants"
         ],
         "hi": [
-          "विष्टि बेगार (अनिवार्य श्रम कर) था और उद्रंग स्थायी किसानों पर लगने वाला भूमि कर था",
-          "दोनों पाटलिपुत्र के श्रेणी बैंक थे",
-          "विष्टि बंदरगाह शुल्क था",
-          "दोनों घुड़सवार सेना की उपाधियां थीं"
+          "विष्टि बेगार/श्रम-कर था; उद्रंग स्थायी काश्तकारों पर भूमिकर था",
+          "विष्टि बंदरगाह शुल्क था; उद्रंग शिल्प संघों पर लगाया जाने वाला कर था",
+          "विष्टि टकसाल शुल्क था; उद्रंग युद्धकालीन पशु उपकर था",
+          "विष्टि वनोपज शुल्क था; उद्रंग मंदिर भूमि अनुदान हेतु शुल्क था"
         ]
       },
       "answer": 0,
@@ -234,16 +234,16 @@
       },
       "options": {
         "en": [
-          "Immediate partition into two sovereign Dominions with separate armies",
-          "A three-tier loose federal Union covering Defence, Foreign Affairs, and Communications, with provinces grouped into Sections A, B, and C, and a Constituent Assembly",
-          "Conversion of British India into direct Crown Colony permanently",
-          "Disbanding all provincial legislatures"
+          "Immediate partition of India into two sovereign dominions with boundary awards",
+          "Loose three-tier federal Union with grouped provinces and a Constituent Assembly",
+          "Unitary parliamentary federation vesting all residuary powers at the Centre",
+          "Separate Sikh, Hindu, and Muslim electorates governed by a British Viceroy council"
         ],
         "hi": [
-          "तत्काल दो संप्रभु राष्ट्रों में विभाजन",
-          "रक्षा, विदेश और संचार विषयों के साथ त्रिस्तरीय संघ (प्रांतों को ग्रुप A, B, C में बांटकर) तथा संविधान सभा का गठन",
-          "स्थायी क्राउन कॉलोनी",
-          "सभी प्रांतीय विधानसभाओं का विघटन"
+          "सीमा निर्धारण सहित भारत का तुरंत दो संप्रभु राष्ट्रों में विभाजन",
+          "समूहीकृत प्रांतों और संविधान सभा वाला ढीला त्रि-स्तरीय संघीय ढांचा",
+          "सभी अवशिष्ट शक्तियाँ केंद्र को देने वाला एकात्मक संसदीय संघ",
+          "ब्रिटिश वायसराय परिषद के अधीन पृथक हिंदू, मुस्लिम व सिख निर्वाचिकाएँ"
         ]
       },
       "answer": 1,
@@ -550,13 +550,13 @@
           "Temple grants of the Pallava kings",
           "Maritime trade of the Pandyas with Rome",
           "Land revenue system of the Chalukyas of Badami",
-          "The election and working of village assemblies under the Cholas"
+          "Election and working of Chola village assemblies"
         ],
         "hi": [
           "पल्लव राजाओं द्वारा मंदिरों को दिए गए अनुदान",
           "पांड्यों का रोम के साथ समुद्री व्यापार",
           "बादामी के चालुक्यों की भू-राजस्व व्यवस्था",
-          "चोलों के अधीन ग्राम सभाओं का चुनाव और कार्यप्रणाली"
+          "चोल ग्राम सभाओं के चुनाव और कार्यप्रणाली"
         ]
       },
       "answer": 3,
@@ -689,13 +689,13 @@
         "en": [
           "Immediate and complete independence",
           "Partition into two dominions, India and Pakistan",
-          "Dominion status after the war, with an elected body to frame a constitution",
+          "Dominion status and elected constituent body post-war",
           "Separate electorates for the depressed classes"
         ],
         "hi": [
           "तत्काल और पूर्ण स्वतंत्रता",
           "भारत और पाकिस्तान, दो डोमिनियनों में विभाजन",
-          "युद्ध के बाद डोमिनियन दर्जा और संविधान बनाने के लिए एक निर्वाचित निकाय",
+          "युद्ध के बाद डोमिनियन स्टेटस और निर्वाचित संविधान सभा",
           "दलित वर्गों के लिए पृथक निर्वाचन"
         ]
       },
@@ -894,16 +894,16 @@
       },
       "options": {
         "en": [
-          "Mountainous forest tract",
-          "Coastal littoral tract",
-          "Arid arid/wasteland tract",
+          "Arid scrublands and desert tracts",
+          "Forested hilly and mountainous zones",
+          "Pastoral grazing meadows and uplands",
           "Fertile agricultural riverine plains"
         ],
         "hi": [
-          "पर्वतीय वन क्षेत्र",
-          "तटीय समुद्री क्षेत्र",
-          "शुष्क/मरुस्थलीय क्षेत्र",
-          "उपजाऊ कृषि व नदी मैदानी क्षेत्र"
+          "शुष्क झाड़ीदार और मरुस्थलीय क्षेत्र",
+          "वनाच्छादित पहाड़ी और पर्वतीय क्षेत्र",
+          "पशुचारण चरागाह और ऊपरी मैदानी भाग",
+          "उपजाऊ कृषि नदी-मैदान"
         ]
       },
       "answer": 3,

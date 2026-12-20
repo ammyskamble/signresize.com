@@ -83,15 +83,15 @@
       "options": {
         "en": [
           "Mitigating urban heat requires a combination of design interventions rather than tree planting alone.",
-          "Tree cover has no measurable effect on urban street-level temperatures.",
-          "Concrete buildings must be completely banned in tropical cities.",
-          "Long-wave radiation is absent in areas with permeable pavements."
+          "Replacing concrete structures entirely with trees is the only viable way to cool crowded tropical street corridors.",
+          "Persistently elevated street-level temperatures prevent narrow urban canyons from absorbing any incoming solar radiation.",
+          "Increasing natural ventilation alone solves heat island formation without altering roof reflectivity or pavement porosity."
         ],
         "hi": [
           "शहरी ऊष्मा को कम करने के लिए केवल वृक्षारोपण नहीं, बल्कि डिज़ाइन उपायों के संयोजन की आवश्यकता है।",
-          "वृक्षारोपण का शहरी सड़क-स्तर के तापमान पर कोई मापने योग्य प्रभाव नहीं पड़ता।",
-          "उष्णकटिबंधीय शहरों में कंक्रीट भवनों पर पूर्ण प्रतिबंध लगाया जाना चाहिए।",
-          "पारगम्य फुटपाथ वाले क्षेत्रों में दीर्घ-तरंग विकिरण अनुपस्थित होता है।"
+          "भीड़-भाड़ वाले उष्णकटिबंधीय गलियारों को ठंडा करने का एकमात्र व्यावहारिक उपाय कंक्रीट को पूरी तरह पेड़ों से बदलना है।",
+          "सड़क-स्तर का लगातार ऊँचा तापमान संकरी शहरी गलियों को किसी भी आने वाले सौर विकिरण को अवशोषित करने से रोकता है।",
+          "छत की परावर्तनशीलता या फुटपाथ की पारगम्यता बदले बिना केवल प्राकृतिक वायु-प्रवाह बढ़ाने से ऊष्मा द्वीप समाप्त हो जाते हैं।"
         ]
       },
       "answer": 0,
@@ -116,15 +116,15 @@
       },
       "options": {
         "en": [
-          "Transaction speed is irrelevant to public administration.",
-          "All welfare beneficiaries prefer cash transfers over in-kind subsidies.",
-          "Offline grievance mechanisms are always faster than digital portals.",
+          "Replacing digital portals with manual queues restores trust immediately.",
+          "Beneficiaries prefer faster payouts over disputing wrong exclusions.",
+          "Offline channels always process welfare claims faster than portals.",
           "Automated welfare systems can occasionally produce incorrect exclusions."
         ],
         "hi": [
-          "लोक प्रशासन में लेन-देन की गति अप्रासंगिक है।",
-          "सभी कल्याण लाभार्थी वस्तु-सब्सिडी के बजाय नकद हस्तांतरण पसंद करते हैं।",
-          "ऑफ़लाइन शिकायत तंत्र हमेशा डिजिटल पोर्टल से तेज़ होते हैं।",
+          "डिजिटल पोर्टलों को मैनुअल कतारों से बदलकर विश्वास तुरंत लौटता है।",
+          "लाभार्थी गलत बहिष्करण पर आपत्ति से अधिक तेज़ भुगतान चाहते हैं।",
+          "ऑफ़लाइन माध्यम पोर्टलों से हमेशा अधिक तेज़ी से दावे निपटाते हैं।",
           "स्वचालित कल्याण प्रणालियाँ कभी-कभी गलत बहिष्करण कर सकती हैं।"
         ]
       },
@@ -150,16 +150,16 @@
       },
       "options": {
         "en": [
-          "Guaranteed procurement programmes should be extended to all crops.",
-          "Drinking water should be rationed strictly in semi-arid districts.",
+          "Rising domestic drinking-water demand is the primary trigger behind falling water tables in semi-arid districts.",
+          "Depleted aquifers force states to offer free power and crop procurement.",
           "Economic incentives shape cropping choices that critically affect groundwater sustainability.",
-          "Groundwater cannot recharge naturally in semi-arid climates."
+          "Removing agricultural subsidies alone will immediately eliminate water-intensive cultivation across every region."
         ],
         "hi": [
-          "सुनिश्चित खरीद कार्यक्रमों का विस्तार सभी फ़सलों तक किया जाना चाहिए।",
-          "अर्ध-शुष्क ज़िलों में पेयजल की सख़्त राशनिंग की जानी चाहिए।",
+          "अर्ध-शुष्क ज़िलों में गिरते भूजल स्तर का मुख्य कारण घरों में पेयजल की बढ़ती माँग है।",
+          "सूखते जलभृत राज्यों को मुफ़्त बिजली और खरीद देने पर बाध्य करते हैं।",
           "आर्थिक प्रोत्साहन फ़सल चयन को आकार देते हैं, जो भूजल स्थिरता को गंभीर रूप से प्रभावित करता है।",
-          "अर्ध-शुष्क जलवायु में भूजल प्राकृतिक रूप से रिचार्ज नहीं हो सकता।"
+          "केवल कृषि सब्सिडी हटाने से प्रत्येक क्षेत्र में अधिक जल-खपत वाली खेती तुरंत समाप्त हो जाएगी।"
         ]
       },
       "answer": 2,
@@ -184,16 +184,16 @@
       },
       "options": {
         "en": [
-          "Higher education budgets should be halted until adult literacy reaches 100%.",
+          "Higher education budgets should halt until literacy reaches full coverage.",
           "Strengthening primary education is essential for reaping the full benefits of higher education spending.",
-          "Degrees automatically guarantee workplace productivity.",
-          "Foundational numeracy is useful only for engineering students."
+          "Poor workplace productivity is caused mainly by an oversupply of graduates holding advanced research degrees.",
+          "Wider college access automatically fixes gaps in reading and basic numeracy."
         ],
         "hi": [
-          "वयस्क साक्षरता 100% होने तक उच्च शिक्षा बजट रोक दिया जाना चाहिए।",
+          "पूर्ण साक्षरता तक उच्च शिक्षा बजट को पूरी तरह रोक देना चाहिए।",
           "उच्च शिक्षा व्यय का पूरा लाभ पाने के लिए प्राथमिक शिक्षा को मज़बूत करना आवश्यक है।",
-          "डिग्रियाँ स्वतः ही कार्यस्थल उत्पादकता की गारंटी देती हैं।",
-          "बुनियादी संख्यात्मकता केवल इंजीनियरिंग छात्रों के लिए उपयोगी है।"
+          "कार्यस्थल की कम उत्पादकता मुख्य रूप से उच्च शोध डिग्री रखने वाले स्नातकों की अधिकता के कारण होती है।",
+          "कॉलेज नामांकन बढ़ने से पठन व संख्यात्मकता की कमियाँ स्वतः दूर होती हैं।"
         ]
       },
       "answer": 1,
@@ -218,16 +218,16 @@
       },
       "options": {
         "en": [
-          "Seasonal wetlands have no ecological function during dry months.",
+          "Real-estate encroachment occurs primarily because monsoons fail to recharge seasonal wetlands consistently.",
           "Misclassification of ecological land uses increases long-term urban flood vulnerability.",
-          "Flood damage in cities is caused solely by excessive rainfall.",
-          "Real-estate development eliminates the need for drainage infrastructure."
+          "Dry-season water purification works effectively only when seasonal wetlands are converted into paved basins.",
+          "Urban flooding could be prevented completely by shifting master-plan oversight to private housing developers."
         ],
         "hi": [
-          "शुष्क महीनों में मौसमी आर्द्रभूमियों का कोई पारिस्थितिक कार्य नहीं होता।",
+          "रियल एस्टेट अतिक्रमण मुख्यतः इसलिए होता है क्योंकि मानसून मौसमी आर्द्रभूमियों को नियमित रूप से रिचार्ज नहीं करता।",
           "पारिस्थितिक भूमि-उपयोग का गलत वर्गीकरण दीर्घकालिक शहरी बाढ़ संवेदनशीलता को बढ़ाता है।",
-          "शहरों में बाढ़ से नुकसान केवल अत्यधिक वर्षा के कारण होता है।",
-          "रियल एस्टेट विकास जल-निकासी अवसंरचना की आवश्यकता को समाप्त कर देता है।"
+          "शुष्क मौसम में जल शोधन तभी प्रभावी होता है जब मौसमी आर्द्रभूमियों को पक्के जलाशयों में बदल दिया जाए।",
+          "मास्टर प्लान की निगरानी निजी आवास विकासकर्ताओं को सौंपकर शहरी बाढ़ को पूरी तरह रोका जा सकता है।"
         ]
       },
       "answer": 1,
@@ -253,15 +253,15 @@
       "options": {
         "en": [
           "Some local bodies currently lack sufficient technical expertise to design resilient climate projects independently.",
-          "Central governments always design flood-proof assets everywhere.",
-          "Local bodies have no interest in addressing local climate risks.",
-          "Extreme weather events can be prevented through funding alone."
+          "Direct fund transfers prevent unspent grants regardless of local administrative capacity.",
+          "Unspent grants prove decentralised climate funding is unneeded for extreme weather.",
+          "Local training guarantees extreme weather never damages newly built municipal assets."
         ],
         "hi": [
           "कुछ स्थानीय निकायों में स्वतंत्र रूप से लचीली जलवायु परियोजनाएँ बनाने की पर्याप्त तकनीकी विशेषज्ञता की कमी है।",
-          "केंद्र सरकारें हर जगह हमेशा बाढ़-रोधी संपत्तियाँ बनाती हैं।",
-          "स्थानीय निकायों को स्थानीय जलवायु जोखिमों से निपटने में कोई रुचि नहीं है।",
-          "केवल धन उपलब्ध कराकर चरम मौसम की घटनाओं को रोका जा सकता है।"
+          "स्थानीय प्रशासनिक क्षमता चाहे जैसी हो, सीधे हस्तांतरण से अनुदान हमेशा खर्च होते हैं।",
+          "अप्रयुक्त अनुदान सिद्ध करते हैं कि विकेंद्रीकृत जलवायु निधि अनावश्यक है।",
+          "स्थानीय प्रशिक्षण से चरम मौसम नई नगरपालिका संपत्तियों को कभी नुकसान नहीं पहुँचाता।"
         ]
       },
       "answer": 0,
@@ -286,15 +286,15 @@
       },
       "options": {
         "en": [
-          "International travel is the sole cause of bacterial resistance.",
-          "Antibiotic resistance is strictly a problem of developing countries.",
-          "Stopping antibiotics early helps preserve immunity naturally.",
+          "Curbing antibiotic use strictly in human clinics will completely stop resistant bacteria from crossing borders.",
+          "Travel and trade are the original biological sources creating antibiotic resistance.",
+          "Completing prescribed antibiotic courses early helps livestock and humans build stronger long-term immunity.",
           "Tackling antibiotic resistance requires coordinated human, veterinary, and international responsibility."
         ],
         "hi": [
-          "जीवाणु प्रतिरोध का एकमात्र कारण अंतरराष्ट्रीय यात्रा है।",
-          "एंटीबायोटिक प्रतिरोध केवल विकासशील देशों की समस्या है।",
-          "दवा जल्दी बंद करने से प्राकृतिक प्रतिरक्षा बनी रहती है।",
+          "केवल मानव क्लीनिकों में एंटीबायोटिक उपयोग रोकने से प्रतिरोधी जीवाणुओं का सीमा-पार फैलाव पूरी तरह थम जाएगा।",
+          "यात्रा और व्यापार ही वे मूल जैविक स्रोत हैं जो एंटीबायोटिक प्रतिरोध बनाते हैं।",
+          "निर्धारित एंटीबायोटिक कोर्स जल्दी पूरा करने से पशुधन और मनुष्यों में मज़बूत दीर्घकालिक प्रतिरक्षा बनती है।",
           "एंटीबायोटिक प्रतिरोध से निपटने के लिए मानव, पशु-चिकित्सा और अंतरराष्ट्रीय समन्वित ज़िम्मेदारी आवश्यक है।"
         ]
       },
@@ -320,16 +320,16 @@
       },
       "options": {
         "en": [
-          "Coal power plants are completely unnecessary today without any storage.",
-          "Renewable energy can never replace fossil fuels for evening demand.",
+          "Solar and wind plants supply steady round-the-clock power without any storage.",
+          "Flexible demand pricing increases reliance on coal because consumers avoid shifting their evening usage.",
           "Storage and demand flexibility make renewable grids reliable despite intermittency.",
-          "Electricity pricing should stay fixed throughout the day."
+          "Pumped-hydro storage alone can replace all renewable generators nationwide."
         ],
         "hi": [
-          "आज बिना किसी स्टोरेज के भी कोयला संयंत्र पूरी तरह अनावश्यक हैं।",
-          "नवीकरणीय ऊर्जा शाम की माँग के लिए कभी भी जीवाश्म ईंधन का स्थान नहीं ले सकती।",
+          "सौर व पवन संयंत्र बिना स्टोरेज के भी चौबीसों घंटे स्थिर बिजली देते हैं।",
+          "लचीली माँग मूल्य-निर्धारण कोयले पर निर्भरता बढ़ाती है क्योंकि उपभोक्ता शाम का उपयोग नहीं बदलते।",
           "अनिरंतरता के बावजूद स्टोरेज और लचीली माँग से नवीकरणीय ग्रिड विश्वसनीय बन सकता है।",
-          "दिन भर बिजली की कीमत स्थिर रहनी चाहिए।"
+          "अकेला पंप्ड-हाइड्रो स्टोरेज सभी नवीकरणीय संयंत्रों का विकल्प बन सकता है।"
         ]
       },
       "answer": 2,
@@ -354,16 +354,16 @@
       },
       "options": {
         "en": [
-          "Small enterprises are unaffected by contract enforcement timelines.",
-          "Courts should eliminate witness cross-examination to save time.",
+          "Accelerating court proceedings automatically guarantees fairness even when procedural safeguards are relaxed.",
+          "Small enterprises lose working capital primarily because witness testimony degrades after decrees are issued.",
           "Timely adjudication is essential to substantive justice, especially for resource-constrained litigants.",
-          "Slow trials always produce fairer outcomes than timely ones."
+          "Multi-decade judicial backlogs affect only large corporations involved in high-value commercial disputes."
         ],
         "hi": [
-          "छोटे उद्यम अनुबंध प्रवर्तन की समय-सीमा से अप्रभावित रहते हैं।",
-          "समय बचाने के लिए न्यायालयों को गवाहों से जिरह समाप्त कर देनी चाहिए।",
+          "प्रक्रियागत सुरक्षा उपायों में ढील देने पर भी न्यायिक प्रक्रिया तेज़ करने से निष्पक्षता स्वतः सुनिश्चित होती है।",
+          "छोटे उद्यमों की कार्यशील पूँजी मुख्यतः इसलिए समाप्त होती है क्योंकि निर्णय के बाद गवाहों की गवाही कमज़ोर हो जाती है।",
           "समयबद्ध न्यायनिर्णयन विशेष रूप से सीमित संसाधन वाले वादकारियों के लिए वास्तविक न्याय हेतु आवश्यक है।",
-          "धीमी सुनवाई हमेशा समयबद्ध सुनवाई से अधिक निष्पक्ष परिणाम देती है।"
+          "दशकों लंबी न्यायिक देरी केवल बड़े व्यावसायिक विवादों में शामिल बड़ी कंपनियों को ही प्रभावित करती है।"
         ]
       },
       "answer": 2,
@@ -388,16 +388,16 @@
       },
       "options": {
         "en": [
-          "Rural roads reduce the shelf life of horticultural crops.",
+          "Rural roads lower farm incomes by shortening the shelf life of fresh produce.",
           "Physical connectivity alone does not ensure fair price discovery for perishable agricultural produce.",
-          "Farmers prefer selling their produce directly to consumers in distant cities.",
-          "Cold storage eliminates the need for transport infrastructure."
+          "Transparent pricing alone prevents spoilage even without cold chains or roads.",
+          "Below-cost sales happen mainly because farmers deliberately pick distant markets."
         ],
         "hi": [
-          "ग्रामीण सड़कें बागवानी फ़सलों की शेल्फ लाइफ घटा देती हैं।",
+          "ग्रामीण सड़कें ताज़ी उपज की शेल्फ लाइफ घटाकर किसानों की आय कम करती हैं।",
           "केवल भौतिक संपर्क शीघ्र खराब होने वाले कृषि उत्पादों के लिए उचित मूल्य प्राप्ति सुनिश्चित नहीं करता।",
-          "किसान दूर शहरों में उपभोक्ताओं को सीधे उपज बेचना पसंद करते हैं।",
-          "कोल्ड स्टोरेज परिवहन अवसंरचना की आवश्यकता समाप्त कर देता है।"
+          "कोल्ड-चेन या सड़कों के बिना भी पारदर्शी मूल्य-नीति बर्बादी रोक देती है।",
+          "लागत से कम बिक्री मुख्यतः किसानों द्वारा दूरस्थ बाज़ार चुनने से होती है।"
         ]
       },
       "answer": 1,
@@ -423,15 +423,15 @@
       "options": {
         "en": [
           "Loss of linguistic diversity can lead to the erosion of traditional environmental knowledge.",
-          "Dominant global languages carry more medicinal plant terminology than local dialects.",
-          "Dictionaries are sufficient to preserve all ecological practices of a community.",
-          "Speakers should be prohibited from learning international languages."
+          "Dominant global tongues systematically replace written dictionaries while leaving local plant lore intact.",
+          "Communities drop native tongues because local ecology loses practical value.",
+          "Compiling archival word lists preserves traditional monsoon indicators even after all native speakers vanish."
         ],
         "hi": [
           "भाषाई विविधता की हानि से पारंपरिक पर्यावरणीय ज्ञान का क्षरण हो सकता है।",
-          "प्रमुख वैश्विक भाषाओं में स्थानीय बोलियों की तुलना में अधिक औषधीय पौधों की शब्दावली होती है।",
-          "किसी समुदाय की सभी पारिस्थितिक प्रथाओं को बचाने के लिए केवल शब्दकोश पर्याप्त हैं।",
-          "बोलने वालों को अंतरराष्ट्रीय भाषाएँ सीखने से रोक दिया जाना चाहिए।"
+          "प्रमुख वैश्विक भाषाएँ लिखित शब्दकोशों को बदल देती हैं, पर स्थानीय वनस्पति ज्ञान को पूरी तरह सुरक्षित रखती हैं।",
+          "समुदाय मातृभाषाएँ इसलिए छोड़ते हैं क्योंकि स्थानीय ज्ञान बेकार हो जाता है।",
+          "सभी मूल वक्ताओं के समाप्त हो जाने के बाद भी केवल शब्द-सूचियाँ बनाने से पारंपरिक मानसून संकेतक सुरक्षित रहते हैं।"
         ]
       },
       "answer": 0,
@@ -456,15 +456,15 @@
       },
       "options": {
         "en": [
-          "Landfills generate more revenue than refurbished goods.",
-          "Consumers always prefer buying brand-new products even when repair is cheap.",
-          "Recycling consumes more raw materials than primary mining.",
+          "Circular practices raise import bills because repairs need extra parts.",
+          "Consumers routinely discard durable devices solely because component recycling is banned in urban landfills.",
+          "Glued batteries extend lifespans by preventing amateur repair attempts.",
           "Product designs that inhibit easy repair and disassembly undermine circularity."
         ],
         "hi": [
-          "लैंडफिल से नवीनीकृत वस्तुओं की तुलना में अधिक राजस्व मिलता है।",
-          "सस्ती मरम्मत होने पर भी उपभोक्ता हमेशा नया उत्पाद ही खरीदना पसंद करते हैं।",
-          "पुनर्चक्रण में प्राथमिक खनन की तुलना में अधिक कच्चा माल लगता है।",
+          "चक्रीय प्रथाएँ आयात बिल बढ़ाती हैं क्योंकि मरम्मत में अतिरिक्त पुर्जे लगते हैं।",
+          "उपभोक्ता टिकाऊ उपकरण मुख्यतः इसलिए फेंक देते हैं क्योंकि शहरी लैंडफिल में पुर्जों का पुनर्चक्रण प्रतिबंधित है।",
+          "चिपकी बैटरियाँ अव्यवसायिक मरम्मत रोककर उत्पाद का जीवन बढ़ाती हैं।",
           "ऐसे उत्पाद डिज़ाइन जो आसान मरम्मत और खोलने में बाधा डालते हैं, चक्रीयता को कमज़ोर करते हैं।"
         ]
       },
@@ -490,15 +490,15 @@
       },
       "options": {
         "en": [
-          "Female labour-force participation slows down GDP growth.",
-          "Countries with ageing populations always grow faster than young nations.",
-          "Vocational skilling can substitute completely for basic healthcare.",
+          "Large working-age cohorts automatically sustain high economic growth regardless of skilling or health levels.",
+          "Expanding female labour-force participation slows vocational skilling gains in rapidly growing economies.",
+          "Strong vocational training programmes eliminate the need for public health investments among youth cohorts.",
           "A young population becomes an economic advantage only with complementary human-capital policies."
         ],
         "hi": [
-          "महिला श्रम-बल भागीदारी जीडीपी वृद्धि को धीमा करती है।",
-          "वृद्ध होती आबादी वाले देश हमेशा युवा देशों से तेज़ बढ़ते हैं।",
-          "व्यावसायिक कौशल विकास बुनियादी स्वास्थ्य सेवा का पूर्ण विकल्प हो सकता है।",
+          "कौशल या स्वास्थ्य स्तर चाहे जैसा हो, बड़ी कार्यशील-आयु आबादी स्वतः उच्च आर्थिक विकास बनाए रखती है।",
+          "तेज़ी से बढ़ती अर्थव्यवस्थाओं में महिला श्रम-बल भागीदारी बढ़ाने से व्यावसायिक कौशल लाभ धीमा पड़ता है।",
+          "मज़बूत व्यावसायिक प्रशिक्षण कार्यक्रम युवाओं के लिए सार्वजनिक स्वास्थ्य निवेश की आवश्यकता समाप्त कर देते हैं।",
           "युवा आबादी केवल पूरक मानव-पूँजी नीतियों के साथ ही आर्थिक लाभ बनती है।"
         ]
       },
@@ -524,16 +524,16 @@
       },
       "options": {
         "en": [
-          "Only professional statisticians are allowed to read government budgets.",
-          "Scanned PDFs are illegal under every freedom-of-information statute.",
+          "Scanned PDFs enable public scrutiny as effectively as open datasets.",
+          "Machine-readable tables ensure accountability without civil society or media.",
           "Format and usability of public data determine whether transparency leads to accountability.",
-          "Unpublished internal memos are easier to audit than machine-readable tables."
+          "Transparency fails mainly because citizens ignore well-formatted datasets."
         ],
         "hi": [
-          "केवल पेशेवर सांख्यिकीविदों को ही सरकारी बजट पढ़ने की अनुमति है।",
-          "प्रत्येक सूचना-स्वतंत्रता कानून के तहत स्कैन की गई PDF अवैध हैं।",
+          "स्कैन PDF भी खुले डेटासेट जितनी ही प्रभावी सार्वजनिक जाँच देती हैं।",
+          "नागरिक समाज या मीडिया के बिना भी मशीन-पठनीय डेटा जवाबदेही देता है।",
           "सार्वजनिक डेटा का प्रारूप और उपयोगिता तय करते हैं कि पारदर्शिता से जवाबदेही आती है या नहीं।",
-          "अप्रकाशित आंतरिक मेमो मशीन-पठनीय तालिकाओं की तुलना में ऑडिट करने में आसान हैं।"
+          "पारदर्शिता मुख्यतः नागरिकों द्वारा सही डेटा अनदेखा करने से विफल होती है।"
         ]
       },
       "answer": 2,
@@ -558,16 +558,16 @@
       },
       "options": {
         "en": [
-          "Concrete seawalls sequester more carbon than organic mangrove soils.",
+          "Concrete seawalls store significantly more deep-soil carbon per hectare than coastal mangrove ecosystems.",
           "Conserving mangroves provides simultaneous disaster-reduction and climate-mitigation benefits.",
-          "Terrestrial forests are entirely ineffective at carbon absorption.",
-          "Mangroves worsen cyclone damage by trapping seawater inland."
+          "Mangroves help only with carbon storage and rarely reduce cyclone waves.",
+          "Higher carbon sequestration in organic soils prevents terrestrial forests from absorbing atmospheric emissions."
         ],
         "hi": [
-          "कंक्रीट समुद्री दीवारें जैविक मैंग्रोव मिट्टी से अधिक कार्बन संचित करती हैं।",
+          "कंक्रीट समुद्री दीवारें तटीय मैंग्रोव पारिस्थितिकी तंत्र की तुलना में प्रति हेक्टेयर कहीं अधिक गहरी मिट्टी में कार्बन संचित करती हैं।",
           "मैंग्रोव संरक्षण से आपदा-निवारण और जलवायु-शमन दोनों के संयुक्त लाभ मिलते हैं।",
-          "स्थलीय वन कार्बन अवशोषण में पूरी तरह अप्रभावी होते हैं।",
-          "मैंग्रोव समुद्र के पानी को भीतर रोककर चक्रवात से नुकसान बढ़ाते हैं।"
+          "मैंग्रोव केवल कार्बन संचय में मदद करते हैं, लहरें शायद ही घटाते हैं।",
+          "जैविक मिट्टी में अधिक कार्बन संचय स्थलीय वनों को वायुमंडलीय उत्सर्जन अवशोषित करने से रोक देता है।"
         ]
       },
       "answer": 1,
@@ -593,15 +593,15 @@
       "options": {
         "en": [
           "Meaningful financial inclusion requires active usage, consumer protection, and accessible support services.",
-          "Opening zero-balance accounts automatically eliminates informal borrowing.",
-          "Informal moneylenders are banned wherever bank branches exist.",
-          "Small-ticket insurance encourages households to keep accounts dormant."
+          "Opening bank accounts alone permanently eliminates informal moneylenders everywhere.",
+          "Dormant bank accounts multiply primarily because households prefer complex fee disclosures and higher premiums.",
+          "Small-ticket insurance drives dormancy by reducing reliance on local cash-in points."
         ],
         "hi": [
           "सार्थक वित्तीय समावेशन के लिए सक्रिय उपयोग, उपभोक्ता संरक्षण और सुलभ सहायक सेवाएँ आवश्यक हैं।",
-          "शून्य-बैलेंस खाते खोलने से अनौपचारिक ऋण स्वतः समाप्त हो जाता है।",
-          "जहाँ बैंक शाखाएँ होती हैं वहाँ अनौपचारिक साहूकार प्रतिबंधित होते हैं।",
-          "छोटे बीमा से परिवार खातों को निष्क्रिय रखने के लिए प्रेरित होते हैं।"
+          "केवल बैंक खाते खोलने से अनौपचारिक साहूकार हर जगह स्थायी रूप से समाप्त होते हैं।",
+          "निष्क्रिय बैंक खाते मुख्यतः इसलिए बढ़ते हैं क्योंकि परिवार जटिल शुल्क विवरण और अधिक बीमा प्रीमियम पसंद करते हैं।",
+          "छोटा बीमा नकद-जमा केंद्रों की ज़रूरत घटाकर निष्क्रियता को बढ़ावा देता है।"
         ]
       },
       "answer": 0,
@@ -627,15 +627,15 @@
       "options": {
         "en": [
           "Reduced farm input costs alongside lower aquatic pollution.",
-          "Higher chemical fertilizer sales alongside wider canal networks.",
-          "Elimination of all irrigation needs alongside faster urbanization.",
-          "Replacement of soil testing with manual guesswork."
+          "Higher urea application alongside wider river eutrophication.",
+          "Manual irrigation scheduling alongside fixed fertiliser quotas.",
+          "Elimination of soil sensors alongside rising crop water demand."
         ],
         "hi": [
           "कम कृषि लागत के साथ-साथ जलीय प्रदूषण में कमी।",
-          "अधिक रासायनिक उर्वरक बिक्री और चौड़े नहर नेटवर्क।",
-          "सभी सिंचाई आवश्यकताओं का अंत और तेज़ शहरीकरण।",
-          "मिट्टी परीक्षण की जगह मैनुअल अनुमान।"
+          "अधिक यूरिया उपयोग के साथ-साथ व्यापक नदी सुपोषण।",
+          "मैनुअल सिंचाई समय-सारणी के साथ निश्चित उर्वरक कोटा।",
+          "मिट्टी के सेंसरों की समाप्ति के साथ बढ़ती जल माँग।"
         ]
       },
       "answer": 0,
@@ -660,15 +660,15 @@
       },
       "options": {
         "en": [
-          "Clean manufacturing technologies are free and universally available.",
-          "Lower-income nations already emit more carbon per capita than rich countries.",
-          "Carbon border taxes immediately eliminate global trade completely.",
+          "Border taxes penalize wealthy industrial nations more than poorer exporters.",
+          "Poorer exporters avoid transition costs due to high per-capita emissions.",
+          "Technology transfer alone discourages firms from adopting clean production.",
           "Transitioning to low-carbon manufacturing requires time and access to clean technology."
         ],
         "hi": [
-          "स्वच्छ विनिर्माण प्रौद्योगिकियाँ मुफ़्त और सर्वत्र उपलब्ध हैं।",
-          "कम आय वाले देशों का प्रति व्यक्ति उत्सर्जन पहले से ही अमीर देशों से अधिक है।",
-          "कार्बन बॉर्डर टैक्स वैश्विक व्यापार को तुरंत पूरी तरह समाप्त कर देते हैं।",
+          "बॉर्डर टैक्स अमीर देशों को गरीब निर्यातकों से अधिक दंडित करते हैं।",
+          "गरीब निर्यातक अधिक प्रति व्यक्ति उत्सर्जन से संक्रमण लागत बचाते हैं।",
+          "केवल प्रौद्योगिकी हस्तांतरण कंपनियों को स्वच्छ उत्पादन से रोकता है।",
           "कम-कार्बन विनिर्माण की ओर संक्रमण के लिए समय और स्वच्छ प्रौद्योगिकी तक पहुँच आवश्यक है।"
         ]
       },
@@ -694,16 +694,16 @@
       },
       "options": {
         "en": [
-          "Integrated ticketing increases total waiting times at bus stops.",
-          "Commuters always choose the geographically shortest route regardless of wait time.",
+          "Increasing total bus fleet size resolves ridership declines even when feeder waits remain unpredictable.",
+          "Commuters skip integrated tickets because they prefer the shortest detour.",
           "Predictability and seamless transfers matter greatly for sustaining public transit ridership.",
-          "Safe pavements are unrelated to metro ridership."
+          "Safe last-mile walking paths matter only for occasional riders and do not affect regular metro commuters."
         ],
         "hi": [
-          "एकीकृत टिकटिंग बस स्टॉप पर प्रतीक्षा समय बढ़ाती है।",
-          "यात्री प्रतीक्षा समय की परवाह किए बिना हमेशा सबसे छोटा भौगोलिक मार्ग चुनते हैं।",
+          "फीडर प्रतीक्षा अनिश्चित रहने पर भी कुल बसों की संख्या बढ़ाने से यात्रियों की संख्या में गिरावट दूर हो जाती है।",
+          "यात्री सबसे छोटा मार्ग पसंद करने के कारण एकीकृत टिकट छोड़ते हैं।",
           "सार्वजनिक परिवहन की उपयोगिता बनाए रखने में पूर्वानुमेयता और सुगम कनेक्शन अत्यधिक महत्वपूर्ण हैं।",
-          "सुरक्षित फुटपाथों का मेट्रो यात्रियों की संख्या से कोई संबंध नहीं है।"
+          "सुरक्षित अंतिम-मील पैदल मार्ग केवल कभी-कभार चलने वाले यात्रियों के लिए महत्वपूर्ण हैं, नियमित मेट्रो यात्रियों के लिए नहीं।"
         ]
       },
       "answer": 2,
@@ -728,16 +728,16 @@
       },
       "options": {
         "en": [
-          "Only positive findings should be submitted to peer-reviewed journals.",
+          "Publishing only breakthroughs prevents waste by hiding failed lab designs.",
           "Sharing null or failed results improves research efficiency by preventing duplication.",
-          "Failed experiments prove that funding scientific labs is wasteful.",
-          "Null results occur only in poorly funded institutions."
+          "Dead-end laboratory trials occur mainly because researchers spend too much time reading null-result papers.",
+          "Sharing failures guarantees every future experiment achieves a breakthrough."
         ],
         "hi": [
-          "पीयर-रिव्यूड जर्नलों में केवल सकारात्मक निष्कर्ष ही भेजे जाने चाहिए।",
+          "केवल सफलताएँ छापने से विफल प्रयोग छिपकर धन की बर्बादी रुकती है।",
           "शून्य या विफल परिणामों को साझा करने से दोहराव रुकता है और शोध दक्षता बढ़ती है।",
-          "विफल प्रयोग यह सिद्ध करते हैं कि प्रयोगशालाओं को वित्त देना व्यर्थ है।",
-          "नकारात्मक परिणाम केवल कम वित्तपोषित संस्थानों में आते हैं।"
+          "व्यर्थ प्रयोगशाला परीक्षण मुख्यतः इसलिए होते हैं क्योंकि शोधकर्ता शून्य-परिणाम शोधपत्र पढ़ने में अधिक समय लगाते हैं।",
+          "विफलताएँ साझा करने से हर भावी प्रयोग में सफलता सुनिश्चित होती है।"
         ]
       },
       "answer": 1,
@@ -762,16 +762,16 @@
       },
       "options": {
         "en": [
-          "AI tools cannot process any diagnostic images accurately.",
+          "Urban hospital datasets automatically predict rural health outcomes accurately across differing genetic profiles.",
           "Representative, diverse training data is crucial for equitable AI deployment in healthcare.",
-          "Urban hospitals should stop sharing anonymized data.",
-          "Rural populations experience identical disease patterns to urban centres."
+          "Artificial intelligence slows down medical screening wherever district clinics lack large historical archives.",
+          "Expanding rural disease burdens make AI deployment impossible even with balanced, representative datasets."
         ],
         "hi": [
-          "एआई उपकरण किसी भी नैदानिक छवि का सटीक विश्लेषण नहीं कर सकते।",
+          "शहरी अस्पताल डेटासेट भिन्न आनुवंशिक प्रोफ़ाइल के बावजूद ग्रामीण स्वास्थ्य परिणामों की स्वतः सटीक भविष्यवाणी करते हैं।",
           "स्वास्थ्य सेवा में न्यायसंगत एआई उपयोग के लिए प्रतिनिधि और विविध प्रशिक्षण डेटा आवश्यक है।",
-          "शहरी अस्पतालों को अनाम डेटा साझा करना बंद कर देना चाहिए।",
-          "ग्रामीण आबादी का रोग पैटर्न शहरी केंद्रों के बिल्कुल समान होता है।"
+          "जहाँ ज़िला क्लीनिकों में बड़े ऐतिहासिक अभिलेख नहीं हैं, वहाँ एआई चिकित्सा जाँच की गति को धीमा कर देता है।",
+          "संतुलित और प्रतिनिधि डेटासेट होने पर भी बढ़ता ग्रामीण रोग-भार एआई के उपयोग को असंभव बना देता है।"
         ]
       },
       "answer": 1,
@@ -797,15 +797,15 @@
       "options": {
         "en": [
           "Service-delivery outcomes are a core criterion for assessing municipal governance.",
-          "Property-tax collection is always a sign of corruption.",
-          "Clean tap water can be supplied without any municipal revenue.",
-          "Cities with low revenue automatically provide superior sanitation."
+          "Rising property-tax receipts automatically ensure clean water and sanitation.",
+          "Contaminated water arises mainly when cities collect excessive tax revenue.",
+          "Strong governance occurs whenever tax growth outpaces basic service spending."
         ],
         "hi": [
           "सेवा-वितरण के परिणाम नगरपालिका सुशासन के मूल्यांकन का मुख्य मानदंड हैं।",
-          "संपत्ति-कर संग्रह हमेशा भ्रष्टाचार का संकेत होता है।",
-          "बिना किसी नगरपालिका राजस्व के स्वच्छ नल का पानी दिया जा सकता है।",
-          "कम राजस्व वाले शहर स्वतः बेहतर स्वच्छता प्रदान करते हैं।"
+          "बढ़ता संपत्ति-कर राजस्व स्वतः स्वच्छ पानी और स्वच्छता सुनिश्चित करता है।",
+          "दूषित पानी मुख्यतः अत्यधिक कर राजस्व वसूलने से उत्पन्न होता है।",
+          "कर वृद्धि बुनियादी सेवा व्यय से अधिक होने पर सुशासन माना जाता है।"
         ]
       },
       "answer": 0,
@@ -830,15 +830,15 @@
       },
       "options": {
         "en": [
-          "Heat stress destroys millet harvests more severely than paddy.",
-          "Millets consume more water per hectare than rice.",
-          "Institutional procurement discourages farmers from growing climate-resilient crops.",
+          "Millets require more irrigation than paddy, which discourages farmers in heat-stressed regions from planting them.",
+          "Steady institutional buying reduces household convenience and millet demand.",
+          "Making cooking easier alone guarantees complete acreage shifts even without stable procurement markets.",
           "Agronomic suitability alone does not guarantee widespread farmer adoption without reliable demand."
         ],
         "hi": [
-          "ताप तनाव धान की तुलना में मोटे अनाज की फ़सल को अधिक नुकसान पहुँचाता है।",
-          "मोटे अनाज प्रति हेक्टेयर धान से अधिक पानी लेते हैं।",
-          "संस्थागत खरीद किसानों को जलवायु-लचीली फ़सलें उगाने से रोकती है।",
+          "मोटे अनाज को धान से अधिक सिंचाई चाहिए, जो ताप-तनाव वाले क्षेत्रों में किसानों को इन्हें उगाने से रोकता है।",
+          "स्थिर संस्थागत खरीद घरेलू सुविधा और मिलेट माँग घटा देती है।",
+          "स्थिर खरीद बाज़ारों के बिना भी केवल पकाने की सुविधा बढ़ाने से रकबे में पूर्ण परिवर्तन सुनिश्चित हो जाता है।",
           "विश्वसनीय माँग के बिना केवल कृषि-उपयुक्तता किसानों द्वारा व्यापक अपनाने की गारंटी नहीं देती।"
         ]
       },
@@ -864,16 +864,16 @@
       },
       "options": {
         "en": [
-          "Aggressive recovery tactics improve long-term borrower loyalty.",
-          "Digital lending should be banned permanently across all banks.",
+          "Digital lending grows safest when regulators permit informal recovery norms.",
+          "Clear fee disclosures weaken borrower confidence by drawing excessive attention to standard penalty terms.",
           "Proactive, transparent regulation strengthens rather than stifles sustainable fintech adoption.",
-          "Borrowers prefer opaque fee structures over standardized disclosures."
+          "Aggressive recovery rises mainly because dispute systems resolve claims rapidly."
         ],
         "hi": [
-          "आक्रामक वसूली तरीके दीर्घकालिक उधारकर्ता निष्ठा बढ़ाते हैं।",
-          "सभी बैंकों में डिजिटल ऋण पर स्थायी प्रतिबंध लगाया जाना चाहिए।",
+          "अनौपचारिक वसूली नियमों की अनुमति पर डिजिटल ऋण सबसे सुरक्षित बढ़ता है।",
+          "स्पष्ट शुल्क प्रकटीकरण मानक दंड शर्तों पर अत्यधिक ध्यान खींचकर उधारकर्ता के विश्वास को कमज़ोर करता है।",
           "सक्रिय और पारदर्शी नियमन सतत फिनटेक अपनाने को बाधित करने के बजाय मज़बूत करता है।",
-          "उधारकर्ता मानकीकृत प्रकटीकरण के बजाय अस्पष्ट शुल्क संरचना पसंद करते हैं।"
+          "आक्रामक वसूली मुख्यतः तेज़ विवाद निवारण प्रणालियों से उत्पन्न होती है।"
         ]
       },
       "answer": 2,
@@ -898,16 +898,16 @@
       },
       "options": {
         "en": [
-          "Fragmented habitats help species adapt faster to climate shifts.",
-          "Anti-poaching laws alone guarantee genetic diversity in small reserves.",
+          "Strict anti-poaching enforcement alone preserves full genetic vitality inside small isolated forest reserves.",
+          "Wildlife corridors slow climate adaptation by preventing fragmented populations from evolving independently.",
           "Habitat connectivity is vital for long-term wildlife survival alongside anti-poaching enforcement.",
-          "Wildlife corridors increase isolation between populations."
+          "Loss of genetic vitality is the primary reason governments construct roads that fragment natural habitats."
         ],
         "hi": [
-          "खंडित आवास प्रजातियों को जलवायु परिवर्तन के अनुकूल तेज़ी से ढलने में मदद करते हैं।",
-          "छोटे अभयारण्यों में केवल शिकार-रोधी कानून आनुवंशिक विविधता सुनिश्चित करते हैं।",
+          "छोटे अलग-थलग वन अभयारण्यों में केवल सख़्त शिकार-रोधी प्रवर्तन पूर्ण आनुवंशिक जीवंतता को सुरक्षित रखता है।",
+          "वन्यजीव गलियारे खंडित आबादियों को स्वतंत्र रूप से विकसित होने से रोककर जलवायु अनुकूलन को धीमा करते हैं।",
           "शिकार-रोधी प्रवर्तन के साथ-साथ आवास संयोजकता दीर्घकालिक वन्यजीव अस्तित्व के लिए महत्वपूर्ण है।",
-          "वन्यजीव गलियारे आबादियों के बीच अलगाव बढ़ाते हैं।"
+          "आनुवंशिक जीवंतता की हानि वह मुख्य कारण है जिससे सरकारें प्राकृतिक आवासों को बाँटने वाली सड़कें बनाती हैं।"
         ]
       },
       "answer": 2,

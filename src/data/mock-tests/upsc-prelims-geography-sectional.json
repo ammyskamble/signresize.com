@@ -302,15 +302,15 @@
       },
       "options": {
         "en": [
-          "North Sea Oil Forum",
-          "Arctic Council Coal Compact",
-          "OPEC+ Uranium Cartel",
-          "Minerals Security Partnership (MSP)"
+          "Global Critical Materials Forum",
+          "Indo-Pacific Strategic Ore Pact",
+          "Clean Energy Supply Compact",
+          "Minerals Security Partnership"
         ],
         "hi": [
-          "उत्तरी सागर तेल मंच",
-          "आर्कटिक कोयला संधि",
-          "ओपेक+ कार्टेल",
+          "ग्लोबल क्रिटिकल मैटेरियल्स फोरम",
+          "इंडो-पैसिफिक स्ट्रैटेजिक ओर पैक्ट",
+          "क्लीन एनर्जी सप्लाई कॉम्पैक्ट",
           "मिनरल्स सिक्योरिटी पार्टनरशिप (MSP)"
         ]
       },
@@ -620,13 +620,13 @@
           "Deposition of sand by wind in arid regions",
           "Deposition of silt by rivers in flood plains",
           "Weathering of basalt under low rainfall",
-          "Intense leaching under high temperature and heavy rainfall"
+          "Intense leaching in hot, high-rainfall areas"
         ],
         "hi": [
           "शुष्क क्षेत्रों में हवा द्वारा रेत के जमाव से",
           "बाढ़ के मैदानों में नदियों द्वारा गाद के जमाव से",
           "कम वर्षा में बेसाल्ट के अपक्षय से",
-          "उच्च तापमान और भारी वर्षा में तीव्र निक्षालन से"
+          "उच्च तापमान व भारी वर्षा में तीव्र निक्षालन"
         ]
       },
       "answer": 3,
@@ -894,16 +894,16 @@
       },
       "options": {
         "en": [
-          "Granite-gneiss Archaean basement",
-          "Marine coral limestone",
-          "Basaltic fissure lava rocks of the Cretaceous–Paleogene Deccan Traps",
-          "Glacial tillite"
+          "Crystalline granite of the Dharwar system",
+          "Old alluvial silt of the Indo-Gangetic plain",
+          "Basaltic lava of the Deccan Traps",
+          "Sedimentary limestone of the Vindhyan belt"
         ],
         "hi": [
-          "आर्कियन ग्रेनाइट नीस",
-          "प्रवाल चूना पत्थर",
-          "दख्खन ट्रैप (Deccan Traps) की बेसाल्टिक लावा चट्टानें",
-          "हिमनद निक्षेप"
+          "धारवाड़ तंत्र की क्रिस्टलीय ग्रेनाइट चट्टानें",
+          "सिंधु-गंगा मैदान की पुरानी जलोढ़ गाद",
+          "दक्कन ट्रैप की बेसाल्टिक लावा चट्टानें",
+          "विंध्य क्षेत्र की अवसादी चूना पत्थर चट्टानें"
         ]
       },
       "answer": 2,
