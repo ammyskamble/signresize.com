@@ -71,8 +71,8 @@
       "section": "comprehension",
       "topic": "rc-inference",
       "topicName": {
-        "en": "Reading Comprehension",
-        "hi": "बोधात्मक पठन (अनुच्छेद)"
+        "en": "RC: Inference",
+        "hi": "बोधात्मक पठन: निष्कर्ष"
       },
       "difficulty": "moderate",
       "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
@@ -105,8 +105,8 @@
       "section": "comprehension",
       "topic": "rc-assumption",
       "topicName": {
-        "en": "Reading Comprehension",
-        "hi": "बोधात्मक पठन (अनुच्छेद)"
+        "en": "RC: Assumption",
+        "hi": "बोधात्मक पठन: मान्यता"
       },
       "difficulty": "hard",
       "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
@@ -139,8 +139,8 @@
       "section": "comprehension",
       "topic": "rc-main-idea",
       "topicName": {
-        "en": "Reading Comprehension",
-        "hi": "बोधात्मक पठन (अनुच्छेद)"
+        "en": "RC: Main Idea",
+        "hi": "बोधात्मक पठन: मुख्य विचार"
       },
       "difficulty": "easy",
       "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
@@ -173,8 +173,8 @@
       "section": "comprehension",
       "topic": "rc-corollary",
       "topicName": {
-        "en": "Reading Comprehension",
-        "hi": "बोधात्मक पठन (अनुच्छेद)"
+        "en": "RC: Corollary",
+        "hi": "बोधात्मक पठन: परिणाम (कोरोलरी)"
       },
       "difficulty": "moderate",
       "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
@@ -207,8 +207,8 @@
       "section": "comprehension",
       "topic": "rc-inference",
       "topicName": {
-        "en": "Reading Comprehension",
-        "hi": "बोधात्मक पठन (अनुच्छेद)"
+        "en": "RC: Inference",
+        "hi": "बोधात्मक पठन: निष्कर्ष"
       },
       "difficulty": "moderate",
       "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
@@ -241,8 +241,8 @@
       "section": "comprehension",
       "topic": "rc-assumption",
       "topicName": {
-        "en": "Reading Comprehension",
-        "hi": "बोधात्मक पठन (अनुच्छेद)"
+        "en": "RC: Assumption",
+        "hi": "बोधात्मक पठन: मान्यता"
       },
       "difficulty": "hard",
       "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
@@ -275,8 +275,8 @@
       "section": "comprehension",
       "topic": "rc-inference",
       "topicName": {
-        "en": "Reading Comprehension",
-        "hi": "बोधात्मक पठन (अनुच्छेद)"
+        "en": "RC: Inference",
+        "hi": "बोधात्मक पठन: निष्कर्ष"
       },
       "difficulty": "moderate",
       "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
@@ -309,8 +309,8 @@
       "section": "comprehension",
       "topic": "rc-main-idea",
       "topicName": {
-        "en": "Reading Comprehension",
-        "hi": "बोधात्मक पठन (अनुच्छेद)"
+        "en": "RC: Main Idea",
+        "hi": "बोधात्मक पठन: मुख्य विचार"
       },
       "difficulty": "easy",
       "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
@@ -343,8 +343,8 @@
       "section": "comprehension",
       "topic": "rc-inference",
       "topicName": {
-        "en": "Reading Comprehension",
-        "hi": "बोधात्मक पठन (अनुच्छेद)"
+        "en": "RC: Inference",
+        "hi": "बोधात्मक पठन: निष्कर्ष"
       },
       "difficulty": "moderate",
       "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
@@ -377,8 +377,8 @@
       "section": "comprehension",
       "topic": "rc-assumption",
       "topicName": {
-        "en": "Reading Comprehension",
-        "hi": "बोधात्मक पठन (अनुच्छेद)"
+        "en": "RC: Assumption",
+        "hi": "बोधात्मक पठन: मान्यता"
       },
       "difficulty": "hard",
       "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
@@ -411,8 +411,8 @@
       "section": "comprehension",
       "topic": "rc-inference",
       "topicName": {
-        "en": "Reading Comprehension",
-        "hi": "बोधात्मक पठन (अनुच्छेद)"
+        "en": "RC: Inference",
+        "hi": "बोधात्मक पठन: निष्कर्ष"
       },
       "difficulty": "moderate",
       "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
@@ -445,8 +445,8 @@
       "section": "comprehension",
       "topic": "rc-main-idea",
       "topicName": {
-        "en": "Reading Comprehension",
-        "hi": "बोधात्मक पठन (अनुच्छेद)"
+        "en": "RC: Main Idea",
+        "hi": "बोधात्मक पठन: मुख्य विचार"
       },
       "difficulty": "easy",
       "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
@@ -479,8 +479,8 @@
       "section": "comprehension",
       "topic": "rc-inference",
       "topicName": {
-        "en": "Reading Comprehension",
-        "hi": "बोधात्मक पठन (अनुच्छेद)"
+        "en": "RC: Inference",
+        "hi": "बोधात्मक पठन: निष्कर्ष"
       },
       "difficulty": "moderate",
       "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
@@ -513,8 +513,8 @@
       "section": "comprehension",
       "topic": "rc-assumption",
       "topicName": {
-        "en": "Reading Comprehension",
-        "hi": "बोधात्मक पठन (अनुच्छेद)"
+        "en": "RC: Assumption",
+        "hi": "बोधात्मक पठन: मान्यता"
       },
       "difficulty": "hard",
       "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
@@ -547,8 +547,8 @@
       "section": "comprehension",
       "topic": "rc-inference",
       "topicName": {
-        "en": "Reading Comprehension",
-        "hi": "बोधात्मक पठन (अनुच्छेद)"
+        "en": "RC: Inference",
+        "hi": "बोधात्मक पठन: निष्कर्ष"
       },
       "difficulty": "moderate",
       "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
@@ -581,8 +581,8 @@
       "section": "comprehension",
       "topic": "rc-corollary",
       "topicName": {
-        "en": "Reading Comprehension",
-        "hi": "बोधात्मक पठन (अनुच्छेद)"
+        "en": "RC: Corollary",
+        "hi": "बोधात्मक पठन: परिणाम (कोरोलरी)"
       },
       "difficulty": "moderate",
       "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
@@ -615,8 +615,8 @@
       "section": "comprehension",
       "topic": "rc-inference",
       "topicName": {
-        "en": "Reading Comprehension",
-        "hi": "बोधात्मक पठन (अनुच्छेद)"
+        "en": "RC: Inference",
+        "hi": "बोधात्मक पठन: निष्कर्ष"
       },
       "difficulty": "easy",
       "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
@@ -649,8 +649,8 @@
       "section": "comprehension",
       "topic": "rc-assumption",
       "topicName": {
-        "en": "Reading Comprehension",
-        "hi": "बोधात्मक पठन (अनुच्छेद)"
+        "en": "RC: Assumption",
+        "hi": "बोधात्मक पठन: मान्यता"
       },
       "difficulty": "hard",
       "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
@@ -683,8 +683,8 @@
       "section": "comprehension",
       "topic": "rc-inference",
       "topicName": {
-        "en": "Reading Comprehension",
-        "hi": "बोधात्मक पठन (अनुच्छेद)"
+        "en": "RC: Inference",
+        "hi": "बोधात्मक पठन: निष्कर्ष"
       },
       "difficulty": "moderate",
       "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
@@ -717,8 +717,8 @@
       "section": "comprehension",
       "topic": "rc-main-idea",
       "topicName": {
-        "en": "Reading Comprehension",
-        "hi": "बोधात्मक पठन (अनुच्छेद)"
+        "en": "RC: Main Idea",
+        "hi": "बोधात्मक पठन: मुख्य विचार"
       },
       "difficulty": "easy",
       "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
@@ -751,8 +751,8 @@
       "section": "comprehension",
       "topic": "rc-inference",
       "topicName": {
-        "en": "Reading Comprehension",
-        "hi": "बोधात्मक पठन (अनुच्छेद)"
+        "en": "RC: Inference",
+        "hi": "बोधात्मक पठन: निष्कर्ष"
       },
       "difficulty": "moderate",
       "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
@@ -785,8 +785,8 @@
       "section": "comprehension",
       "topic": "rc-assumption",
       "topicName": {
-        "en": "Reading Comprehension",
-        "hi": "बोधात्मक पठन (अनुच्छेद)"
+        "en": "RC: Assumption",
+        "hi": "बोधात्मक पठन: मान्यता"
       },
       "difficulty": "hard",
       "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
@@ -819,8 +819,8 @@
       "section": "comprehension",
       "topic": "rc-inference",
       "topicName": {
-        "en": "Reading Comprehension",
-        "hi": "बोधात्मक पठन (अनुच्छेद)"
+        "en": "RC: Inference",
+        "hi": "बोधात्मक पठन: निष्कर्ष"
       },
       "difficulty": "moderate",
       "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
@@ -853,8 +853,8 @@
       "section": "comprehension",
       "topic": "rc-corollary",
       "topicName": {
-        "en": "Reading Comprehension",
-        "hi": "बोधात्मक पठन (अनुच्छेद)"
+        "en": "RC: Corollary",
+        "hi": "बोधात्मक पठन: परिणाम (कोरोलरी)"
       },
       "difficulty": "moderate",
       "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",
@@ -887,8 +887,8 @@
       "section": "comprehension",
       "topic": "rc-inference",
       "topicName": {
-        "en": "Reading Comprehension",
-        "hi": "बोधात्मक पठन (अनुच्छेद)"
+        "en": "RC: Inference",
+        "hi": "बोधात्मक पठन: निष्कर्ष"
       },
       "difficulty": "easy",
       "pyqStyle": "UPSC CSE Prelims CSAT Paper II style",

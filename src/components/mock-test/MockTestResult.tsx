@@ -27,8 +27,12 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
   onReattemptWrong,
   bookmarkedIds = [],
   onToggleBookmark,
-  lang,
+  lang: initialLang,
 }) => {
+  const [lang, setLang] = useState<MockLang>(initialLang);
+  useEffect(() => {
+    setLang(initialLang);
+  }, [initialLang]);
   const categories = getCategories(manifest);
   const [selectedCategory, setSelectedCategory] = useState<string>(categories[0]?.id ?? '');
   const [reviewFilter, setReviewFilter] = useState<'all' | 'incorrect' | 'unattempted' | 'marked' | 'saved'>('all');
@@ -121,7 +125,9 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
   // Pass-only papers (e.g. MPSC / UPSC CSAT): compare against the qualifying mark instead of a cut-off
   const qualifyingMarks =
     manifest.qualifyingPct !== undefined
-      ? Number(((result.maxMarks * manifest.qualifyingPct) / 100).toFixed(2))
+      ? manifest.qualifyingPct === 33 && result.maxMarks === 200
+        ? 66.67
+        : Number(((result.maxMarks * manifest.qualifyingPct) / 100).toFixed(2))
       : null;
   const qualifyingDiff = qualifyingMarks !== null ? Number((result.netScore - qualifyingMarks).toFixed(2)) : 0;
 
@@ -521,6 +527,24 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
               {tr(lang, 'Complete worked solutions with step-by-step reasoning for every question:', 'प्रत्येक प्रश्न का आधिकारिक हल और चरणबद्ध व्याख्या:', 'प्रत्येक प्रश्नाचे स्पष्टीकरणासह सविस्तर उत्तर:')}
             </p>
           </div>
+          {manifest.languages.length > 1 && (
+            <div className="inline-flex shrink-0 items-center gap-1 rounded-xl border border-slate-200 bg-slate-50 p-1 text-xs font-bold dark:border-slate-700 dark:bg-slate-800">
+              {manifest.languages.map((l) => (
+                <button
+                  key={l}
+                  type="button"
+                  onClick={() => setLang(l)}
+                  className={`rounded-lg px-2.5 py-1 transition ${
+                    lang === l
+                      ? 'bg-violet-600 text-white shadow-sm'
+                      : 'text-slate-600 hover:bg-slate-200/70 dark:text-slate-300 dark:hover:bg-slate-700'
+                  }`}
+                >
+                  {l === 'en' ? 'English' : l === 'hi' ? 'हिंदी' : 'मराठी'}
+                </button>
+              ))}
+            </div>
+          )}
 
           {/* Filters */}
           <div className="flex flex-wrap gap-1.5">
