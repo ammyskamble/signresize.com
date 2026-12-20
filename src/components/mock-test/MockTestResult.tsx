@@ -519,7 +519,7 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
               : result.accuracyPct < 75
                 ? tr(
                     lang,
-                    `You lost −${fmtMark(result.negativeMarks)} marks to ${result.incorrect} wrong answers. Re-read extreme words ("only", "all", "never") in statement questions to push accuracy above 75%.`,
+                    `You lost −${fmtMark(result.negativeMarks)} marks to ${result.incorrect} wrong ${result.incorrect === 1 ? 'answer' : 'answers'}. Re-read extreme words ("only", "all", "never") in statement questions to push accuracy above 75%.`,
                     `${result.incorrect} गलत उत्तरों से −${fmtMark(result.negativeMarks)} अंक कटे। सटीकता 75% से ऊपर लाने के लिए कथनों में "केवल", "सभी", "कभी नहीं" जैसे शब्दों पर विशेष ध्यान दें।`,
                     `${result.incorrect} चुकीच्या उत्तरांमुळे −${fmtMark(result.negativeMarks)} गुण कमी झाले. अचूकता 75% च्या पुढे नेण्यासाठी "फक्त", "सर्व", "कधीच नाही" अशा शब्दांची काळजी घ्या.`
                   )
@@ -565,7 +565,7 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
               </div>
               {(manifest.exam === 'upsc-prelims' || manifest.exam === 'mpsc-rajyaseva') && (
                 <a
-                  href={`${hubHref(manifest.exam)}#prep-tracker`}
+                  href={`${hubHref(manifest)}#prep-tracker`}
                   className="rounded-lg border border-indigo-200 bg-white px-3 py-1.5 text-xs font-bold text-indigo-700 hover:bg-indigo-50 dark:border-indigo-800 dark:bg-slate-900 dark:text-indigo-300"
                 >
                   {tr(lang, 'Open Mistake Notebook →', 'चूक पुस्तिका खोलें →', 'चूक वही उघडा →')}
