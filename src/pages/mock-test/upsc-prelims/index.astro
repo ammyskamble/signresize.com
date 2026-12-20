@@ -10,6 +10,7 @@ import { getTestsByExam, getExamById } from '../../../data/mock-tests';
 import MockHubSyllabusFaq from '../../../components/mock-test/MockHubSyllabusFaq.astro';
 import MockHubSectionals from '../../../components/mock-test/MockHubSectionals.astro';
 import { UpscPrepDashboard } from '../../../components/mock-test/UpscPrepDashboard';
+import { UpscQuestionExplorer } from '../../../components/mock-test/UpscQuestionExplorer';
 import { MOCK_HUB_SEO_DATA, buildLearningResourceSchema } from '../../../data/mockHubSeoData';
 import type { Question } from '../../../types/mockTest';
 
@@ -651,6 +652,9 @@ const faqs = [
 
       {/* Local Performance Dashboard (History, Mistake Notebook, Bookmarks) */}
       <UpscPrepDashboard client:load examId="upsc-prelims" />
+
+      {/* Searchable 475-Q Bank Explorer + Official UPSC PYQ Archive (2014–2026) */}
+      <UpscQuestionExplorer client:visible examId="upsc-prelims" />
 
       {/* Official CSE 2025 Cut-off Reference */}
       {categories.length > 0 && (

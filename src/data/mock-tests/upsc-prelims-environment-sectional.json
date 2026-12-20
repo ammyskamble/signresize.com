@@ -65,7 +65,7 @@
         "en": "OBC",
         "hi": "अन्य पिछड़ा वर्ग (OBC)"
       },
-      "cutoff": 23.0
+      "cutoff": 23
     },
     {
       "id": "SC",
@@ -73,7 +73,7 @@
         "en": "SC",
         "hi": "अनुसूचित जाति (SC)"
       },
-      "cutoff": 21.0
+      "cutoff": 21
     },
     {
       "id": "ST",
@@ -105,16 +105,16 @@
       },
       "options": {
         "en": [
-          "Grazing of livestock may be permitted in a regulated manner in a Wildlife Sanctuary, whereas it is prohibited inside a National Park",
-          "Boundaries of a Wildlife Sanctuary are more rigidly fixed than those of a National Park",
-          "Private land rights inside a National Park remain unrestricted permanently",
-          "A National Park can be created only for a single bird species"
+          "Regulated grazing allowed in Sanctuaries, prohibited in National Parks",
+          "Commercial mining allowed in National Parks, banned inside Sanctuaries",
+          "Private land ownership fully banned inside all Wildlife Sanctuaries",
+          "Neither allows any scientific research or wildlife conservation surveys"
         ],
         "hi": [
-          "अभयारण्य में विनियमित रूप से पशुचारण की अनुमति दी जा सकती है, जबकि राष्ट्रीय उद्यान में यह प्रतिबंधित है",
-          "अभयारण्य की सीमाएं राष्ट्रीय उद्यान से अधिक कठोर होती हैं",
-          "राष्ट्रीय उद्यान में निजी अधिकार सदैव बने रहते हैं",
-          "राष्ट्रीय उद्यान केवल एक पक्षी हेतु बनता है"
+          "अभयारण्यों में नियंत्रित चराई अनुमत, राष्ट्रीय उद्यानों में प्रतिबंधित",
+          "राष्ट्रीय उद्यानों में व्यावसायिक खनन अनुमत, अभयारण्यों में प्रतिबंधित",
+          "सभी वन्यजीव अभयारण्यों में निजी भूमि स्वामित्व पूर्णतः प्रतिबंधित",
+          "दोनों में किसी वैज्ञानिक शोध या वन्यजीव सर्वेक्षण की अनुमति नहीं"
         ]
       },
       "answer": 0,
@@ -139,16 +139,16 @@
       },
       "options": {
         "en": [
-          "Chilika Lake and Wular Lake",
-          "Keoladeo National Park (Rajasthan) and Loktak Lake (Manipur)",
-          "Sundarbans and Vembanad-Kol",
-          "Lonar Lake and Sambhar Lake"
+          "Chilika Lake and Sambhar Lake",
+          "Keoladeo National Park and Loktak Lake",
+          "Wular Lake and Pulicat Lake",
+          "Vembanad Lake and Kolleru Lake"
         ],
         "hi": [
-          "चिलका झील और वूलर झील",
-          "केवलादेव राष्ट्रीय उद्यान (राजस्थान) और लोकटक झील (मणिपुर)",
-          "सुंदरबन और वेम्बनाड-कोल",
-          "लोणार और सांभर झील"
+          "चिल्का झील और सांभर झील",
+          "केवलादेव राष्ट्रीय उद्यान और लोकतक झील",
+          "वुलर झील और पुलिकट झील",
+          "वेम्बनाड झील और कोल्लेरू झील"
         ]
       },
       "answer": 1,
@@ -241,16 +241,16 @@
       },
       "options": {
         "en": [
-          "DDT is fat-soluble and poorly degraded/excreted, so its concentration increases at each successive trophic level (Biomagnification)",
-          "Raptors inhale DDT directly from stratosphere",
-          "Plankton converts DDT into glucose",
-          "Water evaporates faster around birds"
+          "Fat-soluble DDT builds up across trophic levels (biomagnification)",
+          "Birds absorb airborne DDT directly through wing feathers daily",
+          "DDT evaporates rapidly inside cold river water before ingestion",
+          "Plankton convert DDT into harmless nitrates inside deep lakes"
         ],
         "hi": [
-          "DDT वसा में घुलनशील होने व आसानी से विघटित न होने के कारण प्रत्येक उच्च पोषण स्तर (Trophic Level) पर संचित होकर बढ़ता जाता है (जैविक आवर्धन)",
-          "पक्षी समतापमंडल से DDT ग्रहण करते हैं",
-          "प्लवक इसे ग्लूकोज में बदलते हैं",
-          "पक्षी अधिक पानी पीते हैं"
+          "वसा-घुलनशील DDT पोषण स्तरों में बढ़ता जाता है (जैव-आवर्धन)",
+          "पक्षी प्रतिदिन पंखों के माध्यम से वायुजनित DDT सोख लेते हैं",
+          "DDT निगले जाने से पहले ठंडे नदी जल में तेजी से वाष्पित हो जाता है",
+          "प्लवक गहरी झीलों में DDT को हानिरहित नाइट्रेट में बदलते हैं"
         ]
       },
       "answer": 0,
@@ -309,16 +309,16 @@
       },
       "options": {
         "en": [
-          "Funding deep-sea oil exploration",
-          "Taxing organic farming in Europe",
-          "Incentivising developing countries to reduce emissions from deforestation and forest degradation, plus conservation and enhancement of forest carbon stocks",
-          "Managing nuclear submarine disposal"
+          "Expand commercial timber logging inside tropical biodiversity hotspots",
+          "Finance deep-sea fossil fuel exploration near island economies",
+          "Curb deforestation and enhance forest carbon stocks via incentives",
+          "Replace natural forest reserves entirely with fast-growing plantations"
         ],
         "hi": [
-          "गहरे समुद्र में तेल खोज को बढ़ावा देना",
-          "जैविक खेती पर कर लगाना",
-          "विकासशील देशों को वनों की कटाई/क्षरण रोकने तथा वन कार्बन भंडार के संवर्धन एवं टिकाऊ प्रबंधन के लिए प्रोत्साहन देना",
-          "पनडुब्बी निस्तारण"
+          "उष्णकटिबंधीय जैव-विविधता क्षेत्रों में व्यावसायिक कटाई बढ़ाना",
+          "द्वीपीय अर्थव्यवस्थाओं के पास गहन-समुद्री जीवाश्म ईंधन अन्वेषण",
+          "प्रोत्साहन द्वारा वनों की कटाई घटाना और वन कार्बन भंडार बढ़ाना",
+          "प्राकृतिक वनों को पूरी तरह तेज-बढ़ने वाले बागानों से बदलना"
         ]
       },
       "answer": 2,
@@ -377,16 +377,16 @@
       },
       "options": {
         "en": [
-          "Fungal hyphae expand surface area to improve uptake of phosphorus, water, and trace minerals (and confer drought/pathogen resistance), while receiving plant carbohydrates",
-          "Fungi kill all earthworms in soil",
-          "Fungi stop photosynthesis in leaves",
-          "Fungi turn roots into nitrogen cylinders"
+          "Fungi boost phosphorus/water uptake in exchange for plant sugars",
+          "Fungi destroy host root hairs to extract stored leaf chlorophyll",
+          "Roots fix atmospheric carbon monoxide using nitrogen-free bacteria",
+          "Fungi cover tree canopies solely to block intense tropical sunlight"
         ],
         "hi": [
-          "कवक तंतु जड़ों के लिए मिट्टी से फॉस्फोरस, जल और खनिजों के अवशोषण व सूखा प्रतिरोधकता को बढ़ाते हैं, तथा बदले में पौधे से शर्करा लेते हैं",
-          "कवक केंचुओं को नष्ट करते हैं",
-          "पत्तों का प्रकाश संश्लेषण रोकते हैं",
-          "जड़ों को अक्रिय बनाते हैं"
+          "कवक पौधों की शर्करा के बदले फॉस्फोरस व जल अवशोषण बढ़ाते हैं",
+          "कवक पत्ती का क्लोरोफिल लेने हेतु जड़ों के रोम नष्ट करते हैं",
+          "जड़ें नाइट्रोजन-मुक्त जीवाणु से कार्बन मोनोऑक्साइड स्थिर करती हैं",
+          "कवक केवल तेज उष्णकटिबंधीय धूप रोकने हेतु छत्र ढक लेते हैं"
         ]
       },
       "answer": 0,
@@ -411,16 +411,16 @@
       },
       "options": {
         "en": [
-          "Direct drinking water chlorination",
-          "Making pozzolana Portland cement, fly-ash bricks, road embankments, and mine backfilling",
-          "Pharmaceutical insulin tablets",
-          "Nuclear fuel cladding"
+          "Drinking-water filtration cartridges for rural households",
+          "Pozzolana cement, bricks, road embankments, mine backfilling",
+          "Nitrogenous chemical fertiliser sprays on paddy crops",
+          "Aviation turbine fuel additive replacing kerosene blends"
         ],
         "hi": [
-          "पेयजल क्लोरीनीकरण में",
-          "पोजोलाना सीमेंट, फ्लाई-ऐश ईंटें, सड़क निर्माण व खदान भराव में",
-          "इंसुलिन दवाओं में",
-          "परमाणु ईंधन आवरण में"
+          "ग्रामीण परिवारों हेतु पेयजल शोधन कार्ट्रिज में",
+          "पोज़ोलाना सीमेंट, ईंट, सड़क तटबंध व खदान भराव में",
+          "धान फसलों पर नाइट्रोजनी रासायनिक उर्वरक छिड़काव में",
+          "केरोसिन मिश्रण की जगह विमानन ईंधन योजक के रूप में"
         ]
       },
       "answer": 1,
@@ -445,16 +445,16 @@
       },
       "options": {
         "en": [
-          "Imposing criminal imprisonment for electricity bills",
-          "Replacing GST completely with green stamps",
-          "Issuing tradable Green Credits for activities such as degraded forest plantation, water conservation, sustainable agriculture, and waste reduction",
-          "Subsidising coal imports"
+          "Direct tax waivers for coal mines operating above target output",
+          "Fixed import quotas capping recycled steel purchases nationwide",
+          "Tradable credits for afforestation, water conservation, and eco-actions",
+          "Sovereign cash grants funding diesel backup generators in towns"
         ],
         "hi": [
-          "बिजली बिल पर जेल की सजा",
-          "GST समाप्त करके",
-          "अवक्रमित वन भूमि पर वृक्षारोपण, जल संरक्षण और अपशिष्ट प्रबंधन जैसे स्वैच्छिक कार्यों के लिए व्यापार योग्य (Tradable) ग्रीन क्रेडिट प्रदान करके",
-          "कोयला आयात पर सब्सिडी देकर"
+          "लक्ष्य से अधिक उत्पादन करने वाली कोयला खदानों को कर छूट",
+          "देश भर में पुनर्चक्रित इस्पात खरीद पर निश्चित आयात कोटा",
+          "वनारोपण, जल संरक्षण व हरित कार्यों हेतु व्यापार योग्य क्रेडिट",
+          "कस्बों में डीजल जनरेटर हेतु संप्रभु नकद अनुदान योजना"
         ]
       },
       "answer": 2,
@@ -479,16 +479,16 @@
       },
       "options": {
         "en": [
-          "Five species",
-          "Three species only",
-          "Nine species",
-          "Seven species (Tiger, Lion, Leopard, Snow Leopard, Puma, Jaguar, Cheetah)"
+          "Five big cat species",
+          "Three big cat species",
+          "Nine big cat species",
+          "Seven big cat species"
         ],
         "hi": [
-          "पांच प्रजातियां",
-          "केवल तीन प्रजातियां",
-          "नौ प्रजातियां",
-          "सात प्रजातियां (बाघ, शेर, तेंदुआ, हिम तेंदुआ, प्यूमा, जगुआर, चीता)"
+          "पाँच बड़ी बिल्ली प्रजातियाँ",
+          "तीन बड़ी बिल्ली प्रजातियाँ",
+          "नौ बड़ी बिल्ली प्रजातियाँ",
+          "सात बड़ी बिल्ली प्रजातियाँ"
         ]
       },
       "answer": 3,
@@ -513,16 +513,16 @@
       },
       "options": {
         "en": [
-          "Bright ice reflects most incoming sunlight (high albedo), whereas exposed dark ocean absorbs far more solar heat (low albedo), causing further melting",
-          "Open ocean water has higher albedo than white snow",
-          "Melting ice increases stratosphere ozone instantly",
-          "Ocean salt cools air globally"
+          "Reflective ice melts, exposing dark ocean that absorbs more heat",
+          "Melting ice turns surface seawater bright white, cooling poles",
+          "Exposed dark ocean reflects more infrared radiation back to space",
+          "Thickening sea ice traps volcanic methane inside cloud layers"
         ],
         "hi": [
-          "सफेद बर्फ सूर्य की अधिकांश ऊर्जा परावर्तित (उच्च अल्बेडो) करती है, जबकि पिघलने से उजागर गहरा समुद्र अधिक सौर ऊष्मा सोखता है (कम अल्बेडो), जिससे तापमान और बढ़ता है",
-          "खुला समुद्र बर्फ से अधिक प्रकाश परावर्तित करता है",
-          "बर्फ पिघलने से ओजोन बढ़ती है",
-          "समुद्री नमक हवा ठंडी करता है"
+          "परावर्तक बर्फ पिघलने से गहरा समुद्र अधिक सौर ऊष्मा सोखता है",
+          "पिघलती बर्फ समुद्री जल को सफेद बनाकर ध्रुवों को ठंडा करती है",
+          "गहरा समुद्र अधिक अवरक्त विकिरण अंतरिक्ष में लौटाता है",
+          "मोटी समुद्री बर्फ बादलों में ज्वालामुखीय मीथेन फँसा लेती है"
         ]
       },
       "answer": 0,
@@ -581,16 +581,16 @@
       },
       "options": {
         "en": [
-          "Taproots extending 500 metres underground",
-          "Complete absence of chlorophyll",
-          "Pneumatophores (aerial breathing roots) and viviparous seed germination",
-          "Dry waxy desert thorns only"
+          "Deep woody taproots and deciduous winter leaf-fall",
+          "Spiny cactus stems storing fresh monsoon rainwater",
+          "Aerial breathing roots and viviparous germination",
+          "Floating hollow bulbs drifting across deep oceans"
         ],
         "hi": [
-          "500 मीटर गहरी जड़ें",
-          "पर्णहरित का पूर्ण अभाव",
-          "न्यूमैटोफोर्स (वायवीय श्वसन जड़ें) और सजीवप्रजक (Viviparous) बीज अंकुरण",
-          "केवल मरुस्थलीय कांटे"
+          "गहरी काष्ठीय जड़ें और शीतकालीन पर्णपाती पत्ते",
+          "ताज़ा मानसून जल सहेजने वाले काँटेदार तने",
+          "वायवीय श्वसन जड़ें और सजीवप्रजक (विविपेरस) अंकुरण",
+          "गहरे समुद्र में तैरने वाले खोखले कंद"
         ]
       },
       "answer": 2,
@@ -615,16 +615,16 @@
       },
       "options": {
         "en": [
-          "It causes severe winter frost in Tamil Nadu",
-          "It pushes cyclones solely toward Antarctica",
-          "It freezes Tibetan Plateau lakes",
-          "It triggers the sudden 'burst' and northward advance of the Southwest Monsoon across India"
+          "Halts coastal sea-breezes across Kerala and Karnataka",
+          "Induces prolonged winter drought over northern plains",
+          "Reverses ocean salinity gradients inside Bay of Bengal",
+          "Triggers burst and northward advance of Southwest Monsoon"
         ],
         "hi": [
-          "तमिलनाडु में शीतलहर लाता है",
-          "चक्रवातों को अंटार्क्टिका भेजता है",
-          "तिब्बत की झीलें जमा देता है",
-          "यह भारत में दक्षिण-पश्चिम मानसून के अचानक 'प्रस्फोट' (Burst) और तीव्र उत्तरी विस्तार को प्रेरित करता है"
+          "केरल व कर्नाटक में तटीय समुद्री हवाओं को रोकता है",
+          "उत्तरी मैदानों में लंबा शीतकालीन सूखा लाता है",
+          "बंगाल की खाड़ी में समुद्री लवणता उलट देता है",
+          "दक्षिण-पश्चिम मानसून का प्रस्फोट व उत्तर की ओर विस्तार"
         ]
       },
       "answer": 3,
@@ -649,16 +649,16 @@
       },
       "options": {
         "en": [
-          "Mediterranean Sea (and adjoining Caspian/Black Sea region)",
-          "South China Sea",
-          "Bay of Bengal",
-          "Coral Sea"
+          "Mediterranean Sea region",
+          "Bay of Bengal basin",
+          "Arabian Sea coast",
+          "South China Sea zone"
         ],
         "hi": [
-          "भूमध्य सागर (तथा कैस्पियन/काला सागर क्षेत्र)",
-          "दक्षिण चीन सागर",
-          "बंगाल की खाड़ी",
-          "कोरल सागर"
+          "भूमध्यसागरीय क्षेत्र",
+          "बंगाल की खाड़ी क्षेत्र",
+          "अरब सागर तट क्षेत्र",
+          "दक्षिण चीन सागर क्षेत्र"
         ]
       },
       "answer": 0,
@@ -683,16 +683,16 @@
       },
       "options": {
         "en": [
-          "Oceans freeze at the equator",
-          "The Coriolis force is virtually zero near the equator, preventing air from acquiring cyclonic rotational spin",
-          "There is no water vapour at the equator",
-          "Jet streams block the equator vertically"
+          "Sea-surface temperatures stay far below freezing year-round",
+          "Coriolis force is nearly zero near the equator, preventing spin",
+          "Strong polar winds continuously flatten equatorial storm clouds",
+          "High atmospheric oxygen prevents water vapour condensation"
         ],
         "hi": [
-          "भूमध्य रेखा पर समुद्र जम जाता है",
-          "भूमध्य रेखा के निकट कोरिओलिस बल लगभग शून्य होने के कारण हवा को चक्रीय घूर्णन (Spin) नहीं मिल पाता",
-          "जलवाष्प का अभाव होता है",
-          "जेट स्ट्रीम ऊर्ध्वाधर अवरोध डालती है"
+          "समुद्री सतह का तापमान वर्ष भर हिमांक से नीचे रहता है",
+          "भूमध्य रेखा के पास कोरियोलिस बल शून्य के करीब होता है",
+          "तेज ध्रुवीय हवाएँ भूमध्यरेखीय बादलों को दबा देती हैं",
+          "उच्च वायुमंडलीय ऑक्सीजन जलवाष्प संघनन रोकती है"
         ]
       },
       "answer": 1,
@@ -751,16 +751,16 @@
       },
       "options": {
         "en": [
-          "Sharks freeze immediately",
-          "All predators migrate away permanently",
-          "Sea water turns fresh",
-          "Nutrient-rich mixing boosts phytoplankton growth (food for fish), though dense advection fog also forms"
+          "Surface salinity drops sharply, driving commercial fish away",
+          "Warm currents freeze instantly, halting maritime navigation",
+          "Deep corals dissolve rapidly under high coastal sunlight",
+          "Nutrient mixing boosts fish food, though dense fog also forms"
         ],
         "hi": [
-          "शार्क तुरंत जम जाती हैं",
-          "शिकारी मछलियां चली जाती हैं",
-          "समुद्री जल मीठा हो जाता है",
-          "गर्म और ठंडे जल के मिलन से पोषक तत्वों का मिश्रण व फाइटोप्लांकटन की वृद्धि तेजी से होती है (तथा घना कोहरा भी बनता है)"
+          "सतही लवणता घटने से व्यावसायिक मछलियाँ दूर चली जाती हैं",
+          "गर्म धाराएँ तुरंत जम जाने से समुद्री यातायात रुकता है",
+          "तेज तटीय धूप से गहरे समुद्र के प्रवाल घुल जाते हैं",
+          "पोषक मिश्रण से मछली भोजन बढ़ता है व घना कोहरा बनता है"
         ]
       },
       "answer": 3,
@@ -819,16 +819,16 @@
       },
       "options": {
         "en": [
-          "Gujarat Rann salt marshes",
-          "Kerala (and adjoining Tamil Nadu / Odisha coastal placer sands)",
-          "Lakshadweep coral atolls",
-          "Sundarbans silt islands"
+          "Rajasthan desert sandstone belts",
+          "Kerala coastal placer sands",
+          "Assam upper valley alluvial beds",
+          "Ladakh plateau crystalline rocks"
         ],
         "hi": [
-          "गुजरात के कच्छ रण",
-          "केरल (तथा तमिलनाडु व ओडिशा के तटीय प्लेसर रेत क्षेत्र)",
-          "लक्षद्वीप प्रवाल द्वीप",
-          "सुंदरबन"
+          "राजस्थान की मरुस्थलीय बलुआ चट्टानें",
+          "केरल की तटीय प्लेसर रेत",
+          "असम घाटी के ऊपरी जलोढ़ निक्षेप",
+          "लद्दाख पठार की क्रिस्टलीय चट्टानें"
         ]
       },
       "answer": 1,
@@ -853,16 +853,16 @@
       },
       "options": {
         "en": [
-          "Volcanic glacial ice deposits",
-          "High humus turns clay pure white",
-          "Intense leaching washes away lime and silica while leaving iron and aluminium oxides concentrated",
-          "Lack of chemical weathering"
+          "Wind deposition piles fine carbonate dust in arid plains",
+          "Glacial grinding crushes granite bedrock into fertile loam",
+          "Intense leaching leaves iron and aluminium oxides behind",
+          "Volcanic ash cools slowly inside dry subtropical basins"
         ],
         "hi": [
-          "हिमनद निक्षेपण के कारण",
-          "अधिक ह्यूमस के कारण",
-          "तीव्र निक्षालन (Leaching) के कारण चूना व सिलिका बह जाते हैं और लोहे व एल्युमिनियम के ऑक्साइड शेष रह जाते हैं",
-          "रासायनिक अपक्षय न होने से"
+          "हवा द्वारा शुष्क मैदानों में बारीक कार्बोनेट धूल जमती है",
+          "हिमनद घर्षण ग्रेनाइट चट्टानों को उपजाऊ दोमट बनाता है",
+          "तीव्र निक्षालन से लोहा व एल्युमीनियम ऑक्साइड शेष रहते हैं",
+          "शुष्क उपोष्ण बेसिनों में ज्वालामुखीय राख ठंडी होती है"
         ]
       },
       "answer": 2,
@@ -921,16 +921,16 @@
       },
       "options": {
         "en": [
-          "Gutenberg (Gutenberg–Wiechert) Discontinuity",
-          "Mohorovicic (Moho) Discontinuity",
-          "Conrad Discontinuity",
-          "Lehmann Discontinuity"
+          "Gutenberg Discontinuity",
+          "Mohorovičić Discontinuity",
+          "Lehmann Discontinuity",
+          "Conrad Discontinuity"
         ],
         "hi": [
-          "गुटेनबर्ग असंबद्धता",
-          "मोहरोविचिक (Moho) असंबद्धता",
-          "कॉनराड असंबद्धता",
-          "लेहमन असंबद्धता"
+          "गुटेनबर्ग असांतत्य",
+          "मोहोरोविसिक असांतत्य",
+          "लेहमैन असांतत्य",
+          "कॉनराड असांतत्य"
         ]
       },
       "answer": 0,

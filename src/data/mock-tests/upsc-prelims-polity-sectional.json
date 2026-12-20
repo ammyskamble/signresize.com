@@ -57,7 +57,7 @@
         "en": "OBC",
         "hi": "अन्य पिछड़ा वर्ग (OBC)"
       },
-      "cutoff": 23.0
+      "cutoff": 23
     },
     {
       "id": "SC",
@@ -65,7 +65,7 @@
         "en": "SC",
         "hi": "अनुसूचित जाति (SC)"
       },
-      "cutoff": 21.0
+      "cutoff": 21
     },
     {
       "id": "ST",
@@ -199,16 +199,16 @@
       },
       "options": {
         "en": [
-          "Presidential satisfaction is beyond judicial review",
-          "Article 356 can run indefinitely without Parliament approval",
-          "Governors may dismiss Chief Ministers without a floor test in any circumstance",
-          "Proclamation under Article 356 is subject to judicial review, and the Assembly should not be dissolved until Parliament approves the proclamation"
+          "President’s Rule is entirely non-justiciable and outside Supreme Court scrutiny",
+          "Governors can dismiss ministries based purely on private opinion without floor tests",
+          "Parliamentary approval is unnecessary if President’s Rule lasts under one full year",
+          "Article 356 is subject to judicial review; Assembly cannot dissolve before Parliamentary nod"
         ],
         "hi": [
-          "राष्ट्रपति की संतुष्टि न्यायिक समीक्षा से परे है",
-          "संसद मंजूरी के बिना यह अनिश्चितकाल तक लागू रह सकता है",
-          "राज्यपाल बहुमत परीक्षण के बिना मुख्यमंत्री को हटा सकते हैं",
-          "अनुच्छेद 356 की उद्घोषणा न्यायिक समीक्षा के अधीन है और संसद की मंजूरी से पहले विधानसभा भंग नहीं की जानी चाहिए"
+          "राष्ट्रपति शासन पूर्णतः न्यायिक समीक्षा से बाहर और अपरिवर्तनीय है",
+          "राज्यपाल बिना शक्ति परीक्षण के केवल निजी राय से सरकार बर्खास्त कर सकते हैं",
+          "यदि राष्ट्रपति शासन एक वर्ष से कम हो तो संसदीय अनुमोदन आवश्यक नहीं है",
+          "अनुच्छेद 356 न्यायिक समीक्षा के अधीन है; संसद की मंजूरी बिना विधानसभा भंग नहीं हो सकती"
         ]
       },
       "answer": 3,
@@ -267,16 +267,16 @@
       },
       "options": {
         "en": [
-          "Both the President and Governor can pardon death sentences and court-martial sentences",
-          "Only the President can pardon sentences inflicted by a Court Martial and completely pardon a death sentence (while a Governor can suspend/remit/commute a death sentence on a State law)",
-          "Governors can pardon offences against Union laws unilaterally",
-          "Neither can commute rigorous imprisonment"
+          "Only the Governor can pardon Court Martial sentences under State executive lists",
+          "Only the President can pardon Court Martial sentences and fully pardon death sentences",
+          "Both hold identical power to fully pardon death sentences across all Union laws",
+          "Neither President nor Governor can commute death sentences without Parliamentary Acts"
         ],
         "hi": [
-          "राष्ट्रपति और राज्यपाल दोनों मृत्युदंड व कोर्ट मार्शल की सजा क्षमा कर सकते हैं",
-          "केवल राष्ट्रपति कोर्ट मार्शल की सजा व मृत्युदंड को पूर्णतः क्षमा कर सकते हैं (राज्यपाल राज्य विधि के अंतर्गत मृत्युदंड को निलंबित/परिहार/लघुकरण कर सकते हैं, पूर्ण क्षमा नहीं)",
-          "राज्यपाल संघ सूची के अपराध भी क्षमा कर सकते हैं",
-          "दोनों सजा कम नहीं कर सकते"
+          "केवल राज्यपाल राज्य सूची के तहत कोर्ट मार्शल की सजा क्षमा कर सकते हैं",
+          "केवल राष्ट्रपति कोर्ट मार्शल व मृत्युदंड की पूर्ण क्षमा दे सकते हैं",
+          "दोनों को सभी संघीय कानूनों पर मृत्युदंड पूर्ण क्षमा करने का समान अधिकार है",
+          "संसदीय कानून बिना न राष्ट्रपति न राज्यपाल मृत्युदंड का लघूकरण कर सकते हैं"
         ]
       },
       "answer": 1,
@@ -301,16 +301,16 @@
       },
       "options": {
         "en": [
-          "Drafting the Union Budget",
-          "Chairing the Public Accounts Committee",
-          "Administering the oath/affirmation to newly elected MPs and conducting the election of the regular Speaker",
-          "Recommending dissolution to the EC"
+          "Certify Money Bills and lead the Business Advisory Committee",
+          "Summon joint sittings of Parliament to resolve deadlocked Bills",
+          "Administer oaths to new MPs and conduct the Speaker election",
+          "Decide anti-defection petitions filed against elected members"
         ],
         "hi": [
-          "केंद्रीय बजट तैयार करना",
-          "लोक लेखा समिति की अध्यक्षता करना",
-          "नवनिर्वाचित सांसदों को शपथ दिलाना और नियमित अध्यक्ष (Speaker) के चुनाव का संचालन करना",
-          "चुनाव आयोग को भंग करने की सिफारिश करना"
+          "धन विधेयक प्रमाणित करना और कार्य मंत्रणा समिति की अध्यक्षता करना",
+          "विवादित विधेयकों हेतु संसद की संयुक्त बैठक आहूत करना",
+          "नवनिर्वाचित सांसदों को शपथ दिलाना और अध्यक्ष चुनाव कराना",
+          "निर्वाचित सदस्यों के विरुद्ध दल-बदल याचिकाओं का निर्णय करना"
         ]
       },
       "answer": 2,
@@ -369,16 +369,16 @@
       },
       "options": {
         "en": [
-          "Advisory opinion tendered to the President upon reference of a question of law/fact of public importance (not binding on the President)",
-          "Binding advice triggered by any State Governor",
-          "Mandatory clearance of every Private Member Bill",
-          "Automatic review of High Court Bar elections"
+          "Non-binding advisory opinion on law or fact referred by the President",
+          "Binding appellate decree reviewing High Court criminal convictions",
+          "Original writ jurisdiction enforcing Fundamental Rights of citizens",
+          "Automatic veto over Parliamentary bills touching federal boundaries"
         ],
         "hi": [
-          "लोक महत्व के विधि/तथ्य प्रश्न पर राष्ट्रपति को दिया गया परामर्श (जो राष्ट्रपति पर बाध्यकारी नहीं होता)",
-          "किसी भी राज्यपाल द्वारा मांगा गया बाध्यकारी परामर्श",
-          "हर निजी विधेयक की अनिवार्य जांच",
-          "उच्च न्यायालय चुनावों की समीक्षा"
+          "राष्ट्रपति द्वारा संदर्भित विधि/तथ्य प्रश्न पर अबाध्यकारी परामर्श",
+          "उच्च न्यायालय के आपराधिक निर्णयों की बाध्यकारी अपीलीय समीक्षा",
+          "नागरिकों के मौलिक अधिकार लागू करने का मूल रिट क्षेत्राधिकार",
+          "संघीय सीमाओं से जुड़े संसदीय विधेयकों पर स्वतः वीटो अधिकार"
         ]
       },
       "answer": 0,
@@ -403,16 +403,16 @@
       },
       "options": {
         "en": [
-          "They must join the Rajya Sabha within 6 months",
-          "They are NOT eligible for further office either under the Government of India or under the Government of any State",
-          "They cannot write academic books",
-          "They automatically chair the Finance Commission"
+          "Eligible to serve immediately as Union Finance Secretary after exit",
+          "Ineligible for further office under Union or any State government",
+          "Banned only from private corporate boards, not State government roles",
+          "Permitted to re-apply for a second consecutive term as CAG"
         ],
         "hi": [
-          "उन्हें 6 माह में राज्यसभा सदस्य बनना होगा",
-          "वे भारत सरकार या किसी राज्य सरकार के अधीन किसी अन्य पद के पात्र नहीं होते",
-          "वे पुस्तक नहीं लिख सकते",
-          "वे स्वतः वित्त आयोग के अध्यक्ष बनते हैं"
+          "पद छोड़ने के बाद तुरंत केंद्रीय वित्त सचिव बनने हेतु पात्र",
+          "संघ या किसी भी राज्य सरकार के अधीन पुनः पद हेतु अपात्र",
+          "केवल निजी कंपनियों पर रोक, राज्य सरकार के पदों पर नहीं",
+          "CAG के रूप में लगातार दूसरे कार्यकाल हेतु पुनः आवेदन की अनुमति"
         ]
       },
       "answer": 1,
@@ -471,16 +471,16 @@
       },
       "options": {
         "en": [
-          "One month from taking seat",
-          "Immediately on taking oath without any grace window",
-          "Twelve months from nomination",
-          "Six months from the date on which they take their seat"
+          "Three months from nomination date",
+          "One year from taking their seat",
+          "Two years from first session held",
+          "Six months from taking their seat"
         ],
         "hi": [
-          "सीट ग्रहण करने के 1 माह बाद",
-          "बिना किसी अवधि के तुरंत",
-          "नामांकन से 12 महीने बाद",
-          "सीट ग्रहण करने की तारीख से 6 महीने बीतने के बाद"
+          "नामांकन तिथि से तीन माह",
+          "अपना स्थान ग्रहण करने से एक वर्ष",
+          "प्रथम सत्र आयोजन से दो वर्ष",
+          "अपना स्थान ग्रहण करने से छह माह"
         ]
       },
       "answer": 3,
@@ -505,16 +505,16 @@
       },
       "options": {
         "en": [
-          "Rajya Sabha supported by not less than two-thirds of members present and voting",
-          "Lok Sabha by simple majority",
-          "All State Assemblies unanimously",
-          "NITI Aayog Governing Council"
+          "Rajya Sabha resolution passed by two-thirds present and voting",
+          "Lok Sabha resolution passed by absolute majority of all seats",
+          "Joint sitting of Parliament approving with simple majority vote",
+          "Presidential ordinance ratified later by half of the States"
         ],
         "hi": [
-          "राज्यसभा द्वारा उपस्थित और मतदान करने वाले कम से कम दो-तिहाई (2/3) सदस्यों के बहुमत से",
-          "लोकसभा के साधारण बहुमत से",
-          "सभी विधानसभाओं द्वारा सर्वसम्मति से",
-          "नीति आयोग द्वारा"
+          "उपस्थित व मतदान करने वालों के दो-तिहाई बहुमत से राज्यसभा प्रस्ताव",
+          "सभी सीटों के निरपेक्ष बहुमत से लोकसभा द्वारा पारित प्रस्ताव",
+          "साधारण बहुमत से संयुक्त बैठक में पारित संसदीय प्रस्ताव",
+          "आधे राज्यों द्वारा बाद में अनुमोदित राष्ट्रपति का अध्यादेश"
         ]
       },
       "answer": 0,
@@ -539,16 +539,16 @@
       },
       "options": {
         "en": [
-          "Creation of a new State under Article 3",
-          "Manner of election of the President or representation of States in Parliament (4th Schedule)",
-          "Changes in Fundamental Rights (Part III) alone",
-          "Official language regulations under Part XVII"
+          "Admission of a new State and alteration of State names under Art. 3",
+          "Presidential election manner and States’ representation in Parliament",
+          "Changes to official language rules for Union Ministries and bodies",
+          "Revision of citizenship acquisition norms by Parliamentary statute"
         ],
         "hi": [
-          "अनुच्छेद 3 के तहत नए राज्य का निर्माण",
-          "राष्ट्रपति के निर्वाचन की रीति या संसद में राज्यों के प्रतिनिधित्व (चौथी अनुसूची) में बदलाव",
-          "केवल भाग III के मौलिक अधिकारों में संशोधन",
-          "राजभाषा नियम"
+          "अनुच्छेद 3 के तहत नए राज्य का प्रवेश व नाम परिवर्तन",
+          "राष्ट्रपति चुनाव की प्रक्रिया व संसद में राज्यों का प्रतिनिधित्व",
+          "केंद्रीय मंत्रालयों के लिए राजभाषा नियमों में परिवर्तन",
+          "संसदीय कानून द्वारा नागरिकता प्राप्ति मानदंडों में संशोधन"
         ]
       },
       "answer": 1,
@@ -573,16 +573,16 @@
       },
       "options": {
         "en": [
-          "Boundary demarcation of Union Territories",
-          "Election petitions of Governors",
-          "Any dispute or complaint with respect to the use, distribution, or control of waters of any inter-State river or river valley",
-          "Disputes between municipalities"
+          "Delimitation of Lok Sabha constituencies across Union territories",
+          "Review of Presidential emergency proclamations under Art. 352",
+          "Adjudication of inter-State river or river-valley water disputes",
+          "Appeals concerning service conditions of All-India Service officers"
         ],
         "hi": [
-          "केंद्रशासित प्रदेशों की सीमा निर्धारण",
-          "राज्यपालों की चुनाव याचिकाएं",
-          "अंतरराज्यीय नदी या नदी घाटी के जल के उपयोग, वितरण या नियंत्रण से जुड़े किसी भी विवाद में",
-          "नगरपालिका विवाद"
+          "केंद्र शासित प्रदेशों में लोकसभा निर्वाचन क्षेत्रों का परिसीमन",
+          "अनुच्छेद 352 के तहत राष्ट्रपति आपातकाल घोषणा की समीक्षा",
+          "अंतरराज्यीय नदी या नदी-घाटी जल विवादों का न्यायनिर्णयन",
+          "अखिल भारतीय सेवा अधिकारियों की सेवा शर्तों संबंधी अपील"
         ]
       },
       "answer": 2,
@@ -675,16 +675,16 @@
       },
       "options": {
         "en": [
-          "The Comptroller and Auditor General",
-          "The President of India (held on his behalf by the Finance Secretary)",
-          "The Prime Minister's Office directly",
-          "The Rajya Sabha Chairman"
+          "Prime Minister of India",
+          "President of India",
+          "Speaker of Lok Sabha",
+          "Comptroller and Auditor General"
         ],
         "hi": [
-          "भारत के CAG",
-          "भारत के राष्ट्रपति (वित्त सचिव द्वारा संचालित)",
-          "सीधे प्रधानमंत्री कार्यालय",
-          "राज्यसभा सभापति"
+          "भारत के प्रधानमंत्री",
+          "भारत के राष्ट्रपति",
+          "लोकसभा के अध्यक्ष",
+          "नियंत्रक एवं महालेखा परीक्षक"
         ]
       },
       "answer": 1,
@@ -709,16 +709,16 @@
       },
       "options": {
         "en": [
-          "5 years or 70 years of age",
-          "6 years or 65 years of age",
-          "3 years or until the age of 70 years (eligible for reappointment)",
-          "4 years fixed"
+          "5 years or age 65 years",
+          "6 years or age 65 years",
+          "3 years or age 70 years",
+          "4 years or age 70 years"
         ],
         "hi": [
-          "5 वर्ष या 70 वर्ष आयु",
-          "6 वर्ष या 65 वर्ष आयु",
-          "3 वर्ष या 70 वर्ष की आयु (पुनर्नियुक्ति के पात्र)",
-          "4 वर्ष निश्चित"
+          "5 वर्ष या 65 वर्ष की आयु",
+          "6 वर्ष या 65 वर्ष की आयु",
+          "3 वर्ष या 70 वर्ष की आयु",
+          "4 वर्ष या 70 वर्ष की आयु"
         ]
       },
       "answer": 2,
@@ -777,16 +777,16 @@
       },
       "options": {
         "en": [
-          "An Effective Majority (majority of all then members) of Rajya Sabha, agreed to by Lok Sabha (simple majority)",
-          "A Special Majority (2/3 present and voting) in Lok Sabha first",
-          "Impeachment identical to Article 61 by 2/3 of total strength of both Houses",
-          "Advice of Chief Justice alone"
+          "Effective majority of Rajya Sabha, agreed by Lok Sabha simple majority",
+          "Two-thirds majority of total membership in both Houses separately",
+          "Simple majority in a joint sitting presided over by Lok Sabha Speaker",
+          "Impeachment resolution passed by Lok Sabha and ratified by States"
         ],
         "hi": [
-          "राज्यसभा के तत्कालीन समस्त सदस्यों के बहुमत (Effective Majority) से पारित व लोकसभा द्वारा सहमत संकल्प",
-          "पहले लोकसभा में 2/3 बहुमत",
-          "अनुच्छेद 61 जैसी महाभियोग प्रक्रिया",
-          "केवल मुख्य न्यायाधीश की सलाह"
+          "राज्यसभा के प्रभावी बहुमत व लोकसभा के साधारण बहुमत की सहमति से",
+          "दोनों सदनों की कुल सदस्यता के अलग-अलग दो-तिहाई बहुमत से",
+          "लोकसभा अध्यक्ष की अध्यक्षता में संयुक्त बैठक के साधारण बहुमत से",
+          "लोकसभा द्वारा पारित व राज्यों द्वारा अनुमोदित महाभियोग प्रस्ताव से"
         ]
       },
       "answer": 0,
@@ -879,16 +879,16 @@
       },
       "options": {
         "en": [
-          "Reduce the demand to Re 1 to express complete disapproval of policy",
-          "Abolish all capital outlays permanently",
-          "Reduce the demand by a fixed lump sum for economy",
-          "Reduce the demand by ₹100 to ventilate a specific grievance within the responsibility of the Government"
+          "Reduce demand to ₹1 expressing policy disapproval",
+          "Reduce demand by a fixed lump sum for economy",
+          "Reject entire Finance Bill over taxation rates",
+          "Reduce demand by ₹100 to raise a specific grievance"
         ],
         "hi": [
-          "नीति से पूर्ण असहमति हेतु मांग को ₹1 करना",
-          "सभी पूंजीगत व्यय समाप्त करना",
-          "मितव्ययिता हेतु बड़ी राशि कम करना",
-          "सरकार की जिम्मेदारी से जुड़ी किसी विशिष्ट शिकायत को उठाने हेतु मांग में ₹100 की कटौती प्रस्तावित करना"
+          "नीतिगत असहमति जताने हेतु माँग को ₹1 तक कम करना",
+          "मितव्ययिता हेतु माँग में एक निश्चित एकमुश्त कटौती करना",
+          "कर दरों के विरोध में संपूर्ण वित्त विधेयक अस्वीकार करना",
+          "किसी विशिष्ट शिकायत को उठाने हेतु माँग ₹100 कम करना"
         ]
       },
       "answer": 3,
@@ -913,16 +913,16 @@
       },
       "options": {
         "en": [
-          "GST Council recommendations have persuasive value in cooperative federalism and do not bind Parliament or State Legislatures mechanically under Article 246A",
-          "Recommendations of the GST Council are unconditionally binding as primary legislation on States",
-          "States have no taxing power under Article 246A",
-          "The GST Council can amend the Constitution directly"
+          "Recommendations have persuasive value and do not bind legislatures mechanically",
+          "Recommendations are legally binding decrees overriding Article 246A powers",
+          "State Assemblies cannot alter GST exemptions even via constitutional votes",
+          "Parliament alone holds sovereign power to levy domestic sales taxes"
         ],
         "hi": [
-          "सहकारी संघवाद में जीएसटी परिषद की सिफारिशें केवल अनुनयकारी (Persuasive) हैं; अनुच्छेद 246A के तहत संसद व राज्यों को समान विधायी शक्ति प्राप्त है",
-          "जीएसटी परिषद की सिफारिशें राज्यों पर पूर्णतः बाध्यकारी कानून हैं",
-          "अनुच्छेद 246A में राज्यों को कोई कर शक्ति नहीं",
-          "जीएसटी परिषद संविधान संशोधन कर सकती है"
+          "सिफारिशें अनुनयात्मक हैं और विधायिकाओं पर यांत्रिक रूप से बाध्यकारी नहीं",
+          "सिफारिशें अनुच्छेद 246A को निरस्त करने वाले कानूनी बाध्यकारी आदेश हैं",
+          "राज्य विधानसभाएँ मतदान द्वारा भी GST छूट में बदलाव नहीं कर सकतीं",
+          "घरेलू बिक्री कर लगाने की संप्रभु शक्ति केवल संसद के पास है"
         ]
       },
       "answer": 0,
