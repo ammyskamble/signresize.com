@@ -456,6 +456,176 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
         </div>
       </div>
 
+      {/* Personalized "How to Improve" Action Plan */}
+      {(() => {
+        const idealSecPerQ = result.totalQuestions > 0 ? Math.round(result.durationSec / result.totalQuestions) : 60;
+        const avgSecAttempted = result.attempted > 0 ? Math.round(result.timeSpentSec / result.attempted) : 0;
+        const skippedRatio = result.totalQuestions > 0 ? result.unattempted / result.totalQuestions : 0;
+        const usedTimeRatio = result.durationSec > 0 ? result.timeSpentSec / result.durationSec : 0;
+
+        // Top 3 weakest topics sorted by lowest accuracy
+        const topWeakTopics = [...result.topicWeakness]
+          .filter((t) => t.status === 'weak' || t.accuracyPct < 70)
+          .slice(0, 3);
+
+        // Weakest section link mapping for UPSC Prelims
+        const upscSectionLinks: Record<string, { href: string; en: string; hi: string }> = {
+          polity: { href: '/mock-test/upsc-prelims/polity-governance-sectional-test/', en: 'Polity Sectional (25Q)', hi: 'राजव्यवस्था सेक्शनल (25Q)' },
+          economy: { href: '/mock-test/upsc-prelims/economy-development-sectional-test/', en: 'Economy Sectional (25Q)', hi: 'अर्थव्यवस्था सेक्शनल (25Q)' },
+          environment: { href: '/mock-test/upsc-prelims/environment-geography-sectional-test/', en: 'Environment & Geo Sectional (25Q)', hi: 'पर्यावरण व भूगोल सेक्शनल (25Q)' },
+          history: { href: '/mock-test/upsc-prelims/history-culture-sectional-test/', en: 'History Sectional (25Q)', hi: 'इतिहास सेक्शनल (25Q)' },
+          geography: { href: '/mock-test/upsc-prelims/geography-sectional-test/', en: 'Geography Sectional (25Q)', hi: 'भूगोल सेक्शनल (25Q)' },
+          science: { href: '/mock-test/upsc-prelims/science-tech-sectional-test/', en: 'Science & Tech Sectional (25Q)', hi: 'विज्ञान एवं प्रौद्योगिकी सेक्शनल (25Q)' },
+          current: { href: '/mock-test/upsc-prelims/current-affairs-sectional-test/', en: 'Current Affairs Sectional (25Q)', hi: 'समसामयिकी सेक्शनल (25Q)' },
+          comprehension: { href: '/mock-test/upsc-prelims/csat-paper-2-full-mock-test-1/', en: 'Full CSAT Paper-II (80Q)', hi: 'पूर्ण CSAT पेपर-II (80Q)' },
+          quant: { href: '/mock-test/upsc-prelims/csat-paper-2-mock-test-1/', en: 'CSAT Mini-Mock (20Q)', hi: 'CSAT मिनी-मॉक (20Q)' },
+          reasoning: { href: '/mock-test/upsc-prelims/csat-paper-2-mock-test-1/', en: 'CSAT Mini-Mock (20Q)', hi: 'CSAT मिनी-मॉक (20Q)' },
+        };
+
+        const sortedWeakSections = [...result.sections]
+          .filter((s) => s.marksScored < s.maxMarks)
+          .sort((a, b) => (a.maxMarks > 0 ? a.marksScored / a.maxMarks : 0) - (b.maxMarks > 0 ? b.marksScored / b.maxMarks : 0));
+
+        const recommendedLinks =
+          manifest.exam === 'upsc-prelims'
+            ? sortedWeakSections
+                .map((s) => upscSectionLinks[s.sectionId])
+                .filter((x): x is { href: string; en: string; hi: string } => Boolean(x))
+                .filter((x, idx, arr) => arr.findIndex((y) => y.href === x.href) === idx)
+                .slice(0, 2)
+            : [];
+
+        const negTip =
+          result.incorrect === 0
+            ? tr(
+                lang,
+                result.attempted === 0
+                  ? 'You did not attempt any questions yet. Try answering high-confidence items first to get a real diagnostic.'
+                  : 'Zero negative marks lost! Your selection discipline is strong — gradually increase confident attempts.',
+                result.attempted === 0
+                  ? 'आपने अभी कोई प्रश्न हल नहीं किया। वास्तविक विश्लेषण के लिए पहले सुनिश्चित प्रश्न हल करें।'
+                  : 'शून्य नकारात्मक अंक! आपकी सटीकता चयन क्षमता मजबूत है — आत्मविश्वास वाले प्रयास धीरे-धीरे बढ़ाएँ।',
+                result.attempted === 0
+                  ? 'तुम्ही अद्याप कोणताही प्रश्न सोडवला नाही. विश्लेषणासाठी आधी खात्रीचे प्रश्न सोडवा.'
+                  : 'शून्य नकारात्मक गुण! तुमची अचूकता उत्तम आहे — खात्रीशीर प्रयत्न हळूहळू वाढवा.'
+              )
+            : result.accuracyPct < 55
+              ? tr(
+                  lang,
+                  `Negative marking cost you −${fmtMark(result.negativeMarks)} marks (${result.incorrect} wrong). Avoid blind guesses — attempt only when you can eliminate at least two options.`,
+                  `नकारात्मक अंकन से आपके −${fmtMark(result.negativeMarks)} अंक कटे (${result.incorrect} गलत)। अंधे अनुमान से बचें — केवल तभी हल करें जब कम से कम दो विकल्प हटा सकें।`,
+                  `नकारात्मक गुणांमुळे तुमचे −${fmtMark(result.negativeMarks)} गुण कमी झाले (${result.incorrect} चूक). अंदाज लावणे टाळा — किमान दोन पर्याय वगळता येतील तेव्हाच सोडवा.`
+                )
+              : result.accuracyPct < 75
+                ? tr(
+                    lang,
+                    `You lost −${fmtMark(result.negativeMarks)} marks to ${result.incorrect} wrong answers. Re-read extreme words ("only", "all", "never") in statement questions to push accuracy above 75%.`,
+                    `${result.incorrect} गलत उत्तरों से −${fmtMark(result.negativeMarks)} अंक कटे। सटीकता 75% से ऊपर लाने के लिए कथनों में "केवल", "सभी", "कभी नहीं" जैसे शब्दों पर विशेष ध्यान दें।`,
+                    `${result.incorrect} चुकीच्या उत्तरांमुळे −${fmtMark(result.negativeMarks)} गुण कमी झाले. अचूकता 75% च्या पुढे नेण्यासाठी "फक्त", "सर्व", "कधीच नाही" अशा शब्दांची काळजी घ्या.`
+                  )
+                : tr(
+                    lang,
+                    `Strong accuracy (${result.accuracyPct}%)! Only −${fmtMark(result.negativeMarks)} lost to negative marking. Focus on converting borderline skipped questions into calculated attempts.`,
+                    `मजबूत सटीकता (${result.accuracyPct}%)! नकारात्मक अंकन से केवल −${fmtMark(result.negativeMarks)} कटे। अब सीमांत छोड़े गए प्रश्नों को सोचे-समझे प्रयासों में बदलें।`,
+                    `उत्तम अचूकता (${result.accuracyPct}%)! नकारात्मक गुणांमुळे फक्त −${fmtMark(result.negativeMarks)} कमी झाले. आता वगळलेल्या प्रश्नांपैकी खात्रीशीर प्रश्न वाढवा.`
+                  );
+
+        const paceTip =
+          skippedRatio > 0.4 && usedTimeRatio >= 0.9
+            ? tr(
+                lang,
+                `Time ran tight (${result.unattempted} skipped). Use a two-pass strategy: clear easy items under ${idealSecPerQ}s first and park lengthy statements for round two.`,
+                `समय कम पड़ा (${result.unattempted} छूटे)। दो-चरण रणनीति अपनाएँ: पहले ${idealSecPerQ} सेकंड से कम वाले आसान प्रश्न हल करें और लंबे प्रश्न दूसरे चरण में देखें।`,
+                `वेळ कमी पडला (${result.unattempted} वगळले). दोन-फेऱ्यांची पद्धत वापरा: आधी ${idealSecPerQ} सेकंदांपेक्षा कमी वेळ लागणारे सोपे प्रश्न सोडवा.`
+              )
+            : skippedRatio > 0.4
+              ? tr(
+                  lang,
+                  `You left ${result.unattempted} questions unattempted with time remaining (avg ${avgSecAttempted}s/Q vs ${idealSecPerQ}s target). Practice full-length timed mocks to build decision confidence.`,
+                  `समय शेष रहते हुए ${result.unattempted} प्रश्न छूटे (औसत ${avgSecAttempted}s/प्रश्न बनाम ${idealSecPerQ}s लक्ष्य)। निर्णय आत्मविश्वास बढ़ाने के लिए पूर्ण मॉक टेस्ट दें।`,
+                  `वेळ शिल्लक असूनही ${result.unattempted} प्रश्न वगळले (सरासरी ${avgSecAttempted}s/प्रश्न विरुद्ध ${idealSecPerQ}s लक्ष्य). आत्मविश्वास वाढवण्यासाठी पूर्ण सराव चाचण्या द्या.`
+                )
+              : tr(
+                  lang,
+                  `Good pacing: ${avgSecAttempted}s avg per attempted question (ideal exam pace ~${idealSecPerQ}s/Q). Keep 10 minutes at the end to review flagged items.`,
+                  `अच्छी गति: प्रति हल प्रश्न औसत ${avgSecAttempted}s (आदर्श गति ~${idealSecPerQ}s/प्रश्न)। चिह्नित प्रश्नों की समीक्षा के लिए अंत में 10 मिनट बचाएँ।`,
+                  `चांगला वेग: प्रति प्रश्न सरासरी ${avgSecAttempted}s (आदर्श वेग ~${idealSecPerQ}s/प्रश्न). चिन्हांकित प्रश्नांच्या आढाव्यासाठी शेवटी 10 मिनिटे राखून ठेवा.`
+                );
+
+        return (
+          <div className="mt-8 rounded-2xl border border-indigo-200 bg-gradient-to-br from-indigo-50/80 via-white to-violet-50/60 p-6 shadow-sm dark:border-indigo-900/50 dark:from-indigo-950/30 dark:via-slate-900 dark:to-violet-950/20">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <span className="inline-flex items-center gap-1 rounded-full bg-indigo-100 px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-indigo-800 dark:bg-indigo-950 dark:text-indigo-300">
+                  🧭 {tr(lang, 'Personalized Study Plan', 'व्यक्तिगत सुधार योजना', 'वैयक्तिक सुधारणा योजना')}
+                </span>
+                <h2 className="mt-1.5 text-lg font-bold text-slate-900 dark:text-white">
+                  {tr(lang, 'How to Improve Your Score Next Attempt', 'अगले प्रयास में स्कोर कैसे बढ़ाएँ', 'पुढील प्रयत्नात गुण कसे वाढवाल')}
+                </h2>
+              </div>
+              {(manifest.exam === 'upsc-prelims' || manifest.exam === 'mpsc-rajyaseva') && (
+                <a
+                  href={`${hubHref(manifest.exam)}#prep-tracker`}
+                  className="rounded-lg border border-indigo-200 bg-white px-3 py-1.5 text-xs font-bold text-indigo-700 hover:bg-indigo-50 dark:border-indigo-800 dark:bg-slate-900 dark:text-indigo-300"
+                >
+                  {tr(lang, 'Open Mistake Notebook →', 'चूक पुस्तिका खोलें →', 'चूक वही उघडा →')}
+                </a>
+              )}
+            </div>
+
+            <div className="mt-4 grid grid-cols-1 gap-3 md:grid-cols-2">
+              <div className="rounded-xl border border-slate-200/80 bg-white p-4 text-xs leading-relaxed text-slate-700 dark:border-slate-800 dark:bg-slate-900/80 dark:text-slate-300">
+                <div className="font-bold text-slate-900 dark:text-white">
+                  🎯 {tr(lang, 'Accuracy & Negative Marking', 'सटीकता एवं नकारात्मक अंकन', 'अचूकता आणि नकारात्मक गुण')}
+                </div>
+                <p className="mt-1">{negTip}</p>
+              </div>
+              <div className="rounded-xl border border-slate-200/80 bg-white p-4 text-xs leading-relaxed text-slate-700 dark:border-slate-800 dark:bg-slate-900/80 dark:text-slate-300">
+                <div className="font-bold text-slate-900 dark:text-white">
+                  ⏱️ {tr(lang, 'Time Management & Pacing', 'समय प्रबंधन एवं गति', 'वेळ व्यवस्थापन आणि वेग')}
+                </div>
+                <p className="mt-1">{paceTip}</p>
+              </div>
+            </div>
+
+            {topWeakTopics.length > 0 && (
+              <div className="mt-3 rounded-xl border border-rose-200/70 bg-rose-50/50 p-4 text-xs dark:border-rose-900/40 dark:bg-rose-950/20">
+                <div className="font-bold text-rose-900 dark:text-rose-200">
+                  📌 {tr(lang, 'Top Revision Priorities (Revise First):', 'प्रमुख पुनरावृत्ति प्राथमिकताएँ (पहले दोहराएँ):', 'मुख्य उजळणी प्राधान्यक्रम (आधी उजळणी करा):')}
+                </div>
+                <ul className="mt-1.5 flex flex-wrap gap-2">
+                  {topWeakTopics.map((t) => (
+                    <li
+                      key={t.topic}
+                      className="rounded-lg bg-white px-2.5 py-1 text-[11px] font-semibold text-rose-800 ring-1 ring-rose-200 dark:bg-slate-900 dark:text-rose-300 dark:ring-rose-800"
+                    >
+                      {loc(t.topicName, lang)} · {t.accuracyPct}% ({t.correct}/{t.totalQuestions})
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
+            {recommendedLinks.length > 0 && (
+              <div className="mt-4 flex flex-wrap items-center gap-2 border-t border-indigo-100 pt-3 text-xs dark:border-indigo-900/40">
+                <span className="font-bold text-slate-700 dark:text-slate-300">
+                  {tr(lang, 'Recommended Next Practice:', 'अगला अनुशंसित अभ्यास:', 'पुढील शिफारस केलेला सराव:')}
+                </span>
+                {recommendedLinks.map((lnk) => (
+                  <a
+                    key={lnk.href}
+                    href={lnk.href}
+                    className="rounded-lg bg-indigo-600 px-3 py-1.5 font-bold text-white transition hover:bg-indigo-700"
+                  >
+                    {lang === 'hi' ? lnk.hi : lnk.en} →
+                  </a>
+                ))}
+              </div>
+            )}
+          </div>
+        );
+      })()}
+
       {/* Topic-Wise Weakness Report (Core Differentiator: Instant Diagnostic) */}
       <div className="mt-8 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm dark:border-slate-800 dark:bg-slate-900">
         <div className="flex items-center justify-between">
