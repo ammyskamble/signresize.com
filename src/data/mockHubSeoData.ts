@@ -172,7 +172,7 @@ export const MOCK_HUB_SEO_DATA: Record<string, MockHubSeoEntry> = {
   },
   'upsc-prelims': {
     id: 'upsc-prelims',
-    name: 'UPSC CSE Prelims GS Paper-1 Free Mock Tests (375-Question Bank, EN/HI)',
+    name: 'UPSC CSE Prelims Free Mock Tests — GS Paper I & Full CSAT Paper II (475-Question Bank, EN/HI)',
     url: 'https://signresize.in/mock-test/upsc-prelims/',
     ogImage: 'https://signresize.in/mock-upsc-prelims-preview.jpg',
     providerName: 'SignResize',
@@ -180,7 +180,7 @@ export const MOCK_HUB_SEO_DATA: Record<string, MockHubSeoEntry> = {
     educationalLevel: 'Competitive Exam Preparation',
     teaches: ['Indian Polity & Governance', 'Economy & Environment', 'Modern History & Culture', 'Geography, Science & 2026 Current Affairs'],
     syllabusTitle: 'UPSC Prelims GS Paper-1 Subject Weightage Trend (200 Marks)',
-    syllabusNote: '100 statement/concept questions in 120 minutes (+2 / −0.67 negative marking). 375-question GS Paper I pool updated to December 2026 + CSAT Paper II mini-mock.',
+    syllabusNote: 'GS Paper I: 100 questions / 200 marks / 120 min (+2 / −0.67). CSAT Paper II: 80 questions / 200 marks / 120 min (+2.5 / −0.833, 33% qualifying). 375 unique GS + 100 unique CSAT = 475 total unique questions (updated December 2026), including 3 full GS mocks, 7 GS sectionals, 1 full 80-Q CSAT mock & 1 CSAT 20-Q mini-mock.',
     syllabusRows: [
       { subject: 'Indian Polity & Governance', questionsOrWeight: '~16–20 Qs', keyTopics: 'Fundamental Rights, Parliament, Constitutional Bodies, Judiciary, Federalism & Bills' },
       { subject: 'Economy & Social Development', questionsOrWeight: '~15–18 Qs', keyTopics: 'RBI Monetary Policy, Fiscal Deficit, Inflation, External Sector, Government Schemes' },
