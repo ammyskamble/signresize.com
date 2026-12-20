@@ -23,8 +23,9 @@ if (!manifest) {
 
 const allUpscTests = getTestsByExam('upsc-prelims');
 const isCsat = manifest.qualifyingPct !== undefined;
+const isFullCsat = isCsat && manifest.type === 'full';
 const maxMarks = manifest.questions.length * manifest.marksPerCorrect;
-const penaltyDisplay = isCsat ? '0.83' : '0.67';
+const penaltyDisplay = isCsat ? '0.833' : '0.67';
 
 const qList = manifest.questions;
 const sampleIndices = Array.from(
@@ -46,8 +47,10 @@ const sampleQuestions = sampleIndices.map((i) => qList[i]);
 
 const pageTitle = `${manifest.title.en} — Free, No Login (English & Hindi) | SignResize`;
 const pageDescription = isCsat
-  ? `${manifest.title.en}: ${manifest.questions.length} questions, ${maxMarks} marks, ${manifest.durationMin} minutes, +2.5 / −0.83 per wrong answer, 33% qualifying benchmark, in English and Hindi.`
-  : `${manifest.title.en}: ${manifest.questions.length} questions, ${maxMarks} marks, ${manifest.durationMin} minutes, +2 / −0.67 per wrong answer, in English and Hindi. Draws fresh unseen questions from our 375-question GS bank with CSE 2025 cut-offs and worked solutions.`;
+  ? isFullCsat
+    ? `${manifest.title.en}: ${manifest.questions.length} questions, ${maxMarks} marks, ${manifest.durationMin} minutes, +2.5 / −0.833 per wrong answer, 33% qualifying threshold (66.67 / 200), in English and Hindi with detailed solutions.`
+    : `${manifest.title.en}: ${manifest.questions.length} questions, ${maxMarks} marks, ${manifest.durationMin} minutes, +2.5 / −0.833 per wrong answer, 33% qualifying benchmark (16.5 / 50), in English and Hindi.`
+  : `${manifest.title.en}: ${manifest.questions.length} questions, ${maxMarks} marks, ${manifest.durationMin} minutes, +2 / −0.67 per wrong answer, in English and Hindi. Part of our 475-question UPSC bank (375 GS + 100 CSAT) with CSE 2025 cut-offs and worked solutions.`;
 const canonicalUrl = `https://signresize.in/mock-test/upsc-prelims/${manifest.slug}/`;
 ---
 
@@ -118,12 +121,18 @@ const canonicalUrl = `https://signresize.in/mock-test/upsc-prelims/${manifest.sl
             </a>
           </p>
           {isCsat ? (
-            <p class="mt-1.5 leading-relaxed">
-              This qualifying mini-mock follows the UPSC Civil Services Preliminary Examination <strong>CSAT (Paper II)</strong> marking scheme: {manifest.questions.length} questions, {maxMarks} marks, {manifest.durationMin} minutes, +2.5 marks per right answer and one-third (−0.83) deducted per wrong answer, with a <strong>33% qualifying bar</strong> (16.5 / 50 here; 66.67 / 200 in the full 80-question exam).
-            </p>
+            isFullCsat ? (
+              <p class="mt-1.5 leading-relaxed">
+                This full-length qualifying mock test follows the UPSC Civil Services Preliminary Examination <strong>CSAT (Paper II)</strong> marking scheme: {manifest.questions.length} questions, {maxMarks} marks, {manifest.durationMin} minutes, +2.5 marks per right answer and one-third (−0.833) deducted per wrong answer, with a <strong>33% qualifying threshold = 66.67 / 200</strong>.
+              </p>
+            ) : (
+              <p class="mt-1.5 leading-relaxed">
+                This qualifying mini-mock follows the UPSC Civil Services Preliminary Examination <strong>CSAT (Paper II)</strong> marking scheme: {manifest.questions.length} questions, {maxMarks} marks, {manifest.durationMin} minutes, +2.5 marks per right answer and one-third (−0.833) deducted per wrong answer, with a <strong>33% qualifying bar</strong> (16.5 / 50 here; 66.67 / 200 in the full 80-question exam).
+              </p>
+            )
           ) : (
             <p class="mt-1.5 leading-relaxed">
-              This practice test follows the UPSC Civil Services Preliminary Examination <strong>GS Paper I</strong> pattern: {manifest.questions.length} questions, {maxMarks} marks, {manifest.durationMin} minutes, +{manifest.marksPerCorrect} marks for each correct answer and one-third (about {penaltyDisplay}) deducted for each wrong answer. Every attempt draws fresh unseen questions first from our <strong>375-question bilingual (English + Hindi) UPSC GS bank</strong> (with Current Affairs updated to December 2026 and CSE 2025 cut-offs).
+              This practice test follows the UPSC Civil Services Preliminary Examination <strong>GS Paper I</strong> pattern: {manifest.questions.length} questions, {maxMarks} marks, {manifest.durationMin} minutes, +{manifest.marksPerCorrect} marks for each correct answer and one-third (about {penaltyDisplay}) deducted for each wrong answer. Every attempt draws fresh unseen questions first from our <strong>375-question bilingual (English + Hindi) UPSC GS bank</strong> (part of our 475-question total bank with 100 CSAT questions; Current Affairs updated to December 2026 and CSE 2025 cut-offs).
             </p>
           )}
         </div>
@@ -199,9 +208,14 @@ const canonicalUrl = `https://signresize.in/mock-test/upsc-prelims/${manifest.sl
                 GS Paper I Mock Test 1 →
               </a>
             ) : (
-              <a href="/mock-test/upsc-prelims/csat-paper-2-mock-test-1/" class="font-semibold text-indigo-600 hover:underline dark:text-indigo-400">
-                CSAT Paper-II Mini-Mock →
-              </a>
+              <>
+                <a href="/mock-test/upsc-prelims/csat-paper-2-full-mock-test-1/" class="font-semibold text-indigo-700 hover:underline dark:text-indigo-300">
+                  Full CSAT Paper-II (80Q) →
+                </a>
+                <a href="/mock-test/upsc-prelims/csat-paper-2-mock-test-1/" class="font-semibold text-indigo-600 hover:underline dark:text-indigo-400">
+                  CSAT Mini-Mock (20Q) →
+                </a>
+              </>
             )}
             <a href="https://www.upsc.gov.in/exam-documents/question-papers/" target="_blank" rel="noopener nofollow" class="font-semibold text-sky-600 hover:underline dark:text-sky-400">
               Official UPSC PYQs ↗
