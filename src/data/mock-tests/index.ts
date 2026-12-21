@@ -79,6 +79,9 @@ import upscCsatMock1 from './upsc-prelims-csat-mock-1.json';
 // UPTET 2026 manifests
 import uptetPaper1Mock1 from './uptet-2026-paper1-mock-1.json';
 
+// UP Police Constable 2026–27 manifests
+import upPoliceConstableMock1 from './up-police-constable-mock-1.json';
+
 export const allMockTests: Record<string, TestManifest> = {
   'cbt-1-mock-test-1': rrbNtpcMock1 as unknown as TestManifest,
   'cbt-1-maths-sectional-test': rrbNtpcMaths as unknown as TestManifest,
@@ -134,6 +137,7 @@ export const allMockTests: Record<string, TestManifest> = {
   'upsc-prelims-csat-full-mock-1': upscCsatFullMock1 as unknown as TestManifest,
   'upsc-prelims-csat-paper-2-mock-test-1': upscCsatMock1 as unknown as TestManifest,
   'uptet-2026-paper-1-mock-test-1': uptetPaper1Mock1 as unknown as TestManifest,
+  'up-police-constable-mock-1': upPoliceConstableMock1 as unknown as TestManifest,
   'ibps-sbi-clerk-prelims-mock-test-1': ibpsSbiClerkMock1 as unknown as TestManifest,
   'ibps-rrb-po-mains-mock-test-1': ibpsRrbPoMainsMock1 as unknown as TestManifest,
   'ibps-rrb-po-prelims-mock-test-1': ibpsRrbPoPrelimsMock1 as unknown as TestManifest,
@@ -211,6 +215,9 @@ export const testsByExam: Record<string, TestManifest[]> = {
   ],
   'uptet-2026': [
     uptetPaper1Mock1 as unknown as TestManifest,
+  ],
+  'up-police-constable': [
+    upPoliceConstableMock1 as unknown as TestManifest,
   ],
   'ibps-sbi-clerk': [
     ibpsSbiClerkMock1 as unknown as TestManifest,
@@ -615,6 +622,40 @@ export const examsMetadata: Record<string, ExamInfo> = {
     languages: ['en', 'hi'],
     documentToolUrl: '/uptet-photo-signature-resize/',
     documentToolLabel: 'Resize UPTET Photo (20–50 KB) & Sign',
+  },
+  'up-police-constable': {
+    id: 'up-police-constable',
+    slug: 'up-police-constable',
+    name: {
+      en: 'UP Police Constable 2026–27 (2,954 Posts)',
+      hi: 'यूपी पुलिस कांस्टेबल 2026–27 (2,954 पद)',
+    },
+    authority: 'Uttar Pradesh Police Recruitment & Promotion Board (UPPRPB)',
+    officialNotice: 'PRPB-B (Constable Cadre)-18/2026 · Closes 10 Jan 2027',
+    badge: 'State Police · 2,954 Posts',
+    description: {
+      en: 'Free full-length UP Police Constable 2026–27 mock test (150 Qs · 300 Marks · 120 Min · +2 / −0.50) in Hindi & English covering UP GK, General Hindi, Numerical Ability, and Reasoning with worked solutions.',
+      hi: 'यूपी पुलिस कांस्टेबल 2026–27 के लिए निःशुल्क पूर्ण मॉक टेस्ट (150 प्रश्न · 300 अंक · 120 मिनट · +2 / −0.50): यूपी जीके, सामान्य हिंदी, गणित एवं तर्कशक्ति (विस्तृत हल सहित)।',
+    },
+    patternSummary: {
+      totalQuestions: 150,
+      totalMarks: 300,
+      durationMin: 120,
+      negativeMarkingText: '−0.50 per wrong answer',
+      marksPerCorrect: 2,
+      negativeMark: 0.5,
+    },
+    patternTable: [
+      { sectionName: { en: 'General Knowledge', hi: 'सामान्य ज्ञान' }, questions: 38, marks: 76, negativeMarkText: '−0.50', timeText: '120 Min Total' },
+      { sectionName: { en: 'General Hindi', hi: 'सामान्य हिंदी' }, questions: 37, marks: 74, negativeMarkText: '−0.50' },
+      { sectionName: { en: 'Numerical & Mental Ability', hi: 'संख्यात्मक एवं मानसिक योग्यता' }, questions: 38, marks: 76, negativeMarkText: '−0.50' },
+      { sectionName: { en: 'Mental Aptitude, IQ & Reasoning', hi: 'मानसिक अभिरुचि, बुद्धिलब्धि एवं तर्कशक्ति' }, questions: 37, marks: 74, negativeMarkText: '−0.50' },
+    ],
+    categoryCutoffs: { UR: 214, OBC: 198, EWS: 187, SC: 178, ST: 146 },
+    categories: (upPoliceConstableMock1 as unknown as TestManifest).categories,
+    languages: ['hi', 'en'],
+    documentToolUrl: '/up-police-constable-photo-signature-resize/',
+    documentToolLabel: 'Resize UP Police Constable Sign (140×60 px)',
   },
   'upsc-nda-cds': {
     id: 'upsc-nda-cds',
