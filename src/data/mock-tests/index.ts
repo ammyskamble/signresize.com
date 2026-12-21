@@ -81,6 +81,11 @@ import uptetPaper1Mock1 from './uptet-2026-paper1-mock-1.json';
 
 // UP Police Constable 2026–27 manifests
 import upPoliceConstableMock1 from './up-police-constable-mock-1.json';
+import upPoliceConstableMock2 from './up-police-constable-mock-2.json';
+import upPoliceConstableGk from './up-police-constable-gk-sectional.json';
+import upPoliceConstableHindi from './up-police-constable-hindi-sectional.json';
+import upPoliceConstableMaths from './up-police-constable-maths-sectional.json';
+import upPoliceConstableReasoning from './up-police-constable-reasoning-sectional.json';
 
 export const allMockTests: Record<string, TestManifest> = {
   'cbt-1-mock-test-1': rrbNtpcMock1 as unknown as TestManifest,
@@ -138,6 +143,11 @@ export const allMockTests: Record<string, TestManifest> = {
   'upsc-prelims-csat-paper-2-mock-test-1': upscCsatMock1 as unknown as TestManifest,
   'uptet-2026-paper-1-mock-test-1': uptetPaper1Mock1 as unknown as TestManifest,
   'up-police-constable-mock-1': upPoliceConstableMock1 as unknown as TestManifest,
+  'up-police-constable-mock-2': upPoliceConstableMock2 as unknown as TestManifest,
+  'up-police-constable-gk-sectional': upPoliceConstableGk as unknown as TestManifest,
+  'up-police-constable-hindi-sectional': upPoliceConstableHindi as unknown as TestManifest,
+  'up-police-constable-maths-sectional': upPoliceConstableMaths as unknown as TestManifest,
+  'up-police-constable-reasoning-sectional': upPoliceConstableReasoning as unknown as TestManifest,
   'ibps-sbi-clerk-prelims-mock-test-1': ibpsSbiClerkMock1 as unknown as TestManifest,
   'ibps-rrb-po-mains-mock-test-1': ibpsRrbPoMainsMock1 as unknown as TestManifest,
   'ibps-rrb-po-prelims-mock-test-1': ibpsRrbPoPrelimsMock1 as unknown as TestManifest,
@@ -218,6 +228,11 @@ export const testsByExam: Record<string, TestManifest[]> = {
   ],
   'up-police-constable': [
     upPoliceConstableMock1 as unknown as TestManifest,
+    upPoliceConstableMock2 as unknown as TestManifest,
+    upPoliceConstableGk as unknown as TestManifest,
+    upPoliceConstableHindi as unknown as TestManifest,
+    upPoliceConstableMaths as unknown as TestManifest,
+    upPoliceConstableReasoning as unknown as TestManifest,
   ],
   'ibps-sbi-clerk': [
     ibpsSbiClerkMock1 as unknown as TestManifest,

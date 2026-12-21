@@ -1,0 +1,5209 @@
+{
+  "id": "up-police-constable-mock-2",
+  "slug": "constable-full-mock-test-2",
+  "exam": "up-police-constable",
+  "examTitle": {
+    "en": "UP Police Constable 2026–27 (UPPRPB)",
+    "hi": "यूपी पुलिस कांस्टेबल 2026–27 (UPPRPB)"
+  },
+  "title": {
+    "en": "UP Police Constable Full Mock Test 2 (150 Fresh Qs)",
+    "hi": "यूपी पुलिस कांस्टेबल पूर्ण मॉक टेस्ट 2 (150 नए प्रश्न)"
+  },
+  "subtitle": {
+    "en": "150 fresh questions · 300 marks · 120 minutes · +2 / −0.50 · Hindi & English",
+    "hi": "150 नए प्रश्न · 300 अंक · 120 मिनट · +2 / −0.50 · हिंदी एवं अंग्रेज़ी"
+  },
+  "type": "full",
+  "durationMin": 120,
+  "marksPerCorrect": 2,
+  "negativeMark": 0.5,
+  "languages": [
+    "hi",
+    "en"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "UPPRPB",
+  "sections": [
+    {
+      "id": "gk",
+      "name": {
+        "en": "General Knowledge",
+        "hi": "सामान्य ज्ञान"
+      },
+      "questionCount": 38
+    },
+    {
+      "id": "hindi",
+      "name": {
+        "en": "General Hindi",
+        "hi": "सामान्य हिंदी"
+      },
+      "questionCount": 37
+    },
+    {
+      "id": "quant",
+      "name": {
+        "en": "Numerical & Mental Ability",
+        "hi": "संख्यात्मक एवं मानसिक योग्यता"
+      },
+      "questionCount": 38
+    },
+    {
+      "id": "reasoning",
+      "name": {
+        "en": "Mental Aptitude, IQ & Reasoning",
+        "hi": "मानसिक अभिरुचि, बुद्धिलब्धि एवं तर्कशक्ति"
+      },
+      "questionCount": 37
+    }
+  ],
+  "categories": [
+    {
+      "id": "UR",
+      "label": {
+        "en": "General / UR",
+        "hi": "सामान्य"
+      },
+      "cutoff": 214
+    },
+    {
+      "id": "OBC",
+      "label": {
+        "en": "OBC",
+        "hi": "अन्य पिछड़ा वर्ग"
+      },
+      "cutoff": 198
+    },
+    {
+      "id": "EWS",
+      "label": {
+        "en": "EWS",
+        "hi": "आर्थिक रूप से कमज़ोर (EWS)"
+      },
+      "cutoff": 187
+    },
+    {
+      "id": "SC",
+      "label": {
+        "en": "SC",
+        "hi": "अनुसूचित जाति"
+      },
+      "cutoff": 178
+    },
+    {
+      "id": "ST",
+      "label": {
+        "en": "ST",
+        "hi": "अनुसूचित जनजाति"
+      },
+      "cutoff": 146
+    }
+  ],
+  "cutoffNote": {
+    "en": "Reference cut-off benchmarks (out of 300) based on recent UPPRPB Constable normalized cycles.",
+    "hi": "पिछले UPPRPB कांस्टेबल चक्रों पर आधारित संदर्भ कट-ऑफ़ लक्ष्य (300 में से)।"
+  },
+  "questions": [
+    {
+      "id": "upp-c2-gk-001",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which city is known as the \"City of Nawabs\" in Uttar Pradesh?",
+        "hi": "उत्तर प्रदेश में \"नवाबों का शहर\" किसे कहा जाता है?"
+      },
+      "options": {
+        "en": [
+          "Lucknow",
+          "Agra",
+          "Varanasi",
+          "Rampur"
+        ],
+        "hi": [
+          "लखनऊ",
+          "आगरा",
+          "वाराणसी",
+          "रामपुर"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Lucknow is famous as the City of Nawabs.",
+        "hi": "लखनऊ को नवाबों का शहर कहा जाता है।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-002",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which city in UP is famous for sports goods manufacturing?",
+        "hi": "खेल के सामान के निर्माण के लिए यूपी का कौन-सा शहर प्रसिद्ध है?"
+      },
+      "options": {
+        "en": [
+          "Aligarh",
+          "Kanpur",
+          "Agra",
+          "Meerut"
+        ],
+        "hi": [
+          "अलीगढ़",
+          "कानपुर",
+          "आगरा",
+          "मेरठ"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Meerut is India’s leading sports goods manufacturing hub.",
+        "hi": "मेरठ खेल के सामान के लिए देश भर में प्रसिद्ध है।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-003",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Bhadohi district in Uttar Pradesh is globally renowned for:",
+        "hi": "उत्तर प्रदेश का भदोही जिला किस उद्योग के लिए विश्व प्रसिद्ध है?"
+      },
+      "options": {
+        "en": [
+          "Glass bangles",
+          "Leather shoes",
+          "Hand-knotted carpets",
+          "Brassware"
+        ],
+        "hi": [
+          "कांच की चूड़ियाँ",
+          "चमड़े के जूते",
+          "कालीन (गलीचा) उद्योग",
+          "पीतल के बर्तन"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Bhadohi is called the Carpet City of India.",
+        "hi": "भदोही को कालीन नगरी कहा जाता है।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-004",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Where is the Indian Institute of Pulses Research located in UP?",
+        "hi": "भारतीय दलहन अनुसंधान संस्थान यूपी में कहाँ स्थित है?"
+      },
+      "options": {
+        "en": [
+          "Lucknow",
+          "Kanpur",
+          "Varanasi",
+          "Bareilly"
+        ],
+        "hi": [
+          "लखनऊ",
+          "कानपुर",
+          "वाराणसी",
+          "बरेली"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "IIPR is located in Kanpur, Uttar Pradesh.",
+        "hi": "भारतीय दलहन अनुसंधान संस्थान कानपुर में है।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-005",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Where is the Central Drug Research Institute (CDRI) situated?",
+        "hi": "केंद्रीय औषधि अनुसंधान संस्थान (CDRI) कहाँ स्थित है?"
+      },
+      "options": {
+        "en": [
+          "Prayagraj",
+          "Lucknow",
+          "Jhansi",
+          "Noida"
+        ],
+        "hi": [
+          "प्रयागराज",
+          "लखनऊ",
+          "झांसी",
+          "नोएडा"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "CSIR-CDRI is headquartered in Lucknow.",
+        "hi": "CSIR-CDRI लखनऊ में स्थित है।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-006",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Where is the Rihand Dam (Govind Ballabh Pant Sagar) built?",
+        "hi": "रिहंद बाँध (गोविंद बल्लभ पंत सागर) कहाँ स्थित है?"
+      },
+      "options": {
+        "en": [
+          "Sonbhadra",
+          "Lalitpur",
+          "Mirzapur",
+          "Chitrakoot"
+        ],
+        "hi": [
+          "सोनभद्र",
+          "ललितपुर",
+          "मिर्जापुर",
+          "चित्रकूट"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Rihand Dam lies on the Rihand river in Sonbhadra district.",
+        "hi": "रिहंद बाँध सोनभद्र जिले में रिहंद नदी पर है।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-007",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "How many Rajya Sabha seats are allocated to Uttar Pradesh?",
+        "hi": "उत्तर प्रदेश को राज्यसभा की कितनी सीटें आवंटित हैं?"
+      },
+      "options": {
+        "en": [
+          "33",
+          "30",
+          "29",
+          "31"
+        ],
+        "hi": [
+          "33",
+          "30",
+          "29",
+          "31"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "UP sends 31 members to the Rajya Sabha, the highest of any state.",
+        "hi": "उत्तर प्रदेश से राज्यसभा में सर्वाधिक 31 सदस्य जाते हैं।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-008",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Where is the Uttar Pradesh Police Academy (Dr. Bhimrao Ambedkar Police Academy) located?",
+        "hi": "डॉ. भीमराव अंबेडकर पुलिस अकादमी यूपी में कहाँ स्थित है?"
+      },
+      "options": {
+        "en": [
+          "Unnao",
+          "Lucknow",
+          "Moradabad",
+          "Sitapur"
+        ],
+        "hi": [
+          "उन्नाव",
+          "लखनऊ",
+          "मुरादाबाद",
+          "सीतापुर"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "UP’s premier police training academy is at Moradabad.",
+        "hi": "उ.प्र. की पुलिस अकादमी मुरादाबाद में स्थित है।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-009",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which famous heritage monument stands on the banks of the Yamuna in Agra?",
+        "hi": "आगरा में यमुना नदी के किनारे कौन-सा विश्व प्रसिद्ध स्मारक स्थित है?"
+      },
+      "options": {
+        "en": [
+          "Hawa Mahal",
+          "Charminar",
+          "Taj Mahal",
+          "Gol Gumbaz"
+        ],
+        "hi": [
+          "हवामहल",
+          "चारमीनार",
+          "ताजमहल",
+          "गोल गुंबद"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The Taj Mahal in Agra is a UNESCO World Heritage Site.",
+        "hi": "ताजमहल आगरा में यमुना तट पर स्थित है।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-010",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which folk dance is traditionally performed in the Braj region of UP?",
+        "hi": "ब्रज क्षेत्र का प्रसिद्ध पारंपरिक लोक नृत्य कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "Bihu",
+          "Raasleela & Charkula",
+          "Garba",
+          "Bhangra"
+        ],
+        "hi": [
+          "बिहू",
+          "रासलीला एवं चरकुला",
+          "गरबा",
+          "भांगड़ा"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Charkula and Raasleela are iconic dances of the Braj region (Mathura).",
+        "hi": "चरकुला व रासलीला मथुरा के ब्रज क्षेत्र के प्रसिद्ध नृत्य हैं।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-011",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Kumbh Mela in Uttar Pradesh is held at the confluence in:",
+        "hi": "उत्तर प्रदेश में कुंभ मेला किस नगर के संगम पर आयोजित होता है?"
+      },
+      "options": {
+        "en": [
+          "Prayagraj",
+          "Agra",
+          "Ayodhya",
+          "Jhansi"
+        ],
+        "hi": [
+          "प्रयागराज",
+          "आगरा",
+          "अयोध्या",
+          "झांसी"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Prayagraj hosts Kumbh and Maha Kumbh at Triveni Sangam.",
+        "hi": "प्रयागराज के त्रिवेणी संगम पर कुंभ मेला लगता है।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-012",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Saharanpur in UP is famous for which traditional craft?",
+        "hi": "उत्तर प्रदेश का सहारनपुर किस पारंपरिक कला के लिए प्रसिद्ध है?"
+      },
+      "options": {
+        "en": [
+          "Glass bangles",
+          "Silk weaving",
+          "Perfume (ittar)",
+          "Wood carving"
+        ],
+        "hi": [
+          "कांच की चूड़ियाँ",
+          "रेशम बुनाई",
+          "इत्र निर्माण",
+          "लकड़ी की नक्काशी"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Saharanpur is famous nationwide for intricate wood carving.",
+        "hi": "सहारनपुर लकड़ी की नक्काशी के लिए प्रसिद्ध है।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-013",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Banarasi silk sarees are globally known from which UP city?",
+        "hi": "बनारसी रेशमी साड़ियाँ उत्तर प्रदेश के किस शहर से प्रसिद्ध हैं?"
+      },
+      "options": {
+        "en": [
+          "Mathura",
+          "Kanpur",
+          "Aligarh",
+          "Varanasi"
+        ],
+        "hi": [
+          "मथुरा",
+          "कानपुर",
+          "अलीगढ़",
+          "वाराणसी"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Varanasi (Banaras) is world famous for silk weaving and brocade.",
+        "hi": "वाराणसी बनारसी रेशमी साड़ियों के लिए विश्व प्रसिद्ध है।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-014",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Where is the Pilibhit Tiger Reserve located?",
+        "hi": "पीलीभीत टाइगर रिजर्व किस राज्य में स्थित है?"
+      },
+      "options": {
+        "en": [
+          "Assam",
+          "Madhya Pradesh",
+          "Uttar Pradesh",
+          "Uttarakhand"
+        ],
+        "hi": [
+          "असम",
+          "मध्य प्रदेश",
+          "उत्तर प्रदेश",
+          "उत्तराखंड"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Pilibhit Tiger Reserve lies in the Terai belt of Uttar Pradesh.",
+        "hi": "पीलीभीत टाइगर रिजर्व उत्तर प्रदेश के तराई क्षेत्र में है।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-015",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which Indian river enters Uttar Pradesh at Bijnor district?",
+        "hi": "कौन-सी नदी बिजनौर जिले से उत्तर प्रदेश में प्रवेश करती है?"
+      },
+      "options": {
+        "en": [
+          "Yamuna",
+          "Ganga",
+          "Gomti",
+          "Chambal"
+        ],
+        "hi": [
+          "यमुना",
+          "गंगा",
+          "गोमती",
+          "चंबल"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The Ganga enters the plains of UP at Bijnor district.",
+        "hi": "गंगा नदी बिजनौर जिले से उ.प्र. में प्रवेश करती है।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-016",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which is the official language (first) of Uttar Pradesh?",
+        "hi": "उत्तर प्रदेश की प्रथम राजभाषा कौन-सी है?"
+      },
+      "options": {
+        "en": [
+          "Hindi",
+          "Urdu",
+          "English",
+          "Sanskrit"
+        ],
+        "hi": [
+          "हिंदी",
+          "उर्दू",
+          "अंग्रेज़ी",
+          "संस्कृत"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Hindi is the first official language (1947); Urdu became the second in 1989.",
+        "hi": "हिंदी उ.प्र. की प्रथम और उर्दू (1989 से) द्वितीय राजभाषा है।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-017",
+      "section": "gk",
+      "topic": "history",
+      "topicName": {
+        "en": "Indian History",
+        "hi": "भारतीय इतिहास"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Who led the 1857 revolt in Jhansi?",
+        "hi": "1857 की क्रांति में झांसी का नेतृत्व किसने किया था?"
+      },
+      "options": {
+        "en": [
+          "Rani Lakshmibai",
+          "Begum Hazrat Mahal",
+          "Nana Saheb",
+          "Kunwar Singh"
+        ],
+        "hi": [
+          "रानी लक्ष्मीबाई",
+          "बेगम हजरत महल",
+          "नाना साहब",
+          "कुंवर सिंह"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Rani Lakshmibai bravely led the uprising in Jhansi.",
+        "hi": "झांसी से रानी लक्ष्मीबाई ने 1857 के विद्रोह का नेतृत्व किया।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-018",
+      "section": "gk",
+      "topic": "history",
+      "topicName": {
+        "en": "Indian History",
+        "hi": "भारतीय इतिहास"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Who led the 1857 revolt in Lucknow (Awadh)?",
+        "hi": "1857 के विद्रोह में लखनऊ का नेतृत्व किसने किया था?"
+      },
+      "options": {
+        "en": [
+          "Bakht Khan",
+          "Rani Lakshmibai",
+          "Tatya Tope",
+          "Begum Hazrat Mahal"
+        ],
+        "hi": [
+          "बख्त खान",
+          "रानी लक्ष्मीबाई",
+          "तात्या टोपे",
+          "बेगम हजरत महल"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Begum Hazrat Mahal led the resistance in Lucknow.",
+        "hi": "लखनऊ में बेगम हजरत महल ने नेतृत्व संभाला।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-019",
+      "section": "gk",
+      "topic": "history",
+      "topicName": {
+        "en": "Indian History",
+        "hi": "भारतीय इतिहास"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Who founded the Indian National Congress in 1885?",
+        "hi": "1885 में भारतीय राष्ट्रीय कांग्रेस की स्थापना किसने की थी?"
+      },
+      "options": {
+        "en": [
+          "Dadabhai Naoroji",
+          "W.C. Bonnerjee",
+          "A.O. Hume",
+          "Gopal Krishna Gokhale"
+        ],
+        "hi": [
+          "दादाभाई नौरोजी",
+          "डब्ल्यू.सी. बनर्जी",
+          "ए.ओ. ह्यूम",
+          "गोपाल कृष्ण गोखले"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Allan Octavian Hume founded INC in December 1885 at Bombay.",
+        "hi": "दिसंबर 1885 में ए.ओ. ह्यूम ने कांग्रेस की स्थापना की।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-020",
+      "section": "gk",
+      "topic": "history",
+      "topicName": {
+        "en": "Indian History",
+        "hi": "भारतीय इतिहास"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "In which year was the Quit India Movement launched?",
+        "hi": "भारत छोड़ो आंदोलन किस वर्ष प्रारंभ हुआ था?"
+      },
+      "options": {
+        "en": [
+          "1930",
+          "1942",
+          "1920",
+          "1946"
+        ],
+        "hi": [
+          "1930",
+          "1942",
+          "1920",
+          "1946"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Launched on 8 August 1942 with the call \"Do or Die\".",
+        "hi": "8 अगस्त 1942 को भारत छोड़ो आंदोलन शुरू हुआ।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-021",
+      "section": "gk",
+      "topic": "history",
+      "topicName": {
+        "en": "Indian History",
+        "hi": "भारतीय इतिहास"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Who wrote the Indian National Anthem \"Jana Gana Mana\"?",
+        "hi": "भारत का राष्ट्रगान \"जन गण मन\" किसने लिखा था?"
+      },
+      "options": {
+        "en": [
+          "Bankim Chandra Chatterjee",
+          "Rabindranath Tagore",
+          "Sarojini Naidu",
+          "Subramania Bharati"
+        ],
+        "hi": [
+          "बंकिम चंद्र चटर्जी",
+          "रवींद्रनाथ टैगोर",
+          "सरोजिनी नायडू",
+          "सुब्रमण्यम भारती"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Rabindranath Tagore composed the National Anthem.",
+        "hi": "रवींद्रनाथ टैगोर ने राष्ट्रगान की रचना की।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-022",
+      "section": "gk",
+      "topic": "polity",
+      "topicName": {
+        "en": "Indian Polity",
+        "hi": "भारतीय राजव्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "How many Fundamental Rights are currently guaranteed by the Indian Constitution?",
+        "hi": "वर्तमान में भारतीय संविधान में कितने मौलिक अधिकार प्राप्त हैं?"
+      },
+      "options": {
+        "en": [
+          "6",
+          "7",
+          "5",
+          "8"
+        ],
+        "hi": [
+          "6",
+          "7",
+          "5",
+          "8"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "There are 6 Fundamental Rights (Right to Property moved to Art. 300A in 1978).",
+        "hi": "वर्तमान में संविधान में 6 मौलिक अधिकार हैं।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-023",
+      "section": "gk",
+      "topic": "polity",
+      "topicName": {
+        "en": "Indian Polity",
+        "hi": "भारतीय राजव्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Who is known as the Father of the Indian Constitution?",
+        "hi": "भारतीय संविधान का जनक किसे कहा जाता है?"
+      },
+      "options": {
+        "en": [
+          "Sardar Patel",
+          "Dr. Rajendra Prasad",
+          "Jawaharlal Nehru",
+          "Dr. B.R. Ambedkar"
+        ],
+        "hi": [
+          "सरदार पटेल",
+          "डॉ. राजेंद्र प्रसाद",
+          "जवाहरलाल नेहरू",
+          "डॉ. भीमराव अंबेडकर"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Dr. B.R. Ambedkar chaired the Drafting Committee.",
+        "hi": "डॉ. भीमराव अंबेडकर प्रारूप समिति के अध्यक्ष थे।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-024",
+      "section": "gk",
+      "topic": "polity",
+      "topicName": {
+        "en": "Indian Polity",
+        "hi": "भारतीय राजव्यवस्था"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the maximum tenure of a Lok Sabha under normal circumstances?",
+        "hi": "सामान्य परिस्थितियों में लोकसभा का अधिकतम कार्यकाल कितना होता है?"
+      },
+      "options": {
+        "en": [
+          "4 years",
+          "6 years",
+          "5 years",
+          "3 years"
+        ],
+        "hi": [
+          "4 वर्ष",
+          "6 वर्ष",
+          "5 वर्ष",
+          "3 वर्ष"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Lok Sabha term is 5 years unless dissolved earlier.",
+        "hi": "लोकसभा का कार्यकाल 5 वर्ष होता है।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-025",
+      "section": "gk",
+      "topic": "polity",
+      "topicName": {
+        "en": "Indian Polity",
+        "hi": "भारतीय राजव्यवस्था"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which Article guarantees the Right to Equality before Law?",
+        "hi": "कौन-सा अनुच्छेद कानून के समक्ष समानता की गारंटी देता है?"
+      },
+      "options": {
+        "en": [
+          "Article 25",
+          "Article 19",
+          "Article 14",
+          "Article 32"
+        ],
+        "hi": [
+          "अनुच्छेद 25",
+          "अनुच्छेद 19",
+          "अनुच्छेद 14",
+          "अनुच्छेद 32"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Article 14 guarantees equality before law and equal protection of laws.",
+        "hi": "अनुच्छेद 14 विधि के समक्ष समता सुनिश्चित करता है।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-026",
+      "section": "gk",
+      "topic": "polity",
+      "topicName": {
+        "en": "Indian Polity",
+        "hi": "भारतीय राजव्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Who appoints the Governor of an Indian State?",
+        "hi": "किसी भारतीय राज्य के राज्यपाल की नियुक्ति कौन करता है?"
+      },
+      "options": {
+        "en": [
+          "Prime Minister",
+          "President of India",
+          "Chief Minister",
+          "Chief Justice of India"
+        ],
+        "hi": [
+          "प्रधानमंत्री",
+          "भारत के राष्ट्रपति",
+          "मुख्यमंत्री",
+          "मुख्य न्यायाधीश"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Under Article 155, the President appoints the Governor.",
+        "hi": "अनुच्छेद 155 के अनुसार राष्ट्रपति राज्यपाल की नियुक्ति करते हैं।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-027",
+      "section": "gk",
+      "topic": "geography",
+      "topicName": {
+        "en": "Geography",
+        "hi": "भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which is the highest mountain peak in the world?",
+        "hi": "विश्व की सबसे ऊँची पर्वत चोटी कौन-सी है?"
+      },
+      "options": {
+        "en": [
+          "Mount Everest",
+          "K2",
+          "Kanchenjunga",
+          "Nanda Devi"
+        ],
+        "hi": [
+          "माउंट एवरेस्ट",
+          "के-2",
+          "कंचनजंघा",
+          "नंदा देवी"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Mount Everest (8,848.86 m) sits on the Nepal–Tibet border.",
+        "hi": "माउंट एवरेस्ट विश्व की सबसे ऊँची चोटी है।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-028",
+      "section": "gk",
+      "topic": "geography",
+      "topicName": {
+        "en": "Geography",
+        "hi": "भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which planet is known as the \"Red Planet\"?",
+        "hi": "किस ग्रह को \"लाल ग्रह\" कहा जाता है?"
+      },
+      "options": {
+        "en": [
+          "Jupiter",
+          "Venus",
+          "Mercury",
+          "Mars"
+        ],
+        "hi": [
+          "बृहस्पति",
+          "शुक्र",
+          "बुध",
+          "मंगल"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Iron oxide dust gives Mars its reddish appearance.",
+        "hi": "आयरन ऑक्साइड के कारण मंगल लाल दिखाई देता है।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-029",
+      "section": "gk",
+      "topic": "geography",
+      "topicName": {
+        "en": "Geography",
+        "hi": "भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which is the largest desert in India?",
+        "hi": "भारत का सबसे बड़ा मरुस्थल कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "Spiti Valley",
+          "Kutch Desert",
+          "Ladakh Cold Desert",
+          "Thar Desert"
+        ],
+        "hi": [
+          "स्पीति घाटी",
+          "कच्छ मरुस्थल",
+          "लद्दाख शीत मरुस्थल",
+          "थार मरुस्थल"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The Thar Desert lies mainly in Rajasthan.",
+        "hi": "थार का मरुस्थल भारत का सबसे बड़ा मरुस्थल है।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-030",
+      "section": "gk",
+      "topic": "geography",
+      "topicName": {
+        "en": "Geography",
+        "hi": "भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which state is the largest producer of sugarcane in India?",
+        "hi": "भारत में गन्ने का सबसे बड़ा उत्पादक राज्य कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "Karnataka",
+          "Tamil Nadu",
+          "Uttar Pradesh",
+          "Gujarat"
+        ],
+        "hi": [
+          "कर्नाटक",
+          "तमिलनाडु",
+          "उत्तर प्रदेश",
+          "गुजरात"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Uttar Pradesh leads India in total sugarcane output.",
+        "hi": "गन्ना उत्पादन में उत्तर प्रदेश प्रथम स्थान पर है।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-031",
+      "section": "gk",
+      "topic": "economy",
+      "topicName": {
+        "en": "Economy",
+        "hi": "अर्थव्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which bank is called the \"Bankers’ Bank\" of India?",
+        "hi": "भारत में \"बैंकों का बैंक\" किसे कहा जाता है?"
+      },
+      "options": {
+        "en": [
+          "SBI",
+          "RBI",
+          "PNB",
+          "NABARD"
+        ],
+        "hi": [
+          "SBI",
+          "RBI",
+          "PNB",
+          "NABARD"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The Reserve Bank of India is India’s central bank.",
+        "hi": "भारतीय रिजर्व बैंक (RBI) को बैंकों का बैंक कहते हैं।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-032",
+      "section": "gk",
+      "topic": "economy",
+      "topicName": {
+        "en": "Economy",
+        "hi": "अर्थव्यवस्था"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the primary aim of NABARD?",
+        "hi": "नाबार्ड (NABARD) का मुख्य उद्देश्य क्या है?"
+      },
+      "options": {
+        "en": [
+          "Agriculture & rural credit",
+          "Space launches",
+          "Railway safety",
+          "Defence exports"
+        ],
+        "hi": [
+          "कृषि एवं ग्रामीण ऋण विकास",
+          "अंतरिक्ष प्रक्षेपण",
+          "रेलवे सुरक्षा",
+          "रक्षा निर्यात"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "NABARD (1982) promotes agriculture and rural development finance.",
+        "hi": "नाबार्ड कृषि और ग्रामीण विकास हेतु शीर्ष बैंक है।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-033",
+      "section": "gk",
+      "topic": "science",
+      "topicName": {
+        "en": "General Science",
+        "hi": "सामान्य विज्ञान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which gas do green plants absorb during photosynthesis?",
+        "hi": "प्रकाश संश्लेषण में हरे पौधे कौन-सी गैस अवशोषित करते हैं?"
+      },
+      "options": {
+        "en": [
+          "Carbon dioxide",
+          "Oxygen",
+          "Nitrogen",
+          "Hydrogen"
+        ],
+        "hi": [
+          "कार्बन डाइऑक्साइड",
+          "ऑक्सीजन",
+          "नाइट्रोजन",
+          "हाइड्रोजन"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Plants take in CO2 and release oxygen during photosynthesis.",
+        "hi": "पौधे CO2 ग्रहण कर ऑक्सीजन छोड़ते हैं।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-034",
+      "section": "gk",
+      "topic": "science",
+      "topicName": {
+        "en": "General Science",
+        "hi": "सामान्य विज्ञान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the SI unit of Force?",
+        "hi": "बल (Force) की SI इकाई क्या है?"
+      },
+      "options": {
+        "en": [
+          "Pascal",
+          "Joule",
+          "Watt",
+          "Newton"
+        ],
+        "hi": [
+          "पास्कल",
+          "जूल",
+          "वाट",
+          "न्यूटन"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Force is measured in Newtons (kg·m/s²).",
+        "hi": "बल का SI मात्रक न्यूटन है।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-035",
+      "section": "gk",
+      "topic": "science",
+      "topicName": {
+        "en": "General Science",
+        "hi": "सामान्य विज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which organ purifies blood by removing nitrogenous waste (urea) in humans?",
+        "hi": "मनुष्य में रक्त से यूरिया छानने वाला प्रमुख अंग कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "Heart",
+          "Liver",
+          "Kidney",
+          "Lungs"
+        ],
+        "hi": [
+          "हृदय",
+          "यकृत (लीवर)",
+          "वृक्क (किडनी)",
+          "फेफड़े"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Kidneys filter blood via nephrons to excrete urea as urine.",
+        "hi": "किडनी रक्त छानकर यूरिया मूत्र द्वारा बाहर निकालती है।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-036",
+      "section": "gk",
+      "topic": "science",
+      "topicName": {
+        "en": "General Science",
+        "hi": "सामान्य विज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Deficiency of Iron in the human body causes:",
+        "hi": "मानव शरीर में आयरन की कमी से कौन-सा रोग होता है?"
+      },
+      "options": {
+        "en": [
+          "Rickets",
+          "Anaemia",
+          "Scurvy",
+          "Goitre"
+        ],
+        "hi": [
+          "रिकेट्स",
+          "एनीमिया (रक्ताल्पता)",
+          "स्कर्वी",
+          "घेंघा"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Iron deficiency lowers haemoglobin, leading to anaemia.",
+        "hi": "आयरन की कमी से एनीमिया होता है।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-037",
+      "section": "gk",
+      "topic": "current",
+      "topicName": {
+        "en": "Human Rights & Law",
+        "hi": "मानवाधिकार एवं कानून"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Human Rights Day is observed worldwide every year on:",
+        "hi": "विश्व मानवाधिकार दिवस प्रतिवर्ष कब मनाया जाता है?"
+      },
+      "options": {
+        "en": [
+          "5 June",
+          "10 December",
+          "8 March",
+          "2 October"
+        ],
+        "hi": [
+          "5 जून",
+          "10 दिसंबर",
+          "8 मार्च",
+          "2 अक्टूबर"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "10 Dec commemorates adoption of the 1948 Universal Declaration of Human Rights.",
+        "hi": "10 दिसंबर 1948 को UDHR अपनाया गया था।"
+      }
+    },
+    {
+      "id": "upp-c2-gk-038",
+      "section": "gk",
+      "topic": "current",
+      "topicName": {
+        "en": "Cyber & Public Safety",
+        "hi": "साइबर एवं जन सुरक्षा"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the national cyber-crime reporting helpline number in India?",
+        "hi": "भारत में राष्ट्रीय साइबर अपराध रिपोर्टिंग हेल्पलाइन नंबर क्या है?"
+      },
+      "options": {
+        "en": [
+          "1930",
+          "1098",
+          "102",
+          "139"
+        ],
+        "hi": [
+          "1930",
+          "1098",
+          "102",
+          "139"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Dial 1930 to report online financial cyber fraud immediately.",
+        "hi": "वित्तीय साइबर ठगी की तुरंत शिकायत हेतु 1930 पर कॉल करें।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-039",
+      "section": "hindi",
+      "topic": "varnamala",
+      "topicName": {
+        "en": "Hindi Varnamala",
+        "hi": "हिंदी वर्णमाला"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which of these is a ह्रस्व स्वर (short vowel)?",
+        "hi": "निम्नलिखित में से कौन-सा ह्रस्व स्वर है?"
+      },
+      "options": {
+        "en": [
+          "ऊ",
+          "आ",
+          "ई",
+          "इ"
+        ],
+        "hi": [
+          "ऊ",
+          "आ",
+          "ई",
+          "इ"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "ह्रस्व स्वर: अ, इ, उ, ऋ.",
+        "hi": "‘इ’ ह्रस्व स्वर है; शेष दीर्घ स्वर हैं।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-040",
+      "section": "hindi",
+      "topic": "varnamala",
+      "topicName": {
+        "en": "Hindi Varnamala",
+        "hi": "हिंदी वर्णमाला"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the place of articulation of \"क, ख, ग, घ\"?",
+        "hi": "\"क, ख, ग, घ\" का उच्चारण स्थान क्या है?"
+      },
+      "options": {
+        "en": [
+          "दंत्य",
+          "तालव्य",
+          "कंठ्य",
+          "ओष्ठ्य"
+        ],
+        "hi": [
+          "दंत्य",
+          "तालव्य",
+          "कंठ्य",
+          "ओष्ठ्य"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "क-वर्ग is pronounced from the throat (कंठ).",
+        "hi": "क-वर्ग का उच्चारण स्थान कंठ्य है।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-041",
+      "section": "hindi",
+      "topic": "sandhi",
+      "topicName": {
+        "en": "Sandhi",
+        "hi": "संधि"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Sandhi-vicched of \"नरेंद्र\":",
+        "hi": "\"नरेंद्र\" का सही संधि-विच्छेद क्या है?"
+      },
+      "options": {
+        "en": [
+          "नर + ऐंद्र",
+          "नरे + इंद्र",
+          "नर + इंद्र",
+          "नरा + इंद्र"
+        ],
+        "hi": [
+          "नर + ऐंद्र",
+          "नरे + इंद्र",
+          "नर + इंद्र",
+          "नरा + इंद्र"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "अ + इ = ए (गुण संधि).",
+        "hi": "नर + इंद्र = नरेंद्र (गुण संधि)।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-042",
+      "section": "hindi",
+      "topic": "sandhi",
+      "topicName": {
+        "en": "Sandhi",
+        "hi": "संधि"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Sandhi-vicched of \"महोत्सव\":",
+        "hi": "\"महोत्सव\" का संधि-विच्छेद क्या है?"
+      },
+      "options": {
+        "en": [
+          "महो + उत्सव",
+          "महा + उत्सव",
+          "मह + उत्सव",
+          "महि + उत्सव"
+        ],
+        "hi": [
+          "महो + उत्सव",
+          "महा + उत्सव",
+          "मह + उत्सव",
+          "महि + उत्सव"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "आ + उ = ओ (गुण संधि).",
+        "hi": "महा + उत्सव = महोत्सव।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-043",
+      "section": "hindi",
+      "topic": "sandhi",
+      "topicName": {
+        "en": "Sandhi",
+        "hi": "संधि"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Sandhi-vicched of \"जगन्नाथ\":",
+        "hi": "\"जगन्नाथ\" शब्द का सही संधि-विच्छेद क्या है?"
+      },
+      "options": {
+        "en": [
+          "जगत् + नाथ",
+          "जगन + नाथ",
+          "जगत + नाथ",
+          "जगा + नाथ"
+        ],
+        "hi": [
+          "जगत् + नाथ",
+          "जगन + नाथ",
+          "जगत + नाथ",
+          "जगा + नाथ"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "त् + न = न्न (व्यंजन संधि).",
+        "hi": "जगत् + नाथ = जगन्नाथ (व्यंजन संधि)।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-044",
+      "section": "hindi",
+      "topic": "samas",
+      "topicName": {
+        "en": "Samas",
+        "hi": "समास"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which samas is in \"नीलकमल\"?",
+        "hi": "\"नीलकमल\" में कौन-सा समास है?"
+      },
+      "options": {
+        "en": [
+          "अव्ययीभाव समास",
+          "द्वंद्व समास",
+          "द्विगु समास",
+          "कर्मधारय समास"
+        ],
+        "hi": [
+          "अव्ययीभाव समास",
+          "द्वंद्व समास",
+          "द्विगु समास",
+          "कर्मधारय समास"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "नीला है जो कमल (विशेषण–विशेष्य = कर्मधारय).",
+        "hi": "विशेषण-विशेष्य संबंध के कारण कर्मधारय समास है।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-045",
+      "section": "hindi",
+      "topic": "samas",
+      "topicName": {
+        "en": "Samas",
+        "hi": "समास"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which samas is in \"दिन-रात\"?",
+        "hi": "\"दिन-रात\" शब्द में कौन-सा समास है?"
+      },
+      "options": {
+        "en": [
+          "कर्मधारय समास",
+          "द्विगु समास",
+          "तत्पुरुष समास",
+          "द्वंद्व समास"
+        ],
+        "hi": [
+          "कर्मधारय समास",
+          "द्विगु समास",
+          "तत्पुरुष समास",
+          "द्वंद्व समास"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "दिन और रात (द्वंद्व समास).",
+        "hi": "दोनों पद प्रधान होने से द्वंद्व समास है।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-046",
+      "section": "hindi",
+      "topic": "samas",
+      "topicName": {
+        "en": "Samas",
+        "hi": "समास"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which samas is in \"त्रिफला\"?",
+        "hi": "\"त्रिफला\" में कौन-सा समास है?"
+      },
+      "options": {
+        "en": [
+          "कर्मधारय समास",
+          "बहुव्रीहि समास",
+          "द्विगु समास",
+          "द्वंद्व समास"
+        ],
+        "hi": [
+          "कर्मधारय समास",
+          "बहुव्रीहि समास",
+          "द्विगु समास",
+          "द्वंद्व समास"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "तीन फलों का समूह — numeral first = द्विगु.",
+        "hi": "पहला पद संख्यावाचक होने से द्विगु समास है।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-047",
+      "section": "hindi",
+      "topic": "samas",
+      "topicName": {
+        "en": "Samas",
+        "hi": "समास"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which samas is in \"दशानन\" (Ravana)?",
+        "hi": "\"दशानन\" (रावण) में कौन-सा समास है?"
+      },
+      "options": {
+        "en": [
+          "तत्पुरुष समास",
+          "बहुव्रीहि समास",
+          "द्वंद्व समास",
+          "अव्ययीभाव समास"
+        ],
+        "hi": [
+          "तत्पुरुष समास",
+          "बहुव्रीहि समास",
+          "द्वंद्व समास",
+          "अव्ययीभाव समास"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Refers specifically to Ravana (बहुव्रीहि).",
+        "hi": "दस मुख हैं जिसके अर्थात् रावण (बहुव्रीहि)।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-048",
+      "section": "hindi",
+      "topic": "upsarg",
+      "topicName": {
+        "en": "Upsarg & Pratyay",
+        "hi": "उपसर्ग एवं प्रत्यय"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Identify prefix (उपसर्ग) in \"प्रबल\":",
+        "hi": "\"प्रबल\" शब्द में उपसर्ग कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "प्र",
+          "प",
+          "बल",
+          "ल"
+        ],
+        "hi": [
+          "प्र",
+          "प",
+          "बल",
+          "ल"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "प्र + बल = प्रबल.",
+        "hi": "प्र + बल = प्रबल।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-049",
+      "section": "hindi",
+      "topic": "upsarg",
+      "topicName": {
+        "en": "Upsarg & Pratyay",
+        "hi": "उपसर्ग एवं प्रत्यय"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Identify suffix (प्रत्यय) in \"बचपन\":",
+        "hi": "\"बचपन\" में कौन-सा प्रत्यय है?"
+      },
+      "options": {
+        "en": [
+          "पन",
+          "अन",
+          "बच",
+          "न"
+        ],
+        "hi": [
+          "पन",
+          "अन",
+          "बच",
+          "न"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "बच्चा + पन = बचपन.",
+        "hi": "‘बचपन’ में ‘पन’ प्रत्यय है।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-050",
+      "section": "hindi",
+      "topic": "vilom",
+      "topicName": {
+        "en": "Vilom Shabd",
+        "hi": "विलोम शब्द"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Antonym of \"आदर\":",
+        "hi": "\"आदर\" का विलोम शब्द क्या है?"
+      },
+      "options": {
+        "en": [
+          "प्रेम",
+          "सम्मान",
+          "सत्कार",
+          "अनादर"
+        ],
+        "hi": [
+          "प्रेम",
+          "सम्मान",
+          "सत्कार",
+          "अनादर"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "आदर ↔ अनादर.",
+        "hi": "आदर का विलोम अनादर है।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-051",
+      "section": "hindi",
+      "topic": "vilom",
+      "topicName": {
+        "en": "Vilom Shabd",
+        "hi": "विलोम शब्द"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Antonym of \"सज्जन\":",
+        "hi": "\"सज्जन\" का विलोम शब्द क्या है?"
+      },
+      "options": {
+        "en": [
+          "साधु",
+          "महाजन",
+          "दुर्जन",
+          "भला"
+        ],
+        "hi": [
+          "साधु",
+          "महाजन",
+          "दुर्जन",
+          "भला"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "सज्जन ↔ दुर्जन.",
+        "hi": "सज्जन का विलोम दुर्जन है।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-052",
+      "section": "hindi",
+      "topic": "vilom",
+      "topicName": {
+        "en": "Vilom Shabd",
+        "hi": "विलोम शब्द"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Antonym of \"स्थावर\":",
+        "hi": "\"स्थावर\" का विलोम शब्द क्या है?"
+      },
+      "options": {
+        "en": [
+          "स्थिर",
+          "जंगम",
+          "अचल",
+          "ठोस"
+        ],
+        "hi": [
+          "स्थिर",
+          "जंगम",
+          "अचल",
+          "ठोस"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "स्थावर (immovable) ↔ जंगम (movable).",
+        "hi": "स्थावर का सही विलोम जंगम है।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-053",
+      "section": "hindi",
+      "topic": "vilom",
+      "topicName": {
+        "en": "Vilom Shabd",
+        "hi": "विलोम शब्द"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Antonym of \"अनुराग\":",
+        "hi": "\"अनुराग\" का विलोम शब्द क्या है?"
+      },
+      "options": {
+        "en": [
+          "प्रेम",
+          "विराग",
+          "राग",
+          "स्नेह"
+        ],
+        "hi": [
+          "प्रेम",
+          "विराग",
+          "राग",
+          "स्नेह"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "अनुराग ↔ विराग.",
+        "hi": "अनुराग का विलोम विराग होता है।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-054",
+      "section": "hindi",
+      "topic": "paryay",
+      "topicName": {
+        "en": "Paryayvachi",
+        "hi": "पर्यायवाची शब्द"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Synonym of \"पृथ्वी\":",
+        "hi": "\"पृथ्वी\" का पर्यायवाची कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "वसुधा",
+          "गगन",
+          "पावक",
+          "समीर"
+        ],
+        "hi": [
+          "वसुधा",
+          "गगन",
+          "पावक",
+          "समीर"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "वसुधा, धरा, भूमि, वसुंधरा mean Earth.",
+        "hi": "वसुधा पृथ्वी का पर्यायवाची है।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-055",
+      "section": "hindi",
+      "topic": "paryay",
+      "topicName": {
+        "en": "Paryayvachi",
+        "hi": "पर्यायवाची शब्द"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Synonym of \"जल\":",
+        "hi": "\"जल\" का पर्यायवाची कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "पवन",
+          "अनल",
+          "अंबुद",
+          "नीर"
+        ],
+        "hi": [
+          "पवन",
+          "अनल",
+          "अंबुद",
+          "नीर"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "नीर, वारि, तोय, अंबु mean water (अंबुद = cloud).",
+        "hi": "नीर जल का पर्यायवाची है।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-056",
+      "section": "hindi",
+      "topic": "paryay",
+      "topicName": {
+        "en": "Paryayvachi",
+        "hi": "पर्यायवाची शब्द"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Synonym of \"पवन\":",
+        "hi": "\"पवन\" का पर्यायवाची कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "नीर",
+          "अनल",
+          "समीर",
+          "अंबर"
+        ],
+        "hi": [
+          "नीर",
+          "अनल",
+          "समीर",
+          "अंबर"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "समीर, वायु, अनिल, मारुत mean wind.",
+        "hi": "समीर पवन का पर्यायवाची है।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-057",
+      "section": "hindi",
+      "topic": "paryay",
+      "topicName": {
+        "en": "Paryayvachi",
+        "hi": "पर्यायवाची शब्द"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Synonym of \"अग्नि\":",
+        "hi": "\"अग्नि\" का पर्यायवाची कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "अनिल",
+          "सलिल",
+          "पावक",
+          "अवनि"
+        ],
+        "hi": [
+          "अनिल",
+          "सलिल",
+          "पावक",
+          "अवनि"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "पावक, अनल, वह्नि, कृशानु mean fire (अनिल = wind).",
+        "hi": "पावक अग्नि का पर्यायवाची है।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-058",
+      "section": "hindi",
+      "topic": "tatsam",
+      "topicName": {
+        "en": "Tatsam-Tadbhav",
+        "hi": "तत्सम-तद्भव"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Tatsam of \"हाथ\":",
+        "hi": "\"हाथ\" का तत्सम रूप क्या है?"
+      },
+      "options": {
+        "en": [
+          "हस्ति",
+          "हस्त",
+          "हस्थ",
+          "हास्थ"
+        ],
+        "hi": [
+          "हस्ति",
+          "हस्त",
+          "हस्थ",
+          "हास्थ"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "हस्त = hand (हस्ति = elephant).",
+        "hi": "‘हाथ’ का तत्सम ‘हस्त’ है।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-059",
+      "section": "hindi",
+      "topic": "tatsam",
+      "topicName": {
+        "en": "Tatsam-Tadbhav",
+        "hi": "तत्सम-तद्भव"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Tadbhav of \"अश्रु\":",
+        "hi": "\"अश्रु\" का तद्भव रूप क्या है?"
+      },
+      "options": {
+        "en": [
+          "आँसू",
+          "आँख",
+          "अंत",
+          "ओस"
+        ],
+        "hi": [
+          "आँसू",
+          "आँख",
+          "अंत",
+          "ओस"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "अश्रु becomes आँसू in Hindi.",
+        "hi": "‘अश्रु’ का तद्भव ‘आँसू’ है।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-060",
+      "section": "hindi",
+      "topic": "muhavare",
+      "topicName": {
+        "en": "Muhavare",
+        "hi": "मुहावरे एवं लोकोक्तियाँ"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Meaning of \"ईद का चाँद होना\":",
+        "hi": "\"ईद का चाँद होना\" मुहावरे का अर्थ है:"
+      },
+      "options": {
+        "en": [
+          "चुप रहना",
+          "तेज चमकना",
+          "खुशी मनाना",
+          "बहुत दिनों बाद दिखना"
+        ],
+        "hi": [
+          "चुप रहना",
+          "तेज चमकना",
+          "खुशी मनाना",
+          "बहुत दिनों बाद दिखना"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Seen rarely after a long time.",
+        "hi": "बहुत दिनों बाद दिखाई देना।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-061",
+      "section": "hindi",
+      "topic": "muhavare",
+      "topicName": {
+        "en": "Muhavare",
+        "hi": "मुहावरे एवं लोकोक्तियाँ"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Meaning of \"दाँत खट्टे करना\":",
+        "hi": "\"दाँत खट्टे करना\" का अर्थ क्या है?"
+      },
+      "options": {
+        "en": [
+          "डर जाना",
+          "मिठाई खाना",
+          "हँसना",
+          "बुरी तरह हराना"
+        ],
+        "hi": [
+          "डर जाना",
+          "मिठाई खाना",
+          "हँसना",
+          "बुरी तरह हराना"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "To defeat decisively.",
+        "hi": "बुरी तरह पराजित करना।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-062",
+      "section": "hindi",
+      "topic": "muhavare",
+      "topicName": {
+        "en": "Muhavare",
+        "hi": "मुहावरे एवं लोकोक्तियाँ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Meaning of \"अँगूठा दिखाना\":",
+        "hi": "\"अँगूठा दिखाना\" मुहावरे का अर्थ है:"
+      },
+      "options": {
+        "en": [
+          "स्वागत करना",
+          "सहमति देना",
+          "समय पर मना करना",
+          "प्रशंसा करना"
+        ],
+        "hi": [
+          "स्वागत करना",
+          "सहमति देना",
+          "समय पर मना करना",
+          "प्रशंसा करना"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "To refuse blatantly when needed.",
+        "hi": "ऐन वक्त पर साफ इनकार करना।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-063",
+      "section": "hindi",
+      "topic": "muhavare",
+      "topicName": {
+        "en": "Muhavare",
+        "hi": "मुहावरे एवं लोकोक्तियाँ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Meaning of \"ऊँट के मुँह में जीरा\":",
+        "hi": "\"ऊँट के मुँह में जीरा\" लोकोक्ति का अर्थ है:"
+      },
+      "options": {
+        "en": [
+          "बहुत अधिक भोजन",
+          "आवश्यकता से बहुत कम",
+          "स्वादिष्ट व्यंजन",
+          "बड़ा दान"
+        ],
+        "hi": [
+          "बहुत अधिक भोजन",
+          "आवश्यकता से बहुत कम",
+          "स्वादिष्ट व्यंजन",
+          "बड़ा दान"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "A drop in the ocean.",
+        "hi": "जरूरत के हिसाब से अत्यंत कम।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-064",
+      "section": "hindi",
+      "topic": "anek-shabd",
+      "topicName": {
+        "en": "One-word Substitution",
+        "hi": "वाक्यांश हेतु एक शब्द"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "One who never dies (\"जो कभी न मरे\"):",
+        "hi": "\"जो कभी न मरे\" के लिए एक शब्द है:"
+      },
+      "options": {
+        "en": [
+          "अमर",
+          "अजर",
+          "अनंत",
+          "अजय"
+        ],
+        "hi": [
+          "अमर",
+          "अजर",
+          "अनंत",
+          "अजय"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "अमर = immortal; अजर = never ages.",
+        "hi": "जो कभी न मरे = अमर।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-065",
+      "section": "hindi",
+      "topic": "anek-shabd",
+      "topicName": {
+        "en": "One-word Substitution",
+        "hi": "वाक्यांश हेतु एक शब्द"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "One who does not believe in God (\"ईश्वर में विश्वास न रखने वाला\"):",
+        "hi": "\"जो ईश्वर में विश्वास न रखता हो\" उसे कहते हैं:"
+      },
+      "options": {
+        "en": [
+          "नास्तिक",
+          "आस्तिक",
+          "ज्ञानी",
+          "धार्मिक"
+        ],
+        "hi": [
+          "नास्तिक",
+          "आस्तिक",
+          "ज्ञानी",
+          "धार्मिक"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "नास्तिक = atheist; आस्तिक = theist.",
+        "hi": "ईश्वर में विश्वास न रखने वाला नास्तिक है।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-066",
+      "section": "hindi",
+      "topic": "alankar",
+      "topicName": {
+        "en": "Alankar & Ras",
+        "hi": "अलंकार एवं रस"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which alankar is in \"कनक-कनक ते सौ गुनी\"?",
+        "hi": "\"कनक-कनक ते सौ गुनी\" में कौन-सा अलंकार है?"
+      },
+      "options": {
+        "en": [
+          "रूपक अलंकार",
+          "अनुप्रास अलंकार",
+          "उपमा अलंकार",
+          "यमक अलंकार"
+        ],
+        "hi": [
+          "रूपक अलंकार",
+          "अनुप्रास अलंकार",
+          "उपमा अलंकार",
+          "यमक अलंकार"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Same word कनक repeated with two meanings: gold & datura (यमक).",
+        "hi": "कनक शब्द के दो भिन्न अर्थ (सोना, धतूरा) हैं → यमक।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-067",
+      "section": "hindi",
+      "topic": "alankar",
+      "topicName": {
+        "en": "Alankar & Ras",
+        "hi": "अलंकार एवं रस"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the स्थायी भाव of \"करुण रस\"?",
+        "hi": "\"करुण रस\" का स्थायी भाव क्या है?"
+      },
+      "options": {
+        "en": [
+          "उत्साह",
+          "हास",
+          "शोक",
+          "भय"
+        ],
+        "hi": [
+          "उत्साह",
+          "हास",
+          "शोक",
+          "भय"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "करुण रस evokes sorrow (शोक).",
+        "hi": "करुण रस का स्थायी भाव शोक है।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-068",
+      "section": "hindi",
+      "topic": "karak",
+      "topicName": {
+        "en": "Karak",
+        "hi": "कारक"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the विभक्ति चिह्न of \"कर्ता कारक\"?",
+        "hi": "\"कर्ता कारक\" का चिह्न क्या है?"
+      },
+      "options": {
+        "en": [
+          "को",
+          "ने",
+          "में",
+          "का"
+        ],
+        "hi": [
+          "को",
+          "ने",
+          "में",
+          "का"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "कर्ता कारक uses ने.",
+        "hi": "कर्ता कारक का विभक्ति चिह्न ‘ने’ है।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-069",
+      "section": "hindi",
+      "topic": "ling",
+      "topicName": {
+        "en": "Ling & Vachan",
+        "hi": "लिंग एवं वचन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which word is masculine (पुल्लिंग)?",
+        "hi": "निम्नलिखित में से पुल्लिंग शब्द चुनिए:"
+      },
+      "options": {
+        "en": [
+          "गंगा",
+          "सूर्य",
+          "रात",
+          "हवा"
+        ],
+        "hi": [
+          "गंगा",
+          "सूर्य",
+          "रात",
+          "हवा"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "सूर्य is masculine; गंगा, रात, हवा are feminine.",
+        "hi": "‘सूर्य’ पुल्लिंग है।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-070",
+      "section": "hindi",
+      "topic": "vachan",
+      "topicName": {
+        "en": "Ling & Vachan",
+        "hi": "लिंग एवं वचन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Plural of \"किताब\":",
+        "hi": "\"किताब\" का बहुवचन रूप क्या है?"
+      },
+      "options": {
+        "en": [
+          "किताबें",
+          "किताबों",
+          "किताबे",
+          "किताबी"
+        ],
+        "hi": [
+          "किताबें",
+          "किताबों",
+          "किताबे",
+          "किताबी"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "किताब → किताबें.",
+        "hi": "किताब का बहुवचन ‘किताबें’ है।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-071",
+      "section": "hindi",
+      "topic": "vartani",
+      "topicName": {
+        "en": "Shuddh Vartani",
+        "hi": "शुद्ध वर्तनी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Correct spelling of \"ujjwal\":",
+        "hi": "शुद्ध वर्तनी वाला शब्द चुनिए (उज्ज्वल):"
+      },
+      "options": {
+        "en": [
+          "उजवल्य",
+          "उज्वल",
+          "उज्जवल",
+          "उज्ज्वल"
+        ],
+        "hi": [
+          "उजवल्य",
+          "उज्वल",
+          "उज्जवल",
+          "उज्ज्वल"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "उत् + ज्वल = उज्ज्वल (two half ज).",
+        "hi": "‘उज्ज्वल’ शुद्ध वर्तनी है।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-072",
+      "section": "hindi",
+      "topic": "kaal",
+      "topicName": {
+        "en": "Kaal",
+        "hi": "काल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "\"वह पढ़ रहा है\" is in which tense?",
+        "hi": "\"वह पढ़ रहा है\" वाक्य किस काल का है?"
+      },
+      "options": {
+        "en": [
+          "भविष्यत् काल",
+          "भूतकाल",
+          "वर्तमान काल",
+          "अज्ञात काल"
+        ],
+        "hi": [
+          "भविष्यत् काल",
+          "भूतकाल",
+          "वर्तमान काल",
+          "अज्ञात काल"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Action happening now = अपूर्ण वर्तमान काल.",
+        "hi": "यह अपूर्ण वर्तमान काल का उदाहरण है।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-073",
+      "section": "hindi",
+      "topic": "sahitya",
+      "topicName": {
+        "en": "Hindi Sahitya",
+        "hi": "हिंदी साहित्य"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Who wrote \"रामचरितमानस\"?",
+        "hi": "\"रामचरितमानस\" के रचयिता कौन हैं?"
+      },
+      "options": {
+        "en": [
+          "सूरदास",
+          "कबीरदास",
+          "तुलसीदास",
+          "रैदास"
+        ],
+        "hi": [
+          "सूरदास",
+          "कबीरदास",
+          "तुलसीदास",
+          "रैदास"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Goswami Tulsidas composed Ramcharitmanas in Awadhi.",
+        "hi": "गोस्वामी तुलसीदास ने अवधी में रामचरितमानस लिखी।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-074",
+      "section": "hindi",
+      "topic": "sahitya",
+      "topicName": {
+        "en": "Hindi Sahitya",
+        "hi": "हिंदी साहित्य"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Who wrote \"साकेत\"?",
+        "hi": "\"साकेत\" महाकाव्य के रचयिता कौन हैं?"
+      },
+      "options": {
+        "en": [
+          "प्रेमचंद",
+          "मैथिलीशरण गुप्त",
+          "महादेवी वर्मा",
+          "नागार्जुन"
+        ],
+        "hi": [
+          "प्रेमचंद",
+          "मैथिलीशरण गुप्त",
+          "महादेवी वर्मा",
+          "नागार्जुन"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Maithili Sharan Gupt authored Saket.",
+        "hi": "‘साकेत’ के लेखक राष्ट्रकवि मैथिलीशरण गुप्त हैं।"
+      }
+    },
+    {
+      "id": "upp-c2-hindi-075",
+      "section": "hindi",
+      "topic": "sahitya",
+      "topicName": {
+        "en": "Hindi Sahitya",
+        "hi": "हिंदी साहित्य"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Who is known as the \"आधुनिक मीरा\" of Hindi literature?",
+        "hi": "हिंदी साहित्य में \"आधुनिक मीरा\" किसे कहा जाता है?"
+      },
+      "options": {
+        "en": [
+          "महादेवी वर्मा",
+          "सुभद्रा कुमारी चौहान",
+          "मन्नू भंडारी",
+          "कृष्णा सोबती"
+        ],
+        "hi": [
+          "महादेवी वर्मा",
+          "सुभद्रा कुमारी चौहान",
+          "मन्नू भंडारी",
+          "कृष्णा सोबती"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Mahadevi Verma is hailed as Adhunik Meera.",
+        "hi": "महादेवी वर्मा को आधुनिक मीरा कहते हैं।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-076",
+      "section": "quant",
+      "topic": "number-system",
+      "topicName": {
+        "en": "Number System",
+        "hi": "संख्या पद्धति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Value of 18 × 5 − 15:",
+        "hi": "18 × 5 − 15 का मान क्या है?"
+      },
+      "options": {
+        "en": [
+          "85",
+          "80",
+          "70",
+          "75"
+        ],
+        "hi": [
+          "85",
+          "80",
+          "70",
+          "75"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "90 − 15 = 75.",
+        "hi": "18 × 5 = 90; 90 − 15 = 75।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-077",
+      "section": "quant",
+      "topic": "number-system",
+      "topicName": {
+        "en": "Number System",
+        "hi": "संख्या पद्धति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "HCF of 18 and 48:",
+        "hi": "18 और 48 का म.स.प. (HCF) क्या है?"
+      },
+      "options": {
+        "en": [
+          "3",
+          "12",
+          "9",
+          "6"
+        ],
+        "hi": [
+          "3",
+          "12",
+          "9",
+          "6"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "18=2×3², 48=2⁴×3 → HCF=6.",
+        "hi": "18 और 48 का HCF = 6।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-078",
+      "section": "quant",
+      "topic": "number-system",
+      "topicName": {
+        "en": "Number System",
+        "hi": "संख्या पद्धति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "LCM of 6, 9, and 15:",
+        "hi": "6, 9 और 15 का ल.स.प. (LCM) क्या है?"
+      },
+      "options": {
+        "en": [
+          "60",
+          "45",
+          "90",
+          "120"
+        ],
+        "hi": [
+          "60",
+          "45",
+          "90",
+          "120"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "LCM(6,9,15)=90.",
+        "hi": "6, 9, 15 का LCM = 90।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-079",
+      "section": "quant",
+      "topic": "number-system",
+      "topicName": {
+        "en": "Number System",
+        "hi": "संख्या पद्धति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Square root of 1,296:",
+        "hi": "1,296 का वर्गमूल क्या है?"
+      },
+      "options": {
+        "en": [
+          "34",
+          "36",
+          "38",
+          "32"
+        ],
+        "hi": [
+          "34",
+          "36",
+          "38",
+          "32"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "36² = 1,296.",
+        "hi": "36 × 36 = 1,296।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-080",
+      "section": "quant",
+      "topic": "number-system",
+      "topicName": {
+        "en": "Number System",
+        "hi": "संख्या पद्धति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Unit digit of 9^31:",
+        "hi": "9^31 का इकाई अंक क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "9",
+          "1",
+          "3",
+          "7"
+        ],
+        "hi": [
+          "9",
+          "1",
+          "3",
+          "7"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Odd powers of 9 end in 9.",
+        "hi": "9 की विषम घात का इकाई अंक 9 है।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-081",
+      "section": "quant",
+      "topic": "number-system",
+      "topicName": {
+        "en": "Number System",
+        "hi": "संख्या पद्धति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Sum of first 15 even natural numbers:",
+        "hi": "प्रथम 15 सम प्राकृत संख्याओं का योग क्या है?"
+      },
+      "options": {
+        "en": [
+          "240",
+          "225",
+          "210",
+          "255"
+        ],
+        "hi": [
+          "240",
+          "225",
+          "210",
+          "255"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "n(n+1) = 15 × 16 = 240.",
+        "hi": "15 × 16 = 240।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-082",
+      "section": "quant",
+      "topic": "number-system",
+      "topicName": {
+        "en": "Number System",
+        "hi": "संख्या पद्धति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Smallest prime number is:",
+        "hi": "सबसे छोटी अभाज्य संख्या कौन-सी है?"
+      },
+      "options": {
+        "en": [
+          "0",
+          "1",
+          "3",
+          "2"
+        ],
+        "hi": [
+          "0",
+          "1",
+          "3",
+          "2"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "2 is the smallest and only even prime number.",
+        "hi": "2 सबसे छोटी और एकमात्र सम अभाज्य संख्या है।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-083",
+      "section": "quant",
+      "topic": "percentage",
+      "topicName": {
+        "en": "Percentage",
+        "hi": "प्रतिशत"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is 15% of 600?",
+        "hi": "600 का 15% कितना है?"
+      },
+      "options": {
+        "en": [
+          "95",
+          "80",
+          "90",
+          "85"
+        ],
+        "hi": [
+          "95",
+          "80",
+          "90",
+          "85"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "600 × 0.15 = 90.",
+        "hi": "600 × 15/100 = 90।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-084",
+      "section": "quant",
+      "topic": "percentage",
+      "topicName": {
+        "en": "Percentage",
+        "hi": "प्रतिशत"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "A price drops from ₹400 to ₹300. Percentage decrease is:",
+        "hi": "कीमत ₹400 से ₹300 हुई। प्रतिशत कमी कितनी है?"
+      },
+      "options": {
+        "en": [
+          "20%",
+          "25%",
+          "30%",
+          "15%"
+        ],
+        "hi": [
+          "20%",
+          "25%",
+          "30%",
+          "15%"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "(100/400)×100 = 25%.",
+        "hi": "(100/400)×100 = 25%।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-085",
+      "section": "quant",
+      "topic": "percentage",
+      "topicName": {
+        "en": "Percentage",
+        "hi": "प्रतिशत"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "In a test of 200 marks, Ravi scores 65%. His marks are:",
+        "hi": "200 अंकों में रवि ने 65% पाए। उसके अंक कितने हैं?"
+      },
+      "options": {
+        "en": [
+          "125",
+          "130",
+          "135",
+          "120"
+        ],
+        "hi": [
+          "125",
+          "130",
+          "135",
+          "120"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "200 × 0.65 = 130.",
+        "hi": "200 × 65/100 = 130।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-086",
+      "section": "quant",
+      "topic": "percentage",
+      "topicName": {
+        "en": "Percentage",
+        "hi": "प्रतिशत"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "If A is 25% more than B, then B is what % less than A?",
+        "hi": "यदि A, B से 25% अधिक है, तो B, A से कितने % कम है?"
+      },
+      "options": {
+        "en": [
+          "20%",
+          "25%",
+          "15%",
+          "18%"
+        ],
+        "hi": [
+          "20%",
+          "25%",
+          "15%",
+          "18%"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "25/125 × 100 = 20%.",
+        "hi": "(25/125)×100 = 20%।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-087",
+      "section": "quant",
+      "topic": "profit-loss",
+      "topicName": {
+        "en": "Profit & Loss",
+        "hi": "लाभ एवं हानि"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "CP = ₹400, SP = ₹460. Profit % is:",
+        "hi": "क्रय मूल्य ₹400, विक्रय मूल्य ₹460। लाभ % क्या है?"
+      },
+      "options": {
+        "en": [
+          "10%",
+          "12%",
+          "20%",
+          "15%"
+        ],
+        "hi": [
+          "10%",
+          "12%",
+          "20%",
+          "15%"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "(60/400)×100 = 15%.",
+        "hi": "(60/400)×100 = 15%।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-088",
+      "section": "quant",
+      "topic": "profit-loss",
+      "topicName": {
+        "en": "Profit & Loss",
+        "hi": "लाभ एवं हानि"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "CP = ₹1,200 sold at 10% profit. SP is:",
+        "hi": "₹1,200 लागत वाली वस्तु 10% लाभ पर बेची। विक्रय मूल्य क्या है?"
+      },
+      "options": {
+        "en": [
+          "₹1,350",
+          "₹1,300",
+          "₹1,320",
+          "₹1,280"
+        ],
+        "hi": [
+          "₹1,350",
+          "₹1,300",
+          "₹1,320",
+          "₹1,280"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "1200 × 1.10 = ₹1,320.",
+        "hi": "1200 + 120 = ₹1,320।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-089",
+      "section": "quant",
+      "topic": "profit-loss",
+      "topicName": {
+        "en": "Profit & Loss",
+        "hi": "लाभ एवं हानि"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "MP = ₹500, discount = 12%. Selling price is:",
+        "hi": "अंकित मूल्य ₹500, छूट 12%। विक्रय मूल्य क्या है?"
+      },
+      "options": {
+        "en": [
+          "₹430",
+          "₹450",
+          "₹440",
+          "₹460"
+        ],
+        "hi": [
+          "₹430",
+          "₹450",
+          "₹440",
+          "₹460"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "500 − 60 = ₹440.",
+        "hi": "500 × 0.88 = ₹440।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-090",
+      "section": "quant",
+      "topic": "profit-loss",
+      "topicName": {
+        "en": "Profit & Loss",
+        "hi": "लाभ एवं हानि"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Sold at ₹720 with 10% loss. Cost price was:",
+        "hi": "10% हानि पर ₹720 में बेचा गया। क्रय मूल्य क्या था?"
+      },
+      "options": {
+        "en": [
+          "₹780",
+          "₹800",
+          "₹820",
+          "₹750"
+        ],
+        "hi": [
+          "₹780",
+          "₹800",
+          "₹820",
+          "₹750"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "720 / 0.90 = ₹800.",
+        "hi": "720 / 0.90 = ₹800।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-091",
+      "section": "quant",
+      "topic": "si-ci",
+      "topicName": {
+        "en": "Simple & Compound Interest",
+        "hi": "साधारण एवं चक्रवृद्धि ब्याज"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "SI on ₹3,000 at 6% p.a. for 2 years:",
+        "hi": "₹3,000 पर 6% दर से 2 वर्ष का साधारण ब्याज:"
+      },
+      "options": {
+        "en": [
+          "₹360",
+          "₹320",
+          "₹380",
+          "₹400"
+        ],
+        "hi": [
+          "₹360",
+          "₹320",
+          "₹380",
+          "₹400"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "(3000×6×2)/100 = ₹360.",
+        "hi": "(3000×6×2)/100 = ₹360।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-092",
+      "section": "quant",
+      "topic": "si-ci",
+      "topicName": {
+        "en": "Simple & Compound Interest",
+        "hi": "साधारण एवं चक्रवृद्धि ब्याज"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "CI on ₹2,000 at 10% p.a. for 2 years (annual):",
+        "hi": "₹2,000 पर 10% वार्षिक दर से 2 वर्ष का चक्रवृद्धि ब्याज:"
+      },
+      "options": {
+        "en": [
+          "₹380",
+          "₹400",
+          "₹440",
+          "₹420"
+        ],
+        "hi": [
+          "₹380",
+          "₹400",
+          "₹440",
+          "₹420"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "2000×1.21 − 2000 = ₹420.",
+        "hi": "2420 − 2000 = ₹420।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-093",
+      "section": "quant",
+      "topic": "si-ci",
+      "topicName": {
+        "en": "Simple & Compound Interest",
+        "hi": "साधारण एवं चक्रवृद्धि ब्याज"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "At what rate will ₹1,000 earn ₹200 SI in 4 years?",
+        "hi": "किस दर से ₹1,000 पर 4 वर्ष में ₹200 साधारण ब्याज मिलेगा?"
+      },
+      "options": {
+        "en": [
+          "8%",
+          "4%",
+          "6%",
+          "5%"
+        ],
+        "hi": [
+          "8%",
+          "4%",
+          "6%",
+          "5%"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "R = (200×100)/(1000×4) = 5%.",
+        "hi": "दर = 20000/4000 = 5%।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-094",
+      "section": "quant",
+      "topic": "ratio",
+      "topicName": {
+        "en": "Ratio & Proportion",
+        "hi": "अनुपात एवं समानुपात"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Divide ₹1,200 in ratio 1:3. Larger share is:",
+        "hi": "₹1,200 को 1:3 में बाँटें। बड़ा हिस्सा क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "₹300",
+          "₹800",
+          "₹900",
+          "₹1,000"
+        ],
+        "hi": [
+          "₹300",
+          "₹800",
+          "₹900",
+          "₹1,000"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "(3/4)×1200 = ₹900.",
+        "hi": "(3/4)×1200 = ₹900।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-095",
+      "section": "quant",
+      "topic": "ratio",
+      "topicName": {
+        "en": "Ratio & Proportion",
+        "hi": "अनुपात एवं समानुपात"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "If 8 : 4 :: 10 : x, then x = ?",
+        "hi": "यदि 8 : 4 :: 10 : x हो, तो x = ?"
+      },
+      "options": {
+        "en": [
+          "6",
+          "5",
+          "4",
+          "8"
+        ],
+        "hi": [
+          "6",
+          "5",
+          "4",
+          "8"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "8x = 40 → x = 5.",
+        "hi": "x = 40/8 = 5।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-096",
+      "section": "quant",
+      "topic": "ratio",
+      "topicName": {
+        "en": "Ratio & Proportion",
+        "hi": "अनुपात एवं समानुपात"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Ratio of 250 g to 1 kg is:",
+        "hi": "250 ग्राम का 1 किग्रा से अनुपात क्या है?"
+      },
+      "options": {
+        "en": [
+          "1:4",
+          "1:2",
+          "1:5",
+          "2:5"
+        ],
+        "hi": [
+          "1:4",
+          "1:2",
+          "1:5",
+          "2:5"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "250 : 1000 = 1 : 4.",
+        "hi": "250 : 1000 = 1 : 4।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-097",
+      "section": "quant",
+      "topic": "average",
+      "topicName": {
+        "en": "Averages",
+        "hi": "औसत"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Average of 10, 20, 30, 40, 50:",
+        "hi": "10, 20, 30, 40, 50 का औसत:"
+      },
+      "options": {
+        "en": [
+          "30",
+          "25",
+          "35",
+          "28"
+        ],
+        "hi": [
+          "30",
+          "25",
+          "35",
+          "28"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "150 / 5 = 30.",
+        "hi": "150 / 5 = 30।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-098",
+      "section": "quant",
+      "topic": "average",
+      "topicName": {
+        "en": "Averages",
+        "hi": "औसत"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Average of 4 numbers is 25. Their sum is:",
+        "hi": "4 संख्याओं का औसत 25 है। उनका योग क्या है?"
+      },
+      "options": {
+        "en": [
+          "80",
+          "90",
+          "110",
+          "100"
+        ],
+        "hi": [
+          "80",
+          "90",
+          "110",
+          "100"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "4 × 25 = 100.",
+        "hi": "4 × 25 = 100।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-099",
+      "section": "quant",
+      "topic": "average",
+      "topicName": {
+        "en": "Averages",
+        "hi": "औसत"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Average of first 9 even numbers:",
+        "hi": "प्रथम 9 सम संख्याओं का औसत:"
+      },
+      "options": {
+        "en": [
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "hi": [
+          "8",
+          "9",
+          "10",
+          "11"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "n + 1 = 9 + 1 = 10.",
+        "hi": "प्रथम n सम संख्याओं का औसत n+1 = 10।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-100",
+      "section": "quant",
+      "topic": "time-work",
+      "topicName": {
+        "en": "Time & Work",
+        "hi": "समय एवं कार्य"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "A does work in 6 days, B in 12 days. Together:",
+        "hi": "A एक कार्य 6 दिन में व B 12 दिन में करता है। साथ मिलकर:"
+      },
+      "options": {
+        "en": [
+          "3 days",
+          "4 days",
+          "5 days",
+          "6 days"
+        ],
+        "hi": [
+          "3 दिन",
+          "4 दिन",
+          "5 दिन",
+          "6 दिन"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "1/6 + 1/12 = 3/12 = 1/4 → 4 days.",
+        "hi": "1/6+1/12 = 1/4 ⇒ 4 दिन।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-101",
+      "section": "quant",
+      "topic": "time-work",
+      "topicName": {
+        "en": "Time & Work",
+        "hi": "समय एवं कार्य"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "8 men finish a job in 9 days. 12 men take:",
+        "hi": "8 व्यक्ति 9 दिन में काम करते हैं। 12 व्यक्ति कितने दिन लेंगे?"
+      },
+      "options": {
+        "en": [
+          "5 days",
+          "6 days",
+          "7 days",
+          "8 days"
+        ],
+        "hi": [
+          "5 दिन",
+          "6 दिन",
+          "7 दिन",
+          "8 दिन"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "72 / 12 = 6 days.",
+        "hi": "72 / 12 = 6 दिन।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-102",
+      "section": "quant",
+      "topic": "time-work",
+      "topicName": {
+        "en": "Time & Work",
+        "hi": "समय एवं कार्य"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "A fills tank in 3 h, B empties in 6 h. Together fill in:",
+        "hi": "नल A 3 घंटे में भरे व B 6 घंटे में खाली करे। साथ खुलने पर समय:"
+      },
+      "options": {
+        "en": [
+          "6 hours",
+          "4 hours",
+          "5 hours",
+          "8 hours"
+        ],
+        "hi": [
+          "6 घंटे",
+          "4 घंटे",
+          "5 घंटे",
+          "8 घंटे"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "1/3 − 1/6 = 1/6 → 6 hours.",
+        "hi": "1/3−1/6 = 1/6 ⇒ 6 घंटे।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-103",
+      "section": "quant",
+      "topic": "speed-distance",
+      "topicName": {
+        "en": "Speed, Time & Distance",
+        "hi": "चाल, समय एवं दूरी"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Distance covered at 50 km/h in 4 hours:",
+        "hi": "50 किमी/घंटा की चाल से 4 घंटे में तय दूरी:"
+      },
+      "options": {
+        "en": [
+          "190 km",
+          "180 km",
+          "220 km",
+          "200 km"
+        ],
+        "hi": [
+          "190 किमी",
+          "180 किमी",
+          "220 किमी",
+          "200 किमी"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "50 × 4 = 200 km.",
+        "hi": "50 × 4 = 200 किमी।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-104",
+      "section": "quant",
+      "topic": "speed-distance",
+      "topicName": {
+        "en": "Speed, Time & Distance",
+        "hi": "चाल, समय एवं दूरी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Convert 25 m/s into km/h:",
+        "hi": "25 मी/से को किमी/घंटा में बदलें:"
+      },
+      "options": {
+        "en": [
+          "75 km/h",
+          "80 km/h",
+          "90 km/h",
+          "100 km/h"
+        ],
+        "hi": [
+          "75 किमी/घं",
+          "80 किमी/घं",
+          "90 किमी/घं",
+          "100 किमी/घं"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "25 × 18/5 = 90 km/h.",
+        "hi": "25 × 18/5 = 90 किमी/घंटा।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-105",
+      "section": "quant",
+      "topic": "speed-distance",
+      "topicName": {
+        "en": "Speed, Time & Distance",
+        "hi": "चाल, समय एवं दूरी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "180 m train crosses a pole in 9 s. Speed in m/s:",
+        "hi": "180 मी ट्रेन खंभे को 9 सेकंड में पार करती है। चाल:"
+      },
+      "options": {
+        "en": [
+          "22 m/s",
+          "18 m/s",
+          "20 m/s",
+          "15 m/s"
+        ],
+        "hi": [
+          "22 मी/से",
+          "18 मी/से",
+          "20 मी/से",
+          "15 मी/से"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "180 / 9 = 20 m/s.",
+        "hi": "180 / 9 = 20 मी/से।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-106",
+      "section": "quant",
+      "topic": "mensuration",
+      "topicName": {
+        "en": "Mensuration",
+        "hi": "क्षेत्रमिति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Area of rectangle 16 cm × 5 cm:",
+        "hi": "16 सेमी × 5 सेमी आयत का क्षेत्रफल:"
+      },
+      "options": {
+        "en": [
+          "42 cm²",
+          "80 cm²",
+          "70 cm²",
+          "90 cm²"
+        ],
+        "hi": [
+          "42 सेमी²",
+          "80 सेमी²",
+          "70 सेमी²",
+          "90 सेमी²"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "16 × 5 = 80 cm².",
+        "hi": "16 × 5 = 80 वर्ग सेमी।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-107",
+      "section": "quant",
+      "topic": "mensuration",
+      "topicName": {
+        "en": "Mensuration",
+        "hi": "क्षेत्रमिति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Perimeter of a square of side 12 cm:",
+        "hi": "12 सेमी भुजा वाले वर्ग का परिमाप:"
+      },
+      "options": {
+        "en": [
+          "48 cm",
+          "36 cm",
+          "144 cm",
+          "24 cm"
+        ],
+        "hi": [
+          "48 सेमी",
+          "36 सेमी",
+          "144 सेमी",
+          "24 सेमी"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "4 × 12 = 48 cm.",
+        "hi": "4 × 12 = 48 सेमी।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-108",
+      "section": "quant",
+      "topic": "mensuration",
+      "topicName": {
+        "en": "Mensuration",
+        "hi": "क्षेत्रमिति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Circumference of a circle of radius 14 cm (π=22/7):",
+        "hi": "14 सेमी त्रिज्या वाले वृत्त की परिधि (π=22/7):"
+      },
+      "options": {
+        "en": [
+          "66 cm",
+          "44 cm",
+          "154 cm",
+          "88 cm"
+        ],
+        "hi": [
+          "66 सेमी",
+          "44 सेमी",
+          "154 सेमी",
+          "88 सेमी"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "2 × (22/7) × 14 = 88 cm.",
+        "hi": "2 × 22 × 2 = 88 सेमी।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-109",
+      "section": "quant",
+      "topic": "mensuration",
+      "topicName": {
+        "en": "Mensuration",
+        "hi": "क्षेत्रमिति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Volume of cuboid 5 cm × 4 cm × 3 cm:",
+        "hi": "5×4×3 सेमी घनाभ का आयतन:"
+      },
+      "options": {
+        "en": [
+          "50 cm³",
+          "48 cm³",
+          "72 cm³",
+          "60 cm³"
+        ],
+        "hi": [
+          "50 सेमी³",
+          "48 सेमी³",
+          "72 सेमी³",
+          "60 सेमी³"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "5 × 4 × 3 = 60 cm³.",
+        "hi": "5 × 4 × 3 = 60 घन सेमी।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-110",
+      "section": "quant",
+      "topic": "algebra",
+      "topicName": {
+        "en": "Algebra",
+        "hi": "बीजगणित"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "If 5x − 10 = 25, then x = ?",
+        "hi": "यदि 5x − 10 = 25 हो, तो x = ?"
+      },
+      "options": {
+        "en": [
+          "6",
+          "5",
+          "7",
+          "8"
+        ],
+        "hi": [
+          "6",
+          "5",
+          "7",
+          "8"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "5x = 35 → x = 7.",
+        "hi": "5x = 35 ⇒ x = 7।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-111",
+      "section": "quant",
+      "topic": "algebra",
+      "topicName": {
+        "en": "Algebra",
+        "hi": "बीजगणित"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Value of (15)² − (5)²:",
+        "hi": "(15)² − (5)² का मान:"
+      },
+      "options": {
+        "en": [
+          "180",
+          "200",
+          "220",
+          "150"
+        ],
+        "hi": [
+          "180",
+          "200",
+          "220",
+          "150"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "225 − 25 = 200.",
+        "hi": "(15+5)(15−5) = 200।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-112",
+      "section": "quant",
+      "topic": "probability",
+      "topicName": {
+        "en": "Probability",
+        "hi": "प्रायिकता"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Two coins are tossed. Probability of getting 2 heads:",
+        "hi": "दो सिक्के उछाले जाएँ। दोनों चित आने की प्रायिकता:"
+      },
+      "options": {
+        "en": [
+          "1/4",
+          "1/2",
+          "3/4",
+          "1/3"
+        ],
+        "hi": [
+          "1/4",
+          "1/2",
+          "3/4",
+          "1/3"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "HH out of {HH,HT,TH,TT} = 1/4.",
+        "hi": "4 में से 1 स्थिति (HH) = 1/4।"
+      }
+    },
+    {
+      "id": "upp-c2-quant-113",
+      "section": "quant",
+      "topic": "age",
+      "topicName": {
+        "en": "Age Problems",
+        "hi": "आयु संबंधी प्रश्न"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "A is twice as old as B. Sum of ages is 45. A’s age is:",
+        "hi": "A की आयु B से दोगुनी है। योग 45 है। A की आयु:"
+      },
+      "options": {
+        "en": [
+          "30 years",
+          "15 years",
+          "25 years",
+          "35 years"
+        ],
+        "hi": [
+          "30 वर्ष",
+          "15 वर्ष",
+          "25 वर्ष",
+          "35 वर्ष"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "3x = 45 → x = 15; A = 30.",
+        "hi": "3x=45 ⇒ A=30 वर्ष।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-114",
+      "section": "reasoning",
+      "topic": "series",
+      "topicName": {
+        "en": "Number Series",
+        "hi": "संख्या श्रृंखला"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Next term: 3, 6, 12, 24, ?",
+        "hi": "अगला पद: 3, 6, 12, 24, ?"
+      },
+      "options": {
+        "en": [
+          "54",
+          "36",
+          "42",
+          "48"
+        ],
+        "hi": [
+          "54",
+          "36",
+          "42",
+          "48"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Doubling each time: 24 × 2 = 48.",
+        "hi": "24 × 2 = 48।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-115",
+      "section": "reasoning",
+      "topic": "series",
+      "topicName": {
+        "en": "Number Series",
+        "hi": "संख्या श्रृंखला"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Next term: 1, 8, 27, 64, ?",
+        "hi": "अगला पद: 1, 8, 27, 64, ?"
+      },
+      "options": {
+        "en": [
+          "81",
+          "100",
+          "125",
+          "144"
+        ],
+        "hi": [
+          "81",
+          "100",
+          "125",
+          "144"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Cubes: 5³ = 125.",
+        "hi": "5 का घन = 125।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-116",
+      "section": "reasoning",
+      "topic": "series",
+      "topicName": {
+        "en": "Number Series",
+        "hi": "संख्या श्रृंखला"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Next term: 10, 13, 19, 28, 40, ?",
+        "hi": "अगला पद: 10, 13, 19, 28, 40, ?"
+      },
+      "options": {
+        "en": [
+          "52",
+          "55",
+          "58",
+          "50"
+        ],
+        "hi": [
+          "52",
+          "55",
+          "58",
+          "50"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Differences: +3, +6, +9, +12, +15 → 55.",
+        "hi": "40 + 15 = 55।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-117",
+      "section": "reasoning",
+      "topic": "series",
+      "topicName": {
+        "en": "Number Series",
+        "hi": "संख्या श्रृंखला"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Next term: 100, 90, 75, 55, ?",
+        "hi": "अगला पद: 100, 90, 75, 55, ?"
+      },
+      "options": {
+        "en": [
+          "35",
+          "30",
+          "25",
+          "40"
+        ],
+        "hi": [
+          "35",
+          "30",
+          "25",
+          "40"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "−10, −15, −20, −25 → 30.",
+        "hi": "55 − 25 = 30।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-118",
+      "section": "reasoning",
+      "topic": "series",
+      "topicName": {
+        "en": "Alphabet Series",
+        "hi": "अक्षर श्रृंखला"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Next letter: C, F, I, L, ?",
+        "hi": "अगला अक्षर: C, F, I, L, ?"
+      },
+      "options": {
+        "en": [
+          "O",
+          "N",
+          "P",
+          "M"
+        ],
+        "hi": [
+          "O",
+          "N",
+          "P",
+          "M"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "+3 positions: 12 + 3 = 15 = O.",
+        "hi": "L + 3 = O।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-119",
+      "section": "reasoning",
+      "topic": "series",
+      "topicName": {
+        "en": "Alphabet Series",
+        "hi": "अक्षर श्रृंखला"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Next letter: B, E, J, Q, ?",
+        "hi": "अगला अक्षर: B, E, J, Q, ?"
+      },
+      "options": {
+        "en": [
+          "W",
+          "Y",
+          "X",
+          "Z"
+        ],
+        "hi": [
+          "W",
+          "Y",
+          "X",
+          "Z"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "+3, +5, +7, +9 → 17 + 9 = 26 = Z.",
+        "hi": "17 + 9 = 26 = Z।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-120",
+      "section": "reasoning",
+      "topic": "coding",
+      "topicName": {
+        "en": "Coding-Decoding",
+        "hi": "कूटलेखन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "If MAN = NBO, then BOY = ?",
+        "hi": "यदि MAN = NBO हो, तो BOY = ?"
+      },
+      "options": {
+        "en": [
+          "BPZ",
+          "CQZ",
+          "CPZ",
+          "DPZ"
+        ],
+        "hi": [
+          "BPZ",
+          "CQZ",
+          "CPZ",
+          "DPZ"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Each letter +1: C, P, Z.",
+        "hi": "प्रत्येक अक्षर +1 → CPZ।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-121",
+      "section": "reasoning",
+      "topic": "coding",
+      "topicName": {
+        "en": "Coding-Decoding",
+        "hi": "कूटलेखन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "If DOG = 26 (sum of positions), then FOX = ?",
+        "hi": "यदि DOG = 26 हो, तो FOX = ?"
+      },
+      "options": {
+        "en": [
+          "46",
+          "44",
+          "45",
+          "42"
+        ],
+        "hi": [
+          "46",
+          "44",
+          "45",
+          "42"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "F(6)+O(15)+X(24) = 45.",
+        "hi": "6 + 15 + 24 = 45।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-122",
+      "section": "reasoning",
+      "topic": "coding",
+      "topicName": {
+        "en": "Coding-Decoding",
+        "hi": "कूटलेखन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "If BIG = 18, then BAG = ?",
+        "hi": "यदि BIG = 18 हो, तो BAG = ?"
+      },
+      "options": {
+        "en": [
+          "12",
+          "10",
+          "9",
+          "11"
+        ],
+        "hi": [
+          "12",
+          "10",
+          "9",
+          "11"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "B(2)+A(1)+G(7) = 10.",
+        "hi": "2 + 1 + 7 = 10।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-123",
+      "section": "reasoning",
+      "topic": "analogy",
+      "topicName": {
+        "en": "Analogy",
+        "hi": "सादृश्यता"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Pen : Write :: Knife : ?",
+        "hi": "कलम : लिखना :: चाकू : ?"
+      },
+      "options": {
+        "en": [
+          "Cut",
+          "Draw",
+          "Read",
+          "Walk"
+        ],
+        "hi": [
+          "काटना",
+          "बनाना",
+          "पढ़ना",
+          "चलना"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "A knife is used to cut.",
+        "hi": "चाकू काटने के काम आता है।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-124",
+      "section": "reasoning",
+      "topic": "analogy",
+      "topicName": {
+        "en": "Analogy",
+        "hi": "सादृश्यता"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "India : Rupee :: USA : ?",
+        "hi": "भारत : रुपया :: अमेरिका : ?"
+      },
+      "options": {
+        "en": [
+          "Yen",
+          "Pound",
+          "Euro",
+          "Dollar"
+        ],
+        "hi": [
+          "येन",
+          "पाउंड",
+          "यूरो",
+          "डॉलर"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "US currency is the Dollar.",
+        "hi": "अमेरिका की मुद्रा डॉलर है।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-125",
+      "section": "reasoning",
+      "topic": "analogy",
+      "topicName": {
+        "en": "Analogy",
+        "hi": "सादृश्यता (वर्ग)"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Number analogy: 5 : 25 :: 7 : ?",
+        "hi": "संख्या सादृश्यता: 5 : 25 :: 7 : ?"
+      },
+      "options": {
+        "en": [
+          "36",
+          "42",
+          "56",
+          "49"
+        ],
+        "hi": [
+          "36",
+          "42",
+          "56",
+          "49"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "7² = 49.",
+        "hi": "7 का वर्ग 49 है।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-126",
+      "section": "reasoning",
+      "topic": "odd-one-out",
+      "topicName": {
+        "en": "Classification",
+        "hi": "वर्गीकरण"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Odd one out (vehicles):",
+        "hi": "भिन्न चुनिए (वाहन):"
+      },
+      "options": {
+        "en": [
+          "Bus",
+          "Car",
+          "Aeroplane",
+          "Truck"
+        ],
+        "hi": [
+          "बस",
+          "कार",
+          "हवाई जहाज",
+          "ट्रक"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Aeroplane flies; others run on roads.",
+        "hi": "हवाई जहाज हवा में उड़ता है।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-127",
+      "section": "reasoning",
+      "topic": "odd-one-out",
+      "topicName": {
+        "en": "Classification",
+        "hi": "वर्गीकरण"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Odd one out (months):",
+        "hi": "भिन्न महीना चुनिए:"
+      },
+      "options": {
+        "en": [
+          "January",
+          "February",
+          "March",
+          "May"
+        ],
+        "hi": [
+          "जनवरी",
+          "फरवरी",
+          "मार्च",
+          "मई"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "February has 28/29 days; others have 31.",
+        "hi": "फरवरी में 28/29 दिन होते हैं।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-128",
+      "section": "reasoning",
+      "topic": "odd-one-out",
+      "topicName": {
+        "en": "Classification",
+        "hi": "वर्गीकरण"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Odd one out (primes):",
+        "hi": "भिन्न संख्या चुनिए (अभाज्य):"
+      },
+      "options": {
+        "en": [
+          "9",
+          "5",
+          "7",
+          "11"
+        ],
+        "hi": [
+          "9",
+          "5",
+          "7",
+          "11"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "9 is composite; others are prime.",
+        "hi": "9 भाज्य है; शेष अभाज्य हैं।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-129",
+      "section": "reasoning",
+      "topic": "direction",
+      "topicName": {
+        "en": "Direction Sense",
+        "hi": "दिशा ज्ञान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "B walks 6 km West and 8 km South. Distance from start?",
+        "hi": "B 6 किमी पश्चिम व 8 किमी दक्षिण चलता है। दूरी:"
+      },
+      "options": {
+        "en": [
+          "10 km",
+          "14 km",
+          "12 km",
+          "9 km"
+        ],
+        "hi": [
+          "10 किमी",
+          "14 किमी",
+          "12 किमी",
+          "9 किमी"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "√(6²+8²) = 10 km.",
+        "hi": "√(36+64) = 10 किमी।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-130",
+      "section": "reasoning",
+      "topic": "direction",
+      "topicName": {
+        "en": "Direction Sense",
+        "hi": "दिशा ज्ञान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Facing North, turn 180°. Direction now?",
+        "hi": "उत्तर की ओर से 180° घूमने पर दिशा:"
+      },
+      "options": {
+        "en": [
+          "North",
+          "East",
+          "West",
+          "South"
+        ],
+        "hi": [
+          "उत्तर",
+          "पूर्व",
+          "पश्चिम",
+          "दक्षिण"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Opposite of North is South.",
+        "hi": "उत्तर के विपरीत दक्षिण है।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-131",
+      "section": "reasoning",
+      "topic": "direction",
+      "topicName": {
+        "en": "Direction Sense",
+        "hi": "दिशा ज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Facing West, turn 90° anticlockwise. Direction now?",
+        "hi": "पश्चिम की ओर से 90° वामावर्त मुड़ने पर दिशा:"
+      },
+      "options": {
+        "en": [
+          "East",
+          "North",
+          "South",
+          "West"
+        ],
+        "hi": [
+          "पूर्व",
+          "उत्तर",
+          "दक्षिण",
+          "पश्चिम"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "90° anticlockwise from West is South.",
+        "hi": "पश्चिम से 90° वामावर्त दक्षिण है।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-132",
+      "section": "reasoning",
+      "topic": "blood",
+      "topicName": {
+        "en": "Blood Relations",
+        "hi": "रक्त संबंध"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Father’s only brother is your:",
+        "hi": "पिता के इकलौते भाई क्या लगते हैं?"
+      },
+      "options": {
+        "en": [
+          "Maternal Uncle",
+          "Paternal Uncle (Chacha/Tau)",
+          "Grandfather",
+          "Cousin"
+        ],
+        "hi": [
+          "मामा",
+          "चाचा / ताऊ",
+          "दादा",
+          "चचेरा भाई"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Father’s brother = paternal uncle.",
+        "hi": "पिता के भाई चाचा/ताऊ होते हैं।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-133",
+      "section": "reasoning",
+      "topic": "blood",
+      "topicName": {
+        "en": "Blood Relations",
+        "hi": "रक्त संबंध"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Mother’s sister is your:",
+        "hi": "माता की बहन क्या लगती है?"
+      },
+      "options": {
+        "en": [
+          "Paternal Aunt",
+          "Maternal Aunt (Mausi)",
+          "Sister",
+          "Grandmother"
+        ],
+        "hi": [
+          "बुआ",
+          "मौसी",
+          "बहन",
+          "नानी"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Mother’s sister = Mausi.",
+        "hi": "माता की बहन मौसी होती है।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-134",
+      "section": "reasoning",
+      "topic": "ranking",
+      "topicName": {
+        "en": "Order & Ranking",
+        "hi": "क्रम एवं रैंकिंग"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "In 25 students, Neha is 8th from left. Position from right?",
+        "hi": "25 छात्रों में नेहा बाएँ से 8वीं है। दाएँ से स्थान:"
+      },
+      "options": {
+        "en": [
+          "18th",
+          "17th",
+          "19th",
+          "16th"
+        ],
+        "hi": [
+          "18वाँ",
+          "17वाँ",
+          "19वाँ",
+          "16वाँ"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "(25 − 8) + 1 = 18th.",
+        "hi": "25 − 8 + 1 = 18वाँ।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-135",
+      "section": "reasoning",
+      "topic": "ranking",
+      "topicName": {
+        "en": "Order & Ranking",
+        "hi": "क्रम एवं रैंकिंग"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "P is heavier than Q; R is lighter than Q. Who is heaviest?",
+        "hi": "P, Q से भारी है; R, Q से हल्का है। सबसे भारी कौन?"
+      },
+      "options": {
+        "en": [
+          "Tie",
+          "Q",
+          "R",
+          "P"
+        ],
+        "hi": [
+          "बराबर",
+          "Q",
+          "R",
+          "P"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "P > Q > R → P is heaviest.",
+        "hi": "P > Q > R अतः P सबसे भारी है।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-136",
+      "section": "reasoning",
+      "topic": "clocks",
+      "topicName": {
+        "en": "Clocks",
+        "hi": "घड़ी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Angle between hands at 9:00 is:",
+        "hi": "9:00 बजे सुइयों के बीच न्यून कोण:"
+      },
+      "options": {
+        "en": [
+          "180°",
+          "120°",
+          "90°",
+          "60°"
+        ],
+        "hi": [
+          "180°",
+          "120°",
+          "90°",
+          "60°"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "|270 − 0| = 270°, reflex = 90°.",
+        "hi": "न्यून कोण 90° है।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-137",
+      "section": "reasoning",
+      "topic": "clocks",
+      "topicName": {
+        "en": "Clocks",
+        "hi": "घड़ी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Angle between hands at 2:00 is:",
+        "hi": "2:00 बजे सुइयों के बीच कोण:"
+      },
+      "options": {
+        "en": [
+          "90°",
+          "45°",
+          "60°",
+          "30°"
+        ],
+        "hi": [
+          "90°",
+          "45°",
+          "60°",
+          "30°"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "2 × 30° = 60°.",
+        "hi": "2 × 30° = 60°।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-138",
+      "section": "reasoning",
+      "topic": "calendar",
+      "topicName": {
+        "en": "Calendar",
+        "hi": "कैलेंडर"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "How many days are there in a leap year?",
+        "hi": "अधिवर्ष (लीप वर्ष) में कितने दिन होते हैं?"
+      },
+      "options": {
+        "en": [
+          "365",
+          "366",
+          "364",
+          "367"
+        ],
+        "hi": [
+          "365",
+          "366",
+          "364",
+          "367"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Feb has 29 days → 366 days.",
+        "hi": "लीप वर्ष में 366 दिन होते हैं।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-139",
+      "section": "reasoning",
+      "topic": "calendar",
+      "topicName": {
+        "en": "Calendar",
+        "hi": "कैलेंडर"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "If today is Friday, what day after 10 days?",
+        "hi": "आज शुक्रवार है, 10 दिन बाद कौन-सा दिन होगा?"
+      },
+      "options": {
+        "en": [
+          "Monday",
+          "Sunday",
+          "Tuesday",
+          "Saturday"
+        ],
+        "hi": [
+          "सोमवार",
+          "रविवार",
+          "मंगलवार",
+          "शनिवार"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "10 mod 7 = 3 → Fri + 3 = Monday.",
+        "hi": "शुक्रवार + 3 दिन = सोमवार।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-140",
+      "section": "reasoning",
+      "topic": "venn",
+      "topicName": {
+        "en": "Venn Diagram",
+        "hi": "वेन आरेख"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "In 30 people, 18 read Hindi, 15 read English, 8 read both. How many read neither?",
+        "hi": "30 लोगों में 18 हिंदी, 15 अंग्रेज़ी व 8 दोनों पढ़ते हैं। कितने कुछ नहीं पढ़ते?"
+      },
+      "options": {
+        "en": [
+          "4",
+          "3",
+          "7",
+          "5"
+        ],
+        "hi": [
+          "4",
+          "3",
+          "7",
+          "5"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "30 − (18 + 15 − 8) = 5.",
+        "hi": "30 − 25 = 5।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-141",
+      "section": "reasoning",
+      "topic": "syllogism",
+      "topicName": {
+        "en": "Syllogism",
+        "hi": "न्याय-निगमन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "All dogs are mammals. All mammals are animals. Conclusion: All dogs are animals?",
+        "hi": "सभी कुत्ते स्तनधारी हैं। सभी स्तनधारी जानवर हैं। क्या सभी कुत्ते जानवर हैं?"
+      },
+      "options": {
+        "en": [
+          "Cannot say",
+          "No",
+          "Only sometimes",
+          "Yes, necessarily"
+        ],
+        "hi": [
+          "कहा नहीं जा सकता",
+          "नहीं",
+          "केवल कभी-कभी",
+          "हाँ, अवश्य"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Dogs ⊂ Mammals ⊂ Animals.",
+        "hi": "पूर्णतः अनुसरण करता है।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-142",
+      "section": "reasoning",
+      "topic": "mirror",
+      "topicName": {
+        "en": "Mirror Image",
+        "hi": "दर्पण प्रतिबिंब"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Clock shows 10:00. Time in vertical mirror?",
+        "hi": "घड़ी में 10:00 बजे हैं। दर्पण में समय:"
+      },
+      "options": {
+        "en": [
+          "8:00",
+          "4:00",
+          "2:00",
+          "1:00"
+        ],
+        "hi": [
+          "8:00",
+          "4:00",
+          "2:00",
+          "1:00"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "12:00 − 10:00 = 2:00.",
+        "hi": "12:00 − 10:00 = 2:00।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-143",
+      "section": "reasoning",
+      "topic": "math-ops",
+      "topicName": {
+        "en": "Math Operations",
+        "hi": "गणितीय संक्रियाएँ"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "If × means −, then 15 × 6 = ?",
+        "hi": "यदि × का अर्थ − हो, तो 15 × 6 = ?"
+      },
+      "options": {
+        "en": [
+          "90",
+          "9",
+          "21",
+          "6"
+        ],
+        "hi": [
+          "90",
+          "9",
+          "21",
+          "6"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "15 − 6 = 9.",
+        "hi": "15 − 6 = 9।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-144",
+      "section": "reasoning",
+      "topic": "aptitude",
+      "topicName": {
+        "en": "Police Aptitude",
+        "hi": "मानसिक अभिरुचि (पुलिस)"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "If a lost child approaches you at a fair, your first action is:",
+        "hi": "मेले में खोया बच्चा आपके पास आए तो पहला कदम:"
+      },
+      "options": {
+        "en": [
+          "Comfort child and inform help-desk/parents",
+          "Scold child to leave",
+          "Ignore silently",
+          "Leave duty post immediately"
+        ],
+        "hi": [
+          "बच्चे को शांत कर हेल्प-डेस्क/माता-पिता को सूचित करें",
+          "डांटकर भगा दें",
+          "अनदेखा कर दें",
+          "तुरंत ड्यूटी छोड़ दें"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Child safety and calm reunification come first.",
+        "hi": "बच्चे की सुरक्षा व परिवार से मिलाना सर्वोच्च प्राथमिकता है।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-145",
+      "section": "reasoning",
+      "topic": "aptitude",
+      "topicName": {
+        "en": "Police Aptitude",
+        "hi": "मानसिक अभिरुचि (पुलिस)"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Best way to prevent cyber fraud among senior citizens is:",
+        "hi": "वरिष्ठ नागरिकों को साइबर ठगी से बचाने का सर्वोत्तम उपाय:"
+      },
+      "options": {
+        "en": [
+          "Awareness drives on OTP & helpline 1930",
+          "Confiscating their mobile phones",
+          "Blaming victims publicly",
+          "Shutting down bank branches"
+        ],
+        "hi": [
+          "OTP सुरक्षा व 1930 हेल्पलाइन पर जागरूकता",
+          "उनके मोबाइल फोन छीनना",
+          "पीड़ितों को दोष देना",
+          "बैंक शाखाएँ बंद करना"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Community awareness stops social-engineering frauds.",
+        "hi": "जागरूकता अभियान ठगी रोकने का सबसे प्रभावी उपाय है।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-146",
+      "section": "reasoning",
+      "topic": "aptitude",
+      "topicName": {
+        "en": "Police Aptitude",
+        "hi": "मानसिक अभिरुचि (पुलिस)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Transparency in police station functioning builds:",
+        "hi": "थाने के कामकाज में पारदर्शिता से क्या बढ़ता है?"
+      },
+      "options": {
+        "en": [
+          "Administrative delays",
+          "Fear and mistrust",
+          "Crime rates",
+          "Public trust and cooperation"
+        ],
+        "hi": [
+          "प्रशासनिक देरी",
+          "डर और अविश्वास",
+          "अपराध दर",
+          "जन-विश्वास और सहयोग"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Community-police trust boosts crime reporting and prevention.",
+        "hi": "जन-विश्वास बढ़ने से पुलिस को बेहतर सहयोग मिलता है।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-147",
+      "section": "reasoning",
+      "topic": "aptitude",
+      "topicName": {
+        "en": "Police Aptitude",
+        "hi": "मानसिक अभिरुचि (पुलिस)"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "While enforcing traffic laws, a constable must be:",
+        "hi": "यातायात नियमों का पालन कराते समय पुलिसकर्मी को होना चाहिए:"
+      },
+      "options": {
+        "en": [
+          "Harsh toward pedestrians only",
+          "Lenient toward influential drivers",
+          "Fair and impartial to all",
+          "Selective by vehicle brand"
+        ],
+        "hi": [
+          "केवल पैदल यात्रियों पर सख्त",
+          "प्रभावशाली लोगों के प्रति नरम",
+          "सभी के प्रति निष्पक्ष और समान",
+          "वाहन ब्रांड के आधार पर पक्षपाती"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Rule of Law demands uniform impartial enforcement.",
+        "hi": "कानून सभी के लिए समान और निष्पक्ष होना चाहिए।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-148",
+      "section": "reasoning",
+      "topic": "aptitude",
+      "topicName": {
+        "en": "Police Aptitude",
+        "hi": "मानसिक अभिरुचि (पुलिस)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Fundamental objective of policing in a democracy is:",
+        "hi": "लोकतंत्र में पुलिस व्यवस्था का मूल उद्देश्य है:"
+      },
+      "options": {
+        "en": [
+          "Suppress peaceful dissent",
+          "Protect life, liberty, and law",
+          "Serve only ruling parties",
+          "Avoid public interaction"
+        ],
+        "hi": [
+          "शांतिपूर्ण विरोध दबाना",
+          "जीवन, स्वतंत्रता और कानून की रक्षा",
+          "केवल सत्ता पक्ष की सेवा",
+          "जनता से दूरी बनाना"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Democratic policing upholds constitutional rights and public safety.",
+        "hi": "लोकतांत्रिक पुलिसिंग संवैधानिक अधिकारों व सुरक्षा की रक्षा करती है।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-149",
+      "section": "reasoning",
+      "topic": "aptitude",
+      "topicName": {
+        "en": "Police Aptitude",
+        "hi": "मानसिक अभिरुचि (पुलिस)"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "When collecting evidence at a crime scene, preserving integrity requires:",
+        "hi": "अपराध स्थल पर साक्ष्य एकत्र करते समय सबसे आवश्यक है:"
+      },
+      "options": {
+        "en": [
+          "Allowing crowds to handle items",
+          "Protecting scene from contamination",
+          "Discarding inconvenient notes",
+          "Sharing photos on social media"
+        ],
+        "hi": [
+          "भीड़ को सामान छूने देना",
+          "स्थल को छेड़छाड़ से सुरक्षित रखना",
+          "असुविधाजनक नोट हटाना",
+          "सोशल मीडिया पर फोटो डालना"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Chain of custody keeps evidence admissible in court.",
+        "hi": "सुरक्षित साक्ष्य न्यायालय में विश्वसनीय रहते हैं।"
+      }
+    },
+    {
+      "id": "upp-c2-reasoning-150",
+      "section": "reasoning",
+      "topic": "aptitude",
+      "topicName": {
+        "en": "Police Aptitude",
+        "hi": "मानसिक अभिरुचि (पुलिस)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Best handling of a peaceful protest on a public road is:",
+        "hi": "सार्वजनिक मार्ग पर शांतिपूर्ण प्रदर्शन से निपटने का सर्वोत्तम तरीका:"
+      },
+      "options": {
+        "en": [
+          "Coordinate safe route & manage traffic",
+          "Use unprovoked force immediately",
+          "Turn off street lighting",
+          "Detain journalists nearby"
+        ],
+        "hi": [
+          "सुरक्षित मार्ग व यातायात प्रबंधन",
+          "तुरंत बिना कारण बल प्रयोग",
+          "स्ट्रीट लाइट बंद करना",
+          "पत्रकारों को हिरासत में लेना"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Balancing peaceful expression with public order reflects mature policing.",
+        "hi": "शांतिपूर्ण अभिव्यक्ति व यातायात व्यवस्था का संतुलन सर्वोत्तम है।"
+      }
+    }
+  ]
+}

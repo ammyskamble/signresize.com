@@ -1,0 +1,1343 @@
+{
+  "id": "up-police-constable-hindi-sectional",
+  "slug": "general-hindi-sectional-test",
+  "exam": "up-police-constable",
+  "examTitle": {
+    "en": "UP Police Constable 2026–27 (UPPRPB)",
+    "hi": "यूपी पुलिस कांस्टेबल 2026–27 (UPPRPB)"
+  },
+  "title": {
+    "en": "UP Police Constable General Hindi Sectional (37 Qs)",
+    "hi": "यूपी पुलिस कांस्टेबल सामान्य हिंदी सेक्शनल (37 प्रश्न)"
+  },
+  "subtitle": {
+    "en": "37 questions · 74 marks · 25 minutes · +2 / −0.50 · Hindi & English",
+    "hi": "37 प्रश्न · 74 अंक · 25 मिनट · +2 / −0.50 · हिंदी एवं अंग्रेज़ी"
+  },
+  "type": "sectional",
+  "durationMin": 25,
+  "marksPerCorrect": 2,
+  "negativeMark": 0.5,
+  "languages": [
+    "hi",
+    "en"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "UPPRPB",
+  "sections": [
+    {
+      "id": "hindi",
+      "name": {
+        "en": "General Hindi",
+        "hi": "सामान्य हिंदी"
+      },
+      "questionCount": 37
+    }
+  ],
+  "categories": [
+    {
+      "id": "UR",
+      "label": {
+        "en": "General / UR",
+        "hi": "सामान्य"
+      },
+      "cutoff": 52.8
+    },
+    {
+      "id": "OBC",
+      "label": {
+        "en": "OBC",
+        "hi": "अन्य पिछड़ा वर्ग"
+      },
+      "cutoff": 48.8
+    },
+    {
+      "id": "EWS",
+      "label": {
+        "en": "EWS",
+        "hi": "आर्थिक रूप से कमज़ोर (EWS)"
+      },
+      "cutoff": 46.1
+    },
+    {
+      "id": "SC",
+      "label": {
+        "en": "SC",
+        "hi": "अनुसूचित जाति"
+      },
+      "cutoff": 43.9
+    },
+    {
+      "id": "ST",
+      "label": {
+        "en": "ST",
+        "hi": "अनुसूचित जनजाति"
+      },
+      "cutoff": 36
+    }
+  ],
+  "cutoffNote": {
+    "en": "Proportionally scaled benchmark (out of 74) from the 300-mark reference cut-off.",
+    "hi": "300 अंकों के संदर्भ कट-ऑफ़ से आनुपातिक लक्ष्य (74 में से)।"
+  },
+  "questions": [
+    {
+      "id": "upp-c-hindi-039",
+      "section": "hindi",
+      "topic": "varnamala",
+      "topicName": {
+        "en": "Hindi Varnamala",
+        "hi": "हिंदी वर्णमाला"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "In Hindi grammar, which of these is a vowel (स्वर)?",
+        "hi": "हिंदी व्याकरण में निम्नलिखित में से कौन-सा स्वर है?"
+      },
+      "options": {
+        "en": [
+          "य",
+          "क",
+          "प",
+          "अ"
+        ],
+        "hi": [
+          "य",
+          "क",
+          "प",
+          "अ"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "अ is a vowel (स्वर); क, प, य are consonants (व्यंजन).",
+        "hi": "‘अ’ स्वर है, जबकि क, प और य व्यंजन हैं।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-040",
+      "section": "hindi",
+      "topic": "varnamala",
+      "topicName": {
+        "en": "Hindi Varnamala",
+        "hi": "हिंदी वर्णमाला"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which of the following is a संयुक्त व्यंजन (conjunct consonant)?",
+        "hi": "निम्नलिखित में से कौन-सा संयुक्त व्यंजन है?"
+      },
+      "options": {
+        "en": [
+          "च",
+          "क",
+          "क्ष",
+          "ट"
+        ],
+        "hi": [
+          "च",
+          "क",
+          "क्ष",
+          "ट"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "क्ष = क् + ष; other conjunct consonants are त्र, ज्ञ, श्र.",
+        "hi": "‘क्ष’ (क् + ष) एक संयुक्त व्यंजन है।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-041",
+      "section": "hindi",
+      "topic": "sandhi",
+      "topicName": {
+        "en": "Sandhi",
+        "hi": "संधि"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the correct sandhi-vicched of \"विद्यालय\"?",
+        "hi": "\"विद्यालय\" का सही संधि-विच्छेद क्या है?"
+      },
+      "options": {
+        "en": [
+          "विद्या + लय",
+          "विद्य + आलय",
+          "विद्या + आलय",
+          "विद + आलय"
+        ],
+        "hi": [
+          "विद्या + लय",
+          "विद्य + आलय",
+          "विद्या + आलय",
+          "विद + आलय"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "आ + आ = आ (दीर्घ स्वर संधि).",
+        "hi": "विद्या + आलय = विद्यालय (दीर्घ स्वर संधि)।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-042",
+      "section": "hindi",
+      "topic": "sandhi",
+      "topicName": {
+        "en": "Sandhi",
+        "hi": "संधि"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the sandhi-vicched of \"गणेश\"?",
+        "hi": "\"गणेश\" शब्द का सही संधि-विच्छेद क्या है?"
+      },
+      "options": {
+        "en": [
+          "गणे + श",
+          "गण + ईश",
+          "गण + इश",
+          "गणा + ईश"
+        ],
+        "hi": [
+          "गणे + श",
+          "गण + ईश",
+          "गण + इश",
+          "गणा + ईश"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "अ + ई = ए (गुण स्वर संधि).",
+        "hi": "गण + ईश = गणेश (गुण स्वर संधि)।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-043",
+      "section": "hindi",
+      "topic": "sandhi",
+      "topicName": {
+        "en": "Sandhi",
+        "hi": "संधि"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which sandhi is present in \"सदैव\"?",
+        "hi": "\"सदैव\" शब्द में कौन-सी संधि है?"
+      },
+      "options": {
+        "en": [
+          "वृद्धि संधि",
+          "गुण संधि",
+          "दीर्घ संधि",
+          "यण संधि"
+        ],
+        "hi": [
+          "वृद्धि संधि",
+          "गुण संधि",
+          "दीर्घ संधि",
+          "यण संधि"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "सदा + एव = सदैव (आ + ए = ऐ, वृद्धि संधि).",
+        "hi": "सदा + एव = सदैव (वृद्धि स्वर संधि)।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-044",
+      "section": "hindi",
+      "topic": "sandhi",
+      "topicName": {
+        "en": "Sandhi",
+        "hi": "संधि"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the sandhi-vicched of \"स्वागत\"?",
+        "hi": "\"स्वागत\" का सही संधि-विच्छेद क्या है?"
+      },
+      "options": {
+        "en": [
+          "स + वागत",
+          "स्व + आगत",
+          "सु + गत",
+          "सु + आगत"
+        ],
+        "hi": [
+          "स + वागत",
+          "स्व + आगत",
+          "सु + गत",
+          "सु + आगत"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "उ + आ = वा (यण स्वर संधि).",
+        "hi": "सु + आगत = स्वागत (यण संधि)।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-045",
+      "section": "hindi",
+      "topic": "samas",
+      "topicName": {
+        "en": "Samas",
+        "hi": "समास"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which samas is in \"राजपुत्र\" (king’s son)?",
+        "hi": "\"राजपुत्र\" शब्द में कौन-सा समास है?"
+      },
+      "options": {
+        "en": [
+          "अव्ययीभाव समास",
+          "द्वंद्व समास",
+          "द्विगु समास",
+          "तत्पुरुष समास"
+        ],
+        "hi": [
+          "अव्ययीभाव समास",
+          "द्वंद्व समास",
+          "द्विगु समास",
+          "तत्पुरुष समास"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "राजा का पुत्र (संबंध तत्पुरुष समास).",
+        "hi": "राजा का पुत्र = संबंध तत्पुरुष समास।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-046",
+      "section": "hindi",
+      "topic": "samas",
+      "topicName": {
+        "en": "Samas",
+        "hi": "समास"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which samas is in \"माता-पिता\"?",
+        "hi": "\"माता-पिता\" में कौन-सा समास है?"
+      },
+      "options": {
+        "en": [
+          "कर्मधारय समास",
+          "द्विगु समास",
+          "द्वंद्व समास",
+          "बहुव्रीहि समास"
+        ],
+        "hi": [
+          "कर्मधारय समास",
+          "द्विगु समास",
+          "द्वंद्व समास",
+          "बहुव्रीहि समास"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Both words carry equal importance: माता और पिता (द्वंद्व समास).",
+        "hi": "माता और पिता — दोनों पद प्रधान होने से द्वंद्व समास है।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-047",
+      "section": "hindi",
+      "topic": "samas",
+      "topicName": {
+        "en": "Samas",
+        "hi": "समास"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which samas is in \"चौराहा\"?",
+        "hi": "\"चौराहा\" शब्द में कौन-सा समास है?"
+      },
+      "options": {
+        "en": [
+          "द्वंद्व समास",
+          "द्विगु समास",
+          "तत्पुरुष समास",
+          "अव्ययीभाव समास"
+        ],
+        "hi": [
+          "द्वंद्व समास",
+          "द्विगु समास",
+          "तत्पुरुष समास",
+          "अव्ययीभाव समास"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "चार राहों का समूह — first member is a numeral (द्विगु समास).",
+        "hi": "पहला पद संख्यावाचक होने से द्विगु समास है।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-048",
+      "section": "hindi",
+      "topic": "samas",
+      "topicName": {
+        "en": "Samas",
+        "hi": "समास"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which samas is in \"पीताम्बर\" (Lord Vishnu)?",
+        "hi": "\"पीताम्बर\" (पीले वस्त्र धारण करने वाले अर्थात् विष्णु) में कौन-सा समास है?"
+      },
+      "options": {
+        "en": [
+          "बहुव्रीहि समास",
+          "द्विगु समास",
+          "द्वंद्व समास",
+          "तत्पुरुष समास"
+        ],
+        "hi": [
+          "बहुव्रीहि समास",
+          "द्विगु समास",
+          "द्वंद्व समास",
+          "तत्पुरुष समास"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Refers to a third meaning (Vishnu), hence बहुव्रीहि समास.",
+        "hi": "तीसरा अर्थ (विष्णु) निकलने के कारण बहुव्रीहि समास है।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-049",
+      "section": "hindi",
+      "topic": "samas",
+      "topicName": {
+        "en": "Samas",
+        "hi": "समास"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which samas is in \"यथाशक्ति\"?",
+        "hi": "\"यथाशक्ति\" शब्द में कौन-सा समास है?"
+      },
+      "options": {
+        "en": [
+          "अव्ययीभाव समास",
+          "कर्मधारय समास",
+          "द्विगु समास",
+          "द्वंद्व समास"
+        ],
+        "hi": [
+          "अव्ययीभाव समास",
+          "कर्मधारय समास",
+          "द्विगु समास",
+          "द्वंद्व समास"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "First word यथा is an indeclinable (अव्यय), hence अव्ययीभाव.",
+        "hi": "पहला पद ‘यथा’ अव्यय होने से अव्ययीभाव समास है।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-050",
+      "section": "hindi",
+      "topic": "upsarg",
+      "topicName": {
+        "en": "Upsarg & Pratyay",
+        "hi": "उपसर्ग एवं प्रत्यय"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Identify the prefix (उपसर्ग) in \"अत्यधिक\".",
+        "hi": "\"अत्यधिक\" शब्द में कौन-सा उपसर्ग है?"
+      },
+      "options": {
+        "en": [
+          "अत",
+          "अ",
+          "अत्य",
+          "अति"
+        ],
+        "hi": [
+          "अत",
+          "अ",
+          "अत्य",
+          "अति"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "अति + अधिक = अत्यधिक.",
+        "hi": "अति + अधिक = अत्यधिक। अतः उपसर्ग ‘अति’ है।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-051",
+      "section": "hindi",
+      "topic": "upsarg",
+      "topicName": {
+        "en": "Upsarg & Pratyay",
+        "hi": "उपसर्ग एवं प्रत्यय"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Identify the suffix (प्रत्यय) in \"लिखावट\".",
+        "hi": "\"लिखावट\" शब्द में कौन-सा प्रत्यय है?"
+      },
+      "options": {
+        "en": [
+          "अट",
+          "वट",
+          "आवट",
+          "लिख"
+        ],
+        "hi": [
+          "अट",
+          "वट",
+          "आवट",
+          "लिख"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "लिख + आवट = लिखावट.",
+        "hi": "लिख + आवट = लिखावट। अतः प्रत्यय ‘आवट’ है।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-052",
+      "section": "hindi",
+      "topic": "vilom",
+      "topicName": {
+        "en": "Vilom Shabd",
+        "hi": "विलोम शब्द"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the antonym (विलोम) of \"अमृत\"?",
+        "hi": "\"अमृत\" शब्द का विलोम क्या है?"
+      },
+      "options": {
+        "en": [
+          "जल",
+          "विष",
+          "दूध",
+          "मधु"
+        ],
+        "hi": [
+          "जल",
+          "विष",
+          "दूध",
+          "मधु"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "The opposite of अमृत (nectar) is विष (poison).",
+        "hi": "अमृत का विलोम विष होता है।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-053",
+      "section": "hindi",
+      "topic": "vilom",
+      "topicName": {
+        "en": "Vilom Shabd",
+        "hi": "विलोम शब्द"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the antonym (विलोम) of \"प्राचीन\"?",
+        "hi": "\"प्राचीन\" का विलोम शब्द क्या है?"
+      },
+      "options": {
+        "en": [
+          "पुरातन",
+          "अर्वाचीन",
+          "पुराना",
+          "प्राच्य"
+        ],
+        "hi": [
+          "पुरातन",
+          "अर्वाचीन",
+          "पुराना",
+          "प्राच्य"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "प्राचीन (ancient) ↔ अर्वाचीन (modern).",
+        "hi": "प्राचीन का सही विलोम अर्वाचीन है।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-054",
+      "section": "hindi",
+      "topic": "vilom",
+      "topicName": {
+        "en": "Vilom Shabd",
+        "hi": "विलोम शब्द"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the antonym (विलोम) of \"उत्थान\"?",
+        "hi": "\"उत्थान\" शब्द का विलोम क्या है?"
+      },
+      "options": {
+        "en": [
+          "पतन",
+          "उन्नति",
+          "प्रगति",
+          "विकास"
+        ],
+        "hi": [
+          "पतन",
+          "उन्नति",
+          "प्रगति",
+          "विकास"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "उत्थान (rise) ↔ पतन (fall).",
+        "hi": "उत्थान का विलोम पतन होता है।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-055",
+      "section": "hindi",
+      "topic": "vilom",
+      "topicName": {
+        "en": "Vilom Shabd",
+        "hi": "विलोम शब्द"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the antonym (विलोम) of \"अल्पज्ञ\"?",
+        "hi": "\"अल्पज्ञ\" शब्द का विलोम क्या है?"
+      },
+      "options": {
+        "en": [
+          "मूढ़",
+          "अज्ञ",
+          "विज्ञ",
+          "सर्वज्ञ"
+        ],
+        "hi": [
+          "मूढ़",
+          "अज्ञ",
+          "विज्ञ",
+          "सर्वज्ञ"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "अल्पज्ञ (knowing little) ↔ सर्वज्ञ (all-knowing).",
+        "hi": "अल्पज्ञ का विलोम सर्वज्ञ होता है।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-056",
+      "section": "hindi",
+      "topic": "paryay",
+      "topicName": {
+        "en": "Paryayvachi",
+        "hi": "पर्यायवाची शब्द"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which of the following is a synonym (पर्यायवाची) of \"कमल\"?",
+        "hi": "निम्नलिखित में से कौन-सा \"कमल\" का पर्यायवाची है?"
+      },
+      "options": {
+        "en": [
+          "पवन",
+          "पावस",
+          "पंकज",
+          "प्रभा"
+        ],
+        "hi": [
+          "पवन",
+          "पावस",
+          "पंकज",
+          "प्रभा"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "पंकज, नीरज, जलज, सरोज are synonyms of कमल.",
+        "hi": "पंकज कमल का पर्यायवाची है।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-057",
+      "section": "hindi",
+      "topic": "paryay",
+      "topicName": {
+        "en": "Paryayvachi",
+        "hi": "पर्यायवाची शब्द"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which is a synonym (पर्यायवाची) of \"आँख\"?",
+        "hi": "\"आँख\" का पर्यायवाची शब्द कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "कान",
+          "नासिका",
+          "नयन",
+          "अधर"
+        ],
+        "hi": [
+          "कान",
+          "नासिका",
+          "नयन",
+          "अधर"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "नयन, नेत्र, लोचन, चक्षु mean eye.",
+        "hi": "नयन आँख का पर्यायवाची है।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-058",
+      "section": "hindi",
+      "topic": "paryay",
+      "topicName": {
+        "en": "Paryayvachi",
+        "hi": "पर्यायवाची शब्द"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which is a synonym (पर्यायवाची) of \"आकाश\"?",
+        "hi": "\"आकाश\" का पर्यायवाची शब्द कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "धरा",
+          "व्योम",
+          "समुद्र",
+          "पावक"
+        ],
+        "hi": [
+          "धरा",
+          "व्योम",
+          "समुद्र",
+          "पावक"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "व्योम, गगन, नभ, अंबर mean sky.",
+        "hi": "व्योम आकाश का पर्यायवाची है।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-059",
+      "section": "hindi",
+      "topic": "paryay",
+      "topicName": {
+        "en": "Paryayvachi",
+        "hi": "पर्यायवाची शब्द"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which is a synonym (पर्यायवाची) of \"सूर्य\"?",
+        "hi": "\"सूर्य\" का पर्यायवाची कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "भास्कर",
+          "शशि",
+          "राकेश",
+          "मयंक"
+        ],
+        "hi": [
+          "भास्कर",
+          "शशि",
+          "राकेश",
+          "मयंक"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "भास्कर, दिनकर, दिवाकर, रवि mean Sun.",
+        "hi": "भास्कर सूर्य का पर्यायवाची है; शेष चंद्रमा के हैं।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-060",
+      "section": "hindi",
+      "topic": "tatsam",
+      "topicName": {
+        "en": "Tatsam-Tadbhav",
+        "hi": "तत्सम-तद्भव"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the tatsam (तत्सम) form of \"आग\"?",
+        "hi": "\"आग\" शब्द का तत्सम रूप क्या है?"
+      },
+      "options": {
+        "en": [
+          "ज्वाला",
+          "आग्नि",
+          "अनल",
+          "अग्नि"
+        ],
+        "hi": [
+          "ज्वाला",
+          "आग्नि",
+          "अनल",
+          "अग्नि"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The Sanskrit tatsam of आग is अग्नि.",
+        "hi": "‘आग’ का तत्सम रूप ‘अग्नि’ है।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-061",
+      "section": "hindi",
+      "topic": "tatsam",
+      "topicName": {
+        "en": "Tatsam-Tadbhav",
+        "hi": "तत्सम-तद्भव"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the tadbhav (तद्भव) form of \"दुग्ध\"?",
+        "hi": "\"दुग्ध\" शब्द का तद्भव रूप क्या है?"
+      },
+      "options": {
+        "en": [
+          "मक्खन",
+          "दही",
+          "घी",
+          "दूध"
+        ],
+        "hi": [
+          "मक्खन",
+          "दही",
+          "घी",
+          "दूध"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Sanskrit दुग्ध becomes Hindi तद्भव दूध.",
+        "hi": "‘दुग्ध’ का तद्भव रूप ‘दूध’ है।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-062",
+      "section": "hindi",
+      "topic": "muhavare",
+      "topicName": {
+        "en": "Muhavare",
+        "hi": "मुहावरे एवं लोकोक्तियाँ"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the meaning of the idiom \"अंधे की लाठी\"?",
+        "hi": "\"अंधे की लाठी\" मुहावरे का सही अर्थ क्या है?"
+      },
+      "options": {
+        "en": [
+          "धोखा देना",
+          "तेज चलना",
+          "एकमात्र सहारा",
+          "गुस्सा होना"
+        ],
+        "hi": [
+          "धोखा देना",
+          "तेज चलना",
+          "एकमात्र सहारा",
+          "गुस्सा होना"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "अंधे की लाठी means one’s sole support.",
+        "hi": "‘अंधे की लाठी’ का अर्थ एकमात्र सहारा है।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-063",
+      "section": "hindi",
+      "topic": "muhavare",
+      "topicName": {
+        "en": "Muhavare",
+        "hi": "मुहावरे एवं लोकोक्तियाँ"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the meaning of \"नौ दो ग्यारह होना\"?",
+        "hi": "\"नौ दो ग्यारह होना\" मुहावरे का अर्थ क्या है?"
+      },
+      "options": {
+        "en": [
+          "गिनती करना",
+          "भाग जाना",
+          "लड़ाई करना",
+          "सो जाना"
+        ],
+        "hi": [
+          "गिनती करना",
+          "भाग जाना",
+          "लड़ाई करना",
+          "सो जाना"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "नौ दो ग्यारह होना means to flee / run away.",
+        "hi": "‘नौ दो ग्यारह होना’ का अर्थ भाग जाना है।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-064",
+      "section": "hindi",
+      "topic": "muhavare",
+      "topicName": {
+        "en": "Muhavare",
+        "hi": "मुहावरे एवं लोकोक्तियाँ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the meaning of \"आग बबूला होना\"?",
+        "hi": "\"आग बबूला होना\" मुहावरे का अर्थ क्या है?"
+      },
+      "options": {
+        "en": [
+          "अत्यधिक क्रोधित होना",
+          "बहुत खुश होना",
+          "डर जाना",
+          "थक जाना"
+        ],
+        "hi": [
+          "अत्यधिक क्रोधित होना",
+          "बहुत खुश होना",
+          "डर जाना",
+          "थक जाना"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "आग बबूला होना means to get extremely angry.",
+        "hi": "‘आग बबूला होना’ का अर्थ अत्यधिक क्रोधित होना है।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-065",
+      "section": "hindi",
+      "topic": "muhavare",
+      "topicName": {
+        "en": "Muhavare",
+        "hi": "मुहावरे एवं लोकोक्तियाँ"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the meaning of \"गागर में सागर भरना\"?",
+        "hi": "\"गागर में सागर भरना\" का सही अर्थ क्या है?"
+      },
+      "options": {
+        "en": [
+          "थोड़े शब्दों में बड़ी बात कहना",
+          "पानी भरना",
+          "बात बढ़ा-चढ़ाकर कहना",
+          "झूठ बोलना"
+        ],
+        "hi": [
+          "थोड़े शब्दों में बड़ी बात कहना",
+          "पानी भरना",
+          "बात बढ़ा-चढ़ाकर कहना",
+          "झूठ बोलना"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Concise expression packing deep meaning (famous for Bihari).",
+        "hi": "थोड़े शब्दों में अधिक या गहरी बात कहना।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-066",
+      "section": "hindi",
+      "topic": "anek-shabd",
+      "topicName": {
+        "en": "One-word Substitution",
+        "hi": "वाक्यांश हेतु एक शब्द"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "One who knows everything (\"जो सब कुछ जानता हो\"):",
+        "hi": "\"जो सब कुछ जानता हो\" के लिए एक शब्द क्या है?"
+      },
+      "options": {
+        "en": [
+          "कृतज्ञ",
+          "अल्पज्ञ",
+          "अज्ञ",
+          "सर्वज्ञ"
+        ],
+        "hi": [
+          "कृतज्ञ",
+          "अल्पज्ञ",
+          "अज्ञ",
+          "सर्वज्ञ"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "सर्वज्ञ means omniscient.",
+        "hi": "‘जो सब कुछ जानता हो’ के लिए एक शब्द ‘सर्वज्ञ’ है।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-067",
+      "section": "hindi",
+      "topic": "anek-shabd",
+      "topicName": {
+        "en": "One-word Substitution",
+        "hi": "वाक्यांश हेतु एक शब्द"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "One who is grateful for favours (\"जो उपकार को मानता हो\"):",
+        "hi": "\"जो उपकार को मानता हो\" के लिए एक शब्द क्या है?"
+      },
+      "options": {
+        "en": [
+          "अमर",
+          "कृतघ्न",
+          "कृतज्ञ",
+          "अजर"
+        ],
+        "hi": [
+          "अमर",
+          "कृतघ्न",
+          "कृतज्ञ",
+          "अजर"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "कृतज्ञ = grateful; कृतघ्न = ungrateful.",
+        "hi": "उपकार मानने वाला ‘कृतज्ञ’ और न मानने वाला ‘कृतघ्न’ होता है।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-068",
+      "section": "hindi",
+      "topic": "alankar",
+      "topicName": {
+        "en": "Alankar & Ras",
+        "hi": "अलंकार एवं रस"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which alankar repeats consonant sounds (\"तरनि तनूजा तट तमाल\")?",
+        "hi": "\"तरनि तनूजा तट तमाल\" में कौन-सा अलंकार है?"
+      },
+      "options": {
+        "en": [
+          "यमक अलंकार",
+          "अनुप्रास अलंकार",
+          "श्लेष अलंकार",
+          "उपमा अलंकार"
+        ],
+        "hi": [
+          "यमक अलंकार",
+          "अनुप्रास अलंकार",
+          "श्लेष अलंकार",
+          "उपमा अलंकार"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Repetition of ‘त’ consonant = अनुप्रास अलंकार.",
+        "hi": "‘त’ वर्ण की आवृत्ति होने से अनुप्रास अलंकार है।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-069",
+      "section": "hindi",
+      "topic": "alankar",
+      "topicName": {
+        "en": "Alankar & Ras",
+        "hi": "अलंकार एवं रस"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the स्थायी भाव of \"वीर रस\"?",
+        "hi": "\"वीर रस\" का स्थायी भाव क्या होता है?"
+      },
+      "options": {
+        "en": [
+          "रति",
+          "उत्साह",
+          "शोक",
+          "क्रोध"
+        ],
+        "hi": [
+          "रति",
+          "उत्साह",
+          "शोक",
+          "क्रोध"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "उत्साह = वीर रस, शोक = करुण, क्रोध = रौद्र, रति = शृंगार.",
+        "hi": "वीर रस का स्थायी भाव उत्साह होता है।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-070",
+      "section": "hindi",
+      "topic": "karak",
+      "topicName": {
+        "en": "Karak",
+        "hi": "कारक"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the विभक्ति चिह्न of \"कर्म कारक\"?",
+        "hi": "\"कर्म कारक\" का विभक्ति चिह्न क्या है?"
+      },
+      "options": {
+        "en": [
+          "को",
+          "ने",
+          "से",
+          "के लिए"
+        ],
+        "hi": [
+          "को",
+          "ने",
+          "से",
+          "के लिए"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "कर्ता–ने, कर्म–को, करण–से, संप्रदान–के लिए.",
+        "hi": "कर्म कारक का विभक्ति चिह्न ‘को’ है।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-071",
+      "section": "hindi",
+      "topic": "ling",
+      "topicName": {
+        "en": "Ling & Vachan",
+        "hi": "लिंग एवं वचन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which of these words is feminine (स्त्रीलिंग)?",
+        "hi": "निम्नलिखित में से कौन-सा शब्द स्त्रीलिंग है?"
+      },
+      "options": {
+        "en": [
+          "सूर्य",
+          "पर्वत",
+          "समुद्र",
+          "नदी"
+        ],
+        "hi": [
+          "सूर्य",
+          "पर्वत",
+          "समुद्र",
+          "नदी"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "नदी is feminine; पर्वत, समुद्र, सूर्य are masculine.",
+        "hi": "‘नदी’ स्त्रीलिंग है, शेष पुल्लिंग हैं।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-072",
+      "section": "hindi",
+      "topic": "vartani",
+      "topicName": {
+        "en": "Shuddh Vartani",
+        "hi": "शुद्ध वर्तनी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Choose the correctly spelled word (poetess):",
+        "hi": "निम्नलिखित में से शुद्ध वर्तनी वाला शब्द चुनिए:"
+      },
+      "options": {
+        "en": [
+          "कवयत्री",
+          "कवियित्री",
+          "कवयित्री",
+          "कवियत्री"
+        ],
+        "hi": [
+          "कवयत्री",
+          "कवियित्री",
+          "कवयित्री",
+          "कवियत्री"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "कवयित्री is the standard pure Hindi spelling.",
+        "hi": "‘कवयित्री’ शुद्ध वर्तनी है।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-073",
+      "section": "hindi",
+      "topic": "vartani",
+      "topicName": {
+        "en": "Shuddh Vartani",
+        "hi": "शुद्ध वर्तनी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Choose the correctly spelled word (blessing):",
+        "hi": "निम्नलिखित में से शुद्ध वर्तनी चुनिए:"
+      },
+      "options": {
+        "en": [
+          "आशिरवाद",
+          "आर्शीवाद",
+          "आशीर्वाद",
+          "आशीरवाद"
+        ],
+        "hi": [
+          "आशिरवाद",
+          "आर्शीवाद",
+          "आशीर्वाद",
+          "आशीरवाद"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "आशीर्वाद is the correct spelling (रेफ sits on व).",
+        "hi": "‘आशीर्वाद’ शुद्ध वर्तनी है।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-074",
+      "section": "hindi",
+      "topic": "sahitya",
+      "topicName": {
+        "en": "Hindi Sahitya",
+        "hi": "हिंदी साहित्य"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Who authored the famous Hindi novel \"गोदान\"?",
+        "hi": "प्रसिद्ध उपन्यास \"गोदान\" के लेखक कौन हैं?"
+      },
+      "options": {
+        "en": [
+          "जयशंकर प्रसाद",
+          "मुंशी प्रेमचंद",
+          "रामधारी सिंह दिनकर",
+          "सूर्यकांत त्रिपाठी निराला"
+        ],
+        "hi": [
+          "जयशंकर प्रसाद",
+          "मुंशी प्रेमचंद",
+          "रामधारी सिंह दिनकर",
+          "सूर्यकांत त्रिपाठी निराला"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Munshi Premchand wrote Godan (1936).",
+        "hi": "‘गोदान’ के रचनाकार मुंशी प्रेमचंद हैं।"
+      }
+    },
+    {
+      "id": "upp-c-hindi-075",
+      "section": "hindi",
+      "topic": "sahitya",
+      "topicName": {
+        "en": "Hindi Sahitya",
+        "hi": "हिंदी साहित्य"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Who is the author of the epic poem \"कामायनी\"?",
+        "hi": "महाकाव्य \"कामायनी\" के रचयिता कौन हैं?"
+      },
+      "options": {
+        "en": [
+          "जयशंकर प्रसाद",
+          "मैथिलीशरण गुप्त",
+          "महादेवी वर्मा",
+          "सुमित्रानंदन पंत"
+        ],
+        "hi": [
+          "जयशंकर प्रसाद",
+          "मैथिलीशरण गुप्त",
+          "महादेवी वर्मा",
+          "सुमित्रानंदन पंत"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Jaishankar Prasad wrote Kamayani (1936).",
+        "hi": "‘कामायनी’ के लेखक जयशंकर प्रसाद हैं।"
+      }
+    }
+  ]
+}

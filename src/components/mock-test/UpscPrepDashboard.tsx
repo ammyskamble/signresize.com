@@ -12,6 +12,8 @@ import {
 
 interface UpscPrepDashboardProps {
   examId?: string;
+  examLabel?: string;
+  startHint?: string;
 }
 
 const SECTION_LABELS: Record<string, string> = {
@@ -22,12 +24,16 @@ const SECTION_LABELS: Record<string, string> = {
   environment: 'Environment & Ecology',
   science: 'Science & Tech',
   current: 'Current Affairs & IR',
-  quant: 'CSAT Quant',
-  reasoning: 'CSAT Reasoning',
+  quant: 'Numerical Ability / Quant',
+  reasoning: 'Reasoning & Mental Aptitude',
+  gk: 'General Knowledge (UP GK)',
+  hindi: 'General Hindi',
 };
 
 export const UpscPrepDashboard: React.FC<UpscPrepDashboardProps> = ({
   examId = 'upsc-prelims',
+  examLabel = 'UPSC Prelims',
+  startHint = 'GS Paper I Mock Test 1',
 }) => {
   const [tab, setTab] = useState<'history' | 'mistakes' | 'bookmarks'>('history');
   const [history, setHistory] = useState<AttemptHistoryItem[]>([]);
@@ -104,7 +110,7 @@ export const UpscPrepDashboard: React.FC<UpscPrepDashboardProps> = ({
             📊 Local Performance Dashboard · Zero Login
           </span>
           <h2 className="mt-2 text-xl font-black text-slate-900 dark:text-white">
-            Your UPSC Prelims Progress, Mistake Notebook &amp; Bookmarks
+            Your {examLabel} Progress, Mistake Notebook &amp; Bookmarks
           </h2>
           <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
             Track submitted mock scores, accuracy trend, auto-saved wrong answers, and bookmarked questions right in this browser. No account required (stored locally on this device only).
@@ -201,7 +207,7 @@ export const UpscPrepDashboard: React.FC<UpscPrepDashboardProps> = ({
         {tab === 'history' && (
           history.length === 0 ? (
             <div className="rounded-2xl border border-dashed border-slate-200 bg-slate-50/70 p-6 text-center text-xs text-slate-500 dark:border-slate-800 dark:bg-slate-800/30">
-              No completed UPSC Prelims attempts saved on this device yet. Start <strong>GS Paper I Mock Test 1</strong> or any sectional test to populate your score history and accuracy trend.
+              No completed {examLabel} attempts saved on this device yet. Start <strong>{startHint}</strong> or any sectional test to populate your score history and accuracy trend.
             </div>
           ) : (
             <div className="overflow-x-auto rounded-2xl border border-slate-200 dark:border-slate-800">

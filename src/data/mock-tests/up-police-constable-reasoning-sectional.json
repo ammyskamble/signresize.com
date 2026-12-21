@@ -1,0 +1,1343 @@
+{
+  "id": "up-police-constable-reasoning-sectional",
+  "slug": "reasoning-aptitude-sectional-test",
+  "exam": "up-police-constable",
+  "examTitle": {
+    "en": "UP Police Constable 2026–27 (UPPRPB)",
+    "hi": "यूपी पुलिस कांस्टेबल 2026–27 (UPPRPB)"
+  },
+  "title": {
+    "en": "UP Police Constable Mental Aptitude, IQ & Reasoning Sectional (37 Qs)",
+    "hi": "यूपी पुलिस कांस्टेबल मानसिक अभिरुचि, बुद्धिलब्धि एवं तर्कशक्ति सेक्शनल (37 प्रश्न)"
+  },
+  "subtitle": {
+    "en": "37 questions · 74 marks · 35 minutes · +2 / −0.50 · Hindi & English",
+    "hi": "37 प्रश्न · 74 अंक · 35 मिनट · +2 / −0.50 · हिंदी एवं अंग्रेज़ी"
+  },
+  "type": "sectional",
+  "durationMin": 35,
+  "marksPerCorrect": 2,
+  "negativeMark": 0.5,
+  "languages": [
+    "hi",
+    "en"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "UPPRPB",
+  "sections": [
+    {
+      "id": "reasoning",
+      "name": {
+        "en": "Mental Aptitude, IQ & Reasoning",
+        "hi": "मानसिक अभिरुचि, बुद्धिलब्धि एवं तर्कशक्ति"
+      },
+      "questionCount": 37
+    }
+  ],
+  "categories": [
+    {
+      "id": "UR",
+      "label": {
+        "en": "General / UR",
+        "hi": "सामान्य"
+      },
+      "cutoff": 52.8
+    },
+    {
+      "id": "OBC",
+      "label": {
+        "en": "OBC",
+        "hi": "अन्य पिछड़ा वर्ग"
+      },
+      "cutoff": 48.8
+    },
+    {
+      "id": "EWS",
+      "label": {
+        "en": "EWS",
+        "hi": "आर्थिक रूप से कमज़ोर (EWS)"
+      },
+      "cutoff": 46.1
+    },
+    {
+      "id": "SC",
+      "label": {
+        "en": "SC",
+        "hi": "अनुसूचित जाति"
+      },
+      "cutoff": 43.9
+    },
+    {
+      "id": "ST",
+      "label": {
+        "en": "ST",
+        "hi": "अनुसूचित जनजाति"
+      },
+      "cutoff": 36
+    }
+  ],
+  "cutoffNote": {
+    "en": "Proportionally scaled benchmark (out of 74) from the 300-mark reference cut-off.",
+    "hi": "300 अंकों के संदर्भ कट-ऑफ़ से आनुपातिक लक्ष्य (74 में से)।"
+  },
+  "questions": [
+    {
+      "id": "upp-c-reasoning-114",
+      "section": "reasoning",
+      "topic": "series",
+      "topicName": {
+        "en": "Number Series",
+        "hi": "संख्या श्रृंखला"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Next term: 5, 10, 20, 40, ?",
+        "hi": "अगला पद: 5, 10, 20, 40, ?"
+      },
+      "options": {
+        "en": [
+          "90",
+          "60",
+          "70",
+          "80"
+        ],
+        "hi": [
+          "90",
+          "60",
+          "70",
+          "80"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Each term doubles: 40 × 2 = 80.",
+        "hi": "प्रत्येक पद दोगुना हो रहा है: 40 × 2 = 80।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-115",
+      "section": "reasoning",
+      "topic": "series",
+      "topicName": {
+        "en": "Number Series",
+        "hi": "संख्या श्रृंखला"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Next term: 1, 4, 9, 16, 25, ?",
+        "hi": "अगला पद: 1, 4, 9, 16, 25, ?"
+      },
+      "options": {
+        "en": [
+          "35",
+          "32",
+          "36",
+          "49"
+        ],
+        "hi": [
+          "35",
+          "32",
+          "36",
+          "49"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Squares of 1..6: 6² = 36.",
+        "hi": "6 का वर्ग = 36।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-116",
+      "section": "reasoning",
+      "topic": "series",
+      "topicName": {
+        "en": "Number Series",
+        "hi": "संख्या श्रृंखला"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Missing term: 3, 6, 11, 18, ?, 38",
+        "hi": "लुप्त पद: 3, 6, 11, 18, ?, 38"
+      },
+      "options": {
+        "en": [
+          "25",
+          "27",
+          "29",
+          "26"
+        ],
+        "hi": [
+          "25",
+          "27",
+          "29",
+          "26"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Differences: +3, +5, +7, +9, +11 → 18 + 9 = 27.",
+        "hi": "अंतर +3, +5, +7, +9, +11 → 18 + 9 = 27।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-117",
+      "section": "reasoning",
+      "topic": "series",
+      "topicName": {
+        "en": "Number Series",
+        "hi": "संख्या श्रृंखला"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Next term: 2, 5, 11, 23, 47, ?",
+        "hi": "अगला पद: 2, 5, 11, 23, 47, ?"
+      },
+      "options": {
+        "en": [
+          "91",
+          "95",
+          "94",
+          "97"
+        ],
+        "hi": [
+          "91",
+          "95",
+          "94",
+          "97"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "(prev × 2) + 1 → 47×2 + 1 = 95.",
+        "hi": "(पिछला × 2) + 1 ⇒ 95।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-118",
+      "section": "reasoning",
+      "topic": "series",
+      "topicName": {
+        "en": "Alphabet Series",
+        "hi": "अक्षर श्रृंखला"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Next letter: A, C, E, G, I, ?",
+        "hi": "अगला अक्षर: A, C, E, G, I, ?"
+      },
+      "options": {
+        "en": [
+          "K",
+          "J",
+          "L",
+          "M"
+        ],
+        "hi": [
+          "K",
+          "J",
+          "L",
+          "M"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Skipping one letter each time → K.",
+        "hi": "हर बार एक अक्षर छोड़ने पर K आता है।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-119",
+      "section": "reasoning",
+      "topic": "series",
+      "topicName": {
+        "en": "Alphabet Series",
+        "hi": "अक्षर श्रृंखला"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Next letter: Z, X, U, Q, L, ?",
+        "hi": "अगला अक्षर: Z, X, U, Q, L, ?"
+      },
+      "options": {
+        "en": [
+          "E",
+          "G",
+          "H",
+          "F"
+        ],
+        "hi": [
+          "E",
+          "G",
+          "H",
+          "F"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Positions: 26, 24, 21, 17, 12 (−2,−3,−4,−5,−6) → 6 = F.",
+        "hi": "स्थान 12 − 6 = 6 अर्थात् F।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-120",
+      "section": "reasoning",
+      "topic": "coding",
+      "topicName": {
+        "en": "Coding-Decoding",
+        "hi": "कूटलेखन"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "If PEN = QFO, then BOOK = ?",
+        "hi": "यदि PEN = QFO है, तो BOOK = ?"
+      },
+      "options": {
+        "en": [
+          "BPPK",
+          "CPPK",
+          "CPPL",
+          "CQPL"
+        ],
+        "hi": [
+          "BPPK",
+          "CPPK",
+          "CPPL",
+          "CQPL"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Each letter shifts +1: C, P, P, L.",
+        "hi": "प्रत्येक अक्षर +1 आगे बढ़ने पर CPPL।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-121",
+      "section": "reasoning",
+      "topic": "coding",
+      "topicName": {
+        "en": "Coding-Decoding",
+        "hi": "कूटलेखन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "If A = 1, Z = 26, and BAT = 23, then CAT = ?",
+        "hi": "यदि A = 1, Z = 26 और BAT = 23 हो, तो CAT = ?"
+      },
+      "options": {
+        "en": [
+          "22",
+          "25",
+          "24",
+          "26"
+        ],
+        "hi": [
+          "22",
+          "25",
+          "24",
+          "26"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "C(3) + A(1) + T(20) = 24.",
+        "hi": "3 + 1 + 20 = 24।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-122",
+      "section": "reasoning",
+      "topic": "coding",
+      "topicName": {
+        "en": "Coding-Decoding",
+        "hi": "कूटलेखन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "If RED is coded as 27, what is BED coded as?",
+        "hi": "यदि RED = 27 हो, तो BED क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "12",
+          "11",
+          "10",
+          "13"
+        ],
+        "hi": [
+          "12",
+          "11",
+          "10",
+          "13"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "R(18)+E(5)+D(4)=27; B(2)+E(5)+D(4)=11.",
+        "hi": "2 + 5 + 4 = 11।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-123",
+      "section": "reasoning",
+      "topic": "analogy",
+      "topicName": {
+        "en": "Analogy",
+        "hi": "सादृश्यता"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Doctor : Hospital :: Teacher : ?",
+        "hi": "डॉक्टर : अस्पताल :: शिक्षक : ?"
+      },
+      "options": {
+        "en": [
+          "School",
+          "Court",
+          "Bank",
+          "Market"
+        ],
+        "hi": [
+          "स्कूल",
+          "न्यायालय",
+          "बैंक",
+          "बाजार"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "A teacher works in a school.",
+        "hi": "शिक्षक स्कूल में कार्य करता है।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-124",
+      "section": "reasoning",
+      "topic": "analogy",
+      "topicName": {
+        "en": "Analogy",
+        "hi": "सादृश्यता"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Lucknow : Uttar Pradesh :: Jaipur : ?",
+        "hi": "लखनऊ : उत्तर प्रदेश :: जयपुर : ?"
+      },
+      "options": {
+        "en": [
+          "Punjab",
+          "Gujarat",
+          "Haryana",
+          "Rajasthan"
+        ],
+        "hi": [
+          "पंजाब",
+          "गुजरात",
+          "हरियाणा",
+          "राजस्थान"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Jaipur is the capital of Rajasthan.",
+        "hi": "जयपुर राजस्थान की राजधानी है।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-125",
+      "section": "reasoning",
+      "topic": "analogy",
+      "topicName": {
+        "en": "Analogy",
+        "hi": "सादृश्यता"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "4 : 16 :: 9 : ?",
+        "hi": "सादृश्यता पूर्ण कीजिए: 4 : 16 :: 9 : ?"
+      },
+      "options": {
+        "en": [
+          "27",
+          "72",
+          "64",
+          "81"
+        ],
+        "hi": [
+          "27",
+          "72",
+          "64",
+          "81"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "9² = 81.",
+        "hi": "9 का वर्ग 81 है।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-126",
+      "section": "reasoning",
+      "topic": "odd-one-out",
+      "topicName": {
+        "en": "Classification",
+        "hi": "वर्गीकरण"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Find the odd one out (aquatic animals):",
+        "hi": "भिन्न चुनिए:"
+      },
+      "options": {
+        "en": [
+          "Salmon",
+          "Shark",
+          "Whale",
+          "Rohu"
+        ],
+        "hi": [
+          "साल्मन",
+          "शार्क",
+          "व्हेल",
+          "रोहू"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Whale is a mammal; the others are fish.",
+        "hi": "व्हेल स्तनधारी है; शेष मछलियाँ हैं।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-127",
+      "section": "reasoning",
+      "topic": "odd-one-out",
+      "topicName": {
+        "en": "Classification",
+        "hi": "वर्गीकरण"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Find the odd one out (numbers):",
+        "hi": "भिन्न संख्या चुनिए:"
+      },
+      "options": {
+        "en": [
+          "16",
+          "27",
+          "25",
+          "36"
+        ],
+        "hi": [
+          "16",
+          "27",
+          "25",
+          "36"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "16, 25, 36 are perfect squares; 27 is a cube.",
+        "hi": "27 पूर्ण घन है; शेष पूर्ण वर्ग हैं।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-128",
+      "section": "reasoning",
+      "topic": "odd-one-out",
+      "topicName": {
+        "en": "Classification",
+        "hi": "वर्गीकरण"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Find the odd one out (produce):",
+        "hi": "भिन्न चुनिए:"
+      },
+      "options": {
+        "en": [
+          "Tomato",
+          "Potato",
+          "Carrot",
+          "Radish"
+        ],
+        "hi": [
+          "टमाटर",
+          "आलू",
+          "गाजर",
+          "मूली"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Tomato grows above ground; others grow underground.",
+        "hi": "टमाटर जमीन के ऊपर उगता है; शेष भूमिगत हैं।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-129",
+      "section": "reasoning",
+      "topic": "direction",
+      "topicName": {
+        "en": "Direction Sense",
+        "hi": "दिशा ज्ञान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "A walks 3 km North and 4 km East. Distance from start?",
+        "hi": "A 3 किमी उत्तर और फिर 4 किमी पूर्व चलता है। प्रारंभ से दूरी?"
+      },
+      "options": {
+        "en": [
+          "5 km",
+          "7 km",
+          "6 km",
+          "4 km"
+        ],
+        "hi": [
+          "5 किमी",
+          "7 किमी",
+          "6 किमी",
+          "4 किमी"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "√(3² + 4²) = 5 km.",
+        "hi": "√(9 + 16) = 5 किमी।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-130",
+      "section": "reasoning",
+      "topic": "direction",
+      "topicName": {
+        "en": "Direction Sense",
+        "hi": "दिशा ज्ञान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Facing East, turn 90° clockwise. Which direction are you facing?",
+        "hi": "पूर्व की ओर मुख करके 90° दक्षिणावर्त मुड़ने पर दिशा क्या होगी?"
+      },
+      "options": {
+        "en": [
+          "East",
+          "North",
+          "West",
+          "South"
+        ],
+        "hi": [
+          "पूर्व",
+          "उत्तर",
+          "पश्चिम",
+          "दक्षिण"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "90° clockwise from East is South.",
+        "hi": "पूर्व से 90° दक्षिणावर्त दक्षिण है।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-131",
+      "section": "reasoning",
+      "topic": "direction",
+      "topicName": {
+        "en": "Direction Sense",
+        "hi": "दिशा ज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Sun rises behind you in the morning. Which direction are you facing?",
+        "hi": "सुबह सूर्योदय आपकी पीठ के पीछे है। आपका मुख किस दिशा में है?"
+      },
+      "options": {
+        "en": [
+          "North",
+          "East",
+          "West",
+          "South"
+        ],
+        "hi": [
+          "उत्तर",
+          "पूर्व",
+          "पश्चिम",
+          "दक्षिण"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Opposite of East is West.",
+        "hi": "पूर्व के विपरीत पश्चिम दिशा है।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-132",
+      "section": "reasoning",
+      "topic": "blood",
+      "topicName": {
+        "en": "Blood Relations",
+        "hi": "रक्त संबंध"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "A is the son of B’s mother. How is A related to B?",
+        "hi": "A, B की माता का पुत्र है। A का B से क्या संबंध है?"
+      },
+      "options": {
+        "en": [
+          "Father",
+          "Brother",
+          "Uncle",
+          "Cousin"
+        ],
+        "hi": [
+          "पिता",
+          "भाई",
+          "चाचा",
+          "चचेरा भाई"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Same mother implies brother (or self).",
+        "hi": "समान माता होने से भाई।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-133",
+      "section": "reasoning",
+      "topic": "blood",
+      "topicName": {
+        "en": "Blood Relations",
+        "hi": "रक्त संबंध"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "X says, \"Y is my sister’s husband.\" How is Y related to X?",
+        "hi": "X कहता है, \"Y मेरी बहन का पति है।\" Y, X का क्या लगता है?"
+      },
+      "options": {
+        "en": [
+          "Uncle",
+          "Brother-in-law",
+          "Nephew",
+          "Father-in-law"
+        ],
+        "hi": [
+          "चाचा",
+          "जीजा / बहनोई",
+          "भतीजा",
+          "ससुर"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Sister’s husband is brother-in-law (जीजा).",
+        "hi": "बहन का पति जीजा होता है।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-134",
+      "section": "reasoning",
+      "topic": "ranking",
+      "topicName": {
+        "en": "Order & Ranking",
+        "hi": "क्रम एवं रैंकिंग"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "In a row of 30 students, Aman is 10th from top. Rank from bottom?",
+        "hi": "30 छात्रों में अमन ऊपर से 10वें स्थान पर है। नीचे से स्थान?"
+      },
+      "options": {
+        "en": [
+          "21st",
+          "20th",
+          "19th",
+          "22nd"
+        ],
+        "hi": [
+          "21वाँ",
+          "20वाँ",
+          "19वाँ",
+          "22वाँ"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "(30 − 10) + 1 = 21st.",
+        "hi": "30 − 10 + 1 = 21वाँ।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-135",
+      "section": "reasoning",
+      "topic": "ranking",
+      "topicName": {
+        "en": "Order & Ranking",
+        "hi": "क्रम एवं रैंकिंग"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "A is taller than B; C is taller than A. Who is shortest?",
+        "hi": "A, B से लंबा है; C, A से लंबा है। सबसे छोटा कौन है?"
+      },
+      "options": {
+        "en": [
+          "Cannot say",
+          "A",
+          "C",
+          "B"
+        ],
+        "hi": [
+          "कहा नहीं जा सकता",
+          "A",
+          "C",
+          "B"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "C > A > B → B is shortest.",
+        "hi": "क्रम C > A > B अतः B सबसे छोटा है।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-136",
+      "section": "reasoning",
+      "topic": "clocks",
+      "topicName": {
+        "en": "Clocks",
+        "hi": "घड़ी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Angle between clock hands at 3:00 is:",
+        "hi": "3:00 बजे घड़ी की सुइयों के बीच कोण क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "120°",
+          "60°",
+          "90°",
+          "45°"
+        ],
+        "hi": [
+          "120°",
+          "60°",
+          "90°",
+          "45°"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "3 × 30° = 90°.",
+        "hi": "3 × 30° = 90°।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-137",
+      "section": "reasoning",
+      "topic": "clocks",
+      "topicName": {
+        "en": "Clocks",
+        "hi": "घड़ी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Angle between clock hands at 6:00 is:",
+        "hi": "6:00 बजे घड़ी की सुइयों के बीच कोण क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "120°",
+          "150°",
+          "180°",
+          "90°"
+        ],
+        "hi": [
+          "120°",
+          "150°",
+          "180°",
+          "90°"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "6 × 30° = 180°.",
+        "hi": "6 × 30° = 180°।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-138",
+      "section": "reasoning",
+      "topic": "calendar",
+      "topicName": {
+        "en": "Calendar",
+        "hi": "कैलेंडर"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "If today is Wednesday, what day will it be after 7 days?",
+        "hi": "यदि आज बुधवार है, तो 7 दिन बाद कौन-सा दिन होगा?"
+      },
+      "options": {
+        "en": [
+          "Thursday",
+          "Wednesday",
+          "Tuesday",
+          "Friday"
+        ],
+        "hi": [
+          "गुरुवार",
+          "बुधवार",
+          "मंगलवार",
+          "शुक्रवार"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "7 mod 7 = 0 odd days → Wednesday.",
+        "hi": "7 दिन बाद वही दिन (बुधवार) आता है।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-139",
+      "section": "reasoning",
+      "topic": "calendar",
+      "topicName": {
+        "en": "Calendar",
+        "hi": "कैलेंडर"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "If 1 Jan 2024 (leap year) was Monday, what day was 1 Jan 2025?",
+        "hi": "यदि 1 जनवरी 2024 (लीप वर्ष) को सोमवार था, तो 1 जनवरी 2025 को क्या था?"
+      },
+      "options": {
+        "en": [
+          "Wednesday",
+          "Tuesday",
+          "Thursday",
+          "Monday"
+        ],
+        "hi": [
+          "बुधवार",
+          "मंगलवार",
+          "गुरुवार",
+          "सोमवार"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Leap year adds 2 odd days: Mon + 2 = Wednesday.",
+        "hi": "लीप वर्ष में 2 विषम दिन जुड़ते हैं → बुधवार।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-140",
+      "section": "reasoning",
+      "topic": "venn",
+      "topicName": {
+        "en": "Venn Diagram",
+        "hi": "वेन आरेख"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "In 40 people, 25 drink tea, 20 drink coffee, 10 drink both. How many drink neither?",
+        "hi": "40 लोगों में 25 चाय, 20 कॉफी और 10 दोनों पीते हैं। कितने कुछ नहीं पीते?"
+      },
+      "options": {
+        "en": [
+          "15",
+          "10",
+          "0",
+          "5"
+        ],
+        "hi": [
+          "15",
+          "10",
+          "0",
+          "5"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "40 − (25 + 20 − 10) = 5.",
+        "hi": "40 − 35 = 5।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-141",
+      "section": "reasoning",
+      "topic": "syllogism",
+      "topicName": {
+        "en": "Syllogism",
+        "hi": "न्याय-निगमन"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "All cats are animals. Some animals are dogs. Does \"Some cats are dogs\" follow?",
+        "hi": "सभी बिल्लियाँ जानवर हैं। कुछ जानवर कुत्ते हैं। क्या \"कुछ बिल्लियाँ कुत्ते हैं\" निकलता है?"
+      },
+      "options": {
+        "en": [
+          "Cannot decide",
+          "Yes",
+          "Always",
+          "No"
+        ],
+        "hi": [
+          "तय नहीं",
+          "हाँ",
+          "हमेशा",
+          "नहीं"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "No definite link between cats and dogs is given.",
+        "hi": "बिल्लियों और कुत्तों में कोई निश्चित संबंध नहीं दिया गया है।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-142",
+      "section": "reasoning",
+      "topic": "mirror",
+      "topicName": {
+        "en": "Mirror Image",
+        "hi": "दर्पण प्रतिबिंब"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "A clock shows 4:00. What time does it show in a vertical mirror?",
+        "hi": "घड़ी में 4:00 बजे हैं। दर्पण में क्या समय दिखेगा?"
+      },
+      "options": {
+        "en": [
+          "9:00",
+          "7:00",
+          "8:00",
+          "6:00"
+        ],
+        "hi": [
+          "9:00",
+          "7:00",
+          "8:00",
+          "6:00"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "12:00 − 4:00 = 8:00.",
+        "hi": "12:00 − 4:00 = 8:00।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-143",
+      "section": "reasoning",
+      "topic": "math-ops",
+      "topicName": {
+        "en": "Mathematical Operations",
+        "hi": "गणितीय संक्रियाएँ"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "If + means ×, then 4 + 5 = ?",
+        "hi": "यदि + का अर्थ × हो, तो 4 + 5 = ?"
+      },
+      "options": {
+        "en": [
+          "9",
+          "20",
+          "16",
+          "25"
+        ],
+        "hi": [
+          "9",
+          "20",
+          "16",
+          "25"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "4 × 5 = 20.",
+        "hi": "4 × 5 = 20।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-144",
+      "section": "reasoning",
+      "topic": "aptitude",
+      "topicName": {
+        "en": "Police Aptitude",
+        "hi": "मानसिक अभिरुचि (पुलिस)"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "While on patrol, you see an injured road-accident victim. What should you do FIRST?",
+        "hi": "गश्त के दौरान आप सड़क दुर्घटना में घायल व्यक्ति देखते हैं। सर्वप्रथम क्या करेंगे?"
+      },
+      "options": {
+        "en": [
+          "Ensure safety and rush medical aid",
+          "Ignore and continue patrolling",
+          "Demand vehicle papers first",
+          "Wait silently for bystanders"
+        ],
+        "hi": [
+          "सुरक्षा कर चिकित्सा सहायता बुलाएँ",
+          "अनदेखा कर आगे बढ़ जाएँ",
+          "पहले वाहन के कागज़ात माँगें",
+          "भीड़ के आने की प्रतीक्षा करें"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Saving human life and giving immediate first-aid/medical help is top duty.",
+        "hi": "मानव जीवन की रक्षा और तुरंत चिकित्सा सहायता सर्वोच्च कर्तव्य है।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-145",
+      "section": "reasoning",
+      "topic": "aptitude",
+      "topicName": {
+        "en": "Police Aptitude",
+        "hi": "मानसिक अभिरुचि (पुलिस)"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "A citizen wants to file a complaint of a cognizable offence. As a constable, you should:",
+        "hi": "एक नागरिक संज्ञेय अपराध की शिकायत लिखवाना चाहता है। आपका उचित कदम क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "Assist politely in registering the report",
+          "Refuse to listen without bribes",
+          "Ask them to return next month",
+          "Turn them away angrily"
+        ],
+        "hi": [
+          "विनम्रता से रिपोर्ट दर्ज कराने में सहायता करें",
+          "बिना रिश्वत के सुनने से मना करें",
+          "अगले माह आने को कहें",
+          "गुस्से में वापस भेज दें"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Public service and prompt impartial assistance uphold rule of law.",
+        "hi": "निष्पक्ष सहायता और विनम्र व्यवहार कानून के शासन को मज़बूत करता है।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-146",
+      "section": "reasoning",
+      "topic": "aptitude",
+      "topicName": {
+        "en": "Police Aptitude",
+        "hi": "मानसिक अभिरुचि (पुलिस)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Best way to preserve communal harmony during sensitive local festivals is:",
+        "hi": "संवेदनशील त्योहारों पर सांप्रदायिक सौहार्द बनाए रखने का सर्वोत्तम उपाय है:"
+      },
+      "options": {
+        "en": [
+          "Favoring one group openly",
+          "Ignoring advance intelligence reports",
+          "Promoting rumours on social media",
+          "Dialogue with all community leaders"
+        ],
+        "hi": [
+          "एक पक्ष का खुला समर्थन",
+          "खुफिया सूचनाओं की अनदेखी",
+          "सोशल मीडिया पर अफवाह फैलाना",
+          "सभी समुदाय नेताओं के साथ संवाद"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Proactive community policing and unbiased dialogue prevent unrest.",
+        "hi": "समुदाय संवाद और निष्पक्ष पुलिसिंग से शांति बनी रहती है।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-147",
+      "section": "reasoning",
+      "topic": "aptitude",
+      "topicName": {
+        "en": "Police Aptitude",
+        "hi": "मानसिक अभिरुचि (पुलिस)"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which quality is MOST essential in a police officer dealing with stressed citizens?",
+        "hi": "तनावग्रस्त नागरिकों से निपटने वाले पुलिसकर्मी में सबसे आवश्यक गुण क्या है?"
+      },
+      "options": {
+        "en": [
+          "Prejudice",
+          "Short temper",
+          "Patience and empathy",
+          "Arrogance"
+        ],
+        "hi": [
+          "पूर्वाग्रह",
+          "क्रोध",
+          "धैर्य और सहानुभूति",
+          "अहंकार"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Calm patience and empathy de-escalate conflict effectively.",
+        "hi": "धैर्य और सहानुभूति विवाद शांत करने में सहायक हैं।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-148",
+      "section": "reasoning",
+      "topic": "aptitude",
+      "topicName": {
+        "en": "Police Aptitude",
+        "hi": "मानसिक अभिरुचि (पुलिस)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "If a senior gives a clearly unlawful order harming innocents, what upholds the Constitution?",
+        "hi": "यदि वरिष्ठ अधिकारी निर्दोष को नुकसान पहुँचाने वाला स्पष्ट गैर-कानूनी आदेश दे, तो क्या उचित है?"
+      },
+      "options": {
+        "en": [
+          "Follow illegally without questioning",
+          "Uphold law and record objection formally",
+          "Spread falsehoods publicly",
+          "Resign silently without report"
+        ],
+        "hi": [
+          "बिना प्रश्न किए अवैध आदेश मानें",
+          "कानून का पालन कर औपचारिक आपत्ति दर्ज करें",
+          "सार्वजनिक झूठ फैलाएँ",
+          "बिना रिपोर्ट किए चुपचाप छोड़ दें"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Police oath binds officers first to the Constitution and Rule of Law.",
+        "hi": "पुलिसकर्मी की शपथ संविधान और कानून के शासन के प्रति सर्वोपरि है।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-149",
+      "section": "reasoning",
+      "topic": "aptitude",
+      "topicName": {
+        "en": "Police Aptitude",
+        "hi": "मानसिक अभिरुचि (पुलिस)"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What does \"Rule of Law\" fundamentally guarantee?",
+        "hi": "\"कानून का शासन\" मूल रूप से क्या सुनिश्चित करता है?"
+      },
+      "options": {
+        "en": [
+          "Absolute power for rulers",
+          "Equality of all citizens before law",
+          "Privileges only for the wealthy",
+          "Immunity from judicial review"
+        ],
+        "hi": [
+          "शासकों को असीमित शक्ति",
+          "कानून के समक्ष सभी नागरिकों की समानता",
+          "केवल धनी वर्ग को विशेषाधिकार",
+          "न्यायिक समीक्षा से मुक्ति"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Article 14 enshrines equality before law and equal protection of laws.",
+        "hi": "अनुच्छेद 14 कानून के समक्ष समानता सुनिश्चित करता है।"
+      }
+    },
+    {
+      "id": "upp-c-reasoning-150",
+      "section": "reasoning",
+      "topic": "aptitude",
+      "topicName": {
+        "en": "Police Aptitude",
+        "hi": "मानसिक अभिरुचि (पुलिस)"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Effective traffic regulation at a busy junction mainly reduces:",
+        "hi": "व्यस्त चौराहे पर प्रभावी यातायात नियंत्रण मुख्यतः क्या घटाता है?"
+      },
+      "options": {
+        "en": [
+          "Road accidents and congestion",
+          "Pedestrian footpath width",
+          "Emergency ambulance access",
+          "Fuel efficiency of vehicles"
+        ],
+        "hi": [
+          "सड़क दुर्घटनाएँ और जाम",
+          "पैदल पथ की चौड़ाई",
+          "एम्बुलेंस की पहुँच",
+          "वाहनों की ईंधन दक्षता"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Disciplined flow directly lowers crashes and delays.",
+        "hi": "व्यवस्थित नियंत्रण सीधे दुर्घटनाएँ और जाम कम करता है।"
+      }
+    }
+  ]
+}

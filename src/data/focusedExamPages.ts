@@ -468,7 +468,8 @@ export const FOCUSED_EXAM_PAGES: ExamPageInfo[] = [ossscPhoto, sbi, {
     'Do not prepare or upload a static photo file: UP Police Constable 2026 captures your photograph live via webcam or phone camera inside the form.',
     'Sign in black ink on plain unruled white paper in running handwriting (no block/capital letters), then crop tightly.',
     'Keep the exported signature JPG at 140×60 px strictly between 30 KB and 50 KB — old 5–20 KB Constable specs are outdated.',
-    'Use our Live Webcam Photo Pre-Check to test camera lighting and plain background before starting live capture on uppbpb.gov.in, or the Document PDF Resizer if certificates need compression alongside DigiLocker.'
+    'Use our Live Webcam Photo Pre-Check to test camera lighting and plain background before starting live capture on uppbpb.gov.in, or the Document PDF Resizer if certificates need compression alongside DigiLocker.',
+    'Finished submitting your form? Practice our free bilingual UP Police Constable 2026–27 Mock Tests (2 full 150-Q mocks + 4 sectionals, 300 Qs, +2/−0.50, zero login) at signresize.in/mock-test/up-police-constable/.'
   ],
   faqs: [
     {
@@ -486,6 +487,10 @@ export const FOCUSED_EXAM_PAGES: ExamPageInfo[] = [ossscPhoto, sbi, {
     {
       q: 'How are supporting educational or category certificates handled?',
       a: 'UPPRPB supports DigiLocker fetch for verified marksheets/certificates, or scanned PDF uploads where prompted — check the live upload field limit on uppbpb.gov.in (typically up to 300 KB per PDF) and use our Document PDF Resizer if compression is needed.'
+    },
+    {
+      q: 'Is there a free UP Police Constable 2026–27 mock test in Hindi and English?',
+      a: 'Yes. SignResize offers 2 full-length 150-question mocks and 4 standalone sectional speed tests (300 unique bilingual questions, +2 / −0.50 negative marking, worked solutions, and local Mistake Notebook) with no login at https://signresize.in/mock-test/up-police-constable/.'
     }
   ]
 }, {

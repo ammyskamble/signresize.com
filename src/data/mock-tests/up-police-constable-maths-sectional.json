@@ -1,0 +1,1377 @@
+{
+  "id": "up-police-constable-maths-sectional",
+  "slug": "numerical-ability-sectional-test",
+  "exam": "up-police-constable",
+  "examTitle": {
+    "en": "UP Police Constable 2026–27 (UPPRPB)",
+    "hi": "यूपी पुलिस कांस्टेबल 2026–27 (UPPRPB)"
+  },
+  "title": {
+    "en": "UP Police Constable Numerical & Mental Ability Sectional (38 Qs)",
+    "hi": "यूपी पुलिस कांस्टेबल संख्यात्मक एवं मानसिक योग्यता सेक्शनल (38 प्रश्न)"
+  },
+  "subtitle": {
+    "en": "38 questions · 76 marks · 35 minutes · +2 / −0.50 · Hindi & English",
+    "hi": "38 प्रश्न · 76 अंक · 35 मिनट · +2 / −0.50 · हिंदी एवं अंग्रेज़ी"
+  },
+  "type": "sectional",
+  "durationMin": 35,
+  "marksPerCorrect": 2,
+  "negativeMark": 0.5,
+  "languages": [
+    "hi",
+    "en"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "UPPRPB",
+  "sections": [
+    {
+      "id": "quant",
+      "name": {
+        "en": "Numerical & Mental Ability",
+        "hi": "संख्यात्मक एवं मानसिक योग्यता"
+      },
+      "questionCount": 38
+    }
+  ],
+  "categories": [
+    {
+      "id": "UR",
+      "label": {
+        "en": "General / UR",
+        "hi": "सामान्य"
+      },
+      "cutoff": 54.2
+    },
+    {
+      "id": "OBC",
+      "label": {
+        "en": "OBC",
+        "hi": "अन्य पिछड़ा वर्ग"
+      },
+      "cutoff": 50.2
+    },
+    {
+      "id": "EWS",
+      "label": {
+        "en": "EWS",
+        "hi": "आर्थिक रूप से कमज़ोर (EWS)"
+      },
+      "cutoff": 47.4
+    },
+    {
+      "id": "SC",
+      "label": {
+        "en": "SC",
+        "hi": "अनुसूचित जाति"
+      },
+      "cutoff": 45.1
+    },
+    {
+      "id": "ST",
+      "label": {
+        "en": "ST",
+        "hi": "अनुसूचित जनजाति"
+      },
+      "cutoff": 37
+    }
+  ],
+  "cutoffNote": {
+    "en": "Proportionally scaled benchmark (out of 76) from the 300-mark reference cut-off.",
+    "hi": "300 अंकों के संदर्भ कट-ऑफ़ से आनुपातिक लक्ष्य (76 में से)।"
+  },
+  "questions": [
+    {
+      "id": "upp-c-quant-076",
+      "section": "quant",
+      "topic": "number-system",
+      "topicName": {
+        "en": "Number System",
+        "hi": "संख्या पद्धति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the value of 15 × 12 + 20?",
+        "hi": "15 × 12 + 20 का मान क्या है?"
+      },
+      "options": {
+        "en": [
+          "220",
+          "180",
+          "210",
+          "200"
+        ],
+        "hi": [
+          "220",
+          "180",
+          "210",
+          "200"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "15 × 12 = 180; 180 + 20 = 200.",
+        "hi": "15 × 12 = 180; 180 + 20 = 200।"
+      }
+    },
+    {
+      "id": "upp-c-quant-077",
+      "section": "quant",
+      "topic": "number-system",
+      "topicName": {
+        "en": "Number System",
+        "hi": "संख्या पद्धति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the HCF of 24 and 36?",
+        "hi": "24 और 36 का म.स.प. (HCF) क्या है?"
+      },
+      "options": {
+        "en": [
+          "8",
+          "6",
+          "18",
+          "12"
+        ],
+        "hi": [
+          "8",
+          "6",
+          "18",
+          "12"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "24 = 2³×3, 36 = 2²×3² → HCF = 2²×3 = 12.",
+        "hi": "24 और 36 का सबसे बड़ा उभयनिष्ठ गुणनखंड 12 है।"
+      }
+    },
+    {
+      "id": "upp-c-quant-078",
+      "section": "quant",
+      "topic": "number-system",
+      "topicName": {
+        "en": "Number System",
+        "hi": "संख्या पद्धति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the LCM of 8, 12, and 16?",
+        "hi": "8, 12 और 16 का ल.स.प. (LCM) क्या है?"
+      },
+      "options": {
+        "en": [
+          "64",
+          "36",
+          "48",
+          "24"
+        ],
+        "hi": [
+          "64",
+          "36",
+          "48",
+          "24"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "LCM(8, 12, 16) = 48.",
+        "hi": "8, 12 और 16 का लघुत्तम समापवर्त्य 48 है।"
+      }
+    },
+    {
+      "id": "upp-c-quant-079",
+      "section": "quant",
+      "topic": "number-system",
+      "topicName": {
+        "en": "Number System",
+        "hi": "संख्या पद्धति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the square root of 1,024?",
+        "hi": "1,024 का वर्गमूल क्या है?"
+      },
+      "options": {
+        "en": [
+          "34",
+          "32",
+          "28",
+          "36"
+        ],
+        "hi": [
+          "34",
+          "32",
+          "28",
+          "36"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "32 × 32 = 1,024.",
+        "hi": "32 × 32 = 1,024।"
+      }
+    },
+    {
+      "id": "upp-c-quant-080",
+      "section": "quant",
+      "topic": "number-system",
+      "topicName": {
+        "en": "Number System",
+        "hi": "संख्या पद्धति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the unit digit of 4^25?",
+        "hi": "4^25 का इकाई अंक क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "4",
+          "6",
+          "2",
+          "8"
+        ],
+        "hi": [
+          "4",
+          "6",
+          "2",
+          "8"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Odd powers of 4 end in 4; even powers end in 6.",
+        "hi": "4 की विषम घात का इकाई अंक 4 होता है।"
+      }
+    },
+    {
+      "id": "upp-c-quant-081",
+      "section": "quant",
+      "topic": "number-system",
+      "topicName": {
+        "en": "Number System",
+        "hi": "संख्या पद्धति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the sum of the first 20 natural numbers?",
+        "hi": "प्रथम 20 प्राकृत संख्याओं का योग क्या है?"
+      },
+      "options": {
+        "en": [
+          "210",
+          "200",
+          "190",
+          "220"
+        ],
+        "hi": [
+          "210",
+          "200",
+          "190",
+          "220"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "n(n+1)/2 = 20×21/2 = 210.",
+        "hi": "20 × 21 / 2 = 210।"
+      }
+    },
+    {
+      "id": "upp-c-quant-082",
+      "section": "quant",
+      "topic": "number-system",
+      "topicName": {
+        "en": "Number System",
+        "hi": "संख्या पद्धति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which of the following numbers is divisible by 9?",
+        "hi": "निम्नलिखित में से कौन-सी संख्या 9 से विभाज्य है?"
+      },
+      "options": {
+        "en": [
+          "4,575",
+          "4,571",
+          "4,573",
+          "4,572"
+        ],
+        "hi": [
+          "4,575",
+          "4,571",
+          "4,573",
+          "4,572"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Sum of digits: 4+5+7+2 = 18, divisible by 9.",
+        "hi": "अंकों का योग 4+5+7+2 = 18 है, जो 9 से विभाज्य है।"
+      }
+    },
+    {
+      "id": "upp-c-quant-083",
+      "section": "quant",
+      "topic": "percentage",
+      "topicName": {
+        "en": "Percentage",
+        "hi": "प्रतिशत"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is 25% of 480?",
+        "hi": "480 का 25% कितना है?"
+      },
+      "options": {
+        "en": [
+          "140",
+          "100",
+          "120",
+          "110"
+        ],
+        "hi": [
+          "140",
+          "100",
+          "120",
+          "110"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "480 / 4 = 120.",
+        "hi": "480 × 25 / 100 = 120।"
+      }
+    },
+    {
+      "id": "upp-c-quant-084",
+      "section": "quant",
+      "topic": "percentage",
+      "topicName": {
+        "en": "Percentage",
+        "hi": "प्रतिशत"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "If a number increases from 200 to 250, what is the percentage increase?",
+        "hi": "एक संख्या 200 से बढ़कर 250 हो गई। प्रतिशत वृद्धि कितनी है?"
+      },
+      "options": {
+        "en": [
+          "20%",
+          "25%",
+          "30%",
+          "15%"
+        ],
+        "hi": [
+          "20%",
+          "25%",
+          "30%",
+          "15%"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "(50 / 200) × 100 = 25%.",
+        "hi": "(50 / 200) × 100 = 25%।"
+      }
+    },
+    {
+      "id": "upp-c-quant-085",
+      "section": "quant",
+      "topic": "percentage",
+      "topicName": {
+        "en": "Percentage",
+        "hi": "प्रतिशत"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "In a class of 60 students, 40% are girls. How many boys are there?",
+        "hi": "60 छात्रों की कक्षा में 40% लड़कियाँ हैं। लड़कों की संख्या कितनी है?"
+      },
+      "options": {
+        "en": [
+          "24",
+          "36",
+          "30",
+          "32"
+        ],
+        "hi": [
+          "24",
+          "36",
+          "30",
+          "32"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Boys = 60% of 60 = 36.",
+        "hi": "लड़के = 60 का 60% = 36।"
+      }
+    },
+    {
+      "id": "upp-c-quant-086",
+      "section": "quant",
+      "topic": "percentage",
+      "topicName": {
+        "en": "Percentage",
+        "hi": "प्रतिशत"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "A salary is raised by 10% and then reduced by 10%. What is the net change?",
+        "hi": "एक वेतन 10% बढ़ाकर फिर 10% घटाया गया। शुद्ध परिवर्तन क्या है?"
+      },
+      "options": {
+        "en": [
+          "1% decrease",
+          "No change",
+          "1% increase",
+          "2% decrease"
+        ],
+        "hi": [
+          "1% कमी",
+          "कोई परिवर्तन नहीं",
+          "1% वृद्धि",
+          "2% कमी"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "100 → 110 → 99 (1% decrease).",
+        "hi": "100 → 110 → 99 = 1% कमी।"
+      }
+    },
+    {
+      "id": "upp-c-quant-087",
+      "section": "quant",
+      "topic": "profit-loss",
+      "topicName": {
+        "en": "Profit & Loss",
+        "hi": "लाभ एवं हानि"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "An item bought for ₹500 is sold for ₹600. What is the profit percentage?",
+        "hi": "₹500 में खरीदी गई वस्तु ₹600 में बेची गई। लाभ प्रतिशत क्या है?"
+      },
+      "options": {
+        "en": [
+          "16%",
+          "15%",
+          "25%",
+          "20%"
+        ],
+        "hi": [
+          "16%",
+          "15%",
+          "25%",
+          "20%"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "(100 / 500) × 100 = 20%.",
+        "hi": "(100 / 500) × 100 = 20%।"
+      }
+    },
+    {
+      "id": "upp-c-quant-088",
+      "section": "quant",
+      "topic": "profit-loss",
+      "topicName": {
+        "en": "Profit & Loss",
+        "hi": "लाभ एवं हानि"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "An article costing ₹800 is sold at a loss of 15%. What is its selling price?",
+        "hi": "₹800 लागत वाली वस्तु 15% हानि पर बेची गई। विक्रय मूल्य क्या है?"
+      },
+      "options": {
+        "en": [
+          "₹650",
+          "₹700",
+          "₹680",
+          "₹720"
+        ],
+        "hi": [
+          "₹650",
+          "₹700",
+          "₹680",
+          "₹720"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "800 × 0.85 = ₹680.",
+        "hi": "800 × 85 / 100 = ₹680।"
+      }
+    },
+    {
+      "id": "upp-c-quant-089",
+      "section": "quant",
+      "topic": "profit-loss",
+      "topicName": {
+        "en": "Profit & Loss",
+        "hi": "लाभ एवं हानि"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "After a 20% discount, a shirt marked at ₹1,000 sells for:",
+        "hi": "₹1,000 अंकित मूल्य वाली शर्ट 20% छूट के बाद कितने में बिकेगी?"
+      },
+      "options": {
+        "en": [
+          "₹780",
+          "₹820",
+          "₹800",
+          "₹750"
+        ],
+        "hi": [
+          "₹780",
+          "₹820",
+          "₹800",
+          "₹750"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "1000 × 0.80 = ₹800.",
+        "hi": "1000 − 200 = ₹800।"
+      }
+    },
+    {
+      "id": "upp-c-quant-090",
+      "section": "quant",
+      "topic": "profit-loss",
+      "topicName": {
+        "en": "Profit & Loss",
+        "hi": "लाभ एवं हानि"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "A shopkeeper sells an item for ₹1,150 at a 15% profit. What is the cost price?",
+        "hi": "एक दुकानदार ₹1,150 में बेचकर 15% लाभ कमाता है। क्रय मूल्य क्या है?"
+      },
+      "options": {
+        "en": [
+          "₹950",
+          "₹1,000",
+          "₹1,050",
+          "₹975"
+        ],
+        "hi": [
+          "₹950",
+          "₹1,000",
+          "₹1,050",
+          "₹975"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "CP = 1150 / 1.15 = ₹1,000.",
+        "hi": "CP = 1150 / 1.15 = ₹1,000।"
+      }
+    },
+    {
+      "id": "upp-c-quant-091",
+      "section": "quant",
+      "topic": "si-ci",
+      "topicName": {
+        "en": "Simple & Compound Interest",
+        "hi": "साधारण एवं चक्रवृद्धि ब्याज"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Simple interest on ₹2,000 at 5% per annum for 4 years is:",
+        "hi": "₹2,000 पर 5% वार्षिक दर से 4 वर्ष का साधारण ब्याज क्या है?"
+      },
+      "options": {
+        "en": [
+          "₹400",
+          "₹350",
+          "₹450",
+          "₹500"
+        ],
+        "hi": [
+          "₹400",
+          "₹350",
+          "₹450",
+          "₹500"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "SI = (2000×5×4)/100 = ₹400.",
+        "hi": "(2000 × 5 × 4) / 100 = ₹400।"
+      }
+    },
+    {
+      "id": "upp-c-quant-092",
+      "section": "quant",
+      "topic": "si-ci",
+      "topicName": {
+        "en": "Simple & Compound Interest",
+        "hi": "साधारण एवं चक्रवृद्धि ब्याज"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Compound interest on ₹1,000 at 10% per annum for 2 years (annual compounding) is:",
+        "hi": "₹1,000 पर 10% वार्षिक दर से 2 वर्ष का चक्रवृद्धि ब्याज क्या है?"
+      },
+      "options": {
+        "en": [
+          "₹190",
+          "₹200",
+          "₹220",
+          "₹210"
+        ],
+        "hi": [
+          "₹190",
+          "₹200",
+          "₹220",
+          "₹210"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "1000×1.21 − 1000 = ₹210.",
+        "hi": "1210 − 1000 = ₹210।"
+      }
+    },
+    {
+      "id": "upp-c-quant-093",
+      "section": "quant",
+      "topic": "si-ci",
+      "topicName": {
+        "en": "Simple & Compound Interest",
+        "hi": "साधारण एवं चक्रवृद्धि ब्याज"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Difference between CI and SI on ₹4,000 at 5% per annum for 2 years is:",
+        "hi": "₹4,000 पर 5% वार्षिक दर से 2 वर्ष के CI व SI का अंतर क्या है?"
+      },
+      "options": {
+        "en": [
+          "₹5",
+          "₹20",
+          "₹15",
+          "₹10"
+        ],
+        "hi": [
+          "₹5",
+          "₹20",
+          "₹15",
+          "₹10"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "P(R/100)² = 4000 × 0.0025 = ₹10.",
+        "hi": "4000 × (5/100)² = ₹10।"
+      }
+    },
+    {
+      "id": "upp-c-quant-094",
+      "section": "quant",
+      "topic": "ratio",
+      "topicName": {
+        "en": "Ratio & Proportion",
+        "hi": "अनुपात एवं समानुपात"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Divide ₹900 between A and B in the ratio 2:3. What is B’s share?",
+        "hi": "₹900 को A और B में 2:3 के अनुपात में बाँटें। B का हिस्सा क्या होगा?"
+      },
+      "options": {
+        "en": [
+          "₹500",
+          "₹360",
+          "₹540",
+          "₹600"
+        ],
+        "hi": [
+          "₹500",
+          "₹360",
+          "₹540",
+          "₹600"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "(3/5) × 900 = ₹540.",
+        "hi": "(3/5) × 900 = ₹540।"
+      }
+    },
+    {
+      "id": "upp-c-quant-095",
+      "section": "quant",
+      "topic": "ratio",
+      "topicName": {
+        "en": "Ratio & Proportion",
+        "hi": "अनुपात एवं समानुपात"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "If 6 : x :: 3 : 5, what is the value of x?",
+        "hi": "यदि 6 : x :: 3 : 5 हो, तो x का मान क्या है?"
+      },
+      "options": {
+        "en": [
+          "12",
+          "10",
+          "8",
+          "9"
+        ],
+        "hi": [
+          "12",
+          "10",
+          "8",
+          "9"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "3x = 30 → x = 10.",
+        "hi": "3x = 30 ⇒ x = 10।"
+      }
+    },
+    {
+      "id": "upp-c-quant-096",
+      "section": "quant",
+      "topic": "ratio",
+      "topicName": {
+        "en": "Ratio & Proportion",
+        "hi": "अनुपात एवं समानुपात"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "If A:B = 2:3 and B:C = 4:5, what is A:C?",
+        "hi": "यदि A:B = 2:3 और B:C = 4:5 हो, तो A:C क्या है?"
+      },
+      "options": {
+        "en": [
+          "8:15",
+          "6:15",
+          "8:12",
+          "2:5"
+        ],
+        "hi": [
+          "8:15",
+          "6:15",
+          "8:12",
+          "2:5"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "(2/3) × (4/5) = 8/15.",
+        "hi": "A:C = (2×4) : (3×5) = 8:15।"
+      }
+    },
+    {
+      "id": "upp-c-quant-097",
+      "section": "quant",
+      "topic": "average",
+      "topicName": {
+        "en": "Averages",
+        "hi": "औसत"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the average of 12, 16, 20, 24, and 28?",
+        "hi": "12, 16, 20, 24 और 28 का औसत क्या है?"
+      },
+      "options": {
+        "en": [
+          "20",
+          "18",
+          "22",
+          "21"
+        ],
+        "hi": [
+          "20",
+          "18",
+          "22",
+          "21"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Sum = 100; 100 / 5 = 20.",
+        "hi": "योग 100 / 5 = 20।"
+      }
+    },
+    {
+      "id": "upp-c-quant-098",
+      "section": "quant",
+      "topic": "average",
+      "topicName": {
+        "en": "Averages",
+        "hi": "औसत"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "The average of 5 numbers is 18. If one number is excluded, the average becomes 16. What is the excluded number?",
+        "hi": "5 संख्याओं का औसत 18 है। एक संख्या हटाने पर औसत 16 हो जाता है। हटाई गई संख्या क्या है?"
+      },
+      "options": {
+        "en": [
+          "22",
+          "24",
+          "28",
+          "26"
+        ],
+        "hi": [
+          "22",
+          "24",
+          "28",
+          "26"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "5×18 − 4×16 = 90 − 64 = 26.",
+        "hi": "90 − 64 = 26।"
+      }
+    },
+    {
+      "id": "upp-c-quant-099",
+      "section": "quant",
+      "topic": "average",
+      "topicName": {
+        "en": "Averages",
+        "hi": "औसत"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "The average of first 10 odd numbers is:",
+        "hi": "प्रथम 10 विषम संख्याओं का औसत क्या है?"
+      },
+      "options": {
+        "en": [
+          "11",
+          "9",
+          "10",
+          "12"
+        ],
+        "hi": [
+          "11",
+          "9",
+          "10",
+          "12"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Average of first n odd numbers = n = 10.",
+        "hi": "प्रथम n विषम संख्याओं का औसत n = 10 होता है।"
+      }
+    },
+    {
+      "id": "upp-c-quant-100",
+      "section": "quant",
+      "topic": "time-work",
+      "topicName": {
+        "en": "Time & Work",
+        "hi": "समय एवं कार्य"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "A finishes a task in 12 days and B in 24 days. Together, how many days will they take?",
+        "hi": "A एक काम 12 दिन में और B 24 दिन में करता है। दोनों मिलकर कितने दिन लेंगे?"
+      },
+      "options": {
+        "en": [
+          "6 days",
+          "8 days",
+          "9 days",
+          "10 days"
+        ],
+        "hi": [
+          "6 दिन",
+          "8 दिन",
+          "9 दिन",
+          "10 दिन"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "1/12 + 1/24 = 3/24 = 1/8 → 8 days.",
+        "hi": "1/12 + 1/24 = 1/8 ⇒ 8 दिन।"
+      }
+    },
+    {
+      "id": "upp-c-quant-101",
+      "section": "quant",
+      "topic": "time-work",
+      "topicName": {
+        "en": "Time & Work",
+        "hi": "समय एवं कार्य"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "If 10 men finish a wall in 6 days, how many days will 15 men take?",
+        "hi": "यदि 10 आदमी एक दीवार 6 दिन में बनाते हैं, तो 15 आदमी कितने दिन में बनाएँगे?"
+      },
+      "options": {
+        "en": [
+          "5 days",
+          "4 days",
+          "3 days",
+          "6 days"
+        ],
+        "hi": [
+          "5 दिन",
+          "4 दिन",
+          "3 दिन",
+          "6 दिन"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "(10 × 6) / 15 = 4 days.",
+        "hi": "60 / 15 = 4 दिन।"
+      }
+    },
+    {
+      "id": "upp-c-quant-102",
+      "section": "quant",
+      "topic": "time-work",
+      "topicName": {
+        "en": "Time & Work",
+        "hi": "समय एवं कार्य"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "A pipe fills a tank in 4 hours; another empties it in 12 hours. Together, when will it fill?",
+        "hi": "एक नल टंकी 4 घंटे में भरता है और दूसरा 12 घंटे में खाली करता है। साथ खुलने पर टंकी कब भरेगी?"
+      },
+      "options": {
+        "en": [
+          "6 hours",
+          "8 hours",
+          "5 hours",
+          "7 hours"
+        ],
+        "hi": [
+          "6 घंटे",
+          "8 घंटे",
+          "5 घंटे",
+          "7 घंटे"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "1/4 − 1/12 = 2/12 = 1/6 → 6 hours.",
+        "hi": "1/4 − 1/12 = 1/6 ⇒ 6 घंटे।"
+      }
+    },
+    {
+      "id": "upp-c-quant-103",
+      "section": "quant",
+      "topic": "speed-distance",
+      "topicName": {
+        "en": "Speed, Time & Distance",
+        "hi": "चाल, समय एवं दूरी"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "A car travels 180 km in 3 hours. What is its speed?",
+        "hi": "एक कार 3 घंटे में 180 किमी चलती है। उसकी चाल क्या है?"
+      },
+      "options": {
+        "en": [
+          "70 km/h",
+          "55 km/h",
+          "65 km/h",
+          "60 km/h"
+        ],
+        "hi": [
+          "70 किमी/घं",
+          "55 किमी/घं",
+          "65 किमी/घं",
+          "60 किमी/घं"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "180 / 3 = 60 km/h.",
+        "hi": "180 / 3 = 60 किमी/घंटा।"
+      }
+    },
+    {
+      "id": "upp-c-quant-104",
+      "section": "quant",
+      "topic": "speed-distance",
+      "topicName": {
+        "en": "Speed, Time & Distance",
+        "hi": "चाल, समय एवं दूरी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Convert 72 km/h into m/s:",
+        "hi": "72 किमी/घंटा को मीटर/सेकंड में बदलें:"
+      },
+      "options": {
+        "en": [
+          "24 m/s",
+          "18 m/s",
+          "20 m/s",
+          "15 m/s"
+        ],
+        "hi": [
+          "24 मी/से",
+          "18 मी/से",
+          "20 मी/से",
+          "15 मी/से"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "72 × 5/18 = 20 m/s.",
+        "hi": "72 × 5 / 18 = 20 मी/से।"
+      }
+    },
+    {
+      "id": "upp-c-quant-105",
+      "section": "quant",
+      "topic": "speed-distance",
+      "topicName": {
+        "en": "Speed, Time & Distance",
+        "hi": "चाल, समय एवं दूरी"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "A 120 m long train passes a pole at 15 m/s. Time taken is:",
+        "hi": "120 मीटर लंबी ट्रेन 15 मी/से की चाल से एक खंभे को कितने समय में पार करेगी?"
+      },
+      "options": {
+        "en": [
+          "10 s",
+          "6 s",
+          "8 s",
+          "12 s"
+        ],
+        "hi": [
+          "10 से",
+          "6 से",
+          "8 से",
+          "12 से"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "120 / 15 = 8 seconds.",
+        "hi": "120 / 15 = 8 सेकंड।"
+      }
+    },
+    {
+      "id": "upp-c-quant-106",
+      "section": "quant",
+      "topic": "mensuration",
+      "topicName": {
+        "en": "Mensuration",
+        "hi": "क्षेत्रमिति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the perimeter of a rectangle of length 14 cm and breadth 6 cm?",
+        "hi": "14 सेमी लंबाई और 6 सेमी चौड़ाई वाले आयत का परिमाप क्या है?"
+      },
+      "options": {
+        "en": [
+          "20 cm",
+          "40 cm",
+          "84 cm",
+          "36 cm"
+        ],
+        "hi": [
+          "20 सेमी",
+          "40 सेमी",
+          "84 सेमी",
+          "36 सेमी"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "2(14 + 6) = 40 cm.",
+        "hi": "2 × (14 + 6) = 40 सेमी।"
+      }
+    },
+    {
+      "id": "upp-c-quant-107",
+      "section": "quant",
+      "topic": "mensuration",
+      "topicName": {
+        "en": "Mensuration",
+        "hi": "क्षेत्रमिति"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the area of a square whose side is 15 cm?",
+        "hi": "15 सेमी भुजा वाले वर्ग का क्षेत्रफल क्या है?"
+      },
+      "options": {
+        "en": [
+          "225 cm²",
+          "60 cm²",
+          "150 cm²",
+          "196 cm²"
+        ],
+        "hi": [
+          "225 सेमी²",
+          "60 सेमी²",
+          "150 सेमी²",
+          "196 सेमी²"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "15 × 15 = 225 cm².",
+        "hi": "15 × 15 = 225 वर्ग सेमी।"
+      }
+    },
+    {
+      "id": "upp-c-quant-108",
+      "section": "quant",
+      "topic": "mensuration",
+      "topicName": {
+        "en": "Mensuration",
+        "hi": "क्षेत्रमिति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the volume of a cube of side 5 cm?",
+        "hi": "5 सेमी भुजा वाले घन का आयतन क्या है?"
+      },
+      "options": {
+        "en": [
+          "100 cm³",
+          "25 cm³",
+          "150 cm³",
+          "125 cm³"
+        ],
+        "hi": [
+          "100 सेमी³",
+          "25 सेमी³",
+          "150 सेमी³",
+          "125 सेमी³"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "5³ = 125 cm³.",
+        "hi": "5 × 5 × 5 = 125 घन सेमी।"
+      }
+    },
+    {
+      "id": "upp-c-quant-109",
+      "section": "quant",
+      "topic": "mensuration",
+      "topicName": {
+        "en": "Mensuration",
+        "hi": "क्षेत्रमिति"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the area of a circle of radius 7 cm (use π = 22/7)?",
+        "hi": "7 सेमी त्रिज्या वाले वृत्त का क्षेत्रफल क्या है (π = 22/7)?"
+      },
+      "options": {
+        "en": [
+          "168 cm²",
+          "44 cm²",
+          "144 cm²",
+          "154 cm²"
+        ],
+        "hi": [
+          "168 सेमी²",
+          "44 सेमी²",
+          "144 सेमी²",
+          "154 सेमी²"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "(22/7) × 7 × 7 = 154 cm².",
+        "hi": "(22/7) × 49 = 154 वर्ग सेमी।"
+      }
+    },
+    {
+      "id": "upp-c-quant-110",
+      "section": "quant",
+      "topic": "algebra",
+      "topicName": {
+        "en": "Algebra",
+        "hi": "बीजगणित"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "If 3x + 5 = 20, what is x?",
+        "hi": "यदि 3x + 5 = 20 हो, तो x का मान क्या है?"
+      },
+      "options": {
+        "en": [
+          "6",
+          "4",
+          "5",
+          "3"
+        ],
+        "hi": [
+          "6",
+          "4",
+          "5",
+          "3"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "3x = 15 → x = 5.",
+        "hi": "3x = 15 ⇒ x = 5।"
+      }
+    },
+    {
+      "id": "upp-c-quant-111",
+      "section": "quant",
+      "topic": "algebra",
+      "topicName": {
+        "en": "Algebra",
+        "hi": "बीजगणित"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is (12)² − (8)²?",
+        "hi": "(12)² − (8)² का मान क्या है?"
+      },
+      "options": {
+        "en": [
+          "64",
+          "80",
+          "96",
+          "72"
+        ],
+        "hi": [
+          "64",
+          "80",
+          "96",
+          "72"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "(12+8)(12−8) = 20 × 4 = 80.",
+        "hi": "144 − 64 = 80।"
+      }
+    },
+    {
+      "id": "upp-c-quant-112",
+      "section": "quant",
+      "topic": "probability",
+      "topicName": {
+        "en": "Probability",
+        "hi": "प्रायिकता"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "A fair die is rolled. What is the probability of getting an even number?",
+        "hi": "एक निष्पक्ष पासा उछाला जाता है। सम संख्या आने की प्रायिकता क्या है?"
+      },
+      "options": {
+        "en": [
+          "1/2",
+          "1/3",
+          "2/3",
+          "1/6"
+        ],
+        "hi": [
+          "1/2",
+          "1/3",
+          "2/3",
+          "1/6"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Even faces: 2, 4, 6 → 3/6 = 1/2.",
+        "hi": "सम संख्याएँ 2, 4, 6 हैं → 3/6 = 1/2।"
+      }
+    },
+    {
+      "id": "upp-c-quant-113",
+      "section": "quant",
+      "topic": "age",
+      "topicName": {
+        "en": "Age Problems",
+        "hi": "आयु संबंधी प्रश्न"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Sum of ages of father and son is 50 years. Father is 30 years older than son. Son’s age is:",
+        "hi": "पिता और पुत्र की आयु का योग 50 वर्ष है। पिता पुत्र से 30 वर्ष बड़े हैं। पुत्र की आयु क्या है?"
+      },
+      "options": {
+        "en": [
+          "10 years",
+          "12 years",
+          "15 years",
+          "8 years"
+        ],
+        "hi": [
+          "10 वर्ष",
+          "12 वर्ष",
+          "15 वर्ष",
+          "8 वर्ष"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "x + (x + 30) = 50 → 2x = 20 → x = 10.",
+        "hi": "2x + 30 = 50 ⇒ x = 10 वर्ष।"
+      }
+    }
+  ]
+}

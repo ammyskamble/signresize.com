@@ -9,21 +9,37 @@ import ThemeScript from '../../../components/ThemeScript.astro';
 import { getTestsByExam, getExamById } from '../../../data/mock-tests';
 import { MOCK_HUB_SEO_DATA, buildLearningResourceSchema } from '../../../data/mockHubSeoData';
 import MockHubSyllabusFaq from '../../../components/mock-test/MockHubSyllabusFaq.astro';
+import { UpscPrepDashboard } from '../../../components/mock-test/UpscPrepDashboard';
 
 const exam = getExamById('up-police-constable')!;
 const tests = getTestsByExam('up-police-constable');
+const fullMocks = tests.filter((t) => t.slug.includes('full-mock'));
+const sectionals = tests.filter((t) => t.slug.includes('sectional'));
 const categories = exam.categories ?? [];
 const seoEntry = MOCK_HUB_SEO_DATA['up-police-constable'];
 
-const pageTitle = 'UP Police Constable Mock Test 2026–27 Free (150 Qs, 300 Marks, HI/EN) | SignResize';
+// 5 crawlable bilingual sample questions drawn directly from the live bank
+const sampleQuestions = [
+  fullMocks[0]?.questions.find((q) => q.section === 'gk'),
+  fullMocks[0]?.questions.find((q) => q.section === 'hindi'),
+  fullMocks[0]?.questions.find((q) => q.section === 'quant'),
+  fullMocks[1]?.questions.find((q) => q.section === 'gk'),
+  fullMocks[1]?.questions.find((q) => q.section === 'reasoning'),
+].filter((q): q is NonNullable<typeof q> => Boolean(q));
+
+const pageTitle = 'UP Police Constable Mock Test 2026–27 Free (2 Full Mocks + 4 Sectionals, 300 Qs HI/EN) | SignResize';
 const pageDescription =
-  'Free UP Police Constable 2026–27 mock test (PRPB-B-18/2026 · 2,954 posts, closes 10 Jan 2027) in Hindi & English: 150 questions, 300 marks, 120 minutes, +2 / −0.50 negative marking, UP GK, Hindi, Maths & Reasoning with worked solutions. No login.';
+  'Free UP Police Constable 2026–27 mock test series (PRPB-B-18/2026 · 2,954 posts, closes 10 Jan 2027) in Hindi & English: 2 full 150-Q mocks + 4 standalone sectionals (300 unique Qs), +2 / −0.50 negative marking, UP GK, Hindi, Maths & Reasoning with worked solutions. No login.';
 const canonicalUrl = 'https://signresize.in/mock-test/up-police-constable/';
 
 const faqs = [
   {
     q: 'What is the UP Police Constable 2026–27 application deadline and vacancy count?',
     a: 'Per UPPRPB notice PRPB-B (Constable Cadre)-18/2026 on uppbpb.gov.in, applications run from 11 December 2026 to 10 January 2027 (fee adjustment/correction window up to 13 January 2027) for 2,954 posts: Constable Civil Police (2,060) and Constable SSF (894).',
+  },
+  {
+    q: 'How many free UP Police Constable mock tests and questions are available on SignResize?',
+    a: 'SignResize provides 2 full-length 150-question mocks (300 unique bilingual questions total) plus 4 standalone sectional speed tests covering General Knowledge (38Q), General Hindi (37Q), Numerical Ability (38Q), and Reasoning & Mental Aptitude (37Q). All are completely free with no login.',
   },
   {
     q: 'What is the official exam pattern and negative marking for UP Police Constable?',
@@ -115,24 +131,27 @@ const faqs = [
               <span class="inline-flex items-center gap-1 rounded-full bg-amber-100 px-3 py-1 text-xs font-bold text-amber-900 dark:bg-amber-950 dark:text-amber-300">
                 ● Closes 10 Jan 2027 · 2,954 Posts
               </span>
+              <span class="inline-flex items-center gap-1 rounded-full bg-emerald-100 px-3 py-1 text-xs font-bold text-emerald-900 dark:bg-emerald-950 dark:text-emerald-300">
+                300 Unique Qs · 2 Mocks + 4 Sectionals
+              </span>
             </div>
             <h1 class="mt-3 text-2xl font-black text-slate-900 sm:text-4xl dark:text-white">
-              UP Police Constable Mock Test 2026–27 (150 Qs)
+              UP Police Constable Mock Test 2026–27 (300 Qs Bank)
             </h1>
             <p class="mt-1 text-base font-bold text-slate-700 sm:text-lg dark:text-slate-300">
-              यूपी पुलिस कांस्टेबल मॉक टेस्ट 2026–27 — 150 प्रश्न · 300 अंक (निःशुल्क, बिना लॉगिन)
+              यूपी पुलिस कांस्टेबल मॉक टेस्ट 2026–27 — 2 पूर्ण मॉक (150 प्रश्न) + 4 सेक्शनल टेस्ट (निःशुल्क, बिना लॉगिन)
             </p>
             <p class="mt-2 text-xs leading-relaxed text-slate-600 sm:text-sm dark:text-slate-400">
-              Full official pattern: 150 Questions · 300 Marks · 120 Minutes · +2 / −0.50 negative marking · UP Special GK, General Hindi, Maths &amp; Reasoning · Bilingual हिंदी + English with Personalized Study Plan.
+              Full official pattern: 150 Questions · 300 Marks · 120 Minutes · +2 / −0.50 negative marking · UP Special GK, General Hindi, Maths &amp; Reasoning · Bilingual हिंदी + English with Mistake Notebook &amp; Personalized Study Plan.
             </p>
           </div>
-          {tests[0] && (
+          {fullMocks[0] && (
             <div class="flex shrink-0 flex-col gap-2">
               <a
-                href={`/mock-test/up-police-constable/${tests[0].slug}/`}
+                href={`/mock-test/up-police-constable/${fullMocks[0].slug}/`}
                 class="inline-flex items-center justify-center rounded-xl bg-blue-600 px-6 py-3.5 text-sm font-bold text-white shadow-lg transition hover:bg-blue-500 active:scale-95"
               >
-                Start 150-Q Full Mock →
+                Start Mock Test 1 (150Q) →
               </a>
               <a
                 href="/up-police-constable-photo-signature-resize/"
@@ -167,6 +186,80 @@ const faqs = [
               <div class="text-[11px] text-slate-500">Fee Adjustment / Correction</div>
               <div class="font-black text-slate-900 dark:text-white">Up to 13 Jan 2027</div>
             </div>
+          </div>
+        </div>
+
+        {/* Full-Length Mock Tests Grid */}
+        <div class="mt-8">
+          <h2 class="text-lg font-black text-slate-900 dark:text-white">
+            Full-Length Mock Tests (150 Qs · 300 Marks · 120 Min)
+          </h2>
+          <p class="mt-0.5 text-xs text-slate-500">
+            300 completely distinct bilingual questions across Mock Test 1 and Mock Test 2 — zero overlap.
+          </p>
+          <div class="mt-4 grid grid-cols-1 gap-4 md:grid-cols-2">
+            {fullMocks.map((test, idx) => (
+              <div class="flex flex-col justify-between rounded-2xl border-2 border-blue-200 bg-blue-50/30 p-5 transition hover:border-blue-500 dark:border-blue-900/60 dark:bg-blue-950/20">
+                <div>
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span class="rounded-full bg-blue-600 px-2.5 py-0.5 text-[11px] font-bold text-white">
+                      Full Mock {idx + 1}
+                    </span>
+                    <span class="text-[11px] font-bold text-slate-500">
+                      {test.totalQuestions} Qs · {test.totalMarks} Marks · {test.durationMin} Min
+                    </span>
+                  </div>
+                  <h3 class="mt-2.5 text-base font-black text-slate-900 dark:text-white">
+                    {test.title.en}
+                  </h3>
+                  <p class="mt-1 text-xs text-slate-600 dark:text-slate-400">
+                    {test.title.hi}
+                  </p>
+                </div>
+                <div class="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-blue-100 pt-3 dark:border-blue-900/40">
+                  <span class="text-[11px] font-semibold text-emerald-700 dark:text-emerald-400">
+                    +2 / −0.50 · हिंदी + English
+                  </span>
+                  <a
+                    href={`/mock-test/up-police-constable/${test.slug}/`}
+                    class="rounded-xl bg-blue-600 px-4 py-2 text-xs font-bold text-white hover:bg-blue-700"
+                  >
+                    Start Full Mock {idx + 1} →
+                  </a>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Standalone Sectional Speed Tests */}
+        <div class="mt-8">
+          <h2 class="text-lg font-black text-slate-900 dark:text-white">
+            Subject-Wise Sectional Speed Tests (4 Sections)
+          </h2>
+          <p class="mt-0.5 text-xs text-slate-500">
+            Practice one section at a time under timed conditions (+2 / −0.50).
+          </p>
+          <div class="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+            {sectionals.map((sec) => (
+              <a
+                href={`/mock-test/up-police-constable/${sec.slug}/`}
+                class="group flex flex-col justify-between rounded-2xl border border-slate-200 bg-white p-4 transition hover:border-blue-400 hover:shadow-md dark:border-slate-800 dark:bg-slate-900"
+              >
+                <div>
+                  <span class="rounded bg-slate-100 px-2 py-0.5 text-[10px] font-bold text-slate-700 dark:bg-slate-800 dark:text-slate-300">
+                    {sec.totalQuestions} Qs · {sec.durationMin} Min
+                  </span>
+                  <h3 class="mt-2 text-sm font-black text-slate-900 group-hover:text-blue-600 dark:text-white dark:group-hover:text-blue-400">
+                    {sec.title.en.replace('UP Police Constable — ', '').replace('UP Police Constable ', '')}
+                  </h3>
+                  <p class="mt-0.5 text-[11px] text-slate-500">{sec.totalMarks} Marks · +2 / −0.50</p>
+                </div>
+                <span class="mt-3 text-xs font-bold text-blue-600 dark:text-blue-400">
+                  Start Drill →
+                </span>
+              </a>
+            ))}
           </div>
         </div>
 
@@ -206,9 +299,84 @@ const faqs = [
         </div>
       </div>
 
+      {/* Local Performance Dashboard */}
+      <UpscPrepDashboard
+        client:load
+        examId="up-police-constable"
+        examLabel="UP Police Constable"
+        startHint="UP Police Constable Mock Test 1"
+      />
+
+      {/* 5 Crawlable Bilingual Sample Questions */}
+      {sampleQuestions.length > 0 && (
+        <section class="mt-10 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8 dark:border-slate-800 dark:bg-slate-900">
+          <h2 class="text-xl font-black text-slate-900 dark:text-white">
+            Sample Questions from Our 300-Question Bank (हिंदी + English)
+          </h2>
+          <p class="mt-1 text-xs text-slate-500">
+            Original exam-pattern practice questions written for UP Police Constable 2026–27 (not verbatim official PYQs).
+          </p>
+          <div class="mt-5 space-y-4">
+            {sampleQuestions.map((q, idx) => (
+              <details class="group rounded-2xl border border-slate-200 p-4 open:bg-slate-50/70 dark:border-slate-800 dark:open:bg-slate-800/30">
+                <summary class="cursor-pointer list-none">
+                  <div class="flex flex-wrap items-center gap-2 text-[11px] font-bold">
+                    <span class="rounded bg-blue-100 px-2 py-0.5 text-blue-800 dark:bg-blue-950 dark:text-blue-300">
+                      Sample Q{idx + 1} · {q.section.toUpperCase()}
+                    </span>
+                    <span class="text-slate-400">{q.topic}</span>
+                  </div>
+                  <p class="mt-2 text-sm font-bold text-slate-900 dark:text-white">{q.text.en}</p>
+                  <p class="mt-0.5 text-xs text-slate-600 dark:text-slate-400">{q.text.hi}</p>
+                  <ul class="mt-2.5 grid grid-cols-1 gap-1.5 text-xs text-slate-700 sm:grid-cols-2 dark:text-slate-300">
+                    {q.options.en.map((opt, oi) => (
+                      <li class="rounded-lg bg-slate-100/80 px-3 py-1.5 dark:bg-slate-800/60">
+                        <span class="font-bold">{String.fromCharCode(65 + oi)}.</span> {opt} <span class="text-slate-500">/ {q.options.hi[oi]}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  <span class="mt-2 inline-block text-[11px] font-bold text-blue-600 group-open:hidden dark:text-blue-400">
+                    Click to reveal answer &amp; bilingual solution →
+                  </span>
+                </summary>
+                <div class="mt-3 rounded-xl border border-emerald-200 bg-emerald-50/70 p-3 text-xs dark:border-emerald-900/40 dark:bg-emerald-950/20">
+                  <p class="font-bold text-emerald-900 dark:text-emerald-200">
+                    Answer: ({String.fromCharCode(65 + q.answer)}) {q.options.en[q.answer]} / {q.options.hi[q.answer]}
+                  </p>
+                  <p class="mt-1 text-slate-700 dark:text-slate-300">{q.solution.en}</p>
+                  <p class="mt-1 text-slate-600 dark:text-slate-400">{q.solution.hi}</p>
+                </div>
+              </details>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* Official UPPRPB Past Papers & Reference Strip */}
+      <div class="mt-8 rounded-2xl border border-slate-200 bg-slate-100/70 p-5 text-xs dark:border-slate-800 dark:bg-slate-900/60">
+        <div class="flex flex-col justify-between gap-3 sm:flex-row sm:items-center">
+          <div>
+            <h3 class="text-sm font-bold text-slate-900 dark:text-white">
+              Official UPPRPB Notices, Syllabus &amp; Past-Year Question Papers
+            </h3>
+            <p class="mt-0.5 text-slate-600 dark:text-slate-400">
+              All SignResize mocks are original practice questions aligned to the UPPRPB syllabus. Download official question booklets, answer keys, and PRPB-B-18/2026 notices directly from UPPRPB.
+            </p>
+          </div>
+          <a
+            href="https://uppbpb.gov.in/"
+            target="_blank"
+            rel="noopener nofollow"
+            class="inline-flex shrink-0 items-center justify-center rounded-xl border border-slate-300 bg-white px-4 py-2 font-bold text-slate-800 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
+          >
+            Visit uppbpb.gov.in ↗
+          </a>
+        </div>
+      </div>
+
       {/* Reference Cut-offs */}
       {categories.length > 0 && (
-        <div class="mt-10 rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
+        <div class="mt-8 rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900">
           <h3 class="text-sm font-bold text-slate-900 dark:text-white">
             Reference Cut-off Benchmarks (Out of 300 Marks)
           </h3>
@@ -227,7 +395,7 @@ const faqs = [
       )}
 
       {/* FAQ + Resizer Cross-Link */}
-      <div class="mt-10 grid grid-cols-1 gap-4 lg:grid-cols-3">
+      <div class="mt-8 grid grid-cols-1 gap-4 lg:grid-cols-3">
         <div class="rounded-2xl border border-slate-200 bg-white p-6 lg:col-span-2 dark:border-slate-800 dark:bg-slate-900">
           <h3 class="text-sm font-bold text-slate-900 dark:text-white">Frequently Asked Questions</h3>
           <div class="mt-3 space-y-4 text-xs leading-relaxed text-slate-600 dark:text-slate-400">

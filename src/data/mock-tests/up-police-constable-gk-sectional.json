@@ -1,0 +1,1377 @@
+{
+  "id": "up-police-constable-gk-sectional",
+  "slug": "gk-sectional-test",
+  "exam": "up-police-constable",
+  "examTitle": {
+    "en": "UP Police Constable 2026–27 (UPPRPB)",
+    "hi": "यूपी पुलिस कांस्टेबल 2026–27 (UPPRPB)"
+  },
+  "title": {
+    "en": "UP Police Constable General Knowledge & UP GK Sectional (38 Qs)",
+    "hi": "यूपी पुलिस कांस्टेबल सामान्य ज्ञान एवं उ.प्र. जीके सेक्शनल (38 प्रश्न)"
+  },
+  "subtitle": {
+    "en": "38 questions · 76 marks · 25 minutes · +2 / −0.50 · Hindi & English",
+    "hi": "38 प्रश्न · 76 अंक · 25 मिनट · +2 / −0.50 · हिंदी एवं अंग्रेज़ी"
+  },
+  "type": "sectional",
+  "durationMin": 25,
+  "marksPerCorrect": 2,
+  "negativeMark": 0.5,
+  "languages": [
+    "hi",
+    "en"
+  ],
+  "interfaceStyle": "neutral",
+  "brandShort": "UPPRPB",
+  "sections": [
+    {
+      "id": "gk",
+      "name": {
+        "en": "General Knowledge & UP GK",
+        "hi": "सामान्य ज्ञान एवं उ.प्र. जीके"
+      },
+      "questionCount": 38
+    }
+  ],
+  "categories": [
+    {
+      "id": "UR",
+      "label": {
+        "en": "General / UR",
+        "hi": "सामान्य"
+      },
+      "cutoff": 54.2
+    },
+    {
+      "id": "OBC",
+      "label": {
+        "en": "OBC",
+        "hi": "अन्य पिछड़ा वर्ग"
+      },
+      "cutoff": 50.2
+    },
+    {
+      "id": "EWS",
+      "label": {
+        "en": "EWS",
+        "hi": "आर्थिक रूप से कमज़ोर (EWS)"
+      },
+      "cutoff": 47.4
+    },
+    {
+      "id": "SC",
+      "label": {
+        "en": "SC",
+        "hi": "अनुसूचित जाति"
+      },
+      "cutoff": 45.1
+    },
+    {
+      "id": "ST",
+      "label": {
+        "en": "ST",
+        "hi": "अनुसूचित जनजाति"
+      },
+      "cutoff": 37
+    }
+  ],
+  "cutoffNote": {
+    "en": "Proportionally scaled benchmark (out of 76) from the 300-mark reference cut-off.",
+    "hi": "300 अंकों के संदर्भ कट-ऑफ़ से आनुपातिक लक्ष्य (76 में से)।"
+  },
+  "questions": [
+    {
+      "id": "upp-c-gk-001",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the state animal of Uttar Pradesh?",
+        "hi": "उत्तर प्रदेश का राजकीय पशु कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "Swamp Deer (Barasingha)",
+          "Royal Bengal Tiger",
+          "Indian Elephant",
+          "Blackbuck"
+        ],
+        "hi": [
+          "बारहसिंगा",
+          "रॉयल बंगाल टाइगर",
+          "भारतीय हाथी",
+          "काला हिरण"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Barasingha (Swamp Deer) is the state animal of Uttar Pradesh.",
+        "hi": "उत्तर प्रदेश का राजकीय पशु बारहसिंगा है।"
+      }
+    },
+    {
+      "id": "upp-c-gk-002",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which is the state tree of Uttar Pradesh?",
+        "hi": "उत्तर प्रदेश का राजकीय वृक्ष कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "Peepal",
+          "Banyan",
+          "Neem",
+          "Ashoka"
+        ],
+        "hi": [
+          "पीपल",
+          "बरगद",
+          "नीम",
+          "अशोक"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Ashoka (Saraca asoca) is the state tree of UP.",
+        "hi": "अशोक उत्तर प्रदेश का राजकीय वृक्ष है।"
+      }
+    },
+    {
+      "id": "upp-c-gk-003",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which is the state bird of Uttar Pradesh?",
+        "hi": "उत्तर प्रदेश का राजकीय पक्षी कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "Great Indian Bustard",
+          "Indian Peacock",
+          "Sarus Crane",
+          "Kingfisher"
+        ],
+        "hi": [
+          "ग्रेट इंडियन बस्टर्ड",
+          "मोर",
+          "सारस क्रेन",
+          "किंगफिशर"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Sarus Crane is the state bird of Uttar Pradesh.",
+        "hi": "सारस क्रेन उत्तर प्रदेश का राजकीय पक्षी है।"
+      }
+    },
+    {
+      "id": "upp-c-gk-004",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which is the state flower of Uttar Pradesh?",
+        "hi": "उत्तर प्रदेश का राजकीय पुष्प कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "Lotus",
+          "Palash (Flame of the Forest)",
+          "Marigold",
+          "Rose"
+        ],
+        "hi": [
+          "कमल",
+          "पलाश",
+          "गेंदा",
+          "गुलाब"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Palash (Butea monosperma) is the state flower of UP.",
+        "hi": "पलाश (टेसू) उत्तर प्रदेश का राजकीय पुष्प है।"
+      }
+    },
+    {
+      "id": "upp-c-gk-005",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which is the largest district of Uttar Pradesh by geographical area?",
+        "hi": "क्षेत्रफल की दृष्टि से उत्तर प्रदेश का सबसे बड़ा जिला कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "Sonbhadra",
+          "Lakhimpur Kheri",
+          "Hardoi",
+          "Prayagraj"
+        ],
+        "hi": [
+          "सोनभद्र",
+          "लखीमपुर खीरी",
+          "हरदोई",
+          "प्रयागराज"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Lakhimpur Kheri is the largest district of UP by area (about 7,680 sq km).",
+        "hi": "लखीमपुर खीरी क्षेत्रफल की दृष्टि से यूपी का सबसे बड़ा जिला है।"
+      }
+    },
+    {
+      "id": "upp-c-gk-006",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which is the smallest district of Uttar Pradesh by geographical area?",
+        "hi": "क्षेत्रफल की दृष्टि से उत्तर प्रदेश का सबसे छोटा जिला कौन-सा है?"
+      },
+      "options": {
+        "en": [
+          "Hapur",
+          "Bhadohi",
+          "Ghaziabad",
+          "Shamli"
+        ],
+        "hi": [
+          "हापुड़",
+          "भदोही",
+          "गाजियाबाद",
+          "शामली"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Hapur is the smallest district of UP by area (about 660 sq km).",
+        "hi": "हापुड़ क्षेत्रफल की दृष्टि से यूपी का सबसे छोटा जिला है।"
+      }
+    },
+    {
+      "id": "upp-c-gk-007",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which district of UP shares its border with the maximum number of states (four)?",
+        "hi": "उत्तर प्रदेश का कौन-सा जिला सर्वाधिक चार राज्यों की सीमा को स्पर्श करता है?"
+      },
+      "options": {
+        "en": [
+          "Balia",
+          "Saharanpur",
+          "Lalitpur",
+          "Sonbhadra"
+        ],
+        "hi": [
+          "बलिया",
+          "सहारनपुर",
+          "ललितपुर",
+          "सोनभद्र"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Sonbhadra borders MP, Chhattisgarh, Jharkhand, and Bihar.",
+        "hi": "सोनभद्र मध्य प्रदेश, छत्तीसगढ़, झारखंड और बिहार—चार राज्यों की सीमा छूता है।"
+      }
+    },
+    {
+      "id": "upp-c-gk-008",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Where is the only National Park of Uttar Pradesh, Dudhwa National Park, located?",
+        "hi": "उत्तर प्रदेश का एकमात्र राष्ट्रीय उद्यान दुधवा कहाँ स्थित है?"
+      },
+      "options": {
+        "en": [
+          "Bahraich",
+          "Pilibhit",
+          "Lakhimpur Kheri",
+          "Mirzapur"
+        ],
+        "hi": [
+          "बहराइच",
+          "पीलीभीत",
+          "लखीमपुर खीरी",
+          "मिर्जापुर"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Dudhwa National Park is located in Lakhimpur Kheri district.",
+        "hi": "दुधवा राष्ट्रीय उद्यान लखीमपुर खीरी जिले में स्थित है।"
+      }
+    },
+    {
+      "id": "upp-c-gk-009",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which city in UP is famously called the \"Leather City of the World\"?",
+        "hi": "उत्तर प्रदेश के किस शहर को \"लेदर सिटी\" के रूप में जाना जाता है?"
+      },
+      "options": {
+        "en": [
+          "Meerut",
+          "Agra",
+          "Kanpur",
+          "Aligarh"
+        ],
+        "hi": [
+          "मेरठ",
+          "आगरा",
+          "कानपुर",
+          "अलीगढ़"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Kanpur is widely known as India’s leather hub and Manchester of North India.",
+        "hi": "कानपुर चमड़ा उद्योग के कारण लेदर सिटी और उत्तर भारत का मैनचेस्टर कहलाता है।"
+      }
+    },
+    {
+      "id": "upp-c-gk-010",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which city of UP is renowned for locks (Tala Nagari)?",
+        "hi": "ताला नगरी के नाम से उत्तर प्रदेश का कौन-सा शहर प्रसिद्ध है?"
+      },
+      "options": {
+        "en": [
+          "Firozabad",
+          "Aligarh",
+          "Moradabad",
+          "Varanasi"
+        ],
+        "hi": [
+          "फिरोजाबाद",
+          "अलीगढ़",
+          "मुरादाबाद",
+          "वाराणसी"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Aligarh is famous across India for its lock industry.",
+        "hi": "अलीगढ़ अपने ताला उद्योग के लिए प्रसिद्ध है।"
+      }
+    },
+    {
+      "id": "upp-c-gk-011",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which city of UP is famous as \"Brass City\" (Peetal Nagari)?",
+        "hi": "पीतल नगरी के रूप में यूपी का कौन-सा शहर जाना जाता है?"
+      },
+      "options": {
+        "en": [
+          "Moradabad",
+          "Kanpur",
+          "Bareilly",
+          "Jhansi"
+        ],
+        "hi": [
+          "मुरादाबाद",
+          "कानपुर",
+          "बरेली",
+          "झांसी"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Moradabad is globally famous for brass handicrafts.",
+        "hi": "मुरादाबाद पीतल की हस्तकला के लिए विश्व प्रसिद्ध है।"
+      }
+    },
+    {
+      "id": "upp-c-gk-012",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Firozabad in Uttar Pradesh is best known for which industry?",
+        "hi": "उत्तर प्रदेश का फिरोजाबाद शहर किस उद्योग के लिए प्रसिद्ध है?"
+      },
+      "options": {
+        "en": [
+          "Carpets",
+          "Perfume (ittar)",
+          "Sports goods",
+          "Glass & bangles"
+        ],
+        "hi": [
+          "कालीन",
+          "इत्र",
+          "खेल सामग्री",
+          "कांच और चूड़ियाँ"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Firozabad is called Suhag Nagari for its glass bangle industry.",
+        "hi": "फिरोजाबाद कांच की चूड़ियों के उद्योग के लिए प्रसिद्ध है।"
+      }
+    },
+    {
+      "id": "upp-c-gk-013",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Kannauj in Uttar Pradesh is historically famous for producing:",
+        "hi": "उत्तर प्रदेश का कन्नौज ऐतिहासिक रूप से किसके उत्पादन के लिए प्रसिद्ध है?"
+      },
+      "options": {
+        "en": [
+          "Locksmithing",
+          "Brass utensils",
+          "Wooden toys",
+          "Perfume (ittar)"
+        ],
+        "hi": [
+          "ताले",
+          "पीतल के बर्तन",
+          "लकड़ी के खिलौने",
+          "इत्र"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Kannauj is known as the Perfume Capital of India.",
+        "hi": "कन्नौज को भारत की इत्र नगरी कहा जाता है।"
+      }
+    },
+    {
+      "id": "upp-c-gk-014",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Where is the headquarters of the Uttar Pradesh High Court located?",
+        "hi": "उत्तर प्रदेश उच्च न्यायालय (हाई कोर्ट) की मुख्य पीठ कहाँ स्थित है?"
+      },
+      "options": {
+        "en": [
+          "Kanpur",
+          "Lucknow",
+          "Prayagraj",
+          "Varanasi"
+        ],
+        "hi": [
+          "कानपुर",
+          "लखनऊ",
+          "प्रयागराज",
+          "वाराणसी"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The principal seat of Allahabad High Court is at Prayagraj, with a bench at Lucknow.",
+        "hi": "इलाहाबाद उच्च न्यायालय की मुख्य पीठ प्रयागराज में है (खंडपीठ लखनऊ)।"
+      }
+    },
+    {
+      "id": "upp-c-gk-015",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "How many Lok Sabha seats does Uttar Pradesh have?",
+        "hi": "उत्तर प्रदेश में लोकसभा की कुल कितनी सीटें हैं?"
+      },
+      "options": {
+        "en": [
+          "75",
+          "80",
+          "84",
+          "78"
+        ],
+        "hi": [
+          "75",
+          "80",
+          "84",
+          "78"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "UP sends 80 MPs to the Lok Sabha and 31 MPs to the Rajya Sabha.",
+        "hi": "उत्तर प्रदेश से लोकसभा में 80 और राज्यसभा में 31 सांसद चुने जाते हैं।"
+      }
+    },
+    {
+      "id": "upp-c-gk-016",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "How many districts are there in Uttar Pradesh?",
+        "hi": "उत्तर प्रदेश में कुल कितने जिले हैं?"
+      },
+      "options": {
+        "en": [
+          "75",
+          "72",
+          "78",
+          "70"
+        ],
+        "hi": [
+          "75",
+          "72",
+          "78",
+          "70"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Uttar Pradesh is divided into 18 divisions and 75 districts.",
+        "hi": "उत्तर प्रदेश में 18 मंडल और 75 जिले हैं।"
+      }
+    },
+    {
+      "id": "upp-c-gk-017",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Where is the famous classical dance \"Kathak\" institution Bhatkhande Culture University located?",
+        "hi": "भातखंडे संस्कृति विश्वविद्यालय (कथक व शास्त्रीय संगीत) कहाँ स्थित है?"
+      },
+      "options": {
+        "en": [
+          "Lucknow",
+          "Varanasi",
+          "Agra",
+          "Mathura"
+        ],
+        "hi": [
+          "लखनऊ",
+          "वाराणसी",
+          "आगरा",
+          "मथुरा"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Bhatkhande Culture University is located in Lucknow.",
+        "hi": "भातखंडे संस्कृति विश्वविद्यालय लखनऊ में स्थित है।"
+      }
+    },
+    {
+      "id": "upp-c-gk-018",
+      "section": "gk",
+      "topic": "up-gk",
+      "topicName": {
+        "en": "UP Special GK",
+        "hi": "उ.प्र. सामान्य ज्ञान"
+      },
+      "difficulty": "hard",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "The Chauri Chaura incident (4 February 1922) occurred in which district of UP?",
+        "hi": "चौरी-चौरा कांड (4 फरवरी 1922) उत्तर प्रदेश के किस जिले में हुआ था?"
+      },
+      "options": {
+        "en": [
+          "Ballia",
+          "Deoria",
+          "Basti",
+          "Gorakhpur"
+        ],
+        "hi": [
+          "बलिया",
+          "देवरिया",
+          "बस्ती",
+          "गोरखपुर"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Chauri Chaura is in Gorakhpur district; it led to the withdrawal of Non-Cooperation.",
+        "hi": "चौरी-चौरा गोरखपुर जिले में है, जिसके बाद असहयोग आंदोलन स्थगित हुआ।"
+      }
+    },
+    {
+      "id": "upp-c-gk-019",
+      "section": "gk",
+      "topic": "history",
+      "topicName": {
+        "en": "Indian History",
+        "hi": "भारतीय इतिहास"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Who founded the Arya Samaj in 1875?",
+        "hi": "1875 में आर्य समाज की स्थापना किसने की थी?"
+      },
+      "options": {
+        "en": [
+          "Raja Ram Mohan Roy",
+          "Swami Vivekananda",
+          "Swami Dayananda Saraswati",
+          "Jyotirao Phule"
+        ],
+        "hi": [
+          "राजा राममोहन राय",
+          "स्वामी विवेकानंद",
+          "स्वामी दयानंद सरस्वती",
+          "ज्योतिराव फुले"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Swami Dayananda Saraswati founded Arya Samaj in Bombay in 1875.",
+        "hi": "स्वामी दयानंद सरस्वती ने 1875 में बम्बई में आर्य समाज की स्थापना की।"
+      }
+    },
+    {
+      "id": "upp-c-gk-020",
+      "section": "gk",
+      "topic": "history",
+      "topicName": {
+        "en": "Indian History",
+        "hi": "भारतीय इतिहास"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Who gave the slogan \"Swaraj is my birthright and I shall have it\"?",
+        "hi": "\"स्वराज मेरा जन्मसिद्ध अधिकार है और मैं इसे लेकर रहूँगा\" का नारा किसने दिया?"
+      },
+      "options": {
+        "en": [
+          "Lala Lajpat Rai",
+          "Bal Gangadhar Tilak",
+          "Subhas Chandra Bose",
+          "Mahatma Gandhi"
+        ],
+        "hi": [
+          "लाला लाजपत राय",
+          "बाल गंगाधर तिलक",
+          "सुभाष चंद्र बोस",
+          "महात्मा गांधी"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Bal Gangadhar Tilak popularized this slogan during the Home Rule movement.",
+        "hi": "बाल गंगाधर तिलक ने यह प्रसिद्ध नारा दिया था।"
+      }
+    },
+    {
+      "id": "upp-c-gk-021",
+      "section": "gk",
+      "topic": "history",
+      "topicName": {
+        "en": "Indian History",
+        "hi": "भारतीय इतिहास"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "The First Battle of Panipat (1526) was fought between Babur and:",
+        "hi": "पानीपत का प्रथम युद्ध (1526) बाबर और किसके बीच लड़ा गया था?"
+      },
+      "options": {
+        "en": [
+          "Rana Sanga",
+          "Ibrahim Lodi",
+          "Hemu",
+          "Sikandar Lodi"
+        ],
+        "hi": [
+          "राणा सांगा",
+          "इब्राहिम लोदी",
+          "हेमू",
+          "सिकंदर लोदी"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Babur defeated Ibrahim Lodi in 1526, establishing the Mughal Empire.",
+        "hi": "1526 में बाबर ने इब्राहिम लोदी को हराकर मुगल साम्राज्य की नींव रखी।"
+      }
+    },
+    {
+      "id": "upp-c-gk-022",
+      "section": "gk",
+      "topic": "history",
+      "topicName": {
+        "en": "Indian History",
+        "hi": "भारतीय इतिहास"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Where did Gautama Buddha deliver his first sermon (Dhammachakkappavattana)?",
+        "hi": "गौतम बुद्ध ने अपना प्रथम उपदेश कहाँ दिया था?"
+      },
+      "options": {
+        "en": [
+          "Sarnath",
+          "Bodh Gaya",
+          "Lumbini",
+          "Kushinagar"
+        ],
+        "hi": [
+          "सारनाथ",
+          "बोधगया",
+          "लुंबिनी",
+          "कुशीनगर"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Buddha delivered his first sermon at Sarnath near Varanasi, UP.",
+        "hi": "बुद्ध ने वाराणसी के पास सारनाथ में अपना प्रथम उपदेश दिया था।"
+      }
+    },
+    {
+      "id": "upp-c-gk-023",
+      "section": "gk",
+      "topic": "polity",
+      "topicName": {
+        "en": "Indian Polity",
+        "hi": "भारतीय राजव्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which Article of the Indian Constitution abolishes Untouchability?",
+        "hi": "भारतीय संविधान का कौन-सा अनुच्छेद अस्पृश्यता का उन्मूलन करता है?"
+      },
+      "options": {
+        "en": [
+          "Article 21",
+          "Article 14",
+          "Article 19",
+          "Article 17"
+        ],
+        "hi": [
+          "अनुच्छेद 21",
+          "अनुच्छेद 14",
+          "अनुच्छेद 19",
+          "अनुच्छेद 17"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Article 17 abolishes untouchability and forbids its practice in any form.",
+        "hi": "अनुच्छेद 17 अस्पृश्यता का अंत करता है और इसका आचरण निषिद्ध करता है।"
+      }
+    },
+    {
+      "id": "upp-c-gk-024",
+      "section": "gk",
+      "topic": "polity",
+      "topicName": {
+        "en": "Indian Polity",
+        "hi": "भारतीय राजव्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the minimum age required to become a member of the Lok Sabha?",
+        "hi": "लोकसभा सदस्य बनने के लिए न्यूनतम आयु कितनी होनी चाहिए?"
+      },
+      "options": {
+        "en": [
+          "30 years",
+          "21 years",
+          "25 years",
+          "35 years"
+        ],
+        "hi": [
+          "30 वर्ष",
+          "21 वर्ष",
+          "25 वर्ष",
+          "35 वर्ष"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Minimum age is 25 for Lok Sabha, 30 for Rajya Sabha, and 35 for President.",
+        "hi": "लोकसभा के लिए न्यूनतम आयु 25 वर्ष है।"
+      }
+    },
+    {
+      "id": "upp-c-gk-025",
+      "section": "gk",
+      "topic": "polity",
+      "topicName": {
+        "en": "Indian Polity",
+        "hi": "भारतीय राजव्यवस्था"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which Constitutional Amendment introduced the Panchayati Raj system (Part IX)?",
+        "hi": "किस संविधान संशोधन द्वारा पंचायती राज व्यवस्था (भाग IX) जोड़ी गई?"
+      },
+      "options": {
+        "en": [
+          "42nd Amendment, 1976",
+          "74th Amendment, 1992",
+          "73rd Amendment, 1992",
+          "86th Amendment, 2002"
+        ],
+        "hi": [
+          "42वाँ संशोधन, 1976",
+          "74वाँ संशोधन, 1992",
+          "73वाँ संशोधन, 1992",
+          "86वाँ संशोधन, 2002"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "The 73rd Amendment Act 1992 gave constitutional status to Panchayati Raj.",
+        "hi": "73वें संविधान संशोधन अधिनियम 1992 द्वारा पंचायती राज को संवैधानिक दर्जा मिला।"
+      }
+    },
+    {
+      "id": "upp-c-gk-026",
+      "section": "gk",
+      "topic": "polity",
+      "topicName": {
+        "en": "Indian Polity",
+        "hi": "भारतीय राजव्यवस्था"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Who is the ex-officio Chairman of the Rajya Sabha?",
+        "hi": "राज्यसभा का पदेन सभापति कौन होता है?"
+      },
+      "options": {
+        "en": [
+          "President of India",
+          "Vice-President of India",
+          "Speaker of Lok Sabha",
+          "Prime Minister"
+        ],
+        "hi": [
+          "भारत के राष्ट्रपति",
+          "भारत के उपराष्ट्रपति",
+          "लोकसभा अध्यक्ष",
+          "प्रधानमंत्री"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Under Article 64, the Vice-President is ex-officio Chairman of Rajya Sabha.",
+        "hi": "अनुच्छेद 64 के अनुसार उपराष्ट्रपति राज्यसभा के पदेन सभापति होते हैं।"
+      }
+    },
+    {
+      "id": "upp-c-gk-027",
+      "section": "gk",
+      "topic": "polity",
+      "topicName": {
+        "en": "Indian Polity",
+        "hi": "भारतीय राजव्यवस्था"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which Article empowers the President to proclaim a Financial Emergency?",
+        "hi": "कौन-सा अनुच्छेद राष्ट्रपति को वित्तीय आपातकाल घोषित करने की शक्ति देता है?"
+      },
+      "options": {
+        "en": [
+          "Article 360",
+          "Article 352",
+          "Article 356",
+          "Article 368"
+        ],
+        "hi": [
+          "अनुच्छेद 360",
+          "अनुच्छेद 352",
+          "अनुच्छेद 356",
+          "अनुच्छेद 368"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Art. 352 = National Emergency, Art. 356 = President’s Rule, Art. 360 = Financial Emergency.",
+        "hi": "अनुच्छेद 360 वित्तीय आपातकाल से संबंधित है।"
+      }
+    },
+    {
+      "id": "upp-c-gk-028",
+      "section": "gk",
+      "topic": "polity",
+      "topicName": {
+        "en": "Indian Polity",
+        "hi": "भारतीय राजव्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Who administers the oath of office to the President of India?",
+        "hi": "भारत के राष्ट्रपति को पद की शपथ कौन दिलाता है?"
+      },
+      "options": {
+        "en": [
+          "Speaker of Lok Sabha",
+          "Vice-President",
+          "Prime Minister",
+          "Chief Justice of India"
+        ],
+        "hi": [
+          "लोकसभा अध्यक्ष",
+          "उपराष्ट्रपति",
+          "प्रधानमंत्री",
+          "भारत के मुख्य न्यायाधीश"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "Under Article 60, the CJI administers the oath to the President.",
+        "hi": "अनुच्छेद 60 के अनुसार मुख्य न्यायाधीश राष्ट्रपति को शपथ दिलाते हैं।"
+      }
+    },
+    {
+      "id": "upp-c-gk-029",
+      "section": "gk",
+      "topic": "geography",
+      "topicName": {
+        "en": "Geography",
+        "hi": "भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which is the longest river flowing entirely within India?",
+        "hi": "भारत में बहने वाली सबसे लंबी नदी कौन-सी है?"
+      },
+      "options": {
+        "en": [
+          "Krishna",
+          "Yamuna",
+          "Godavari",
+          "Ganga"
+        ],
+        "hi": [
+          "कृष्णा",
+          "यमुना",
+          "गोदावरी",
+          "गंगा"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "The Ganga (~2,525 km) is the longest river flowing in India.",
+        "hi": "गंगा (~2,525 किमी) भारत की सबसे लंबी नदी है।"
+      }
+    },
+    {
+      "id": "upp-c-gk-030",
+      "section": "gk",
+      "topic": "geography",
+      "topicName": {
+        "en": "Geography",
+        "hi": "भूगोल"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "At which place do the Ganga, Yamuna, and mythical Saraswati meet (Triveni Sangam)?",
+        "hi": "गंगा, यमुना और सरस्वती का त्रिवेणी संगम कहाँ स्थित है?"
+      },
+      "options": {
+        "en": [
+          "Varanasi",
+          "Haridwar",
+          "Prayagraj",
+          "Kanpur"
+        ],
+        "hi": [
+          "वाराणसी",
+          "हरिद्वार",
+          "प्रयागराज",
+          "कानपुर"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "Triveni Sangam is located in Prayagraj, Uttar Pradesh.",
+        "hi": "त्रिवेणी संगम उत्तर प्रदेश के प्रयागराज में है।"
+      }
+    },
+    {
+      "id": "upp-c-gk-031",
+      "section": "gk",
+      "topic": "geography",
+      "topicName": {
+        "en": "Geography",
+        "hi": "भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "The Tropic of Cancer passes through how many Indian states?",
+        "hi": "कर्क रेखा भारत के कितने राज्यों से होकर गुजरती है?"
+      },
+      "options": {
+        "en": [
+          "7",
+          "8",
+          "9",
+          "6"
+        ],
+        "hi": [
+          "7",
+          "8",
+          "9",
+          "6"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram (8 states).",
+        "hi": "कर्क रेखा भारत के 8 राज्यों से होकर गुजरती है।"
+      }
+    },
+    {
+      "id": "upp-c-gk-032",
+      "section": "gk",
+      "topic": "geography",
+      "topicName": {
+        "en": "Geography",
+        "hi": "भूगोल"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which strait separates India from Sri Lanka?",
+        "hi": "कौन-सी जलडमरूमध्य भारत को श्रीलंका से अलग करती है?"
+      },
+      "options": {
+        "en": [
+          "Palk Strait",
+          "Malacca Strait",
+          "Bering Strait",
+          "Hormuz Strait"
+        ],
+        "hi": [
+          "पाक जलडमरूमध्य",
+          "मलक्का जलडमरूमध्य",
+          "बेरिंग जलडमरूमध्य",
+          "होर्मुज जलडमरूमध्य"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Palk Strait and Gulf of Mannar separate India and Sri Lanka.",
+        "hi": "पाक जलडमरूमध्य भारत और श्रीलंका को अलग करता है।"
+      }
+    },
+    {
+      "id": "upp-c-gk-033",
+      "section": "gk",
+      "topic": "economy",
+      "topicName": {
+        "en": "Economy",
+        "hi": "अर्थव्यवस्था"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the currency of Japan?",
+        "hi": "जापान की मुद्रा क्या है?"
+      },
+      "options": {
+        "en": [
+          "Yen",
+          "Won",
+          "Yuan",
+          "Ringgit"
+        ],
+        "hi": [
+          "येन",
+          "वॉन",
+          "युआन",
+          "रिंगिट"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "Japanese Yen (JPY) is the official currency of Japan.",
+        "hi": "येन जापान की आधिकारिक मुद्रा है।"
+      }
+    },
+    {
+      "id": "upp-c-gk-034",
+      "section": "gk",
+      "topic": "economy",
+      "topicName": {
+        "en": "Economy",
+        "hi": "अर्थव्यवस्था"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Where is the headquarters of the Reserve Bank of India (RBI) located?",
+        "hi": "भारतीय रिजर्व बैंक (RBI) का मुख्यालय कहाँ स्थित है?"
+      },
+      "options": {
+        "en": [
+          "Chennai",
+          "New Delhi",
+          "Kolkata",
+          "Mumbai"
+        ],
+        "hi": [
+          "चेन्नई",
+          "नई दिल्ली",
+          "कोलकाता",
+          "मुंबई"
+        ]
+      },
+      "answer": 3,
+      "solution": {
+        "en": "RBI was established in 1935 and its headquarters moved to Mumbai in 1937.",
+        "hi": "RBI का मुख्यालय मुंबई में स्थित है।"
+      }
+    },
+    {
+      "id": "upp-c-gk-035",
+      "section": "gk",
+      "topic": "economy",
+      "topicName": {
+        "en": "Economy",
+        "hi": "अर्थव्यवस्था"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "GST (Goods and Services Tax) was implemented across India from which date?",
+        "hi": "भारत में जीएसटी (GST) किस तिथि से लागू किया गया था?"
+      },
+      "options": {
+        "en": [
+          "1 January 2018",
+          "1 April 2017",
+          "1 July 2017",
+          "1 July 2016"
+        ],
+        "hi": [
+          "1 जनवरी 2018",
+          "1 अप्रैल 2017",
+          "1 जुलाई 2017",
+          "1 जुलाई 2016"
+        ]
+      },
+      "answer": 2,
+      "solution": {
+        "en": "GST rolled out nationwide on 1 July 2017 via the 101st Amendment Act.",
+        "hi": "GST 1 जुलाई 2017 से पूरे भारत में लागू हुआ।"
+      }
+    },
+    {
+      "id": "upp-c-gk-036",
+      "section": "gk",
+      "topic": "science",
+      "topicName": {
+        "en": "General Science",
+        "hi": "सामान्य विज्ञान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the chemical symbol of Gold?",
+        "hi": "सोने (Gold) का रासायनिक प्रतीक क्या है?"
+      },
+      "options": {
+        "en": [
+          "Ag",
+          "Au",
+          "Gd",
+          "Fe"
+        ],
+        "hi": [
+          "Ag",
+          "Au",
+          "Gd",
+          "Fe"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "Au comes from Latin \"aurum\"; Ag is Silver, Fe is Iron.",
+        "hi": "सोने का प्रतीक Au (लैटिन Aurum) है।"
+      }
+    },
+    {
+      "id": "upp-c-gk-037",
+      "section": "gk",
+      "topic": "science",
+      "topicName": {
+        "en": "General Science",
+        "hi": "सामान्य विज्ञान"
+      },
+      "difficulty": "easy",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "Which vitamin is synthesized in human skin by sunlight?",
+        "hi": "सूर्य के प्रकाश से मानव त्वचा में किस विटामिन का संश्लेषण होता है?"
+      },
+      "options": {
+        "en": [
+          "Vitamin C",
+          "Vitamin D",
+          "Vitamin A",
+          "Vitamin K"
+        ],
+        "hi": [
+          "विटामिन C",
+          "विटामिन D",
+          "विटामिन A",
+          "विटामिन K"
+        ]
+      },
+      "answer": 1,
+      "solution": {
+        "en": "UV-B rays trigger synthesis of Vitamin D (cholecalciferol).",
+        "hi": "धूप की UV-B किरणों से त्वचा में विटामिन D बनता है।"
+      }
+    },
+    {
+      "id": "upp-c-gk-038",
+      "section": "gk",
+      "topic": "current",
+      "topicName": {
+        "en": "Current Affairs & Law",
+        "hi": "समसामयिकी एवं कानून"
+      },
+      "difficulty": "moderate",
+      "pyqStyle": "UP Police Constable (UPPRPB) style",
+      "text": {
+        "en": "What is the national emergency police helpline number across India (including UP)?",
+        "hi": "पूरे भारत (उ.प्र. सहित) में एकीकृत पुलिस आपातकालीन हेल्पलाइन नंबर क्या है?"
+      },
+      "options": {
+        "en": [
+          "112",
+          "109",
+          "108",
+          "101"
+        ],
+        "hi": [
+          "112",
+          "109",
+          "108",
+          "101"
+        ]
+      },
+      "answer": 0,
+      "solution": {
+        "en": "112 is the pan-India single emergency response number (UP Dial-112).",
+        "hi": "112 पूरे देश में एकीकृत आपातकालीन सहायता नंबर है।"
+      }
+    }
+  ]
+}

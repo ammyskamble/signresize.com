@@ -482,6 +482,13 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
           reasoning: { href: '/mock-test/upsc-prelims/csat-paper-2-mock-test-1/', en: 'CSAT Mini-Mock (20Q)', hi: 'CSAT मिनी-मॉक (20Q)' },
         };
 
+        const upPoliceSectionLinks: Record<string, { href: string; en: string; hi: string }> = {
+          gk: { href: '/mock-test/up-police-constable/gk-sectional-test/', en: 'GK Sectional (38Q)', hi: 'सामान्य ज्ञान सेक्शनल (38Q)' },
+          hindi: { href: '/mock-test/up-police-constable/general-hindi-sectional-test/', en: 'General Hindi Sectional (37Q)', hi: 'सामान्य हिंदी सेक्शनल (37Q)' },
+          quant: { href: '/mock-test/up-police-constable/numerical-ability-sectional-test/', en: 'Maths Sectional (38Q)', hi: 'गणित सेक्शनल (38Q)' },
+          reasoning: { href: '/mock-test/up-police-constable/reasoning-aptitude-sectional-test/', en: 'Reasoning Sectional (37Q)', hi: 'तर्कशक्ति सेक्शनल (37Q)' },
+        };
+
         const sortedWeakSections = [...result.sections]
           .filter((s) => s.marksScored < s.maxMarks)
           .sort((a, b) => (a.maxMarks > 0 ? a.marksScored / a.maxMarks : 0) - (b.maxMarks > 0 ? b.marksScored / b.maxMarks : 0));
@@ -493,7 +500,13 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
                 .filter((x): x is { href: string; en: string; hi: string } => Boolean(x))
                 .filter((x, idx, arr) => arr.findIndex((y) => y.href === x.href) === idx)
                 .slice(0, 2)
-            : [];
+            : manifest.exam === 'up-police-constable'
+              ? sortedWeakSections
+                  .map((s) => upPoliceSectionLinks[s.sectionId])
+                  .filter((x): x is { href: string; en: string; hi: string } => Boolean(x))
+                  .filter((x, idx, arr) => arr.findIndex((y) => y.href === x.href) === idx)
+                  .slice(0, 2)
+              : [];
 
         const negTip =
           result.incorrect === 0
@@ -563,7 +576,7 @@ export const MockTestResult: React.FC<MockTestResultProps> = ({
                   {tr(lang, 'How to Improve Your Score Next Attempt', 'अगले प्रयास में स्कोर कैसे बढ़ाएँ', 'पुढील प्रयत्नात गुण कसे वाढवाल')}
                 </h2>
               </div>
-              {(manifest.exam === 'upsc-prelims' || manifest.exam === 'mpsc-rajyaseva') && (
+              {(manifest.exam === 'upsc-prelims' || manifest.exam === 'mpsc-rajyaseva' || manifest.exam === 'up-police-constable') && (
                 <a
                   href={`${hubHref(manifest)}#prep-tracker`}
                   className="rounded-lg border border-indigo-200 bg-white px-3 py-1.5 text-xs font-bold text-indigo-700 hover:bg-indigo-50 dark:border-indigo-800 dark:bg-slate-900 dark:text-indigo-300"
