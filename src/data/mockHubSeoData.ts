@@ -255,7 +255,7 @@ export const MOCK_HUB_SEO_DATA: Record<string, MockHubSeoEntry> = {
       { subject: 'Geography & Freedom Struggle History', questionsOrWeight: '30–40% of GK', keyTopics: 'Channels & Straits, River Basins, Monsoons, Indus Valley, 1942 Quit India & Movements' },
     ],
     faqs: [
-      { q: 'When do UPSC NDA I & CDS I 2027 applications close?', a: 'UPSC Notice 3/2027-NDA-I (394 posts) and 4/2027-CDS-I (451 posts) close on 22 December 2026 at 6:00 PM; both exams run on 11 April 2027.' },
+      { q: 'When did UPSC NDA I & CDS I 2027 applications close?', a: 'UPSC Notice 3/2027-NDA-I (394 posts) and 4/2027-CDS-I (451 posts) closed on 22 December 2026 at 6:00 PM; both exams run on 11 April 2027.' },
       { q: 'Does UPSC NDA & CDS deduct marks for wrong answers?', a: 'Yes, UPSC deducts one-third (1/3) of the marks assigned to a question for every wrong answer.' },
       { q: 'Where can I format my NDA/CDS photo and 3 stacked black-ink signatures?', a: 'Use SignResize’s dedicated NDA Photo, CDS Photo, and UPSC Triple-Signature Resizers.' },
     ],

@@ -147,7 +147,7 @@ export default function ChatBot({ initialOpen = false }: { initialOpen?: boolean
     // NDA / CDS (UPSC Defence)
     if (q.includes('nda') || q.includes('cds')) {
       return {
-        text: '🎖️ **UPSC NDA I & CDS I 2027 Upload Prep (Window Opens 2 Dec 2026):**\n\n• **Signature:** 20 KB to 100 KB JPG (400×400 px square prep; recent upsconline CAF instructions use 3 vertical black-ink signatures on one white sheet)\n• **Passport Photo:** 20 KB to 200 KB JPG (white/light background, ~75% face visibility) + live webcam/QR capture\n• **Schedule:** Notification 2 Dec 2026 · Apply by 22 Dec 2026 · Exam 11 Apr 2027.',
+        text: '🎖️ **UPSC NDA I & CDS I 2027 Upload Prep (Applications closed 22 Dec 2026):**\n\n• **Signature:** 20 KB to 100 KB JPG (400×400 px square prep; recent upsconline CAF instructions use 3 vertical black-ink signatures on one white sheet)\n• **Passport Photo:** 20 KB to 200 KB JPG (white/light background, ~75% face visibility) + live webcam/QR capture\n• **Schedule:** Applications 2–22 Dec 2026 (closed) · Exam 11 Apr 2027.',
         action: { label: '🚀 Open NDA Signature Resizer', url: '/nda-signature-resize/' }
       };
     }

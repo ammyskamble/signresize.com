@@ -680,7 +680,7 @@ export const examsMetadata: Record<string, ExamInfo> = {
       hi: 'यूपीएससी एनडीए-I एवं सीडीएस-I 2027 (रक्षा सामान्य ज्ञान)',
     },
     authority: 'Union Public Service Commission (UPSC)',
-    officialNotice: 'Notice 3/2027-NDA-I & 4/2027-CDS-I · Closes 22 Dec 2026',
+    officialNotice: 'Notice 3/2027-NDA-I & 4/2027-CDS-I · Applications closed 22 Dec 2026 · Exam 11 Apr 2027',
     badge: 'UPSC Defence',
     description: {
       en: 'Free bilingual General Studies & Science diagnostic mock for UPSC NDA & NA (I) and CDS (I) 2027 (Exam 11 Apr 2027). Features -1/3 negative marking and worked solutions without login.',
