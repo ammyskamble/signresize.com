@@ -590,17 +590,17 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
       }
     ]
   },
-  // NTA NEET, JEE Main, CUET
+  // NTA NEET & CUET (JEE Main moved to dedicated 10–100 KB tool)
   {
     slug: 'nta-neet-jee-signature-resize',
     presetId: 'nta-neet-jee',
-    pageTitle: 'NTA Signature Resize (NEET, JEE Main, CUET) 4 to 30 KB - SignResize',
-    metaDescription: 'Resize signature for NTA NEET UG/PG, JEE Main, and CUET exams. Format to 140x60 px (3.5x1.5 cm), 4 KB to 30 KB JPG, running handwriting in black ink on white paper.',
-    keywords: 'nta signature resize, neet signature resize 4 to 30 kb, jee main signature size, cuet signature format, nta signature upload, neet 2026 signature resizer',
-    h1: 'NTA Signature Resize & Compressor (NEET, JEE Main, CUET)',
-    subheading: 'Exact 3.5×1.5 cm (140×60 px) dimensions with 4 KB to 30 KB bounds for NEET UG / legacy NTA portals (for JEE Main 2027, use 10–100 KB on our 275×118 px JEE Main Signature Resizer).',
+    pageTitle: 'NTA NEET & CUET Signature Resize (4 to 30 KB) — Use 10–100 KB for JEE Main 2027',
+    metaDescription: 'Resize signature for NTA NEET UG/PG and CUET exams to 140x60 px (3.5x1.5 cm), 4 KB to 30 KB JPG in black ink. Applying for JEE Main 2027? Use our dedicated 10–100 KB JEE Main Signature Resizer.',
+    keywords: 'nta signature resize, neet signature resize 4 to 30 kb, cuet signature format, nta signature upload, neet 2027 signature resizer',
+    h1: 'NTA Signature Resize & Compressor (NEET UG & CUET · 4–30 KB)',
+    subheading: '4 KB to 30 KB (140×60 px / 3.5×1.5 cm) for NEET UG, CUET & legacy NTA portals. ⚠️ For JEE Main 2027 (Session 1 & 2), the bulletin requires 10–100 KB JPG — use /jee-main-signature-resize/ instead.',
     authority: 'National Testing Agency (NTA)',
-    targetExams: 'NEET UG, NEET PG, JEE Main Session 1 & 2, JEE Advanced, CUET UG & PG, CMAT, GPAT',
+    targetExams: 'NEET UG, NEET PG, CUET UG & PG, CMAT, GPAT (NOT JEE Main 2027 — JEE Main requires 10–100 KB)',
     widthPx: 140,
     heightPx: 60,
     widthCm: 3.5,
@@ -611,17 +611,22 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     dpi: 200,
     ink: 'Black Ink Ballpoint Pen Only',
     aspectRatioLabel: '7:3 (~140×60 px)',
-    strictNotice: 'NTA notifications strictly declare that signatures in CAPITAL / BLOCK LETTERS will be rejected. Signatures must be in running natural handwriting.',
+    relatedTools: ['jee-main-photo-signature-resize', 'jee-main-signature-resize', 'neet-photo-resize', 'cuet-signature-resize'],
+    strictNotice: 'Important: This 4–30 KB preset is for NEET UG / legacy NTA forms ONLY. JEE Main 2027 requires 10–100 KB JPG/JPEG (Bulletin Pages 8–9) — do NOT upload a 4–9 KB file to jeemain.nta.nic.in. Signatures in CAPITAL/BLOCK LETTERS are rejected.',
     tips: [
-      'Sign with a black ballpoint pen on pure white paper.',
+      'Applying for JEE Main 2027 Session 2? Switch immediately to our JEE Main Photo & Signature Resizer (10–100 KB signature, 10–200 KB photo).',
+      'For NEET UG / CUET: sign with a black ballpoint pen on pure white paper.',
       'Crop tightly so signature covers 70% to 80% of the box without touching borders.',
-      'Maintain the file size strictly between 4.0 KB and 30.0 KB.',
-      'Use the Clean White Paper filter to eliminate smartphone camera shadows.'
+      'Maintain the file size strictly between 4.0 KB and 30.0 KB (for NEET UG / legacy NTA portals).'
     ],
     faqs: [
       {
-        q: 'What is the official signature size for NEET UG and JEE Main?',
-        a: 'For NEET UG / legacy NTA forms, the 4 KB to 30 KB (3.5 × 1.5 cm, ~140 × 60 px) JPG rule applies. However, the live NTA JEE (Main) 2027 Information Bulletin (Page 9) requires 10 KB to 100 KB JPG/JPEG — use our dedicated /jee-main-signature-resize/ tool for JEE Main.'
+        q: 'Can I use this 4–30 KB tool for JEE Main 2027?',
+        a: 'No. The official NTA JEE (Main) 2027 Information Bulletin (Pages 8–9) requires 10 KB to 100 KB JPG/JPEG for signatures. Files below 10 KB fail portal validation on jeemain.nta.nic.in. Use /jee-main-signature-resize/ or /jee-main-photo-signature-resize/ for JEE Main 2027.'
+      },
+      {
+        q: 'What is the official signature size for NEET UG?',
+        a: 'For NEET UG / legacy NTA forms, the 4 KB to 30 KB (3.5 × 1.5 cm, ~140 × 60 px) JPG rule applies in running black-ink handwriting on white paper.'
       },
       {
         q: 'Can I upload a blue ink signature for NTA exams?',
@@ -1721,13 +1726,13 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     slug: 'nda-signature-resize',
     presetId: 'nda-signature',
     pageTitle: 'NDA I 2027 Signature Resize 20–100 KB (Triple Sign, 394 Posts) — SignResize',
-    metaDescription: 'UPSC NDA & NA (I) 2027 (Notice 3/2027-NDA-I, 394 posts, closes 22 Dec 2026 6 PM): resize triple black-ink vertical signature to 20–100 KB JPG (350–500 px), saved as signature.jpg for upsconline.nic.in.',
+    metaDescription: 'UPSC NDA & NA (I) 2027 (Notice 3/2027-NDA-I, 394 posts, closed 22 Dec 2026 6 PM; exam 11 Apr 2027): resize triple black-ink vertical signature to 20–100 KB JPG (350–500 px), saved as signature.jpg for upsconline.nic.in.',
     keywords: 'nda signature resize, nda 2027 signature size, upsc nda signature resize 20 to 100 kb, nda triple signature upload, upsc nda 1 2027 394 posts, upsconline nda signature.jpg id_card.jpg',
     h1: 'UPSC NDA I 2027 Signature Resizer (20–100 KB)',
-    datesStrip: 'NDA & NA (I) 2027 (Notice 3/2027-NDA-I · 394 Posts) · Open 2 Dec – 22 Dec 2026, 6:00 PM · Exam 11 Apr 2027',
+    datesStrip: 'Closed · NDA & NA (I) 2027 (Notice 3/2027-NDA-I · 394 Posts) · Applications closed 22 Dec 2026, 6:00 PM · Exam 11 Apr 2027',
     subheading: 'UPSC portal spec: 20–100 KB JPG/JPEG, 350–500 px (the tool uses a 400×400 px square canvas inside that range), per the upsconline.nic.in CAF signature instructions (triple black-ink vertical sheet). Save file as signature.jpg (also prepare photo.jpg and id_card.jpg at 20–200 KB).',
     guidanceLabel: 'Notice 3/2027-NDA-I · 394 Posts',
-    verifiedOn: '2026-12-08',
+    verifiedOn: '2026-12-22',
     hidePhysicalSize: true,
     pixelNote: '400×400 px sits cleanly inside UPSC’s required 350–500 px signature width/height bounds.',
     fileSizeNote: 'Preset bounds 20–100 KB (~45 KB target) match UPSC’s portal rule ("Allowed Signature size: 20 KB to 100 KB"). Name the exported file signature.jpg.',
@@ -1774,7 +1779,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
       },
       {
         q: 'How many posts and applicants are in NDA I 2027?',
-        a: 'Notice No. 3/2027-NDA-I notifies 394 provisional posts (370 Men + 24 Women across Army 208, Navy 42, Air Force 120, Naval Academy 24) for the 159th NDA & 121st INAC courses. Recent NDA cycles receive ~5–6 lakh applications; apply before 22 Dec 2026, 6:00 PM.'
+        a: 'Notice No. 3/2027-NDA-I notifies 394 provisional posts (370 Men + 24 Women across Army 208, Navy 42, Air Force 120, Naval Academy 24) for the 159th NDA & 121st INAC courses. Recent NDA cycles receive ~5–6 lakh applications; applications closed on 22 Dec 2026, 6:00 PM ahead of the 11 April 2027 exam.'
       },
       {
         q: 'यूपीएससी एनडीए I 2027 (NDA 394 पद) के लिए हस्ताक्षर का साइज क्या होना चाहिए?',
@@ -1787,13 +1792,13 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     slug: 'nda-photo-resize',
     presetId: 'nda-photo',
     pageTitle: 'NDA I 2027 Photo Resize 20–200 KB (394 Posts, White BG) — SignResize',
-    metaDescription: 'UPSC NDA & NA (I) 2027 (Notice 3/2027-NDA-I, 394 posts, closes 22 Dec 2026 6 PM): resize passport photo (20–200 KB JPG, ≥75% face, white BG, photo.jpg) + Live Photo Capture & id_card.jpg guide.',
+    metaDescription: 'UPSC NDA & NA (I) 2027 (Notice 3/2027-NDA-I, 394 posts, closed 22 Dec 2026 6 PM; exam 11 Apr 2027): resize passport photo (20–200 KB JPG, ≥75% face, white BG, photo.jpg) + Live Photo Capture & id_card.jpg guide.',
     keywords: 'nda photo resize, upsc nda photo size 20 to 200 kb, nda 2027 passport photo 350x350 1000x1000, upsc nda 1 2027 394 posts, nda photo white background, nda photo.jpg id_card.jpg',
     h1: 'UPSC NDA I 2027 Photo Resizer (20–200 KB)',
-    datesStrip: 'NDA & NA (I) 2027 (Notice 3/2027-NDA-I · 394 Posts) · Open 2 Dec – 22 Dec 2026, 6:00 PM · Exam 11 Apr 2027',
+    datesStrip: 'Closed · NDA & NA (I) 2027 (Notice 3/2027-NDA-I · 394 Posts) · Applications closed 22 Dec 2026, 6:00 PM · Exam 11 Apr 2027',
     subheading: 'Confirmed portal spec (20–200 KB JPG/JPEG, white background, face ≥75% of frame; 400×400 px canvas inside 350×350–1000×1000 px framing guides) for upsconline.nic.in upload alongside mandatory live photo capture. Save file as photo.jpg.',
     guidanceLabel: 'Notice 3/2027-NDA-I · 394 Posts',
-    verifiedOn: '2026-12-08',
+    verifiedOn: '2026-12-22',
     hidePhysicalSize: true,
     pixelNote: 'UPSC publishes no strict fixed pixel requirement for photo.jpg (popular framing guides recommend 350×350 to 1000×1000 px; 400×400 px frames ≥75% face coverage cleanly).',
     fileSizeNote: 'Preset bounds 20–200 KB (~60 KB target) match UPSC’s portal rule. Name the exported photo file photo.jpg (and your Photo ID scan id_card.jpg, also 20–200 KB).',
@@ -1836,7 +1841,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
       },
       {
         q: 'What is the last date and total vacancies for NDA I 2027?',
-        a: 'Applications under Notice No. 3/2027-NDA-I (394 provisional posts: Army 208, Navy 42, Air Force 120, INA 24; 370 Men + 24 Women) close on 22 December 2026 at 6:00 PM on upsconline.nic.in, ahead of the 11 April 2027 exam (~5–6 lakh applicants last cycles).'
+        a: 'Applications under Notice No. 3/2027-NDA-I (394 provisional posts: Army 208, Navy 42, Air Force 120, INA 24; 370 Men + 24 Women) closed on 22 December 2026 at 6:00 PM on upsconline.nic.in, ahead of the 11 April 2027 exam (~5–6 lakh applicants last cycles).'
       },
       {
         q: 'यूपीएससी एनडीए I 2027 (NDA 394 पद) के लिए फोटो, लाइव फोटो और ID कार्ड का साइज क्या है?',
@@ -1849,13 +1854,13 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     slug: 'cds-signature-resize',
     presetId: 'cds-signature',
     pageTitle: 'CDS I 2027 Signature Resize 20–100 KB (Triple Sign, 451 Posts) — SignResize',
-    metaDescription: 'UPSC CDS (I) 2027 (Notice 4/2027-CDS-I, 451 posts across IMA, INA, AFA & OTA, closes 22 Dec 2026 6 PM): resize triple black-ink vertical signature to 20–100 KB JPG (350–500 px), saved as signature.jpg.',
+    metaDescription: 'UPSC CDS (I) 2027 (Notice 4/2027-CDS-I, 451 posts across IMA, INA, AFA & OTA, closed 22 Dec 2026 6 PM; exam 11 Apr 2027): resize triple black-ink vertical signature to 20–100 KB JPG (350–500 px), saved as signature.jpg.',
     keywords: 'cds signature resize, cds 2027 signature size, upsc cds signature resize 20 to 100 kb, cds triple signature upload, upsc cds 1 2027 451 posts, ima ina afa ota signature.jpg id_card.jpg',
     h1: 'UPSC CDS I 2027 Signature Resizer (20–100 KB)',
-    datesStrip: 'CDS (I) 2027 (Notice 4/2027-CDS-I · 451 Posts) · Open 2 Dec – 22 Dec 2026, 6:00 PM · Exam 11 Apr 2027',
+    datesStrip: 'Closed · CDS (I) 2027 (Notice 4/2027-CDS-I · 451 Posts) · Applications closed 22 Dec 2026, 6:00 PM · Exam 11 Apr 2027',
     subheading: 'Verified against CDS (I) 2027 Notification (Notif-CDSE-I-27-Engl, NOTE 3 & NOTE 4) and upsconline.nic.in "Photos and Signature" rules: 3 stacked black-ink signatures, 350–500 px (400×400 px canvas), 20–100 KB JPG named signature.jpg.',
     guidanceLabel: 'Notice 4/2027-CDS-I · 451 Posts',
-    verifiedOn: '2026-12-08',
+    verifiedOn: '2026-12-22',
     hidePhysicalSize: true,
     pixelNote: 'Notif-CDSE-I-27-Engl NOTE 4 defers pixel & KB bounds to upsconline.nic.in "Photos and Signature" rules (350–500 px square for signature; 400×400 px sits inside this band).',
     fileSizeNote: 'Notif-CDSE-I-27-Engl states no KB cap directly (NOTE 4 points to upsconline portal instructions: 20–100 KB JPG, ~45 KB target). Name the file signature.jpg.',
@@ -1898,7 +1903,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
       },
       {
         q: 'How many vacancies and applicants are in UPSC CDS I 2027?',
-        a: 'Notice No. 4/2027-CDS-I notifies 451 tentative posts across IMA (100), INA (26), AFA (32), OTA Men (275), and OTA Women (18). Recent CDS cycles receive ~3–4 lakh applications; online submission closes 22 December 2026 at 6:00 PM.'
+        a: 'Notice No. 4/2027-CDS-I notifies 451 tentative posts across IMA (100), INA (26), AFA (32), OTA Men (275), and OTA Women (18). Recent CDS cycles receive ~3–4 lakh applications; online submission closed 22 December 2026 at 6:00 PM ahead of the 11 April 2027 exam.'
       },
       {
         q: 'यूपीएससी सीडीएस I 2027 (CDS 451 पद) के लिए हस्ताक्षर का साइज क्या होना चाहिए?',
@@ -1911,13 +1916,13 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     slug: 'cds-photo-resize',
     presetId: 'cds-photo',
     pageTitle: 'CDS I 2027 Photo Resize 20–200 KB (451 Posts, White BG) — SignResize',
-    metaDescription: 'UPSC CDS (I) 2027 (Notice 4/2027-CDS-I, 451 posts for IMA, INA, AFA & OTA, closes 22 Dec 2026 6 PM): resize passport photo (20–200 KB JPG, ≥75% face, photo.jpg) + Live Photo & id_card.jpg guide.',
+    metaDescription: 'UPSC CDS (I) 2027 (Notice 4/2027-CDS-I, 451 posts for IMA, INA, AFA & OTA, closed 22 Dec 2026 6 PM; exam 11 Apr 2027): resize passport photo (20–200 KB JPG, ≥75% face, photo.jpg) + Live Photo & id_card.jpg guide.',
     keywords: 'cds photo resize, upsc cds photo size 20 to 200 kb, cds 2027 passport photo 350x350 1000x1000, upsc cds 1 2027 451 posts, ima ina afa ota photo resize, cds photo.jpg id_card.jpg',
     h1: 'UPSC CDS I 2027 Photo Resizer (20–200 KB)',
-    datesStrip: 'CDS (I) 2027 (Notice 4/2027-CDS-I · 451 Posts) · Open 2 Dec – 22 Dec 2026, 6:00 PM · Exam 11 Apr 2027',
+    datesStrip: 'Closed · CDS (I) 2027 (Notice 4/2027-CDS-I · 451 Posts) · Applications closed 22 Dec 2026, 6:00 PM · Exam 11 Apr 2027',
     subheading: 'Verified against CDS (I) 2027 Notification (Notif-CDSE-I-27-Engl, NOTE 2 & NOTE 4) and upsconline.nic.in "Photos and Signature" rules: 20–200 KB JPG, white background, ≥75% face (400×400 px canvas inside 350×350–1000×1000 px guides), plus live webcam/QR capture. Save as photo.jpg.',
     guidanceLabel: 'Notice 4/2027-CDS-I · 451 Posts',
-    verifiedOn: '2026-12-08',
+    verifiedOn: '2026-12-22',
     hidePhysicalSize: true,
     pixelNote: 'Notif-CDSE-I-27-Engl NOTE 4 points to upsconline.nic.in instructions (no fixed photo pixels in PDF; framing guides cite 350×350 to 1000×1000 px, and 400×400 px frames ≥75% face cleanly).',
     fileSizeNote: 'Notif-CDSE-I-27-Engl states no KB cap directly (NOTE 4 points to upsconline portal instructions: 20–200 KB JPG, ~60 KB target). Name photo.jpg (and Photo ID id_card.jpg, 20–200 KB).',
@@ -1960,7 +1965,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
       },
       {
         q: 'What is the last date and total seats for CDS I 2027?',
-        a: 'Applications under Notice No. 4/2027-CDS-I (451 provisional vacancies: IMA 100, INA 26, AFA 32, OTA Men 275, OTA Women 18) close on 22 December 2026 at 6:00 PM on upsconline.nic.in ahead of the 11 April 2027 exam (~3–4 lakh applicants last cycles).'
+        a: 'Applications under Notice No. 4/2027-CDS-I (451 provisional vacancies: IMA 100, INA 26, AFA 32, OTA Men 275, OTA Women 18) closed on 22 December 2026 at 6:00 PM on upsconline.nic.in ahead of the 11 April 2027 exam (~3–4 lakh applicants last cycles).'
       },
       {
         q: 'यूपीएससी सीडीएस I 2027 (CDS 451 पद) के लिए फोटो, लाइव फोटो और ID कार्ड का साइज क्या है?',
@@ -4848,21 +4853,21 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
   {
     slug: 'jee-main-signature-resize',
     presetId: 'jee-main-signature',
-    pageTitle: 'JEE Main Signature Resize 10 to 100 KB (3.5x1.5 cm) Online 2027 - SignResize',
-    metaDescription: 'Resize signature for NTA JEE Main 2027 Session 1 & Session 2 online. Format to JPG/JPEG strictly between 10 KB and 100 KB (3.5x1.5 cm / 275x118 px canvas at 200 DPI) per the 2027 Bulletin for jeemain.nta.nic.in.',
-    keywords: 'jee main 2027 signature resize, jee main signature size 10 to 100 kb, jee main signature 275x118, jee main signature 3.5x1.5 cm, nta jee signature compressor, jee main online application signature format, jee main 2027 signature resizer, jee main correction window signature',
-    h1: 'NTA JEE Main 2027 Signature Resize & Compressor (10 KB – 100 KB)',
-    datesStrip: 'JEE Main 2027 Session 1: apply by 22 Nov 2026 (late fee till 26 Nov) · Correction 27–29 Nov · Session 2 applications 5 Jan – 3 Feb 2027.',
-    subheading: 'Official 10 KB to 100 KB JPG/JPEG bounds (275×118 px / 3.5×1.5 cm preparation canvas at 200 DPI) verified against the NTA JEE (Main) 2027 Information Bulletin.',
-    guidanceLabel: '2027 Bulletin Verified',
-    verifiedOn: '2026-11-23',
+    pageTitle: 'JEE Main 2027 Session 2 Signature Resize (10–100 KB, 3.5×1.5 cm) – SignResize',
+    metaDescription: 'Resize signature for NTA JEE Main 2027 Session 2 (5 Jan–3 Feb 2027, exam 2–7 Apr) to JPG/JPEG strictly between 10 KB and 100 KB per Information Bulletin pp. 8–9. Includes Photo tab & under-10 KB fix.',
+    keywords: 'jee main 2027 session 2 signature resize, jee main signature size 10 to 100 kb, jee main signature 3.5x1.5 cm, nta jee signature compressor, jee main online application signature format, jee main 2027 signature resizer, jee main signature under 10 kb fix',
+    h1: 'NTA JEE Main 2027 Session 2 Signature Resize & Compressor (10 KB – 100 KB)',
+    datesStrip: 'Session 1 closed · JEE Main 2027 Session 2 registration: 5 Jan – 3 Feb 2027 (11:50 PM) · Late fee 4–7 Feb · Correction 8–10 Feb · Exam 2–7 Apr 2027. Session 1 candidates reuse the same application number.',
+    subheading: 'Official 10 KB to 100 KB JPG/JPEG bounds verified against the NTA JEE (Main) 2027 Information Bulletin (Pages 8–9). Uses our recommended 275×118 px (3.5×1.5 cm) preparation canvas — not a bulletin-mandated pixel limit.',
+    guidanceLabel: '2027 Bulletin Verified (pp. 8–9)',
+    verifiedOn: '2026-12-22',
     sources: [
-      { label: 'NTA JEE (Main) 2027 Information Bulletin (Pages 6, 9–10)', url: 'https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf' },
+      { label: 'NTA JEE (Main) 2027 Information Bulletin (Pages 6, 8–10)', url: 'https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf' },
       { label: 'NTA JEE (Main) 2027 Official Portal (jeemain.nta.nic.in)', url: 'https://jeemain.nta.nic.in/' }
     ],
-    pixelNote: 'Preparation canvas (3.5×1.5 cm at 200 DPI / 275×118 px). The 2027 Information Bulletin mandates 10 KB to 100 KB JPG/JPEG rather than a fixed pixel dimension.',
+    pixelNote: 'Recommended output canvas (not official bulletin limit): 275×118 px (3.5×1.5 cm at 200 DPI). The 2027 Information Bulletin mandates only 10 KB to 100 KB JPG/JPEG — no fixed pixel dimensions.',
     authority: 'National Testing Agency (NTA)',
-    targetExams: 'JEE Main 2027 (Session 1 & Session 2), JEE Advanced, B.Tech/B.E. (Paper 1), B.Arch (Paper 2A), B.Planning (Paper 2B)',
+    targetExams: 'JEE Main 2027 Session 2 (5 Jan–3 Feb 2027, Exam 2–7 Apr 2027), B.Tech/B.E. (Paper 1), B.Arch (Paper 2A), B.Planning (Paper 2B)',
     widthPx: 275,
     heightPx: 118,
     widthCm: 3.5,
@@ -4872,43 +4877,39 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     recommendedKb: 25,
     dpi: 200,
     ink: 'Black or Dark Blue Ink (Unruled White Paper)',
-    aspectRatioLabel: '7:3 (275×118 px / 3.5×1.5 cm)',
-    strictNotice: 'NTA requires a clearly legible running-hand signature in JPG/JPEG between 10 KB and 100 KB. Do not sign in CAPITAL/BLOCK letters or upload blurry/lined-paper photos.',
-    relatedTools: ['jee-main-photo-resize', 'nta-neet-jee-signature-resize', 'gate-signature-resize', 'resize-signature-to-10kb-20kb'],
+    aspectRatioLabel: '7:3 (recommended 275×118 px)',
+    strictNotice: 'Checked 2026-12-22 (Bulletin pp. 8–9): Signature must be JPG/JPEG strictly between 10 KB and 100 KB. Watch out for the under-10 KB minimum trap (old 4–9 KB files fail validation!). No CAPITAL/BLOCK letters. Mandatory live webcam photo capture + DigiLocker/Aadhaar e-KYC also apply during form submission.',
+    relatedTools: ['jee-main-photo-signature-resize', 'jee-main-photo-resize', 'live-webcam-photo-checker', 'document-resizer', 'make-signature-background-white'],
     tips: [
-      'Sign cleanly on spotless unruled white printer paper using black or dark blue ink.',
-      'Use natural cursive running handwriting — avoid all-capital or disconnected block letters.',
-      'Crop tightly around the signature strokes on the 275×118 px canvas so it remains crisp and legible on the admit card.',
-      'Verify that the exported JPG/JPEG file is strictly between 10.0 KB and 100.0 KB per the JEE Main 2027 Information Bulletin.'
+      'Sign cleanly on spotless unruled white printer paper using black or dark blue ink in natural running handwriting (avoid all-capital/block letters).',
+      'Under-10 KB rejection fix: if your cropped signature drops below 10 KB, increase quality or switch the target KB to ~25–40 KB — never upload a 5–9 KB file from older guides.',
+      'Use the Photo tab above (10–200 KB JPG) or our combined /jee-main-photo-signature-resize/ hub to prepare both files together before Session 2 opens on 5 Jan 2027.',
+      'Already registered in Session 1? Log in with the same Application Number — do not create a duplicate registration.'
     ],
     faqs: [
       {
-        q: 'What is the signature size for JEE Main 2027 online application?',
-        a: 'According to Page 9 of the official NTA JEE (Main) 2027 Information Bulletin, the scanned signature file must be clearly legible in JPG/JPEG format with a file size strictly between 10 KB and 100 KB. Physical dimensions are 3.5 cm (width) × 1.5 cm (height), rendered cleanly at 200 DPI as 275 × 118 px.'
+        q: 'What is the signature size for JEE Main 2027 Session 2?',
+        a: 'Per the NTA JEE (Main) 2027 Information Bulletin (Pages 8–9), the scanned signature must be clearly legible in JPG/JPEG format strictly between 10 KB and 100 KB. No pixel dimension is mandated by the bulletin; SignResize outputs a recommended 275×118 px (3.5×1.5 cm at 200 DPI) canvas targeting ~25 KB.'
       },
       {
-        q: 'Can I change or re-upload my signature during the JEE Main 2027 Session 1 correction window?',
-        a: 'Yes. For JEE Main 2027 Session 1, NTA opens the correction window from 27 November to 29 November 2026. If your signature was uploaded in capital letters, was blurry, or was flagged by NTA\'s scrutinizing system, you can re-upload a compliant 10–100 KB JPG cursive signature without paying an additional penalty unless changing category.'
+        q: 'What are the JEE Main 2027 Session 2 registration, late fee, correction, and exam dates?',
+        a: 'Session 1 is closed. Session 2 registration runs from 5 January to 3 February 2027 (11:50 PM), late fee window 4–7 February 2027, correction window 8–10 February 2027, and exam dates 2–7 April 2027 on jeemain.nta.nic.in.'
       },
       {
-        q: 'Why do some JEE Main sources mention 275×118 px while others say 3.5×1.5 cm?',
-        a: 'Page 9 of the official 2027 Information Bulletin defines physical dimensions as 3.5 cm (width) × 1.5 cm (height). When scanned at the standard 200 DPI resolution, 3.5 cm equals 275.6 pixels and 1.5 cm equals 118.1 pixels (275 × 118 px). The NTA online validator checks only that the file is in JPG/JPEG format and between 10 KB and 100 KB, so both dimensions pass perfectly.'
+        q: 'Do Session 1 candidates need a new application number for Session 2?',
+        a: 'No. Candidates who applied for Session 1 must log in using their existing Application Number and Password to opt for Session 2 (select paper, city preferences, and pay fee) rather than creating a new account.'
       },
       {
-        q: 'Did JEE Main 2027 change signature KB limits from 4–30 KB to 10–100 KB?',
-        a: 'Yes. Pre-2025 JEE Main cycles used 4–30 KB and JEE Main 2025 moved to 10–50 KB; Page 9 of the official JEE (Main) 2027 Information Bulletin states 10 kB to 100 kB for signatures in JPG/JPEG format. Files under 10 KB (even 5–9 KB) fail the minimum file size check on jeemain.nta.nic.in, while ~25 KB sits comfortably inside the 10–100 KB rule.'
+        q: 'Why was my JEE Main signature rejected as "under 10 KB"?',
+        a: 'Pre-2025 cycles allowed 4–30 KB signatures. The 2027 Bulletin enforces a strict 10 KB minimum (10–100 KB JPG/JPEG). Any file of 4–9 KB is rejected automatically by jeemain.nta.nic.in. Target 25–40 KB in SignResize to pass comfortably with crisp ink strokes.'
       },
       {
-        q: 'What ink color should I use for JEE Main 2027 signature?',
-        a: 'Sign with a black or dark blue ballpoint pen on unruled plain white paper so the strokes scan cleanly with high contrast against a spotless white background.'
+        q: 'Is live photo capture mandatory for JEE Main 2027 Session 2?',
+        a: 'Yes. In addition to uploading the 10–200 KB recent colour passport photo (80% face, both ears visible, white background), NTA requires mandatory real-time live webcam/QR photo capture and Aadhaar/DigiLocker identity verification inside the form.'
       },
       {
-        q: 'What happens if my JEE Main signature file size is 120 KB or 5 KB?',
-        a: 'The NTA portal validator will reject files below 10 KB or above 100 KB. SignResize formats your signature safely within 10–100 KB (targeting ~25 KB by default) while keeping strokes sharp.'
-      },
-      {
-        q: 'What is the Class 10 certificate upload requirement for JEE Main 2027?',
-        a: 'Candidates must upload their scanned Class 10 certificate/marksheet as a clearly readable PDF file strictly between 50 KB and 300 KB. Mobile photos converted improperly or blurry scans exceeding 300 KB fail portal verification.'
+        q: 'What is the Class 10 certificate PDF size limit for JEE Main 2027?',
+        a: 'Upload your scanned Class 10 certificate/marksheet as a clearly readable PDF strictly between 50 KB and 300 KB. Use our Document PDF Resizer if your PDF exceeds 300 KB.'
       }
     ]
   },
@@ -4916,21 +4917,21 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
   {
     slug: 'jee-main-photo-resize',
     presetId: 'jee-main-photo',
-    pageTitle: 'JEE Main Photo Resize 10 to 200 KB (3.5x4.5 cm) Online 2027 - SignResize',
-    metaDescription: 'Resize passport photo for NTA JEE Main 2027 Session 1 & 2 online. Format recent colour JPG to 10–200 KB (3.5x4.5 cm) with 80% face coverage and white background for jeemain.nta.nic.in.',
-    keywords: 'jee main 2027 photo resize, jee main photo size 10 to 200 kb, jee main photo 3.5x4.5 cm, nta jee main photo compressor online, jee main passport photo format 2027, jee main photo resizer online, jee main live photo capture, jee main correction window photo',
-    h1: 'NTA JEE Main 2027 Photo Resize & Compressor (10 KB – 200 KB)',
-    datesStrip: 'JEE Main 2027 Session 1: apply by 22 Nov 2026 (late fee till 26 Nov) · Correction 27–29 Nov · Session 2 applications 5 Jan – 3 Feb 2027.',
-    subheading: 'Recent colour passport photograph (10 KB to 200 KB JPG/JPEG) with 80% face visibility including ears, without mask, against a white background per the JEE Main 2027 Bulletin.',
-    guidanceLabel: '2027 Bulletin Verified',
-    verifiedOn: '2026-11-23',
+    pageTitle: 'JEE Main 2027 Session 2 Photo Resize (10–200 KB, White Bg) – SignResize',
+    metaDescription: 'Resize passport photo for NTA JEE Main 2027 Session 2 (5 Jan–3 Feb 2027, correction 8–10 Feb, exam 2–7 Apr) to 10–200 KB colour JPG with 80% face coverage, ears visible & white background (Bulletin pp. 8–9).',
+    keywords: 'jee main 2027 session 2 photo resize, jee main photo size 10 to 200 kb, jee main photo resize online 2027, nta jee main photo compressor online, jee main live photo capture, jee main photo white background',
+    h1: 'NTA JEE Main 2027 Session 2 Photo Resize & Compressor (10 KB – 200 KB)',
+    datesStrip: 'Session 1 closed · JEE Main 2027 Session 2 registration: 5 Jan – 3 Feb 2027 (11:50 PM) · Late fee 4–7 Feb · Correction 8–10 Feb · Exam 2–7 Apr 2027. Session 1 candidates reuse the same application number.',
+    subheading: 'Recent colour passport photograph (10 KB to 200 KB JPG/JPEG, 80% face with both ears visible, plain white background) verified against Bulletin pp. 8–9 — plus mandatory live webcam/QR photo capture guidance.',
+    guidanceLabel: '2027 Bulletin Verified (pp. 8–9)',
+    verifiedOn: '2026-12-22',
     sources: [
-      { label: 'NTA JEE (Main) 2027 Information Bulletin (Pages 6, 9–10)', url: 'https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf' },
+      { label: 'NTA JEE (Main) 2027 Information Bulletin (Pages 6, 8–10)', url: 'https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf' },
       { label: 'NTA JEE (Main) 2027 Official Portal (jeemain.nta.nic.in)', url: 'https://jeemain.nta.nic.in/' }
     ],
-    pixelNote: 'Preparation canvas (3.5×4.5 cm at 200 DPI). The 2027 Information Bulletin mandates a colour JPG/JPEG between 10 KB and 200 KB with 80% face visibility.',
+    pixelNote: 'Recommended output canvas (not official bulletin limit): 300×400 px (3.5×4.5 cm aspect ratio). The 2027 Information Bulletin specifies only 10 KB to 200 KB colour JPG/JPEG with 80% face visibility — no fixed pixel dimensions.',
     authority: 'National Testing Agency (NTA)',
-    targetExams: 'JEE Main 2027 (Session 1 & Session 2 — B.E./B.Tech, B.Arch, B.Planning), JEE Advanced, JoSAA Counselling',
+    targetExams: 'JEE Main 2027 Session 2 (5 Jan–3 Feb 2027, Exam 2–7 Apr 2027 — B.E./B.Tech, B.Arch, B.Planning), JEE Advanced, JoSAA Counselling',
     widthPx: 300,
     heightPx: 400,
     widthCm: 3.5,
@@ -4940,40 +4941,40 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     recommendedKb: 50,
     dpi: 200,
     ink: 'Recent Colour Photograph (White Background)',
-    aspectRatioLabel: '3:4 (3.5×4.5 cm)',
-    strictNotice: 'The 2027 Bulletin mandates a recent colour passport photo (10–200 KB JPG) with 80% face coverage, both ears visible, no mask, and white background, plus mandatory real-time live webcam/QR photo capture during form filling.',
-    relatedTools: ['jee-main-signature-resize', 'live-webcam-photo-checker', 'neet-photo-resize', 'photo-resizer', 'gate-photo-resize'],
+    aspectRatioLabel: '3:4 (recommended 300×400 px)',
+    strictNotice: 'Checked 2026-12-22 (Bulletin pp. 8–9): Upload a recent colour JPG/JPEG (10–200 KB, 80% face, both ears visible, no mask, plain white background). Real-time live webcam/QR photo capture is MANDATORY inside the form — complete DigiLocker/Aadhaar e-KYC smoothly under matching lighting.',
+    relatedTools: ['jee-main-photo-signature-resize', 'jee-main-signature-resize', 'live-webcam-photo-checker', 'document-resizer', 'neet-photo-resize'],
     tips: [
-      'Use a recent colour photograph showing 80% face coverage with both ears clearly visible and no mask.',
-      'Background must be pure plain white with even studio lighting and no textures or shadows.',
-      'Practise your camera angle and white-background lighting with our Live Webcam Photo Checker before logging into jeemain.nta.nic.in.',
-      'Complete the mandatory Live Photograph capture via webcam or mobile QR code on jeemain.nta.nic.in under the same white-background lighting.',
-      'Verify that the exported JPG/JPEG file is strictly between 10 KB and 200 KB (name and date stamp is not required by the 2027 Bulletin).'
+      'Use a recent colour photograph showing 80% face coverage with both ears clearly visible, no mask, no cap, and no tinted spectacles.',
+      'Background must be pure plain white with even shadowless lighting — use our Background Remover if your wall is dim or patterned.',
+      'Complete the mandatory Live Photograph capture via webcam or mobile QR code inside jeemain.nta.nic.in under the same lighting; test framing first with our Live Webcam Photo Checker.',
+      'Use DigiLocker / Aadhaar e-KYC details matching your Class 10 certificate (PDF 50–300 KB) to avoid mismatch flags.',
+      'Switch to the Signature tab above (10–100 KB JPG) or open our combined /jee-main-photo-signature-resize/ hub to prepare both files in one go.'
     ],
     faqs: [
       {
-        q: 'What is the photograph size requirement for JEE Main 2027?',
-        a: 'Per Page 9 of the NTA JEE (Main) 2027 Information Bulletin, the scanned passport photograph must be a recent colour photo in JPG/JPEG format, 10 KB to 200 KB, with 80% face (including ears, without mask) against a white background.'
+        q: 'What is the photograph size requirement for JEE Main 2027 Session 2?',
+        a: 'Per the NTA JEE (Main) 2027 Information Bulletin (Pages 8–9), the scanned passport photograph must be a recent colour JPG/JPEG strictly between 10 KB and 200 KB with 80% face coverage (including both ears, without mask) against a plain white background. No fixed pixel dimension is mandated.'
       },
       {
-        q: 'Can I replace a rejected photo during the JEE Main 2027 correction window?',
-        a: 'Yes. During the Session 1 correction window (27–29 November 2026), candidates who received NTA SMS/email discrepancies regarding dark backgrounds, non-80% face coverage, spectacles glare, or mismatch with the live webcam capture can re-upload a compliant 10–200 KB colour passport photo.'
+        q: 'What are the JEE Main 2027 Session 2 dates (registration, late fee, correction, exam)?',
+        a: 'Session 1 is closed. Session 2 registration opens 5 January and closes 3 February 2027 (11:50 PM), late fee window 4–7 February 2027, correction window 8–10 February 2027, and Session 2 exam dates are 2–7 April 2027.'
       },
       {
-        q: 'How do I avoid a discrepancy between my uploaded photo and the live webcam capture?',
-        a: 'Ensure both photos are captured under similar bright, shadowless lighting against a plain white background. Look directly into the camera with a neutral expression, ensuring both ears and forehead are completely visible without caps, sunglasses, or tinted spectacles. Test your webcam framing in advance on SignResize before logging into jeemain.nta.nic.in.'
+        q: 'Do Session 1 candidates upload a new photo or reuse their application number?',
+        a: 'Session 1 candidates log in with their existing Application Number and Password for Session 2 — do not create a duplicate registration. Only replace your photo if flagged during scrutiny or the correction window (8–10 Feb 2027).'
+      },
+      {
+        q: 'How does the mandatory live photo capture and DigiLocker/re-KYC work?',
+        a: 'During form submission, jeemain.nta.nic.in requires a live webcam or smartphone QR photo capture compared biometrically against your uploaded passport photo and Aadhaar/DigiLocker identity record. Sit facing bright front light against a plain white wall with both ears visible.'
       },
       {
         q: 'Is candidate name and date mandatory on the JEE Main 2027 photograph?',
-        a: 'No. Checked against the full JEE (Main) 2027 Information Bulletin: printing candidate name and photo date on the image is not mandated for JEE Main 2027, unlike NEET UG. Use a recent colour passport photo plus the mandatory live webcam/QR capture.'
-      },
-      {
-        q: 'Can I upload a black and white photo for JEE Main 2027?',
-        a: 'No — Page 9 of the JEE (Main) 2027 Information Bulletin explicitly states the recent scanned passport photograph "should be in colour with 80% face (including ears, without a mask) against white background." Use a recent colour photo.'
+        a: 'No. Unlike NEET UG, the JEE (Main) 2027 Information Bulletin does not require printing your name and photo date on the image.'
       },
       {
         q: 'What is the Class 10 certificate PDF size for JEE Main 2027?',
-        a: 'Candidates must upload their scanned Class 10 certificate/marksheet as a clearly readable PDF file strictly between 50 KB and 300 KB.'
+        a: 'Upload your scanned Class 10 certificate/marksheet as a clearly readable PDF file strictly between 50 KB and 300 KB. Use our Document PDF Resizer if needed.'
       }
     ]
   },

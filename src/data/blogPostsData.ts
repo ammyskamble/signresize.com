@@ -107,6 +107,71 @@ const redirectedBlogPostSlugs = new Set([
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "up-police-si-asi-confidential-2026-prpb-b-lisa-01-signature-30-50kb-live-photo-guide",
+    title: "UP Police SI/ASI Confidential 2026–27 (151 Posts) Dates, Signature 30–50 KB & Live Photo Guide",
+    metaTitle: "UP Police SI/ASI Confidential 2026–27 PRPB-B(Li.Sa.)-01/2026 Photo & Signature Guide",
+    metaDescription: "UP Police SI (Confidential: 29), ASI (Clerk: 104) & ASI (Accounts: 18) under Advt. PRPB-B(Li.Sa.)-01/2026 (18 Dec 2026–17 Jan 2027): 140x60 px 30–50 KB black-ink signature default, live photo check & PDF tips.",
+    excerpt: "Complete upload guide for UP Police SI/ASI Confidential, Clerk & Accounts 2026–27 (PRPB-B(Li.Sa.)-01/2026 · 151 posts, opens 18 Dec 2026, closes 17 Jan 2027): signature specs, 30–50 KB vs 5–20 KB warning, live webcam photo, and PDF limits.",
+    category: "Exam Alerts",
+    country: "IN",
+    publishDate: "2026-12-22",
+    lastUpdated: "2026-12-22",
+    author: "SignResize Editorial Team",
+    authorRole: "Exam Specification Research Desk",
+    readTime: "4 min read",
+    tags: [
+      "UP Police SI Confidential 2026",
+      "UP Police ASI Clerk Accounts",
+      "PRPB-B(Li.Sa.)-01/2026",
+      "UPPRPB Signature 30 to 50 KB",
+      "UP Police Live Photo"
+    ],
+    relatedExamPreset: "up-police-si-confidential",
+    guideTool: {
+      href: "/up-police-si-confidential-photo-signature-resize/",
+      label: "UP Police SI/ASI Confidential 2026–27 Resizer (140×60 px · 30–50 KB)",
+      buttonText: "Open SI/ASI Confidential Resizer →",
+      stickyButtonText: "Resize SI/ASI Signature →"
+    },
+    quickFacts: [
+      { label: "Advt. Number", value: "PRPB-B(Li.Sa.)-01/2026 (17 Dec 2026)" },
+      { label: "Total Posts", value: "151 (SI Conf. 29 · ASI Clerk 104 · ASI Acc. 18)" },
+      { label: "Application Window", value: "18 Dec 2026 – 17 Jan 2027 (fee adj. 20 Jan)" },
+      { label: "Signature Default", value: "140×60 px, 30–50 KB JPG, black ink" }
+    ],
+    faqs: [
+      {
+        question: "When does the UP Police SI/ASI Confidential 2026–27 application close?",
+        answer: "Online applications under Advt. No. PRPB-B(Li.Sa.)-01/2026 opened on 18 December 2026 and close on 17 January 2027 (fee adjustment window up to 20 January 2027) on uppbpb.gov.in."
+      },
+      {
+        question: "Why do some sites say 5–20 KB signature while SignResize defaults to 30–50 KB?",
+        answer: "Both active Dec 2026 UPPRPB forms (SI PRPB-B-25/2026 and Constable PRPB-B-18/2026) switched to 140×60 px, 30–50 KB JPG in black ink and live webcam photo capture. Older third-party articles still recycle the previous cycle’s 5–20 KB rule. Confirm the exact band shown on your live upload slot and adjust the target KB slider if needed."
+      }
+    ],
+    contentHtml: `
+      <p><strong>UP Police Recruitment &amp; Promotion Board (UPPRPB)</strong> has released <strong>Advt. No. PRPB-B(Li.Sa.)-01/2026</strong> (dated 17 December 2026) for <strong>151 vacancies</strong>: <strong>Sub-Inspector (Confidential) — 29 posts</strong>, <strong>Assistant Sub-Inspector (Clerk) — 104 posts</strong>, and <strong>ASI (Accounts) — 18 posts</strong>. Online applications run from <strong>18 December 2026 to 17 January 2027</strong> (fee adjustment up to <strong>20 January 2027</strong>).</p>
+
+      <h2>1. Upload Specifications &amp; 30–50 KB vs 5–20 KB Conflict</h2>
+      <ul>
+        <li><strong>Signature (Default):</strong> <strong>140 × 60 px</strong> JPG, <strong>30 KB to 50 KB</strong> (40 KB target), signed in <strong>black ink</strong> on plain unruled white paper (running handwriting, no block capitals). Use the <a href="/up-police-si-confidential-photo-signature-resize/">UP Police SI/ASI Confidential Resizer</a> — if your live slot prompts 5–20 KB, adjust the KB slider directly.</li>
+        <li><strong>Photograph:</strong> Active Dec 2026 UPPRPB forms capture your photo <strong>LIVE via webcam / phone camera</strong> against a plain white/light background. Pre-test framing with our <a href="/live-webcam-photo-checker/">Live Webcam Photo Pre-Check</a>. If your OTR step requests a static photo, switch to the <em>OTR Photo Fallback</em> tab (200×230 px, 20–50 KB JPG).</li>
+        <li><strong>Supporting Certificates (PDF):</strong> Verified via DigiLocker where available, or scanned PDFs (typically 50–100 KB / up to 300 KB). Compress cleanly with our <a href="/document-resizer/">Document PDF Resizer</a>.</li>
+      </ul>
+
+      <h2>2. Key Dates &amp; Post Breakup</h2>
+      <ul>
+        <li><strong>Notification Date:</strong> 17 December 2026</li>
+        <li><strong>Apply Online:</strong> 18 December 2026 – 17 January 2027</li>
+        <li><strong>Fee Adjustment:</strong> Up to 20 January 2027</li>
+        <li><strong>Fee:</strong> ₹500 (Gen/OBC/EWS) · ₹400 (SC/ST/Female)</li>
+        <li><strong>Age (as on 1 July 2026):</strong> 21–28 years (relaxations as per UP Govt rules)</li>
+      </ul>
+
+      <p>Also applying for other active UP Police drives? See our dedicated guides for <a href="/up-police-si-photo-signature-resize/">UP Police SI 2026 (1,668 posts, closes 4 Jan)</a> and <a href="/up-police-constable-photo-signature-resize/">UP Police Constable 2026 (2,954 posts, closes 10 Jan)</a>.</p>
+    `
+  },
+  {
     slug: "np-police-inspector-constable-1136-posts-2083-orms-photo-guide",
     title: "Nepal Police Inspector & Constable 2083/84 (1,136 Posts): Dates, Fees & ORMS Photo/Sign Guide",
     metaTitle: "Nepal Police Inspector (05/083-84) & Constable (06/083-84) 1,136 Posts: Apply & Photo Guide",
@@ -3420,46 +3485,46 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: "jee-main-2026-session-1-registration-syllabus-photo-signature-guidelines",
-    title: "JEE Main 2026 Session 1 & 2: Registration, Syllabus, 75% Board Rule & 10–200KB Photo / 10–100KB Signature Resizer Rules",
-    title_hi: "JEE Main 2026 सेशन 1 व 2: रजिस्ट्रेशन, सिलेबस, 75% बोर्ड नियम और 10-200KB फोटो व 10-100KB हस्ताक्षर नियम",
-    title_mr: "JEE Main 2026 सत्र १ व २: नोंदणी, अभ्यासक्रम, ७५% बोर्ड पात्रता आणि १०-२००KB फोटो व १०-१००KB स्वाक्षरी नियम",
-    metaTitle: "JEE Main 2026 Guide: Registration, Syllabus & Photo-Sign Rules",
-    metaTitle_hi: "JEE Main 2026 गाइड: रजिस्ट्रेशन, सिलेबस और फोटो-स्वाक्षरी नियम",
-    metaTitle_mr: "JEE Main 2026 मार्गदर्शक: नोंदणी, अभ्यासक्रम आणि फोटो-स्वाक्षरी नियम",
-    metaDescription: "Complete NTA JEE Main 2026 guide: Session 1 & 2 schedules, 75% eligibility criteria, Paper 1 B.Tech exam pattern with numerical negative marking, chapter weightage & 10–200 KB photo / 10–100 KB sign resizers.",
-    metaDescription_hi: "NTA JEE मेन 2026 संपूर्ण गाइड: सेशन 1 व 2 तिथियां, 75% बोर्ड पात्रता, पेपर 1 मार्किंग स्कीम, चैप्टर वेटेज और 10-200 KB फोटो व 10-100 KB हस्ताक्षर रीसाइजर टूल्स।",
-    metaDescription_mr: "NTA JEE मेन 2026 सविस्तर मार्गदर्शक: सत्र १ व २ वेळापत्रक, ७५% बोर्ड पात्रता, पेपर १ परीक्षा पॅटर्न, विषयवार वेटेज आणि १०-२०० KB फोटो व १०-१०० KB स्वाक्षरी नियम.",
-    excerpt: "Authoritative handbook for National Testing Agency (NTA) JEE Main 2026 aspirants: Session 1 (January) & Session 2 (April) application schedule, 75% Class 12 board marks eligibility criteria, Paper 1 B.Tech 75-question compulsory format (+4/-1 for both Section A MCQs & Section B numericals, zero optional choice), category certificate April 1 cutoff rules, chapter weightages in Physics, Chemistry & Mathematics, live webcam matching rules, visual Do/Don't checklists, and instant 10–200 KB photo & 10–100 KB cursive signature resizer tools.",
-    excerpt_hi: "राष्ट्रीय परीक्षा एजेंसी (NTA) JEE मेन 2026 का आधिकारिक विश्लेषण: सेशन 1 (जनवरी) व सेशन 2 (अप्रैल) शेड्यूल, 75% 12वीं बोर्ड पात्रता नियम, पेपर 1 (300 अंक) मार्किंग स्कीम, फिजिक्स, केमिस्ट्री व मैथ्स के मुख्य चैप्टर्स, लाइव वेबकैम फोटो नियम और 10-200 KB फोटो व 10-100 KB हस्ताक्षर रीसाइजर टूल्स।",
-    excerpt_mr: "नॅशनल टेस्टिंग एजन्सी (NTA) JEE मेन 2026 चे संपूर्ण विश्लेषण: सत्र १ (जानेवारी) व सत्र २ (एप्रिल) नोंदणी वेळापत्रक, १२वी बोर्ड ७५% पात्रता नियम, पेपर १ (३०० गुण) परीक्षा स्वरूप, भौतिकशास्त्र, रसायनशास्त्र व गणितातील महत्त्वाचे प्रकरणे, आणि १०-२०० KB फोटो व १०-१०० KB स्वाक्षरी रीसाइजर टूल्स.",
+    title: "JEE Main 2027 Session 2 Guide: Dates (5 Jan–3 Feb), 10–200 KB Photo, 10–100 KB Signature & Live Photo Rules",
+    title_hi: "JEE Main 2027 सेशन 2 गाइड: तिथियां (5 जन–3 फर), 10–200 KB फोटो व 10–100 KB हस्ताक्षर नियम",
+    title_mr: "JEE Main 2027 सत्र २ मार्गदर्शक: तारखा (५ जाने–३ फेब्रु), १०–२०० KB फोटो व १०–१०० KB स्वाक्षरी नियम",
+    metaTitle: "JEE Main 2027 Session 2 Guide: Dates, 10–200 KB Photo & 10–100 KB Sign Rules",
+    metaTitle_hi: "JEE Main 2027 सेशन 2 गाइड: रजिस्ट्रेशन, फोटो-स्वाक्षरी व लाइव फोटो नियम",
+    metaTitle_mr: "JEE Main 2027 सत्र २ मार्गदर्शक: नोंदणी, फोटो-स्वाक्षरी व लाइव्ह फोटो नियम",
+    metaDescription: "Updated for JEE Main 2027 Session 2 (5 Jan–3 Feb 2027, late fee 4–7 Feb, correction 8–10 Feb, exam 2–7 Apr): Bulletin pp. 8–9 photo (10–200 KB JPG), signature (10–100 KB JPG), Class 10 PDF (50–300 KB) & live webcam capture.",
+    metaDescription_hi: "NTA JEE मेन 2027 सेशन 2 गाइड: रजिस्ट्रेशन 5 जन–3 फर 2027, 10–200 KB फोटो, 10–100 KB हस्ताक्षर और Class 10 PDF (50–300 KB) नियम।",
+    metaDescription_mr: "NTA JEE मेन 2027 सत्र २ मार्गदर्शक: नोंदणी ५ जाने–३ फेब्रु २०२७, १०–२०० KB फोटो, १०–१०० KB स्वाक्षरी व दहावी PDF (५०–३०० KB) नियम.",
+    excerpt: "Updated for JEE Main 2027 Session 2 (Session 1 closed; S2 opens 5 Jan–3 Feb 2027, exam 2–7 Apr): reuse your Session 1 application number, follow Bulletin pp. 8–9 specs (photo 10–200 KB JPG, signature 10–100 KB JPG, Class 10 PDF 50–300 KB), and complete mandatory live photo + DigiLocker/Aadhaar e-KYC.",
+    excerpt_hi: "राष्ट्रीय परीक्षा एजेंसी (NTA) JEE मेन 2027 सेशन 2 का अपडेटेड गाइड: 10–200 KB फोटो, 10–100 KB हस्ताक्षर, Class 10 PDF (50–300 KB) और लाइव वेबकैम फोटो नियम।",
+    excerpt_mr: "नॅशनल टेस्टिंग एजन्सी (NTA) JEE मेन 2027 सत्र २ अद्ययावत मार्गदर्शक: १०–२०० KB फोटो, १०–१०० KB स्वाक्षरी, दहावी PDF (५०–३०० KB) आणि लाइव्ह वेबकॅम फोटो नियम.",
     category: "Exam Alerts",
     country: "IN",
     publishDate: "Oct 27, 2026",
     publishTime: "09:00 AM IST",
-    lastUpdated: "Nov 11, 2026",
-    deployedAt: "Oct 27, 2026 • 09:00 AM IST",
+    lastUpdated: "Dec 22, 2026",
+    deployedAt: "Dec 22, 2026 • 04:00 PM IST",
     author: "SignResize Engineering Technical Desk",
     authorRole: "Senior NTA & Technical Document Standards Specialist",
     readTime: "15 min read",
     featured: true,
     tags: [
-      "JEE Main 2026",
-      "NTA JEE Main Session 1",
-      "JEE Main Registration 2026",
+      "JEE Main 2027",
+      "JEE Main Session 2 2027",
+      "NTA JEE Main Session 2",
       "JEE Main Photo Size 10 to 200 KB",
       "JEE Main Signature Resize 10 to 100 KB",
       "JEE Main 75 Percent Rule",
-      "JEE Main Syllabus 2026",
+      "JEE Main Syllabus 2027",
       "JEE Main Paper 1 Pattern",
       "JEE Main Negative Marking",
       "jeemain.nta.nic.in",
-      "JoSAA Counselling 2026",
+      "JoSAA Counselling 2027",
       "NTA Live Webcam Photo"
     ],
     relatedExamPreset: "jee-main-photo",
     guideTool: {
-      "href": "/jee-main-photo-resize/",
-      "label": "JEE Main Photo Resizer (10–200 KB)"
+      "href": "/jee-main-photo-signature-resize/",
+      "label": "JEE Main 2027 Photo & Signature Resizer (10–200 KB / 10–100 KB)"
     },
     quickTools: [
       {

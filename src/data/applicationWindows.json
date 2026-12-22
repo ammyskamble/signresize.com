@@ -357,8 +357,8 @@
     "closingTime": "18:00",
     "toolUrl": "/nda-photo-resize/",
     "sourceUrl": "https://upsconline.nic.in/",
-    "verifiedOn": "2026-12-08",
-    "verification": "UPSC Notice No. 3/2027-NDA-I (394 posts: Army 208, Navy 42, AF 120, INA 24; closes 22 Dec 2026 6:00 PM; exam 11 Apr 2027)"
+    "verifiedOn": "2026-12-22",
+    "verification": "UPSC Notice No. 3/2027-NDA-I (394 posts: Army 208, Navy 42, AF 120, INA 24; closed 22 Dec 2026 6:00 PM; exam 11 Apr 2027)"
   },
   {
     "id": "upsc-cds-1-2027",
@@ -369,8 +369,8 @@
     "closingTime": "18:00",
     "toolUrl": "/cds-photo-resize/",
     "sourceUrl": "https://upsconline.nic.in/",
-    "verifiedOn": "2026-12-08",
-    "verification": "UPSC Notice No. 4/2027-CDS-I (451 posts: 100 IMA, 26 INA, 32 AFA, 275 OTA Men, 18 OTA Women; closes 22 Dec 2026 6:00 PM; exam 11 Apr 2027)"
+    "verifiedOn": "2026-12-22",
+    "verification": "UPSC Notice No. 4/2027-CDS-I (451 posts: 100 IMA, 26 INA, 32 AFA, 275 OTA Men, 18 OTA Women; closed 22 Dec 2026 6:00 PM; exam 11 Apr 2027)"
   },
   {
     "id": "uptet-2026",
@@ -563,6 +563,54 @@
     "sourceUrl": "https://uppbpb.gov.in/",
     "verifiedOn": "2026-12-15",
     "verification": "UP Police Recruitment notice PRPB-B (Constable Cadre)-18/2026 (2,954 posts: Constable Civil Police 2,060, Constable SSF 894; opens 11 Dec 2026, closes 10 Jan 2027, fee adjustment to 13 Jan 2027; signature 140×60 px, 30–50 KB JPG in black ink; photo is live capture)"
+  },
+  {
+    "id": "up-police-si-confidential-2026",
+    "title": "UP Police SI/ASI Confidential (SI Conf. 29 · ASI Clerk 104 · ASI Accounts 18 — 151 posts)",
+    "label": "UP Police SI/ASI Conf.",
+    "opensOn": "2026-12-18",
+    "closesOn": "2027-01-17",
+    "closingTime": "23:59",
+    "toolUrl": "/up-police-si-confidential-photo-signature-resize/",
+    "sourceUrl": "https://uppbpb.gov.in/",
+    "verifiedOn": "2026-12-22",
+    "verification": "UPPRPB Advt. No. PRPB-B(Li.Sa.)-01/2026 (dated 17 Dec 2026; 151 posts: SI Confidential 29, ASI Clerk 104, ASI Accounts 18; opens 18 Dec 2026, closes 17 Jan 2027, fee adjustment to 20 Jan 2027; signature default 140×60 px, 30–50 KB JPG black ink matching Dec 2026 UPPRPB notices — verify live form KB band & webcam capture)"
+  },
+  {
+    "id": "rbi-grade-a-2026",
+    "title": "RBI Grade A (General Cadre) 2026 (Advt. RBISB/DA/03/2026-27)",
+    "label": "RBI Grade A 2026",
+    "opensOn": "2026-12-04",
+    "closesOn": "2026-12-24",
+    "closingTime": "18:00",
+    "toolUrl": "/rbi-signature-resize/",
+    "sourceUrl": "https://opportunities.rbi.org.in/",
+    "verifiedOn": "2026-12-22",
+    "verification": "RBI Grade A 2026 (RBISB/DA/03/2026-27): opens 4 Dec 2026, closes 24 Dec 2026 (6:00 PM); online exam 18 Jan 2027; IBPS-standard photo 200×230 px (20–50 KB), sign 140×60 px (10–20 KB black ink), LTI 240×240 px (20–50 KB), declaration 800×400 px (50–100 KB)"
+  },
+  {
+    "id": "otet-2026",
+    "title": "OTET 2026 (Odisha Teacher Eligibility Test — BSE Odisha)",
+    "label": "OTET 2026",
+    "opensOn": "2026-12-10",
+    "closesOn": "2026-12-28",
+    "closingTime": "23:45",
+    "toolUrl": "/otet-photo-signature-resize/",
+    "sourceUrl": "https://www.bseodisha.ac.in/",
+    "verifiedOn": "2026-12-22",
+    "verification": "BSE Odisha OTET 2026: last date 28 Dec 2026 (11:45 PM); editable photo (200×230 px, 20–100 KB JPG) & signature (140×60 px, 10–50 KB JPG) defaults — verify live portal prompt"
+  },
+  {
+    "id": "jee-main-2027-session-2",
+    "title": "JEE Main 2027 Session 2 (April 2027)",
+    "label": "JEE Main S2",
+    "opensOn": "2027-01-05",
+    "closesOn": "2027-02-03",
+    "closingTime": "23:50",
+    "toolUrl": "/jee-main-photo-resize/",
+    "sourceUrl": "https://jeemain.nta.nic.in/",
+    "verifiedOn": "2026-12-22",
+    "verification": "NTA JEE Main 2027 Session 2 official schedule: registration 5 Jan 2027 – 3 Feb 2027 (11:50 PM), late fee window 4–7 Feb 2027, exam 2–7 Apr 2027"
   },
   {
     "id": "bd-cou-admission-2026",

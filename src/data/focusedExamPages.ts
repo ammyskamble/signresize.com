@@ -595,6 +595,163 @@ export const FOCUSED_EXAM_PAGES: ExamPageInfo[] = [ossscPhoto, sbi, {
       a: 'Applicants generally need a valid 15-year Goa Residence Certificate, Goa Employment Exchange registration card, Class 10th/ITI qualification certificates, and category/PwD proof in PDF format (typically 100 KB–500 KB / under 1 MB). Use our Document PDF Resizer if your PDF exceeds portal limits.'
     }
   ]
+}, {
+  slug: 'up-police-si-confidential-photo-signature-resize',
+  presetId: 'up-police-si-confidential',
+  pageTitle: 'UP Police SI/ASI Confidential 2026–27 Photo & Signature Resize (140×60 px, 30–50 KB) – SignResize',
+  metaDescription: 'UP Police SI (Confidential), ASI (Clerk) & ASI (Accounts) 2026–27 (PRPB-B(Li.Sa.)-01/2026 · 151 posts, 18 Dec 2026–17 Jan 2027): signature preset 140×60 px, 30–50 KB JPG (black ink), live photo pre-check, OTR photo fallback & PDF guide.',
+  keywords: 'up police si confidential photo signature resize, up police asi clerk accounts signature size, prpb-b li.sa. 01/2026, up police si asi confidential 151 posts, uppbpb confidential signature 30 to 50 kb, up police asi signature 140x60, up police ministerial live photo',
+  h1: 'UP Police SI/ASI Confidential 2026–27 Photo & Signature Resize (140×60 px, 30–50 KB)',
+  subheading: 'Prep for UP Police SI (Confidential: 29), ASI (Clerk: 104) & ASI (Accounts: 18) — 151 posts · opens 18 Dec 2026, closes 17 Jan 2027 (fee adjustment to 20 Jan · Advt. No. PRPB-B(Li.Sa.)-01/2026). Defaults match Dec 2026 UPPRPB rules: 140×60 px, 30–50 KB JPG black-ink signature + live photo guidance.',
+  authority: 'UP Police Recruitment & Promotion Board (UPPRPB)',
+  targetExams: 'UP Police Sub-Inspector (Confidential: 29), Assistant Sub-Inspector (Clerk: 104) & ASI (Accounts: 18) — 151 posts · 18 Dec 2026 to 17 Jan 2027',
+  widthPx: 140,
+  heightPx: 60,
+  widthCm: 3.5,
+  heightCm: 1.5,
+  minKb: 30,
+  maxKb: 50,
+  recommendedKb: 40,
+  dpi: 200,
+  ink: 'Black Ink Only on Plain White Paper',
+  aspectRatioLabel: '7:3 (140×60 px)',
+  datesStrip: 'UP Police SI/ASI Confidential 2026–27 · 151 Posts (SI Conf. 29 · ASI Clerk 104 · ASI Accounts 18) · Opens 18 Dec 2026 – Closes 17 Jan 2027 (fee adj. 20 Jan) · Signature: 140×60 px, 30–50 KB · PRPB-B(Li.Sa.)-01/2026',
+  guidanceLabel: 'Checked 2026-12-22 · PRPB-B(Li.Sa.)-01/2026 (verify live form)',
+  verifiedOn: '2026-12-22',
+  sources: [
+    { label: 'UP Police Recruitment & Promotion Board (uppbpb.gov.in)', url: 'https://uppbpb.gov.in' },
+  ],
+  strictNotice: 'Unverified direct PDF band — checked 2026-12-22 (PRPB-B(Li.Sa.)-01/2026): Defaults mirror UPPRPB’s active Dec 2026 SI & Constable notices (140×60 px, 30–50 KB JPG black-ink signature + live webcam photo capture). Several older sites still quote 5–20 KB signature or 20–50 KB static photo; confirm the exact KB band inside the live application portal on uppbpb.gov.in before final submission.',
+  relatedTools: ['up-police-si-photo-signature-resize', 'up-police-constable-photo-signature-resize', 'live-webcam-photo-checker', 'document-resizer', 'make-signature-background-white'],
+  tips: [
+    'Use the SI/ASI Confidential Signature preset (140×60 px, 30–50 KB JPG) signed with a black ink ballpoint pen on plain unruled white paper (no block capitals).',
+    'Recent Dec 2026 UPPRPB forms capture your photograph LIVE via webcam or phone camera. Run our Live Webcam Photo Pre-Check beforehand to verify lighting and a plain light background.',
+    'If your OTR or portal module still prompts a static photo upload, switch to the OTR Photo Fallback tab (200×230 px, 20–50 KB JPG).',
+    'If the portal rejects a 30–50 KB signature and asks for 5–20 KB (older template), lower the target KB slider inside the tool without re-uploading.',
+    'Supporting marksheets, O-Level/computer, caste, and domicile certificates are fetched via DigiLocker or uploaded as clean PDFs (often 50–100 KB or up to 300 KB) — use the Document PDF Resizer if needed.'
+  ],
+  faqs: [
+    {
+      q: 'What are the dates, advt number, and vacancy breakup for UP Police SI/ASI Confidential 2026–27?',
+      a: 'Under Advt. No. PRPB-B(Li.Sa.)-01/2026 (dated 17 Dec 2026), online applications run from 18 December 2026 to 17 January 2027 (fee adjustment up to 20 January 2027) for 151 total posts: SI (Confidential) — 29, ASI (Clerk) — 104, and ASI (Accounts) — 18.'
+    },
+    {
+      q: 'What is the signature size for UP Police SI/ASI Confidential — 30–50 KB or 5–20 KB?',
+      a: 'Active Dec 2026 UPPRPB forms (SI PRPB-B-25/2026 and Constable PRPB-B-18/2026) enforce 140×60 px JPG in black ink strictly between 30 KB and 50 KB. Because older third-party guides still copy-paste 5–20 KB, this preset defaults to 30–50 KB (40 KB target) and lets you adjust target KB immediately if the live PRPB-B(Li.Sa.)-01/2026 upload slot asks for 5–20 KB.'
+    },
+    {
+      q: 'Do I upload a passport photo or capture a live webcam photo?',
+      a: 'Recent UPPRPB OTR/application forms use live webcam photo capture against a plain white/light background (no cap, dark glasses, or shadows). If your form asks for a static file instead, use the OTR Photo Fallback tab (200×230 px, 20–50 KB JPG).'
+    },
+    {
+      q: 'What PDF size limit applies to certificates (10th, 12th, graduation, O-Level, caste, domicile)?',
+      a: 'Many certificates are pulled via DigiLocker during OTR. Where manual PDF upload is required, portals commonly cap files around 50–100 KB (or up to 300 KB). Use SignResize Document PDF Resizer to compress PDFs cleanly without blurring text.'
+    }
+  ]
+}, {
+  slug: 'otet-photo-signature-resize',
+  presetId: 'otet-photo',
+  pageTitle: 'OTET 2026 Photo & Signature Resize (BSE Odisha · Closes 28 Dec) – SignResize',
+  metaDescription: 'Prepare OTET 2026 (BSE Odisha, closes 28 Dec 2026 11:45 PM) photo (200×230 px, 20–100 KB JPG default) and signature (140×60 px, 10–50 KB JPG default) on bseodisha.ac.in. 100% browser-based.',
+  keywords: 'otet 2026 photo signature resize, otet photo size kb, otet signature size kb, bse odisha otet photo resize, odisha tet photo resizer 2026',
+  h1: 'OTET 2026 Photo & Signature Resizer (BSE Odisha)',
+  subheading: 'Editable defaults for Odisha Teacher Eligibility Test (OTET 2026 · closes 28 Dec 2026, 11:45 PM on bseodisha.ac.in): Photo (200×230 px, 20–100 KB JPG) & Signature (140×60 px, 10–50 KB JPG).',
+  authority: 'Board of Secondary Education (BSE), Odisha',
+  targetExams: 'OTET 2026 (Paper I & Paper II) — closes 28 Dec 2026 (11:45 PM)',
+  widthPx: 200,
+  heightPx: 230,
+  widthCm: 3.5,
+  heightCm: 4.5,
+  minKb: 20,
+  maxKb: 100,
+  recommendedKb: 50,
+  dpi: 200,
+  ink: 'Black or Dark Blue Ink on Plain White Paper (Signature)',
+  aspectRatioLabel: '20:23 (Photo) / 7:3 (Signature)',
+  datesStrip: 'OTET 2026 (BSE Odisha) · Closes 28 Dec 2026 (11:45 PM) · bseodisha.ac.in · Photo & Signature editable defaults',
+  guidanceLabel: 'Checked 2026-12-22 · Verify live bseodisha.ac.in prompt',
+  verifiedOn: '2026-12-22',
+  sources: [
+    { label: 'Board of Secondary Education, Odisha (bseodisha.ac.in)', url: 'https://www.bseodisha.ac.in/' },
+  ],
+  strictNotice: 'Unverified direct pixel/KB cap — checked 2026-12-22: BSE Odisha displays live upload limits inside the OTET application dashboard. Defaults here (Photo 200×230 px, 20–100 KB JPG; Signature 140×60 px, 10–50 KB JPG) are editable — adjust the target KB or dimensions if the live portal asks for a tighter band.',
+  relatedTools: ['photo-resizer', 'compress-image-to-kb', 'document-resizer', 'make-signature-background-white'],
+  tips: [
+    'Use the Photo tab for a recent colour passport photo on a plain light/white background with no cap or dark glasses.',
+    'Switch to the Signature tab for a clean black/blue ink signature on plain white paper, cropped tightly around the strokes.',
+    'Check the live KB/pixel requirement on your bseodisha.ac.in upload screen — adjust the target KB slider immediately if needed (e.g., 20–50 KB photo or 10–30 KB signature).',
+    'Submit and complete fee payment before 28 Dec 2026 (11:45 PM) to avoid final-day server traffic.'
+  ],
+  faqs: [
+    {
+      q: 'What is the last date to apply for OTET 2026?',
+      a: 'Online application and fee payment for OTET 2026 on bseodisha.ac.in / bseodisha.nic.in close on 28 December 2026 at 11:45 PM.'
+    },
+    {
+      q: 'What photo and signature size does OTET 2026 require?',
+      a: 'BSE Odisha enforces JPG/JPEG limits dynamically on the live dashboard. Use our editable defaults (Photo: 200×230 px, 20–100 KB JPG; Signature: 140×60 px, 10–50 KB JPG) and confirm the exact band shown on your form before final submission.'
+    }
+  ]
+}, {
+  slug: 'jee-main-photo-signature-resize',
+  presetId: 'jee-main-photo',
+  pageTitle: 'JEE Main 2027 Session 2 Photo & Signature Resize (10–200 KB / 10–100 KB) – SignResize',
+  metaDescription: 'All-in-one NTA JEE Main 2027 Session 2 (5 Jan–3 Feb 2027, exam 2–7 Apr) photo (10–200 KB JPG) & signature (10–100 KB JPG) resizer verified against Information Bulletin pp. 8–9. Includes Class 10 PDF (50–300 KB) & live photo tips.',
+  keywords: 'jee main 2027 photo size signature size session 2, jee main photo and signature resize online, jee main 2027 photo 10 to 200 kb, jee main signature 10 to 100 kb, jeemain.nta.nic.in live photo capture, jee main session 2 5 jan 2027',
+  h1: 'JEE Main 2027 Session 2 Photo & Signature Resizer (10–200 KB / 10–100 KB)',
+  subheading: 'Switch seamlessly between Photo (10–200 KB JPG, 80% face, ears visible, white background) and Signature (10–100 KB JPG, avoid under-10 KB trap) — verified against the 2027 Information Bulletin (pp. 8–9).',
+  authority: 'National Testing Agency (NTA)',
+  targetExams: 'JEE Main 2027 Session 2 (B.E./B.Tech, B.Arch, B.Planning) — 5 Jan to 3 Feb 2027',
+  widthPx: 300,
+  heightPx: 400,
+  widthCm: 3.5,
+  heightCm: 4.5,
+  minKb: 10,
+  maxKb: 200,
+  recommendedKb: 50,
+  dpi: 200,
+  ink: 'White Background Colour Photo + Black/Blue Ink Signature',
+  aspectRatioLabel: '3:4 Photo / 7:3 Signature (recommended canvases)',
+  datesStrip: 'Session 1 closed · JEE Main 2027 Session 2: 5 Jan – 3 Feb 2027 (11:50 PM) · Late fee 4–7 Feb · Correction 8–10 Feb · Exam 2–7 Apr 2027. Session 1 candidates reuse the same Application Number.',
+  guidanceLabel: 'Checked 2026-12-22 · 2027 Bulletin Verified (pp. 8–9)',
+  verifiedOn: '2026-12-22',
+  sources: [
+    { label: 'NTA JEE (Main) 2027 Information Bulletin (Pages 6, 8–10)', url: 'https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf' },
+    { label: 'NTA JEE (Main) 2027 Official Portal (jeemain.nta.nic.in)', url: 'https://jeemain.nta.nic.in/' }
+  ],
+  pixelNote: 'Recommended output canvases (not mandated by bulletin): Photo 300×400 px (3.5×4.5 cm), Signature 275×118 px (3.5×1.5 cm). Bulletin specifies only KB ranges & JPG/JPEG format.',
+  strictNotice: 'Checked 2026-12-22 (Bulletin pp. 8–9): Photo 10–200 KB JPG (80% face, both ears, no mask, white background) · Signature 10–100 KB JPG (never under 10 KB!) · Class 10 PDF 50–300 KB · Mandatory live webcam/QR photo capture & DigiLocker/Aadhaar e-KYC.',
+  relatedTools: ['jee-main-photo-resize', 'jee-main-signature-resize', 'live-webcam-photo-checker', 'document-resizer', 'background-remover'],
+  tips: [
+    'Use the Photo & Signature tabs above to resize both files in seconds without leaving this page — 100% private in your browser.',
+    'Photo (10–200 KB JPG): recent colour photo, 80% face with both ears visible, plain white background. Name/date stamp is NOT required.',
+    'Signature (10–100 KB JPG): natural running handwriting (no CAPITAL letters). If your file drops below 10 KB, bump target KB to ~25–40 KB.',
+    'Session 1 candidates: log in with your EXISTING Application Number for Session 2 — do not register twice.',
+    'Mandatory Live Photo: practice lighting & framing with our Live Webcam Photo Checker before completing Aadhaar/DigiLocker e-KYC on jeemain.nta.nic.in.',
+    'Class 10 Certificate/Marksheet: upload as a readable PDF strictly between 50 KB and 300 KB using our Document PDF Resizer.'
+  ],
+  faqs: [
+    {
+      q: 'What are the exact JEE Main 2027 Session 2 photo, signature, and PDF specs?',
+      a: 'Per Information Bulletin pp. 8–9: Passport Photo — recent colour JPG/JPEG, 10–200 KB (80% face, both ears visible, white background, no mask); Signature — JPG/JPEG, 10–100 KB (running handwriting, no capital letters); Class 10 Certificate — PDF, 50–300 KB. No fixed pixel limits are published.'
+    },
+    {
+      q: 'What are the Session 2 registration, late fee, correction, and exam dates?',
+      a: 'Session 1 is closed. Session 2 registration runs 5 Jan – 3 Feb 2027 (11:50 PM), late fee window 4–7 Feb 2027, correction window 8–10 Feb 2027, and exam dates 2–7 Apr 2027 on jeemain.nta.nic.in.'
+    },
+    {
+      q: 'Do Session 1 candidates need a new application number for Session 2?',
+      a: 'No. Log in with your existing Session 1 Application Number and Password to apply for Session 2.'
+    },
+    {
+      q: 'Why does NTA reject signatures under 10 KB?',
+      a: 'Older pre-2025 guides quote 4–30 KB. The 2027 Bulletin enforces a strict 10 KB minimum (10–100 KB JPG/JPEG), so any 4–9 KB file fails automatically. Target 25–40 KB in SignResize.'
+    },
+    {
+      q: 'Is live webcam photo capture mandatory for Session 2?',
+      a: 'Yes. Along with the uploaded 10–200 KB photo, jeemain.nta.nic.in mandates a live webcam/mobile QR photo capture matched against your Aadhaar/DigiLocker e-KYC record.'
+    }
+  ]
 }];
 
 export const EXAM_PAGE_UPDATES: Record<string, Partial<ExamPageInfo>> = {
