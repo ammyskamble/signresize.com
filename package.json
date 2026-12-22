@@ -21,7 +21,7 @@
     "check:feedback": "tsc -p tsconfig.feedback.json && tsc -p tsconfig.feedback-client.json",
     "preview": "astro preview",
     "astro": "astro",
-    "deploy": "npm run build && wrangler pages deploy dist --project-name signresize --branch=main --commit-dirty=true",
+    "deploy": "npm run build && wrangler pages deploy dist --project-name signresize --branch=main --commit-dirty=true && npm run ping:indexnow",
     "daily-article": "node scripts/publish-daily-article.mjs --status",
     "generate-article": "node scripts/generate-daily-article.mjs",
     "publish-daily": "node scripts/generate-daily-article.mjs && npm run build",

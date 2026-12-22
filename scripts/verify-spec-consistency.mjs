@@ -1,9 +1,11 @@
 import { readFileSync, existsSync } from 'node:fs';
 import assert from 'node:assert/strict';
 
-assert.ok(existsSync('public/robots.txt'), 'public/robots.txt must exist');
-const robots = readFileSync('public/robots.txt', 'utf8');
-assert.ok(robots.includes('sitemap-index.xml'), 'public/robots.txt must reference sitemap-index.xml');
+assert.ok(!existsSync('public/robots.txt'), 'public/robots.txt must not exist (it overrides src/pages/robots.txt.ts)');
+assert.ok(existsSync('src/pages/robots.txt.ts'), 'src/pages/robots.txt.ts must exist');
+const robots = readFileSync('src/pages/robots.txt.ts', 'utf8');
+assert.ok(robots.includes('sitemap-index.xml'), 'src/pages/robots.txt.ts must reference sitemap-index.xml');
+assert.ok(robots.includes('OAI-SearchBot') && robots.includes('PerplexityBot') && robots.includes('GPTBot'), 'src/pages/robots.txt.ts must define consistent AI bot rules');
 
 const jobsData = readFileSync('src/data/governmentJobsData.ts', 'utf8');
 assert.ok(!jobsData.includes('Revenue revenue inspector'), 'Duplicate word typo found in governmentJobsData.ts');

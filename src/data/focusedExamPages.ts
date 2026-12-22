@@ -457,12 +457,12 @@ export const FOCUSED_EXAM_PAGES: ExamPageInfo[] = [ossscPhoto, sbi, {
   ink: 'Black Ink Only on Plain White Paper',
   aspectRatioLabel: '7:3 (140×60 px)',
   datesStrip: 'UP Police Constable 2026 · 2,954 Posts (Civil Police 2,060 · SSF 894) · Opens 11 Dec 2026 – Closes 10 Jan 2027 (correction/fee adjustment to 13 Jan) · Photo: Live capture · Signature: 140×60 px, 30–50 KB · PRPB-B (Constable Cadre)-18/2026',
-  guidanceLabel: 'Checked 2026-12-15 · PRPB-B (Constable Cadre)-18/2026',
-  verifiedOn: '2026-12-15',
+  guidanceLabel: 'Checked 2026-12-22 · PRPB-B (Constable Cadre)-18/2026',
+  verifiedOn: '2026-12-22',
   sources: [
     { label: 'UP Police Constable notice PRPB-B (Constable Cadre)-18/2026 (uppbpb.gov.in)', url: 'https://uppbpb.gov.in' },
   ],
-  strictNotice: 'Checked 2026-12-15 (PRPB-B (Constable Cadre)-18/2026): Photograph is captured LIVE inside the application form (no photo file upload). Signature must be 140×60 px, 30–50 KB JPG in black ink on plain white paper — do not use outdated 5–20 KB guides. Supporting certificates use DigiLocker or PDF.',
+  strictNotice: 'Checked 2026-12-22 (PRPB-B (Constable Cadre)-18/2026): Photograph is captured LIVE inside the application form (no photo file upload). Signature must be 140×60 px, 30–50 KB JPG in black ink on plain white paper — do not use outdated 5–20 KB guides. Supporting certificates use DigiLocker or PDF.',
   relatedTools: ['up-police-si-photo-signature-resize', 'live-webcam-photo-checker', 'document-resizer', 'make-signature-background-white'],
   tips: [
     'Do not prepare or upload a static photo file: UP Police Constable 2026 captures your photograph live via webcam or phone camera inside the form.',

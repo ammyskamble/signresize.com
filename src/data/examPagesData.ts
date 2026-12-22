@@ -728,6 +728,14 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     subheading: 'Exact 256×64 px 4:1 banner format with 10 KB to 50 KB file boundary matching Maharashtra PSC online portal requirements.',
     authority: 'Maharashtra Public Service Commission (MPSC)',
     targetExams: 'MPSC State Services (Rajyaseva), Maharashtra Subordinate Services Group B & C, RTO, Forest Services',
+    datesStrip: 'MPSC Group C Combined Prelims (Advt. 017/2026): Sunday, 24 January 2027 · Verify admit card & OTR photo/signature on mpsc.gov.in / mpsconline.gov.in. MPSC 2027 annual calendar awaited.',
+    verifiedOn: '2026-12-22',
+    guidanceLabel: 'Checked 2026-12-22 · MPSC OTR Verified',
+    sources: [
+      { label: 'Maharashtra Public Service Commission (mpsc.gov.in)', url: 'https://mpsc.gov.in/' },
+      { label: 'MPSC Online Application Portal (mpsconline.gov.in)', url: 'https://mpsconline.gov.in/' }
+    ],
+    relatedTools: ['maharashtra-police-signature-resize', 'photo-resizer', 'make-signature-background-white'],
     widthPx: 256,
     heightPx: 64,
     widthCm: 4.5,
@@ -740,14 +748,27 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     aspectRatioLabel: '4:1 Banner (256×64 px)',
     strictNotice: 'MPSC requires a unique 4:1 aspect ratio with exact 256 width by 64 height pixel dimensions. Signatures outside this ratio are rejected by the portal.',
     tips: [
-      'Sign across a horizontal rectangle on clean unruled paper.',
-      'Lock aspect ratio to 4:1 for exact 256x64 px compliance.',
-      'Keep file size between 10 KB and 50 KB.'
+      'Sign across a horizontal rectangle on clean unruled white paper using black ink.',
+      'Lock aspect ratio to 4:1 for exact 256×64 px compliance.',
+      'Keep file size strictly between 10 KB and 50 KB in JPG format.',
+      'Preparing for Group C Combined Prelims (24 Jan 2027)? Practice our free MPSC Combined mock test at signresize.in/mock-test/.'
     ],
     faqs: [
       {
         q: 'What is the required dimension for MPSC signature upload?',
-        a: 'MPSC mandates 256 pixels width by 64 pixels height with a file size between 10 KB and 50 KB in JPG format.'
+        a: 'MPSC mandates 256 pixels width by 64 pixels height (4:1 ratio) with a file size between 10 KB and 50 KB in JPG format.'
+      },
+      {
+        q: 'When is the MPSC Group C Combined Prelims exam?',
+        a: 'The rescheduled MPSC Group C Combined Preliminary Examination (2026 cycle, Advt. No. 017/2026) is scheduled for Sunday, 24 January 2027 (offline OMR). Check mpsc.gov.in for hall ticket updates and the 2027 Rajyaseva annual calendar.'
+      },
+      {
+        q: 'Can I reuse the same signature file for MPSC Rajyaseva and Combined Group B & C OTR?',
+        a: 'Yes. MPSC Online uses a unified One Time Registration (OTR) profile across Rajyaseva, Group B & C Combined, RTO, and Forest Services — keeping your signature at 256×64 px (10–50 KB JPG) works across these exams.'
+      },
+      {
+        q: 'Where can I practice free MPSC Combined mock tests?',
+        a: 'You can practice free, no-login MPSC Combined mock tests directly on SignResize at https://signresize.in/mock-test/.'
       }
     ]
   },
@@ -913,7 +934,8 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     subheading: 'Photo is live capture in the application form — no photo file to upload or resize. Resize your signature to 140×60 px, 30–50 KB JPG in black ink (UP Police SI 2026 · 1,668 posts, closes 4 Jan 2027 · PRPB-B-25/2026 paras 5.7–5.8).',
     authority: 'UP Police Recruitment & Promotion Board (UPPRPB)',
     targetExams: 'UP Police Sub-Inspector (SI) 2026 — 1,668 posts, closes 4 Jan 2027 (PRPB-B-25/2026)',
-    verifiedOn: '2026-12-09',
+    datesStrip: 'Open UPPRPB windows: SI (1,668 posts) closes 4 Jan 2027 · Constable (2,954 posts) closes 10 Jan 2027 · SI/ASI Conf. (151 posts) closes 17 Jan 2027. Signature 140×60 px, 30–50 KB JPG; photo is live capture.',
+    verifiedOn: '2026-12-22',
     sources: [{ label: 'UP Police Recruitment notice PRPB-B-25/2026, paras 5.7–5.8 (uppbpb.gov.in)', url: 'https://uppbpb.gov.in' }],
     relatedTools: ['up-police-constable-photo-signature-resize', 'up-police-si-photo-signature-resize', 'live-webcam-photo-checker', 'make-signature-background-white'],
     widthPx: 140,

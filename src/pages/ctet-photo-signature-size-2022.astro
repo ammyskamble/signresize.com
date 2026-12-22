@@ -27,6 +27,8 @@ const faqs = [
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta property="og:type" content="article" />
+    <meta property="article:published_time" content="2026-11-10T09:00:00+05:30" />
+    <meta property="article:modified_time" content={`${GUIDANCE_REVIEWED_ON}T12:00:00+05:30`} />
     <meta property="og:site_name" content="SignResize" />
     <meta property="og:image" content="https://signresize.in/og-image.png" />
     <meta property="og:image:width" content="1200" />
@@ -36,6 +38,18 @@ const faqs = [
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content="https://signresize.in/og-image.png" />
     <GoogleFonts /><ThemeScript /><GoogleAnalytics />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'Article',
+      headline: title,
+      description,
+      datePublished: '2026-11-10T09:00:00+05:30',
+      dateModified: `${GUIDANCE_REVIEWED_ON}T12:00:00+05:30`,
+      mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
+      author: { '@type': 'Organization', name: 'SignResize', url: 'https://signresize.in/about/' },
+      publisher: { '@type': 'Organization', name: 'SignResize', url: 'https://signresize.in/', logo: { '@type': 'ImageObject', url: 'https://signresize.in/favicon-96x96.png' } },
+      image: 'https://signresize.in/og-image.png',
+    })} />
     <script type="application/ld+json" set:html={JSON.stringify({
       '@context': 'https://schema.org', '@type': 'FAQPage',
       mainEntity: faqs.map(faq => ({ '@type': 'Question', name: faq.q, acceptedAnswer: { '@type': 'Answer', text: faq.a } })),
