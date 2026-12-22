@@ -19,7 +19,7 @@ pnpm-debug.log*
 .env.production
 .dev.vars
 .dev.vars.*
-scratch/feedback-admin-access.txt
+scratch/
 
 # macOS-specific files
 .DS_Store
