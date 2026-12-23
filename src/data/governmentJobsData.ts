@@ -1037,10 +1037,10 @@ export const PAN_INDIA_GOV_JOBS: GovernmentJob[] = [
       note: 'BPSC User Manual uses live photo capture inside bpsconline.bihar.gov.in.'
     },
     signatureSpecs: {
-      dimensions: '280 × 180 px (editable; manual has pixel conflict)',
-      fileSize: 'Under 20 KB (1–19 KB preset)',
+      dimensions: 'Width 150–220 × Height 250–320 px (default 200×280 px portrait)',
+      fileSize: 'Under 20 KB (1–19 KB target)',
       format: 'JPG / JPEG',
-      note: 'Separate Hindi and English signatures required; confirm exact pixel limits in active form.'
+      note: 'Separate Hindi and English portrait signatures required; confirm active form.'
     },
     toolPresetSlug: 'bpsc-signature-resize',
     toolLabel: 'Resize Photo & Sign for BPSC'
