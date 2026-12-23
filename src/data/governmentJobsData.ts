@@ -991,7 +991,7 @@ export const PAN_INDIA_GOV_JOBS: GovernmentJob[] = [
     badge: 'Closes 31 Dec · 935 Posts',
     officialUrl: 'https://bpsconline.bihar.gov.in/candidate/login',
     applicationFee: 'As per BPSC AEDO 2026 notice',
-    notificationSummary: 'BPSC AEDO recruitment for 935 posts (closes 31 Dec). Separate Hindi & English signatures under 20 KB and live photo capture per BPSC manual; Advt-specific pixel specs unverified.',
+    notificationSummary: 'BPSC AEDO recruitment (Advt 16/2026) for 935 posts (closes 31 Dec 2026). Separate Hindi & English signatures up to 20 KB (portrait width 150–220 × height 250–320 px; default 200×280 px) and live photo capture.',
     keyPosts: ['Assistant Education Development Officer (AEDO)'],
     selectionSteps: ['Written Examination', 'Document Verification'],
     photoSpecs: {
@@ -1001,10 +1001,10 @@ export const PAN_INDIA_GOV_JOBS: GovernmentJob[] = [
       note: 'Captured live inside bpsconline.bihar.gov.in (verify active AEDO form).'
     },
     signatureSpecs: {
-      dimensions: '280 × 180 px (editable; manual has pixel conflict)',
-      fileSize: 'Under 20 KB (1–19 KB preset)',
+      dimensions: 'Width 150–220 × Height 250–320 px (default 200×280 px portrait)',
+      fileSize: 'Under 20 KB (1–19 KB target)',
       format: 'JPG / JPEG',
-      note: 'Separate Hindi & English signatures; Advt-specific pixel limits unverified.'
+      note: 'Separate Hindi & English portrait signatures (Advt 16/2026).'
     },
     toolPresetSlug: 'bpsc-aedo-signature-resize',
     toolLabel: 'Prepare for BPSC AEDO'

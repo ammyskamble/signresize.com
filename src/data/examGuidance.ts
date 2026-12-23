@@ -808,19 +808,19 @@ EXAM_GUIDANCE['uksssc-photo-signature-resize'] = {
 };
 
 EXAM_GUIDANCE['bpsc-aedo-signature-resize'] = {
-  reviewedOn: '2026-12-10',
-  title: 'BPSC AEDO Advt 16/2026 (935 Posts · Closes 31 Dec) — Upload Rules & Unverified Spec Notice',
+  reviewedOn: '2026-12-23',
+  title: 'BPSC AEDO Advt 16/2026 (935 Posts · Closes 31 Dec 2026) — Official Portrait Signature Rules',
   cycle: 'BPSC Assistant Education Development Officer (AEDO) Advt 16/2026 · bpsconline.bihar.gov.in',
-  summary: 'BPSC AEDO-specific advertisement upload limits are currently unverified. This page applies the reviewed bpsconline.bihar.gov.in User Manual baseline (separate Hindi & English signatures under 20 KB, plus live photo capture in the portal) and flags the manual’s pixel conflict.',
+  summary: 'Corrected to the official Advt 16/2026 portrait signature box: width 150–220 px × height 250–320 px, separate Hindi and English JPGs up to 20 KB each. SignResize defaults to 200×280 px and 1–19 KB JPG so files pass both dimensions and KB.',
   rows: [
-    { label: 'Vacancies & deadline', value: '935 Posts · Closes 31 Dec', evidence: 'BPSC AEDO 2026 recruitment cycle.' },
-    { label: 'Photograph', value: 'Live capture in the BPSC application', evidence: 'Reviewed BPSC User Manual uses live webcam capture inside bpsconline.bihar.gov.in (do not rely on static 250×250 px uploads unless the live form prompts for one).' },
-    { label: 'Signatures', value: 'Separate Hindi & English JPGs · < 20 KB', evidence: 'BPSC User Manual Step 6 (pages 12–13); 1–19 KB tool range is a preparation default.' },
-    { label: 'Pixel dimensions (conflict)', value: '280 × 180 px editable canvas (unverified)', evidence: 'Manual’s English text (150–220 × 250–320 px) conflicts with Hindi annotations; third-party sites cite 220×100 px. Confirm the live AEDO form.' },
+    { label: 'Vacancies & deadline', value: '935 Posts · Closes 31 Dec 2026', evidence: 'BPSC AEDO Advt 16/2026 recruitment cycle.' },
+    { label: 'Photograph', value: 'Live capture in the BPSC application', evidence: 'Reviewed BPSC User Manual uses live webcam capture inside bpsconline.bihar.gov.in.' },
+    { label: 'Signatures (file size)', value: 'Separate Hindi & English JPGs · ≤ 20 KB each', evidence: 'BPSC Advt 16/2026 / User Manual Step 6 (1–19 KB target).' },
+    { label: 'Pixel dimensions (portrait)', value: 'Width 150–220 px × Height 250–320 px (default 200×280 px)', evidence: 'Official portrait box — replaces previous landscape 280×180 px canvas that failed dimension checks.' },
   ],
-  caution: 'AEDO-specific advertisement specs are unverified and the BPSC User Manual contains conflicting pixel instructions. Confirm the exact width, height, and KB cap on your live bpsconline.bihar.gov.in AEDO upload screen before exporting.',
+  caution: 'Do not upload landscape 280×180 px signatures — they fail dimension validation on bpsconline.bihar.gov.in even when under 20 KB. Export at 200×280 px (or any size within width 150–220 px × height 250–320 px), ≤19 KB JPG.',
   links: bpscLinks.filter(link => link.href !== '/bpsc-aedo-signature-resize/'),
-  changes: 'Added dedicated BPSC AEDO page on 8 Dec 2026 (935 posts, closes 31 Dec) with unverified-spec disclosure, Hindi/English dual-signature flow, and live photo capture guidance.',
+  changes: 'Fixed BPSC AEDO preset and page dimensions on 23 Dec 2026 from landscape 280×180 px to portrait 200×280 px (inside official width 150–220 × height 250–320 px box), keeping separate Hindi & English ≤19 KB JPGs.',
 };
 
 EXAM_GUIDANCE['uksssc-si-signature-resize'] = {

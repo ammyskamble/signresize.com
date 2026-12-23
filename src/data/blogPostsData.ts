@@ -1789,14 +1789,14 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: "bpsc-aedo-advt-16-2026-hindi-english-signature-live-photo-guide",
     title: "BPSC AEDO Advt 16/2026 (935 Posts) Hindi & English Signature (< 20 KB) & Live Photo Guide",
     metaTitle: "BPSC AEDO Advt 16/2026 Photo & Hindi/English Signature Size Guide",
-    metaDescription: "BPSC AEDO Advt 16/2026 (Bihar, 935 posts, closes 31 Dec): separate Hindi & English signature JPGs under 20 KB (280x180 or 220x100 px) and live webcam photo capture on bpsconline.bihar.gov.in.",
-    excerpt: "Complete upload checklist for BPSC Assistant Education Development Officer (AEDO, Advt 16/2026, 935 posts): separate Hindi & English signatures under 20 KB, 220×100 vs 280×180 px conflict, and live webcam photo capture.",
+    metaDescription: "BPSC AEDO Advt 16/2026 (Bihar, 935 posts, closes 31 Dec 2026): separate Hindi & English signature JPGs under 20 KB inside the official 150–220 × 250–320 px portrait box (default 200×280 px) and live webcam photo capture on bpsconline.bihar.gov.in.",
+    excerpt: "Updated upload checklist for BPSC Assistant Education Development Officer (AEDO, Advt 16/2026, 935 posts): separate Hindi & English signatures under 20 KB, official portrait box 150–220 × 250–320 px (200×280 px default), and live webcam photo capture.",
     category: "Exam Alerts",
     country: "IN",
     publishDate: "Dec 10, 2026",
     publishTime: "02:10 PM IST",
-    lastUpdated: "Dec 10, 2026",
-    deployedAt: "Dec 10, 2026 • 02:10 PM IST",
+    lastUpdated: "Dec 23, 2026",
+    deployedAt: "Dec 23, 2026 • 09:35 AM IST",
     author: "SignResize Technical Editorial Desk",
     authorRole: "Bihar PSC & OAMS Upload Compliance Team",
     readTime: "4 min read",
@@ -1811,7 +1811,7 @@ export const BLOG_POSTS: BlogPost[] = [
     relatedExamPreset: "bpsc-aedo",
     guideTool: {
       href: "/bpsc-aedo-signature-resize/",
-      label: "BPSC AEDO Advt 16/2026 Signature Resizer (Hindi & English)",
+      label: "BPSC AEDO Advt 16/2026 Signature Resizer (200×280 px · Hindi & English)",
       buttonText: "Open BPSC AEDO Resizer →",
       stickyButtonText: "Resize AEDO Signatures →"
     },
@@ -1820,7 +1820,7 @@ export const BLOG_POSTS: BlogPost[] = [
       { label: "Posts / State", value: "935 AEDO Posts (Bihar)" },
       { label: "Apply Deadline", value: "Closes 31 December 2026" },
       { label: "Photograph", value: "Live webcam capture inside OAMS portal (no static upload)" },
-      { label: "Signatures", value: "Separate Hindi & English JPGs < 20 KB (280×180 or 220×100 px)" }
+      { label: "Signatures", value: "Separate Hindi & English JPGs ≤ 20 KB (width 150–220 × height 250–320 px; default 200×280 px)" }
     ],
     faqs: [
       {
@@ -1828,8 +1828,8 @@ export const BLOG_POSTS: BlogPost[] = [
         answer: "Most active bpsconline.bihar.gov.in forms use live webcam photo capture directly inside the portal rather than a static passport photo upload. Use a plain white/light background and good front lighting."
       },
       {
-        question: "What size are the Hindi and English signatures for BPSC AEDO?",
-        answer: "Both Hindi and English signatures must be separate JPG files under 20 KB (10–20 KB). Because the BPSC User Manual and third-party guides vary between 280×180 px and 220×100 px, our resizer gives one-click tabs for both."
+        question: "What size are the Hindi and English signatures for BPSC AEDO Advt 16/2026?",
+        answer: "Both Hindi and English signatures must be separate JPG files up to 20 KB (≤19 KB target) inside the official portrait box: width 150–220 px and height 250–320 px. SignResize defaults to 200×280 px so both axes and KB pass validation."
       }
     ],
     contentHtml: `
@@ -1838,12 +1838,12 @@ export const BLOG_POSTS: BlogPost[] = [
       <h2>1. BPSC AEDO Advt 16/2026 Upload Rules</h2>
       <ul>
         <li><strong>Photograph:</strong> Captured <strong>live via webcam</strong> inside the BPSC OAMS application screen (sit against a plain light background without caps or dark glasses).</li>
-        <li><strong>English Signature:</strong> Separate JPG under <strong>20 KB</strong> (use our one-click <code>280 × 180 px</code> or <code>220 × 100 px</code> tab to match your live form).</li>
-        <li><strong>Hindi Signature (हिंदी हस्ताक्षर):</strong> Separate JPG under <strong>20 KB</strong>, signed clearly on plain white paper.</li>
+        <li><strong>English Signature:</strong> Separate JPG up to <strong>20 KB</strong> (≤19 KB target), portrait dimensions <strong>width 150–220 px × height 250–320 px</strong> (default <code>200 × 280 px</code>).</li>
+        <li><strong>Hindi Signature (हिंदी हस्ताक्षर):</strong> Separate JPG up to <strong>20 KB</strong> (≤19 KB target), portrait dimensions <strong>width 150–220 px × height 250–320 px</strong> (default <code>200 × 280 px</code>), signed clearly on plain white paper.</li>
       </ul>
 
       <h2>2. Resize Both Signatures in One Workspace</h2>
-      <p>Open our <a href="/bpsc-aedo-signature-resize/">BPSC AEDO Advt 16/2026 Signature Resizer</a> to switch between <code>280×180 px</code> (&lt; 20 KB) and <code>220×100 px</code> (10–20 KB) in-place, or test your camera framing with the <a href="/live-webcam-photo-checker/">Live Webcam Photo Pre-Check</a> before logging in.</p>
+      <p>Open our <a href="/bpsc-aedo-signature-resize/">BPSC AEDO Advt 16/2026 Signature Resizer</a> to export both Hindi and English signatures at <code>200×280 px</code> (&lt; 20 KB, safely inside the official 150–220 × 250–320 px portrait box), or test your camera framing with the <a href="/live-webcam-photo-checker/">Live Webcam Photo Pre-Check</a> before logging in.</p>
     `
   },
   {
