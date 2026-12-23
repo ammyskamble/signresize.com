@@ -229,8 +229,8 @@
       "difficulty": "hard",
       "pyqStyle": "UPSC CSE 2023-pattern",
       "text": {
-        "en": "Which of the following countries have a coastline along the RED SEA?\n1. Saudi Arabia\n2. Egypt\n3. Eritrea\n4. Jordan\nSelect the correct answer:",
-        "hi": "निम्नलिखित में से किन देशों की तटीय सीमा लाल सागर (Red Sea) से लगती है?\n1. सऊदी अरब\n2. मिस्र\n3. इरिट्रिया\n4. जॉर्डन\nसही उत्तर चुनें:"
+        "en": "Which of the following countries have a coastline along the RED SEA (including the Gulf of Aqaba)?\n1. Saudi Arabia\n2. Egypt\n3. Eritrea\n4. Jordan\nSelect the correct answer:",
+        "hi": "निम्नलिखित में से किन देशों की तटीय सीमा लाल सागर (अक़ाबा की खाड़ी सहित) से लगती है?\n1. सऊदी अरब\n2. मिस्र\n3. इरिट्रिया\n4. जॉर्डन\nसही उत्तर चुनें:"
       },
       "options": {
         "en": [

@@ -137,10 +137,10 @@
           "Reserve Money (M0) alone"
         ],
         "hi": [
-          "M1 (मुद्रा + मांग जमा)",
-          "M3 (M1 + बैंकों में सावधि जमा / Time Deposits)",
-          "M2",
-          "आरक्षित मुद्रा (M0)"
+          "M1 (मुद्रा + मांग जमा + आरबीआई के पास अन्य जमा)",
+          "M3 (M1 + बैंकों में सावधि जमा)",
+          "M2 (M1 + डाकघर बचत जमा)",
+          "केवल आरक्षित मुद्रा (M0)"
         ]
       },
       "answer": 1,
@@ -539,22 +539,22 @@
       },
       "options": {
         "en": [
-          "Domestic exporter sells above global price with zero import duty",
-          "Foreign exporter sells below home price, hurting domestic industry",
-          "Central bank buys excess foreign bonds to weaken local currency",
-          "Private retailer stockpiles grain awaiting festive price surges"
+          "A foreign currency account held by an Indian bank abroad for forex swaps",
+          "An INR account of a foreign bank held with an Indian bank for rupee trade",
+          "A special RBI window granting zero-interest export credit to MSMEs",
+          "A sovereign bond account used by states to settle external debt in INR"
         ],
         "hi": [
-          "घरेलू निर्यातक बिना आयात शुल्क के वैश्विक मूल्य से ऊपर बेचे",
-          "विदेशी निर्यातक घरेलू कीमत से सस्ते में बेचकर स्थानीय उद्योग को क्षति दे",
-          "स्थानीय मुद्रा कमजोर करने हेतु केंद्रीय बैंक विदेशी बॉन्ड खरीदे",
-          "त्योहारी मूल्य वृद्धि की प्रतीक्षा में निजी व्यापारी अनाज जमा करे"
+          "विदेशी मुद्रा स्वैप हेतु विदेश में भारतीय बैंक का विदेशी मुद्रा खाता",
+          "रुपया व्यापार निपटान हेतु भारतीय बैंक में विदेशी बैंक का INR खाता",
+          "MSME को शून्य-ब्याज निर्यात ऋण देने वाली RBI की विशेष सुविधा",
+          "राज्यों द्वारा रुपये में बाह्य ऋण चुकाने हेतु सॉवरेन बॉन्ड खाता"
         ]
       },
       "answer": 1,
       "solution": {
-        "en": "'Vostro' means 'yours' — a foreign bank's INR account kept with an Indian AD bank to facilitate rupee-denominated bilateral trade settlements.",
-        "hi": "वोस्ट्रो ('आपका खाता') वह खाता है जिसे किसी विदेशी बैंक के लिए भारतीय बैंक भारत में रुपये के लेन-देन निपटाने हेतु खोलता है।"
+        "en": "Under RBI A.P. (DIR Series) Circular No. 10 (11 July 2022), a Special Rupee Vostro Account (SRVA) is an INR-denominated account opened by an Authorised Dealer (AD Category-I) bank in India for a correspondent bank of a partner country to invoice, pay, and settle cross-border exports and imports directly in Indian Rupees ('Vostro' = 'yours').",
+        "hi": "RBI के A.P. (DIR Series) परिपत्र संख्या 10 (11 जुलाई 2022) के अनुसार, स्पेशल रुपया वोस्ट्रो खाता (SRVA) किसी साझेदार देश के कॉरस्पॉन्डेंट बैंक द्वारा भारत के अधिकृत डीलर (AD Category-I) बैंक में खोला गया INR खाता है, जिससे सीमा-पार आयात-निर्यात का निपटान सीधे रुपये में होता है ('वोस्ट्रो' = 'आपका खाता')।"
       }
     },
     {
@@ -607,22 +607,22 @@
       },
       "options": {
         "en": [
-          "Funding coal-fired thermal plant expansion",
-          "Military weapons procurement",
-          "Paying routine civil service salaries",
-          "Public sector projects that reduce carbon intensity and promote clean energy, green transport, water, and climate resilience (excluding fossil-fuel extraction and large hydro >25 MW / nuclear per framework)"
+          "Expansion of coal-fired thermal power plants and mining",
+          "Procurement of military hardware and defence modernisation",
+          "Routine civil service salaries, pensions, and debt servicing",
+          "Public projects cutting carbon intensity via clean energy and transit"
         ],
         "hi": [
-          "कोयला आधारित तापीय संयंत्रों के विस्तार हेतु",
-          "सैन्य हथियार खरीद हेतु",
-          "वेतन भुगतान हेतु",
-          "कार्बन तीव्रता घटाने वाली हरित अवसंरचना जैसे नवीकरणीय ऊर्जा, स्वच्छ परिवहन व जल प्रबंधन की सार्वजनिक परियोजनाओं हेतु"
+          "कोयला आधारित तापीय संयंत्रों व खनन के विस्तार हेतु",
+          "सैन्य हथियार खरीद व रक्षा आधुनिकीकरण हेतु",
+          "वेतन, पेंशन व ऋण सेवा जैसे नियमित राजस्व व्यय हेतु",
+          "स्वच्छ ऊर्जा व हरित परिवहन द्वारा कार्बन तीव्रता घटाने वाली परियोजनाओं हेतु"
         ]
       },
       "answer": 3,
       "solution": {
-        "en": "India's Sovereign Green Bond Framework dedicates SGrB proceeds to green public projects (solar/wind/grid, clean urban mass transit, afforestation), excluding fossil projects and nuclear.",
-        "hi": "भारत के ग्रीन बॉन्ड ढांचे के अंतर्गत यह राशि केवल कम-कार्बन वाली हरित सार्वजनिक परियोजनाओं पर ही व्यय की जाती है।"
+        "en": "India's Sovereign Green Bond (SGrB) Framework dedicates proceeds to public projects that reduce carbon intensity — such as solar/wind/grid, clean urban mass transit, water, and climate resilience — strictly excluding fossil-fuel extraction, large hydro (>25 MW), and nuclear projects.",
+        "hi": "भारत के सॉवरेन ग्रीन बॉन्ड (SGrB) फ्रेमवर्क के तहत राशि केवल कार्बन तीव्रता घटाने वाली सार्वजनिक परियोजनाओं (सौर/पवन ऊर्जा, स्वच्छ परिवहन, जल व जलवायु अनुकूलन) में खर्च होती है; जीवाश्म ईंधन, 25 MW से बड़े जलविद्युत और परमाणु परियोजनाएँ इसमें शामिल नहीं हैं।"
       }
     },
     {
@@ -711,13 +711,13 @@
         "en": [
           "CCIL",
           "UIDAI",
-          "NPCI (National Payments Corporation of India)",
+          "NPCI",
           "BHEL"
         ],
         "hi": [
           "CCIL",
           "UIDAI",
-          "NPCI (भारतीय राष्ट्रीय भुगतान निगम)",
+          "NPCI",
           "BHEL"
         ]
       },
@@ -743,16 +743,16 @@
       },
       "options": {
         "en": [
-          "Every single sector recovers at an identical rapid pace",
-          "Only agricultural output rises without services",
-          "GDP doubles and returns to 0% growth cleanly",
-          "Different sectors, firms, or income groups diverge sharply — some rebound strongly upward while others stagnate or decline downward"
+          "Every sector rebounds evenly at an identical rapid pace",
+          "Only agriculture grows while industry and services stall",
+          "Real GDP halves briefly and then returns to zero growth",
+          "Sharp divergence: some sectors boom while others stagnate"
         ],
         "hi": [
-          "सभी क्षेत्र समान गति से सुधार करते हैं",
-          "केवल कृषि बढ़ती है",
-          "जीडीपी स्थिर शून्य हो जाती है",
-          "अर्थव्यवस्था के कुछ क्षेत्र/आय वर्ग तेजी से ऊपर उबरते हैं जबकि अन्य क्षेत्र या निचले आय वर्ग नीचे/स्थिर बने रहते हैं (असमान पुनरुद्धार)"
+          "सभी क्षेत्र एक समान तीव्र गति से पुनरुद्धार करते हैं",
+          "केवल कृषि बढ़ती है जबकि उद्योग और सेवाएँ स्थिर रहती हैं",
+          "वास्तविक जीडीपी घटकर स्थायी रूप से शून्य वृद्धि पर ठहर जाती है",
+          "तीव्र विचलन: कुछ क्षेत्र तेजी से बढ़ते हैं, अन्य ठहर या गिर जाते हैं"
         ]
       },
       "answer": 3,

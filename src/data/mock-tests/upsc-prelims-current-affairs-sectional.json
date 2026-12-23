@@ -232,8 +232,8 @@
       "difficulty": "hard",
       "pyqStyle": "UPSC CSE 2026-style",
       "text": {
-        "en": "Counting Brazil, Russia, India, China, and South Africa alongside Egypt, Ethiopia, Iran, the UAE (joined Jan 2024), and Indonesia (inducted at Rio Summit July 2025), how many FULL member countries currently belong to BRICS as of India's 18th BRICS Summit (2026)?",
-        "hi": "ब्राजील, रूस, भारत, चीन, दक्षिण अफ्रीका तथा मिस्र, इथियोपिया, ईरान, UAE और इंडोनेशिया (जुलाई 2025 में शामिल) को मिलाकर 2026 के 18वें ब्रिक्स शिखर सम्मेलन तक ब्रिक्स में कुल कितने पूर्ण सदस्य देश हैं?"
+        "en": "Counting Brazil, Russia, India, China, and South Africa alongside Egypt, Ethiopia, Iran, the UAE (joined Jan 2024), and Indonesia (joined Jan 2025), how many FULL member countries are represented in that core set (note: Saudi Arabia's formal ratification status is reported differently across sources, while Partner Countries form a separate tier)?",
+        "hi": "ब्राज़ील, रूस, भारत, चीन व दक्षिण अफ़्रीका के साथ मिस्र, इथियोपिया, ईरान, यूएई (जनवरी 2024 में शामिल) तथा इंडोनेशिया (जनवरी 2025 में शामिल) को गिनने पर इस समूह में कितने पूर्ण सदस्य देश होते हैं? (नोट: सऊदी अरब की औपचारिक सदस्यता स्थिति को विभिन्न स्रोतों में अलग-अलग दर्शाया जाता है, जबकि पार्टनर देश एक अलग श्रेणी हैं।)"
       },
       "options": {
         "en": [
@@ -251,8 +251,8 @@
       },
       "answer": 2,
       "solution": {
-        "en": "BRICS grew from 5 to 9 in Jan 2024 (Egypt, Ethiopia, Iran, UAE; Saudi Arabia stayed invited pending confirmation/Brazil 2025 welcomed Indonesia officially as 10th member).",
-        "hi": "इंडोनेशिया के 10वें पूर्ण सदस्य बनने के बाद (ब्राजील, रूस, भारत, चीन, द. अफ्रीका, मिस्र, इथियोपिया, ईरान, UAE, इंडोनेशिया) कुल 10 पूर्ण सदस्य देश हैं।"
+        "en": "The ten explicitly listed full members are Brazil, Russia, India, China, South Africa, Egypt, Ethiopia, Iran, UAE, and Indonesia. Official India Chairship portal (brics2026.gov.in) lists 11 full members by also counting Saudi Arabia (following its 2024 invitation, though ratification phrasing varies across observers), plus a separate tier of 10 Partner Countries (Belarus, Bolivia, Cuba, Kazakhstan, Malaysia, Nigeria, Thailand, Uganda, Uzbekistan, Vietnam) who participate in dialogues without full voting/consensus rights.",
+        "hi": "प्रश्न में सूचीबद्ध 10 पूर्ण सदस्य हैं: ब्राज़ील, रूस, भारत, चीन, दक्षिण अफ़्रीका, मिस्र, इथियोपिया, ईरान, यूएई और इंडोनेशिया। भारत की आधिकारिक BRICS 2026 वेबसाइट (brics2026.gov.in) सऊदी अरब सहित 11 पूर्ण सदस्य दर्शाती है (यद्यपि कुछ स्रोत उसकी पुष्टि को लेकर भिन्न टिप्पणी करते हैं)। इसके अतिरिक्त 10 पार्टनर देशों की एक अलग श्रेणी है (बेलारूस, बोलीविया, क्यूबा, कज़ाकिस्तान, मलेशिया, नाइजीरिया, थाईलैंड, युगांडा, उज़्बेकिस्तान, वियतनाम), जिन्हें पूर्ण मताधिकार प्राप्त नहीं है।"
       },
       "asOf": "2026-12"
     },

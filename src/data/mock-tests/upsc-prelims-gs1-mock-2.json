@@ -351,14 +351,14 @@
         "en": [
           "Ur",
           "Nagaram",
-          "Sabha (Mahasabha of Brahmadeya agrahara villages)",
+          "Sabha",
           "Mandalam"
         ],
         "hi": [
           "उर (Ur)",
-          "नगरम्",
-          "सभा / महासभा (ब्राह्मणों के अग्रहार गांव)",
-          "मंडलम्"
+          "नगरम् (Nagaram)",
+          "सभा (Sabha)",
+          "मंडलम् (Mandalam)"
         ]
       },
       "answer": 2,
@@ -1097,7 +1097,7 @@
       },
       "options": {
         "en": [
-          "Limestone / Dolomite (carbonate rocks)",
+          "Limestone / Dolomite",
           "Quartzite",
           "Basalt",
           "Obsidian"
@@ -2628,13 +2628,13 @@
       "options": {
         "en": [
           "UNFCCC",
-          "UNCCD (UN Convention to Combat Desertification)",
+          "UNCCD",
           "UNCBD",
           "Stockholm Convention"
         ],
         "hi": [
           "UNFCCC",
-          "UNCCD (संयुक्त राष्ट्र मरुस्थलीकरण रोकथाम अभिसमय)",
+          "UNCCD",
           "UNCBD",
           "स्टॉकहोम कन्वेंशन"
         ]
@@ -3280,13 +3280,13 @@
       },
       "options": {
         "en": [
-          "₹10 crore (with 7–10 years imprisonment)",
+          "₹10 crore",
           "₹10 lakh",
           "₹1 crore",
           "₹1 lakh"
         ],
         "hi": [
-          "₹10 करोड़ (साथ ही 7–10 वर्ष का कारावास)",
+          "₹10 करोड़",
           "₹10 लाख",
           "₹1 करोड़",
           "₹1 लाख"
