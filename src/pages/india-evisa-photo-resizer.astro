@@ -1,0 +1,162 @@
+---
+// src/pages/india-evisa-photo-resizer.astro
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import { SignatureTool } from '../components/SignatureTool';
+import FaqSection from '../components/FaqSection.astro';
+import Footer from '../components/Footer.astro';
+import GoogleAnalytics from '../components/GoogleAnalytics.astro';
+import GoogleFonts from '../components/GoogleFonts.astro';
+import ThemeScript from '../components/ThemeScript.astro';
+
+const pageTitle = "India e-Visa Photo Resizer — Square JPEG, 10 KB–1 MB | SignResize";
+const pageDescription = "Resize your India e-Visa photo to a square JPEG (height = width, 10 KB–1 MB, default 600×600 px) with no spectacles, plain light/white background. Official indianvisaonline.gov.in specs.";
+const canonicalUrl = "https://signresize.in/india-evisa-photo-resizer/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "india evisa photo resizer, india e-visa photo size 10kb to 1mb, indianvisaonline photo requirements, square jpeg india visa photo, no glasses india evisa photo";
+
+const evisaFaqs = [
+  {
+    q: "What are the exact India e-Visa photo requirements?",
+    a: "The official indianvisaonline.gov.in e-Visa portal requires a square JPEG photograph (height equal to width) between 10 KB and 1 MB, showing your full face, eyes open, NO spectacles, against a plain light or white background with no shadows or borders."
+  },
+  {
+    q: "Does the official e-Visa portal require 350×350 pixels?",
+    a: "No. The official e-Visa page does not specify a pixel dimension—only square aspect ratio (height = width) and 10 KB to 1 MB JPEG. The 350×350 px figure belongs to India's regular (paper/embassy) visa guidance, which also uses a 300 KB cap. SignResize outputs 600×600 px by default to keep your e-Visa photo sharp."
+  },
+  {
+    q: "Can I wear glasses in an India e-Visa photo?",
+    a: "No. The official portal explicitly prohibits spectacles. Remove all eyeglasses before taking your photo so both eyes are fully visible with no frame or glare."
+  },
+  {
+    q: "What about the passport bio page upload?",
+    a: "Your passport bio page is a separate document upload: PDF format strictly between 10 KB and 300 KB. Do not upload a JPEG photo into the passport PDF slot."
+  },
+  {
+    q: "Which website should I use to apply for an India e-Visa?",
+    a: "Apply only on the official Government of India portal at indianvisaonline.gov.in/evisa/. Avoid third-party lookalike websites that charge extra service fees."
+  }
+];
+---
+
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "India e-Visa Photo Resizer (Square JPEG, 10 KB–1 MB)",
+      "url": canonicalUrl,
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "description": pageDescription
+    })} />
+  </head>
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased">
+    <Header />
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <section class="space-y-3">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20">
+          <span>🇮🇳 Indian Visa Online e-Visa (indianvisaonline.gov.in) · Checked 2026-12-23</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-foreground">
+          India e-Visa Photo Resizer <span class="text-primary">(Square JPEG · 10 KB–1 MB)</span>
+        </h1>
+        <p class="text-sm text-muted-foreground max-w-3xl">
+          Format your India e-Visa photo as a <strong>square JPEG (height = width)</strong> strictly between <strong>10 KB and 1 MB</strong> (tool default <strong>600×600 px</strong> targeting mid-window ~300 KB). Full face, eyes open, <strong>no spectacles</strong>, plain light/white background.
+        </p>
+      </section>
+
+      <div class="p-4 rounded-xl border border-amber-500/40 bg-amber-500/10 text-xs sm:text-sm text-foreground">
+        <strong>Important portal warning:</strong> Your <strong>passport bio page</strong> is a separate upload in <strong>PDF format (10–300 KB)</strong> (<a href="/jpg-to-pdf-under-100kb/" class="text-primary underline font-semibold">make PDF under 300 KB here</a>). Submit applications <strong>only</strong> on the official site: <a href="https://indianvisaonline.gov.in/evisa/" target="_blank" rel="noopener noreferrer" class="text-primary underline font-semibold">indianvisaonline.gov.in</a>.
+      </div>
+
+      <section id="tool-workspace" class="scroll-mt-20">
+        <SignatureTool client:idle initialPresetId="india-evisa-photo" initialMode="photo" />
+      </section>
+
+      <section class="flex flex-wrap gap-3">
+        <a href="/india-oci-photo-signature-resizer/" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">
+          <span>🇮🇳 India OCI Photo &amp; Signature (≤200 KB)</span>
+        </a>
+        <a href="/schengen-visa-photo-resizer/" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">
+          <span>🇪🇺 Schengen Visa Photo (35×45 mm)</span>
+        </a>
+        <a href="/china-visa-photo-resizer/" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">
+          <span>🇨🇳 China Visa COVA Photo</span>
+        </a>
+        <a href="/br/brazil-evisa-photo-resizer/" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">
+          <span>🇧🇷 Brazil e-Visa Photo</span>
+        </a>
+      </section>
+
+      <section class="bg-card border border-border rounded-2xl p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-xl font-bold text-foreground">India e-Visa Photo Specifications</h2>
+          <span class="text-xs text-muted-foreground">Checked 2026-12-23</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm text-left border-collapse">
+            <thead>
+              <tr class="border-b border-border text-xs uppercase text-muted-foreground">
+                <th class="py-2.5 pr-4">Parameter</th>
+                <th class="py-2.5 pr-4">Requirement</th>
+                <th class="py-2.5">Note</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border/60 text-muted-foreground">
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Format &amp; shape</td><td class="py-2.5 pr-4">Square JPEG (height = width)</td><td class="py-2.5">Default output 600×600 px (no pixel figure stated on e-Visa page)</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">File size</td><td class="py-2.5 pr-4">10 KB – 1 MB</td><td class="py-2.5">Tool targets ~300 KB mid-window</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Pose &amp; spectacles</td><td class="py-2.5 pr-4">Full face, eyes open, NO spectacles</td><td class="py-2.5">Neutral expression, head centred</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Background</td><td class="py-2.5 pr-4">Plain light or white</td><td class="py-2.5">No shadows, textures, or border</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Passport bio page</td><td class="py-2.5 pr-4">Separate PDF, 10–300 KB</td><td class="py-2.5">Do not upload as JPEG photo</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-xs text-muted-foreground">
+          Official source: <a href="https://indianvisaonline.gov.in/evisa/" target="_blank" rel="noopener noreferrer" class="text-primary underline">Government of India — Indian Visa Online e-Visa Portal</a>.
+        </p>
+      </section>
+
+      <section class="bg-card border border-border rounded-2xl p-6 space-y-3">
+        <h2 class="text-xl font-bold text-foreground">Common India e-Visa Photo Rejections</h2>
+        <ul class="list-disc pl-5 text-sm text-muted-foreground space-y-1.5">
+          <li>Wearing spectacles (strictly disallowed on the e-Visa portal).</li>
+          <li>Rectangular photo instead of an exact square (height ≠ width).</li>
+          <li>File smaller than 10 KB (over-compressed blur) or larger than 1 MB.</li>
+          <li>Shadows on the face or background wall, or a decorative border around the image.</li>
+          <li>Uploading the passport scan into the photo box (or a JPEG instead of a 10–300 KB PDF for the passport bio page).</li>
+        </ul>
+      </section>
+
+      <section class="space-y-6">
+        <FaqSection faqs={evisaFaqs} title="India e-Visa Photo FAQs" />
+      </section>
+    </main>
+    <Footer />
+  </body>
+</html>

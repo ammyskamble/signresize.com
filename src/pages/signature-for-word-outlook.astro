@@ -1,0 +1,184 @@
+---
+// src/pages/signature-for-word-outlook.astro
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import { WordOutlookSignatureTool } from '../components/WordOutlookSignatureTool';
+import FaqSection from '../components/FaqSection.astro';
+import Footer from '../components/Footer.astro';
+import GoogleAnalytics from '../components/GoogleAnalytics.astro';
+import GoogleFonts from '../components/GoogleFonts.astro';
+import ThemeScript from '../components/ThemeScript.astro';
+
+const pageTitle = "Signature for Word, Outlook & Gmail — Sized Transparent PNG | SignResize";
+const pageDescription = "Create and export exact-sized transparent PNG signatures for Microsoft Word (600×180 px), Outlook (320×100 px), and Gmail (300×90 px), with current UI insert steps. 100% client-side.";
+const canonicalUrl = "https://signresize.in/signature-for-word-outlook/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "signature for word, signature for outlook, gmail signature png, transparent signature for word document, outlook signature image size, email signature png maker";
+
+const faqs = [
+  {
+    q: "What transparent PNG size works best for Word, Outlook, and Gmail?",
+    a: "Use 600×180 px for Microsoft Word letters/contracts (crisp when printed), 320×100 px for Outlook email signatures (displays cleanly on desktop and web without bloating emails), and 300×90 px for Gmail signatures."
+  },
+  {
+    q: "Why should email signatures use PNG instead of JPG?",
+    a: "Transparent PNG avoids a white rectangle when recipients read your email in dark mode or on tinted message backgrounds, and keeps crisp edges around pen strokes."
+  },
+  {
+    q: "Can I upload a photo of my handwritten signature instead of typing or drawing?",
+    a: "Yes. Select the 'Upload Photo / Scan' tab, choose your JPG/PNG signature photo, and keep 'Remove white/light background automatically' enabled with the Threshold slider tuned until only your ink remains."
+  },
+  {
+    q: "Does Outlook or Word receive my signature from SignResize?",
+    a: "No. Everything runs locally in your browser via HTML5 Canvas—you download the PNG file to your computer and insert it yourself into Word, Outlook, or Gmail."
+  },
+  {
+    q: "Does pasting a PNG signature count as a digital certificate (DSC) or qualified e-signature?",
+    a: "No. It is a visual image of your signature. Where law or a portal requires a cryptographic DSC, Aadhaar eSign, or qualified e-signature, use the official signing workflow."
+  }
+];
+---
+
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Signature for Word, Outlook & Gmail (Transparent PNG)",
+      "url": canonicalUrl,
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "description": pageDescription
+    })} />
+  </head>
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased">
+    <Header />
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <section class="space-y-3">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-sky-500/10 text-sky-700 dark:text-sky-300 border border-sky-500/20">
+          <span>📧 Word, Outlook &amp; Gmail Export Tool · Checked 2026-12-23</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-foreground">
+          Signature for Word, Outlook &amp; Gmail <span class="text-primary">(Sized Transparent PNG)</span>
+        </h1>
+        <p class="text-sm text-muted-foreground max-w-3xl">
+          Type, draw, or upload your signature and export exact transparent PNG presets sized for <strong>Microsoft Word</strong> (600×180 px), <strong>Outlook</strong> (320×100 px), and <strong>Gmail</strong> (300×90 px)—with step-by-step insert instructions for current UI menus.
+        </p>
+      </section>
+
+      <section id="tool-workspace" class="scroll-mt-20">
+        <WordOutlookSignatureTool client:load />
+      </section>
+
+      <section class="flex flex-wrap gap-3">
+        <a href="/blog/how-to-change-signature-in-outlook/" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-primary text-primary-foreground text-xs font-bold hover:opacity-90 transition">
+          <span>📘 Guide: How to Change Signature in Outlook</span>
+        </a>
+        <a href="/transparent-signature-png/" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">
+          <span>✂️ Clean Scanned Signature PNG</span>
+        </a>
+        <a href="/add-signature-to-pdf/" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">
+          <span>📄 Add Signature to PDF</span>
+        </a>
+      </section>
+
+      <!-- Current UI Insert Steps -->
+      <section class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="bg-card border border-border rounded-2xl p-5 space-y-2.5">
+          <h2 class="text-base font-bold text-foreground">1. Insert into Microsoft Word</h2>
+          <ol class="list-decimal pl-5 text-xs sm:text-sm text-muted-foreground space-y-1.5">
+            <li>Place your cursor above the signature line.</li>
+            <li>Go to <strong>Insert</strong> → <strong>Pictures</strong> → <strong>This Device…</strong> and select your <code>600×180</code> PNG.</li>
+            <li>With the image selected, open <strong>Picture Format</strong> → <strong>Wrap Text</strong> → <strong>In Front of Text</strong> (optional, to sit neatly over a line).</li>
+            <li>Drag a corner handle to resize proportionally, then save as <code>.docx</code> or export to PDF.</li>
+          </ol>
+        </div>
+
+        <div class="bg-card border border-border rounded-2xl p-5 space-y-2.5">
+          <h2 class="text-base font-bold text-foreground">2. Insert into Outlook</h2>
+          <ol class="list-decimal pl-5 text-xs sm:text-sm text-muted-foreground space-y-1.5">
+            <li><strong>New Outlook / Outlook on the web:</strong> Click <strong>Settings</strong> (gear icon) → <strong>Accounts</strong> → <strong>Signatures</strong> → <strong>New signature</strong>.</li>
+            <li><strong>Classic Outlook for Windows:</strong> Go to <strong>File</strong> → <strong>Options</strong> → <strong>Mail</strong> → <strong>Signatures…</strong> → <strong>New</strong>.</li>
+            <li>Click the <strong>Insert pictures inline</strong> icon in the signature editor toolbar and pick your <code>320×100</code> PNG.</li>
+            <li>Choose it under <strong>Select default signatures</strong>, then click <strong>Save</strong> (or <strong>OK</strong> in Classic).</li>
+          </ol>
+        </div>
+
+        <div class="bg-card border border-border rounded-2xl p-5 space-y-2.5">
+          <h2 class="text-base font-bold text-foreground">3. Insert into Gmail</h2>
+          <ol class="list-decimal pl-5 text-xs sm:text-sm text-muted-foreground space-y-1.5">
+            <li>Open Gmail on desktop, click <strong>Settings</strong> (gear icon) → <strong>See all settings</strong>.</li>
+            <li>On the <strong>General</strong> tab, scroll to <strong>Signature</strong> and click <strong>+ Create new</strong> (or pick an existing one).</li>
+            <li>Click the <strong>Insert image</strong> icon in the toolbar → <strong>Upload</strong> → choose your <code>300×90</code> PNG.</li>
+            <li>Under <strong>Signature defaults</strong>, select your signature, scroll down, and click <strong>Save Changes</strong>.</li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="bg-card border border-border rounded-2xl p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-xl font-bold text-foreground">Preset Dimensions Table</h2>
+          <span class="text-xs text-muted-foreground">Checked 2026-12-23</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm text-left border-collapse">
+            <thead>
+              <tr class="border-b border-border text-xs uppercase text-muted-foreground">
+                <th class="py-2.5 pr-4">Preset</th>
+                <th class="py-2.5 pr-4">Dimensions</th>
+                <th class="py-2.5 pr-4">Format</th>
+                <th class="py-2.5">Why This Size</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border/60 text-muted-foreground">
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Word Document</td><td class="py-2.5 pr-4">600 × 180 px</td><td class="py-2.5 pr-4">Transparent PNG</td><td class="py-2.5">Sharp at print resolution inside .docx letters</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Outlook Signature</td><td class="py-2.5 pr-4">320 × 100 px</td><td class="py-2.5 pr-4">Transparent PNG</td><td class="py-2.5">Crisp inline display across Outlook desktop &amp; web</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Gmail Signature</td><td class="py-2.5 pr-4">300 × 90 px</td><td class="py-2.5 pr-4">Transparent PNG</td><td class="py-2.5">Compact email footer; avoids oversized image scaling</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Custom</td><td class="py-2.5 pr-4">80–1600 × 40–800 px</td><td class="py-2.5 pr-4">Transparent PNG</td><td class="py-2.5">Match internal company templates</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="bg-card border border-border rounded-2xl p-6 space-y-3">
+        <h2 class="text-xl font-bold text-foreground">Common Formatting Fixes</h2>
+        <ul class="list-disc pl-5 text-sm text-muted-foreground space-y-1.5">
+          <li><strong>Signature appears huge in Gmail:</strong> Use the <code>300×90</code> Gmail preset and click the image inside Gmail's editor to choose <strong>Small</strong> or <strong>Best fit</strong> if needed.</li>
+          <li><strong>White box visible in dark mode emails:</strong> Confirm you exported a Transparent PNG (checked against Checkerboard) rather than pasting a screenshot or JPG.</li>
+          <li><strong>Outlook strips or shifts the image on replies:</strong> Re-insert via <strong>Insert pictures inline</strong> instead of copy-pasting from a browser window.</li>
+          <li><strong>Word pushes text to the next page:</strong> Set <strong>Wrap Text</strong> to <strong>In Front of Text</strong> and resize from a corner handle.</li>
+        </ul>
+      </section>
+
+      <section class="space-y-6">
+        <FaqSection faqs={faqs} title="Word, Outlook &amp; Gmail Signature FAQs" />
+      </section>
+    </main>
+    <Footer />
+  </body>
+</html>

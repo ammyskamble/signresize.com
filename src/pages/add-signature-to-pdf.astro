@@ -1,0 +1,155 @@
+---
+// src/pages/add-signature-to-pdf.astro
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import { AddSignatureToPdfTool } from '../components/AddSignatureToPdfTool';
+import FaqSection from '../components/FaqSection.astro';
+import Footer from '../components/Footer.astro';
+import GoogleAnalytics from '../components/GoogleAnalytics.astro';
+import GoogleFonts from '../components/GoogleFonts.astro';
+import ThemeScript from '../components/ThemeScript.astro';
+
+const pageTitle = "Add Signature to PDF Online — Free & Private (Client-Side) | SignResize";
+const pageDescription = "Upload a PDF, draw/type/upload your signature, drag to place & resize on any page or all pages, and download your signed PDF. 100% browser-local processing using pdf-lib.";
+const canonicalUrl = "https://signresize.in/add-signature-to-pdf/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "add signature to pdf, sign pdf online free, insert signature in pdf, drag signature onto pdf, multi page pdf signer private client side";
+
+const faqs = [
+  {
+    q: "Is my PDF or signature uploaded to any server?",
+    a: "No. Both PDF rendering (pdf.js) and signature embedding (pdf-lib) run 100% inside your browser's memory. Neither your PDF nor your signature leaves your device."
+  },
+  {
+    q: "Can I add my signature to multiple pages at once?",
+    a: "Yes. After positioning and resizing your signature on the preview, select 'Current page only', 'All pages', or 'Selected pages' (for example, 1, 3-4) before downloading."
+  },
+  {
+    q: "Are the other pages and text inside my PDF changed?",
+    a: "No. Only the signature image overlay is embedded onto the selected page(s) using pdf-lib. All original pages, text, fonts, and layout remain unchanged."
+  },
+  {
+    q: "Is a pasted image signature legally equivalent to a DSC or Aadhaar eSign?",
+    a: "No. Adding a signature image places a visual mark on the PDF. It does NOT create a cryptographic Digital Signature Certificate (DSC), Aadhaar eSign, or qualified electronic signature where law, courts, banks, or government portals mandate one."
+  },
+  {
+    q: "Why did my PDF fail to open?",
+    a: "Encrypted or password-protected PDFs cannot be modified directly in the browser. Remove password protection first using your PDF viewer, then retry."
+  }
+];
+---
+
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Add Signature to PDF (Client-Side)",
+      "url": canonicalUrl,
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "description": pageDescription
+    })} />
+  </head>
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased">
+    <Header />
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <section class="space-y-3">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20">
+          <span>📄 100% Local PDF Signer · Checked 2026-12-23</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-foreground">
+          Add Signature to PDF <span class="text-primary">(Place, Resize &amp; Multi-Page)</span>
+        </h1>
+        <p class="text-sm text-muted-foreground max-w-3xl">
+          Upload a PDF, draw/type/upload your signature, drag it into position, choose one page or multiple pages, and download your signed PDF—processed completely inside your browser.
+        </p>
+      </section>
+
+      <div class="p-4 rounded-xl border border-amber-500/40 bg-amber-500/10 text-xs sm:text-sm text-foreground">
+        <strong>Legal notice:</strong> A pasted image signature is <strong>not</strong> a cryptographic Digital Signature Certificate (<strong>DSC</strong>), <strong>Aadhaar eSign</strong>, or <strong>qualified electronic signature</strong> where law or an official portal requires verified e-signing. Use it only where a visual signature image is accepted.
+      </div>
+
+      <section id="tool-workspace" class="scroll-mt-20">
+        <AddSignatureToPdfTool client:load />
+      </section>
+
+      <section class="flex flex-wrap gap-3">
+        <a href="/transparent-signature-png/" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">
+          <span>✂️ Make Signature Background Transparent</span>
+        </a>
+        <a href="/signature-for-word-outlook/" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">
+          <span>📧 Signature for Word / Outlook / Gmail</span>
+        </a>
+        <a href="/signature-generator/" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">
+          <span>✨ Online Signature Generator</span>
+        </a>
+      </section>
+
+      <section class="bg-card border border-border rounded-2xl p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-xl font-bold text-foreground">PDF Signing Specifications</h2>
+          <span class="text-xs text-muted-foreground">Checked 2026-12-23</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm text-left border-collapse">
+            <thead>
+              <tr class="border-b border-border text-xs uppercase text-muted-foreground">
+                <th class="py-2.5 pr-4">Parameter</th>
+                <th class="py-2.5 pr-4">Support</th>
+                <th class="py-2.5">Note</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border/60 text-muted-foreground">
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">PDF input</td><td class="py-2.5 pr-4">Single &amp; multi-page PDF</td><td class="py-2.5">Unencrypted PDFs only</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Signature input</td><td class="py-2.5 pr-4">Draw, Type, or Upload PNG/JPG/WebP</td><td class="py-2.5">Transparent PNG recommended</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Page selection</td><td class="py-2.5 pr-4">Current page, All pages, or Custom range</td><td class="py-2.5">e.g., 1, 3-5</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Original pages</td><td class="py-2.5 pr-4">Preserved unchanged</td><td class="py-2.5">Embedded directly via pdf-lib</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Privacy</td><td class="py-2.5 pr-4">100% client-side (no uploads)</td><td class="py-2.5">Processed locally via pdf.js + pdf-lib</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="bg-card border border-border rounded-2xl p-6 space-y-3">
+        <h2 class="text-xl font-bold text-foreground">Common Issues &amp; Fixes</h2>
+        <ul class="list-disc pl-5 text-sm text-muted-foreground space-y-1.5">
+          <li><strong>White box behind signature on the PDF:</strong> Upload a transparent PNG created in our <a href="/transparent-signature-png/" class="text-primary underline">Transparent Signature PNG tool</a> instead of a JPG photo.</li>
+          <li><strong>Signature lands slightly off the line:</strong> Keep the PDF zoomed cleanly and check the final downloaded file before sending; drag the dashed box directly onto the line.</li>
+          <li><strong>Password-protected PDF won't open:</strong> Unlock/save an unencrypted copy locally first, then upload again.</li>
+          <li><strong>Portal demands a DSC or Aadhaar eSign:</strong> Visual PDF signing cannot pass cryptographic certificate checks—use the portal's official DSC/eSign service.</li>
+        </ul>
+      </section>
+
+      <section class="space-y-6">
+        <FaqSection faqs={faqs} title="Add Signature to PDF FAQs" />
+      </section>
+    </main>
+    <Footer />
+  </body>
+</html>

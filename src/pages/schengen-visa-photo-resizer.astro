@@ -1,0 +1,159 @@
+---
+// src/pages/schengen-visa-photo-resizer.astro
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import { SignatureTool } from '../components/SignatureTool';
+import FaqSection from '../components/FaqSection.astro';
+import Footer from '../components/Footer.astro';
+import GoogleAnalytics from '../components/GoogleAnalytics.astro';
+import GoogleFonts from '../components/GoogleFonts.astro';
+import ThemeScript from '../components/ThemeScript.astro';
+
+const pageTitle = "Schengen Visa Photo Resizer — 35×45 mm (413×531 px) ICAO | SignResize";
+const pageDescription = "Resize your Schengen visa photo to 35×45 mm (413×531 px at 300 DPI), head 32–36 mm (70–80%), plain light background, colour, ICAO compliant. No EU digital KB cap; private in-browser tool.";
+const canonicalUrl = "https://signresize.in/schengen-visa-photo-resizer/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "schengen visa photo resizer, schengen visa photo size 35x45 mm, 413x531 px visa photo, eu visa code photo requirements, vfs schengen photo size, icao biometric photo";
+
+const schengenFaqs = [
+  {
+    q: "What is the official Schengen visa photo size?",
+    a: "Standard Schengen visa applications require a colour photograph printed at 35 × 45 mm (413 × 531 pixels at 300 DPI). The head from chin to top of crown must measure 32–36 mm, which covers roughly 70–80% of the photo height."
+  },
+  {
+    q: "Is there an official digital file size (KB) limit for Schengen visa photos?",
+    a: "No. The EU Visa Code specifies physical print and ICAO biometric standards because most consulates and VFS centres scan your printed photo or capture a live biometric photo at the appointment. The 20–500 KB range in SignResize is a tool default for clean JPEG downloads, not an official EU portal cap."
+  },
+  {
+    q: "Which background colour is accepted for Schengen visa photos?",
+    a: "Use a plain, uniform light-coloured background (light grey, off-white, or plain white depending on the specific country's checklist) with no patterns, shadows, or objects behind you. Always check your destination consulate's checklist because individual Schengen states may specify slightly stricter background contrast."
+  },
+  {
+    q: "How recent must a Schengen visa photo be?",
+    a: "The photograph must be taken within the last 6 months and reflect your current appearance. Reusing photos from older visas or passports is a common reason for consulate rejection."
+  },
+  {
+    q: "Can I print a 35×45 mm Schengen photo sheet at home?",
+    a: "Yes. After resizing your photo to 413×531 px (35×45 mm ratio) here, open our 35×45 mm 6×4 inch print sheet tool to tile eight copies onto a single 4×6 in (10×15 cm) photo sheet for studio or home printing."
+  }
+];
+---
+
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Schengen Visa Photo Resizer (35×45 mm / 413×531 px)",
+      "url": canonicalUrl,
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "description": pageDescription
+    })} />
+  </head>
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased">
+    <Header />
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <section class="space-y-3">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-blue-500/10 text-blue-700 dark:text-blue-300 border border-blue-500/20">
+          <span>🇪🇺 EU Visa Code / ICAO Guidelines · Checked 2026-12-23</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-foreground">
+          Schengen Visa Photo Resizer <span class="text-primary">(35×45 mm · 413×531 px)</span>
+        </h1>
+        <p class="text-sm text-muted-foreground max-w-3xl">
+          Crop and export your Schengen visa photo to <strong>35×45 mm</strong> (<strong>413×531 px at 300 DPI</strong>) with head height <strong>32–36 mm (70–80%)</strong>, colour, plain light background, and ICAO framing. Processed 100% locally in your browser.
+        </p>
+      </section>
+
+      <section id="tool-workspace" class="scroll-mt-20">
+        <SignatureTool client:idle initialPresetId="schengen-visa-photo" initialMode="photo" />
+      </section>
+
+      <section class="flex flex-wrap gap-3">
+        <a href="/admit-card-photo-print-sheet/" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-primary text-primary-foreground text-xs font-bold hover:opacity-90 transition">
+          <span>🖨️ Build 35×45 mm Print Sheet (8 photos on 4×6 in)</span>
+        </a>
+        <a href="/us/passport-photo-resizer/" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">
+          <span>🇺🇸 US Passport Photo (2×2 in)</span>
+        </a>
+        <a href="/uk/" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">
+          <span>🇬🇧 UKVI / HM Passport</span>
+        </a>
+        <a href="/india-oci-photo-signature-resizer/" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">
+          <span>🇮🇳 India OCI Photo &amp; Signature</span>
+        </a>
+      </section>
+
+      <section class="bg-card border border-border rounded-2xl p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-xl font-bold text-foreground">Schengen Visa Photo Specifications</h2>
+          <span class="text-xs text-muted-foreground">Checked 2026-12-23</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm text-left border-collapse">
+            <thead>
+              <tr class="border-b border-border text-xs uppercase text-muted-foreground">
+                <th class="py-2.5 pr-4">Parameter</th>
+                <th class="py-2.5 pr-4">Requirement</th>
+                <th class="py-2.5">Note</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border/60 text-muted-foreground">
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Print dimensions</td><td class="py-2.5 pr-4">35 × 45 mm</td><td class="py-2.5">Standard EU Visa Code portrait ratio</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Digital pixels (@300 DPI)</td><td class="py-2.5 pr-4">413 × 531 px</td><td class="py-2.5">Exact 35:45 aspect ratio for printing</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Head height (chin to crown)</td><td class="py-2.5 pr-4">32–36 mm (70–80%)</td><td class="py-2.5">Centred, facing camera directly</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Background</td><td class="py-2.5 pr-4">Plain light colour</td><td class="py-2.5">Uniform, no shadows or patterns</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Colour &amp; recency</td><td class="py-2.5 pr-4">Colour, ≤ 6 months old</td><td class="py-2.5">ICAO compliant, neutral expression</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Digital file size (KB)</td><td class="py-2.5 pr-4">No official EU KB cap</td><td class="py-2.5">Consulate scans print / live capture; 20–500 KB is tool default</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-xs text-muted-foreground">
+          Official reference: <a href="https://home-affairs.ec.europa.eu/policies/schengen/visa-policy_en" target="_blank" rel="noopener noreferrer" class="text-primary underline">European Commission — Schengen Visa Policy (EU Visa Code / ICAO guidelines)</a>. Individual Schengen member-state consulate checklists always prevail.
+        </p>
+      </section>
+
+      <section class="bg-card border border-border rounded-2xl p-6 space-y-3">
+        <h2 class="text-xl font-bold text-foreground">Common Schengen Visa Photo Rejection Reasons</h2>
+        <ul class="list-disc pl-5 text-sm text-muted-foreground space-y-1.5">
+          <li>Head too small (under 32 mm / below 70% height) or cropped too tightly above 36 mm.</li>
+          <li>Uneven shadows on the face or behind the ears on the background wall.</li>
+          <li>Smiling, open mouth, tilted head, or eyes partially obscured by hair or heavy spectacle frames.</li>
+          <li>Flash glare or reflections on eyeglasses (tinted lenses are not accepted).</li>
+          <li>Photo older than 6 months, black-and-white print, or low-resolution home print showing pixels or ink lines.</li>
+        </ul>
+      </section>
+
+      <section class="space-y-6">
+        <FaqSection faqs={schengenFaqs} title="Schengen Visa Photo FAQs" />
+      </section>
+    </main>
+    <Footer />
+  </body>
+</html>

@@ -1,0 +1,154 @@
+---
+// src/pages/jpg-to-pdf-under-100kb.astro
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import { JpgToPdfTool } from '../components/JpgToPdfTool';
+import FaqSection from '../components/FaqSection.astro';
+import Footer from '../components/Footer.astro';
+import GoogleAnalytics from '../components/GoogleAnalytics.astro';
+import GoogleFonts from '../components/GoogleFonts.astro';
+import ThemeScript from '../components/ThemeScript.astro';
+
+const pageTitle = "JPG to PDF Under 100 KB (200 / 300 / 500 KB Tabs) | SignResize";
+const pageDescription = "Convert multiple JPG, PNG, or WebP scans into a single PDF under 100 KB, 200 KB, 300 KB, 500 KB, or a custom KB cap. Reorder pages, pick A4/Letter/original, and check exact achieved PDF size before downloading.";
+const canonicalUrl = "https://signresize.in/jpg-to-pdf-under-100kb/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "jpg to pdf under 100kb, compress pdf to 100kb, jpg to pdf 200kb, jpg to pdf 300kb, passport bio page pdf 10-300kb, exam document pdf compressor";
+
+const faqs = [
+  {
+    q: "How do I compress multiple JPG scans into a PDF under 100 KB?",
+    a: "Upload your JPG or PNG images, arrange them in page order with the up/down arrows, select the 'Under 100 KB' tab (or 200 / 300 / 500 KB / Custom), and click Create PDF. SignResize compresses the images iteratively inside your browser and shows the exact achieved PDF size before download."
+  },
+  {
+    q: "What happens if my PDF cannot fit under 100 KB at readable quality?",
+    a: "SignResize never silently fails or hides an oversize file. If the cap cannot be reached even at the readable floor (700 px max side / 42% JPEG quality), you see a clear warning showing the smallest achieved size so you can switch to a higher cap tab (like 200 KB or 300 KB) or remove extra pages."
+  },
+  {
+    q: "Which preset should I use for an India e-Visa passport bio page PDF?",
+    a: "India e-Visa requires a separate passport bio page PDF strictly between 10 KB and 300 KB. Select the 'Under 300 KB' tab, upload your clear passport bio-page scan, and verify the achieved size is at least 10 KB and under 300 KB before uploading on indianvisaonline.gov.in."
+  },
+  {
+    q: "Does this tool upload my passport, ID card, or marksheet to a server?",
+    a: "No. Image encoding and PDF assembly run 100% locally in your browser using HTML5 Canvas and pdf-lib. Your files never leave your device."
+  },
+  {
+    q: "Can I mix portrait and landscape scans in one PDF?",
+    a: "Yes. When A4 or US Letter is selected, SignResize automatically switches each individual page to landscape when the image is wider than it is tall, preserving natural orientation and proportions."
+  }
+];
+---
+
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "JPG to PDF Under 100 KB (200 / 300 / 500 KB)",
+      "url": canonicalUrl,
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "description": pageDescription
+    })} />
+  </head>
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased">
+    <Header />
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <section class="space-y-3">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/20">
+          <span>📑 100% Client-Side PDF Tool (pdf-lib) · Checked 2026-12-23</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-foreground">
+          JPG to PDF Under 100 KB <span class="text-primary">(200 / 300 / 500 KB &amp; Custom)</span>
+        </h1>
+        <p class="text-sm text-muted-foreground max-w-3xl">
+          Combine multiple JPG, PNG, or WebP scans into one ordered PDF under your exact portal cap—ideal for <strong>portal document uploads</strong>, <strong>passport bio page PDFs (10–300 KB)</strong>, and <strong>exam certificates</strong>.
+        </p>
+      </section>
+
+      <section id="tool-workspace" class="scroll-mt-20">
+        <JpgToPdfTool client:load />
+      </section>
+
+      <section class="flex flex-wrap gap-3">
+        <a href="/india-evisa-photo-resizer/" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-primary text-primary-foreground text-xs font-bold hover:opacity-90 transition">
+          <span>🇮🇳 India e-Visa Photo (Bio Page PDF 10–300 KB)</span>
+        </a>
+        <a href="/document-resizer/" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">
+          <span>📄 Single Document / Marksheet Resizer</span>
+        </a>
+        <a href="/add-signature-to-pdf/" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">
+          <span>✍️ Add Signature to PDF</span>
+        </a>
+        <a href="/photo-signature-sheet/" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">
+          <span>🖨️ Combined Photo + Signature Sheet</span>
+        </a>
+      </section>
+
+      <section class="bg-card border border-border rounded-2xl p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-xl font-bold text-foreground">PDF Cap Presets &amp; Use Cases</h2>
+          <span class="text-xs text-muted-foreground">Checked 2026-12-23</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm text-left border-collapse">
+            <thead>
+              <tr class="border-b border-border text-xs uppercase text-muted-foreground">
+                <th class="py-2.5 pr-4">Tab Preset</th>
+                <th class="py-2.5 pr-4">Target Cap</th>
+                <th class="py-2.5">Typical Use Case</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border/60 text-muted-foreground">
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Under 100 KB</td><td class="py-2.5 pr-4">≤ 100 KB</td><td class="py-2.5">Strict single-page government/exam portal uploads</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Under 200 KB</td><td class="py-2.5 pr-4">≤ 200 KB</td><td class="py-2.5">Category certificates, ID proofs, 1–2 page scans</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Under 300 KB</td><td class="py-2.5 pr-4">≤ 300 KB</td><td class="py-2.5">India e-Visa passport bio page PDF (10–300 KB), marksheets</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Under 500 KB</td><td class="py-2.5 pr-4">≤ 500 KB</td><td class="py-2.5">Multi-page exam document bundles &amp; HR onboarding packets</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Custom KB</td><td class="py-2.5 pr-4">20–5000 KB</td><td class="py-2.5">Any specific portal ceiling</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="bg-card border border-border rounded-2xl p-6 space-y-3">
+        <h2 class="text-xl font-bold text-foreground">Common Issues &amp; Fixes</h2>
+        <ul class="list-disc pl-5 text-sm text-muted-foreground space-y-1.5">
+          <li><strong>3+ high-res phone photos won't fit under 100 KB:</strong> Crop out desk/table borders around each scan first, or switch to the <strong>Under 200 KB</strong> or <strong>Under 300 KB</strong> tab so text stays legible.</li>
+          <li><strong>Small printed text looks soft after compression:</strong> Inspect the downloaded PDF at 100% zoom before submitting; if numbers blur, use a slightly higher cap or scan fewer pages per PDF.</li>
+          <li><strong>Wrong page order:</strong> Use the ↑ and ↓ buttons beside each thumbnail before clicking Create PDF.</li>
+          <li><strong>Portal rejects PDF under minimum size (e.g. India e-Visa &lt;10 KB):</strong> Check the achieved KB readout displayed before downloading.</li>
+        </ul>
+      </section>
+
+      <section class="space-y-6">
+        <FaqSection faqs={faqs} title="JPG to PDF Under 100 KB FAQs" />
+      </section>
+    </main>
+    <Footer />
+  </body>
+</html>

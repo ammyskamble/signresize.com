@@ -1,0 +1,155 @@
+---
+// src/pages/transparent-signature-png.astro
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import { TransparentSignatureTool } from '../components/TransparentSignatureTool';
+import FaqSection from '../components/FaqSection.astro';
+import Footer from '../components/Footer.astro';
+import GoogleAnalytics from '../components/GoogleAnalytics.astro';
+import GoogleFonts from '../components/GoogleFonts.astro';
+import ThemeScript from '../components/ThemeScript.astro';
+
+const pageTitle = "Transparent Signature PNG Maker — Remove Background & Darken Ink | SignResize";
+const pageDescription = "Remove white or shadowed paper backgrounds from any handwritten signature photo or scan. Adjust threshold & ink contrast, preview on checkerboard, white, or document grey, and download a transparent PNG (or white-bg JPG). 100% client-side.";
+const canonicalUrl = "https://signresize.in/transparent-signature-png/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "transparent signature png, make signature transparent, remove background from signature, signature png maker, handwritten signature transparent background, darken signature ink";
+
+const faqs = [
+  {
+    q: "Why does my signature still show a white box after saving?",
+    a: "JPG files cannot store transparency. Always click 'Download Transparent PNG' (not White-Background JPG). Some image viewers display transparent areas as white, so test the downloaded PNG using the Checkerboard or Document Grey preview toggle—or place it over a shaded box in Word or PDF."
+  },
+  {
+    q: "How do I fix faint ink or uneven phone shadows?",
+    a: "Use the Background Removal Threshold slider: raise it slightly to clear shadows and off-white paper tint, or lower it if thin loops and dots start fading. Then raise the Ink Darken / Contrast slider (or switch Ink Colour to Crisp Black or Navy Blue) to strengthen the strokes."
+  },
+  {
+    q: "Does this tool upload my handwritten signature to a server?",
+    a: "No. Every pixel read, threshold adjustment, margin trim, and PNG/JPG export runs locally inside your browser using HTML5 Canvas. No signature file is ever transmitted over the network."
+  },
+  {
+    q: "When should I download the White-Background JPG instead?",
+    a: "Use the transparent PNG for Word documents, PDFs, Google Docs, and email signatures. Use the white-background JPG for government exam portals and online forms that reject PNG files or transparency."
+  },
+  {
+    q: "Should I trim the blank margins around my signature?",
+    a: "Yes—keeping Auto-trim enabled removes excess blank space around the strokes so your signature aligns cleanly inside signature lines without overlapping nearby text."
+  }
+];
+---
+
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Transparent Signature PNG Maker",
+      "url": canonicalUrl,
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "description": pageDescription
+    })} />
+  </head>
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased">
+    <Header />
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <section class="space-y-3">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/20">
+          <span>✍️ 100% Client-Side Signature Tool · Checked 2026-12-23</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-foreground">
+          Transparent Signature PNG Maker <span class="text-primary">(Remove Background &amp; Trim)</span>
+        </h1>
+        <p class="text-sm text-muted-foreground max-w-3xl">
+          Upload a signature photo or scan to remove white or shadowed paper backgrounds, trim blank edges, darken faint ink, and download a <strong>transparent PNG</strong> (with alpha channel) or a <strong>white-background JPG</strong>.
+        </p>
+      </section>
+
+      <section id="tool-workspace" class="scroll-mt-20">
+        <TransparentSignatureTool client:load />
+      </section>
+
+      <section class="flex flex-wrap gap-3">
+        <a href="/add-signature-to-pdf/" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-primary text-primary-foreground text-xs font-bold hover:opacity-90 transition">
+          <span>📄 Add This Signature to a PDF</span>
+        </a>
+        <a href="/signature-for-word-outlook/" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">
+          <span>📧 Size for Word / Outlook / Gmail</span>
+        </a>
+        <a href="/signature-generator/" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">
+          <span>✨ Draw or Type a Signature</span>
+        </a>
+        <a href="/blog/handwritten-signature-transparent-png-pdf-word/" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">
+          <span>📘 Guide: Transparent Signature for PDF &amp; Word</span>
+        </a>
+      </section>
+
+      <section class="bg-card border border-border rounded-2xl p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-xl font-bold text-foreground">Export Specifications &amp; Controls</h2>
+          <span class="text-xs text-muted-foreground">Checked 2026-12-23</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm text-left border-collapse">
+            <thead>
+              <tr class="border-b border-border text-xs uppercase text-muted-foreground">
+                <th class="py-2.5 pr-4">Feature</th>
+                <th class="py-2.5 pr-4">Detail</th>
+                <th class="py-2.5">Best For</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border/60 text-muted-foreground">
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Accepted inputs</td><td class="py-2.5 pr-4">JPG, PNG, WebP (up to 20 MB)</td><td class="py-2.5">Phone photos and flatbed scans</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Primary output</td><td class="py-2.5 pr-4">PNG with true alpha channel</td><td class="py-2.5">PDFs, Word, Google Docs, email footers</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Alternate output</td><td class="py-2.5 pr-4">White-background JPG (94% quality)</td><td class="py-2.5">Web forms &amp; portals requiring JPEG</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Cleanup controls</td><td class="py-2.5 pr-4">Threshold (80–248), Ink Contrast (0–100%), Ink Colour, Auto-trim</td><td class="py-2.5">Faint gel/ballpoint ink &amp; uneven lighting</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Privacy model</td><td class="py-2.5 pr-4">100% browser-local HTML5 Canvas</td><td class="py-2.5">Zero server uploads</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="bg-card border border-border rounded-2xl p-6 space-y-3">
+        <h2 class="text-xl font-bold text-foreground">Common Issues &amp; Quick Fixes</h2>
+        <ul class="list-disc pl-5 text-sm text-muted-foreground space-y-1.5">
+          <li><strong>White rectangle behind ink:</strong> You downloaded JPG instead of PNG, or the threshold is too low—switch to Download Transparent PNG and verify on Checkerboard or Document Grey.</li>
+          <li><strong>Broken or missing thin strokes:</strong> Lower the Background Removal Threshold slightly (e.g., 165–185) and raise Ink Darken / Contrast.</li>
+          <li><strong>Grey paper shadow remaining:</strong> Raise the threshold gradually until the grey patch clears on the Checkerboard preview without cutting into strokes.</li>
+          <li><strong>Oversized blank margins:</strong> Keep Auto-trim checked so the exported image tightly frames your signature.</li>
+          <li><strong>Government exam upload error:</strong> Many Indian exam portals disallow PNG—download the White-Background JPG and resize it to the exam's KB range in our main resizer.</li>
+        </ul>
+      </section>
+
+      <section class="space-y-6">
+        <FaqSection faqs={faqs} title="Transparent Signature PNG FAQs" />
+      </section>
+    </main>
+    <Footer />
+  </body>
+</html>

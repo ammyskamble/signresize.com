@@ -12682,7 +12682,7 @@ Shortlisting Ratio for CBT-2 = 1:20 (Twenty times the vacancy count per Zone)</c
     excerpt: 'A practical workflow for turning handwriting on paper into a transparent PNG, with checks for faint strokes, white rectangles and useful image size.',
     category: 'Guidelines & Tips', publishDate: '2026-10-17', author: 'SignResize Editorial Team', authorRole: 'Image preparation guides', readTime: '4 min read',
     tags: ['signature cleanup', 'background removal', 'transparent PNG', 'document preparation'],
-    guideTool: { href: '/background-remover/?background=transparent', label: 'Make a transparent signature' },
+    guideTool: { href: '/transparent-signature-png/', label: 'Make a transparent signature PNG' },
     quickFacts: [{ label: 'Input', value: 'An existing signature image' }, { label: 'Output', value: 'Transparent PNG' }, { label: 'Inspect', value: 'Loops, dots and faint pen strokes' }],
     faqs: [
       { question: 'Why does my signature have a white box?', answer: 'JPG cannot store transparency. Use Download Transparent PNG after removal. Some viewers show transparency as white, so test the PNG over a coloured area in your document.' },
@@ -12690,7 +12690,7 @@ Shortlisting Ratio for CBT-2 = 1:20 (Twenty times the vacancy count per Zone)</c
       { question: 'Does inserting this PNG sign or certify a document?', answer: 'The PNG is an image of handwriting. This tool does not provide identity verification, a signing audit trail or cryptographic certification. Follow the document recipient’s signing process.' }
     ],
     contentHtml: `<p>A transparent PNG lets you place existing handwriting over a document without covering the page with a white rectangle. Start with a clear signature photograph or scan, remove the paper, and inspect the result before inserting it.</p>
-<p><a href="/background-remover/?background=transparent">Open the signature background remover</a> to follow these steps.</p>
+<p><a href="/transparent-signature-png/">Open the transparent signature PNG maker</a> to remove paper shadows, trim margins, darken faint ink, and preview on checkerboard or grey—or use the <a href="/background-remover/?background=transparent">signature background remover</a>.</p>
 <h2>1. Photograph the handwriting clearly</h2><p>Use plain paper and even light. Keep the camera parallel to the sheet and leave space around every pen stroke. Avoid your phone’s shadow. Blur and heavy shadows can hide detail that a background remover cannot reliably recover.</p>
 <h2>2. Remove the paper and inspect the ink</h2><p>Choose your image in Signature mode and press <strong>Remove background</strong>. Select <strong>Transparent</strong> for the preview. Use <strong>Actual size</strong> and <strong>View original</strong> to compare loops, dots, the first and last strokes, and any underline.</p><p>If fine lines disappear, reduce <strong>Cleanup strength</strong> and apply removal again. Keep <strong>All ink</strong> selected for black handwriting. Blue / purple ink is useful for coloured ink on grey ruling, but it can remove black writing. Keep only the main signature can remove detached dots, so inspect those carefully when using it.</p>
 <h2>3. Download Transparent PNG</h2><p>Choose <strong>Download Transparent PNG</strong>. The checkerboard indicates transparent areas; it is not part of the downloaded image. The PNG keeps the source image dimensions. Download White JPG is a separate output for destinations that require an opaque background.</p><p>Do not convert the cutout to JPG if you need transparency. A viewer may display a transparent PNG against white: place it over a coloured area to confirm whether the background is actually transparent.</p>
@@ -15853,8 +15853,8 @@ Shortlisting Ratio for CBT-2 = 1:20 (Twenty times the vacancy count per Zone)</c
     "readTime": "8 min read",
     "featured": false,
     "guideTool": {
-      "href": "/signature-generator/",
-      "label": "Create Free Signature PNG"
+      "href": "/signature-for-word-outlook/",
+      "label": "Create Sized Outlook / Word / Gmail Signature PNG"
     },
     "tags": [
       "how to change signature in outlook",

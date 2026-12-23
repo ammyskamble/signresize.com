@@ -1,0 +1,143 @@
+---
+// src/pages/resume-photo-resizer.astro
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import { ResumePhotoTool } from '../components/ResumePhotoTool';
+import FaqSection from '../components/FaqSection.astro';
+import Footer from '../components/Footer.astro';
+import GoogleAnalytics from '../components/GoogleAnalytics.astro';
+import GoogleFonts from '../components/GoogleFonts.astro';
+import ThemeScript from '../components/ThemeScript.astro';
+
+const pageTitle = "Resume Photo Resizer — 35×45 mm (413×531 px) & 20/50/100 KB | SignResize";
+const pageDescription = "Crop your resume or CV photo to passport size 35×45 mm (413×531 px @ 300 DPI) JPEG with 20 KB, 50 KB, or 100 KB generic cap presets for job portals. 100% browser-local.";
+const canonicalUrl = "https://signresize.in/resume-photo-resizer/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "resume photo resizer, cv photo size 35x45 mm, 413x531 px job portal photo, passport size resume photo 50kb 100kb";
+
+const faqs = [
+  {
+    q: "What dimensions does this resume photo resizer output?",
+    a: "It outputs an exact 413×531 pixel JPEG, which equals the standard 35×45 mm passport photograph at 300 DPI—sharp for both PDF resumes and online job application portals."
+  },
+  {
+    q: "Are 20 KB, 50 KB, and 100 KB official limits for specific job boards?",
+    a: "No. They are generic tool default presets chosen because many career portals request small JPG uploads. Always check the upload instructions inside the specific job portal you are applying to."
+  },
+  {
+    q: "Should I include a photo on every resume?",
+    a: "Follow regional norms: photos are often optional or discouraged in the US, UK, and Canada to reduce hiring bias, while many corporate portals in India, parts of Europe, and Asia request a clean headshot."
+  },
+  {
+    q: "What background and lighting work best for a CV headshot?",
+    a: "Use a plain neutral wall (light grey, off-white, or soft office backdrop), even front lighting with no harsh shadows, natural expression, and smart business attire."
+  },
+  {
+    q: "Are my photos stored or uploaded when resizing?",
+    a: "No. Cropping, framing, and JPEG compression run completely inside your browser via HTML5 Canvas. Nothing is sent to any server."
+  }
+];
+---
+
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Resume Photo Resizer (35×45 mm / 413×531 px)",
+      "url": canonicalUrl,
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "description": pageDescription
+    })} />
+  </head>
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased">
+    <Header />
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <section class="space-y-3">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/20">
+          <span>📄 Passport-Size CV Photo Tool · Checked 2026-12-23</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-foreground">
+          Resume Photo Resizer <span class="text-primary">(35×45 mm · 413×531 px)</span>
+        </h1>
+        <p class="text-sm text-muted-foreground max-w-3xl">
+          Crop your headshot to standard <strong>35×45 mm (413×531 px @ 300 DPI)</strong> JPEG with generic <strong>20 KB, 50 KB, or 100 KB</strong> tool default presets for job portals and CV templates. Check your target portal's upload instructions for exact requirements.
+        </p>
+      </section>
+
+      <section id="tool-workspace" class="scroll-mt-20">
+        <ResumePhotoTool client:load />
+      </section>
+
+      <section class="flex flex-wrap gap-2.5">
+        <a href="/linkedin-profile-photo-resizer/" class="px-4 py-2 rounded-xl bg-primary text-primary-foreground text-xs font-bold hover:opacity-90 transition">💼 LinkedIn Photo &amp; Banner Resizer</a>
+        <a href="/compress-image-to-50kb/" class="px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">Compress Image to 50 KB</a>
+        <a href="/compress-image-to-100kb/" class="px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">Compress Image to 100 KB</a>
+        <a href="/signature-for-word-outlook/" class="px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">📧 Word / Outlook Signature PNG</a>
+      </section>
+
+      <section class="bg-card border border-border rounded-2xl p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-xl font-bold text-foreground">Resume Photo Output Specifications</h2>
+          <span class="text-xs text-muted-foreground">Checked 2026-12-23</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm text-left border-collapse">
+            <thead>
+              <tr class="border-b border-border text-xs uppercase text-muted-foreground">
+                <th class="py-2.5 pr-4">Parameter</th>
+                <th class="py-2.5 pr-4">Value</th>
+                <th class="py-2.5">Note</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border/60 text-muted-foreground">
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Crop ratio &amp; size</td><td class="py-2.5 pr-4">35 × 45 mm (413 × 531 px @ 300 DPI)</td><td class="py-2.5">Standard passport-style portrait</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">KB cap presets</td><td class="py-2.5 pr-4">20 KB / 50 KB / 100 KB</td><td class="py-2.5">Generic tool defaults (verify each portal's help page)</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Format</td><td class="py-2.5 pr-4">JPG (inputs: JPG, PNG, WebP)</td><td class="py-2.5">Opaque white fill behind transparent inputs</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Privacy</td><td class="py-2.5 pr-4">100% client-side (no uploads)</td><td class="py-2.5">Processed locally via HTML5 Canvas</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="bg-card border border-border rounded-2xl p-6 space-y-3">
+        <h2 class="text-xl font-bold text-foreground">Common Resume Photo Fixes</h2>
+        <ul class="list-disc pl-5 text-sm text-muted-foreground space-y-1.5">
+          <li><strong>Photo looks stretched in Word or PDF:</strong> Always drag from a corner handle to scale proportionally instead of side handles.</li>
+          <li><strong>20 KB preset looks too soft for print:</strong> Use <strong>50 KB</strong> or <strong>100 KB</strong> for PDF resumes sent by email; keep 20 KB only for strict web forms.</li>
+          <li><strong>Busy background behind shoulders:</strong> Clean it up first with our <a href="/photo-background-remover/" class="text-primary underline">Photo Background Remover</a>.</li>
+          <li><strong>Need a square circle-cropped headshot for LinkedIn too?</strong> Open our <a href="/linkedin-profile-photo-resizer/" class="text-primary underline">LinkedIn Profile Photo Resizer</a>.</li>
+        </ul>
+      </section>
+
+      <FaqSection faqs={faqs} title="Resume Photo Resizer FAQs" />
+    </main>
+    <Footer />
+  </body>
+</html>

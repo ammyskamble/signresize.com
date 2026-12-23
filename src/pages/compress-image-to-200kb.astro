@@ -1,0 +1,142 @@
+---
+// src/pages/compress-image-to-200kb.astro
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import { ImageCompressorTool } from '../components/ImageCompressorTool';
+import FaqSection from '../components/FaqSection.astro';
+import Footer from '../components/Footer.astro';
+import GoogleAnalytics from '../components/GoogleAnalytics.astro';
+import GoogleFonts from '../components/GoogleFonts.astro';
+import ThemeScript from '../components/ThemeScript.astro';
+
+const pageTitle = "Compress Image to 200 KB Online — OCI & Visa Photo Cap | SignResize";
+const pageDescription = "Compress JPG, PNG, or WebP photos strictly under 200 KB for India OCI (ociservices.gov.in ≤200 KB) and US/international visa portals (like DS-160 ≤240 KB). 100% browser-local.";
+const canonicalUrl = "https://signresize.in/compress-image-to-200kb/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "compress image to 200kb, oci photo under 200kb, reduce jpg to 200kb, ds-160 photo 200kb, visa photo compressor 200kb";
+
+const faqs = [
+  {
+    q: "Which visa and OCI portals enforce a 200 KB ceiling?",
+    a: "India's OCI Services portal (ociservices.gov.in) caps both applicant photos and signatures at 200 KB JPEG. Using 200 KB also leaves safe headroom under the US DS-160 visa photo ceiling (240 KB)."
+  },
+  {
+    q: "Is compressing to 200 KB alone enough for an India OCI photo?",
+    a: "No—OCI also mandates a square crop (200×200 to 900×900 px) and a plain light NON-white background. Use our dedicated India OCI Photo & Signature Resizer to set exact square pixels alongside the 200 KB cap."
+  },
+  {
+    q: "How does 200 KB help with a US DS-160 visa photo?",
+    a: "DS-160 accepts square JPEGs (600×600 to 1200×1200 px) up to 240 KB. Compressing to 200 KB here keeps your photo comfortably under the 240 KB ceiling while keeping high facial clarity—just make sure your dimensions match the DS-160 square tool."
+  },
+  {
+    q: "Why did my iPhone portrait start at 3 MB even when it looks small?",
+    a: "Modern phone cameras save high-resolution 12 MP+ images with extra EXIF/HDR data. This tool strips unnecessary overhead and re-encodes as a clean browser-local JPEG under 200 KB."
+  },
+  {
+    q: "Are my passport or visa photos stored anywhere after compression?",
+    a: "Never. Processing happens completely inside your browser memory using HTML5 Canvas, with zero uploads to any server."
+  }
+];
+---
+
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Compress Image to 200 KB",
+      "url": canonicalUrl,
+      "applicationCategory": "UtilityApplication",
+      "operatingSystem": "All",
+      "description": pageDescription
+    })} />
+  </head>
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased">
+    <Header />
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <section class="space-y-3">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/20">
+          <span>🌍 OCI &amp; Visa Photo Cap (200 KB) · Checked 2026-12-23</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-foreground">
+          Compress Image to <span class="text-primary">200 KB</span>
+        </h1>
+        <p class="text-sm text-muted-foreground max-w-3xl">
+          Preset-defaulted to <strong>200 KB</strong> for <strong>India OCI</strong> (ociservices.gov.in ≤200 KB) and international visa uploads (including safe headroom for <strong>US DS-160 ≤240 KB</strong>). JPG, PNG, or WebP in; crisp JPG out.
+        </p>
+      </section>
+
+      <section class="bg-card border border-border rounded-2xl p-4 sm:p-6 shadow-xs">
+        <ImageCompressorTool client:load initialTargetKb={200} />
+      </section>
+
+      <section class="flex flex-wrap gap-2.5">
+        <a href="/compress-image-to-kb/" class="px-3.5 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">← All KB Targets Hub</a>
+        <a href="/compress-image-to-50kb/" class="px-3.5 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">Compress to 50 KB</a>
+        <a href="/compress-image-to-100kb/" class="px-3.5 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">Compress to 100 KB</a>
+        <a href="/india-oci-photo-signature-resizer/" class="px-3.5 py-2 rounded-xl bg-primary text-primary-foreground text-xs font-bold hover:opacity-90 transition">🇮🇳 India OCI Photo &amp; Signature</a>
+        <a href="/us/ds-160-photo-resizer/" class="px-3.5 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">🇺🇸 US DS-160 Photo (≤240 KB)</a>
+      </section>
+
+      <section class="bg-card border border-border rounded-2xl p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-xl font-bold text-foreground">200 KB Compression Specifications</h2>
+          <span class="text-xs text-muted-foreground">Checked 2026-12-23</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm text-left border-collapse">
+            <thead>
+              <tr class="border-b border-border text-xs uppercase text-muted-foreground">
+                <th class="py-2.5 pr-4">Parameter</th>
+                <th class="py-2.5">Setting</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border/60 text-muted-foreground">
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Default cap</td><td class="py-2.5">200 KB (matches ociservices.gov.in ceiling)</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Input formats</td><td class="py-2.5">JPG, JPEG, PNG, WebP</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Recommended output</td><td class="py-2.5">JPG (standard for OCI &amp; DS-160 portals)</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Upload / privacy</td><td class="py-2.5">No upload — 100% browser-local canvas processing</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="bg-card border border-border rounded-2xl p-6 space-y-3">
+        <h2 class="text-xl font-bold text-foreground">Common 200 KB Visa / OCI Upload Fixes</h2>
+        <ul class="list-disc pl-5 text-sm text-muted-foreground space-y-1.5">
+          <li><strong>OCI rejects photo under 200 KB:</strong> Confirm square crop (200×200–900×900 px) and non-white light background on our <a href="/india-oci-photo-signature-resizer/" class="text-primary underline">India OCI Photo &amp; Signature Resizer</a>.</li>
+          <li><strong>DS-160 rejects photo even under 200 KB:</strong> Verify 600×600–1200×1200 px square dimensions on our <a href="/us/ds-160-photo-resizer/" class="text-primary underline">US DS-160 Photo Resizer</a>.</li>
+          <li><strong>Decimal KB edge case:</strong> Use 190–195 KB if a portal counts 200,000 bytes instead of 204,800 bytes.</li>
+        </ul>
+      </section>
+
+      <FaqSection faqs={faqs} title="Compress Image to 200 KB FAQs" />
+    </main>
+    <Footer />
+  </body>
+</html>

@@ -1,0 +1,158 @@
+---
+// src/pages/china-visa-photo-resizer.astro
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import { SignatureTool } from '../components/SignatureTool';
+import FaqSection from '../components/FaqSection.astro';
+import Footer from '../components/Footer.astro';
+import GoogleAnalytics from '../components/GoogleAnalytics.astro';
+import GoogleFonts from '../components/GoogleFonts.astro';
+import ThemeScript from '../components/ThemeScript.astro';
+
+const pageTitle = "China Visa (COVA) Photo Resizer — 420×560 px, 40–120 KB JPEG | SignResize";
+const pageDescription = "Resize China visa COVA online photos to 354×472–420×560 px (default 420×560, 3:4 JPEG), strictly 40–120 KB, 24-bit RGB, white/near-white background. Print spec 33×48 mm.";
+const canonicalUrl = "https://signresize.in/china-visa-photo-resizer/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "china visa photo resizer, cova photo size 40-120 kb, visaforchina photo resizer, 354x472 420x560 china visa photo, 33x48 mm china visa photo";
+
+const chinaFaqs = [
+  {
+    q: "What are the exact China COVA digital photo dimensions and KB limits?",
+    a: "For the China Online Visa Application (COVA) portal on visaforchina.cn, digital photos must be JPEG, 24-bit RGB, between 354×472 px and 420×560 px (3:4 ratio; SignResize defaults to 420×560 px), and strictly between 40 KB and 120 KB. Files under 40 KB are rejected."
+  },
+  {
+    q: "Why is the digital photo ratio (3:4) different from the print size (33×48 mm)?",
+    a: "COVA enforces a 3:4 digital aspect ratio (354×472 to 420×560 px), whereas printed Chinese visa photos are 33×48 mm (roughly 11:16) with head height 28–33 mm. Always use the 3:4 digital file for online COVA upload and trim/print at 33×48 mm only if your visa centre requests a physical photo."
+  },
+  {
+    q: "Why did COVA reject my photo for being too small?",
+    a: "COVA enforces a strict 40 KB minimum file size floor. Heavily compressed images or low-resolution screenshots under 40 KB fail validation even when pixel dimensions match. SignResize targets ~80 KB (mid-window inside 40–120 KB)."
+  },
+  {
+    q: "Can I wear white clothing or glasses in a China visa photo?",
+    a: "Avoid white or very light clothing that blends into the white/near-white background. Glasses are discouraged if they have thick frames, reflections, or any tint—removing them is safest to pass COVA automated checks."
+  },
+  {
+    q: "How recent must the China visa photo be?",
+    a: "The photograph must be taken within the last 6 months, in colour, with a neutral expression and no shadows on your face or background."
+  }
+];
+---
+
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "China Visa (COVA) Photo Resizer (420×560 px, 40–120 KB)",
+      "url": canonicalUrl,
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "description": pageDescription
+    })} />
+  </head>
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased">
+    <Header />
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <section class="space-y-3">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-red-500/10 text-red-700 dark:text-red-300 border border-red-500/20">
+          <span>🇨🇳 COVA / visaforchina.cn Photo Sheet · Checked 2026-12-23</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-foreground">
+          China Visa (COVA) Photo Resizer <span class="text-primary">(420×560 px · 40–120 KB)</span>
+        </h1>
+        <p class="text-sm text-muted-foreground max-w-3xl">
+          Resize your China visa online photo to <strong>420×560 px</strong> (accepted 354×472 to 420×560 px, <strong>3:4 JPEG</strong>) strictly inside the <strong>40–120 KB</strong> window with the 40 KB floor enforced. 24-bit RGB, white/near-white background, ≤6 months old.
+        </p>
+      </section>
+
+      <section id="tool-workspace" class="scroll-mt-20">
+        <SignatureTool client:idle initialPresetId="china-cova-photo" initialMode="photo" />
+      </section>
+
+      <section class="flex flex-wrap gap-3">
+        <a href="/schengen-visa-photo-resizer/" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">
+          <span>🇪🇺 Schengen Visa Photo (35×45 mm)</span>
+        </a>
+        <a href="/india-evisa-photo-resizer/" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">
+          <span>🇮🇳 India e-Visa Photo (10 KB–1 MB)</span>
+        </a>
+        <a href="/india-oci-photo-signature-resizer/" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">
+          <span>🇮🇳 India OCI Photo &amp; Signature</span>
+        </a>
+        <a href="/kr/korea-passport-photo-resizer/" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">
+          <span>🇰🇷 Korea Passport Photo</span>
+        </a>
+      </section>
+
+      <section class="bg-card border border-border rounded-2xl p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-xl font-bold text-foreground">China Visa (COVA) Photo Specifications</h2>
+          <span class="text-xs text-muted-foreground">Checked 2026-12-23</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm text-left border-collapse">
+            <thead>
+              <tr class="border-b border-border text-xs uppercase text-muted-foreground">
+                <th class="py-2.5 pr-4">Parameter</th>
+                <th class="py-2.5 pr-4">Requirement</th>
+                <th class="py-2.5">Note</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border/60 text-muted-foreground">
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Digital pixels</td><td class="py-2.5 pr-4">354×472 to 420×560 px (default 420×560)</td><td class="py-2.5">3:4 digital ratio (differs from 33×48 mm print ratio)</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">File format &amp; colour</td><td class="py-2.5 pr-4">JPEG, 24-bit RGB</td><td class="py-2.5">No PNG, WebP, or greyscale</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">File size window</td><td class="py-2.5 pr-4">40–120 KB (floor enforced)</td><td class="py-2.5">Tool targets ~80 KB mid-window</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Background &amp; recency</td><td class="py-2.5 pr-4">White / near-white, ≤6 months old</td><td class="py-2.5">Uniform lighting, no shadows</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Print dimensions</td><td class="py-2.5 pr-4">33 × 48 mm, head 28–33 mm</td><td class="py-2.5">Applies only if physical print requested</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-xs text-muted-foreground">
+          Official source: <a href="https://www.visaforchina.cn/" target="_blank" rel="noopener noreferrer" class="text-primary underline">China Visa Application Service Center / COVA Photo Sheet (visaforchina.cn)</a>.
+        </p>
+      </section>
+
+      <section class="bg-card border border-border rounded-2xl p-6 space-y-3">
+        <h2 class="text-xl font-bold text-foreground">Common China COVA Photo Rejections</h2>
+        <ul class="list-disc pl-5 text-sm text-muted-foreground space-y-1.5">
+          <li>File size under 40 KB or above 120 KB (COVA rejects both extremes automatically).</li>
+          <li>Digital image outside 354×472 to 420×560 px or cropped to 33×48 mm ratio instead of 3:4.</li>
+          <li>White clothing blending into the white/near-white background.</li>
+          <li>Spectacle glare, heavy frames, shadows behind the head, or facial tilt.</li>
+          <li>Photo older than 6 months or saved in PNG / CMYK / greyscale format instead of 24-bit RGB JPEG.</li>
+        </ul>
+      </section>
+
+      <section class="space-y-6">
+        <FaqSection faqs={chinaFaqs} title="China Visa (COVA) Photo FAQs" />
+      </section>
+    </main>
+    <Footer />
+  </body>
+</html>

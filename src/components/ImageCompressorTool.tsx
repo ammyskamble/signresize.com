@@ -17,7 +17,17 @@ import { formatFileSize, compressCanvasToTargetSize } from '../utils/imageProces
 
 const KB_PRESETS = [15, 20, 30, 40, 50, 100, 200, 500];
 
-export const ImageCompressorTool: React.FC = () => {
+export interface ImageCompressorToolProps {
+  initialTargetKb?: number;
+  initialMinKb?: number;
+  showMinKb?: boolean;
+}
+
+export const ImageCompressorTool: React.FC<ImageCompressorToolProps> = ({
+  initialTargetKb = 50,
+  initialMinKb = 0,
+  showMinKb = false,
+}) => {
   const [hasDownloaded, setHasDownloaded] = useState(false);
   const [sizeMode, setSizeMode] = useState<'reduce' | 'increase'>('reduce');
   const [sourceImage, setSourceImage] = useState<HTMLImageElement | null>(null);
@@ -25,9 +35,10 @@ export const ImageCompressorTool: React.FC = () => {
   const [sourceOriginalSize, setSourceOriginalSize] = useState<number>(0);
   const [sourceDimensions, setSourceDimensions] = useState<{ width: number; height: number }>({ width: 0, height: 0 });
 
-  const [targetKb, setTargetKb] = useState<number>(50);
-  const [debouncedTargetKb, setDebouncedTargetKb] = useState<number>(50);
-  const [targetKbInput, setTargetKbInput] = useState<string>('50');
+  const [targetKb, setTargetKb] = useState<number>(initialTargetKb);
+  const [debouncedTargetKb, setDebouncedTargetKb] = useState<number>(initialTargetKb);
+  const [targetKbInput, setTargetKbInput] = useState<string>(String(initialTargetKb));
+  const [minKbFloor, setMinKbFloor] = useState<number>(initialMinKb);
   const [format, setFormat] = useState<OutputFormat>('image/jpeg');
   const [isProcessing, setIsProcessing] = useState<boolean>(false);
   const [compressedResult, setCompressedResult] = useState<{
@@ -121,7 +132,8 @@ export const ImageCompressorTool: React.FC = () => {
       }
 
       const activeFormat = sizeMode === 'increase' ? 'image/jpeg' : format;
-      const minKb = sizeMode === 'increase' ? debouncedTargetKb : Math.max(1, debouncedTargetKb * 0.85);
+      const clampedMinFloor = minKbFloor > 0 ? Math.min(minKbFloor, debouncedTargetKb) : 0;
+      const minKb = sizeMode === 'increase' ? debouncedTargetKb : (clampedMinFloor > 0 ? clampedMinFloor : Math.max(1, debouncedTargetKb * 0.85));
       const maxKb = sizeMode === 'increase' ? Math.max(debouncedTargetKb + 15, Math.round(debouncedTargetKb * 1.15)) : debouncedTargetKb;
 
       const result = await compressCanvasToTargetSize(
@@ -154,7 +166,7 @@ export const ImageCompressorTool: React.FC = () => {
     return () => {
       isCurrent = false;
     };
-  }, [sourceImage, debouncedTargetKb, format, sizeMode]);
+  }, [sourceImage, debouncedTargetKb, format, sizeMode, minKbFloor]);
 
 
   const handleDownload = () => {
@@ -328,6 +340,25 @@ export const ImageCompressorTool: React.FC = () => {
                 <span>Upload New</span>
               </button>
             </div>
+
+            {/* Optional Min-KB Floor */}
+            {showMinKb && sizeMode === 'reduce' && (
+              <div class="flex flex-wrap items-center gap-3 p-3 rounded-xl bg-muted/30 border border-border text-xs">
+                <label class="font-semibold text-foreground flex items-center gap-2">
+                  Optional Min KB Floor:
+                  <input
+                    type="number"
+                    min={0}
+                    max={Math.max(1, targetKb)}
+                    value={minKbFloor}
+                    onChange={(e) => setMinKbFloor(Math.max(0, Number(e.target.value) || 0))}
+                    class="w-20 px-2 py-1 rounded-lg border border-border bg-background font-mono"
+                    placeholder="20"
+                  />
+                  <span class="text-muted-foreground font-normal">KB (e.g. 20 for SSC/IBPS 20–50 KB photo band)</span>
+                </label>
+              </div>
+            )}
 
             {/* Quick KB Buttons */}
             <div class="space-y-2">

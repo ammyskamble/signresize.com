@@ -1,0 +1,145 @@
+---
+// src/pages/linkedin-profile-photo-resizer.astro
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import { LinkedInPhotoTool } from '../components/LinkedInPhotoTool';
+import FaqSection from '../components/FaqSection.astro';
+import Footer from '../components/Footer.astro';
+import GoogleAnalytics from '../components/GoogleAnalytics.astro';
+import GoogleFonts from '../components/GoogleFonts.astro';
+import ThemeScript from '../components/ThemeScript.astro';
+
+const pageTitle = "LinkedIn Profile Photo & Banner Resizer (800×800 / 1584×396) | SignResize";
+const pageDescription = "Crop your LinkedIn profile photo with live circle preview (800×800 JPG default, 400/1000 px options, max 8 MB) and resize your background banner to 1584×396 px. 100% browser-local.";
+const canonicalUrl = "https://signresize.in/linkedin-profile-photo-resizer/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "linkedin profile photo resizer, linkedin photo size 400x400 800x800, linkedin banner resizer 1584x396, linkedin circle crop preview, linkedin profile picture maker";
+
+const faqs = [
+  {
+    q: "What are LinkedIn's official profile photo size and format limits?",
+    a: "According to LinkedIn Help, profile photos must be between 400×400 px and 7680×4320 px, in PNG or JPG format, with a maximum file size of 8 MB. GIF files are not supported. SignResize defaults to 800×800 px JPG for sharp retina display."
+  },
+  {
+    q: "What is the recommended LinkedIn background banner size?",
+    a: "LinkedIn recommends 1584×396 pixels (4:1 wide aspect ratio) for personal profile background banners. Switch to the 'Background Banner' tab in the tool above to crop directly to 1584×396 px with a bottom-left avatar safe-zone indicator."
+  },
+  {
+    q: "Why does LinkedIn cut off the top of my head or ears?",
+    a: "LinkedIn masks square profile photos into a circle. Use the dashed circle ring and green face-safe zone overlay in the tool to keep your eyes, hair, and chin safely inside the visible circle."
+  },
+  {
+    q: "Can I upload an iPhone HEIC photo directly?",
+    a: "No—browsers and LinkedIn expect JPG or PNG. Convert your HEIC photo to JPG first (on iPhone: open the image, share or duplicate as JPEG / screenshot), then upload it here."
+  },
+  {
+    q: "Is my headshot or banner uploaded to any server?",
+    a: "No. Cropping, circle-guide preview, and JPG/PNG export run 100% locally in your browser using HTML5 Canvas."
+  }
+];
+---
+
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "LinkedIn Profile Photo & Banner Resizer",
+      "url": canonicalUrl,
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "description": pageDescription
+    })} />
+  </head>
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased">
+    <Header />
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <section class="space-y-3">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-sky-500/10 text-sky-700 dark:text-sky-300 border border-sky-500/20">
+          <span>💼 LinkedIn Help Specs · Checked 2026-12-23</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-foreground">
+          LinkedIn Profile Photo &amp; Banner Resizer <span class="text-primary">(800×800 / 1584×396)</span>
+        </h1>
+        <p class="text-sm text-muted-foreground max-w-3xl">
+          Square-crop your LinkedIn headshot with a live <strong>circle-safe face framing guide</strong> (default <strong>800×800 JPG</strong>; 400×400 and 1000×1000 options), or switch tabs to resize your <strong>1584×396 px background banner</strong>.
+        </p>
+      </section>
+
+      <section id="tool-workspace" class="scroll-mt-20">
+        <LinkedInPhotoTool client:load />
+      </section>
+
+      <section class="flex flex-wrap gap-2.5">
+        <a href="/resume-photo-resizer/" class="px-4 py-2 rounded-xl bg-primary text-primary-foreground text-xs font-bold hover:opacity-90 transition">📄 Resume / CV Photo Resizer (35×45 mm)</a>
+        <a href="/signature-for-word-outlook/" class="px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">📧 Email Signature for Outlook &amp; Gmail</a>
+        <a href="/photo-background-remover/" class="px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">✨ Photo Background Remover</a>
+      </section>
+
+      <section class="bg-card border border-border rounded-2xl p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-xl font-bold text-foreground">LinkedIn Official Image Specifications</h2>
+          <span class="text-xs text-muted-foreground">Checked 2026-12-23</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm text-left border-collapse">
+            <thead>
+              <tr class="border-b border-border text-xs uppercase text-muted-foreground">
+                <th class="py-2.5 pr-4">Asset</th>
+                <th class="py-2.5 pr-4">Official Spec</th>
+                <th class="py-2.5">Tool Default</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border/60 text-muted-foreground">
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Profile photo pixels</td><td class="py-2.5 pr-4">400×400 to 7680×4320 px</td><td class="py-2.5">800×800 px (400 / 1000 options)</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Formats &amp; max size</td><td class="py-2.5 pr-4">PNG or JPG, max 8 MB (no GIF)</td><td class="py-2.5">JPG (PNG option available)</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Background banner</td><td class="py-2.5 pr-4">1584×396 px recommended (4:1)</td><td class="py-2.5">1584×396 px banner tab</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">HEIC photos</td><td class="py-2.5 pr-4">Not supported directly</td><td class="py-2.5">Convert HEIC to JPG before uploading</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-xs text-muted-foreground">
+          Source: <a href="https://www.linkedin.com/help/linkedin/answer/a567469" target="_blank" rel="noopener noreferrer" class="text-primary underline">LinkedIn Help — Uploading Your Profile Photo Specifications</a>.
+        </p>
+      </section>
+
+      <section class="bg-card border border-border rounded-2xl p-6 space-y-3">
+        <h2 class="text-xl font-bold text-foreground">Common LinkedIn Photo Fixes</h2>
+        <ul class="list-disc pl-5 text-sm text-muted-foreground space-y-1.5">
+          <li><strong>Face clipped in the circle crop:</strong> Zoom out slightly and drag your eyes toward the upper-middle of the emerald safe-zone ellipse.</li>
+          <li><strong>Banner text hidden behind profile photo:</strong> Keep logos, names, and headlines to the centre or right side away from the bottom-left avatar zone.</li>
+          <li><strong>HEIC upload rejected:</strong> Convert iPhone HEIC files to JPG before cropping here.</li>
+          <li><strong>Photo looks blurry on desktop:</strong> Export at 800×800 or 1000×1000 instead of 400×400.</li>
+        </ul>
+      </section>
+
+      <FaqSection faqs={faqs} title="LinkedIn Profile Photo &amp; Banner FAQs" />
+    </main>
+    <Footer />
+  </body>
+</html>
