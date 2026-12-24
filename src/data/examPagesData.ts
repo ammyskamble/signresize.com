@@ -735,7 +735,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
       { label: 'Maharashtra Public Service Commission (mpsc.gov.in)', url: 'https://mpsc.gov.in/' },
       { label: 'MPSC Online Application Portal (mpsconline.gov.in)', url: 'https://mpsconline.gov.in/' }
     ],
-    relatedTools: ['maharashtra-police-signature-resize', 'photo-resizer', 'make-signature-background-white'],
+    relatedTools: ['maharashtra-police-bharti-photo-signature-resize', 'maharashtra-police-signature-resize', 'photo-resizer', 'make-signature-background-white'],
     widthPx: 256,
     heightPx: 64,
     widthCm: 4.5,
@@ -776,7 +776,9 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
   {
     slug: 'maharashtra-police-signature-resize',
     presetId: 'maharashtra-police',
-    relatedTools: ['maharashtra-police-photo-resize', 'mpsc-signature-resize', 'photo-resizer', 'resize-signature-to-10kb-20kb'],
+    relatedTools: ['maharashtra-police-bharti-photo-signature-resize', 'maharashtra-police-photo-resize', 'mpsc-signature-resize', 'photo-resizer', 'resize-signature-to-10kb-20kb'],
+    verifiedOn: '2026-12-24',
+    guidanceLabel: 'Checked 2026-12-24 · policerecruitment.mahait.org unreachable; verify active notice',
     pageTitle: 'Maharashtra Police Bharti Signature & Photo Resize 5 to 20 KB - SignResize',
     metaDescription: 'Resize signature (256x64 px) and photo (160x212 px) for Maharashtra Police Bharti 2025/2026. File size 5 to 20 KB JPG for policerecruitment.mahait.org.',
     keywords: 'maharashtra police bharti 2026, maharashtra police bharti 2025, maharashtra police Bharti, maharashtra police bharti online form, maharashtra police bharti hall ticket, maharashtra police bharti ground marks, maharashtra police bharti 1600 meter running time, maharashtra police bharti syllabus, maharashtra police bharti age limit, maharashtra police bharti question paper, maharashtra police bharti 2025 online form date, maharashtra police bharti hall ticket 2026, maharashtra police bharti 2026 date, maharashtra police bharti 2025 pdf download',
@@ -5287,10 +5289,14 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     dpi: 200,
     ink: 'Plain White / Light Background',
     aspectRatioLabel: '160×212 px (5–20 KB)',
-    verifiedOn: '2026-12-07',
-    sources: [{ label: 'Maharashtra Police Recruitment Portal (MahaIT)', url: 'https://policerecruitment2025.mahait.org/' }],
+    verifiedOn: '2026-12-24',
+    guidanceLabel: 'Checked 2026-12-24 · policerecruitment.mahait.org unreachable; verify active notice',
+    sources: [
+      { label: 'Maharashtra Police Official Site (mahapolice.gov.in)', url: 'https://www.mahapolice.gov.in/' },
+      { label: 'Maharashtra Police Recruitment Portal (MahaIT)', url: 'https://policerecruitment2025.mahait.org/' }
+    ],
     strictNotice: 'MahaIT portal strictly rejects photos outside 5 KB to 20 KB or with dark/patterned backgrounds, sunglasses, or caps. Use a recent color passport photo with 75–80% face visibility.',
-    relatedTools: ['maharashtra-police-signature-resize', 'mpsc-signature-resize', 'photo-resizer', 'admit-card-photo-print-sheet'],
+    relatedTools: ['maharashtra-police-bharti-photo-signature-resize', 'maharashtra-police-signature-resize', 'mpsc-signature-resize', 'photo-resizer', 'admit-card-photo-print-sheet'],
     tips: [
       'Take a recent color passport photograph against a plain white or light-colored background.',
       'Crop to 160×212 px keeping both ears visible and eyes looking straight at the camera.',

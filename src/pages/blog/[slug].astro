@@ -538,6 +538,17 @@ const faqSchema = (post.faqs && post.faqs.length > 0) ? {
         </div>
       </header>
 
+      {post.slug === 'maharashtra-police-bharti-2026-top-10-faq-guide' && (
+        <aside class="rounded-2xl border-2 border-primary/30 bg-gradient-to-r from-primary/10 via-card to-card p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 shadow-xs" aria-label="Maharashtra Police Bharti Photo and Signature Resizer">
+          <div class="space-y-0.5">
+            <div class="text-sm font-extrabold text-foreground">Maharashtra Police Bharti Photo &amp; Signature Resizer</div>
+            <p class="text-xs text-muted-foreground">Photo 160×212 px (5–20 KB JPG) &amp; Signature 256×64 px (5–20 KB JPG) — switch tabs in one private tool.</p>
+          </div>
+          <a href="/maharashtra-police-bharti-photo-signature-resize/" class="px-4 py-2.5 rounded-xl bg-primary text-primary-foreground text-xs font-bold hover:opacity-95 transition shrink-0 text-center">
+            Open Photo + Signature Tool →
+          </a>
+        </aside>
+      )}
       {post.slug === 'maharashtra-police-bharti-2026-top-10-faq-guide' && <PoliceRunningPlanner client:visible />}
       {post.slug === 'wb-police-constable-si-2026-physical-test-syllabus-photo-signature-guide' && <WbPoliceRunningPlanner client:visible />}
 

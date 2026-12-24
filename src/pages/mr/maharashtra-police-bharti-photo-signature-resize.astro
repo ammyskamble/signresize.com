@@ -1,0 +1,218 @@
+---
+// src/pages/mr/maharashtra-police-bharti-photo-signature-resize.astro
+// Marathi version of the combined Maharashtra Police Bharti Photo + Signature resizer.
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+import { SignatureTool } from '../../components/SignatureTool';
+
+const pageTitle = "पोलीस भरती फोटो साईज व सही रिसाइझ (160×212, 256×64 px, 5–20 KB) | SignResize मराठी";
+const metaDescription = "महाराष्ट्र पोलीस भरतीसाठी फोटो (160×212 px, 5–20 KB JPG) आणि सही/स्वाक्षरी (256×64 px, 5–20 KB JPG) एकाच टूलमध्ये रिसाइझ करा. 100% मोफत व सुरक्षित ब्राउझर टूल.";
+const canonicalUrl = "https://signresize.in/mr/maharashtra-police-bharti-photo-signature-resize/";
+const enUrl = "https://signresize.in/maharashtra-police-bharti-photo-signature-resize/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const checkedOn = "2026-12-24";
+
+const faqs = [
+  {
+    q: "पोलीस भरती फोटो साईज पिक्सेलमध्ये किती असावी?",
+    a: "SignResize प्रिसेटनुसार पोलीस भरती पासपोर्ट फोटो 160 × 212 पिक्सेल (JPG/JPEG) आणि स्वाक्षरी 256 × 64 पिक्सेल (JPG/JPEG) आहे. 24 डिसेंबर 2026 रोजी policerecruitment.mahait.org पोर्टल सुरू नव्हते, त्यामुळे अंतिम अपलोडपूर्वी तुमच्या जिल्ह्याच्या/घटकाच्या अधिकृत जाहिरातीतील PDF सूचना नक्की तपासा."
+  },
+  {
+    q: "महाराष्ट्र पोलीस भरती फोटो आणि सहीची फाईल साईज (KB) किती असावी?",
+    a: "फोटो आणि स्वाक्षरी दोन्ही फाईल्स JPG फॉरमॅटमध्ये 5 KB ते 20 KB च्या दरम्यान असाव्यात. 5 KB पेक्षा लहान किंवा 20 KB पेक्षा मोठी फाईल पोर्टलवर रिजेक्ट होते. हे टूल दोन्ही फाईल्स सुमारे 15 KB पर्यंत सुरक्षितपणे सेट करते."
+  },
+  {
+    q: "पोलीस भरती फोटोसाठी पार्श्वभूमी (Background) कशी असावी?",
+    a: "अलीकडील रंगीत पासपोर्ट साईज फोटो पांढऱ्या किंवा हलक्या, साध्या पार्श्वभूमीवर असावा. चेहरा स्पष्ट, सरळ कॅमेऱ्याकडे पाहणारा आणि दोन्ही कान दिसणारे असावेत. टोपी किंवा गडद चष्मा वापरू नये."
+  },
+  {
+    q: "स्वाक्षरी (सही) कोणत्या पेनने व कशी करावी?",
+    a: "कोऱ्या (न आखलेल्या) पांढऱ्या कागदावर काळ्या बॉलपेनने नेहमीच्या रनिंग हस्ताक्षरात सही करा. कॅपिटल (BLOCK) अक्षरांमध्ये सही करू नये आणि सावली पडणार नाही याची काळजी घ्या."
+  },
+  {
+    q: "हॉल तिकीट (प्रवेशपत्र) वर हाच फोटो येतो का?",
+    a: "होय, ऑनलाइन अर्जात अपलोड केलेला 160 × 212 px JPG फोटोच तुमच्या हॉल तिकिटावर वापरला जातो. त्यामुळे स्पष्ट फोटो अपलोड करा आणि त्याचीच प्रत मैदानी व लेखी परीक्षेसाठी सोबत ठेवा."
+  },
+  {
+    q: "माझे फोटो किंवा सही सर्व्हरवर सेव्ह होतात का?",
+    a: "नाही. SignResize मधील सर्व प्रक्रिया तुमच्या मोबाईल किंवा कॉम्प्युटरच्या ब्राउझरमध्येच होते; कोणतीही फाईल सर्व्हरवर अपलोड होत नाही."
+  }
+];
+
+const mistakes = [
+  { title: "फाईल्स 5 KB – 20 KB बाहेर असणे", body: "फोटो व सही दोन्ही JPG फॉरमॅटमध्ये 5 ते 20 KB मध्येच ठेवा." },
+  { title: "कॅपिटल अक्षरांमध्ये सही", body: "पोलीस भरती अर्जात ब्लॉक/कॅपिटल अक्षरांतील स्वाक्षरी रिजेक्ट होऊ शकते." },
+  { title: "PNG किंवा चुकीचा फॉरमॅट", body: "फक्त JPG / JPEG फॉरमॅट वापरा." },
+  { title: "गडद किंवा डिझाइन असलेली पार्श्वभूमी", body: "पांढरी किंवा हलकी साधी पार्श्वभूमी आणि चांगला प्रकाश वापरा." },
+  { title: "सावली किंवा अंधुक फोटो", body: "मोबाईलने फोटो काढताना दिवसाच्या प्रकाशात सरळ वरून काढा." }
+];
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": faqs.map(f => ({
+    "@type": "Question",
+    "name": f.q,
+    "acceptedAnswer": { "@type": "Answer", "text": f.a }
+  }))
+};
+
+const webAppSchema = {
+  "@context": "https://schema.org",
+  "@type": ["WebApplication", "SoftwareApplication"],
+  "name": "महाराष्ट्र पोलीस भरती फोटो व सही रिसाइझर (160×212 व 256×64 px)",
+  "url": canonicalUrl,
+  "applicationCategory": "UtilityApplication",
+  "operatingSystem": "All",
+  "inLanguage": "mr",
+  "datePublished": "2026-12-24T09:00:00+05:30",
+  "dateModified": "2026-12-24T09:00:00+05:30",
+  "description": metaDescription,
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }
+};
+---
+
+<!doctype html>
+<html lang="mr-IN" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={metaDescription} />
+    <meta name="keywords" content="पोलीस भरती फोटो साईज, पोलीस भरती सही साईज, महाराष्ट्र पोलीस भरती फोटो रिसाइज, maharashtra police bharti photo size marathi, 160x212 photo 5 to 20 kb" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="alternate" hreflang="en" href={enUrl} />
+    <link rel="alternate" hreflang="en-IN" href={enUrl} />
+    <link rel="alternate" hreflang="mr" href={canonicalUrl} />
+    <link rel="alternate" hreflang="mr-IN" href={canonicalUrl} />
+    <link rel="alternate" hreflang="x-default" href={enUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={metaDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:locale" content="mr_IN" />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={metaDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    <GoogleFonts />
+    <script type="application/ld+json" set:html={JSON.stringify(webAppSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+  </head>
+  <body class="min-h-screen bg-background text-foreground antialiased selection:bg-primary/20">
+    <Header />
+
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-10 space-y-8">
+      <section class="space-y-4">
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span class="px-2.5 py-1 rounded-full bg-primary/10 text-primary border border-primary/25 font-semibold">
+            फोटो 160×212 px · सही 256×64 px · दोन्ही 5–20 KB JPG
+          </span>
+          <a href="/maharashtra-police-bharti-photo-signature-resize/" class="px-2.5 py-1 rounded-full bg-muted/60 hover:bg-muted text-foreground border border-border font-semibold transition">
+            View in English →
+          </a>
+        </div>
+
+        <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground">
+          महाराष्ट्र पोलीस भरती फोटो व सही रिसाइझ (5–20 KB JPG)
+        </h1>
+
+        <div class="rounded-2xl border border-primary/25 bg-card p-4 sm:p-5 space-y-3 text-sm sm:text-base leading-relaxed">
+          <p class="text-foreground">
+            पोलीस शिपाई, चालक (Driver), SRPF, बँड्समन व कारागृह शिपाई ऑनलाइन अर्जासाठी <strong>फोटो (160 × 212 px, 5–20 KB JPG)</strong> आणि <strong>स्वाक्षरी/सही (256 × 64 px, 5–20 KB JPG)</strong> एकाच सुरक्षित ब्राउझर टूलमध्ये तयार करा.
+          </p>
+          <p class="text-muted-foreground text-xs sm:text-sm">
+            <strong>तपासणी नोंद ({checkedOn}):</strong> 24 डिसेंबर 2026 रोजी <code class="font-mono">policerecruitment.mahait.org</code> पोर्टल उपलब्ध नव्हते आणि <a href="https://www.mahapolice.gov.in/" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">mahapolice.gov.in</a> वर पिक्सेल साईजची सक्रिय PDF आढळली नाही. त्यामुळे SignResize चे सध्याचे <strong>160×212 px</strong> व <strong>256×64 px</strong> (5–20 KB JPG) नियम कायम ठेवले आहेत; अंतिम अपलोडपूर्वी अधिकृत जाहिरात तपासा.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-3 text-xs sm:text-sm text-muted-foreground">
+          <a href="/maharashtra-police-photo-resize/" class="text-primary font-semibold hover:underline">फक्त फोटो टूल →</a>
+          <a href="/maharashtra-police-signature-resize/" class="text-primary font-semibold hover:underline">फक्त सही टूल →</a>
+          <a href="/mr/blog/maharashtra-police-bharti-2026-top-10-faq-guide/" class="text-primary font-semibold hover:underline">मैदानी चाचणी व अभ्यासक्रम मार्गदर्शिका →</a>
+        </div>
+      </section>
+
+      <section id="mahapolice-tool-mr" class="space-y-3 scroll-mt-20">
+        <h2 class="text-lg sm:text-xl font-bold text-foreground">फोटो आणि सही रिसाइझ करा (टॅब बदला)</h2>
+        <p class="text-xs text-muted-foreground">
+          टूल <strong class="text-foreground">Photo</strong> टॅबवर उघडते (160 × 212 px, 5–20 KB JPG). सही तयार करण्यासाठी <strong class="text-foreground">Signature</strong> टॅब निवडा (256 × 64 px, 5–20 KB JPG).
+        </p>
+        <SignatureTool client:load initialPresetId="maharashtra-police-photo" initialMode="photo" />
+      </section>
+
+      <section class="rounded-2xl border border-border bg-card p-4 sm:p-6 space-y-3">
+        <h2 class="text-lg sm:text-xl font-bold text-foreground">पोलीस भरती फोटो व सही तक्ता</h2>
+        <div class="overflow-x-auto rounded-xl border border-border">
+          <table class="w-full text-left text-xs sm:text-sm min-w-[600px]">
+            <thead class="bg-muted/40 text-muted-foreground">
+              <tr>
+                <th class="p-3">फाईल</th>
+                <th class="p-3">पिक्सेल (W × H)</th>
+                <th class="p-3">फाईल साईज</th>
+                <th class="p-3">फॉरमॅट</th>
+                <th class="p-3">नियम</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="border-t border-border">
+                <td class="p-3 font-semibold text-foreground">रंगीत पासपोर्ट फोटो</td>
+                <td class="p-3 font-mono">160 × 212 px</td>
+                <td class="p-3">5 KB – 20 KB</td>
+                <td class="p-3">JPG / JPEG</td>
+                <td class="p-3 text-muted-foreground">पांढरी किंवा हलकी पार्श्वभूमी, टोपी/गॉगल नको</td>
+              </tr>
+              <tr class="border-t border-border">
+                <td class="p-3 font-semibold text-foreground">स्वाक्षरी (सही)</td>
+                <td class="p-3 font-mono">256 × 64 px</td>
+                <td class="p-3">5 KB – 20 KB</td>
+                <td class="p-3">JPG / JPEG</td>
+                <td class="p-3 text-muted-foreground">कोऱ्या पांढऱ्या कागदावर काळ्या बॉलपेनने, कॅपिटल अक्षरे नकोत</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="rounded-2xl border border-border bg-card p-4 sm:p-6 space-y-3">
+        <h2 class="text-lg sm:text-xl font-bold text-foreground">फाईल रिजेक्ट होण्याची सामान्य कारणे</h2>
+        <ul class="space-y-2.5 text-sm">
+          {mistakes.map((m) => (
+            <li class="rounded-xl border border-border bg-muted/20 p-3">
+              <strong class="text-foreground">{m.title}</strong>
+              <span class="text-muted-foreground"> — {m.body}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section class="rounded-2xl border border-border bg-card p-5 space-y-4">
+        <h2 class="text-base sm:text-lg font-bold text-foreground border-b border-border pb-3">नेहमी विचारले जाणारे प्रश्न (FAQ)</h2>
+        <div class="space-y-3">
+          {faqs.map((faq) => (
+            <details class="rounded-xl border border-border bg-muted/20 p-4 open:bg-card">
+              <summary class="font-semibold text-xs sm:text-sm text-foreground cursor-pointer">{faq.q}</summary>
+              <p class="mt-2 pt-2 border-t border-border/50 text-xs sm:text-sm text-muted-foreground leading-relaxed">{faq.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+
+      <p class="text-xs text-muted-foreground">
+        तपासणी दिनांक: {checkedOn} · अधिकृत संकेतस्थळ: <a href="https://www.mahapolice.gov.in/" target="_blank" rel="noopener noreferrer" class="underline">mahapolice.gov.in</a>
+      </p>
+    </main>
+
+    <Footer />
+  </body>
+</html>

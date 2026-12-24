@@ -37,7 +37,7 @@ const relatedPreset = post.relatedExamPreset
   ? EXAM_PRESETS.find(p => p.id === post.relatedExamPreset)
   : null;
 
-let relatedExamSlug = 'maharashtra-police-signature-resize';
+let relatedExamSlug = 'maharashtra-police-bharti-photo-signature-resize';
 if (post.country === 'BD') relatedExamSlug = 'teletalk-photo-signature-resize';
 else if (post.country === 'PK') relatedExamSlug = 'pk/ppsc-signature-resize';
 else if (post.country === 'PH') relatedExamSlug = 'ph/prc-photo-signature-resize-philippines';
@@ -263,6 +263,18 @@ const faqSchema = (faqs && faqs.length > 0) ? {
             <SocialShare title={translatedTitle} url={canonicalUrl} />
           </div>
         </header>
+
+        {post.slug === 'maharashtra-police-bharti-2026-top-10-faq-guide' && (
+          <aside class="rounded-2xl border-2 border-primary/30 bg-gradient-to-r from-primary/10 via-card to-card p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 shadow-xs" aria-label="महाराष्ट्र पोलीस भरती फोटो व सही रिसाइझर">
+            <div class="space-y-0.5">
+              <div class="text-sm font-extrabold text-foreground">महाराष्ट्र पोलीस भरती फोटो व सही रिसाइझर (मराठी)</div>
+              <p class="text-xs text-muted-foreground">फोटो 160×212 px (5–20 KB JPG) व स्वाक्षरी 256×64 px (5–20 KB JPG) — एकाच टूलमध्ये तयार करा.</p>
+            </div>
+            <a href="/mr/maharashtra-police-bharti-photo-signature-resize/" class="px-4 py-2.5 rounded-xl bg-primary text-primary-foreground text-xs font-bold hover:opacity-95 transition shrink-0 text-center">
+              फोटो + सही टूल उघडा →
+            </a>
+          </aside>
+        )}
 
         <!-- Fast Tool Callout Banner -->
         <div class="p-4 rounded-2xl bg-gradient-to-r from-card to-primary/10 border border-primary/30 flex flex-col sm:flex-row items-center justify-between gap-3 shadow-xs">

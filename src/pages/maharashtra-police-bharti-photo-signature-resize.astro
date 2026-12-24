@@ -1,0 +1,288 @@
+---
+// src/pages/maharashtra-police-bharti-photo-signature-resize.astro
+// Maharashtra Police Bharti combined Photo + Signature resizer (Constable, Driver, SRPF, Bandsman, Jail Constable).
+// Spec verification (2026-12-24): policerecruitment.mahait.org (2023/2024/2025/root) returned unreachable (HTTP 000);
+// mahapolice.gov.in (HTTP 200) did not publish an active pixel-spec PDF.
+// Keeping existing SignResize spec: Photo 160x212 px (5-20 KB JPG), Signature 256x64 px (5-20 KB JPG).
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import GoogleAnalytics from '../components/GoogleAnalytics.astro';
+import GoogleFonts from '../components/GoogleFonts.astro';
+import ThemeScript from '../components/ThemeScript.astro';
+import { SignatureTool } from '../components/SignatureTool';
+
+const pageTitle = "Maharashtra Police Bharti Photo & Signature Resize (160×212 & 256×64 px, 5–20 KB) | SignResize";
+const metaDescription = "Resize Maharashtra Police Bharti photo (160×212 px, 5–20 KB JPG) and signature (256×64 px, 5–20 KB JPG) in one tool. Private browser resizer for Constable, Driver & SRPF forms.";
+const canonicalUrl = "https://signresize.in/maharashtra-police-bharti-photo-signature-resize/";
+const mrUrl = "https://signresize.in/mr/maharashtra-police-bharti-photo-signature-resize/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const checkedOn = "2026-12-24";
+
+const faqs = [
+  {
+    q: "What is the Maharashtra Police Bharti photo and signature size in pixels?",
+    a: "SignResize's preset uses 160 × 212 pixels (width × height) for the passport photograph and 256 × 64 pixels (4:1 banner) for the signature, both in JPG/JPEG format. Because policerecruitment.mahait.org was unreachable when checked on 24 December 2026, always cross-check the active district/unit recruitment notification PDF before final upload."
+  },
+  {
+    q: "What is the file size limit (KB) for Maharashtra Police Bharti uploads?",
+    a: "Both the photograph and the signature must be strictly between 5 KB and 20 KB in JPG/JPEG format. Files below 5 KB appear blurry and fail portal validation; files above 20 KB are rejected on upload. This tool targets ~15 KB so you sit safely inside the 5–20 KB window."
+  },
+  {
+    q: "What background is required for the Maharashtra Police Bharti photo?",
+    a: "Use a recent colour passport photograph taken against a plain white or light, uncluttered background. Look straight at the camera with both ears visible, no caps, hats, or dark/tinted sunglasses. Avoid heavy shadows, busy walls, or edited filters."
+  },
+  {
+    q: "Which ink pen and paper should I use for the signature?",
+    a: "Sign on plain, unruled white paper using a dark black ballpoint pen in your natural running handwriting. Do NOT sign in ALL CAPITAL / BLOCK letters, do not use pencil or faint gel ink, and crop tightly before whitening the background so there are no phone shadows."
+  },
+  {
+    q: "Can I use the same resized photo for the Maharashtra Police Bharti hall ticket and admit card?",
+    a: "The online portal uses the uploaded 160 × 212 px JPG directly when generating your hall ticket / admit card. Keep a clear, unblurred copy of the exact resized photo and bring matching physical passport photographs to the physical (ground) test and written exam."
+  },
+  {
+    q: "पोलीस भरती फोटो साईज आणि सही साईज किती असावी? (Police Bharti Photo Size in Marathi)",
+    a: "महाराष्ट्र पोलीस भरती ऑनलाइन अर्जासाठी रंगीत पासपोर्ट फोटो 160 × 212 पिक्सेल (JPG, 5 KB ते 20 KB) पांढऱ्या किंवा हलक्या पार्श्वभूमीवर असावा. स्वाक्षरी (सही) 256 × 64 पिक्सेल (JPG, 5 KB ते 20 KB) कोऱ्या पांढऱ्या कागदावर काळ्या बॉलपेनने केलेली असावी (कॅपिटल अक्षरांमध्ये सही करू नये). अंतिम अपलोडपूर्वी तुमच्या जाहिरातीतील अधिकृत सूचना नक्की तपासा."
+  }
+];
+
+const mistakes = [
+  {
+    title: "File outside 5 KB – 20 KB",
+    body: "Both photo and signature must stay strictly within 5–20 KB in JPG/JPEG. A 21 KB file or a 4 KB over-compressed image gets rejected."
+  },
+  {
+    title: "Signature in ALL CAPITAL / BLOCK letters",
+    body: "Sign in natural running cursive handwriting with black ink on unruled white paper. Block-letter signatures risk scrutiny rejection."
+  },
+  {
+    title: "Wrong file format (PNG / WEBP / HEIC)",
+    body: "Export strictly as JPG/JPEG. Renamed files (.png renamed to .jpg) fail portal upload checks."
+  },
+  {
+    title: "Dark, patterned, or shadowed photo background",
+    body: "Use a plain white or light background with even lighting. Avoid selfies, tinted glasses, caps, or tilted phone shots."
+  },
+  {
+    title: "Shadowy or cropped signature strokes",
+    body: "Photograph the signature flat in bright daylight and use the Clean White Paper filter so no ink stroke is clipped at the border."
+  },
+  {
+    title: "Relying on unverified third-party dimensions",
+    body: "Some guides quote slightly different photo heights (for example 160×200 px vs 160×212 px). Check your active notification PDF and the live uploader preview before final submission."
+  }
+];
+
+const webAppSchema = {
+  "@context": "https://schema.org",
+  "@type": ["WebApplication", "SoftwareApplication"],
+  "name": "Maharashtra Police Bharti Photo & Signature Resize (160×212 & 256×64 px, 5–20 KB)",
+  "datePublished": "2026-12-24T09:00:00+05:30",
+  "dateModified": "2026-12-24T09:00:00+05:30",
+  "url": canonicalUrl,
+  "applicationCategory": "UtilityApplication",
+  "operatingSystem": "All (Android, iOS, Windows, macOS, Linux)",
+  "browserRequirements": "Requires JavaScript. Requires HTML5 Canvas support.",
+  "description": metaDescription,
+  "image": ogImageUrl,
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "INR"
+  },
+  "featureList": [
+    "Maharashtra Police Bharti Photo 160×212 px (5–20 KB JPG)",
+    "Maharashtra Police Bharti Signature 256×64 px (5–20 KB JPG)",
+    "Photo + Signature tab switcher with locked presets",
+    "100% private in-browser client-side processing"
+  ]
+};
+
+const faqSchema = {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": faqs.map(f => ({
+    "@type": "Question",
+    "name": f.q,
+    "acceptedAnswer": { "@type": "Answer", "text": f.a }
+  }))
+};
+
+const breadcrumbSchema = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "SignResize", "item": "https://signresize.in/" },
+    { "@type": "ListItem", "position": 2, "name": "Maharashtra Police Bharti Photo & Signature Resize", "item": canonicalUrl }
+  ]
+};
+---
+
+<!doctype html>
+<html lang="en-IN" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={metaDescription} />
+    <meta name="keywords" content="maharashtra police bharti photo signature resize, maharashtra police bharti photo size, mahapolice photo 160x212, maharashtra police signature 256x64, police bharti photo 5 to 20 kb, पोलीस भरती फोटो साईज, पोलीस भरती सही साईज" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="alternate" hreflang="en" href={canonicalUrl} />
+    <link rel="alternate" hreflang="en-IN" href={canonicalUrl} />
+    <link rel="alternate" hreflang="mr" href={mrUrl} />
+    <link rel="alternate" hreflang="mr-IN" href={mrUrl} />
+    <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={metaDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={metaDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    <GoogleFonts />
+    <script type="application/ld+json" set:html={JSON.stringify(webAppSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+  </head>
+  <body class="min-h-screen bg-background text-foreground antialiased selection:bg-primary/20">
+    <Header />
+
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-10 space-y-8">
+      <!-- Header + Answer block -->
+      <section class="space-y-4">
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span class="px-2.5 py-1 rounded-full bg-primary/10 text-primary border border-primary/25 font-semibold">
+            Photo 160×212 px · Signature 256×64 px · Both 5–20 KB JPG
+          </span>
+          <a href="/mr/maharashtra-police-bharti-photo-signature-resize/" class="px-2.5 py-1 rounded-full bg-muted/60 hover:bg-muted text-foreground border border-border font-semibold transition">
+            मराठीमध्ये पहा (Marathi) →
+          </a>
+        </div>
+
+        <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground">
+          Maharashtra Police Bharti Photo &amp; Signature Resize (5–20 KB)
+        </h1>
+
+        <div id="mahapolice-answer" class="rounded-2xl border border-primary/25 bg-card p-4 sm:p-5 space-y-3 text-sm sm:text-base leading-relaxed">
+          <p class="text-foreground">
+            Prepare both uploads for <strong>Maharashtra Police Bharti</strong> (Police Constable / Sipahi, Driver, SRPF, Bandsman, Jail Constable) in one private browser tool: <strong>Photo — 160 × 212 px, 5–20 KB JPG</strong> (plain white/light background) and <strong>Signature — 256 × 64 px, 5–20 KB JPG</strong> (black ink, running handwriting). Files are processed locally in your browser — nothing is uploaded to any server.
+          </p>
+          <p class="text-muted-foreground text-xs sm:text-sm">
+            <strong>Spec source note (checked {checkedOn}):</strong> The MahaIT recruitment portals (<code class="font-mono">policerecruitment.mahait.org</code> / <code class="font-mono">2024</code> / <code class="font-mono">2025</code>) were unreachable when checked on 24 Dec 2026, and <a href="https://www.mahapolice.gov.in/" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">mahapolice.gov.in</a> did not publish an active pixel-spec PDF. This tool keeps SignResize&apos;s existing <strong>160×212 px</strong> photo and <strong>256×64 px</strong> signature spec (both <strong>5–20 KB JPG</strong>). Always verify dimensions on your active recruitment notification PDF before final submission.
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-border bg-muted/30 p-3 text-xs space-y-1.5" lang="mr">
+          <div class="font-bold text-foreground">महाराष्ट्र पोलीस भरती — फोटो आणि सही साईज (सारांश)</div>
+          <p class="text-muted-foreground leading-relaxed">
+            <strong>पोलीस भरती फोटो साईज:</strong> 160 × 212 पिक्सेल, <strong>5 KB ते 20 KB</strong> (JPG, पांढरी किंवा हलकी पार्श्वभूमी).
+            <strong>स्वाक्षरी (सही) साईज:</strong> 256 × 64 पिक्सेल, <strong>5 KB ते 20 KB</strong> (JPG, कोऱ्या पांढऱ्या कागदावर काळ्या बॉलपेनने, कॅपिटल अक्षरे नकोत).
+            <a href="/mr/maharashtra-police-bharti-photo-signature-resize/" class="text-primary font-semibold hover:underline ml-1">संपूर्ण मराठी पान पहा →</a>
+          </p>
+        </div>
+
+        <div class="flex flex-wrap gap-3 text-xs sm:text-sm text-muted-foreground">
+          <span>Need only one file?</span>
+          <a href="/maharashtra-police-photo-resize/" class="text-primary font-semibold hover:underline">Photo Only (160×212 px) →</a>
+          <a href="/maharashtra-police-signature-resize/" class="text-primary font-semibold hover:underline">Signature Only (256×64 px) →</a>
+          <a href="/blog/maharashtra-police-bharti-2026-top-10-faq-guide/" class="text-primary font-semibold hover:underline">Physical Test &amp; Syllabus Guide →</a>
+        </div>
+      </section>
+
+      <!-- Tool: Photo + Signature Tabs -->
+      <section id="mahapolice-tool" class="space-y-3 scroll-mt-20">
+        <h2 class="text-lg sm:text-xl font-bold text-foreground">Resize Photo &amp; Signature (Switch Tabs Inside the Tool)</h2>
+        <p class="text-xs text-muted-foreground">
+          The tool opens on the <strong class="text-foreground">Photo</strong> tab (<strong class="text-foreground">160 × 212 px</strong>, target ~15 KB, 5–20 KB JPG). Switch to the <strong class="text-foreground">Signature</strong> tab for the <strong class="text-foreground">256 × 64 px</strong> banner preset (target ~15 KB, 5–20 KB JPG).
+        </p>
+        <SignatureTool client:load initialPresetId="maharashtra-police-photo" initialMode="photo" />
+      </section>
+
+      <!-- Spec table -->
+      <section id="mahapolice-spec-table" class="rounded-2xl border border-border bg-card p-4 sm:p-6 space-y-3">
+        <h2 class="text-lg sm:text-xl font-bold text-foreground">Maharashtra Police Bharti Photo &amp; Signature Specification</h2>
+        <div class="overflow-x-auto rounded-xl border border-border">
+          <table class="w-full text-left text-xs sm:text-sm min-w-[640px]">
+            <thead class="bg-muted/40 text-muted-foreground">
+              <tr>
+                <th class="p-3">File</th>
+                <th class="p-3">Pixels (W × H)</th>
+                <th class="p-3">File Size</th>
+                <th class="p-3">Format</th>
+                <th class="p-3">Background / Ink Rules</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="border-t border-border align-top">
+                <td class="p-3 font-semibold text-foreground">Photograph</td>
+                <td class="p-3 whitespace-nowrap font-mono">160 × 212 px</td>
+                <td class="p-3 whitespace-nowrap">5 KB – 20 KB</td>
+                <td class="p-3">JPG / JPEG</td>
+                <td class="p-3 text-muted-foreground">Recent colour passport photo; plain white or light background; straight face, both ears visible; no cap or dark glasses</td>
+              </tr>
+              <tr class="border-t border-border align-top">
+                <td class="p-3 font-semibold text-foreground">Signature</td>
+                <td class="p-3 whitespace-nowrap font-mono">256 × 64 px</td>
+                <td class="p-3 whitespace-nowrap">5 KB – 20 KB</td>
+                <td class="p-3">JPG / JPEG</td>
+                <td class="p-3 text-muted-foreground">Black ballpoint pen on unruled white paper; natural running handwriting; no ALL CAPITAL / BLOCK letters</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-xs text-muted-foreground">
+          Source status: Existing SignResize preset verified 24 Dec 2026 (<code class="font-mono">policerecruitment.mahait.org</code> unreachable; confirm exact px rules against your active notification PDF).
+        </p>
+      </section>
+
+      <!-- Rejection checklist -->
+      <section class="rounded-2xl border border-border bg-card p-4 sm:p-6 space-y-3">
+        <h2 class="text-lg sm:text-xl font-bold text-foreground">Common Upload Rejection Reasons</h2>
+        <ul class="space-y-2.5 text-sm">
+          {mistakes.map((m) => (
+            <li class="rounded-xl border border-border bg-muted/20 p-3">
+              <strong class="text-foreground">{m.title}</strong>
+              <span class="text-muted-foreground"> — {m.body}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <!-- FAQs -->
+      <section class="rounded-2xl border border-border bg-card p-5 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-border pb-3">
+          <h2 class="text-base sm:text-lg font-bold text-foreground">Frequently Asked Questions (Maharashtra Police Bharti)</h2>
+        </div>
+        <div class="space-y-3">
+          {faqs.map((faq) => (
+            <details class="rounded-xl border border-border bg-muted/20 p-4 open:bg-card">
+              <summary class="font-semibold text-xs sm:text-sm text-foreground cursor-pointer">{faq.q}</summary>
+              <p class="mt-2 pt-2 border-t border-border/50 text-xs sm:text-sm text-muted-foreground leading-relaxed">{faq.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+
+      <section class="rounded-2xl border border-border bg-muted/20 p-4 flex flex-wrap items-center gap-3 text-xs sm:text-sm">
+        <span class="font-semibold text-foreground">Related Maharashtra tools:</span>
+        <a href="/mpsc-signature-resize/" class="text-primary font-semibold hover:underline">MPSC Signature Resize (256×64 px) →</a>
+        <a href="/mock-test/mpsc-combined/" class="text-primary font-semibold hover:underline">MPSC Combined Mock Test →</a>
+        <a href="/make-signature-background-white/" class="text-primary font-semibold hover:underline">Whiten Signature Background →</a>
+      </section>
+
+      <p class="text-xs text-muted-foreground">
+        Checked {checkedOn} · Official site: <a href="https://www.mahapolice.gov.in/" target="_blank" rel="noopener noreferrer" class="underline">mahapolice.gov.in</a> · MahaIT recruitment portal (<code class="font-mono">policerecruitment.mahait.org</code>) was unreachable at check time; keep existing 160×212 px / 256×64 px spec and confirm against active notification PDF.
+      </p>
+    </main>
+
+    <Footer />
+  </body>
+</html>

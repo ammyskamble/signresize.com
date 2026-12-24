@@ -209,6 +209,13 @@ export default defineConfig({
         const modified = post && new Date((post.lastUpdated || post.publishDate).replace(/Sept\b/i, 'Sep'));
 
         if ([
+          '/maharashtra-police-bharti-photo-signature-resize/',
+          '/mr/maharashtra-police-bharti-photo-signature-resize/',
+          '/maharashtra-police-photo-resize/',
+          '/maharashtra-police-signature-resize/'
+        ].includes(pathname)) {
+          item.lastmod = '2026-12-24';
+        } else if ([
           '/np/',
           '/np/nepali-army-sainya-photo-resize/',
           '/np/nepal-police-inspector-constable-photo-resize/'
