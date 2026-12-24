@@ -453,6 +453,14 @@
 /mr/blog/bcs-exam-bangladesh-complete-guide-2026-syllabus-preparation-photo-upload /blog/bcs-exam-bangladesh-complete-guide-2026-syllabus-preparation-photo-upload/ 301
 /mr/blog/bcs-exam-bangladesh-complete-guide-2026-syllabus-preparation-photo-upload/ /blog/bcs-exam-bangladesh-complete-guide-2026-syllabus-preparation-photo-upload/ 301
 
+# GSC 404 Cleanup Redirects (2026-12-24)
+/pan-card-photo-signature-resize /pan-card-photo-resize/ 301
+/pan-card-photo-signature-resize/ /pan-card-photo-resize/ 301
+/upsc-photo-signature-resize /upsc-photo-resize/ 301
+/upsc-photo-signature-resize/ /upsc-photo-resize/ 301
+/nta-neet-photo-signature-resize /neet-photo-resize/ 301
+/nta-neet-photo-signature-resize/ /neet-photo-resize/ 301
+
 # --- 2. Dynamic Fallback Redirects (Splats / Wildcards) ---
 /blog/state-psc-otr-registration-photo-signature-guidelines-* /blog/state-psc-otr-registration-photo-signature-guidelines/ 301
 /hi/blog/state-psc-otr-registration-photo-signature-guidelines-* /blog/state-psc-otr-registration-photo-signature-guidelines/ 301
