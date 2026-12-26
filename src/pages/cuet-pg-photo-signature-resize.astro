@@ -1,0 +1,149 @@
+---
+// src/pages/cuet-pg-photo-signature-resize.astro
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import { SignatureTool } from '../components/SignatureTool';
+import FaqSection from '../components/FaqSection.astro';
+import Footer from '../components/Footer.astro';
+import GoogleAnalytics from '../components/GoogleAnalytics.astro';
+import GoogleFonts from '../components/GoogleFonts.astro';
+import ThemeScript from '../components/ThemeScript.astro';
+
+const pageTitle = "CUET-PG 2027 Photo & Signature Resize — 10–200 KB & 10–50 KB (NTA) | SignResize";
+const pageDescription = "Resize CUET-PG 2027 scanned photo (10–200 KB JPG, 80% face, white bg) and signature (10–50 KB JPG) per official NTA bulletin. Includes live photo capture checklist & UDID PDF 50–300 KB guide. Window closes 11 Jan 2027.";
+const canonicalUrl = "https://signresize.in/cuet-pg-photo-signature-resize/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "cuet pg 2027 photo signature resize, cuet pg photo size 10 to 200 kb, cuet pg signature size 10 to 50 kb, nta cuet pg live photo capture, cuet pg udid pdf 50 to 300 kb";
+
+const cuetPgQuickPresets = [
+  { label: 'CUET-PG Photo (10–200 KB JPG)', presetId: 'cuet-ug-photo' },
+  { label: 'CUET-PG Signature (10–50 KB JPG)', presetId: 'cuet-ug' }
+];
+
+const faqs = [
+  {
+    q: "What are the official CUET-PG 2027 photo and signature file size limits?",
+    a: "According to the NTA CUET-PG 2027 Information Bulletin, your scanned photograph must be 10–200 KB JPG/JPEG (colour, 80% face visibility including ears, no mask, white background) and your signature must be 10–50 KB JPG/JPEG (black or blue ink on plain white paper). Note: older sites citing 4–30 KB for the signature are outdated — the 2027 bulletin mandates 10–50 KB."
+  },
+  {
+    q: "Does the NTA CUET-PG 2027 bulletin specify exact pixel dimensions?",
+    a: "No. The official bulletin does not mandate a fixed pixel size—it specifies JPG/JPEG format, KB limits (10–200 KB photo, 10–50 KB signature), and 80% face visibility. SignResize uses a balanced default crop so your files stay crisp and cleanly accepted."
+  },
+  {
+    q: "Can I edit or replace my CUET-PG photo or signature later during correction?",
+    a: "No. Photo and signature uploads cannot be corrected later once submitted—inspect both files carefully for clarity, framing, and KB limits before uploading."
+  },
+  {
+    q: "When is the last date to apply for CUET-PG 2027?",
+    a: "Applications opened on 21 December 2026 and close on 11 January 2027 (late fee window: 12–15 January 2027). Always verify exact cutoff times on the official NTA portal."
+  },
+  {
+    q: "Does CUET-PG 2027 require a live photo and UDID PDF?",
+    a: "Yes for live capture: alongside uploading the scanned 10–200 KB JPG photo, the portal requires a live photograph via webcam or mobile QR code. If claiming PwD reservation, upload your Disability/UDID certificate as a PDF strictly between 50 KB and 300 KB."
+  },
+  {
+    q: "Are my CUET-PG photo and signature uploaded to any server?",
+    a: "No. Cropping, resizing, and KB compression run 100% locally inside your browser using HTML5 Canvas."
+  }
+];
+---
+
+<!doctype html>
+<html lang="en-IN" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "CUET-PG 2027 Photo & Signature Resizer (NTA)",
+      "url": canonicalUrl,
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "description": pageDescription
+    })} />
+  </head>
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased">
+    <Header />
+    <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-8">
+      <section class="space-y-3">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/20">
+          <span>🎓 NTA CUET-PG 2027 · Open 21 Dec – 11 Jan 2027 (late fee 12–15 Jan) · Checked 2026-12-24</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight text-foreground">
+          CUET-PG 2027 Photo &amp; Signature Resize <span class="text-primary">(10–200 KB &amp; 10–50 KB)</span>
+        </h1>
+        <p class="text-sm text-muted-foreground max-w-3xl">
+          Resize your <strong>CUET-PG 2027</strong> scanned photo (<strong>10–200 KB JPG</strong>, 80% face, white background) and signature (<strong>10–50 KB JPG</strong>) per the official NTA Information Bulletin. Also prepare for <strong>live webcam/QR capture</strong> and <strong>50–300 KB UDID PDF</strong>.
+        </p>
+      </section>
+
+      <div class="p-4 rounded-xl border border-amber-500/40 bg-amber-500/10 text-xs sm:text-sm text-foreground">
+        <strong>No-correction warning:</strong> Photo and signature <strong>cannot be corrected later</strong> once submitted. Double-check framing, clarity, and KB limits before uploading. The official 2027 bulletin states <strong>no fixed pixel dimension</strong> (only JPG format, KB bounds, and 80% face visibility) — and mandates <strong>10–50 KB</strong> for signature (ignore outdated 4–30 KB figures).
+      </div>
+
+      <section id="tool-workspace" class="scroll-mt-20">
+        <SignatureTool client:idle initialPresetId="cuet-ug-photo" initialMode="photo" quickPresets={cuetPgQuickPresets} />
+      </section>
+
+      <section class="flex flex-wrap gap-2.5">
+        <a href="/jpg-to-pdf-under-100kb/" class="px-4 py-2 rounded-xl bg-primary text-primary-foreground text-xs font-bold hover:opacity-90 transition">📑 Build UDID PDF (50–300 KB)</a>
+        <a href="/live-webcam-photo-checker/" class="px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">📷 Test Live Webcam Photo Framing</a>
+        <a href="/cuet-photo-resize/" class="px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">CUET Photo Resizer</a>
+        <a href="/cuet-signature-resize/" class="px-4 py-2 rounded-xl border border-border bg-card text-foreground text-xs font-semibold hover:border-primary/50 transition">CUET Signature Resizer</a>
+      </section>
+
+      <section class="bg-card border border-border rounded-2xl p-6 space-y-4">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-xl font-bold text-foreground">NTA CUET-PG 2027 Upload Specifications</h2>
+          <span class="text-xs text-muted-foreground">Checked 2026-12-24</span>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm text-left border-collapse">
+            <thead>
+              <tr class="border-b border-border text-xs uppercase text-muted-foreground">
+                <th class="py-2.5 pr-4">Document</th>
+                <th class="py-2.5 pr-4">Format &amp; Size</th>
+                <th class="py-2.5">Key NTA Rules</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border/60 text-muted-foreground">
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Scanned Photograph</td><td class="py-2.5 pr-4">JPG/JPEG, 10–200 KB</td><td class="py-2.5">Colour, 80% face incl. ears, no mask, white background (no pixel size in bulletin)</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Live Photograph</td><td class="py-2.5 pr-4">Portal webcam / mobile QR</td><td class="py-2.5">Taken live during form fill; bright even lighting</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">Signature</td><td class="py-2.5 pr-4">JPG/JPEG, 10–50 KB</td><td class="py-2.5">Black or blue ink on white paper (ignore old 4–30 KB figures)</td></tr>
+              <tr><td class="py-2.5 pr-4 font-semibold text-foreground">PwD / UDID Certificate</td><td class="py-2.5 pr-4">PDF, 50–300 KB</td><td class="py-2.5">Only if claiming PwD reservation</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-xs text-muted-foreground">
+          Official source: <a href="https://exams.nta.ac.in/CUET-PG/" target="_blank" rel="noopener noreferrer" class="text-primary underline">NTA CUET-PG Information Bulletin (exams.nta.ac.in/CUET-PG)</a>.
+        </p>
+      </section>
+
+      <FaqSection faqs={faqs} title="CUET-PG 2027 Photo &amp; Signature FAQs" />
+    </main>
+    <Footer />
+  </body>
+</html>

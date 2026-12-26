@@ -1,0 +1,130 @@
+---
+// src/pages/ph/upcat-photo-requirements.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import { SignatureTool } from '../../components/SignatureTool';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "UPCAT Photo Requirements & 2×2 Resizer (600×600 px ≤1 MB) — UP Admissions";
+const pageDescription = "Official UPCAT photo requirements (verified from up.edu.ph): 2×2 in / 51×51 mm (600×600 px) JPEG under 1 MB, plain light background, within 6 months, no glasses/contacts, and signature over printed name (Last Name, First Name, Middle Name).";
+const canonicalUrl = "https://signresize.in/ph/upcat-photo-requirements/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "upcat photo requirements 2027, upcat 600x600 px 1 mb jpeg, upcat name tag last name first name middle name signature, upcat photo resizer";
+
+const faqs = [
+  {
+    q: "What are the official UPCAT photo dimensions and file limit?",
+    a: "Per the UP Office of Admissions (up.edu.ph), upload a 2×2 inch / 51×51 mm (600×600 px) JPEG (.jpg) file not exceeding 1 MB, taken within the last 6 months on a plain, light-coloured background."
+  },
+  {
+    q: "What name tag and signature format does UPCAT require?",
+    a: "UPCAT requires your signature over your printed full name formatted as: Last Name, First Name, Middle Name — either held physically in the photo or matching UP's current portal instructions. Confirm the active cycle instructions before uploading."
+  },
+  {
+    q: "Can I wear eyeglasses or contact lenses in my UPCAT photo?",
+    a: "No. Eyeglasses, coloured contact lenses, hats, and accessories covering facial features are prohibited. Use a clear full-face view looking directly at the camera."
+  }
+];
+---
+
+<!doctype html>
+<html lang="en-PH" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="alternate" hreflang="en-PH" href={canonicalUrl} />
+    <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <meta name="theme-color" content="#2563eb" />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": faqs.map((f) => ({
+        "@type": "Question",
+        "name": f.q,
+        "acceptedAnswer": { "@type": "Answer", "text": f.a }
+      }))
+    })} />
+  </head>
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased">
+    <Header />
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
+      <section class="space-y-2.5">
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span class="px-2.5 py-0.5 rounded-full bg-blue-500/10 text-blue-700 dark:text-blue-300 border border-blue-500/20 font-semibold">
+            🇵🇭 UPCAT · University of the Philippines · Checked 26 Dec 2026
+          </span>
+          <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20 font-semibold">
+            600×600 px · JPEG ≤1 MB · Within 6 Months
+          </span>
+        </div>
+        <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground leading-tight">
+          UPCAT Photo Requirements &amp; 2×2 Resizer <span class="text-primary">(600×600 px · ≤1 MB)</span>
+        </h1>
+        <p class="text-sm sm:text-base text-muted-foreground max-w-3xl leading-relaxed">
+          Verified from <a href="https://up.edu.ph/" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">up.edu.ph ↗</a>: resize your full-face <strong>2×2 in / 51×51 mm (600×600 px)</strong> JPEG photo under <strong>1 MB</strong> with plain light background, taken within the last 6 months, and no glasses or contact lenses.
+        </p>
+      </section>
+
+      <section class="rounded-2xl border border-blue-500/30 bg-blue-500/10 p-4 text-xs sm:text-sm text-foreground leading-relaxed">
+        <strong>UPCAT Name Tag &amp; Signature Format:</strong> Signature over printed name formatted as <strong>Last Name, First Name, Middle Name</strong> (held physically or matching the current UP Office of Admissions portal guide). Always check your active application cycle before submitting.
+      </section>
+
+      <div class="bg-card border border-border rounded-2xl p-3 sm:p-5">
+        <SignatureTool
+          client:load
+          initialPresetId="upcat-ph"
+          initialMode="photo"
+          quickPresets={[
+            { label: 'UPCAT 2×2 (≤1 MB)', presetId: 'upcat-ph' },
+            { label: 'PUPCET 2×2 (≤300 KB)', presetId: 'pupcet-ph' },
+            { label: 'PRC LERIS 2×2 (≤100 KB)', presetId: 'prc-ph' },
+          ]}
+        />
+      </div>
+
+      <section class="grid md:grid-cols-3 gap-4">
+        {faqs.map((f) => (
+          <div class="rounded-2xl border border-border bg-card p-4 space-y-1.5">
+            <h2 class="text-sm font-bold text-foreground">{f.q}</h2>
+            <p class="text-xs text-muted-foreground leading-relaxed">{f.a}</p>
+          </div>
+        ))}
+      </section>
+
+      <section class="rounded-2xl border border-border bg-muted/30 p-5 grid sm:grid-cols-3 gap-3 text-xs sm:text-sm">
+        <a href="/ph/pupcet-photo-requirements/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition">
+          <div class="font-bold text-foreground">PUPCET Photo Tool (≤300 KB) →</div>
+          <p class="text-xs text-muted-foreground mt-0.5">2×2 JPEG ≤300 KB, past 7 days, First/Middle/Last chest tag.</p>
+        </a>
+        <a href="/ph/2x2-picture-with-name-tag/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition">
+          <div class="font-bold text-foreground">2×2 Name Tag &amp; Other SUCs →</div>
+          <p class="text-xs text-muted-foreground mt-0.5">USTET, PLMAT, TUPCAT comparison &amp; A4 print sheets.</p>
+        </a>
+        <a href="/ph/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition">
+          <div class="font-bold text-foreground">Philippines Photo Hub →</div>
+          <p class="text-xs text-muted-foreground mt-0.5">CSC CSE-PPT, PRC LERIS, PDS Form 212 &amp; 1×1 ID.</p>
+        </a>
+      </section>
+    </main>
+    <Footer />
+  </body>
+</html>

@@ -206,6 +206,7 @@ const CORE_TOOLS = [
   },
   // Global Passport & Visa Photo Resizers (hubs + dedicated portal pages)
   ...[
+    ['cuet-pg-photo-signature-resize', 'CUET-PG 2027 Photo & Signature Resize (NTA)', 'CUET-PG', 'Scanned photo 10–200 KB JPG, signature 10–50 KB JPG, live photo capture & UDID PDF 50–300 KB', '/cuet-pg-photo-signature-resize/', 'cuet pg 2027 photo signature resize nta 10-200kb 10-50kb live photo udid pdf'],
     ['linkedin-profile-photo-resizer', 'LinkedIn Profile Photo & Banner Resizer', 'LinkedIn', 'Square crop with circle preview (800×800 JPG, 400/1000 px) & 1584×396 banner tab', '/linkedin-profile-photo-resizer/', 'linkedin profile photo resizer 400x400 800x800 banner 1584x396 circle crop'],
     ['resume-photo-resizer', 'Resume / CV Photo Resizer (35×45 mm)', 'Resume Photo', 'Passport-size 35×45 mm (413×531 px) crop with 20/50/100 KB generic cap presets', '/resume-photo-resizer/', 'resume photo resizer cv headshot 35x45 413x531 20kb 50kb 100kb'],
     ['compress-image-to-50kb', 'Compress Image to 50 KB (20–50 KB Exam Band)', '50 KB', 'Reduce JPG/PNG/WebP photos to 50 KB with optional min-KB floor for SSC/IBPS exams', '/compress-image-to-50kb/', 'compress image to 50kb reduce photo size 50kb 20 to 50 kb ssc ibps'],

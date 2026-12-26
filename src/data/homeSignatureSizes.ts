@@ -70,6 +70,14 @@ export const SIGNATURE_SIZE_ROWS: SignatureSizeRow[] = [
     kb: 'Under 20 KB',
     physical: null,
   },
+  {
+    exam: 'OJAS (Gujarat Police / GPRB)',
+    href: '/gujarat-police-photo-signature-resize/',
+    source: 'GPRB Advt 202627/1–4 & ojas.gujarat.gov.in',
+    pixels: '295 × 98 px @ 100 DPI',
+    kb: 'Under 15 KB JPG',
+    physical: '7.5 × 2.5 cm',
+  },
 ];
 
 export const SIGNATURE_SIZE_NOT_LISTED =
@@ -113,6 +121,10 @@ export const HOME_FAQS = [
   {
     q: 'What is the signature size for SSC, RRB and IBPS?',
     a: 'SSC: the CGL 2026, CHSL 2025 and MTS 2025 notices ask for a 10–20 KB JPG/JPEG; they set no pixel size and their cm figures conflict (6 × 2 cm vs 4 × 2 cm). RRB NTPC: CEN 06/2025 and CEN 07/2025 ask for a 30–49 KB JPG/JPEG of at least 140 × 60 px, signed inside a 35 × 20 mm box. IBPS: 140 × 60 px and 10–20 KB JPG. Always confirm against the notice for your exact cycle.',
+  },
+  {
+    q: 'What is the signature size for UPSC and OJAS?',
+    a: 'UPSC (CAF) asks for a 20–100 KB JPG signature measuring 350–500 px. Gujarat Police (GPRB / OJAS) asks for a JPG strictly under 15 KB (target ≤14.5 KB) at 7.5 × 2.5 cm (295 × 98 px @ 100 DPI or 886 × 295 px @ 300 DPI). Note that GPSC OJAS notices can use a different limit (5–20 KB), so always check the active advertisement before uploading.',
   },
   {
     q: 'Why does my portal reject my signature file?',

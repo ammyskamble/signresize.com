@@ -1,0 +1,362 @@
+---
+// src/pages/ph/csc-civil-service-exam-photo.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import { SignatureTool } from '../../components/SignatureTool';
+import { CscPhotoPrintSheet } from '../../components/CscPhotoPrintSheet';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "Civil Service Exam Picture Requirements 2027 — 4.5x3.5 cm, Name Tag Rules";
+const pageDescription = "Official CSC CSE-PPT 14 Mar 2027 photo specs (CSC Announcement No. 06 s. 2026 C.2): 4 identical 4.5x3.5 cm (413x531 px @300 DPI) colour photos, white background, hand-held handwritten name tag rules, 4-copy print sheet, and regional filing via eServe, OCSEAS, or Lingkod Bayani Kiosk.";
+const canonicalUrl = "https://signresize.in/ph/csc-civil-service-exam-photo/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "civil service exam picture requirements 2027, csc cse-ppt photo size 4.5x3.5 cm, csc name tag rules handwritten, csc announcement no 06 s 2026, csc eserve ocseas lingkod bayani kiosk, csc photo print sheet 4 copies, muslim hijab rule civil service exam photo";
+
+const regionalFiling = [
+  { region: "NCR (National Capital Region)", mode: "CSC eServe" },
+  { region: "CAR (Cordillera Administrative Region)", mode: "OCSEAS" },
+  { region: "Region I (Ilocos Region)", mode: "OCSEAS" },
+  { region: "Region II (Cagayan Valley)", mode: "CSC eServe" },
+  { region: "Region III (Central Luzon)", mode: "CSC eServe" },
+  { region: "Region IV (CALABARZON & MIMAROPA)", mode: "OCSEAS" },
+  { region: "Region V (Bicol Region)", mode: "CSC eServe" },
+  { region: "Region VI (Western Visayas)", mode: "CSC eServe" },
+  { region: "Region VII (Central Visayas)", mode: "OCSEAS" },
+  { region: "Region VIII (Eastern Visayas)", mode: "CSC eServe" },
+  { region: "Region IX (Zamboanga Peninsula)", mode: "CSC eServe" },
+  { region: "Region X (Northern Mindanao)", mode: "OCSEAS" },
+  { region: "Region XI (Davao Region)", mode: "CSC eServe" },
+  { region: "Region XII (SOCCSKSARGEN)", mode: "CSC eServe" },
+  { region: "NIR (Negros Island Region)", mode: "CSC eServe" },
+  { region: "Caraga Administrative Region", mode: "Lingkod Bayani Kiosk" },
+  { region: "BARMM (Bangsamoro Autonomous Region)", mode: "CSC eServe" },
+];
+
+const faqs = [
+  {
+    q: "What are the exact CSC Civil Service Exam name tag rules for 2027?",
+    a: "Per CSC Announcement No. 06, s. 2026 (Item C.2), you must hold a physical, handwritten name tag placed about 1 inch below your chin. It must clearly show your handwritten signature over your printed full name (First Name, Middle Initial, Last Name, and Extension Name if any). Computer-inserted, typed, or digitally overlaid name tags are strictly NOT accepted — SignResize never generates fake digital tags."
+  },
+  {
+    q: "What is the required photo size and quantity for the March 14, 2027 CSE-PPT?",
+    a: "You must submit four (4) identical passport-size colour photos measuring 4.5 cm high × 3.5 cm wide (413 × 531 px at 300 DPI), printed on quality photo paper, with a plain white background, taken within the last three (3) months. It must be a shoulders-up shot with the face occupying at least 80% of the frame."
+  },
+  {
+    q: "What is the rule for Muslim applicants wearing a hijab or head covering?",
+    a: "Female Muslim applicants wearing a hijab are accepted under CSC guidelines (CSC MC No. 19, s. 2017) provided the photo meets standard framing and white-background rules and the forehead/hairline and full facial features are clearly visible (check your CSC Regional Office regarding ear visibility — where required or during on-site photo capture/exam-day verification, you may request a private room assisted by a female CSC employee)."
+  },
+  {
+    q: "What attire and appearance rules apply to the CSC exam picture?",
+    a: "Wear neat, appropriate collared or plain smart-casual attire that contrasts with the plain white background (avoid white tops that blend into the backdrop). Both left and right ears must be visible (unless covered under religious accommodation), expression must be neutral with eyes open, and eyeglasses, coloured contact lenses, hats, or accessories that obscure facial features are strictly prohibited. Do not digitally filter or retouch your face."
+  },
+  {
+    q: "Can I use a computer-inserted name tag or phone filter app?",
+    a: "No. CSC explicitly rejects digitally added name tags and computer-enhanced photos. Write your signature over your printed full name by hand on a small white card, hold it ~1 inch below your chin while taking the photo, then use our crop tool and 4-copy print sheet ONLY to size and print your real photo."
+  },
+  {
+    q: "How should I print the 4-copy sheet so it stays exactly 4.5 × 3.5 cm?",
+    a: "Download the 4R Print PDF and print on 6 × 4 inch (4R) glossy or matte photo paper with printer scaling set to Actual Size / 100% (turn OFF 'Fit to page'). Cut along the dashed border guides to get 4 identical 4.5 × 3.5 cm copies."
+  }
+];
+---
+
+<!doctype html>
+<html lang="en-PH" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <meta name="author" content="SignResize.in" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="alternate" hreflang="en-PH" href={canonicalUrl} />
+    <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:locale" content="en_PH" />
+    <meta property="og:image" content={ogImageUrl} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#2563eb" />
+
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": faqs.map((f) => ({
+        "@type": "Question",
+        "name": f.q,
+        "acceptedAnswer": { "@type": "Answer", "text": f.a }
+      }))
+    })} />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "CSC Civil Service Exam (CSE-PPT) 2027 Photo Crop & 4-Copy Print Sheet",
+      "url": canonicalUrl,
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "inLanguage": "en-PH",
+      "description": pageDescription
+    })} />
+  </head>
+
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased selection:bg-primary/20 selection:text-primary">
+    <Header />
+
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
+      <!-- 1. Hero Header -->
+      <section class="space-y-3">
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span class="px-2.5 py-0.5 rounded-full bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border border-emerald-500/20 font-semibold">
+            🇵🇭 Application Window OPEN · Exam 14 Mar 2027
+          </span>
+          <span class="px-2.5 py-0.5 rounded-full bg-blue-500/10 text-blue-700 dark:text-blue-300 border border-blue-500/20 font-semibold">
+            CSC Announcement No. 06, s. 2026 (Item C.2)
+          </span>
+          <span class="px-2.5 py-0.5 rounded-full bg-muted text-muted-foreground border border-border font-medium">
+            Crop &amp; Print-Sheet Only · 100% client-side
+          </span>
+        </div>
+
+        <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground leading-tight">
+          Civil Service Exam Picture Requirements 2027 <span class="text-primary">— 4.5×3.5 cm, Name Tag Rules</span>
+        </h1>
+        <p class="text-sm sm:text-base text-muted-foreground max-w-3xl leading-relaxed">
+          Official specs for the <strong>Career Service Examination – Pen and Paper Test (CSE-PPT)</strong> on <strong>14 March 2027</strong> (Professional &amp; Subprofessional). Crop your real photo to <strong>4.5 × 3.5 cm (413 × 531 px @ 300 DPI)</strong> and build a ready-to-print <strong>4-copy 4R sheet</strong> directly in your browser.
+        </p>
+      </section>
+
+      <!-- 2. CRITICAL Name Tag Warning Banner -->
+      <section class="rounded-2xl border-2 border-rose-500/40 bg-rose-500/10 p-4 sm:p-5 space-y-2" role="alert">
+        <div class="flex items-start gap-3">
+          <span class="text-xl leading-none shrink-0" aria-hidden="true">⚠️</span>
+          <div class="space-y-1.5 text-sm">
+            <h2 class="font-extrabold text-rose-900 dark:text-rose-200">
+              CRITICAL: Computer-Inserted Name Tags Are NOT Accepted by CSC
+            </h2>
+            <p class="text-rose-900/90 dark:text-rose-100/90 leading-relaxed">
+              Your name tag must be <strong>HAND-HELD</strong> in the actual photograph, showing your <strong>handwritten signature over your printed full name</strong> (<em>First Name, Middle Initial, Last Name, Extension Name</em>), positioned approximately <strong>1 inch (2.54 cm) below your chin</strong>.
+            </p>
+            <p class="text-xs font-semibold text-rose-900 dark:text-rose-200">
+              SignResize strictly offers <strong>crop &amp; 4-copy print-sheet tools only</strong> — we <strong>never</strong> generate, paste, or overlay fake digital name tags.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Important Dates Box -->
+      <section class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3" aria-label="CSC CSE-PPT 2027 key dates">
+        <div class="rounded-2xl border border-border bg-card p-4 space-y-1">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-muted-foreground">Examination Date</div>
+          <div class="text-lg font-extrabold text-foreground">14 March 2027</div>
+          <p class="text-xs text-muted-foreground">CSE-PPT (Prof &amp; Subprof)</p>
+        </div>
+        <div class="rounded-2xl border border-border bg-card p-4 space-y-1">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Filing Status</div>
+          <div class="text-lg font-extrabold text-emerald-700 dark:text-emerald-300">Open Now</div>
+          <p class="text-xs text-muted-foreground">Opened 2 Nov 2026 (first-come, first-served until slots fill)</p>
+        </div>
+        <div class="rounded-2xl border border-border bg-card p-4 space-y-1">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-muted-foreground">Photo Quantity &amp; Size</div>
+          <div class="text-lg font-extrabold text-foreground">4 × (4.5 × 3.5 cm)</div>
+          <p class="text-xs text-muted-foreground">413 × 531 px @ 300 DPI · White bg</p>
+        </div>
+        <div class="rounded-2xl border border-border bg-card p-4 space-y-1">
+          <div class="text-[11px] font-bold uppercase tracking-wider text-muted-foreground">Exam Fee &amp; Filing</div>
+          <div class="text-lg font-extrabold text-foreground">₱500</div>
+          <p class="text-xs text-muted-foreground">Paid in person at CSC RO/FO after booking</p>
+        </div>
+      </section>
+
+      <!-- 4. Tool 1: Single Photo Crop Tool (4.5 x 3.5 cm) -->
+      <section id="crop-tool" class="space-y-2 scroll-mt-20" aria-label="CSC 4.5 by 3.5 cm photo crop tool">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-lg sm:text-xl font-bold text-foreground">
+            Step 1 — Crop Your Photo to 4.5 × 3.5 cm (413 × 531 px @ 300 DPI)
+          </h2>
+          <a href="#print-sheet" class="text-xs font-semibold text-primary hover:underline">
+            Jump to 4-copy print sheet →
+          </a>
+        </div>
+        <div class="bg-card border border-border rounded-2xl p-3 sm:p-5">
+          <SignatureTool
+            client:load
+            initialPresetId="csc-ph"
+            initialMode="photo"
+            quickPresets={[
+              { label: 'CSC CSE-PPT (4.5×3.5 cm)', presetId: 'csc-ph' },
+              { label: 'PRC LERIS (2×2 in)', presetId: 'prc-ph' },
+              { label: 'DFA Passport (4.5×3.5 cm)', presetId: 'dfa-ph' },
+            ]}
+          />
+        </div>
+      </section>
+
+      <!-- 5. Tool 2: 4-Copy Print Sheet (4R / 6x4 in) -->
+      <section id="print-sheet" class="space-y-2 scroll-mt-20" aria-label="CSC 4-copy print sheet generator">
+        <h2 class="text-lg sm:text-xl font-bold text-foreground">
+          Step 2 — Arrange 4 Identical Copies on a Print Sheet (6 × 4 in / 4R)
+        </h2>
+        <CscPhotoPrintSheet client:visible />
+      </section>
+
+      <!-- 6. Official Spec Summary Table -->
+      <section class="rounded-2xl border border-border bg-card p-5 space-y-4">
+        <div class="space-y-1">
+          <h2 class="text-lg sm:text-xl font-bold text-foreground">
+            Official Photo Specifications (CSC Announcement No. 06, s. 2026 — C.2)
+          </h2>
+          <p class="text-xs text-muted-foreground">
+            Double-check every item below before appearing at your CSC Regional or Field Office.
+          </p>
+        </div>
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm text-left border-collapse">
+            <tbody class="divide-y divide-border">
+              <tr>
+                <th class="py-2.5 pr-4 font-semibold text-foreground w-48">Quantity</th>
+                <td class="py-2.5 text-muted-foreground"><strong>4 identical copies</strong> (colour, printed on quality photo paper — avoid home inkjet paper)</td>
+              </tr>
+              <tr>
+                <th class="py-2.5 pr-4 font-semibold text-foreground">Dimensions</th>
+                <td class="py-2.5 text-muted-foreground"><strong>Passport size: 4.5 × 3.5 cm</strong> (3.5 cm wide × 4.5 cm high ≈ 1.4 × 1.8 in · <strong>413 × 531 px @ 300 DPI</strong>)</td>
+              </tr>
+              <tr>
+                <th class="py-2.5 pr-4 font-semibold text-foreground">Background &amp; Recency</th>
+                <td class="py-2.5 text-muted-foreground">Plain <strong>white background</strong>; taken within the last <strong>3 months</strong> prior to filing</td>
+              </tr>
+              <tr>
+                <th class="py-2.5 pr-4 font-semibold text-foreground">Framing &amp; Expression</th>
+                <td class="py-2.5 text-muted-foreground">Shoulders up, head/face <strong>≥ 80% of the photo</strong>, full-face view directly at camera, neutral expression, eyes open</td>
+              </tr>
+              <tr>
+                <th class="py-2.5 pr-4 font-semibold text-foreground">Ears &amp; Eyewear</th>
+                <td class="py-2.5 text-muted-foreground"><strong>Both ears visible</strong>; bare face with <strong>no eyeglasses, no coloured contact lenses</strong>, no obstructive accessories or digital filters</td>
+              </tr>
+              <tr>
+                <th class="py-2.5 pr-4 font-semibold text-foreground">Hand-Held Name Tag</th>
+                <td class="py-2.5 text-muted-foreground"><strong>Handwritten</strong>, held ~<strong>1 inch below the chin</strong>: handwritten signature over printed full name (<em>First Name, Middle Initial, Last Name, Extension</em>). Digital tags rejected.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 7. Filing Steps by Region -->
+      <section class="rounded-2xl border border-border bg-card p-5 space-y-4">
+        <div class="space-y-1">
+          <h2 class="text-lg sm:text-xl font-bold text-foreground">
+            CSC CSE-PPT 2027 Filing Steps by Region
+          </h2>
+          <p class="text-xs text-muted-foreground">
+            Per CSC Announcement No. 07, s. 2026, book your slot via your region’s assigned platform, then appear in person with your printed 4 photos, valid ID, accomplished CS Form No. 100, and ₱500 fee.
+          </p>
+        </div>
+
+        <ol class="grid sm:grid-cols-3 gap-3 text-xs sm:text-sm">
+          <li class="rounded-xl border border-border bg-muted/30 p-3.5 space-y-1">
+            <span class="font-bold text-primary">1. Book Your Slot Online</span>
+            <p class="text-muted-foreground">Use your region’s assigned portal below (<strong>CSC eServe</strong>, <strong>OCSEAS</strong>, or <strong>Lingkod Bayani Kiosk</strong> for Caraga). Slots close early once filled.</p>
+          </li>
+          <li class="rounded-xl border border-border bg-muted/30 p-3.5 space-y-1">
+            <span class="font-bold text-primary">2. Prepare 4 Real Photos</span>
+            <p class="text-muted-foreground">Take a recent photo holding your <strong>handwritten name tag</strong>, crop to 4.5×3.5 cm, and print 4 identical copies on photo paper.</p>
+          </li>
+          <li class="rounded-xl border border-border bg-muted/30 p-3.5 space-y-1">
+            <span class="font-bold text-primary">3. Appear at CSC RO / FO</span>
+            <p class="text-muted-foreground">Bring your 4 photos, valid government ID (original + photocopy), accomplished application form, and ₱500 examination fee.</p>
+          </li>
+        </ol>
+
+        <div class="overflow-x-auto">
+          <table class="w-full text-xs sm:text-sm text-left border-collapse">
+            <thead>
+              <tr class="border-b border-border text-muted-foreground">
+                <th class="py-2 pr-4 font-bold">CSC Region</th>
+                <th class="py-2 font-bold">Assigned Filing Mode</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border">
+              {regionalFiling.map((row) => (
+                <tr>
+                  <td class="py-2 pr-4 font-medium text-foreground">{row.region}</td>
+                  <td class="py-2">
+                    <span class={`inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold ${
+                      row.mode === 'OCSEAS'
+                        ? 'bg-indigo-500/10 text-indigo-700 dark:text-indigo-300 border border-indigo-500/20'
+                        : row.mode === 'Lingkod Bayani Kiosk'
+                        ? 'bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-500/20'
+                        : 'bg-blue-500/10 text-blue-700 dark:text-blue-300 border border-blue-500/20'
+                    }`}>
+                      {row.mode}
+                    </span>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p class="text-[11px] text-muted-foreground">
+          Always confirm your specific CSC Regional Office advisory on <a href="https://www.csc.gov.ph/" target="_blank" rel="noopener noreferrer" class="text-primary underline underline-offset-2">csc.gov.ph ↗</a> before visiting, as regional schedules and slot availability update continuously.
+        </p>
+      </section>
+
+      <!-- 8. Frequently Asked Questions -->
+      <section class="space-y-4">
+        <h2 class="text-lg sm:text-xl font-bold text-foreground">
+          Frequently Asked Questions — Name Tag, Attire &amp; Muslim Head Covering Rule
+        </h2>
+        <div class="grid md:grid-cols-2 gap-4">
+          {faqs.map((faq) => (
+            <div class="rounded-2xl border border-border bg-card p-4 sm:p-5 space-y-2">
+              <h3 class="text-sm sm:text-base font-bold text-foreground">{faq.q}</h3>
+              <p class="text-xs sm:text-sm text-muted-foreground leading-relaxed">{faq.a}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <!-- 9. Related Philippines Tools (PRC & PDS Links) -->
+      <section class="rounded-2xl border border-border bg-muted/30 p-5 space-y-3">
+        <h2 class="text-base sm:text-lg font-bold text-foreground">Related Philippines Tools &amp; Guides</h2>
+        <div class="grid sm:grid-cols-3 gap-3 text-xs sm:text-sm">
+          <a href="/ph/prc-photo-signature-resize-philippines/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition space-y-1">
+            <div class="font-bold text-foreground">PRC LERIS 2×2 Photo &amp; Signature →</div>
+            <p class="text-xs text-muted-foreground">600×600 px (≤100 KB) for Nursing, LET, Engineering &amp; board exams.</p>
+          </a>
+          <a href="/ph/pds-photo-cs-form-212/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition space-y-1">
+            <div class="font-bold text-foreground">PDS Photo (CS Form 212 Rev. 2026) →</div>
+            <p class="text-xs text-muted-foreground">Same 3.5×4.5 cm passport box crop without a name tag for PH govt job applications.</p>
+          </a>
+          <a href="/ph/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition space-y-1">
+            <div class="font-bold text-foreground">Philippines Photo Resizer Hub →</div>
+            <p class="text-xs text-muted-foreground">All PH presets including PRC LERIS, CSC CSE-PPT, and DFA E-Passport.</p>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <Footer />
+  </body>
+</html>

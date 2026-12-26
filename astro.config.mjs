@@ -209,6 +209,11 @@ export default defineConfig({
         const modified = post && new Date((post.lastUpdated || post.publishDate).replace(/Sept\b/i, 'Sep'));
 
         if ([
+          '/otet-photo-signature-resize/',
+          '/blog/uksssc-advt-84-85-2026-constable-si-photo-signature-lti-guide/'
+        ].includes(pathname)) {
+          item.lastmod = '2026-12-25';
+        } else if ([
           '/maharashtra-police-bharti-photo-signature-resize/',
           '/mr/maharashtra-police-bharti-photo-signature-resize/',
           '/maharashtra-police-photo-resize/',

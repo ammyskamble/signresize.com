@@ -1,0 +1,178 @@
+---
+// src/pages/ph/1x1-id-picture.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import { Ph1x1IdPictureTool } from '../../components/Ph1x1IdPictureTool';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "1x1 ID Picture Maker Online Free (300×300 px) — Philippines";
+const pageDescription = "Free 1x1 ID picture cropper and 4R print sheet maker (300×300 px @ 300 DPI) for Pag-IBIG loan forms, TESDA registration, school IDs, and company IDs in the Philippines. White or blue background option; 8, 12, or 15 copies per sheet.";
+const canonicalUrl = "https://signresize.in/ph/1x1-id-picture/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "1x1 id picture maker philippines, 1x1 photo size 300x300 px, pag-ibig 1x1 photo white background, tesda 1x1 picture requirements, 1x1 print sheet 4r 8 12 15 copies, 1x1 blue background id photo";
+
+const faqs = [
+  {
+    q: "What is the exact pixel size of a 1×1 ID picture in the Philippines?",
+    a: "A standard 1×1 inch (25.4 × 25.4 mm) ID photo is 300 × 300 pixels at 300 DPI for crisp printing and online uploads."
+  },
+  {
+    q: "Should I use a white or blue background for Pag-IBIG and TESDA?",
+    a: "Plain white is the safest standard for both Pag-IBIG loan/membership forms and TESDA registration. Blue backgrounds are commonly requested for certain school or company IDs — check your specific form instructions before printing."
+  },
+  {
+    q: "How does the white/blue background switch work?",
+    a: "The selected background colour fills behind transparent PNG/WebP portrait cutouts. If your original photo already has an opaque wall behind you, run it through our free Background Remover first, then upload the transparent PNG here."
+  },
+  {
+    q: "How many 1×1 ID pictures fit on a single 4R (6×4 inch) photo paper?",
+    a: "Our 4R print sheet fits 8, 12, or 15 exact true-scale 1×1 inch copies (300 × 300 px @ 300 DPI) with dashed trim guides. Print at Actual Size / 100% (turn OFF 'Fit to page')."
+  }
+];
+---
+
+<!doctype html>
+<html lang="en-PH" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <meta name="author" content="SignResize.in" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="alternate" hreflang="en-PH" href={canonicalUrl} />
+    <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:site_name" content="SignResize" />
+    <meta property="og:locale" content="en_PH" />
+    <meta property="og:image" content={ogImageUrl} />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={pageDescription} />
+    <meta name="twitter:image" content={ogImageUrl} />
+
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#2563eb" />
+
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": faqs.map((f) => ({
+        "@type": "Question",
+        "name": f.q,
+        "acceptedAnswer": { "@type": "Answer", "text": f.a }
+      }))
+    })} />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "1x1 ID Picture Maker Online Free (300×300 px) — Philippines",
+      "url": canonicalUrl,
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "inLanguage": "en-PH",
+      "description": pageDescription
+    })} />
+  </head>
+
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased selection:bg-primary/20 selection:text-primary">
+    <Header />
+
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
+      <!-- 1. Header -->
+      <section class="space-y-2.5">
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span class="px-2.5 py-0.5 rounded-full bg-blue-500/10 text-blue-700 dark:text-blue-300 border border-blue-500/20 font-semibold">
+            🇵🇭 Evergreen PH Tool · Pag-IBIG, TESDA, School &amp; Company ID
+          </span>
+          <span class="px-2.5 py-0.5 rounded-full bg-muted text-muted-foreground border border-border font-medium">
+            1×1 in (300×300 px @ 300 DPI) · White / Blue BG · 4R Sheet
+          </span>
+        </div>
+        <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground leading-tight">
+          1×1 ID Picture Maker <span class="text-primary">(300×300 px) — Philippines</span>
+        </h1>
+        <p class="text-sm sm:text-base text-muted-foreground max-w-3xl leading-relaxed">
+          Create exact <strong>1×1 inch (300×300 px @ 300 DPI)</strong> ID photos for <strong>Pag-IBIG loan forms</strong>, <strong>TESDA registration</strong>, <strong>school IDs</strong>, and <strong>company badges</strong>. Choose white or blue background and print 8, 12, or 15 copies on a single 4R (6×4 in) photo sheet.
+        </p>
+      </section>
+
+      <!-- 2. Interactive 1x1 Tool -->
+      <Ph1x1IdPictureTool client:load />
+
+      <!-- 3. Common Uses Quick Guide -->
+      <section class="grid sm:grid-cols-3 gap-3 text-xs sm:text-sm">
+        <div class="rounded-2xl border border-border bg-card p-4 space-y-1">
+          <h2 class="font-bold text-foreground">Pag-IBIG Loan &amp; Forms</h2>
+          <p class="text-muted-foreground text-xs leading-relaxed">Plain <strong>white background</strong>, collared attire, taken within 6 months. Print 1×1 exact scale for physical forms.</p>
+        </div>
+        <div class="rounded-2xl border border-border bg-card p-4 space-y-1">
+          <h2 class="font-bold text-foreground">TESDA Registration</h2>
+          <p class="text-muted-foreground text-xs leading-relaxed">Clean <strong>white background</strong>, neat collared shirt/blouse, neutral expression, no hats or sunglasses.</p>
+        </div>
+        <div class="rounded-2xl border border-border bg-card p-4 space-y-1">
+          <h2 class="font-bold text-foreground">School &amp; Company IDs</h2>
+          <p class="text-muted-foreground text-xs leading-relaxed">Supports <strong>white or blue background</strong> options. Export a single 300×300 JPG or an 8/12/15-copy 4R sheet.</p>
+        </div>
+      </section>
+
+      <!-- 4. FAQs -->
+      <section class="space-y-4">
+        <h2 class="text-lg sm:text-xl font-bold text-foreground">Frequently Asked Questions</h2>
+        <div class="grid md:grid-cols-2 gap-4">
+          {faqs.map((faq) => (
+            <div class="rounded-2xl border border-border bg-card p-4 sm:p-5 space-y-2">
+              <h3 class="text-sm sm:text-base font-bold text-foreground">{faq.q}</h3>
+              <p class="text-xs sm:text-sm text-muted-foreground leading-relaxed">{faq.a}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      <!-- 5. Philippines Internal-Link Cluster Hub -->
+      <section class="rounded-2xl border border-border bg-muted/30 p-5 space-y-3">
+        <div class="space-y-0.5">
+          <h2 class="text-base sm:text-lg font-bold text-foreground">Complete Philippines ID &amp; Exam Photo Hub</h2>
+          <p class="text-xs text-muted-foreground">Jump to the exact official specification for your exam, license, or application form.</p>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs sm:text-sm">
+          <a href="/ph/csc-civil-service-exam-photo/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition space-y-1">
+            <div class="font-bold text-foreground">CSC CSE-PPT 2027 →</div>
+            <p class="text-xs text-muted-foreground">4.5×3.5 cm (413×531 px), hand-held tag rules &amp; 4-copy sheet.</p>
+          </a>
+          <a href="/ph/prc-photo-signature-resize-philippines/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition space-y-1">
+            <div class="font-bold text-foreground">PRC LERIS 2×2 Photo →</div>
+            <p class="text-xs text-muted-foreground">600×600 px ≤100 KB, NO name tag online, 2027 board dates.</p>
+          </a>
+          <a href="/ph/2x2-picture-with-name-tag/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition space-y-1">
+            <div class="font-bold text-foreground">2×2 With Name Tag →</div>
+            <p class="text-xs text-muted-foreground">Optional strip (SURNAME, FIRST M.I.) &amp; 4/6/8-copy A4 sheet.</p>
+          </a>
+          <a href="/blog/prc-leris-2x2-photo-resizer-philippines-csc-dfa-guide-2026/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition space-y-1">
+            <div class="font-bold text-foreground">PDS Form 212 &amp; Guide →</div>
+            <p class="text-xs text-muted-foreground">CSC hiring, CS Form 212 PDS photo &amp; DFA passport specs.</p>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <Footer />
+  </body>
+</html>

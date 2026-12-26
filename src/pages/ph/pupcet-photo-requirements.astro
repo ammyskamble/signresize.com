@@ -1,0 +1,130 @@
+---
+// src/pages/ph/pupcet-photo-requirements.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import { SignatureTool } from '../../components/SignatureTool';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "PUPCET Photo Requirements & 2×2 Resizer (≤300 KB JPEG) — PUP iApply";
+const pageDescription = "Official PUPCET / PUP iApply photo upload guide (verified from pup.edu.ph): 2×2 in (600×600 px) JPEG under 300 KB, plain white background, collared attire, past 7 days recency, and chest-level full-name tag (First Name, Middle Name, Last Name).";
+const canonicalUrl = "https://signresize.in/ph/pupcet-photo-requirements/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "pupcet photo requirements 2027, pup iapply 2x2 jpeg 300 kb, pupcet name tag format first middle last, pupcet photo resizer online";
+
+const faqs = [
+  {
+    q: "What are the official PUP iApply / PUPCET photo file requirements?",
+    a: "Per PUP iApply (pup.edu.ph), upload a 2×2 inch (600×600 px) JPEG (.jpg/.jpeg) strictly under 300 KB, taken within the past 7 days, on a plain white background wearing collared attire with no eyeglasses, hats, or accessories covering facial features."
+  },
+  {
+    q: "What is the exact PUPCET name tag format?",
+    a: "Include a readable chest-level name tag showing your FULL name matching your birth certificate: First Name, Middle Name, Last Name (may wrap onto two lines if long). Do NOT abbreviate your middle name or use initials."
+  },
+  {
+    q: "Why does PUP iApply reject my photo upload?",
+    a: "Common rejection reasons include file size over 300 KB, PNG/HEIC instead of JPEG, photos older than 7 days, selfies or group shots, side angles, abbreviated names on the tag, or blurry/dark backgrounds."
+  }
+];
+---
+
+<!doctype html>
+<html lang="en-PH" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="alternate" hreflang="en-PH" href={canonicalUrl} />
+    <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImageUrl} />
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <meta name="theme-color" content="#2563eb" />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": faqs.map((f) => ({
+        "@type": "Question",
+        "name": f.q,
+        "acceptedAnswer": { "@type": "Answer", "text": f.a }
+      }))
+    })} />
+  </head>
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased">
+    <Header />
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
+      <section class="space-y-2.5">
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span class="px-2.5 py-0.5 rounded-full bg-blue-500/10 text-blue-700 dark:text-blue-300 border border-blue-500/20 font-semibold">
+            🇵🇭 PUPCET · PUP iApply · Checked 26 Dec 2026
+          </span>
+          <span class="px-2.5 py-0.5 rounded-full bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-500/20 font-semibold">
+            2×2 in · JPEG ≤300 KB · Past 7 Days
+          </span>
+        </div>
+        <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground leading-tight">
+          PUPCET Photo Requirements &amp; 2×2 Resizer <span class="text-primary">(≤300 KB JPEG)</span>
+        </h1>
+        <p class="text-sm sm:text-base text-muted-foreground max-w-3xl leading-relaxed">
+          Verified from <a href="https://www.pup.edu.ph/" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">pup.edu.ph ↗</a>: compress and crop your <strong>2×2 inch (600×600 px)</strong> JPEG photo strictly under <strong>300 KB</strong> for PUP iApply. Always double-check your active cycle notice before submitting.
+        </p>
+      </section>
+
+      <section class="rounded-2xl border border-amber-500/30 bg-amber-500/10 p-4 text-xs sm:text-sm text-amber-950 dark:text-amber-100 leading-relaxed">
+        <strong>PUPCET Name Tag Rule:</strong> Readable chest-level name tag showing your complete <strong>First Name, Middle Name, Last Name</strong> (matching your birth certificate — <strong>no initials or abbreviations</strong>; two lines allowed if long). Photo must be taken within the <strong>past 7 days</strong>.
+      </section>
+
+      <div class="bg-card border border-border rounded-2xl p-3 sm:p-5">
+        <SignatureTool
+          client:load
+          initialPresetId="pupcet-ph"
+          initialMode="photo"
+          quickPresets={[
+            { label: 'PUPCET 2×2 (≤300 KB)', presetId: 'pupcet-ph' },
+            { label: 'UPCAT 2×2 (≤1 MB)', presetId: 'upcat-ph' },
+            { label: 'PRC LERIS 2×2 (≤100 KB)', presetId: 'prc-ph' },
+          ]}
+        />
+      </div>
+
+      <section class="grid md:grid-cols-3 gap-4">
+        {faqs.map((f) => (
+          <div class="rounded-2xl border border-border bg-card p-4 space-y-1.5">
+            <h2 class="text-sm font-bold text-foreground">{f.q}</h2>
+            <p class="text-xs text-muted-foreground leading-relaxed">{f.a}</p>
+          </div>
+        ))}
+      </section>
+
+      <section class="rounded-2xl border border-border bg-muted/30 p-5 grid sm:grid-cols-3 gap-3 text-xs sm:text-sm">
+        <a href="/ph/upcat-photo-requirements/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition">
+          <div class="font-bold text-foreground">UPCAT Photo Tool (≤1 MB) →</div>
+          <p class="text-xs text-muted-foreground mt-0.5">600×600 px JPEG, 6-month recency, Last/First/Middle + signature.</p>
+        </a>
+        <a href="/ph/2x2-picture-with-name-tag/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition">
+          <div class="font-bold text-foreground">2×2 Name Tag &amp; Other SUCs →</div>
+          <p class="text-xs text-muted-foreground mt-0.5">USTET, PLMAT, TUPCAT comparison &amp; A4 print sheets.</p>
+        </a>
+        <a href="/ph/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition">
+          <div class="font-bold text-foreground">Philippines Photo Hub →</div>
+          <p class="text-xs text-muted-foreground mt-0.5">CSC CSE-PPT, PRC LERIS, PDS Form 212 &amp; 1×1 ID.</p>
+        </a>
+      </section>
+    </main>
+    <Footer />
+  </body>
+</html>

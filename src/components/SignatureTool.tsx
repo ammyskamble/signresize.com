@@ -1666,6 +1666,23 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
     initialPresetId?.endsWith('-np')
   );
 
+  const isCscPhPage = Boolean(
+    initialPresetId === 'csc-ph' ||
+    initialPresetId === 'prc-ph' ||
+    initialPresetId === 'pds-ph' ||
+    initialPresetId === 'pupcet-ph' ||
+    initialPresetId === 'upcat-ph' ||
+    initialPresetId === 'nmat-ph' ||
+    (typeof window !== 'undefined' && (
+      window.location.pathname.startsWith('/ph/csc-civil-service-exam-photo') ||
+      window.location.pathname.startsWith('/ph/prc-photo-signature-resize-philippines') ||
+      window.location.pathname.startsWith('/ph/pds-photo-cs-form-212') ||
+      window.location.pathname.startsWith('/ph/pupcet-photo-requirements') ||
+      window.location.pathname.startsWith('/ph/upcat-photo-requirements') ||
+      window.location.pathname.startsWith('/ph/nmat-photo-requirements')
+    ))
+  );
+
   const isCanadaActive = Boolean(
     (typeof window !== 'undefined' && window.location.pathname.startsWith('/ca')) ||
     selectedPreset?.country === 'CA' ||
@@ -3665,6 +3682,16 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
         { id: 'nrb-sign-np', short: 'NRB Sign', label: 'NRB Signature', specs: '350×150 • ≤50 KB' },
         { id: 'nrb-doc-np', short: 'NRB Doc', label: 'NRB Citizenship / Cert', specs: 'A4 • ≤500 KB' },
       ]
+    : isCscPhPage
+    ? [
+        { id: 'csc-ph', short: 'CSC PH', label: 'CSC CSE-PPT 4.5×3.5 cm', specs: '413×531 • 10–300 KB' },
+        { id: 'pds-ph', short: 'PDS PH', label: 'PDS CS Form 212 (3.5×4.5)', specs: '413×531 • 10–300 KB' },
+        { id: 'prc-ph', short: 'PRC PH 2x2', label: 'PRC LERIS 2×2 Photo', specs: '600×600 • 10–100 KB' },
+        { id: 'pupcet-ph', short: 'PUPCET 2x2', label: 'PUPCET iApply 2×2 (≤300 KB)', specs: '600×600 • 10–300 KB' },
+        { id: 'upcat-ph', short: 'UPCAT 2x2', label: 'UPCAT UP 2×2 (≤1 MB)', specs: '600×600 • 10–1000 KB' },
+        { id: 'nmat-ph', short: 'NMAT 2x2', label: 'NMAT CEM 2×2 (≤2 MB)', specs: '600×600 • ≤2 MB' },
+        { id: 'dfa-ph', short: 'DFA PH', label: 'DFA Passport 4.5×3.5 cm', specs: '413×531 • 10–100 KB' },
+      ]
     : isCanadaActive
     ? [
         { id: 'ca-ircc-pr', short: 'IRCC PR Photo', label: 'IRCC PR & Express Entry', specs: '715×1000 • 420KB–4MB' },
@@ -3709,8 +3736,9 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
 
   const currentPresetList = useMemo(() => {
     const presets = targetType === 'photo' ? PHOTO_PRESETS : targetType === 'document' ? DOCUMENT_PRESETS : SIGNATURE_PRESETS;
-    return presets.filter((preset, index) => presets.findIndex(item => item.id === preset.id) === index);
-  }, [targetType]);
+    const deduped = presets.filter((preset, index) => presets.findIndex(item => item.id === preset.id) === index);
+    return isCscPhPage ? deduped.filter(p => p.country === 'PH') : deduped;
+  }, [targetType, isCscPhPage]);
 
   // Filter presets for search inside combobox (token-based match across name, specs, and searchTerms)
   const comboboxFilteredPresets = useMemo(() => {
@@ -3838,7 +3866,11 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
       ) : (
         /* When Not Searching: Category Accordions */
         <div className="space-y-1.5 max-h-[280px] sm:max-h-[320px] overflow-y-auto pr-1">
-          {(isSriLanka
+          {(isCscPhPage
+            ? [
+                { name: 'Philippines (CSC, PDS, PRC & DFA)', match: (p: ExamPreset) => p.country === 'PH', description: 'CSE-PPT, CS Form 212 PDS, PRC LERIS & DFA Passport' }
+              ]
+            : isSriLanka
             ? [
                 { name: 'Sri Lanka (DOENETS & UGC)', match: (p: ExamPreset) => p.country === 'LK', description: 'MSO Provincial, Common Competitive Exam & UGC Admissions' }
               ]
@@ -3858,7 +3890,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
             const groupPresets = currentPresetList.filter(group.match);
             if (groupPresets.length === 0) return null;
 
-            const isExpanded = isSriLanka ? true : (expandedCategories[group.name] ?? false);
+            const isExpanded = isCscPhPage || isSriLanka ? true : (expandedCategories[group.name] ?? false);
 
             return (
               <div key={group.name} className="border border-border/70 rounded-lg overflow-hidden bg-muted/15">
@@ -4114,7 +4146,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
   const presetSelector = useMemo(renderPresetSelector, [
     targetType, selectedPreset, targetWidthPx, targetHeightPx, minKb, maxKb,
     isExamDropdownOpen, comboboxSearch, expandedCategories, lang, applyPreset,
-    isPakistan, isIndonesian, isIbpsActive, isSbiActive, isCanadaActive, isAustraliaActive, isUkActive, quickPresets,
+    isPakistan, isIndonesian, isIbpsActive, isSbiActive, isCscPhPage, isCanadaActive, isAustraliaActive, isUkActive, quickPresets,
   ]);
   const SettingsPanel = focusedWorkspace ? 'details' : 'div';
   const workspacePresets = focusedWorkspace ? ALL_COMBINED_PRESETS.filter(p => presetMode(p) === targetType) : currentPresetList;

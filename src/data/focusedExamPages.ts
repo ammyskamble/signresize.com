@@ -656,13 +656,13 @@ export const FOCUSED_EXAM_PAGES: ExamPageInfo[] = [ossscPhoto, sbi, {
 }, {
   slug: 'otet-photo-signature-resize',
   presetId: 'otet-photo',
-  pageTitle: 'OTET 2026 Photo & Signature Resize (BSE Odisha · Closes 28 Dec) – SignResize',
-  metaDescription: 'Prepare OTET 2026 (BSE Odisha, closes 28 Dec 2026 11:45 PM) photo (200×230 px, 20–50 KB JPG safe default) and signature (140×60 px, 10–20 KB JPG safe default) on bseodisha.ac.in. 100% browser-based.',
-  keywords: 'otet 2026 photo signature resize, otet photo size kb, otet signature size kb, bse odisha otet photo resize, odisha tet photo resizer 2026',
-  h1: 'OTET 2026 Photo & Signature Resizer (BSE Odisha)',
-  subheading: 'Safe editable defaults for Odisha Teacher Eligibility Test (OTET 2026 · closes 28 Dec 2026, 11:45 PM on bseodisha.ac.in): Photo (200×230 px, 20–50 KB JPG) & Signature (140×60 px, 10–20 KB JPG).',
+  pageTitle: 'OTET 2027 Photo & Signature Resize (BSE Odisha · Closes 28 Dec) – SignResize',
+  metaDescription: 'Prepare OTET 2027 (Notification 3619/Conf-I, 8 Dec 2026; closes 28 Dec 2026 11:45 PM; exam 31 Jan 2027) photo (200×230 px, 20–50 KB JPG, target ~35 KB) and signature (140×60 px, 10–20 KB JPG) — safe defaults, confirm on live bseodisha.ac.in form.',
+  keywords: 'otet 2027 photo signature resize, otet photo size kb, otet signature size kb, bse odisha otet 2027 photo resize, odisha tet photo resizer 2027, otet 2027 31 jan 2027',
+  h1: 'OTET 2027 Photo & Signature Resizer (BSE Odisha)',
+  subheading: 'Safe editable defaults for Odisha Teacher Eligibility Test — OTET 2027 (Notification 3619/Conf-I, 8 Dec 2026; exam 31 Jan 2027; closes 28 Dec 2026, 11:45 PM on bseodisha.ac.in): Photo 200×230 px, 20–50 KB JPG (target ~35 KB) & Signature 140×60 px, 10–20 KB JPG (confirm the band on your live bseodisha.ac.in form).',
   authority: 'Board of Secondary Education (BSE), Odisha',
-  targetExams: 'OTET 2026 (Paper I & Paper II) — closes 28 Dec 2026 (11:45 PM)',
+  targetExams: 'OTET 2027 (Paper I & Paper II) — closes 28 Dec 2026 (11:45 PM) · Exam 31 Jan 2027',
   widthPx: 200,
   heightPx: 230,
   widthCm: 3.5,
@@ -673,28 +673,28 @@ export const FOCUSED_EXAM_PAGES: ExamPageInfo[] = [ossscPhoto, sbi, {
   dpi: 200,
   ink: 'Black or Dark Blue Ink on Plain White Paper (Signature)',
   aspectRatioLabel: '20:23 (Photo) / 7:3 (Signature)',
-  datesStrip: 'OTET 2026 (BSE Odisha) · Closes 28 Dec 2026 (11:45 PM) · bseodisha.ac.in · Photo (20–50 KB) & Signature (10–20 KB) safe defaults',
-  guidanceLabel: 'Checked 2026-12-23 · Verify live bseodisha.ac.in prompt',
-  verifiedOn: '2026-12-23',
+  datesStrip: 'OTET 2027 (Notification 3619/Conf-I, 8 Dec 2026; exam 31 Jan 2027) · Apply 14–28 Dec 2026 (11:45 PM) · Photo 200×230 px, 20–50 KB JPG & Signature 140×60 px, 10–20 KB JPG (safe defaults)',
+  guidanceLabel: 'Checked 2026-12-25 · Verify live bseodisha.ac.in prompt',
+  verifiedOn: '2026-12-25',
   sources: [
     { label: 'Board of Secondary Education, Odisha (bseodisha.ac.in)', url: 'https://www.bseodisha.ac.in/' },
   ],
-  strictNotice: 'Checked 2026-12-23: BSE Odisha displays live upload limits inside the OTET application dashboard (brochures commonly cap photos at < 50 KB and signatures at 10–20 KB). Safe defaults here (Photo 200×230 px, 20–50 KB JPG; Signature 140×60 px, 10–20 KB JPG) pass both tighter and wider limits — adjust if your live form specifies otherwise.',
+  strictNotice: 'Checked 2026-12-25: BSE Odisha Notification 3619/Conf-I (8 Dec 2026) sets applications for 14–28 Dec 2026 (11:45 PM) and exam on 31 Jan 2027. Official KB/pixel upload limits appear inside the application dashboard, not in the notification. Safe defaults here — Photo 200×230 px, 20–50 KB JPG (target ~35 KB); Signature 140×60 px, 10–20 KB JPG — safe default — confirm the band on your live bseodisha.ac.in form.',
   relatedTools: ['photo-resizer', 'compress-image-to-kb', 'document-resizer', 'make-signature-background-white'],
   tips: [
-    'Use the Photo tab for a recent colour passport photo on a plain light/white background with no cap or dark glasses.',
-    'Switch to the Signature tab for a clean black/blue ink signature on plain white paper, cropped tightly around the strokes.',
-    'Check the live KB/pixel requirement on your bseodisha.ac.in upload screen — adjust the target KB slider immediately if needed (e.g., 20–50 KB photo or 10–30 KB signature).',
+    'Use the Photo tab for a recent colour passport photo on a plain light/white background with no cap or dark glasses (safe default: 200×230 px, 20–50 KB JPG, target ~35 KB).',
+    'Switch to the Signature tab for a clean black/blue ink signature on plain white paper, cropped tightly around the strokes (safe default: 140×60 px, 10–20 KB JPG).',
+    'Check the live KB/pixel requirement on your bseodisha.ac.in upload screen — adjust the target KB slider immediately if your live form shows a different band (safe default: 20–50 KB photo, 10–20 KB signature — confirm the band on your live bseodisha.ac.in form).',
     'Submit and complete fee payment before 28 Dec 2026 (11:45 PM) to avoid final-day server traffic.'
   ],
   faqs: [
     {
-      q: 'What is the last date to apply for OTET 2026?',
-      a: 'Online application and fee payment for OTET 2026 on bseodisha.ac.in / bseodisha.nic.in close on 28 December 2026 at 11:45 PM.'
+      q: 'What is the last date to apply for OTET 2027?',
+      a: 'Online application and fee payment for OTET 2027 (Notification 3619/Conf-I, 8 Dec 2026; exam 31 Jan 2027) on bseodisha.ac.in / bseodisha.nic.in close on 28 December 2026 at 11:45 PM.'
     },
     {
-      q: 'What photo and signature size does OTET 2026 require?',
-      a: 'BSE Odisha enforces JPG/JPEG limits dynamically on the live dashboard. Use our editable defaults (Photo: 200×230 px, 20–100 KB JPG; Signature: 140×60 px, 10–50 KB JPG) and confirm the exact band shown on your form before final submission.'
+      q: 'What photo and signature size does OTET 2027 require?',
+      a: 'Official upload KB and pixel limits are displayed inside the application dashboard, not fixed in the notification. Safe defaults: Photo 200×230 px, 20–50 KB JPG (target ~35 KB); Signature 140×60 px, 10–20 KB JPG — safe default — confirm the band on your live bseodisha.ac.in form before final submission.'
     }
   ]
 }, {

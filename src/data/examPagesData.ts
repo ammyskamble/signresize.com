@@ -2217,7 +2217,8 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     dpi: 200,
     ink: 'Black Ink Ballpoint Pen Only',
     aspectRatioLabel: '7:3 (~140×60 px)',
-    strictNotice: 'RBI strictly enforces the IBPS format: signatures in capital letters will result in disqualification. Black ink only.',
+    strictNotice: 'Status: RBI Grade A 2026 (Advt. RBISB/DA/03/2026-27) closed on 24 Dec 2026 at 6:00 PM — check opportunities.rbi.org.in for any edit/correction window notice (exam 18 Jan 2027). This tool stays live for RBI Grade B, RBI Assistant & future RBI drives. Signatures in capital letters are rejected; black ink only.',
+    verifiedOn: '2026-12-24',
     tips: [
       'Sign strictly with a black ballpoint pen on spotless white paper.',
       'Ensure the final file size is between 10.0 KB and 19.9 KB.',
@@ -2225,7 +2226,11 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     ],
     faqs: [
       {
-        q: 'What is the signature size for RBI Grade B application?',
+        q: 'Is the RBI Grade A 2026 application window still open?',
+        a: 'No. RBI Grade A (General Cadre, Advt. RBISB/DA/03/2026-27) closed on 24 December 2026 at 6:00 PM. Check opportunities.rbi.org.in for any edit/correction window updates before the 18 Jan 2027 online exam.'
+      },
+      {
+        q: 'What is the signature size for RBI Grade B / Grade A application?',
         a: 'The RBI portal requires a signature image of 140 × 60 pixels (4 cm × 2 cm) strictly between 10 KB and 20 KB in JPG format.'
       }
     ]
@@ -3634,13 +3639,13 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
   {
     slug: 'prc-photo-signature-resize-philippines',
     presetId: 'prc-ph',
-    pageTitle: 'PRC 2x2 Photo Resizer Online (100 KB) Philippines - SignResize',
-    metaDescription: 'Free PRC LERIS 2x2 photo resizer for Philippines board exams. Resize 2x2 photo (600x600 px, 100 KB) and signature for PRC Online Services, CSC Civil Service Exam, and DFA Passport.',
-    keywords: 'prc 2x2 photo resizer online, prc leris photo size, civil service exam photo size philippines, dfa passport photo resizer 4.5x3.5, prc online application photo resizer philippines',
-    h1: 'PRC Philippines 2×2 Photo & Signature Resizer (LERIS Portal)',
-    subheading: 'Official 2×2 inch (600×600 px) photo preset with 100 KB file limit compliant with PRC LERIS online board exam applications, Civil Service Commission (CSC), and DFA Passport.',
+    pageTitle: 'PRC LERIS 2×2 Photo Requirements 2027 — Online vs Printed Rules | SignResize',
+    metaDescription: 'Free PRC LERIS 2×2 photo resizer (600×600 px, ≤100 KB JPG) for 2027 board exams (LET Mar/Sep, PNLE Nursing, Engineering). Online vs printed passport + name tag rules; AI-generated photos disapproved.',
+    keywords: 'prc leris 2x2 photo requirements 2027, prc photo size white background collared, prc ai generated photo disapproved, prc online vs printed petition photo name tag, let pnle engineering 2027 photo',
+    h1: 'PRC LERIS 2×2 Photo Resizer & Requirements (2027 Board Exams)',
+    subheading: 'Resize your real, unfiltered 2×2 inch (600×600 px, ≤100 KB JPG) photo for PRC LERIS online applications — plain white background, collared attire, no glasses/sleeveless, within 6 months, and NO name tag online.',
     authority: 'Professional Regulation Commission (PRC LERIS Philippines)',
-    targetExams: 'PRC Board Exams (Nursing, LET, Engineering, Accounting), CSC Civil Service Exam, DFA Passport Appointment',
+    targetExams: '2027 PRC Board Exams: LET (Mar/Sep), PNLE Nursing (May/Nov), Civil/Electrical/Electronics/Mechanical Engineering',
     widthPx: 600,
     heightPx: 600,
     widthCm: 5.08,
@@ -3651,15 +3656,24 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     dpi: 300,
     ink: 'Black Ink Only',
     aspectRatioLabel: '1:1 (2×2 inches / 600×600 px)',
-    strictNotice: 'PRC LERIS requires a recent 2x2 passport-style photo with plain white background, bare face, neutral expression, and high clarity under 100 KB.',
+    strictNotice: 'AI-generated or heavily filtered photos are grounds for disapproval. Online LERIS requires a real 2×2 JPG (plain white, collared, no glasses/sleeveless, within 6 months, NO name tag). Printed petitions require a passport-size photo with a complete name tag.',
     tips: [
-      'Use plain white background with no facial shadows or eyewear.',
-      'Format to 2×2 inches (600×600 px) under 100 KB for PRC LERIS upload.'
+      'Online LERIS upload: 2×2 in (600×600 px) JPG, plain white background, collared shirt/blouse, no sleeveless tops or eyeglasses, taken within 6 months, NO name tag.',
+      'Printed petitions & registration forms: bring passport-size colour photo with complete name tag (First Name, Middle Initial, Last Name) as instructed on your checklist.',
+      'Never upload AI-generated portraits, face-swaps, or virtual-attire edits — PRC evaluators treat altered facial features as grounds for disapproval.'
     ],
     faqs: [
       {
-        q: 'What is the official PRC online photo size for Philippines board exams?',
-        a: 'The Professional Regulation Commission (PRC LERIS) requires a 2x2 inch square photograph (600 × 600 pixels) on a plain white background with a maximum file size of 100 KB.'
+        q: 'What is the official PRC LERIS online photo size for 2027 board exams?',
+        a: 'PRC LERIS requires a real, unfiltered 2×2 inch square JPG (600 × 600 pixels, ≤100 KB) on a plain white background, taken within the last 6 months, wearing collared attire with no glasses, no sleeveless tops, and NO name tag.'
+      },
+      {
+        q: 'Are AI-generated photos or digital outfit edits allowed on PRC LERIS?',
+        a: 'No. AI-generated portraits, face-swaps, virtual collars, and heavy beauty filters alter facial features and are grounds for application disapproval on PRC LERIS.'
+      },
+      {
+        q: 'Do I need a name tag on my PRC online photo or only on printed petitions?',
+        a: 'Do NOT put a name tag on your online LERIS 2×2 photo. For printed petitions, oathtaking, or initial registration forms that explicitly request one, attach a passport-size photo with a complete name tag (First Name, Middle Initial, Last Name).'
       }
     ]
   },
@@ -3917,13 +3931,13 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
   {
     slug: 'gujarat-police-photo-signature-resize',
     presetId: 'gujarat-police-photo',
-    pageTitle: 'Gujarat Police Constable & PSI Photo Signature Resize (13,152 Posts) — OJAS 15 KB',
-    metaDescription: 'Resize your photo and signature for Gujarat Police Constable (LRD), PSI & Jail Sepoy 2026 OJAS form (13,152 posts, closes 16 Dec 2026). Photo 3.6×5 cm & Signature 7.5×2.5 cm under 15 KB JPG.',
-    keywords: 'gujarat police photo resize, gujarat police constable photo signature resize, gujarat police psi photo signature size, ojas photo signature size 15 kb, ojas photo 142x197 425x591, gprb 202627/1-4 13152 posts, ગુજરાત પોલીસ ભરતી ફોટો સાઇઝ',
-    h1: 'Gujarat Police Photo & Signature Resizer (LRD & PSI 2026)',
-    subheading: 'Official Gujarat Police Recruitment Board (GPRB) & OJAS upload standards for 13,152 posts (Lokrakshak, PSI & Jail Sepoy): Photo (3.6×5.0 cm, 425×591 px) & Signature (7.5×2.5 cm, 886×295 px) each strictly under 15 KB (≤14.5 KB target).',
+    pageTitle: 'OJAS Photo Resizer 15 KB — Gujarat Police Bharti (LRD & PSI) Photo Signature Resize',
+    metaDescription: 'Free OJAS 15 KB photo & signature resizer for Gujarat Police Bharti (Constable LRD, PSI & Jail Sepoy). Photo 3.6×5 cm (142×197 / 425×591 px) & Signature 7.5×2.5 cm (295×98 / 886×295 px) under 15 KB JPG. 2026 window closed 16 Dec 2026; tool ready for next cycle & OJAS forms.',
+    keywords: 'ojas photo resizer 15kb, gujarat police bharti photo signature resize, gujarat police constable psi photo signature size, ojas photo 142x197 425x591, ojas signature 295x98 886x295, ojas photo signature size 15 kb, gprb 202627/1-4, ગુજરાત પોલીસ ભરતી ફોટો સાઇઝ',
+    h1: 'OJAS 15 KB Photo & Signature Resizer — Gujarat Police Bharti (LRD & PSI)',
+    subheading: '2026 GPRB window closed on 16 Dec 2026 (next-cycle & OJAS prep tool). Resize Photo to 3.6×5.0 cm (142×197 px @ 100 DPI / 425×591 px @ 300 DPI) & Signature to 7.5×2.5 cm (295×98 px @ 100 DPI / 886×295 px @ 300 DPI) — each strictly under 15 KB (≤14.5 KB JPG target).',
     authority: 'Gujarat Police Recruitment Board (GPRB / OJAS)',
-    targetExams: 'Gujarat Police Lokrakshak Constable (12,752 posts incl. Unarmed, Armed, SRPF 3,107, Jail Sepoy 280), PSI (241 posts, Advt 202627/4), Technical Cadre (159 posts)',
+    targetExams: 'Gujarat Police Lokrakshak Constable (LRD), PSI, Jail Sepoy, SRPF & Technical Cadre (2026 Advt 202627/1–4 closed 16 Dec 2026; reusable for upcoming OJAS cycles)',
     widthPx: 425,
     heightPx: 591,
     widthCm: 3.6,
@@ -3932,70 +3946,63 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     maxKb: 14.5,
     recommendedKb: 12,
     dpi: 300,
-    pixelNote: 'Canvas @ 300 DPI',
+    pixelNote: '425×591 px @ 300 DPI (same ratio as 142×197 px @ 100 DPI)',
     ink: 'Dark Blue or Black Ink on Plain White Paper',
-    aspectRatioLabel: 'Photo 3.6×5.0 cm (425×591 px) / Sign 7.5×2.5 cm (886×295 px)',
-    strictNotice: 'OJAS accepts only JPG files strictly under 15 KB. Many generic resizers output 200×250 px at 30–100 KB, which OJAS rejects immediately. Our compressor targets ≤14,500 bytes at 300 DPI for 100% acceptance.',
-    verifiedOn: '2026-12-07',
+    aspectRatioLabel: 'Photo 3.6×5.0 cm (142×197 / 425×591 px) · Sign 7.5×2.5 cm (295×98 / 886×295 px)',
+    strictNotice: 'Status: 2026 GPRB application window (Advt 202627/1–4) closed on 16 December 2026. This tool stays live for the next cycle and other OJAS forms. OJAS accepts only JPG files strictly under 15 KB — our compressor targets ≤14,500 bytes (same 3.6×5.0 cm ratio as 142×197 px and 7.5×2.5 cm ratio as 295×98 px).',
+    verifiedOn: '2026-12-24',
     sources: [
       { label: 'GPRB Advertisements 202627/1–4 & police.gujarat.gov.in', url: 'https://police.gujarat.gov.in' },
       { label: 'OJAS Gujarat Upload Instructions (ojas.gujarat.gov.in)', url: 'https://ojas.gujarat.gov.in' }
     ],
     relatedTools: ['gpsc-signature-resize', 'photo-resizer', 'document-resizer'],
     tips: [
-      'Photograph must be 3.6 × 5.0 cm (425 × 591 px @ 300 DPI), JPG format, strictly under 15 KB (target ≤ 14.5 KB) with a pure white background.',
-      'Signature must be 7.5 × 2.5 cm (886 × 295 px @ 300 DPI), JPG format, strictly under 15 KB signed in dark blue or black ink on unruled white paper.',
+      'Photograph must be 3.6 × 5.0 cm (142 × 197 px @ 100 DPI or 425 × 591 px @ 300 DPI), JPG format, strictly under 15 KB (target ≤ 14.5 KB) on a plain white background.',
+      'Signature must be 7.5 × 2.5 cm (295 × 98 px @ 100 DPI or 886 × 295 px @ 300 DPI), JPG format, strictly under 15 KB signed in dark blue or black ink on unruled white paper.',
       'Do not use 30–100 KB presets — OJAS enforces a hard 15 KB ceiling and rejects files ≥ 15 KB.',
+      '2026 cycle status: Advt 202627/1–4 (13,152 posts) closed on 16 Dec 2026; re-check the next official notification before uploading.',
       'OJAS accepts JPG/JPEG only. PNG, WebP, and HEIC files are automatically converted.'
     ],
     faqs: [
       {
+        q: 'Is the Gujarat Police 2026 application window still open?',
+        a: 'No. The GPRB 2026 recruitment drive (Advt 202627/1–4, 13,152 posts) closed on 16 December 2026 on OJAS. Keep this page bookmarked for the next Gujarat Police Bharti cycle or other OJAS forms that use the same <15 KB upload rules.'
+      },
+      {
         q: 'What is the photo size for Gujarat Police OJAS (Constable & PSI)?',
-        a: 'JPG format, strictly under 15 KB, 3.6 × 5.0 cm (425 × 591 px at 300 DPI), recent colour photo on a white background. The same OJAS spec applies to Lokrakshak Constable (LRD), PSI, Jail Sepoy, and SRPF.'
+        a: 'JPG format, strictly under 15 KB, 3.6 × 5.0 cm (142 × 197 px at 100 DPI / 425 × 591 px at 300 DPI — same portrait ratio), recent colour photo on a white background.'
       },
       {
         q: 'What is the signature size for Gujarat Police OJAS?',
-        a: 'JPG format, strictly under 15 KB, 7.5 × 2.5 cm (886 × 295 px at 300 DPI), signed in dark blue or black ink on plain white paper.'
+        a: 'JPG format, strictly under 15 KB, 7.5 × 2.5 cm (295 × 98 px at 100 DPI / 886 × 295 px at 300 DPI — same wide ratio), signed in dark blue or black ink on plain white paper.'
       },
       {
         q: 'Why do 30–100 KB photo/signature files fail on OJAS?',
         a: 'OJAS enforces a strict under-15 KB ceiling on both uploads. Generic resizers that output 200×250 px at 30–100 KB exceed this limit and trigger upload errors. SignResize targets ≤14.5 KB (14,500 bytes) so every file passes.'
       },
       {
+        q: 'Do 142×197 px / 295×98 px sizes match 425×591 px / 886×295 px on OJAS?',
+        a: 'Yes — they are the exact same physical ratio (3.6 × 5.0 cm photo and 7.5 × 2.5 cm signature). 142×197 px and 295×98 px are 100 DPI equivalents, while 425×591 px and 886×295 px are 300 DPI equivalents. OJAS validates JPG format and strictly under 15 KB file size.'
+      },
+      {
         q: 'How do I fix an OJAS photo or signature upload error?',
         a: 'Check three things: (1) file size is strictly under 15 KB (ideally 10–14.5 KB), (2) file format is .jpg/.jpeg (not PNG/HEIC), and (3) aspect ratio matches 3.6×5.0 cm for photo or 7.5×2.5 cm for signature.'
       },
       {
-        q: 'What is the photo and signature size for Gujarat Police PSI (Advt 202627/4)?',
-        a: 'PSI (Police Sub-Inspector, 241 posts under Advt 202627/4) uses the exact same OJAS upload module and specification: 3.6 × 5.0 cm photo (< 15 KB JPG) and 7.5 × 2.5 cm signature (< 15 KB JPG).'
-      },
-      {
-        q: 'Does Jail Sepoy (280 posts) and SRPF use the same OJAS upload size?',
-        a: 'Yes. All cadres in the revised 13,152-post GPRB 2026 drive—Lokrakshak (12,752 incl. SRPF 3,107 and Jail Sepoy 280), PSI (241), and Technical (159)—share the same < 15 KB OJAS photo and signature rules.'
-      },
-      {
-        q: 'Which posts are in the revised GPRB 2026 recruitment?',
-        a: 'The revised GPRB 2026 drive covers 13,152 posts across Advt Nos. 202627/1–4: 12,752 Lokrakshak Constables (including 3,107 SRPF and 280 Jail Sepoy), 241 PSI (Advt 202627/4), and 159 Technical Cadre posts. Applications run 26 November – 16 December 2026 on OJAS.'
-      },
-      {
-        q: 'Can I apply for Gujarat Police from my phone?',
-        a: 'Yes — the OJAS form and this resizer both work in a phone browser. Make the two files here first, then open the OJAS form.'
+        q: 'Does Jail Sepoy, SRPF, and PSI use the same OJAS upload size?',
+        a: 'Yes. All cadres in the GPRB 2026 drive—Lokrakshak (12,752 incl. SRPF 3,107 and Jail Sepoy 280), PSI (241, Advt 202627/4), and Technical (159)—shared the same <15 KB OJAS photo and signature rules.'
       },
       {
         q: 'Is the signature allowed in any ink colour?',
         a: 'Use dark blue or black ink. Red and green ink signatures are not accepted in the OJAS instructions.'
       },
       {
-        q: 'What should I do if OJAS still rejects my resized file?',
-        a: 'Re-download with our 1–14.5 KB preset (which caps at ≤14,500 bytes), ensure the filename has no special characters or spaces, and upload from Chrome on mobile or desktop.'
+        q: 'Gujarat Police Bharti (OJAS) mate photo ane signature ni exact size shu chhe?',
+        a: 'OJAS par photo 3.6 × 5.0 cm (142×197 px @ 100 DPI athva 425×591 px @ 300 DPI) ane signature 7.5 × 2.5 cm (295×98 px @ 100 DPI athva 886×295 px @ 300 DPI) JPG format ma strictly 15 KB thi ochhi (≤14.5 KB) hovi joie.'
       },
       {
-        q: 'Do 142×197 px / 283×394 px photo sizes or 425×591 px work on OJAS?',
-        a: 'Yes — both match the same 3.6 × 5.0 cm portrait aspect ratio. 142×197 px (100 DPI), 283×394 px (200 DPI), and SignResize’s 425×591 px (300 DPI) all match OJAS’s physical 3.6 × 5.0 cm ratio, while 886×295 px matches 295×98 px for the 7.5 × 2.5 cm signature. OJAS validates JPG format and strictly under 15 KB size.'
-      },
-      {
-        q: 'ગુજરાત પોલીસ ભરતી ૨૦૨૬ (OJAS) માટે ફોટો અને સહીની સાઇઝ કેટલી છે?',
-        a: 'ગુજરાત પોલીસ (LRD, PSI, SRPF અને જેલ સિપાઈ — ૧૩,૧૫૨ જગ્યાઓ) માટે OJAS પર ફોટો 3.6 × 5.0 સેમી (425×591 px @ 300 DPI) અને સહી 7.5 × 2.5 સેમી (886×295 px @ 300 DPI) JPG ફોર્મેટમાં ૧૫ KB થી ઓછી (≤14.5 KB) હોવી જરૂરી છે.'
+        q: 'ગુજરાત પોલીસ ભરતી (OJAS) માટે ફોટો અને સહીની સાચી સાઇઝ કેટલી છે?',
+        a: 'ગુજરાત પોલીસ (LRD, PSI, SRPF અને જેલ સિપાઈ) માટે OJAS પર ફોટો 3.6 × 5.0 સેમી (142×197 / 425×591 px) અને સહી 7.5 × 2.5 સેમી (295×98 / 886×295 px) JPG ફોર્મેટમાં ૧૫ KB થી ઓછી (≤14.5 KB) હોવી જરૂરી છે.'
       },
       {
         q: 'OJAS પર ફોટો ૧૫ KB થી ઓછો (15 KB under) કેવી રીતે કરવો?',
@@ -4139,7 +4146,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     ink: 'Black or Dark Blue Ink Pen',
     aspectRatioLabel: '7:3 (~3.5×1.5 cm)',
     strictNotice: 'Signatures in CAPITAL LETTERS or initials only are invalid. NTA portals reject signature files smaller than 10 KB or larger than 50 KB.',
-    relatedTools: ['cuet-photo-resize', 'nta-neet-jee-signature-resize', 'neet-photo-resize', 'photo-resizer'],
+    relatedTools: ['cuet-pg-photo-signature-resize', 'cuet-photo-resize', 'nta-neet-jee-signature-resize', 'neet-photo-resize', 'photo-resizer'],
     tips: [
       'Sign inside a 3.5×1.5 cm rectangle on pure white paper using a dark blue or black pen.',
       'Crop cleanly around the strokes without chopping off the top or bottom loops.',
@@ -4360,7 +4367,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     ink: 'Color Photograph (White Background)',
     aspectRatioLabel: '20:23 (35×45 mm)',
     strictNotice: 'NTA mandates 80% face coverage against a clean white background. Masks, dark glasses, or polaroid photos will lead to immediate rejection.',
-    relatedTools: ['cuet-signature-resize', 'photo-resizer', 'resize-signature-to-10kb-20kb'],
+    relatedTools: ['cuet-pg-photo-signature-resize', 'cuet-signature-resize', 'photo-resizer', 'resize-signature-to-10kb-20kb'],
     tips: [
       'Take photo facing direct soft light against a clean white wall.',
       'Ensure 80% face coverage showing forehead, nose, chin and both ears clearly.',

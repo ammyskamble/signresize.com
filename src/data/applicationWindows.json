@@ -230,15 +230,15 @@
   },
   {
     "id": "gujarat-police-gprb-2026",
-    "title": "Gujarat Police (GPRB) Constable, PSI & Tech · Advt. 202627/1–4 (13,152 posts)",
+    "title": "Gujarat Police (GPRB) Constable, PSI & Tech · Advt. 202627/1–4 (13,152 posts — Closed)",
     "label": "Gujarat Police GPRB",
     "opensOn": "2026-11-26",
     "closesOn": "2026-12-16",
     "closingTime": null,
     "toolUrl": "/gujarat-police-photo-signature-resize/",
     "sourceUrl": "https://ojas.gujarat.gov.in/",
-    "verifiedOn": "2026-12-07",
-    "verification": "GPRB OJAS Advt. 202627/1–4 (13,152 posts: 12,752 LRD, 241 PSI, 159 Tech; photo & sign <15 KB JPG)"
+    "verifiedOn": "2026-12-24",
+    "verification": "Closed 16 Dec 2026 — GPRB OJAS Advt. 202627/1–4 (13,152 posts: 12,752 LRD, 241 PSI, 159 Tech; photo & sign <15 KB JPG). Kept live for next cycle & OJAS prep."
   },
   {
     "id": "bd-buet-admission-2027",
@@ -529,6 +529,30 @@
     "verification": "UKSSSC Advt 85/2026 (Sub-Inspector & related, 200 posts), sssc.uk.gov.in; closes 31 Dec 2026"
   },
   {
+    "id": "uksssc-87-2026",
+    "title": "UKSSSC Graduate Level Advt 87/UKSSSC/2026 (293 posts)",
+    "label": "UKSSSC 87/2026",
+    "opensOn": "2026-12-11",
+    "closesOn": "2027-01-10",
+    "closingTime": null,
+    "toolUrl": "/uksssc-photo-signature-resize/",
+    "sourceUrl": "https://sssc.uk.gov.in",
+    "verifiedOn": "2026-12-24",
+    "verification": "UKSSSC Graduate Level Advt 87/UKSSSC/2026 (293 posts, closes 10 Jan 2027); verify live sssc.uk.gov.in upload form KB & pixel bounds"
+  },
+  {
+    "id": "cuet-pg-2027",
+    "title": "NTA CUET-PG 2027 (Postgraduate Admissions)",
+    "label": "CUET-PG 2027",
+    "opensOn": "2026-12-21",
+    "closesOn": "2027-01-11",
+    "closingTime": "23:50",
+    "toolUrl": "/cuet-pg-photo-signature-resize/",
+    "sourceUrl": "https://exams.nta.ac.in/CUET-PG/",
+    "verifiedOn": "2026-12-24",
+    "verification": "NTA CUET-PG 2027 bulletin (opens 21 Dec 2026, closes 11 Jan 2027, late fee to 15 Jan 2027): photo 10–200 KB JPG (80% face, white bg) + live webcam/QR capture, signature 10–50 KB JPG, PwD/UDID PDF 50–300 KB"
+  },
+  {
     "id": "bpsc-aedo-16-2026",
     "title": "BPSC AEDO Advt 16/2026 (Bihar · 935 posts)",
     "label": "BPSC AEDO 16/2026",
@@ -578,27 +602,27 @@
   },
   {
     "id": "rbi-grade-a-2026",
-    "title": "RBI Grade A (General Cadre) 2026 (Advt. RBISB/DA/03/2026-27)",
+    "title": "RBI Grade A (General Cadre) 2026 (Advt. RBISB/DA/03/2026-27 — Closed)",
     "label": "RBI Grade A 2026",
     "opensOn": "2026-12-04",
     "closesOn": "2026-12-24",
     "closingTime": "18:00",
     "toolUrl": "/rbi-signature-resize/",
     "sourceUrl": "https://opportunities.rbi.org.in/",
-    "verifiedOn": "2026-12-22",
-    "verification": "RBI Grade A 2026 (RBISB/DA/03/2026-27): opens 4 Dec 2026, closes 24 Dec 2026 (6:00 PM); online exam 18 Jan 2027; IBPS-standard photo 200×230 px (20–50 KB), sign 140×60 px (10–20 KB black ink), LTI 240×240 px (20–50 KB), declaration 800×400 px (50–100 KB)"
+    "verifiedOn": "2026-12-24",
+    "verification": "Closed 24 Dec 2026 (6:00 PM) — RBI Grade A 2026 (RBISB/DA/03/2026-27). Check opportunities.rbi.org.in for any edit/correction window notice; online exam 18 Jan 2027. IBPS-standard photo 200×230 px (20–50 KB), sign 140×60 px (10–20 KB black ink)."
   },
   {
     "id": "otet-2026",
-    "title": "OTET 2026 (Odisha Teacher Eligibility Test — BSE Odisha)",
-    "label": "OTET 2026",
-    "opensOn": "2026-12-10",
+    "title": "OTET 2027 (Odisha Teacher Eligibility Test — BSE Odisha)",
+    "label": "OTET 2027",
+    "opensOn": "2026-12-14",
     "closesOn": "2026-12-28",
     "closingTime": "23:45",
     "toolUrl": "/otet-photo-signature-resize/",
     "sourceUrl": "https://www.bseodisha.ac.in/",
-    "verifiedOn": "2026-12-23",
-    "verification": "BSE Odisha OTET 2026: last date 28 Dec 2026 (11:45 PM); safe defaults photo (200×230 px, 20–50 KB JPG) & signature (140×60 px, 10–20 KB JPG) — verify live portal prompt"
+    "verifiedOn": "2026-12-25",
+    "verification": "BSE Odisha OTET 2027 (Notification 3619/Conf-I, 8 Dec 2026; exam 31 Jan 2027): apply 14–28 Dec 2026 (11:45 PM); safe defaults photo (200×230 px, 20–50 KB JPG, target ~35 KB) & signature (140×60 px, 10–20 KB JPG) — verify live portal prompt"
   },
   {
     "id": "jee-main-2027-session-2",
@@ -840,5 +864,29 @@
     "sourceUrl": "https://qau.edu.pk/",
     "verifiedOn": "2026-12-17",
     "verification": "QAU Islamabad Spring 2027 online admission: BS & 5th-sem lateral entry closes 10 Jan 2027 (1st merit list 17 Jan); MPhil, MS & PhD closes 14 Jan 2027 (entry tests 18–21 Jan, classes 1 Feb 2027) on qau.edu.pk. Portal photo/challan byte limits unverified in public ad (editable prep defaults)."
+  },
+  {
+    "id": "ph-csc-cse-ppt-2027",
+    "title": "CSC Civil Service Exam (CSE-PPT) · 14 Mar 2027 (Prof & Subprof)",
+    "label": "CSC CSE-PPT 2027 (PH)",
+    "opensOn": "2026-11-02",
+    "closesOn": "2027-03-14",
+    "closingTime": null,
+    "toolUrl": "/ph/csc-civil-service-exam-photo/",
+    "sourceUrl": "https://www.csc.gov.ph/",
+    "verifiedOn": "2026-12-26",
+    "verification": "CSC Announcement No. 06 & 07, s. 2026: Exam 14 Mar 2027; filing opened 2 Nov 2026 (continuous first-come first-served until regional slots fill) via CSC eServe, OCSEAS, or Lingkod Bayani Kiosk (Caraga). Photo C.2: 4 identical 4.5×3.5 cm (413×531 px @ 300 DPI) colour photos, white bg, hand-held handwritten name tag (~1 in below chin). Digital name tags NOT accepted."
+  },
+  {
+    "id": "ph-nmat-cem-2027",
+    "title": "NMAT (CEM Philippines) · Jan 2027 Off-Site Cycle",
+    "label": "NMAT 2027 (PH)",
+    "opensOn": "2026-10-13",
+    "closesOn": "2027-01-15",
+    "closingTime": null,
+    "toolUrl": "/ph/nmat-photo-requirements/",
+    "sourceUrl": "https://www.cem-inc.org.ph/",
+    "verifiedOn": "2026-12-26",
+    "verification": "CEM NMAT verified from cem-inc.org.ph: square JPG/JPEG ≥600×600 px (2×2 in), ≤2 MB, plain white bg, within 1 year, both ears visible, no glasses/coloured contacts, not a scanned ID. Check cem-inc.org.ph for exact PH local testing cycle dates."
   }
 ]

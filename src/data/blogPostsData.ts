@@ -1856,7 +1856,7 @@ export const BLOG_POSTS: BlogPost[] = [
     country: "IN",
     publishDate: "Dec 10, 2026",
     publishTime: "01:25 PM IST",
-    lastUpdated: "Dec 10, 2026",
+    lastUpdated: "Dec 25, 2026",
     deployedAt: "Dec 10, 2026 • 01:25 PM IST",
     author: "SignResize Technical Editorial Desk",
     authorRole: "Uttarakhand & State Police Exam Upload Compliance Team",
@@ -1877,7 +1877,7 @@ export const BLOG_POSTS: BlogPost[] = [
       stickyButtonText: "Resize UKSSSC Files →"
     },
     quickFacts: [
-      { label: "Advt 84/2026", value: "1,694 Constable & Uniformed Group C (Closes 25 Dec; 30 Dec unverified)" },
+      { label: "Advt 84/2026", value: "Advt 84/2026 — 1,694 Constable & Uniformed Group C (most posts close 25 Dec; Forest Guard & Special Tiger Guard close 30 Dec)" },
       { label: "Advt 85/2026", value: "200 SI, Fire Officer & Platoon Commander (Closes 31 Dec 2026)" },
       { label: "Photograph", value: "Live webcam capture OR 150×200 px JPG (20–50 KB; confirm active form)" },
       { label: "Signature & LTI", value: "150×100 px JPG (10–50 KB working range; confirm portal ceiling)" },
@@ -1886,7 +1886,7 @@ export const BLOG_POSTS: BlogPost[] = [
     faqs: [
       {
         question: "What is the difference between UKSSSC Advt 84/2026 and Advt 85/2026?",
-        answer: "Advt 84/2026 covers 1,694 Constable and uniformed Group C posts (closing 25 Dec 2026; some guides say 30 Dec — unverified). Advt 85/2026 covers 200 Sub-Inspector (SI), Fire Officer, and Platoon Commander posts (closing 31 Dec 2026)."
+        answer: "Advt 84/2026 covers 1,694 Constable and uniformed Group C posts (most posts close 25 Dec 2026; Forest Guard and Special Tiger Guard were extended to 30 Dec 2026 by corrigendum No. 2903 — if your post is not one of those two, do not wait for 30 Dec). Advt 85/2026 covers 200 Sub-Inspector (SI), Fire Officer, and Platoon Commander posts (closing 31 Dec 2026)."
       },
       {
         question: "Does sssc.uk.gov.in require live webcam photo capture or a 150×200 px JPG?",
@@ -1917,9 +1917,14 @@ export const BLOG_POSTS: BlogPost[] = [
           </thead>
           <tbody>
             <tr>
-              <td class="p-3 border border-border font-semibold">Advt 84/2026 (Uniformed Group-C)</td>
-              <td class="p-3 border border-border"><strong>1,694 Posts</strong> — Police Constable, PAC/IRB, Fireman, Forest Guard, Jail Warder</td>
-              <td class="p-3 border border-border"><strong>25 Dec 2026</strong> (some guides cite 30 Dec — unverified)</td>
+              <td class="p-3 border border-border font-semibold">Advt 84/2026 — Police Constable, PAC/IRB, Fireman, Jail Warder &amp; other posts</td>
+              <td class="p-3 border border-border"><strong>1,694 Total Advt 84 Posts</strong> (all posts except the two amended below)</td>
+              <td class="p-3 border border-border">Apply by <strong>25 Dec 2026</strong> · Correction <strong>28–30 Dec 2026</strong></td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Advt 84/2026 — Forest Guard (171) &amp; Special Tiger Guard (75) only</td>
+              <td class="p-3 border border-border">Forest Guard (171) &amp; Special Tiger Guard (75)</td>
+              <td class="p-3 border border-border">Apply <strong>8–30 Dec 2026</strong> · Correction <strong>31 Dec 2026–2 Jan 2027</strong> (corrigendum No. 2903, 4 Dec 2026; age now 18–28)</td>
             </tr>
             <tr>
               <td class="p-3 border border-border font-semibold">Advt 85/2026 (SI &amp; Related)</td>
@@ -1929,6 +1934,7 @@ export const BLOG_POSTS: BlogPost[] = [
           </tbody>
         </table>
       </div>
+      <p class="text-xs text-muted-foreground mt-2">Checked 25 Dec 2026 against corrigendum No. 2903 (4 Dec 2026) on sssc.uk.gov.in. Confirm your post's last date on the live portal before applying.</p>
 
       <h2>2. Upload Checklist (With Conflict Disclosure)</h2>
       <div class="overflow-x-auto my-4">
