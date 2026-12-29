@@ -107,6 +107,755 @@ const redirectedBlogPostSlugs = new Set([
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: "karnataka-police-constable-ksp-photo-height-1600m-written-guide",
+    title: "Karnataka Police Constable (KSP) Guide: Photo Size, Height (168 cm), 1600m Run (6:30) & 100-Mark Written Exam (EN/KN)",
+    metaTitle: "Karnataka Police Constable KSP: Photo 20–50 KB, Height 168, 1600m Time & Written Exam",
+    metaDescription: "KSP Karnataka Police Constable (ksp-recruitment.in) guide: photo (20–50 KB) & signature (10–20 KB) specs, height 168 cm & chest 81–86 cm, 1600m running (6m 30s), 100-mark written exam (−0.25 negative) & Kannada FAQ summary.",
+    excerpt: "Complete Karnataka State Police (KSP) Constable guide with inline Kannada summary: photo/signature upload limits, PST height/chest, qualifying PET 1600m timing, 100-mark written exam pattern & Kannada mirror decision.",
+    category: "Exam Guides",
+    country: "IN",
+    publishDate: "2026-12-29",
+    lastUpdated: "2026-12-29",
+    author: "SignResize Editorial Team",
+    authorRole: "Exam Specification Research Desk",
+    readTime: "4 min read",
+    tags: [
+      "Karnataka Police Constable Photo",
+      "KSP Photo Signature Size",
+      "Karnataka Police Height 168",
+      "Karnataka Police Running 1600m",
+      "Karnataka Police Written Exam",
+      "ಕರ್ನಾಟಕ ಪೊಲೀಸ್ ಕಾನ್ಸ್‌ಟೇಬಲ್"
+    ],
+    relatedExamPreset: "karnataka-police-photo",
+    guideTool: {
+      href: "/karnataka-police-constable-photo-signature-resize/",
+      label: "Karnataka Police (KSP) Photo & Signature Resizer",
+      buttonText: "Open KSP Resizer →",
+      stickyButtonText: "Resize KSP Photo →"
+    },
+    quickFacts: [
+      { label: "Portal", value: "ksp-recruitment.in (Karnataka State Police)" },
+      { label: "Photo / Sign", value: "Photo 20–50 KB JPG · Sign 10–20 KB JPG" },
+      { label: "Height / Chest (M)", value: "168 cm height · 81–86 cm chest (5 cm expansion)" },
+      { label: "1600m Run (PET)", value: "Male 1600m in 6m 30s (qualifying only)" },
+      { label: "Written Exam", value: "100 Qs / 100 Marks · 90 min · −0.25 negative" }
+    ],
+    faqs: [
+      {
+        question: "What is the Karnataka Police Constable (KSP) photo and signature size?",
+        answer: "Photo: 200×230 px, 20–50 KB JPG (plain white/light background). Signature: 140×80 px, 10–20 KB JPG in black or dark blue ink (no ALL CAPS; some cycles accept up to 50 KB)."
+      },
+      {
+        question: "What is the KSP height, chest, and 1600m running time?",
+        answer: "Male (General): height 168 cm, chest 81–86 cm (5 cm expansion), 1600m run in 6m 30s (+ jumps & shot put — qualifying only)."
+      },
+      {
+        question: "Why isn't there a standalone /kn/ Kannada site mirror yet?",
+        answer: "Inline Kannada summary and FAQs are shipped first to keep maintenance lean; a full /kn/ mirror will be created only after Search Console impressions justify it."
+      }
+    ],
+    contentHtml: `
+      <p><strong>Karnataka State Police (KSP — <code>ksp-recruitment.in</code>)</strong> recruits Civil &amp; Armed Police Constables through a 100-mark objective written exam followed by qualifying PST and PET.</p>
+
+      <h2>1. KSP Photo &amp; Signature Specs</h2>
+      <ul>
+        <li><strong>Photograph:</strong> <strong>200 × 230 px</strong>, <strong>20–50 KB JPG</strong>, plain white/light background, recent, no caps/dark glasses.</li>
+        <li><strong>Signature:</strong> <strong>140 × 80 px</strong>, <strong>10–20 KB JPG</strong>, black or dark blue ink on plain white paper (running hand, no ALL CAPS).</li>
+      </ul>
+      <p>Resize instantly with our <a href="/karnataka-police-constable-photo-signature-resize/">Karnataka Police (KSP) Photo &amp; Signature Resizer</a>.</p>
+
+      <h2>2. PST Height/Chest &amp; PET 1600m Running Time (Qualifying Only)</h2>
+      <ul>
+        <li><strong>Male Height (General):</strong> <strong>168 cm</strong> (relaxations for tribal/reserved categories per official notice).</li>
+        <li><strong>Male Chest (General):</strong> <strong>81 cm unexpanded / 86 cm expanded</strong> (minimum <strong>5 cm expansion</strong>).</li>
+        <li><strong>PET Running (Male):</strong> <strong>1600m in 6 minutes 30 seconds</strong> (+ Long/High Jump &amp; Shot Put — strictly qualifying, no marks awarded).</li>
+      </ul>
+
+      <h2>3. Written Exam Pattern (100 Marks · 90 Min · −0.25 Negative)</h2>
+      <ul>
+        <li><strong>Format:</strong> 100 objective MCQs (+1 correct, <strong>−0.25 wrong</strong>, 90 minutes).</li>
+        <li><strong>Subjects:</strong> General Knowledge, General Studies, Current Affairs, Mental Ability, and basic Science / Social Studies.</li>
+      </ul>
+
+      <h2>4. ಕನ್ನಡ ಸಾರಾಂಶ (Kannada Quick Summary)</h2>
+      <ul>
+        <li><strong>ಫೋಟೋ / ಸಹಿ:</strong> ಫೋಟೋ 20–50 KB JPG (ಬಿಳಿ ಹಿನ್ನೆಲೆ), ಸಹಿ 10–20 KB JPG (ಕಪ್ಪು/ನೀಲಿ ಶಾಯಿ).</li>
+        <li><strong>ಎತ್ತರ / ಎದೆ (PST):</strong> ಪುರುಷರು ಕನಿಷ್ಠ 168 ಸೆಂ.ಮೀ. · ಎದೆ 81–86 ಸೆಂ.ಮೀ. (5 ಸೆಂ.ಮೀ. ವಿಸ್ತರಣೆ).</li>
+        <li><strong>ಓಟ (PET):</strong> ಪುರುಷರು 1600m — 6 ನಿಮಿಷ 30 ಸೆಕೆಂಡ್ (ಕ್ವಾಲಿಫೈಯಿಂಗ್ ಮಾತ್ರ).</li>
+        <li><strong>Kannada Mirror Decision:</strong> Inline Kannada summary &amp; FAQs are included now; a dedicated <code>/kn/</code> mirror will be built only after Search Console impressions prove demand.</li>
+      </ul>
+    `
+  },
+  {
+    slug: "ap-telangana-police-constable-photo-height-1600m-prelims-syllabus-guide",
+    title: "AP & Telangana Police Constable Guide: Photo/Signature Size, Height (167.6 cm), 1600m Time & Prelims Syllabus (EN/TE)",
+    metaTitle: "AP & TS Police Constable: Photo Size, Height 167.6, 1600m Run & Prelims Syllabus",
+    metaDescription: "Side-by-side AP SLPRB & Telangana TGSLPRB Constable guide: photo (20–50 KB) & signature (10–20 KB) specs, height 167.6 cm, 1600m running (8m AP / 7m 15s TS), 200-mark Prelims syllabus & Telugu FAQ summary.",
+    excerpt: "Compare AP SLPRB and Telangana TGSLPRB Constable side by side: photo/signature upload bounds, PMT height/chest, PET 1600m timings, 200-mark Prelims syllabus, inline Telugu FAQs, and our Telugu mirror decision.",
+    category: "Exam Guides",
+    country: "IN",
+    publishDate: "2026-12-29",
+    lastUpdated: "2026-12-29",
+    author: "SignResize Editorial Team",
+    authorRole: "Exam Specification Research Desk",
+    readTime: "5 min read",
+    tags: [
+      "AP Police Constable Photo Size",
+      "TS Police Constable Photo Signature",
+      "AP Police Height 167.6",
+      "AP Police Running 1600m",
+      "AP Police Prelims Syllabus",
+      "ఏపీ పోలీస్ కానిస్టేబుల్"
+    ],
+    relatedExamPreset: "ap-ts-police-photo",
+    guideTool: {
+      href: "/ap-ts-police-constable-photo-signature-resize/",
+      label: "AP & Telangana Police Photo & Signature Resizer",
+      buttonText: "Open AP/TS Police Resizer →",
+      stickyButtonText: "Resize AP/TS Photo →"
+    },
+    quickFacts: [
+      { label: "Boards", value: "SLPRB AP (slprb.ap.gov.in) & TGSLPRB Telangana" },
+      { label: "Photo / Sign", value: "Photo 20–50 KB JPG · Sign 10–20 KB JPG (verify live box)" },
+      { label: "Height (PMT)", value: "167.6 cm Male · 152.5 cm Female (both states)" },
+      { label: "1600m Run", value: "AP: 8m M / 10m 30s F · TS: 7m 15s M / 800m 5m 20s F" },
+      { label: "Prelims Exam", value: "200 Qs / 200 Marks · 3 hrs (screening/qualifying)" }
+    ],
+    faqs: [
+      {
+        question: "What are the AP Police (SLPRB) and TS Police (TGSLPRB) photo & signature sizes?",
+        answer: "AP SLPRB: Photo 200×230 px (<50 KB JPG), Signature 140×60 px (<50 KB JPG, target 10–20 KB). TS TGSLPRB: Photo 20–50 KB JPG (275×354 px ratio), Signature 10–20 KB JPG (or 30–100 KB if a combined vertical photo+sign strip is prompted)."
+      },
+      {
+        question: "What is the AP Police Constable 1600m running time vs Telangana Police?",
+        answer: "AP Police: Male 1600m in 8 min, Female 1600m in 10 min 30 sec. Telangana Police: Male 1600m in 7 min 15 sec, Female 800m in 5 min 20 sec."
+      },
+      {
+        question: "Why isn't there a separate /te/ Telugu site mirror yet?",
+        answer: "To avoid maintaining a full /te/ locale before search demand is validated, we include inline Telugu FAQs and summary sections on both pages and will spin up a dedicated /te/ mirror only if GSC impressions prove sustained demand."
+      }
+    ],
+    contentHtml: `
+      <p>Both <strong>Andhra Pradesh (<code>slprb.ap.gov.in</code>)</strong> and <strong>Telangana (<code>tgslprb.in</code>)</strong> recruit Police Constables using similar physical height benchmarks and 200-mark Prelims structures, with slight differences in upload limits and 1600m timings.</p>
+
+      <h2>1. Side-by-Side Comparison: AP SLPRB vs Telangana TGSLPRB</h2>
+      <div class="overflow-x-auto my-4">
+        <table class="w-full text-left border-collapse border border-border text-sm">
+          <thead class="bg-muted">
+            <tr><th class="p-3 border border-border">Parameter</th><th class="p-3 border border-border">AP Police (SLPRB)</th><th class="p-3 border border-border">Telangana Police (TGSLPRB)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="p-3 border border-border font-semibold">Photo Size</td><td class="p-3 border border-border">200×230 px · &lt;50 KB JPG</td><td class="p-3 border border-border">275×354 px ratio · 20–50 KB JPG</td></tr>
+            <tr><td class="p-3 border border-border font-semibold">Signature Size</td><td class="p-3 border border-border">140×60 px · &lt;50 KB JPG (10–20 KB safe)</td><td class="p-3 border border-border">140×60 px · 10–20 KB JPG (strip: 30–100 KB)</td></tr>
+            <tr><td class="p-3 border border-border font-semibold">Height (PMT)</td><td class="p-3 border border-border">167.6 cm M · 152.5 cm F</td><td class="p-3 border border-border">167.6 cm M · 152.5 cm F</td></tr>
+            <tr><td class="p-3 border border-border font-semibold">Chest (Male)</td><td class="p-3 border border-border">86.3 cm (min 5 cm exp.)</td><td class="p-3 border border-border">Per active notification</td></tr>
+            <tr><td class="p-3 border border-border font-semibold">Running (PET)</td><td class="p-3 border border-border">1600m: 8m (M) · 10m 30s (F)</td><td class="p-3 border border-border">1600m: 7m 15s (M) · 800m: 5m 20s (F)</td></tr>
+            <tr><td class="p-3 border border-border font-semibold">Prelims / PWT</td><td class="p-3 border border-border">200 Qs / 200 Marks (3 hrs)</td><td class="p-3 border border-border">200 Qs / 200 Marks (3 hrs)</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Prepare your uploads instantly with our <a href="/ap-ts-police-constable-photo-signature-resize/">AP &amp; Telangana Police Photo &amp; Signature Resizer</a>.</p>
+
+      <h2>2. AP Police Constable Prelims Syllabus (200 Marks · Screening)</h2>
+      <ul>
+        <li><strong>Topics (Intermediate level, EN / Telugu / Urdu medium):</strong> English, Arithmetic, Reasoning &amp; Mental Ability, General Science, Indian History &amp; Culture, Indian Geography/Polity/Economy, and Current Affairs.</li>
+        <li><strong>Qualifying Cutoff:</strong> OC/EWS <strong>40% (80 marks)</strong> · BC <strong>35% (70 marks)</strong> · SC/ST/Ex-Servicemen <strong>30% (60 marks)</strong>.</li>
+      </ul>
+
+      <h2>3. తెలుగు సారాంశం (Telugu Quick Summary)</h2>
+      <ul>
+        <li><strong>ఫోటో / సంతకం:</strong> ఫోటో 20–50 KB JPG (తెలుపు బ్యాక్‌గ్రౌండ్), సంతకం 10–20 KB JPG (నలుపు లేదా నీలం ఇంక్).</li>
+        <li><strong>ఎత్తు (PMT):</strong> పురుషులు 167.6 సెం.మీ. · మహిళలు 152.5 సెం.మీ.</li>
+        <li><strong>1600m పరుగు (PET):</strong> AP పురుషులు 8 నిమిషాలు / మహిళలు 10m 30s · TS పురుషులు 7m 15s / మహిళలు 800m (5m 20s).</li>
+        <li><strong>Telugu Mirror Decision:</strong> Inline Telugu summary/FAQs are shipped now to keep maintenance lean; a dedicated <code>/te/</code> mirror will be created only after Search Console impressions justify it.</li>
+      </ul>
+    `
+  },
+  {
+    slug: "delhi-police-constable-ssc-photo-height-1600m-running-syllabus-guide",
+    title: "Delhi Police Constable (SSC) Guide: Photo/Signature (10–20 KB), Height, 1600m Run (6/8 min) & 100-Mark Syllabus",
+    metaTitle: "Delhi Police Constable SSC: Photo/Sign 10–20 KB, Height 170, 1600m Time & Syllabus",
+    metaDescription: "Delhi Police Constable (Executive via ssc.gov.in) guide: reused SSC live photo & 10–20 KB signature rules, height 170/157 cm & chest 81–85 cm, 1600m running (6 min M / 8 min F), 100-mark CBT syllabus & vacancy info.",
+    excerpt: "Complete Delhi Police Constable (Executive) guide reusing verified SSC (ssc.gov.in) specs: live webcam photo + 10–20 KB signature, PST height/chest, PET 1600m timings & jumps, 100-mark CBT syllabus (−0.25 negative) & vacancy status.",
+    category: "Exam Guides",
+    country: "IN",
+    publishDate: "2026-12-29",
+    lastUpdated: "2026-12-29",
+    author: "SignResize Editorial Team",
+    authorRole: "Exam Specification Research Desk",
+    readTime: "4 min read",
+    tags: [
+      "Delhi Police Constable SSC",
+      "Delhi Police Signature 10 to 20 KB",
+      "Delhi Police Height Chest",
+      "Delhi Police Running 1600m Time",
+      "Delhi Police Written Syllabus",
+      "Delhi Police Vacancy"
+    ],
+    relatedExamPreset: "ssc-gd-constable",
+    guideTool: {
+      href: "/delhi-police-constable-photo-signature-resize/",
+      label: "Delhi Police Constable Photo & Signature Resizer (SSC Spec)",
+      buttonText: "Open Delhi Police Resizer →",
+      stickyButtonText: "Resize SSC Sign/Photo →"
+    },
+    quickFacts: [
+      { label: "Portal", value: "ssc.gov.in (SSC — Delhi Police Executive)" },
+      { label: "Photo / Signature", value: "Live webcam photo · Signature 140×60 px, 10–20 KB JPG" },
+      { label: "Height / Chest", value: "170 cm M (81–85 cm chest) · 157 cm F" },
+      { label: "1600m Run (PET)", value: "Male 6 min · Female 8 min (up to 30 yrs)" },
+      { label: "Written CBT", value: "100 Qs / 100 Marks · 90 min · −0.25 negative" }
+    ],
+    faqs: [
+      {
+        question: "Does Delhi Police Constable use the exact same photo and signature rules as SSC?",
+        answer: "Yes. Applications run on ssc.gov.in — photograph is captured LIVE via webcam/mobile camera (plain light background, no cap/glasses; static fallback 240×320 px, 20–50 KB JPG) and signature is 140×60 px, 10–20 KB JPG in black ink (no ALL CAPS)."
+      },
+      {
+        question: "What is the Delhi Police Constable 1600m running time and jumps (PET)?",
+        answer: "Up to 30 years (qualifying only): Male 1600m in 6 minutes, Long Jump 14 ft, High Jump 3'9\". Female 1600m in 8 minutes, Long Jump 10 ft, High Jump 3 ft."
+      },
+      {
+        question: "What is the Delhi Police Constable written syllabus (100 marks)?",
+        answer: "100 MCQs / 100 marks in 90 minutes (−0.25 negative marking): GK/Current Affairs (50), Reasoning (25), Numerical Ability (15), Computer Fundamentals (10)."
+      }
+    ],
+    contentHtml: `
+      <p><strong>Delhi Police Constable (Executive — Male &amp; Female)</strong> recruitment is conducted by the <strong>Staff Selection Commission (<code>ssc.gov.in</code>)</strong>, so it reuses exact SSC OTR live-photo and signature specifications.</p>
+
+      <h2>1. Reused SSC Photo &amp; Signature Specs</h2>
+      <ul>
+        <li><strong>Photograph:</strong> Captured <strong>LIVE</strong> via webcam/phone camera inside <code>ssc.gov.in</code> (plain light background, no cap/mask/glasses). Pre-test with our <a href="/live-webcam-photo-checker/">Live Webcam Photo Pre-Check</a>. Static fallback: 240×320 px, 20–50 KB JPG.</li>
+        <li><strong>Signature:</strong> <strong>140 × 60 px</strong> (4.0 × 2.0 cm), <strong>10 KB – 20 KB JPG</strong>, black ink on plain white paper (running hand, no ALL CAPS). Prepare instantly with our <a href="/delhi-police-constable-photo-signature-resize/">Delhi Police Constable Resizer</a>.</li>
+      </ul>
+
+      <h2>2. PST Height/Chest &amp; PET 1600m Running Time (Up to 30 Yrs)</h2>
+      <div class="overflow-x-auto my-4">
+        <table class="w-full text-left border-collapse border border-border text-sm">
+          <thead class="bg-muted">
+            <tr><th class="p-3 border border-border">Category</th><th class="p-3 border border-border">Height / Chest (PST)</th><th class="p-3 border border-border">1600m Run (PET)</th><th class="p-3 border border-border">Jumps (PET)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="p-3 border border-border font-semibold">Male</td><td class="p-3 border border-border">170 cm · Chest 81–85 cm</td><td class="p-3 border border-border"><strong>6 Minutes</strong></td><td class="p-3 border border-border">LJ 14 ft · HJ 3'9"</td></tr>
+            <tr><td class="p-3 border border-border font-semibold">Female</td><td class="p-3 border border-border">157 cm · No chest test</td><td class="p-3 border border-border"><strong>8 Minutes</strong></td><td class="p-3 border border-border">LJ 10 ft · HJ 3 ft</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p><em>Relaxations:</em> 5 cm height relaxation applies to hill-area residents, ST candidates, and wards of serving/retired/deceased Delhi Police personnel. Relaxed PET timings apply to 30–40 and 40+ age brackets.</p>
+
+      <h2>3. Written CBT Syllabus (100 Marks · 90 Min · −0.25 Negative)</h2>
+      <ul>
+        <li><strong>General Knowledge / Current Affairs:</strong> 50 Questions / 50 Marks</li>
+        <li><strong>Reasoning (Logical / Analytical):</strong> 25 Questions / 25 Marks</li>
+        <li><strong>Numerical Ability (Maths):</strong> 15 Questions / 15 Marks</li>
+        <li><strong>Computer Fundamentals (MS Word, Excel, Internet, Email):</strong> 10 Questions / 10 Marks</li>
+      </ul>
+
+      <h2>4. Vacancy Updates</h2>
+      <p>Check the official SSC annual exam calendar and active Delhi Police Constable (Executive) advertisements directly on <code>ssc.gov.in</code>. We do not invent notification dates or post counts.</p>
+    `
+  },
+  {
+    slug: "punjab-police-constable-photo-size-height-1600m-running-syllabus-guide",
+    title: "Punjab Police Constable Guide: Photo Size, Height (5'7\"), 1600m Running (6:30), Paper I/II Syllabus & Punjabi FAQ",
+    metaTitle: "Punjab Police Constable: Photo Size, Height 5'7\", 1600m Time & Syllabus (EN/PA)",
+    metaDescription: "Punjab Police Constable (punjabpolice.gov.in) guide: photo (20–50 / 80–200 KB) & signature (10–20 KB) rules, height 5'7\"/5'2\", 1600m running (6m 30s), Paper I (100 marks) + Paper II Punjabi qualifying syllabus & Punjabi (Gurmukhi) FAQs.",
+    excerpt: "Complete Punjab Police Constable blueprint with Punjabi (Gurmukhi) summary: photo/signature upload bounds, PMT height, PST 1600m/800m timings, Paper I & mandatory Paper II Punjabi syllabus, and vacancy status.",
+    category: "Exam Guides",
+    country: "IN",
+    publishDate: "2026-12-29",
+    lastUpdated: "2026-12-29",
+    author: "SignResize Editorial Team",
+    authorRole: "Exam Specification Research Desk",
+    readTime: "5 min read",
+    tags: [
+      "Punjab Police Constable Photo Size",
+      "Punjab Police Height",
+      "Punjab Police Running 1600m",
+      "Punjab Police Written Syllabus",
+      "Punjab Police Vacancy",
+      "ਪੰਜਾਬ ਪੁਲਿਸ ਕਾਂਸਟੇਬਲ ਭਰਤੀ"
+    ],
+    relatedExamPreset: "punjab-police-photo",
+    guideTool: {
+      href: "/punjab-police-constable-photo-signature-resize/",
+      label: "Punjab Police Constable Photo & Signature Resizer",
+      buttonText: "Open Punjab Police Resizer →",
+      stickyButtonText: "Resize PB Police Photo →"
+    },
+    quickFacts: [
+      { label: "Portal", value: "punjabpolice.gov.in" },
+      { label: "Photo / Signature", value: "20–50 KB / 10–20 KB JPG (verify 80–200 KB cycles)" },
+      { label: "Height (PMT)", value: "Male 5'7\" (170.2 cm) · Female 5'2\" (157.5 cm)" },
+      { label: "1600m Run (PST)", value: "Male 1600m (6m 30s) · Female 800m (4m 30s)" },
+      { label: "Written Exam", value: "Paper I (100 marks merit) + Paper II Punjabi (50 marks, 50% qualifying)" }
+    ],
+    faqs: [
+      {
+        question: "What is the Punjab Police Constable photo and signature size?",
+        answer: "Standard defaults are Photo 200×240 px (20–50 KB JPG, plain white background, ≤3 months old) and Signature 140×80 px (10–20 KB JPG, black/blue ink). Because some TCS iON cycles permit 80–200 KB, always verify your live upload box on punjabpolice.gov.in."
+      },
+      {
+        question: "What is the Punjab Police Constable height and 1600m running time?",
+        answer: "Height (PMT): Male 5 ft 7 in (170.2 cm), Female/Transgender 5 ft 2 in (157.5 cm). Running (PST, up to 35 yrs): Male 1600m in 6m 30s (+ Long Jump 3.80m, High Jump 1.10m); Female 800m in 4m 30s (+ Long Jump 3.00m, High Jump 0.95m). Both PMT & PST are qualifying only."
+      },
+      {
+        question: "Is Punjabi Paper II mandatory in Punjab Police Constable?",
+        answer: "Yes. Paper II is a mandatory 50-mark Matric-level Punjabi qualifying CBT (1 hr, no negative marking). You must score at least 50% (25/50); failing disqualifies your Paper I score even though Paper II marks do not count toward final merit."
+      },
+      {
+        question: "ਪੰਜਾਬ ਪੁਲਿਸ ਕਾਂਸਟੇਬਲ ਭਰਤੀ: ਫੋਟੋ, ਲੰਬਾਈ ਅਤੇ ਸਿਲੇਬਸ ਕੀ ਹੈ?",
+        answer: "ਫੋਟੋ: ਸਾਦੇ ਸਫੈਦ ਬੈਕਗ੍ਰਾਊਂਡ ਨਾਲ JPG (20–50 KB; ਕਈ ਸਾਈਕਲਾਂ ਵਿੱਚ 80–200 KB)। ਲੰਬਾਈ: ਪੁਰਸ਼ 5'7\" (170.2 ਸੈ.ਮੀ.), ਮਹਿਲਾ 5'2\" (157.5 ਸੈ.ਮੀ.)। ਪੇਪਰ-1 (100 ਅੰਕ ਮੈਰਿਟ) + ਪੇਪਰ-2 (50 ਅੰਕ ਪੰਜਾਬੀ ਕੁਆਲੀਫਾਈਡ, 50% ਜ਼ਰੂਰੀ) — ਨੈਗੇਟਿਵ ਮਾਰਕਿੰਗ ਨਹੀਂ।"
+      }
+    ],
+    contentHtml: `
+      <p><strong>Punjab Police (<code>punjabpolice.gov.in</code>)</strong> recruits Constables (District &amp; Armed Police Cadres) via a two-paper CBT (zero negative marking) followed by qualifying PMT and PST. Below are the verified standards plus a concise Punjabi (Gurmukhi) summary.</p>
+
+      <h2>1. Photo &amp; Signature Upload Specs (Cycle Variance Note)</h2>
+      <ul>
+        <li><strong>Photograph:</strong> <strong>200 × 240 px</strong> (3.5 × 4.5 cm), <strong>20–50 KB JPG</strong> (plain white background, ≤3 months old, no caps/dark glasses). <em>Note: some TCS iON cycles allow 80–200 KB — check your live upload screen.</em></li>
+        <li><strong>Signature:</strong> <strong>140 × 80 px</strong>, <strong>10–20 KB JPG</strong>, black or blue ballpoint ink on unruled white paper (running hand).</li>
+      </ul>
+      <p>Resize instantly with our <a href="/punjab-police-constable-photo-signature-resize/">Punjab Police Constable Photo &amp; Signature Resizer</a>.</p>
+
+      <h2>2. PMT Height &amp; PST 1600m Running Time (Qualifying Only)</h2>
+      <div class="overflow-x-auto my-4">
+        <table class="w-full text-left border-collapse border border-border text-sm">
+          <thead class="bg-muted">
+            <tr><th class="p-3 border border-border">Category</th><th class="p-3 border border-border">Height (PMT)</th><th class="p-3 border border-border">Running (PST)</th><th class="p-3 border border-border">Jumps (PST)</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="p-3 border border-border font-semibold">Male (up to 35 yrs)</td><td class="p-3 border border-border"><strong>5'7" (170.2 cm)</strong></td><td class="p-3 border border-border"><strong>1600m in 6m 30s</strong></td><td class="p-3 border border-border">LJ 3.80m · HJ 1.10m</td></tr>
+            <tr><td class="p-3 border border-border font-semibold">Female (up to 35 yrs)</td><td class="p-3 border border-border"><strong>5'2" (157.5 cm)</strong></td><td class="p-3 border border-border"><strong>800m in 4m 30s</strong></td><td class="p-3 border border-border">LJ 3.00m · HJ 0.95m</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>3. Written Syllabus — Paper I (Merit) &amp; Paper II (Punjabi Qualifying)</h2>
+      <ul>
+        <li><strong>Paper I (100 Qs / 100 Marks · 2 hrs · Zero Negative Marking):</strong> General Awareness (35), Quantitative Aptitude (20), Mental Ability &amp; Logical Reasoning (20), English Language (10), Punjabi Language (10), Digital Literacy (5).</li>
+        <li><strong>Paper II (50 Qs / 50 Marks · 1 hr · Zero Negative Marking):</strong> Matric-level <strong>Punjabi qualifying test</strong> — minimum <strong>50% (25/50)</strong> required. Marks do not count toward final merit, but failing disqualifies Paper I.</li>
+      </ul>
+
+      <h2>4. ਪੰਜਾਬੀ ਸਾਰ (Punjabi Quick Summary)</h2>
+      <ul>
+        <li><strong>ਫੋਟੋ / ਦਸਤਖ਼ਤ:</strong> ਤਾਜ਼ਾ ਰੰਗਦਾਰ ਪਾਸਪੋਰਟ ਫੋਟੋ (ਸਫੈਦ ਬੈਕਗ੍ਰਾਊਂਡ, 20–50 KB JPG; ਕੁਝ ਸਾਈਕਲਾਂ ਵਿੱਚ 80–200 KB) ਅਤੇ ਦਸਤਖ਼ਤ 10–20 KB JPG।</li>
+        <li><strong>ਲੰਬਾਈ (PMT):</strong> ਪੁਰਸ਼ 5 ਫੁੱਟ 7 ਇੰਚ (170.2 ਸੈ.ਮੀ.) · ਮਹਿਲਾ 5 ਫੁੱਟ 2 ਇੰਚ (157.5 ਸੈ.ਮੀ.)।</li>
+        <li><strong>ਦੌੜ (PST):</strong> ਪੁਰਸ਼ 1600 ਮੀਟਰ (6:30 ਮਿੰਟ) · ਮਹਿਲਾ 800 ਮੀਟਰ (4:30 ਮਿੰਟ)।</li>
+        <li><strong>ਵੈਕੈਂਸੀ:</strong> ਨਵੀਂ ਭਰਤੀ ਦੀ ਸਹੀ ਮਿਤੀ ਅਤੇ ਪੋਸਟਾਂ ਲਈ ਸਿਰਫ਼ <code>punjabpolice.gov.in</code> ਹੀ ਚੈੱਕ ਕਰੋ।</li>
+      </ul>
+    `
+  },
+  {
+    slug: "haryana-police-constable-hssc-photo-signature-height-2-5km-running-cet-guide",
+    title: "Haryana Police Constable (HSSC) Guide: Photo/Signature Size, Height, 2.5 km Running, CET Written & Age Limit (EN/HI)",
+    title_hi: "हरियाणा पुलिस कांस्टेबल (HSSC) गाइड: फोटो/साइन साइज, ऊंचाई, 2.5 किमी दौड़, CET सिलेबस और आयु सीमा",
+    metaTitle: "Haryana Police Constable HSSC: Photo 20–50 KB, Height 170, 2.5 km Time & CET Guide (EN/HI)",
+    metaTitle_hi: "हरियाणा पुलिस कांस्टेबल (HSSC): फोटो साइज, ऊंचाई 170 सेमी, 2.5 किमी दौड़ व CET सिलेबस",
+    metaDescription: "Complete EN/HI HSSC Haryana Police Constable guide: photo (20–50 KB) & signature (10–20 KB) specs, height 170/158 cm & chest 83–87 cm, 2.5 km running (12 min), Group-C CET written syllabus, vacancy benchmark & age limit (18–25).",
+    metaDescription_hi: "हरियाणा पुलिस कांस्टेबल (HSSC) संपूर्ण गाइड: फोटो (20–50 KB) व हस्ताक्षर (10–20 KB), ऊंचाई/छाती (PMT), 2.5 किमी दौड़ समय (12 मिनट), CET लिखित सिलेबस, वैकेंसी व आयु सीमा (18–25 वर्ष)।",
+    excerpt: "Bilingual EN/HI blueprint for HSSC Haryana Police Constable (hssc.gov.in): verified photo (20–50 KB) & signature (10–20 KB) specs, PMT height/chest, PST 2.5 km running time, Group-C CET written syllabus, ~5,500 benchmark vacancies & age limit.",
+    excerpt_hi: "HSSC हरियाणा पुलिस कांस्टेबल (hssc.gov.in) हिंदी और अंग्रेज़ी गाइड: फोटो (20–50 KB) व हस्ताक्षर (10–20 KB), ऊंचाई/छाती, 2.5 किमी दौड़ समय (12 मिनट), CET लिखित सिलेबस, वैकेंसी और आयु सीमा (18–25)।",
+    category: "Exam Guides",
+    country: "IN",
+    publishDate: "2026-12-29",
+    lastUpdated: "2026-12-29",
+    author: "SignResize Editorial Team",
+    authorRole: "Exam Specification Research Desk",
+    readTime: "5 min read",
+    tags: [
+      "HSSC Constable Photo Signature Size",
+      "Haryana Police Height Chest",
+      "Haryana Police Running 2.5 km Time",
+      "Haryana Police CET Written Syllabus",
+      "Haryana Police Age Limit",
+      "हरियाणा पुलिस कांस्टेबल"
+    ],
+    relatedExamPreset: "haryana-police-photo",
+    guideTool: {
+      href: "/haryana-police-constable-photo-signature-resize/",
+      label: "HSSC Haryana Police Photo & Signature Resizer (20–50 / 10–20 KB)",
+      buttonText: "Open Haryana Police Resizer →",
+      stickyButtonText: "Resize HSSC Photo/Sign →"
+    },
+    quickFacts: [
+      { label: "Board / Portal", value: "HSSC (hssc.gov.in) — Group-C CET" },
+      { label: "Photo / Signature", value: "Photo 20–50 KB · Sign 10–20 KB JPG" },
+      { label: "Height (PMT)", value: "170 cm M (Gen) / 168 cm Res. · 158 cm F (Gen) / 156 cm Res." },
+      { label: "Running (PST)", value: "Male 2.5 km (12 min) · Female 1 km (6 min) · ESM 1 km (5 min)" },
+      { label: "Age Limit", value: "18–25 yrs (Gen/EWS) · +5 yrs Haryana reserved relaxation" }
+    ],
+    quickFacts_hi: [
+      { label: "बोर्ड / पोर्टल", value: "HSSC (hssc.gov.in) — ग्रुप-C CET" },
+      { label: "फोटो / हस्ताक्षर", value: "फोटो 20–50 KB · साइन 10–20 KB JPG" },
+      { label: "ऊंचाई (PMT)", value: "पुरुष 170 सेमी (आरक्षित 168) · महिला 158 सेमी (आरक्षित 156)" },
+      { label: "दौड़ (PST)", value: "पुरुष 2.5 किमी (12 मि.) · महिला 1 किमी (6 मि.) · पूर्व सैनिक 1 किमी (5 मि.)" },
+      { label: "आयु सीमा", value: "18–25 वर्ष (सामान्य/EWS) · हरियाणा आरक्षित वर्ग को 5 वर्ष छूट" }
+    ],
+    faqs: [
+      {
+        question: "What is the HSSC Haryana Police Constable photo and signature size?",
+        answer: "Photo: 20–50 KB JPG (200×230 px / 3.5×4.5 cm default, plain white/light background, ~70–80% face coverage). Signature: 10–20 KB JPG (140×60 px / 3.5×1.5 cm default, black or dark blue ink on plain white paper). Verify the live CET/Advt upload screen before final submit."
+      },
+      {
+        question: "What is the Haryana Police running 2.5 km time for male and female?",
+        answer: "Male (GD / GRP): 2.5 km in 12 minutes. Female: 1 km in 6 minutes. Ex-Servicemen: 1 km in 5 minutes. PST is strictly qualifying."
+      },
+      {
+        question: "Is HSSC Group-C CET mandatory for Haryana Police Constable?",
+        answer: "Yes. Candidates must qualify the HSSC Group-C Common Eligibility Test (CET) and pass 10+2 (with Hindi or Sanskrit up to Matric/10th) to apply."
+      },
+      {
+        question: "हरियाणा पुलिस कांस्टेबल की आयु सीमा और वैकेंसी कितनी होती है?",
+        answer: "सामान्य/EWS आयु सीमा 18 से 25 वर्ष है (हरियाणा के आरक्षित वर्ग SC/BC-A/BC-B/EWS को राज्य नियमों अनुसार 5 वर्ष तक छूट)। हालिया बेंचमार्क भर्ती में ~5,500 पद (4,500 पुरुष GD, 600 महिला GD, 400 पुरुष GRP) थे — नई भर्ती की पुष्टि केवल hssc.gov.in पर करें।"
+      }
+    ],
+    contentHtml: `
+      <p><strong>Haryana Staff Selection Commission (HSSC — <code>hssc.gov.in</code>)</strong> conducts <strong>Haryana Police Constable (GD &amp; GRP)</strong> recruitment through the <strong>Group-C Common Eligibility Test (CET)</strong> framework. Below are the standard HSSC photo/signature specs, PMT height/chest, PST 2.5 km running time, Knowledge Test syllabus, age limit, and vacancy overview.</p>
+
+      <h2>1. HSSC Constable Photo &amp; Signature Size</h2>
+      <ul>
+        <li><strong>Photograph:</strong> <strong>200 × 230 px</strong> (3.5 × 4.5 cm), <strong>20 KB – 50 KB JPG</strong>, plain white/light background, ~70–80% face visible, no caps or dark glasses.</li>
+        <li><strong>Signature:</strong> <strong>140 × 60 px</strong> (3.5 × 1.5 cm), <strong>10 KB – 20 KB JPG</strong>, black or dark blue ink on plain unruled white paper (running hand).</li>
+      </ul>
+      <p>Resize both instantly in our combined <a href="/haryana-police-constable-photo-signature-resize/">Haryana Police Constable Photo &amp; Signature Resizer</a>.</p>
+
+      <h2>2. Physical Measurement Test (PMT — Qualifying Only)</h2>
+      <div class="overflow-x-auto my-4">
+        <table class="w-full text-left border-collapse border border-border text-sm">
+          <thead class="bg-muted">
+            <tr>
+              <th class="p-3 border border-border">Category</th>
+              <th class="p-3 border border-border">Height</th>
+              <th class="p-3 border border-border">Chest (Male Only · 4 cm exp.)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="p-3 border border-border font-semibold">Male — General</td><td class="p-3 border border-border"><strong>170 cm</strong></td><td class="p-3 border border-border">83 cm – 87 cm</td></tr>
+            <tr><td class="p-3 border border-border font-semibold">Male — Reserved (Haryana)</td><td class="p-3 border border-border">168 cm</td><td class="p-3 border border-border">81 cm – 85 cm</td></tr>
+            <tr><td class="p-3 border border-border font-semibold">Female — General</td><td class="p-3 border border-border"><strong>158 cm</strong></td><td class="p-3 border border-border">N/A</td></tr>
+            <tr><td class="p-3 border border-border font-semibold">Female — Reserved (Haryana)</td><td class="p-3 border border-border">156 cm</td><td class="p-3 border border-border">N/A</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>3. Physical Screening Test (PST — Running Time, Qualifying Only)</h2>
+      <ul>
+        <li><strong>Male (GD / GRP):</strong> <strong>2.5 km in 12 minutes</strong></li>
+        <li><strong>Female (GD):</strong> <strong>1 km in 6 minutes</strong></li>
+        <li><strong>Ex-Servicemen:</strong> <strong>1 km in 5 minutes</strong></li>
+      </ul>
+
+      <h2>4. CET Prerequisite &amp; Written Knowledge Test Syllabus</h2>
+      <ul>
+        <li><strong>Eligibility:</strong> <strong>10+2 pass</strong> + Hindi or Sanskrit up to Matric (10th) + <strong>HSSC Group-C CET qualified</strong>.</li>
+        <li><strong>Written Exam (OMR · 90 min):</strong> ~<strong>97 marks</strong> Knowledge Test (+ up to <strong>3 bonus marks</strong> for NCC certificates). No standard negative marking (check active notice for 5th-option unattempted bubble rule).</li>
+        <li><strong>Syllabus Subjects:</strong> Haryana GK, General Studies, General Science, Current Affairs, Numerical Ability, Reasoning &amp; Mental Aptitude, Computer Knowledge (MS Office/Internet/Hardware), and basic Agriculture &amp; Animal Husbandry.</li>
+      </ul>
+
+      <h2>5. Age Limit &amp; Vacancy Overview</h2>
+      <ul>
+        <li><strong>Age Limit:</strong> <strong>18–25 years</strong> (General/EWS); up to <strong>+5 years relaxation</strong> for bonafide Haryana SC, BC-A, BC-B, and EWS candidates per state rules.</li>
+        <li><strong>Vacancy Benchmark:</strong> Recent cycles notify around <strong>5,500 posts</strong> (4,500 Male GD, 600 Female GD, 400 Male GRP). Always verify active advertisements directly on <code>hssc.gov.in</code>.</li>
+      </ul>
+    `,
+    contentHtml_hi: `
+      <p><strong>हरियाणा कर्मचारी चयन आयोग (HSSC — <code>hssc.gov.in</code>)</strong> द्वारा <strong>हरियाणा पुलिस कांस्टेबल (GD एवं GRP)</strong> भर्ती <strong>ग्रुप-C CET</strong> के अंतर्गत आयोजित की जाती है। नीचे फोटो/हस्ताक्षर साइज, ऊंचाई/छाती (PMT), 2.5 किमी दौड़ समय (PST), लिखित सिलेबस, आयु सीमा और वैकेंसी की पूरी जानकारी हिंदी में दी गई है।</p>
+
+      <h2>1. HSSC कांस्टेबल फोटो व हस्ताक्षर साइज</h2>
+      <ul>
+        <li><strong>फोटो:</strong> <strong>200 × 230 px</strong> (3.5 × 4.5 सेमी), <strong>20 KB से 50 KB JPG</strong>, सफेद/हल्का बैकग्राउंड, चेहरा 70–80% स्पष्ट, टोपी या गहरे चश्मे न हों।</li>
+        <li><strong>हस्ताक्षर:</strong> <strong>140 × 60 px</strong> (3.5 × 1.5 सेमी), <strong>10 KB से 20 KB JPG</strong>, सादे सफेद कागज पर काली या गहरी नीली स्याही से रनिंग हैंडराइटिंग।</li>
+      </ul>
+      <p>दोनों फाइलें तुरंत तैयार करें: <a href="/haryana-police-constable-photo-signature-resize/">हरियाणा पुलिस कांस्टेबल फोटो व हस्ताक्षर रिसाइज़र →</a></p>
+
+      <h2>2. शारीरिक माप परीक्षण (PMT — केवल क्वालीफाइंग)</h2>
+      <div class="overflow-x-auto my-4">
+        <table class="w-full text-left border-collapse border border-border text-sm">
+          <thead class="bg-muted">
+            <tr>
+              <th class="p-3 border border-border">वर्ग (Category)</th>
+              <th class="p-3 border border-border">ऊंचाई (Height)</th>
+              <th class="p-3 border border-border">छाती (केवल पुरुष · 4 सेमी फुलाव)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="p-3 border border-border font-semibold">पुरुष — सामान्य (General)</td><td class="p-3 border border-border"><strong>170 सेमी</strong></td><td class="p-3 border border-border">83 सेमी – 87 सेमी</td></tr>
+            <tr><td class="p-3 border border-border font-semibold">पुरुष — आरक्षित (हरियाणा)</td><td class="p-3 border border-border">168 सेमी</td><td class="p-3 border border-border">81 सेमी – 85 सेमी</td></tr>
+            <tr><td class="p-3 border border-border font-semibold">महिला — सामान्य (General)</td><td class="p-3 border border-border"><strong>158 सेमी</strong></td><td class="p-3 border border-border">लागू नहीं</td></tr>
+            <tr><td class="p-3 border border-border font-semibold">महिला — आरक्षित (हरियाणा)</td><td class="p-3 border border-border">156 सेमी</td><td class="p-3 border border-border">लागू नहीं</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>3. शारीरिक दौड़ परीक्षा (PST — केवल क्वालीफाइंग)</h2>
+      <ul>
+        <li><strong>पुरुष (GD / GRP):</strong> <strong>2.5 किमी दौड़ — 12 मिनट</strong></li>
+        <li><strong>महिला (GD):</strong> <strong>1 किमी दौड़ — 6 मिनट</strong></li>
+        <li><strong>पूर्व सैनिक (Ex-Servicemen):</strong> <strong>1 किमी दौड़ — 5 मिनट</strong></li>
+      </ul>
+
+      <h2>4. CET पात्रता व लिखित परीक्षा (Knowledge Test) सिलेबस</h2>
+      <ul>
+        <li><strong>योग्यता:</strong> <strong>12वीं (10+2) पास</strong> + 10वीं स्तर तक हिंदी या संस्कृत विषय + <strong>HSSC ग्रुप-C CET उत्तीर्ण</strong>।</li>
+        <li><strong>लिखित परीक्षा (OMR · 90 मिनट):</strong> ~<strong>97 अंक</strong> (+ NCC सर्टिफिकेट के अधिकतम <strong>3 बोनस अंक</strong>)। सामान्यतः नेगेटिव मार्किंग नहीं (खाली प्रश्न के 5वें विकल्प नियम के लिए सक्रिय नोटिफिकेशन देखें)।</li>
+        <li><strong>मुख्य विषय:</strong> हरियाणा सामान्य ज्ञान (GK), सामान्य अध्ययन (GS), विज्ञान, करंट अफेयर्स, गणित, रीजनिंग, कंप्यूटर ज्ञान (MS Office/इंटरनेट), तथा कृषि एवं पशुपालन (Agriculture &amp; Animal Husbandry)।</li>
+      </ul>
+
+      <h2>5. आयु सीमा व वैकेंसी विवरण</h2>
+      <ul>
+        <li><strong>आयु सीमा:</strong> <strong>18 से 25 वर्ष</strong> (सामान्य/EWS); हरियाणा के आरक्षित वर्ग (SC, BC-A, BC-B, EWS) को राज्य नियमों अनुसार <strong>5 वर्ष तक छूट</strong>।</li>
+        <li><strong>वैकेंसी बेंचमार्क:</strong> हालिया बेंचमार्क भर्ती में लगभग <strong>5,500 पद</strong> (4,500 पुरुष GD, 600 महिला GD, 400 पुरुष GRP) अधिसूचित थे। नई भर्ती व तिथियों के लिए केवल <code>hssc.gov.in</code> देखें।</li>
+      </ul>
+    `
+  },
+  {
+    slug: "rajasthan-police-constable-5km-running-height-chest-syllabus-sso-photo-guide",
+    title: "Rajasthan Police Constable Guide: SSO Photo (50–100 KB), 5 km Running Time, Height/Chest, Syllabus & 2027 Status",
+    metaTitle: "Rajasthan Police Constable: SSO Photo 50–100 KB, 5 km Time, Height/Chest & Syllabus",
+    metaDescription: "Complete Rajasthan Police Constable guide: verified SSO photo (50–100 KB) & signature (20–50 KB) specs, 5 km running time (25/35 min), height 168 cm & chest 81–86 cm, 150-mark syllabus, CET requirement, age limit & 2027 vacancy status.",
+    excerpt: "Everything for Rajasthan Police Constable prep in one page: verified sso.rajasthan.gov.in photo (50–100 KB) & signature (20–50 KB) specs, 5 km running time, PST height/chest, 150-mark written syllabus, age limit & 2027 vacancy status.",
+    category: "Exam Guides",
+    country: "IN",
+    publishDate: "2026-12-29",
+    lastUpdated: "2026-12-29",
+    author: "SignResize Editorial Team",
+    authorRole: "Exam Specification Research Desk",
+    readTime: "5 min read",
+    tags: [
+      "Rajasthan Police Constable Photo Size",
+      "Rajasthan Police 5 km Running Time",
+      "Rajasthan Police Height Chest",
+      "Rajasthan Police Syllabus",
+      "Rajasthan Police Vacancy 2027"
+    ],
+    relatedExamPreset: "rajasthan-police-photo",
+    guideTool: {
+      href: "/rajasthan-police-constable-photo-signature-resize/",
+      label: "Rajasthan Police SSO Photo & Signature Resizer (50–100 / 20–50 KB)",
+      buttonText: "Open Rajasthan Police Resizer →",
+      stickyButtonText: "Resize SSO Photo/Sign →"
+    },
+    quickFacts: [
+      { label: "Portal", value: "sso.rajasthan.gov.in / police.rajasthan.gov.in" },
+      { label: "Photo / Sign", value: "Photo 50–100 KB · Sign 20–50 KB JPG" },
+      { label: "5 km Running", value: "Male 25 min · Female 35 min · Ex-Servicemen 30 min" },
+      { label: "Height / Chest", value: "168 cm M (81–86 cm chest) · 152 cm F" },
+      { label: "Written Exam", value: "150 Qs / 150 Marks · 2 hrs · −0.25 negative" }
+    ],
+    faqs: [
+      {
+        question: "What is the Rajasthan Police Constable photo and signature size on SSO portal?",
+        answer: "Standard SSO Rajasthan (sso.rajasthan.gov.in) upload limits are: Photo 350×450 px (3.5×4.5 cm), 50–100 KB JPG, plain white/light background; Signature 280×80 px, 20–50 KB JPG, black or dark blue ink in running handwriting (no ALL CAPS)."
+      },
+      {
+        question: "What is the Rajasthan Police 5 km running time for male and female candidates?",
+        answer: "Male candidates: 5 km in 25 minutes. Female candidates: 5 km in 35 minutes. Ex-Servicemen and Sahariya/TSP SC-ST candidates: 5 km in 30 minutes."
+      },
+      {
+        question: "What is the Rajasthan Police Constable written syllabus and negative marking?",
+        answer: "150 objective MCQs for 150 marks in 2 hours (0.25 negative marking): Reasoning & Basic Computer Knowledge (60 marks), GK/Science/Current Affairs/Women & Children Rights (45 marks), and Rajasthan History/Culture/Geography/Polity/Economy (45 marks)."
+      },
+      {
+        question: "What is the Rajasthan Police Constable vacancy 2027 status?",
+        answer: "As of December 2026, always verify official 2027 recruitment dates and post counts exclusively on police.rajasthan.gov.in and sso.rajasthan.gov.in. We do not invent notification dates or vacancies."
+      }
+    ],
+    contentHtml: `
+      <p>Applications for <strong>Rajasthan Police Constable</strong> are submitted through the <strong>Rajasthan Single Sign-On (SSO) portal (<code>sso.rajasthan.gov.in</code>)</strong>, with official notices published on <strong><code>police.rajasthan.gov.in</code></strong>. Below are the verified SSO upload specs, 5 km running timings, PST height/chest, 150-mark syllabus, age limit, and 2027 vacancy status.</p>
+
+      <h2>1. SSO Rajasthan Photo &amp; Signature Size</h2>
+      <ul>
+        <li><strong>Passport Photo:</strong> <strong>350 × 450 px</strong> (3.5 × 4.5 cm), <strong>50 KB – 100 KB JPG</strong>, plain white/light background, recent, no caps or dark glasses.</li>
+        <li><strong>Signature:</strong> <strong>280 × 80 px</strong>, <strong>20 KB – 50 KB JPG</strong>, black or dark blue ballpoint ink on plain white paper (running hand, no block capitals).</li>
+      </ul>
+      <p>Prepare both files instantly using our combined <a href="/rajasthan-police-constable-photo-signature-resize/">Rajasthan Police Constable Photo &amp; Signature Resizer</a>.</p>
+
+      <h2>2. Physical Efficiency (PET) — 5 km Running Time</h2>
+      <div class="overflow-x-auto my-4">
+        <table class="w-full text-left border-collapse border border-border text-sm">
+          <thead class="bg-muted">
+            <tr>
+              <th class="p-3 border border-border">Category</th>
+              <th class="p-3 border border-border">Distance</th>
+              <th class="p-3 border border-border">Time Limit</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="p-3 border border-border font-semibold">Male (General)</td><td class="p-3 border border-border">5 km</td><td class="p-3 border border-border font-semibold">25 Minutes</td></tr>
+            <tr><td class="p-3 border border-border font-semibold">Female (General)</td><td class="p-3 border border-border">5 km</td><td class="p-3 border border-border font-semibold">35 Minutes</td></tr>
+            <tr><td class="p-3 border border-border font-semibold">Ex-Servicemen / Sahariya (TSP SC-ST)</td><td class="p-3 border border-border">5 km</td><td class="p-3 border border-border font-semibold">30 Minutes</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>3. Physical Standards (PST) — Height &amp; Chest</h2>
+      <ul>
+        <li><strong>Height:</strong> Male (General area) <strong>168 cm</strong> (relaxation for Sahariya/TSP areas); Female (General area) <strong>152 cm</strong>.</li>
+        <li><strong>Chest (Male only):</strong> <strong>81 cm unexpanded / 86 cm expanded</strong> (minimum <strong>5 cm expansion</strong>).</li>
+        <li><strong>Weight (Female only):</strong> Minimum <strong>47.5 kg</strong> (check active notice PDF).</li>
+      </ul>
+
+      <h2>4. Written Exam Syllabus (150 Marks · 2 Hours · −0.25 Negative Marking)</h2>
+      <ul>
+        <li><strong>Logical Ability, Reasoning &amp; Basic Computer Knowledge:</strong> 60 Questions / 60 Marks</li>
+        <li><strong>GK, General Science, Current Affairs &amp; Rights of Women/Children:</strong> 45 Questions / 45 Marks</li>
+        <li><strong>Rajasthan History, Culture, Art, Geography, Polity &amp; Economy:</strong> 45 Questions / 45 Marks</li>
+        <li><strong>CET Prerequisite:</strong> Non-RAC District Police/Telecom Constable posts generally require qualifying the <strong>Rajasthan CET (Senior Secondary Level)</strong>.</li>
+      </ul>
+
+      <h2>5. Age Limit, Qualification &amp; 2027 Vacancy Status</h2>
+      <ul>
+        <li><strong>Age Limit:</strong> Standard General (UR) bracket is typically <strong>18–23/24 years</strong> (verify exact DOB cutoff in active notice), with state relaxations for SC/ST/OBC/MBC/EWS and Women candidates (often +5 to +10 years).</li>
+        <li><strong>Education:</strong> Class 12th (District Police/Intelligence), Class 10th (RAC/MBC Battalion), Class 12th with Physics &amp; Maths/CS (Police Telecom).</li>
+        <li><strong>Vacancy 2027 Status:</strong> Monitor <code>police.rajasthan.gov.in</code> and <code>sso.rajasthan.gov.in</code> for official 2027 recruitment dates and district-wise post counts — we do not invent dates or vacancies.</li>
+      </ul>
+    `
+  },
+  {
+    slug: "bihar-police-constable-physical-test-marks-running-height-chest-csbc-guide",
+    title: "Bihar Police Constable Physical Test Marks (100 Marks), Running 1.6 km, Height 165 & CSBC Photo/Sign Guide (EN/HI)",
+    metaTitle: "Bihar Police Constable Physical Test Marks, 1.6 km Running, Height 165 & CSBC 15–25 KB Guide (EN/HI)",
+    metaDescription: "Bilingual EN/HI guide for CSBC Bihar Police Constable: 100-mark PET chart (1.6 km running 50, Gola Fek 25, High Jump 25), height 165 cm & chest 81–86 cm, written syllabus (30% qualifying), age limit, 2027 vacancy status, CSBC admit card & 15–25 KB photo/Hindi/EN signature specs.",
+    excerpt: "Complete bilingual (English & Hindi) CSBC Bihar Police Constable guide: verified 15–25 KB photo + dual Hindi/English signature rules, 100-mark PET scoring tables, PST height/chest, qualifying syllabus, age limit, CSBC admit card steps & 2027 vacancy update.",
+    category: "Exam Guides",
+    country: "IN",
+    publishDate: "2026-12-29",
+    lastUpdated: "2026-12-29",
+    author: "SignResize Editorial Team",
+    authorRole: "Exam Specification Research Desk",
+    readTime: "6 min read",
+    tags: [
+      "Bihar Police Constable Physical Test Marks",
+      "Bihar Police Running 1.6 km Time",
+      "Bihar Police Height 165 Chest",
+      "CSBC Photo Signature 15 to 25 KB",
+      "Bihar Police Vacancy 2027"
+    ],
+    relatedExamPreset: "bihar-police-photo",
+    guideTool: {
+      href: "/bihar-police-constable-photo-signature-resize/",
+      label: "CSBC Bihar Police Combined Photo & Hindi/EN Signature Resizer (15–25 KB)",
+      buttonText: "Open Bihar Police Resizer →",
+      stickyButtonText: "Resize CSBC Photo/Sign →"
+    },
+    quickFacts: [
+      { label: "Board / Portal", value: "CSBC (csbc.bihar.gov.in) — NOT BPSSC" },
+      { label: "Photo & Dual Sign", value: "Photo 15–25 KB · Hindi & EN Sign 15–25 KB each" },
+      { label: "PET Total Marks", value: "100 Marks (Merit based purely on PET)" },
+      { label: "Written Exam", value: "100 Marks OMR — Qualifying only (30% min)" },
+      { label: "Vacancy 2027", value: "Not officially notified yet (monitor csbc.bihar.gov.in)" }
+    ],
+    faqs: [
+      {
+        question: "What is the Bihar Police Constable photo and signature size on CSBC?",
+        answer: "CSBC (csbc.bihar.gov.in) typically requires a recent color passport photo (15–25 KB JPG, plain white background, taken within 2 months) and two separate signatures — English and Hindi — each 15–25 KB JPG (140×60 px default, black/blue ink). Always verify the live advertisement PDF as older cycles occasionally allow up to 50 KB."
+      },
+      {
+        question: "Bihar Police Constable me running 1.6 km kitne minute me nikalna hota hai (PET marks)?",
+        answer: "Male 1.6 km: under 5:00 min = 50 marks, 5:00–5:20 = 40, 5:20–5:40 = 30, 5:40–6:00 = 20, over 6:00 = fail. Female 1 km: under 4:00 min = 50 marks, 4:00–4:20 = 40, 4:20–4:40 = 30, 4:40–5:00 = 20, over 5:00 = fail."
+      },
+      {
+        question: "Bihar Police Constable vacancy 2027 kab aayegi?",
+        answer: "दिसंबर 2026 तक CSBC (csbc.bihar.gov.in) ने 2027 नई सिपाही भर्ती का कोई आधिकारिक नोटिफिकेशन जारी नहीं किया है। मीडिया रिपोर्ट्स में ~20,000–22,000 पदों की चर्चा है, लेकिन सही तिथि केवल आधिकारिक वेबसाइट पर ही जारी होगी।"
+      },
+      {
+        question: "How is the CSBC Bihar Police merit list prepared?",
+        answer: "Written exam (100 marks) is strictly qualifying (30% minimum required). Final merit list is prepared 100% from the 100-mark Physical Efficiency Test (PET): Running (50) + Shot Put/Gola Fek (25) + High Jump (25)."
+      }
+    ],
+    contentHtml: `
+      <p><strong>Central Selection Board of Constable (CSBC — <code>csbc.bihar.gov.in</code>)</strong> conducts <strong>Bihar Police Constable (Sipahi)</strong> recruitment. Note: <strong>BPSSC</strong> conducts Sub-Inspector (SI/Daroga), not Constable. This bilingual (<strong>English &amp; Hindi</strong>) guide covers verified CSBC upload specs, the full <strong>100-mark Physical Efficiency Test (PET)</strong> scoring chart, PST height/chest, qualifying written syllabus, age limit, CSBC admit card, and 2027 vacancy status.</p>
+
+      <h2>1. CSBC Photo &amp; Dual Signature Size (फोटो और हिंदी/अंग्रेज़ी हस्ताक्षर साइज़)</h2>
+      <ul>
+        <li><strong>Photograph (पासपोर्ट फोटो):</strong> Color JPG, <strong>15 KB – 25 KB</strong> (recent within 2 months, plain white/light background, no cap or dark glasses; some older cycles allow up to 50 KB — confirm your live form).</li>
+        <li><strong>English Signature (अंग्रेज़ी हस्ताक्षर):</strong> Separate JPG, <strong>15 KB – 25 KB</strong>, <strong>140 × 60 px</strong>, black or blue ballpoint ink on plain white paper (no block capitals).</li>
+        <li><strong>Hindi Signature (हिंदी हस्ताक्षर):</strong> Separate JPG, <strong>15 KB – 25 KB</strong>, <strong>140 × 60 px</strong>, Devanagari running handwriting on plain white paper.</li>
+      </ul>
+      <p>Use the combined <a href="/bihar-police-constable-photo-signature-resize/">CSBC Bihar Police Photo &amp; Signature Resizer</a> to prepare all three files inside 15–25 KB in seconds.</p>
+
+      <h2>2. Physical Standards Test — PST (शारीरिक मापदंड · केवल अर्हक / Qualifying)</h2>
+      <div class="overflow-x-auto my-4">
+        <table class="w-full text-left border-collapse border border-border text-sm">
+          <thead class="bg-muted">
+            <tr>
+              <th class="p-3 border border-border">Category (वर्ग)</th>
+              <th class="p-3 border border-border">Height (ऊंचाई)</th>
+              <th class="p-3 border border-border">Chest (सीना — केवल पुरुष)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="p-3 border border-border font-semibold">Gen / BC Male</td>
+              <td class="p-3 border border-border"><strong>165 cm</strong></td>
+              <td class="p-3 border border-border">81 cm – 86 cm (min 5 cm expansion)</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">EBC Male</td>
+              <td class="p-3 border border-border">160 cm</td>
+              <td class="p-3 border border-border">81 cm – 86 cm (min 5 cm expansion)</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">SC / ST Male</td>
+              <td class="p-3 border border-border">160 cm</td>
+              <td class="p-3 border border-border">79 cm – 84 cm (min 5 cm expansion)</td>
+            </tr>
+            <tr>
+              <td class="p-3 border border-border font-semibold">All Female (सभी महिलाएं)</td>
+              <td class="p-3 border border-border">155 cm</td>
+              <td class="p-3 border border-border">N/A (Min weight: <strong>48 kg</strong>)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>3. Physical Efficiency Test — PET 100 Marks (शारीरिक दक्षता परीक्षा अंक तालिका)</h2>
+      <p>Bihar Police Constable की <strong>फाइनल मेरिट लिस्ट पूरी तरह PET के 100 अंकों</strong> (Running 50 + Shot Put 25 + High Jump 25) पर बनती है:</p>
+
+      <h3>A. Running / दौड़ (Maximum 50 Marks)</h3>
+      <div class="overflow-x-auto my-4">
+        <table class="w-full text-left border-collapse border border-border text-sm">
+          <thead class="bg-muted">
+            <tr>
+              <th class="p-3 border border-border">Male (पुरुष — 1.6 km)</th>
+              <th class="p-3 border border-border">Female (महिला — 1 km)</th>
+              <th class="p-3 border border-border">Marks (अंक)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="p-3 border border-border">Under 5:00 min</td><td class="p-3 border border-border">Under 4:00 min</td><td class="p-3 border border-border font-semibold">50</td></tr>
+            <tr><td class="p-3 border border-border">5:00 to 5:20 min</td><td class="p-3 border border-border">4:00 to 4:20 min</td><td class="p-3 border border-border font-semibold">40</td></tr>
+            <tr><td class="p-3 border border-border">5:20 to 5:40 min</td><td class="p-3 border border-border">4:20 to 4:40 min</td><td class="p-3 border border-border font-semibold">30</td></tr>
+            <tr><td class="p-3 border border-border">5:40 to 6:00 min</td><td class="p-3 border border-border">4:40 to 5:00 min</td><td class="p-3 border border-border font-semibold">20</td></tr>
+            <tr><td class="p-3 border border-border">Over 6:00 min</td><td class="p-3 border border-border">Over 5:00 min</td><td class="p-3 border border-border text-red-600 font-semibold">Fail / असफल</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>B. Shot Put / गोला फेंक (Maximum 25 Marks)</h3>
+      <ul>
+        <li><strong>Male (16 lb shot, min 16 ft):</strong> 16–17 ft (9 marks), 17–18 ft (13), 18–19 ft (17), 19–20 ft (21), above 20 ft (<strong>25 marks</strong>). Under 16 ft = Fail.</li>
+        <li><strong>Female (12 lb shot, min 12 ft):</strong> 12–13 ft (9 marks), 13–14 ft (13), 14–15 ft (17), 15–16 ft (21), above 16 ft (<strong>25 marks</strong>). Under 12 ft = Fail.</li>
+      </ul>
+
+      <h3>C. High Jump / ऊंची कूद (Maximum 25 Marks)</h3>
+      <ul>
+        <li><strong>Male (min 4 ft):</strong> 4 ft (13 marks), 4 ft 4 in (17), 4 ft 8 in (21), 5 ft (<strong>25 marks</strong>). Under 4 ft = Fail.</li>
+        <li><strong>Female (min 3 ft):</strong> 3 ft (13 marks), 3 ft 4 in (17), 3 ft 8 in (21), 4 ft (<strong>25 marks</strong>). Under 3 ft = Fail.</li>
+      </ul>
+
+      <h2>4. Written Syllabus, Age Limit, CSBC Admit Card &amp; 2027 Vacancy</h2>
+      <ul>
+        <li><strong>Written Exam Syllabus (Qualifying · 30% min):</strong> OMR-based 100 marks (Class 10–12 level) covering <strong>Hindi, English, Mathematics, Social Science</strong> (History, Geography, Civics, Economics), <strong>Science</strong> (Physics, Chemistry, Biology), and <strong>GK &amp; Current Affairs</strong>. Written scores are NOT added to final merit.</li>
+        <li><strong>Age Limit (आयु सीमा):</strong> Gen/UR Male &amp; Female: <strong>18–25 yrs</strong> · BC/EBC Male: <strong>18–27 yrs</strong> · BC/EBC Female: <strong>18–28 yrs</strong> · SC/ST Male &amp; Female: <strong>18–30 yrs</strong> (Home Guard / category relaxations as per official CSBC rules).</li>
+        <li><strong>CSBC Admit Card (एडमिट कार्ड):</strong> Download from <code>csbc.bihar.gov.in</code> using your Registration ID / Mobile Number and Date of Birth; carry printed copy + original photo ID (Aadhaar/Voter ID/DL/Passport).</li>
+        <li><strong>Vacancy 2027 Kab Aayegi?:</strong> <em>Status as of December 2026:</em> CSBC has <strong>not</strong> published an official notification date for Bihar Police Constable 2027 yet. Media reports mention ~20,000–22,000+ expected vacancies, but always verify directly on <code>csbc.bihar.gov.in</code>.</li>
+      </ul>
+    `
+  },
+  {
     slug: "up-police-si-asi-confidential-2026-prpb-b-lisa-01-signature-30-50kb-live-photo-guide",
     title: "UP Police SI/ASI Confidential 2026–27 (151 Posts) Dates, Signature 30–50 KB & Live Photo Guide",
     metaTitle: "UP Police SI/ASI Confidential 2026–27 PRPB-B(Li.Sa.)-01/2026 Photo & Signature Guide",
@@ -147,6 +896,18 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         question: "Why do some sites say 5–20 KB signature while SignResize defaults to 30–50 KB?",
         answer: "Both active Dec 2026 UPPRPB forms (SI PRPB-B-25/2026 and Constable PRPB-B-18/2026) switched to 140×60 px, 30–50 KB JPG in black ink and live webcam photo capture. Older third-party articles still recycle the previous cycle’s 5–20 KB rule. Confirm the exact band shown on your live upload slot and adjust the target KB slider if needed."
+      },
+      {
+        question: "UP Police OTR registration kaise kare before applying for SI/ASI Confidential?",
+        answer: "Go to uppbpb.gov.in and complete One Time Registration (OTR) using your active mobile number, email ID, and DigiLocker/Aadhaar verification. Double-check name, DOB, and parent names before locking, because locked OTR details cannot be edited later."
+      },
+      {
+        question: "How do I fix live photo upload problem or webcam error on uppbpb.gov.in?",
+        answer: "Use even front lighting against a plain white/light background with no cap, mask, or dark glasses. Allow Camera permission in Chrome, close other apps using the webcam, or retry from a smartphone browser. Pre-check framing with SignResize Live Webcam Photo Pre-Check."
+      },
+      {
+        question: "What are the height, chest, running, syllabus, fee, and admit card details for SI/ASI Confidential (151 posts)?",
+        answer: "Height: 163 cm male (156 cm ST) and 150 cm female (145 cm ST); male chest 77–82 cm (75–80 cm ST). No running test is required (only PST + typing/shorthand skill tests). Written exam is 400 marks (200 questions, 150 min). Age: 21–28 years (relaxations per UP Govt rules). Fee: ₹500 (Gen/OBC/EWS) and ₹400 (SC/ST/Female). Admit card date is TBA on uppbpb.gov.in; official cut-off marks are released only after the exam (treat any pre-exam numbers as unofficial estimates)."
       }
     ],
     contentHtml: `
@@ -1057,6 +1818,26 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         question: "What is the exact UP Police Constable 2026 signature size in KB and pixels?",
         answer: "Your handwritten signature must measure 140 × 60 pixels in JPG format, strictly between 30 KB and 50 KB, signed with a black ink pen on plain white paper (no capital letters). Avoid outdated 5–20 KB guides from past cycles."
+      },
+      {
+        question: "UP Police OTR registration kaise kare for Constable 2026 (2,954 posts)?",
+        answer: "Visit uppbpb.gov.in and open One Time Registration (OTR). Verify your mobile number, email ID, and DigiLocker/Aadhaar details, confirm name, DOB, and parent names carefully before locking, and generate your OTR number before submitting the Constable form (closes 10 Jan 2027)."
+      },
+      {
+        question: "Live photo upload problem aa rahi hai — how to fix webcam capture?",
+        answer: "Sit facing even front lighting with a plain white/light wall behind you and no cap, mask, or dark glasses. Grant Camera permission in Chrome, close background apps using the webcam, or retry on a smartphone browser."
+      },
+      {
+        question: "What is the UP Police Constable running 4.8 km time (male/female), height, and chest?",
+        answer: "PET running: Male 4.8 km in 25 minutes; Female 2.4 km in 14 minutes. Height: 168 cm male Gen/OBC/SC (160 cm ST) and 152 cm female Gen/OBC/SC (147 cm ST). Male chest: 79–84 cm (ST 77–82 cm; 5 cm expansion)."
+      },
+      {
+        question: "What are the written 300 marks syllabus, age limit 18–22, fee ₹500, and admit card date?",
+        answer: "Written exam: 300 marks (150 objective Qs, +2/−0.50, 120 min) across GK, General Hindi, Numerical Ability, and Mental Aptitude/IQ/Reasoning. Base age limit: 18–22 years (UR male, as on 1 July 2026) and 18–25 years (UR female), plus UP Govt category relaxations. Fee: ₹500 (Gen/OBC/EWS) and ₹400 (SC/ST). Admit card date is TBA on uppbpb.gov.in."
+      },
+      {
+        question: "What is the expected cut-off for UP Police Constable 2026 (estimate only)?",
+        answer: "Estimate only — NOT official: Unofficial pre-exam projections estimate roughly 185–195+ (UR), 175–185+ (EWS), 172–182+ (OBC), 145–155+ (SC), and 115–125+ (ST) out of 300 marks. Official cut-off marks are published only by UPPRPB after the written exam and normalization."
       }
     ],
     contentHtml: `
@@ -1737,6 +2518,14 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         question: "Why is UP Police SI signature 30–50 KB instead of 5–20 KB?",
         answer: "While the closed UP Police Constable cycle used 5–20 KB, UP Police SI 2026 (PRPB-B-25/2026 paras 5.7–5.8) specifies 140×60 px in JPG strictly between 30 KB and 50 KB. Files under 30 KB are rejected by the SI form."
+      },
+      {
+        question: "UP Police OTR registration kaise kare and how to fix live photo upload problem?",
+        answer: "Complete One Time Registration (OTR) on uppbpb.gov.in using your mobile number, email ID, and DigiLocker/Aadhaar verification before applying (closes 4 Jan 2027). For live webcam capture, sit in even front lighting against a plain light background with no cap or dark glasses, and allow Camera permission in Chrome."
+      },
+      {
+        question: "What are the UP Police SI running 4.8 km time, height/chest, fee ₹500, admit card, and cut-off estimate rules?",
+        answer: "SI (1,668 posts) PET: Male 4.8 km in 28 minutes; Female 2.4 km in 16 minutes. Height: 168 cm male (160 cm ST) / 152 cm female (147 cm ST); male chest 79–84 cm (77–82 cm ST). Fee: ₹500 (Gen/OBC/EWS) and ₹400 (SC/ST). Admit card date is TBA on uppbpb.gov.in. Official cut-off marks are released only after the exam — treat any pre-exam cut-off figure online strictly as an unofficial estimate."
       }
     ],
     contentHtml: `
@@ -4748,6 +5537,18 @@ export const BLOG_POSTS: BlogPost[] = [
       { label: 'अधिकृत पोर्टल', value: 'prb.wb.gov.in व wbpolice.gov.in' }
     ],
     faqs: [
+      {
+        question: 'Does WB Police Constable PMT / PET carry any marks?',
+        answer: 'No. Both PMT (height 167 cm male / 160 cm female; male chest 78–83 cm, 5 cm expansion) and PET (1600m in 6m 30s male; 800m in 4m female; 800m in 3m 30s third gender) are strictly qualifying only with zero marks. Final merit is prepared strictly from the Written Exam (85 marks) + Interview (15 marks) = 100 marks.'
+      },
+      {
+        question: 'What is the revised WB Police Constable written syllabus (85 marks)?',
+        answer: 'Under the streamlined single-exam WBPRB pattern, there are 85 objective MCQs for 85 marks in 60 minutes (−0.25 negative marking; Bengali & Nepali medium): General Awareness & GK (25), Elementary Mathematics (25), Reasoning & Logical Analysis (25), and English (10), followed by a 15-mark Personal Interview.'
+      },
+      {
+        question: 'Why do some WBPRB sites show 200×240 px photo and 140×80 px signature instead of 138×177 / 138×59?',
+        answer: '138×177 px (photo) and 138×59 px (signature) match WBPSC and legacy WB formats, whereas newer WBPRB Constable instructions often display 200×240 px (10–50 KB JPG) photo and 140×80 px (10–30 KB JPG) signature. Always verify the live upload instruction box on prb.wb.gov.in and adjust pixels/KB in SignResize if prompted.'
+      },
       {
         question: 'What is the WBP SI running time and distance?',
         answer: 'For West Bengal Police Sub-Inspector (SI - Unarmed and Armed Branch), the Physical Efficiency Test (PET) requires Male candidates to run 800 metres within 3 minutes 00 seconds. Lady SI candidates (Unarmed Branch) must run 400 metres within 2 minutes 00 seconds, and Transgender SI candidates must run 400 metres within 1 minute 40 seconds. The PET is strictly qualifying in nature with timing tracked via automated RFID sensor mats on ground day.'
@@ -15091,35 +15892,35 @@ Shortlisting Ratio for CBT-2 = 1:20 (Twenty times the vacancy count per Zone)</c
     "faqs": [
       {
         "question": "MP police me hight kitni chahiye (What is the height requirement for MP Police)?",
-        "answer": "==For male candidates in General, OBC, and SC categories, the minimum required height is 168 cm with a chest of 81 cm unexpanded and 86 cm expanded. For ST male candidates, the height requirement is 160 cm with a chest of 76–81 cm. For all female candidates across every category, the minimum required height is 155 cm with no chest measurement criteria.=="
+        "answer": "For male candidates in General, OBC, and SC categories, the minimum required height is 168 cm with a chest of 81 cm unexpanded and 86 cm expanded. For ST male candidates, the height requirement is 160 cm with a chest of 76–81 cm. For all female candidates across every category, the minimum required height is 155 cm with no chest measurement criteria."
       },
       {
         "question": "MP police me running kitni hoti hai (What is the 800m running duration and marks)?",
-        "answer": "==MP Police Constable PET requires an 800-meter run carrying a maximum of 40 marks. Male candidates scoring the full 40 marks must clock 124 seconds or less (2 minutes 04 seconds), while completing the run in 198 seconds grants the minimum baseline score. For female candidates, the maximum 40 marks are awarded for finishing in 176 seconds or less.=="
+        "answer": "MP Police Constable PET requires an 800-meter run carrying a maximum of 40 marks. Male candidates scoring the full 40 marks must clock 124.2 seconds or less (2 minutes 04 seconds), while completing the run in 198 seconds grants the minimum baseline score. For female candidates, the maximum 40 marks are awarded for finishing in 176 seconds or less."
       },
       {
         "question": "MP police ka syllabus kya hai (What is the MP Police written exam syllabus)?",
-        "answer": "==The MP Police Constable written CBT consists of 100 objective questions for 100 marks with zero negative marking. The subject weightage includes: General Knowledge and Reasoning (40 marks), Intellectual Ability and Mental Aptitude (30 marks), and Science and Simple Arithmetic (30 marks). The exam duration is 120 minutes.=="
+        "answer": "The MP Police Constable written CBT consists of 100 objective questions for 100 marks with zero negative marking. The subject weightage includes: General Knowledge and Reasoning (40 marks), Intellectual Ability and Mental Aptitude (30 marks), and Science and Simple Arithmetic (30 marks). The exam duration is 120 minutes."
       },
       {
         "question": "MP police constable ki salary kitni hoti hai (What is the in-hand salary)?",
-        "answer": "==MP Police Constable falls under Pay Matrix Level 4 with a basic pay scale of ₹19,500 to ₹62,000. In addition to basic pay, constables receive Dearness Allowance (DA at 50%), House Rent Allowance (HRA at 9% to 27%), Uniform Allowance, Ration Allowance, and Kit Maintenance. The starting gross salary is approximately ₹31,500, resulting in a net monthly in-hand salary of approximately ₹26,500 to ₹28,500.=="
+        "answer": "MP Police Constable falls under Pay Matrix Level 4 with a basic pay scale of ₹19,500 to ₹62,000. During probation, MP govt stipend rules apply (70% basic pay in Year 1, 80% in Year 2, 90% in Year 3 plus applicable allowances). After confirmation, DA, HRA, Uniform, and Ration allowances lift gross starting pay to roughly ₹31,500–₹34,760 (~₹27,000–₹29,200 in-hand after NPS)."
       },
       {
         "question": "MP police ka admit card kaise nikale (How to download MP Police Admit Card)?",
-        "answer": "==Visit the official MPESB portal at esb.mp.gov.in, select your preferred language (English/Hindi), click on the 'Test Admit Card: Police Constable Recruitment' link, enter your 13-digit Application Number, Date of Birth (DD/MM/YYYY), first 2 letters of mother's name plus the last 4 digits of your Aadhaar Number, solve the security captcha, and download your hall ticket.=="
+        "answer": "Visit the official MPESB portal at esb.mp.gov.in, select your preferred language (English/Hindi), click on the 'Test Admit Card: Police Constable Recruitment' link, enter your 13-digit Application Number, Date of Birth (DD/MM/YYYY), first 2 letters of mother's name plus the last 4 digits of your Aadhaar Number, solve the security captcha, and download your hall ticket."
       },
       {
-        "question": "MP police constable me kitne number chahiye (What is the safe qualifying cut-off)?",
-        "answer": "==Because final selection is calculated on a 200-mark aggregate (100 marks CBT + 100 marks Physical PET), candidates should target a combined score of 145 to 155 marks for the General/UR category, 138 to 148 marks for OBC, 130 to 140 marks for SC, and 120 to 130 marks for ST. For the written CBT stage alone, targeting 75+ out of 100 marks ensures qualification for the physical test.=="
+        "question": "MP police constable me kitne number chahiye (Estimated safe target out of 200)?",
+        "answer": "Estimate only — NOT official: Because final selection combines 100 marks CBT + 100 marks PET (200 total), unofficial pre-exam targets are roughly 145–155 (UR), 138–148 (OBC), 128–136 (SC), and 118–128 (ST). Official cut-offs are released only by MPESB after the exam and PET."
       },
       {
         "question": "MP police verification process me kya hota hai (How is Police Verification conducted)?",
-        "answer": "==Police verification takes place after provisional merit selection. Candidates submit the official Character and Antecedent Verification Form (Anubraman Patra) detailing permanent residence, educational records, and references. The local police station in the candidate's jurisdiction verifies criminal records, court cases, FIR status, and character standing before dispatching the clean report to Police Headquarters.=="
+        "answer": "Police verification takes place after provisional merit selection. Candidates submit the official Character and Antecedent Verification Form (Anubraman Patra) detailing permanent residence, educational records, and references. The local police station in the candidate's jurisdiction verifies criminal records, court cases, FIR status, and character standing before dispatching the clean report to Police Headquarters."
       },
       {
-        "question": "MP police 2026 vacancy kab aayegi (When will the 2026 recruitment notification release)?",
-        "answer": "==The Madhya Pradesh Employees Selection Board (MPESB) publishes police recruitment notifications in accordance with Police Headquarters requisition cycles. Updates and rulebooks are hosted directly on esb.mp.gov.in. Candidates should monitor the official exam calendar released each January and keep their digital document templates ready.=="
+        "question": "MP police vacancy kab aayegi (MPESB notification status)?",
+        "answer": "MPESB (esb.mp.gov.in) publishes police recruitment notifications according to Police Headquarters requisitions. Always rely only on the official exam calendar and rulebooks hosted on esb.mp.gov.in — keep your photo/signature template ready."
       }
     ],
     "contentHtml": "\n      <div class=\"mb-6 p-4 rounded-xl bg-primary/5 border border-primary/20\">\n        <h4 class=\"font-bold text-primary mb-2\">⚡ Direct Answer: MP Police Constable 2026 Selection Blueprint</h4>\n        <p class=\"text-sm text-foreground/90 leading-relaxed\">\n          The Madhya Pradesh Police Constable recruitment is administered by the <strong>Madhya Pradesh Employees Selection Board (MPESB / Vyapam)</strong> across a two-tier <strong>200-mark evaluation system</strong>. Candidates undergo a 100-mark Computer-Based Test (CBT) covering GK, Reasoning, Arithmetic, and Science, followed by a revolutionary 100-mark Physical Efficiency Test (PET) comprising an 800m run (40 marks), Long Jump (30 marks), and Shot Put (30 marks). Final appointment follows strict document verification, medical clearance, and local police character verification.\n        </p>\n      </div>\n\n      <div class=\"my-6 p-4 rounded-xl bg-slate-900 text-slate-100 font-mono text-xs border border-slate-800 space-y-2\">\n        <div class=\"flex items-center justify-between text-slate-400 text-[11px]\">\n          <span>⚡ MP Police Scoring &amp; Merit Formula</span>\n          <span>Official MPESB Rulebook Standard</span>\n        </div>\n        <pre class=\"overflow-x-auto text-emerald-400\"><code>Total Final Score = CBT Score (Max 100 Marks) + PET Physical Score (Max 100 Marks)\nSelection Ratio for PET: 7 Times the Vacancy Count per Category\nWritten Negative Marking: 0.00 (Zero Negative Marks)</code></pre>\n      </div>\n\n      <h2>⚡ 1. MP Police Recruitment 2025–2026 Snapshot &amp; Cadres</h2>\n      <p>\n        The Madhya Pradesh Police force offers diverse operational assignments across Executive, Armed, and Technical branches. Recruitment drives conducted by MPESB cover multiple functional branches, each with distinct physical benchmarks and technical requirements:\n      </p>\n\n      <div class=\"my-6 overflow-x-auto\">\n        <table class=\"w-full text-left border-collapse border border-border text-xs sm:text-sm\">\n          <thead>\n            <tr class=\"bg-muted text-foreground\">\n              <th class=\"p-3 border border-border\">Recruitment Cadre</th>\n              <th class=\"p-3 border border-border\">Educational Qualification</th>\n              <th class=\"p-3 border border-border\">Age Bracket (General)</th>\n              <th class=\"p-3 border border-border\">Selection Stages</th>\n            </tr>\n          </thead>\n          <tbody>\n            <tr class=\"border-b border-border/50\">\n              <td class=\"p-3 border border-border font-semibold\">Constable (GD) – DEF (District Executive Force)</td>\n              <td class=\"p-3 border border-border\">10th Class Passed (8th for ST candidates)</td>\n              <td class=\"p-3 border border-border\">18 to 33 Years (+ State relaxations)</td>\n              <td class=\"p-3 border border-border\">CBT (100) + PET (100) + Medical</td>\n            </tr>\n            <tr class=\"border-b border-border/50 bg-muted/20\">\n              <td class=\"p-3 border border-border font-semibold\">Constable (GD) – SAF (Special Armed Force)</td>\n              <td class=\"p-3 border border-border\">10th Class Passed from recognized Board</td>\n              <td class=\"p-3 border border-border\">18 to 33 Years (+ State relaxations)</td>\n              <td class=\"p-3 border border-border\">CBT (100) + PET (100) + Medical</td>\n            </tr>\n            <tr class=\"border-b border-border/50\">\n              <td class=\"p-3 border border-border font-semibold\">Constable (Radio Operator)</td>\n              <td class=\"p-3 border border-border\">12th Pass + 2-Yr ITI / Polytechnic Diploma in Electronics/IT</td>\n              <td class=\"p-3 border border-border\">18 to 33 Years (+ State relaxations)</td>\n              <td class=\"p-3 border border-border\">CBT Paper 1 + Technical Paper 2 + PET (Qualifying)</td>\n            </tr>\n            <tr class=\"border-b border-border/50 bg-muted/20\">\n              <td class=\"p-3 border border-border font-semibold\">Constable (Band / Bugler / Armorer)</td>\n              <td class=\"p-3 border border-border\">10th Pass + Trade Proficiency in Musical Band</td>\n              <td class=\"p-3 border border-border\">18 to 33 Years (+ State relaxations)</td>\n              <td class=\"p-3 border border-border\">CBT (100) + Trade Test + PET</td>\n            </tr>\n          </tbody>\n        </table>\n      </div>\n\n      <p>\n        Candidates planning their application must ensure their digital documents conform precisely to official guidelines. You can generate certified uploads instantly using our free tools for \n        <a href=\"/mp-police-photo-resize/\" class=\"text-primary font-semibold underline hover:text-primary/80\">MP Police Photo Resize</a> \n        and \n        <a href=\"/mp-police-signature-resize/\" class=\"text-primary font-semibold underline hover:text-primary/80\">MP Police Signature Resize</a>, \n        or verify guidelines across other state exams via our comprehensive \n        <a href=\"/government-jobs/\" class=\"text-primary font-semibold underline hover:text-primary/80\">Government Job Portal</a>.\n      </p>\n\n      <h2>📚 2. Written CBT Exam Pattern, Subject Weightage &amp; Preparation Routine</h2>\n      <p>\n        The written examination is administered as a single Computer-Based Test lasting 120 minutes (2 hours). One mark is awarded for every correct answer, and notably, <strong>there is no negative marking</strong> for incorrect responses.\n      </p>\n\n      <div class=\"my-6 overflow-x-auto\">\n        <table class=\"w-full text-left border-collapse border border-border text-xs sm:text-sm\">\n          <thead>\n            <tr class=\"bg-muted text-foreground\">\n              <th class=\"p-3 border border-border\">Subject Section</th>\n              <th class=\"p-3 border border-border\">Question Count</th>\n              <th class=\"p-3 border border-border\">Maximum Marks</th>\n              <th class=\"p-3 border border-border\">High-Yield Focus Areas</th>\n            </tr>\n          </thead>\n          <tbody>\n            <tr class=\"border-b border-border/50\">\n              <td class=\"p-3 border border-border font-semibold\">General Knowledge &amp; Reasoning</td>\n              <td class=\"p-3 border border-border\">40 Questions</td>\n              <td class=\"p-3 border border-border\">40 Marks</td>\n              <td class=\"p-3 border border-border\">MP Static GK, Rivers, Forts, National Parks, Current Affairs, Analogies, Blood Relations</td>\n            </tr>\n            <tr class=\"border-b border-border/50 bg-muted/20\">\n              <td class=\"p-3 border border-border font-semibold\">Intellectual Ability &amp; Mental Aptitude</td>\n              <td class=\"p-3 border border-border\">30 Questions</td>\n              <td class=\"p-3 border border-border\">30 Marks</td>\n              <td class=\"p-3 border border-border\">Syllogisms, Coding-Decoding, Non-Verbal Series, Venn Diagrams, Direction Sense</td>\n            </tr>\n            <tr class=\"border-b border-border/50\">\n              <td class=\"p-3 border border-border font-semibold\">Science &amp; Simple Arithmetic</td>\n              <td class=\"p-3 border border-border\">30 Questions</td>\n              <td class=\"p-3 border border-border\">30 Marks</td>\n              <td class=\"p-3 border border-border\">Class 10th Physics, Chemistry, Biology, Percentages, Ratio, Profit &amp; Loss, Mensuration</td>\n            </tr>\n            <tr class=\"border-b border-border/50 bg-muted font-bold text-foreground\">\n              <td class=\"p-3 border border-border\">Total Examination</td>\n              <td class=\"p-3 border border-border\">100 Questions</td>\n              <td class=\"p-3 border border-border\">100 Marks</td>\n              <td class=\"p-3 border border-border\">Duration: 120 Minutes (No Negative Marking)</td>\n            </tr>\n          </tbody>\n        </table>\n      </div>\n\n      <h3>Strategic 90-Day Daily Study Routine</h3>\n      <p>\n        Candidates asking <em>\"mp police ki taiyari kaise karen\"</em> should implement a structured tripartite daily routine:\n      </p>\n      <ul>\n        <li><strong>Morning Block (6:00 AM – 8:30 AM):</strong> Track training for the 800m running and long jump. Conditioning muscles early prevents burnout during evening study sessions.</li>\n        <li><strong>Midday Block (11:00 AM – 2:00 PM):</strong> Quantitative Aptitude and Reasoning practice. Solve 40 daily arithmetic questions covering Number Systems, Speed-Time-Distance, and LCM-HCF.</li>\n        <li><strong>Evening Block (5:00 PM – 8:00 PM):</strong> Madhya Pradesh State GK and General Science. Focus heavily on MP geography, district history, tribal culture, and Class 10 NCERT science formulas.</li>\n        <li><strong>Night Review (9:30 PM – 10:30 PM):</strong> Timed sectional mock test or previous years' MPESB Constable question paper analysis.</li>\n      </ul>\n\n      <h2>🏃 3. Physical Standards (PST) &amp; 100-Mark PET Scoring Chart</h2>\n      <p>\n        The Physical Efficiency Test (PET) for MP Police Constable is unique among Indian state forces: <strong>it carries 100 marks that directly determine the final merit rank</strong>. Underperforming in the physical events cannot be compensated by written exam marks alone.\n      </p>\n\n      <h3>Physical Standard Test (PST) Minimum Benchmarks</h3>\n      <div class=\"my-6 overflow-x-auto\">\n        <table class=\"w-full text-left border-collapse border border-border text-xs sm:text-sm\">\n          <thead>\n            <tr class=\"bg-muted text-foreground\">\n              <th class=\"p-3 border border-border\">Candidate Category</th>\n              <th class=\"p-3 border border-border\">Minimum Height</th>\n              <th class=\"p-3 border border-border\">Chest (Unexpanded)</th>\n              <th class=\"p-3 border border-border\">Chest (Expanded)</th>\n            </tr>\n          </thead>\n          <tbody>\n            <tr class=\"border-b border-border/50\">\n              <td class=\"p-3 border border-border font-semibold\">Male (UR / OBC / SC)</td>\n              <td class=\"p-3 border border-border\">168 cm</td>\n              <td class=\"p-3 border border-border\">81 cm</td>\n              <td class=\"p-3 border border-border\">86 cm (Minimum 5 cm expansion)</td>\n            </tr>\n            <tr class=\"border-b border-border/50 bg-muted/20\">\n              <td class=\"p-3 border border-border font-semibold\">Male (ST - Scheduled Tribe)</td>\n              <td class=\"p-3 border border-border\">160 cm</td>\n              <td class=\"p-3 border border-border\">76 cm</td>\n              <td class=\"p-3 border border-border\">81 cm (Minimum 5 cm expansion)</td>\n            </tr>\n            <tr class=\"border-b border-border/50\">\n              <td class=\"p-3 border border-border font-semibold\">Female (All Categories - UR, OBC, SC, ST)</td>\n              <td class=\"p-3 border border-border\">155 cm</td>\n              <td class=\"p-3 border border-border\">Not Applicable</td>\n              <td class=\"p-3 border border-border\">Not Applicable</td>\n            </tr>\n          </tbody>\n        </table>\n      </div>\n\n      <h3>Official 100-Mark PET Scoring Chart</h3>\n      <p>\n        The 100 marks of the Physical Efficiency Test are split into three competitive sporting events:\n      </p>\n      <ul>\n        <li><strong>800-Meter Run:</strong> Maximum 40 Marks (Single attempt only)</li>\n        <li><strong>Long Jump:</strong> Maximum 30 Marks (Three attempts permitted, best score counted)</li>\n        <li><strong>Shot Put:</strong> Maximum 30 Marks (Weight: 7.260 kg for Men, 4.0 kg for Women; three attempts permitted)</li>\n      </ul>\n\n      <div class=\"my-6 overflow-x-auto\">\n        <table class=\"w-full text-left border-collapse border border-border text-xs sm:text-sm\">\n          <thead>\n            <tr class=\"bg-muted text-foreground\">\n              <th class=\"p-3 border border-border\">Scored Marks</th>\n              <th class=\"p-3 border border-border\">800m Run: Men (Seconds)</th>\n              <th class=\"p-3 border border-border\">800m Run: Women (Seconds)</th>\n              <th class=\"p-3 border border-border\">Long Jump: Men</th>\n              <th class=\"p-3 border border-border\">Shot Put: Men (7.26 kg)</th>\n            </tr>\n          </thead>\n          <tbody>\n            <tr class=\"border-b border-border/50 bg-emerald-500/10 font-bold\">\n              <td class=\"p-3 border border-border text-emerald-600 dark:text-emerald-400\">40 Marks (Max Run) / 30 (Field)</td>\n              <td class=\"p-3 border border-border\">&le; 124.2 sec (2m 04s)</td>\n              <td class=\"p-3 border border-border\">&le; 176.0 sec (2m 56s)</td>\n              <td class=\"p-3 border border-border\">&ge; 5.57 meters</td>\n              <td class=\"p-3 border border-border\">&ge; 8.76 meters</td>\n            </tr>\n            <tr class=\"border-b border-border/50\">\n              <td class=\"p-3 border border-border font-semibold\">35 Marks / 26 Marks</td>\n              <td class=\"p-3 border border-border\">127.1 – 130.0 sec</td>\n              <td class=\"p-3 border border-border\">181.1 – 186.0 sec</td>\n              <td class=\"p-3 border border-border\">5.15 – 5.25 meters</td>\n              <td class=\"p-3 border border-border\">8.00 – 8.18 meters</td>\n            </tr>\n            <tr class=\"border-b border-border/50 bg-muted/20\">\n              <td class=\"p-3 border border-border font-semibold\">30 Marks / 22 Marks</td>\n              <td class=\"p-3 border border-border\">133.1 – 136.0 sec</td>\n              <td class=\"p-3 border border-border\">191.1 – 196.0 sec</td>\n              <td class=\"p-3 border border-border\">4.75 – 4.85 meters</td>\n              <td class=\"p-3 border border-border\">7.25 – 7.43 meters</td>\n            </tr>\n            <tr class=\"border-b border-border/50\">\n              <td class=\"p-3 border border-border font-semibold\">25 Marks / 18 Marks</td>\n              <td class=\"p-3 border border-border\">142.1 – 145.0 sec</td>\n              <td class=\"p-3 border border-border\">206.1 – 211.0 sec</td>\n              <td class=\"p-3 border border-border\">4.35 – 4.45 meters</td>\n              <td class=\"p-3 border border-border\">6.50 – 6.68 meters</td>\n            </tr>\n            <tr class=\"border-b border-border/50 bg-muted/20\">\n              <td class=\"p-3 border border-border font-semibold\">20 Marks / 14 Marks</td>\n              <td class=\"p-3 border border-border\">154.1 – 157.0 sec</td>\n              <td class=\"p-3 border border-border\">226.1 – 231.0 sec</td>\n              <td class=\"p-3 border border-border\">3.95 – 4.05 meters</td>\n              <td class=\"p-3 border border-border\">5.75 – 5.93 meters</td>\n            </tr>\n            <tr class=\"border-b border-border/50\">\n              <td class=\"p-3 border border-border font-semibold\">Baseline Qualifying Limit</td>\n              <td class=\"p-3 border border-border\">198.0 sec (3m 18s)</td>\n              <td class=\"p-3 border border-border\">261.0 sec (4m 21s)</td>\n              <td class=\"p-3 border border-border\">2.96 meters</td>\n              <td class=\"p-3 border border-border\">3.83 meters</td>\n            </tr>\n          </tbody>\n        </table>\n      </div>\n\n      <h2>💰 4. MP Police Constable Salary Structure &amp; Police Verification</h2>\n      <p>\n        Appointed constables in Madhya Pradesh receive benefits governed by the 7th Central Pay Commission (Pay Matrix Level 4). Below is the comprehensive monthly pay breakup:\n      </p>\n\n      <div class=\"my-6 overflow-x-auto\">\n        <table class=\"w-full text-left border-collapse border border-border text-xs sm:text-sm\">\n          <thead>\n            <tr class=\"bg-muted text-foreground\">\n              <th class=\"p-3 border border-border\">Salary Component</th>\n              <th class=\"p-3 border border-border\">Amount / Percentage</th>\n              <th class=\"p-3 border border-border\">Remarks &amp; Entitlements</th>\n            </tr>\n          </thead>\n          <tbody>\n            <tr class=\"border-b border-border/50\">\n              <td class=\"p-3 border border-border font-semibold\">Basic Pay (Entry Level 4)</td>\n              <td class=\"p-3 border border-border\">₹19,500 per month</td>\n              <td class=\"p-3 border border-border\">Base pay scale ₹19,500 – ₹62,000</td>\n            </tr>\n            <tr class=\"border-b border-border/50 bg-muted/20\">\n              <td class=\"p-3 border border-border font-semibold\">Dearness Allowance (DA)</td>\n              <td class=\"p-3 border border-border\">₹9,750 (50% of Basic)</td>\n              <td class=\"p-3 border border-border\">Revised semiannually per state finance department orders</td>\n            </tr>\n            <tr class=\"border-b border-border/50\">\n              <td class=\"p-3 border border-border font-semibold\">House Rent Allowance (HRA)</td>\n              <td class=\"p-3 border border-border\">₹1,755 – ₹3,510 (9% to 18%)</td>\n              <td class=\"p-3 border border-border\">Tier classification (Bhopal/Indore vs other district headquarters)</td>\n            </tr>\n            <tr class=\"border-b border-border/50 bg-muted/20\">\n              <td class=\"p-3 border border-border font-semibold\">Special allowances</td>\n              <td class=\"p-3 border border-border\">₹1,200 – ₹2,000</td>\n              <td class=\"p-3 border border-border\">Kit maintenance, uniform washing, and mobile conveyance</td>\n            </tr>\n            <tr class=\"border-b border-border/50 font-bold bg-muted\">\n              <td class=\"p-3 border border-border\">Gross Monthly Pay</td>\n              <td class=\"p-3 border border-border\">₹32,205 – ₹34,760</td>\n              <td class=\"p-3 border border-border\">Before statutory pension and professional tax deductions</td>\n            </tr>\n            <tr class=\"border-b border-border/50 text-emerald-600 dark:text-emerald-400 font-bold\">\n              <td class=\"p-3 border border-border\">Net In-Hand Salary</td>\n              <td class=\"p-3 border border-border\">₹27,000 – ₹29,200</td>\n              <td class=\"p-3 border border-border\">Credited monthly to candidate's bank account after NPS deduction</td>\n            </tr>\n          </tbody>\n        </table>\n      </div>\n\n      <h3>Character &amp; Police Verification Protocol</h3>\n      <p>\n        Addressing candidate searches regarding <em>\"mp police verification\"</em>, the document validation workflow is formal and non-negotiable:\n      </p>\n      <ol class=\"list-decimal pl-5 space-y-2 text-sm text-foreground/90\">\n        <li><strong>Submission of Attestation Form:</strong> Selected candidates fill out three sets of the official Anubraman Patra detailing residence records for the past 5 years, educational institutions attended, and names of two responsible local references.</li>\n        <li><strong>Local Police Station Verification:</strong> Forms are dispatched to the Superintendent of Police (SP) office and routed to the candidate's jurisdictional police thana. The local beat constable inspects records for active FIRs, chargesheets, or criminal court proceedings.</li>\n        <li><strong>Character Certificate Issuance:</strong> Once verified by local authorities and countersigned by the SP Office, the clean report is transmitted to the Police Training School (PTS) or recruitment board for final dispatch of joining orders.</li>\n      </ol>\n\n      <h2>🪪 5. MP Police Admit Card, Answer Key &amp; Cut-Off Roadmap</h2>\n      <p>\n        Candidates frequently encounter issues retrieving hall tickets and results. Follow this direct procedural guide for MPESB portal navigation:\n      </p>\n\n      <h3>How to Download the MP Police Admit Card (Admit Card Kaise Nikale)</h3>\n      <ol class=\"list-decimal pl-5 space-y-2 text-sm text-foreground/90\">\n        <li>Access the official website: <strong>esb.mp.gov.in</strong> or <strong>peb.mp.gov.in</strong>.</li>\n        <li>Select the primary language interface (English or Hindi).</li>\n        <li>Click on <strong>\"Admit Card\"</strong> in the top navigation bar and select <strong>\"Police Constable Recruitment Test\"</strong>.</li>\n        <li>Read the advisory instructions regarding COVID and biometric verification, then click the search window.</li>\n        <li>Enter your <strong>13-digit Application Number</strong> and your <strong>Date of Birth (DD/MM/YYYY)</strong>.</li>\n        <li>Input the candidate identifier: the first two letters of your mother's name followed by the last four digits of your Aadhaar card.</li>\n        <li>Enter the calculation captcha and click <strong>Search</strong> to download and print your hall ticket in duplicate.</li>\n      </ol>\n\n      <h3>Category-Wise Cut-Off Trends (Combined 200 Marks Benchmark)</h3>\n      <p>\n        With the 100-mark physical test directly influencing rankings, overall safe target marks across previous and expected cycles are summarized below:\n      </p>\n      <ul>\n        <li><strong>General / Unreserved (UR):</strong> 145 – 155 Marks (Combined out of 200)</li>\n        <li><strong>Other Backward Classes (OBC):</strong> 138 – 148 Marks</li>\n        <li><strong>Economically Weaker Section (EWS):</strong> 134 – 142 Marks</li>\n        <li><strong>Scheduled Caste (SC):</strong> 128 – 136 Marks</li>\n        <li><strong>Scheduled Tribe (ST):</strong> 118 – 128 Marks</li>\n      </ul>\n\n      <h2>📐 6. MPESB Official Document &amp; Scanned Signature Specifications</h2>\n      <p>\n        More than 15% of online applications on the MPESB / Vyapam portal get rejected during automated scanning because candidates fail to comply with the combined self-declaration template rules.\n      </p>\n\n      <div class=\"my-8 p-6 rounded-2xl bg-card border border-border shadow-sm\">\n        <h3 class=\"text-base font-bold text-foreground mb-4 flex items-center gap-2\">\n          <span>📋</span> MP Police MPESB Portal Upload Guidelines\n        </h3>\n        <div class=\"grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm\">\n          <div class=\"p-4 rounded-xl bg-primary/5 border border-primary/20 space-y-2\">\n            <h4 class=\"font-bold text-primary\">Passport Photo Standards</h4>\n            <ul class=\"space-y-1 text-muted-foreground\">\n              <li>Dimensions: <strong>3.5 &times; 4.5 cm</strong> (approx. 240 &times; 320 px)</li>\n              <li>File Size: <strong>20 KB to 50 KB</strong> in JPG/JPEG format</li>\n              <li>Background: Clear white or light off-white background</li>\n              <li>Slate Rule: Photo must show candidate holding a slate with their clear name and photograph date</li>\n              <li>Format tool: <a href=\"/mp-police-photo-resize/\" class=\"text-primary font-semibold underline\">Resize MP Police Photo</a></li>\n            </ul>\n          </div>\n          <div class=\"p-4 rounded-xl bg-primary/5 border border-primary/20 space-y-2\">\n            <h4 class=\"font-bold text-primary\">Signature &amp; Declaration Standards</h4>\n            <ul class=\"space-y-1 text-muted-foreground\">\n              <li>Dimensions: <strong>140 &times; 60 pixels</strong> (4.0 &times; 2.0 cm)</li>\n              <li>File Size: <strong>10 KB to 20 KB</strong> in JPG/JPEG format</li>\n              <li>Ink: Running handwriting using dark black ballpoint pen</li>\n              <li>Important: Signatures in CAPITAL / BLOCK letters are rejected</li>\n              <li>Format tool: <a href=\"/mp-police-signature-resize/\" class=\"text-primary font-semibold underline\">Resize MP Police Signature</a></li>\n            </ul>\n          </div>\n        </div>\n      </div>\n    ",
@@ -15127,7 +15928,7 @@ Shortlisting Ratio for CBT-2 = 1:20 (Twenty times the vacancy count per Zone)</c
     "metaTitle_hi": "MP पुलिस कांस्टेबल 2026: भर्ती, सिलेबस, फिजिकल चार्ट व सैलरी | SignResize",
     "metaDescription_hi": "मध्य प्रदेश पुलिस कांस्टेबल भर्ती 2026: 200 अंक चयन प्रक्रिया, 100 अंक फिजिकल (PET) चार्ट, 10-20KB हस्ताक्षर व स्लेट फोटो नियम और सैलरी विवरण।",
     "excerpt_hi": "MPESB मध्य प्रदेश पुलिस कांस्टेबल 2026: 200 अंकों की मेरिट प्रणाली (100 लिखित + 100 PET), 800 मीटर दौड़ का मार्क्स चार्ट, और 10-20 KB हस्ताक्षर रिसाइज़र।",
-    "contentHtml_hi": "\n<div class=\"mb-6 p-4 rounded-xl bg-primary/5 border border-primary/20\">\n  <h4 class=\"font-bold text-primary mb-2\">⚡ त्वरित उत्तर: MP पुलिस कांस्टेबल 2026 चयन ब्लूप्रिंट</h4>\n  <p class=\"text-sm text-foreground/90 leading-relaxed\">\n    मध्य प्रदेश कर्मचारी चयन मंडल (MPESB / Vyapam) द्वारा आयोजित MP पुलिस कांस्टेबल भर्ती <strong>कुल 200 अंकों की मेरिट प्रणाली</strong> पर आधारित होती है। इसमें प्रथम चरण 100 अंकों की ऑनलाइन लिखित परीक्षा (CBT) तथा द्वितीय चरण 100 अंकों की शारीरिक दक्षता परीक्षा (PET) होती है। अंतिम मेरिट सूची लिखित और फिजिकल दोनों अंकों को जोड़कर बनाई जाती है।\n  </p>\n</div>\n\n<h2>🏃 1. 100 अंक फिजिकल (PET) स्कोरिंग चार्ट</h2>\n<p>\n  मध्य प्रदेश पुलिस कांस्टेबल भर्ती में फिजिकल टेस्ट के अंक सीधे मेरिट में जुड़ते हैं। इसमें तीन मुख्य स्पर्धाएं होती हैं:\n</p>\n<ul>\n  <li><strong>800 मीटर दौड़:</strong> अधिकतम 40 अंक (केवल 1 अवसर)</li>\n  <li><strong>लंबी कूद (Long Jump):</strong> अधिकतम 30 अंक (3 अवसर, सर्वश्रेष्ठ मान्य)</li>\n  <li><strong>गोला फेंक (Shot Put):</strong> अधिकतम 30 अंक (पुरुष 7.26 किग्रा, महिला 4.0 किग्रा)</li>\n</ul>\n\n<div class=\"my-6 overflow-x-auto\">\n  <table class=\"w-full text-left border-collapse border border-border text-xs sm:text-sm\">\n    <thead>\n      <tr class=\"bg-muted text-foreground\">\n        <th class=\"p-3 border border-border\">प्राप्त अंक</th>\n        <th class=\"p-3 border border-border\">800 मी दौड़ (पुरुष)</th>\n        <th class=\"p-3 border border-border\">800 मी दौड़ (महिला)</th>\n        <th class=\"p-3 border border-border\">लंबी कूद (पुरुष)</th>\n        <th class=\"p-3 border border-border\">गोला फेंक (पुरुष 7.26 kg)</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr class=\"border-b border-border/50 bg-emerald-500/10 font-bold\">\n        <td class=\"p-3 border border-border text-emerald-600 dark:text-emerald-400\">अधिकतम (40 दौड़ / 30 फील्ड)</td>\n        <td class=\"p-3 border border-border\">&le; 124.2 सेकंड (2 मि 04 से)</td>\n        <td class=\"p-3 border border-border\">&le; 176.0 सेकंड (2 मि 56 से)</td>\n        <td class=\"p-3 border border-border\">&ge; 5.57 मीटर</td>\n        <td class=\"p-3 border border-border\">&ge; 8.76 मीटर</td>\n      </tr>\n      <tr class=\"border-b border-border/50\">\n        <td class=\"p-3 border border-border font-semibold\">30 अंक / 22 अंक</td>\n        <td class=\"p-3 border border-border\">133.1 – 136.0 सेकंड</td>\n        <td class=\"p-3 border border-border\">191.1 – 196.0 सेकंड</td>\n        <td class=\"p-3 border border-border\">4.75 – 4.85 मीटर</td>\n        <td class=\"p-3 border border-border\">7.25 – 7.43 मीटर</td>\n      </tr>\n      <tr class=\"border-b border-border/50 bg-muted/20\">\n        <td class=\"p-3 border border-border font-semibold\">क्वालिफाइंग न्यूनतम सीमा</td>\n        <td class=\"p-3 border border-border\">198.0 सेकंड (3 मि 18 से)</td>\n        <td class=\"p-3 border border-border\">261.0 सेकंड (4 मि 21 से)</td>\n        <td class=\"p-3 border border-border\">2.96 मीटर</td>\n        <td class=\"p-3 border border-border\">3.83 मीटर</td>\n      </tr>\n    </tbody>\n  </table>\n</div>\n\n<h2>💰 2. MP पुलिस कांस्टेबल वेतनमान (Salary Structure)</h2>\n<p>\n  7वें वेतन आयोग के पे मैट्रिक्स लेवल 4 के अनुसार नियुक्त आरक्षकों का मासिक वेतन विवरण:\n</p>\n<ul>\n  <li><strong>मूल वेतन (Basic Pay):</strong> ₹19,500 प्रति माह (पे स्केल ₹19,500 – ₹62,000)</li>\n  <li><strong>महंगाई भत्ता (DA 50%):</strong> ₹9,750</li>\n  <li><strong>मकान किराया भत्ता (HRA 9% - 18%):</strong> ₹1,755 – ₹3,510</li>\n  <li><strong>सकल वेतन (Gross Salary):</strong> ₹32,205 – ₹34,760 प्रति माह</li>\n  <li><strong>इन-हैंड सैलरी (Net Salary):</strong> ₹27,000 – ₹29,200 (NPS कटौती के उपरांत)</li>\n</ul>\n\n<h2>📐 3. MPESB पोर्टल फोटो एवं हस्ताक्षर नियम</h2>\n<p>\n  MPESB ऑनलाइन प्रोफाइल टेम्पलेट पर दस्तावेज अपलोड करते समय निम्नलिखित नियमों का ध्यान रखें:\n</p>\n<ul>\n  <li><strong>स्लेट वाली फोटो:</strong> उम्मीदवार के हाथ में स्लेट होनी चाहिए जिस पर उसका पूरा नाम और फोटो खिंचवाने की स्पष्ट तारीख अंकित हो। आकार 20 KB से 50 KB (3.5×4.5 सेमी)।</li>\n  <li><strong>हस्ताक्षर:</strong> साफ सफेद कागज पर काली स्याही से 140 × 60 पिक्सल आकार में <strong>10 KB से 20 KB</strong> के बीच। केवल कैपिटल अक्षरों में हस्ताक्षर करने पर फॉर्म निरस्त हो जाता है।</li>\n</ul>\n\n<div class=\"my-6 p-5 rounded-2xl bg-gradient-to-r from-card to-primary/10 border-2 border-primary/30\">\n  <h4 class=\"text-base font-bold text-foreground\">MP पुलिस हस्ताक्षर व फोटो तुरंत तैयार करें</h4>\n  <p class=\"text-sm text-muted-foreground mt-1\">अपने दस्तावेज को 100% सुरक्षित और स्थानीय ब्राउज़र में रिसाइज करें।</p>\n  <div class=\"flex flex-wrap gap-3 mt-3\">\n    <a href=\"/mp-police-signature-resize/\" class=\"px-4 py-2 rounded-xl bg-primary text-primary-foreground font-semibold text-sm hover:opacity-95 transition\">\n      MP पुलिस हस्ताक्षर रिसाइज़र &rarr;\n    </a>\n    <a href=\"/mp-police-photo-resize/\" class=\"px-4 py-2 rounded-xl bg-secondary text-secondary-foreground font-semibold text-sm hover:opacity-95 transition\">\n      MP पुलिस फोटो रिसाइज़र &rarr;\n    </a>\n  </div>\n</div>\n"
+    "contentHtml_hi": "\n<div class=\"mb-6 p-4 rounded-xl bg-primary/5 border border-primary/20\">\n  <h4 class=\"font-bold text-primary mb-2\">⚡ त्वरित उत्तर: MP पुलिस कांस्टेबल 2026 चयन ब्लूप्रिंट</h4>\n  <p class=\"text-sm text-foreground/90 leading-relaxed\">\n    मध्य प्रदेश कर्मचारी चयन मंडल (MPESB / Vyapam) द्वारा आयोजित MP पुलिस कांस्टेबल भर्ती <strong>कुल 200 अंकों की मेरिट प्रणाली</strong> पर आधारित होती है। इसमें प्रथम चरण 100 अंकों की ऑनलाइन लिखित परीक्षा (CBT) तथा द्वितीय चरण 100 अंकों की शारीरिक दक्षता परीक्षा (PET) होती है। अंतिम मेरिट सूची लिखित और फिजिकल दोनों अंकों को जोड़कर बनाई जाती है।\n  </p>\n</div>\n\n<h2>🏃 1. 100 अंक फिजिकल (PET) स्कोरिंग चार्ट</h2>\n<p>\n  मध्य प्रदेश पुलिस कांस्टेबल भर्ती में फिजिकल टेस्ट के अंक सीधे मेरिट में जुड़ते हैं। इसमें तीन मुख्य स्पर्धाएं होती हैं:\n</p>\n<ul>\n  <li><strong>800 मीटर दौड़:</strong> अधिकतम 40 अंक (केवल 1 अवसर)</li>\n  <li><strong>लंबी कूद (Long Jump):</strong> अधिकतम 30 अंक (3 अवसर, सर्वश्रेष्ठ मान्य)</li>\n  <li><strong>गोला फेंक (Shot Put):</strong> अधिकतम 30 अंक (पुरुष 7.26 किग्रा, महिला 4.0 किग्रा)</li>\n</ul>\n\n<div class=\"my-6 overflow-x-auto\">\n  <table class=\"w-full text-left border-collapse border border-border text-xs sm:text-sm\">\n    <thead>\n      <tr class=\"bg-muted text-foreground\">\n        <th class=\"p-3 border border-border\">प्राप्त अंक</th>\n        <th class=\"p-3 border border-border\">800 मी दौड़ (पुरुष)</th>\n        <th class=\"p-3 border border-border\">800 मी दौड़ (महिला)</th>\n        <th class=\"p-3 border border-border\">लंबी कूद (पुरुष)</th>\n        <th class=\"p-3 border border-border\">गोला फेंक (पुरुष 7.26 kg)</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr class=\"border-b border-border/50 bg-emerald-500/10 font-bold\">\n        <td class=\"p-3 border border-border text-emerald-600 dark:text-emerald-400\">अधिकतम (40 दौड़ / 30 फील्ड)</td>\n        <td class=\"p-3 border border-border\">&le; 124.2 सेकंड (2 मि 04 से)</td>\n        <td class=\"p-3 border border-border\">&le; 176.0 सेकंड (2 मि 56 से)</td>\n        <td class=\"p-3 border border-border\">&ge; 5.57 मीटर</td>\n        <td class=\"p-3 border border-border\">&ge; 8.76 मीटर</td>\n      </tr>\n      <tr class=\"border-b border-border/50\">\n        <td class=\"p-3 border border-border font-semibold\">30 अंक / 22 अंक</td>\n        <td class=\"p-3 border border-border\">133.1 – 136.0 सेकंड</td>\n        <td class=\"p-3 border border-border\">191.1 – 196.0 सेकंड</td>\n        <td class=\"p-3 border border-border\">4.75 – 4.85 मीटर</td>\n        <td class=\"p-3 border border-border\">7.25 – 7.43 मीटर</td>\n      </tr>\n      <tr class=\"border-b border-border/50 bg-muted/20\">\n        <td class=\"p-3 border border-border font-semibold\">क्वालिफाइंग न्यूनतम सीमा</td>\n        <td class=\"p-3 border border-border\">198.0 सेकंड (3 मि 18 से)</td>\n        <td class=\"p-3 border border-border\">261.0 सेकंड (4 मि 21 से)</td>\n        <td class=\"p-3 border border-border\">2.96 मीटर</td>\n        <td class=\"p-3 border border-border\">3.83 मीटर</td>\n      </tr>\n    </tbody>\n  </table>\n</div>\n\n<h2>💰 2. MP पुलिस कांस्टेबल वेतनमान व प्रोबेशन नियम (Salary Structure)</h2>\n<p>\n  7वें वेतन आयोग के पे मैट्रिक्स लेवल 4 (<strong>₹19,500 – ₹62,000</strong>) के अनुसार नियुक्त आरक्षकों का मासिक वेतन विवरण:\n</p>\n<ul>\n  <li><strong>प्रोबेशन स्टाइपेंड नियम (MP Govt):</strong> नियुक्ति के पहले वर्ष मूल वेतन का <strong>70%</strong>, दूसरे वर्ष <strong>80%</strong> और तीसरे वर्ष <strong>90%</strong> (+ लागू भत्ते)।</li>\n  <li><strong>पूर्ण वेतनमान (स्थायीकरण के बाद):</strong> मूल वेतन ₹19,500 + DA (50%) ₹9,750 + HRA (9%–18%) ₹1,755–₹3,510 + विशेष भत्ते।</li>\n  <li><strong>सकल वेतन (Gross Salary):</strong> ₹32,205 – ₹34,760 प्रति माह · <strong>इन-हैंड सैलरी:</strong> ~₹27,000 – ₹29,200 (NPS कटौती के बाद)।</li>\n</ul>\n\n<h2>📏 3. शारीरिक मापदंड — ऊंचाई और छाती (PST)</h2>\n<ul>\n  <li><strong>पुरुष (UR / OBC / SC):</strong> ऊंचाई <strong>168 सेमी</strong> · छाती <strong>81–86 सेमी</strong> (न्यूनतम 5 सेमी फुलाव)।</li>\n  <li><strong>पुरुष (ST):</strong> ऊंचाई <strong>160 सेमी</strong> · छाती <strong>76–81 सेमी</strong> (न्यूनतम 5 सेमी फुलाव)।</li>\n  <li><strong>महिला (सभी वर्ग):</strong> ऊंचाई <strong>155 सेमी</strong> (छाती माप लागू नहीं)।</li>\n</ul>\n\n<h2>📚 4. लिखित परीक्षा सिलेबस व पैटर्न (100 अंक, कोई नेगेटिव मार्किंग नहीं)</h2>\n<ul>\n  <li><strong>सामान्य ज्ञान एवं तार्किक ज्ञान (GK &amp; Reasoning):</strong> 40 प्रश्न / 40 अंक</li>\n  <li><strong>बौद्धिक क्षमता एवं मानसिक योग्यता:</strong> 30 प्रश्न / 30 अंक</li>\n  <li><strong>विज्ञान एवं सरल अंकगणित:</strong> 30 प्रश्न / 30 अंक</li>\n  <li><strong>समय व नियम:</strong> 120 मिनट (2 घंटे) · <strong>नेगेटिव मार्किंग नहीं</strong> · अंतिम मेरिट = CBT (100) + PET (100) = 200 अंक।</li>\n</ul>\n\n<h2>📐 5. MPESB पोर्टल फोटो, हस्ताक्षर व कंबाइंड टेम्पलेट नियम</h2>\n<p>\n  MPESB (<code>esb.mp.gov.in</code>) पर दस्तावेज अपलोड करते समय इन नियमों का ध्यान रखें:\n</p>\n<ul>\n  <li><strong>स्लेट वाली फोटो:</strong> सफेद बैकग्राउंड पर 3 महीने से पुरानी न हो, हाथ में नाम व फोटो की तारीख (DOP) लिखी स्लेट। व्यक्तिगत साइज: 20–50 KB (240×320 px JPG)।</li>\n  <li><strong>हस्ताक्षर:</strong> साफ सफेद कागज पर काली स्याही से रनिंग हैंडराइटिंग में 140×60 px (<strong>10 KB से 20 KB JPG</strong>) — कैपिटल अक्षरों में हस्ताक्षर रिजेक्ट हो जाते हैं।</li>\n  <li><strong>कंबाइंड टेम्पलेट (Photo + Sign + Declaration):</strong> पूरी स्कैन शीट का साइज <strong>30 KB से 200 KB JPG</strong> के बीच रखें।</li>\n</ul>\n\n<h2>🪪 6. एडमिट कार्ड व वैकेंसी अपडेट</h2>\n<p><strong>एडमिट कार्ड:</strong> <code>esb.mp.gov.in</code> पर 13-अंकीय आवेदन संख्या, जन्मतिथि, माता के नाम के पहले 2 अक्षर + आधार के अंतिम 4 अंक डालकर डाउनलोड करें। नई भर्ती व आधिकारिक परीक्षा कैलेंडर के लिए केवल <code>esb.mp.gov.in</code> देखें।</p>\n\n<div class=\"my-6 p-5 rounded-2xl bg-gradient-to-r from-card to-primary/10 border-2 border-primary/30\">\n  <h4 class=\"text-base font-bold text-foreground\">MP पुलिस हस्ताक्षर व फोटो तुरंत तैयार करें</h4>\n  <p class=\"text-sm text-muted-foreground mt-1\">अपने दस्तावेज को 100% सुरक्षित और स्थानीय ब्राउज़र में रिसाइज करें।</p>\n  <div class=\"flex flex-wrap gap-3 mt-3\">\n    <a href=\"/mp-police-signature-resize/\" class=\"px-4 py-2 rounded-xl bg-primary text-primary-foreground font-semibold text-sm hover:opacity-95 transition\">\n      MP पुलिस हस्ताक्षर रिसाइज़र &rarr;\n    </a>\n    <a href=\"/mp-police-photo-resize/\" class=\"px-4 py-2 rounded-xl bg-secondary text-secondary-foreground font-semibold text-sm hover:opacity-95 transition\">\n      MP पुलिस फोटो रिसाइज़र &rarr;\n    </a>\n  </div>\n</div>\n"
   },
   {
     "slug": "ppsc-fpsc-pakistan-photo-signature-resizer-guide-2026",
@@ -18189,7 +18990,7 @@ Shortlisting Ratio for CBT-2 = 1:20 (Twenty times the vacancy count per Zone)</c
       { "label": "Signature 5–20 KB", "sublabel": "256×64 px Black Ink", "href": "/maharashtra-police-signature-resize/?preset=maharashtra-police", "icon": "✍️" },
       { "label": "Signature Generator", "sublabel": "Draw or Type Free", "href": "/signature-generator/", "icon": "🖋️" }
     ],
-    "contentHtml_mr": "\n<div class=\"mb-6 p-4 rounded-xl bg-amber-500/10 border border-amber-500/30\">\n  <p class=\"text-xs sm:text-sm font-semibold text-foreground leading-relaxed\">\n    <strong>स्थिती (डिसेंबर २०२६ पर्यंत):</strong> नवीन पोलीस शिपाई भरतीची जाहिरात अद्याप प्रसिद्ध झालेली नाही; मागील भरती २०२४–२५ मध्ये (१७,४७१+ पदे) झाली असून सध्या अर्ज प्रक्रिया सुरू नाही. खालील नियम सध्याच्या नियमावलीनुसार मार्गदर्शक म्हणून वापरा आणि अधिकृत अपडेटसाठी <strong>mahapolice.gov.in</strong> तपासा.\n  </p>\n</div>\n\n<div class=\"mb-6 p-4 rounded-xl bg-primary/5 border border-primary/20\">\n  <h4 class=\"font-bold text-primary mb-2\">⚡ थेट सारांश: महाराष्ट्र पोलीस शिपाई मैदानी चाचणी (५० गुण) व दस्तऐवज नियम</h4>\n  <p class=\"text-sm text-foreground/90 leading-relaxed\">\n    हा ५० गुणांचा (२० + १५ + १५) मैदानी चाचणी तक्ता <strong>पोलीस शिपाई (Police Constable)</strong> पदासाठी लागू आहे (चालक भरती: १६००m = ३० गुण व गोळाफेक = २० गुण; SRPF: ५ किमी धावणे / १०० गुण पॅटर्न वेगळा असतो). ऑनलाइन अर्जादरम्यान <strong>१६० × २१२ पिक्सेल रंगीत छायाचित्र (5–20 KB JPG)</strong> आणि <strong>२५६ × ६४ पिक्सेल स्वाक्षरी (5–20 KB JPG)</strong> अपलोड करणे आवश्यक आहे.\n  </p>\n</div>\n\n<h2>🏃‍♂️ १. मैदानी चाचणी (Physical Test) – ५० गुण (पोलीस शिपाई पॅटर्न)</h2>\n<p>\n  पोलीस शिपाई (Constable) नियमावलीनुसार कमाल गुण (२० / १५ / १५) महाराष्ट्र पोलीस शिपाई (भरती) नियम २०११ (सुधारित २०२२) मधून घेतलेले आहेत, तर वेळ व अंतराचे टप्पे विभागांच्या अधिकृत २०२४–२५ गुण याद्यांवरून (नागपूर ग्रामीण फेब्रुवारी २०२६; ठाणे ग्रामीण, पुणे शहर व जळगाव याद्यांमध्ये तपासलेले) घेतले आहेत. नवीन भरतीत तुमच्या घटकाची जाहिरात अंतिम राहील.\n</p>\n\n<div class=\"my-4 p-4 rounded-xl border border-primary/30 bg-primary/5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-2xs\">\n  <div class=\"space-y-1\">\n    <div class=\"text-xs font-bold text-primary flex items-center gap-1.5\">\n      <span>📋</span>\n      <span>अभ्यास व संदर्भ तक्ता (PDF Reference)</span>\n    </div>\n    <p class=\"text-xs text-muted-foreground leading-relaxed\">\n      खालील तक्ते ऑफलाइन सरावासाठी PDF म्हणून सेव्ह किंवा प्रिंट करू शकता.\n    </p>\n  </div>\n  <div class=\"flex flex-wrap items-center gap-2 shrink-0\">\n    <a href=\"/downloads/maharashtra-police-bharti-2026-physical-chart-and-syllabus-mr.pdf\" download=\"Maharashtra-Police-Bharti-Physical-Chart-Marathi.pdf\" class=\"px-3.5 py-2 rounded-xl bg-primary text-primary-foreground font-bold text-xs hover:opacity-95 transition shadow-xs flex items-center gap-1.5\">\n      <span>📥</span>\n      <span>PDF डाऊनलोड (मराठी)</span>\n    </a>\n    <a href=\"/downloads/maharashtra-police-bharti-2026-physical-chart-and-syllabus-en.pdf\" download=\"Maharashtra-Police-Bharti-Physical-Chart-English.pdf\" class=\"px-3 py-2 rounded-xl bg-card border border-border hover:bg-muted text-foreground font-semibold text-xs transition shadow-2xs flex items-center gap-1.5\">\n      <span>📥</span>\n      <span>English PDF</span>\n    </a>\n    <button type=\"button\" onclick=\"window.print()\" class=\"px-3.5 py-2 rounded-xl bg-card border border-border hover:bg-muted text-foreground font-semibold text-xs transition shadow-2xs flex items-center gap-1.5 cursor-pointer\">\n      <span>🖨️</span>\n      <span>प्रिंट करा</span>\n    </button>\n  </div>\n</div>\n\n<div class=\"my-6 overflow-x-auto\">\n  <table class=\"w-full text-left border-collapse border border-border text-xs sm:text-sm\">\n    <thead>\n      <tr class=\"bg-muted text-foreground\">\n        <th class=\"p-3 border border-border\">चाचणी प्रकार (पोलीस शिपाई)</th>\n        <th class=\"p-3 border border-border\">सर्वोच्च गुणांचा टप्पा</th>\n        <th class=\"p-3 border border-border\">कमाल गुण</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr class=\"border-b border-border/50\">\n        <td class=\"p-3 border border-border font-semibold\">१६०० मीटर धावणे (पुरुष) / ८०० मीटर (महिला)</td>\n        <td class=\"p-3 border border-border font-mono\">५:१० मि. किंवा कमी (पुरुष) / २:५० मि. किंवा कमी (महिला)</td>\n        <td class=\"p-3 border border-border font-mono font-bold text-primary\">२० गुण</td>\n      </tr>\n      <tr class=\"border-b border-border/50 bg-muted/20\">\n        <td class=\"p-3 border border-border font-semibold\">१०० मीटर धावणे</td>\n        <td class=\"p-3 border border-border font-mono\">११.५० सेकंद किंवा कमी (पुरुष) / १४.०० सेकंद किंवा कमी (महिला)</td>\n        <td class=\"p-3 border border-border font-mono font-bold text-primary\">१५ गुण</td>\n      </tr>\n      <tr class=\"border-b border-border/50\">\n        <td class=\"p-3 border border-border font-semibold\">गोळाफेक (पुरुष वजन मैदानावर घोषित; महिला ४ किलो)</td>\n        <td class=\"p-3 border border-border font-mono\">८.५० मीटर+ (पुरुष) / ६.०० मीटर+ (महिला)</td>\n        <td class=\"p-3 border border-border font-mono font-bold text-primary\">१५ गुण</td>\n      </tr>\n    </tbody>\n  </table>\n</div>\n\n<h2>📸 २. फोटो व स्वाक्षरी विनिर्देश (Upload Rules)</h2>\n<ul>\n  <li><strong>पासपोर्ट साईज फोटो:</strong> पांढऱ्या किंवा फिकट पार्श्वभूमीवर १६० × २१२ पिक्सेल (5–20 KB JPG).</li>\n  <li><strong>स्वाक्षरी:</strong> पांढऱ्या कागदावर काळ्या शाईने नैसर्गिक स्वाक्षरी, २५६ × ६४ पिक्सेल (5–20 KB JPG).</li>\n</ul>\n\n<div class=\"my-6 p-5 rounded-2xl bg-gradient-to-r from-card to-primary/10 border-2 border-primary/30\">\n  <h4 class=\"text-base font-bold text-foreground\">महाराष्ट्र पोलीस भरती स्वाक्षरी व फोटो रिसाइज करा</h4>\n  <p class=\"text-sm text-muted-foreground mt-1\">पोर्टलवर अपलोड करताना त्रुटी येऊ नये म्हणून SignResize चा मोफत वापर करा.</p>\n  <div class=\"flex flex-wrap gap-2.5 mt-3\">\n    <a href=\"/maharashtra-police-photo-resize/\" class=\"inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-primary text-primary-foreground font-semibold text-sm hover:opacity-95 transition\">\n      फोटो रिसाइज टूल (160×212 px) &rarr;\n    </a>\n    <a href=\"/mr/maharashtra-police-bharti-photo-signature-resize/\" class=\"inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-card border border-border text-foreground font-semibold text-sm hover:bg-muted transition\">\n      स्वाक्षरी रिसाइज टूल (256×64 px) &rarr;\n    </a>\n    <a href=\"/mock-test/mpsc-combined/\" class=\"inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-orange-600 text-white font-semibold text-sm hover:bg-orange-700 transition\">\n      मोफत MPSC व महाराष्ट्र GK सराव चाचणी (मराठी) &rarr;\n    </a>\n  </div>\n</div>\n",
+    "contentHtml_mr": "\n<div class=\"mb-6 p-4 rounded-xl bg-amber-500/10 border border-amber-500/30\">\n  <p class=\"text-xs sm:text-sm font-semibold text-foreground leading-relaxed\">\n    <strong>स्थिती (डिसेंबर २०२६ पर्यंत):</strong> नवीन पोलीस शिपाई भरतीची जाहिरात अद्याप प्रसिद्ध झालेली नाही; मागील भरती २०२४–२५ मध्ये (१७,४७१+ पदे) झाली असून सध्या अर्ज प्रक्रिया सुरू नाही. खालील नियम सध्याच्या नियमावलीनुसार मार्गदर्शक म्हणून वापरा आणि अधिकृत अपडेटसाठी <strong>mahapolice.gov.in</strong> तपासा.\n  </p>\n</div>\n\n<div class=\"mb-6 p-4 rounded-xl bg-primary/5 border border-primary/20\">\n  <h4 class=\"font-bold text-primary mb-2\">⚡ थेट सारांश: महाराष्ट्र पोलीस शिपाई मैदानी चाचणी (५० गुण) व दस्तऐवज नियम</h4>\n  <p class=\"text-sm text-foreground/90 leading-relaxed\">\n    हा ५० गुणांचा (२० + १५ + १५) मैदानी चाचणी तक्ता <strong>पोलीस शिपाई (Police Constable)</strong> पदासाठी लागू आहे (चालक भरती: १६००m = ३० गुण व गोळाफेक = २० गुण; SRPF: ५ किमी धावणे / १०० गुण पॅटर्न वेगळा असतो). ऑनलाइन अर्जादरम्यान <strong>१६० × २१२ पिक्सेल रंगीत छायाचित्र (5–20 KB JPG)</strong> आणि <strong>२५६ × ६४ पिक्सेल स्वाक्षरी (5–20 KB JPG)</strong> अपलोड करणे आवश्यक आहे.\n  </p>\n</div>\n\n<h2>🏃‍♂️ १. मैदानी चाचणी (Physical Test) – ५० गुण (पोलीस शिपाई पॅटर्न)</h2>\n<p>\n  पोलीस शिपाई (Constable) नियमावलीनुसार कमाल गुण (२० / १५ / १५) महाराष्ट्र पोलीस शिपाई (भरती) नियम २०११ (सुधारित २०२२) मधून घेतलेले आहेत, तर वेळ व अंतराचे टप्पे विभागांच्या अधिकृत २०२४–२५ गुण याद्यांवरून (नागपूर ग्रामीण फेब्रुवारी २०२६; ठाणे ग्रामीण, पुणे शहर व जळगाव याद्यांमध्ये तपासलेले) घेतले आहेत. नवीन भरतीत तुमच्या घटकाची जाहिरात अंतिम राहील.\n</p>\n\n<div class=\"my-4 p-4 rounded-xl border border-primary/30 bg-primary/5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-2xs\">\n  <div class=\"space-y-1\">\n    <div class=\"text-xs font-bold text-primary flex items-center gap-1.5\">\n      <span>📋</span>\n      <span>अभ्यास व संदर्भ तक्ता (PDF Reference)</span>\n    </div>\n    <p class=\"text-xs text-muted-foreground leading-relaxed\">\n      खालील तक्ते ऑफलाइन सरावासाठी PDF म्हणून सेव्ह किंवा प्रिंट करू शकता.\n    </p>\n  </div>\n  <div class=\"flex flex-wrap items-center gap-2 shrink-0\">\n    <a href=\"/downloads/maharashtra-police-bharti-2026-physical-chart-and-syllabus-mr.pdf\" download=\"Maharashtra-Police-Bharti-Physical-Chart-Marathi.pdf\" class=\"px-3.5 py-2 rounded-xl bg-primary text-primary-foreground font-bold text-xs hover:opacity-95 transition shadow-xs flex items-center gap-1.5\">\n      <span>📥</span>\n      <span>PDF डाऊनलोड (मराठी)</span>\n    </a>\n    <a href=\"/downloads/maharashtra-police-bharti-2026-physical-chart-and-syllabus-en.pdf\" download=\"Maharashtra-Police-Bharti-Physical-Chart-English.pdf\" class=\"px-3 py-2 rounded-xl bg-card border border-border hover:bg-muted text-foreground font-semibold text-xs transition shadow-2xs flex items-center gap-1.5\">\n      <span>📥</span>\n      <span>English PDF</span>\n    </a>\n    <button type=\"button\" onclick=\"window.print()\" class=\"px-3.5 py-2 rounded-xl bg-card border border-border hover:bg-muted text-foreground font-semibold text-xs transition shadow-2xs flex items-center gap-1.5 cursor-pointer\">\n      <span>🖨️</span>\n      <span>प्रिंट करा</span>\n    </button>\n  </div>\n</div>\n\n<div class=\"my-6 overflow-x-auto\">\n  <table class=\"w-full text-left border-collapse border border-border text-xs sm:text-sm\">\n    <thead>\n      <tr class=\"bg-muted text-foreground\">\n        <th class=\"p-3 border border-border\">चाचणी प्रकार (पोलीस शिपाई)</th>\n        <th class=\"p-3 border border-border\">सर्वोच्च गुणांचा टप्पा</th>\n        <th class=\"p-3 border border-border\">कमाल गुण</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr class=\"border-b border-border/50\">\n        <td class=\"p-3 border border-border font-semibold\">१६०० मीटर धावणे (पुरुष) / ८०० मीटर (महिला)</td>\n        <td class=\"p-3 border border-border font-mono\">५:१० मि. किंवा कमी (पुरुष) / २:५० मि. किंवा कमी (महिला)</td>\n        <td class=\"p-3 border border-border font-mono font-bold text-primary\">२० गुण</td>\n      </tr>\n      <tr class=\"border-b border-border/50 bg-muted/20\">\n        <td class=\"p-3 border border-border font-semibold\">१०० मीटर धावणे</td>\n        <td class=\"p-3 border border-border font-mono\">११.५० सेकंद किंवा कमी (पुरुष) / १४.०० सेकंद किंवा कमी (महिला)</td>\n        <td class=\"p-3 border border-border font-mono font-bold text-primary\">१५ गुण</td>\n      </tr>\n      <tr class=\"border-b border-border/50\">\n        <td class=\"p-3 border border-border font-semibold\">गोळाफेक (पुरुष वजन मैदानावर घोषित; महिला ४ किलो)</td>\n        <td class=\"p-3 border border-border font-mono\">८.५० मीटर+ (पुरुष) / ६.०० मीटर+ (महिला)</td>\n        <td class=\"p-3 border border-border font-mono font-bold text-primary\">१५ गुण</td>\n      </tr>\n    </tbody>\n  </table>\n</div>\n\n<h2>📸 २. फोटो व स्वाक्षरी विनिर्देश (Upload Rules)</h2>\n<ul>\n  <li><strong>पासपोर्ट साईज फोटो:</strong> पांढऱ्या किंवा फिकट पार्श्वभूमीवर १६० × २१२ पिक्सेल (5–20 KB JPG).</li>\n  <li><strong>स्वाक्षरी:</strong> पांढऱ्या कागदावर काळ्या शाईने नैसर्गिक स्वाक्षरी, २५६ × ६४ पिक्सेल (5–20 KB JPG).</li>\n</ul>\n\n<h2>📏 ३. पात्रता, उंची, छाती फुगवणे व वयोमर्यादा (Eligibility &amp; PST)</h2>\n<ul>\n  <li><strong>शैक्षणिक पात्रता:</strong> १२ वी पास (HSC).</li>\n  <li><strong>उंची व छाती (पुरुष):</strong> किमान उंची <strong>१६५ सेमी</strong>, छाती न फुगवता किमान <strong>७९ सेमी</strong> व फुगवून <strong>८४ सेमी</strong> (किमान <strong>५ सेमी फुगवणे</strong> अनिवार्य — छातीभोवती टेप आडवा ठेवून सामान्य श्वासोच्छ्वासानंतर मोजमाप होते व दीर्घ श्वास घेतल्यावर किमान ५ सेमी वाढ तपासली जाते).</li>\n  <li><strong>उंची (महिला व तृतीयपंथी):</strong> किमान <strong>१५५ सेमी</strong> (महिलांसाठी छातीची चाचणी नाही).</li>\n  <li><strong>वयोमर्यादा:</strong> खुला प्रवर्ग: १८–२८ वर्षे; मागासवर्ग (SC/ST/OBC/VJNT/SBC/EWS): १८–३३ वर्षे.</li>\n</ul>\n\n<h2>🚘 ४. चालक (Driver) आणि SRPF नियम — पोलीस शिपाई ५० गुणांपेक्षा वेगळे</h2>\n<ul>\n  <li><strong>पोलीस शिपाई चालक (Driver):</strong> १६०० मीटर धावणे = <strong>३० गुण</strong> + गोळाफेक = <strong>२० गुण</strong> (एकूण ५० गुण, त्यापुढे वाहन चालवण्याची कौशल्य चाचणी).</li>\n  <li><strong>SRPF सशस्त्र पोलीस शिपाई:</strong> वेगळा <strong>१०० गुणांचा</strong> मैदानी पॅटर्न — <strong>५ किमी धावणे</strong> (पुरुष किमान उंची १६८ सेमी).</li>\n</ul>\n\n<h2>📚 ५. लेखी परीक्षा अभ्यासक्रम व निगेटिव्ह मार्किंग (१०० गुण)</h2>\n<p>लेखी परीक्षा <strong>१०० प्रश्न / १०० गुण (९० मिनिटे)</strong>: मराठी व्याकरण (२५), अंकगणित (२५), बुद्धिमत्ता चाचणी (२५) आणि सामान्य ज्ञान व चालू घडामोडी (२५). <strong>निगेटिव्ह मार्किंग नाही (NO negative marking)</strong>. किमान ४०% (४०/१००) गुण अनिवार्य. अंतिम गुणवत्ता यादी = मैदानी (५०) + लेखी (१००) = <strong>१५० गुण</strong> (+५ NCC 'C' बोनस).</p>\n\n<h2>🗺️ ६. विभागनिहाय संदर्भ व पोलीस भरती २०२७ स्थिती</h2>\n<p>वरील वेळ/अंतराचे टप्पे अधिकृत २०२४–२५ गुण याद्यांवरून घेतलेले आहेत (<strong>नागपूर ग्रामीण फेब्रुवारी २०२६, ठाणे ग्रामीण, पुणे शहर, जळगाव</strong>) — हा GR नियम नसून unit-list sourced संदर्भ आहे. <strong>पोलीस भरती २०२७ कधी येणार?:</strong> २९ डिसेंबर २०२६ पर्यंत कोणतीही नवीन जाहिरात प्रसिद्ध झालेली नाही (मागील भरती २०२४–२५, १७,४७१+ पदे). आम्ही अंदाजित तारखा किंवा जागा सांगत नाही; दर महिन्याला अधिकृत अपडेटसाठी <strong>mahapolice.gov.in</strong> तपासा.</p>\n\n<div class=\"my-6 p-5 rounded-2xl bg-gradient-to-r from-card to-primary/10 border-2 border-primary/30\">\n  <h4 class=\"text-base font-bold text-foreground\">महाराष्ट्र पोलीस भरती स्वाक्षरी व फोटो रिसाइज करा</h4>\n  <p class=\"text-sm text-muted-foreground mt-1\">पोर्टलवर अपलोड करताना त्रुटी येऊ नये म्हणून SignResize चा मोफत वापर करा.</p>\n  <div class=\"flex flex-wrap gap-2.5 mt-3\">\n    <a href=\"/maharashtra-police-photo-resize/\" class=\"inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-primary text-primary-foreground font-semibold text-sm hover:opacity-95 transition\">\n      फोटो रिसाइज टूल (160×212 px) &rarr;\n    </a>\n    <a href=\"/mr/maharashtra-police-bharti-photo-signature-resize/\" class=\"inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-card border border-border text-foreground font-semibold text-sm hover:bg-muted transition\">\n      स्वाक्षरी रिसाइज टूल (256×64 px) &rarr;\n    </a>\n    <a href=\"/mock-test/mpsc-combined/\" class=\"inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-orange-600 text-white font-semibold text-sm hover:bg-orange-700 transition\">\n      मोफत MPSC व महाराष्ट्र GK सराव चाचणी (मराठी) &rarr;\n    </a>\n  </div>\n</div>\n",
     "title": "Maharashtra Police Bharti 1600m Time & Marks: 5:10 = 20, 100m 11.50s = 15 (PET Guide & Checker)",
     "title_hi": "महाराष्ट्र पुलिस भर्ती 1600m समय व अंक: 5:10 = 20, 100m 11.50s = 15 (PET गाइड व चेकर)",
     "title_mr": "महाराष्ट्र पोलीस भरती १६००m वेळ व गुण: ५:१० = २०, १००m ११.५०s = १५ (मैदानी चाचणी मार्गदर्शक)",
@@ -18296,6 +19097,38 @@ Shortlisting Ratio for CBT-2 = 1:20 (Twenty times the vacancy count per Zone)</c
       {
         "question": "What is the starting monthly salary for a Maharashtra Police Constable under the 7th Pay Commission?",
         "answer": "Maharashtra Police Constables, Drivers, and SRPF Constables are placed under Pay Level S-7 (₹21,700 – ₹69,100), with gross monthly pay around ₹34,000–₹38,000 depending on city allowances."
+      },
+      {
+        "question": "1600m running madhe 5:30 la kiti marks milatat? (How many marks for 5:30 in 1600m?)",
+        "answer": "Per 2024–25 unit marks lists (Nagpur Rural Feb 2026; Thane Rural, Pune City, Jalgaon — unit-list sourced, not a GR rule), finishing 1600m in 5:11 to 5:30 min scores 18 out of 20 marks (5:10 or less = 20 marks; 5:31–5:50 = 16 marks)."
+      },
+      {
+        "question": "Shot put 7.5 meter la kiti marks milatat? (How many marks for 7.5m shot put?)",
+        "answer": "Per 2024–25 unit marks lists (unit-list sourced, not a GR rule), a male throw of 7.30m to 7.89m scores 10 out of 15 marks (7.90–8.49m = 12; 8.50m+ = 15). For women (4 kg shot), 6.00m+ scores full 15 marks."
+      },
+      {
+        "question": "Is 36 marks out of 50 in the ground test (PET) good? (Ground test 36 marks changle ahet ka?)",
+        "answer": "Yes, 36/50 comfortably clears the mandatory 25/50 qualifying bar (e.g., 1600m 5:45 = 16 + 100m 13.20s = 10 + Shot Put 7.50m = 10 = 36/50). Selection depends on 1:10 shortlisting per unit/category and the 150-mark combined merit (Ground 50 + Written 100) — we do not invent cut-offs."
+      },
+      {
+        "question": "Chest expansion 5 cm kasa mojatat? (How is 5 cm chest expansion measured in Police Bharti?)",
+        "answer": "Officials measure the male candidate's chest unexpanded first after normal exhalation (minimum 79 cm) using a tape placed horizontally around the nipples/shoulder blades, then ask you to inhale deeply and hold; the expanded reading must be at least 5 cm higher (minimum 84 cm). Female candidates have no chest measurement (height 155 cm)."
+      },
+      {
+        "question": "Police Bharti written exam madhe negative marking ahe ka?",
+        "answer": "No (नाही). The 100-mark written exam (Marathi Grammar 25, Maths 25, Reasoning 25, GK/Current Affairs 25 · 90 minutes) has NO negative marking. Minimum passing mark is 40% (40/100)."
+      },
+      {
+        "question": "Driver Constable (30 marks) and SRPF (5 km / 100 marks) ground test rules vegle ahet ka?",
+        "answer": "Yes — separate from Police Constable (50 marks). Police Constable Driver ground test is 1600m run = 30 marks + Shot Put = 20 marks (total 50, plus driving skill test). SRPF Armed Constable uses a separate 100-mark physical pattern featuring a 5 km run (male height 168 cm)."
+      },
+      {
+        "question": "Maharashtra Police Bharti 2027 kadhi yenar? (When will the next recruitment come?)",
+        "answer": "As of 29 December 2026 (monthly status check), NO new Maharashtra Police Constable advertisement has been issued since the 2024–25 drive (17,471+ seats). We do not invent release dates or vacancy numbers — check mahapolice.gov.in directly for official announcements."
+      },
+      {
+        "question": "Pune, Nagpur, Thane, and Jalgaon ground marks chart same ahe ka?",
+        "answer": "Checked 2024–25 unit marks lists for Nagpur Rural (Feb 2026), Thane Rural, Pune City, and Jalgaon use matching time and distance bands (unit-list sourced, not a GR rule). Your own recruiting unit's official notice is always final."
       }
     ],
     "contentHtml": "\n<div class=\"mb-6 p-4 rounded-xl bg-amber-500/10 border border-amber-500/30\">\n  <p class=\"text-xs sm:text-sm font-semibold text-foreground leading-relaxed\">\n    <strong>Status as of Dec 2026:</strong> No new Maharashtra Police Constable advertisement has been issued; the last drive was <strong>2024–25 (17,471+ seats)</strong> and applications are <strong>NOT open</strong>. Use these Constable PET rules as your working guide and check <a href=\"https://mahapolice.gov.in\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline\">mahapolice.gov.in</a> for any new notification.\n  </p>\n</div>\n\n<!-- OFFICIAL PET GROUND MARKS & TIME CORRIDOR (SINGLE AUTHORITATIVE TABLES) -->\n<section id=\"physical-test-marks-tables\" class=\"space-y-6 mb-8\">\n  <div class=\"p-4 sm:p-5 rounded-2xl bg-primary/10 border-2 border-primary/30 text-foreground space-y-2\">\n    <div class=\"flex items-center justify-between flex-wrap gap-2\">\n      <span class=\"px-2.5 py-0.5 rounded-md text-[11px] font-bold uppercase tracking-wider bg-primary text-primary-foreground\">\n        Police Constable 50-Mark PET Tables\n      </span>\n      <span class=\"text-xs font-mono text-emerald-700 dark:text-emerald-400 font-semibold\">\n        Updated Dec 12, 2026 · Checked Unit Lists + 2022 Rules\n      </span>\n    </div>\n    <h2 class=\"text-xl sm:text-2xl font-extrabold text-foreground tracking-tight\">\n      Maharashtra Police Constable PET (50 Marks): 1600m, 800m, 100m &amp; Shot Put Scales\n    </h2>\n    <p class=\"text-xs sm:text-sm text-foreground/90 leading-relaxed\">\n      <strong>Scope &amp; Source Note:</strong> Event maxima (<strong>20 / 15 / 15 = 50 marks</strong>; minimum <strong>25/50</strong> to qualify) come from the <em>Maharashtra Police Constables (Recruitment) Rules 2011</em> as amended 2022. Time and distance bands are read off the units&apos; official <strong>2024–25 marks lists</strong> (Nagpur Rural, Feb 2026; same steps checked in Thane Rural, Pune City, Jalgaon lists). Your unit&apos;s notice is final in a new drive. This 50-mark pattern applies to <strong>Police Constable (Shipai)</strong> — Driver and SRPF use separate rules noted below.\n    </p>\n    <p class=\"text-xs sm:text-sm bg-card/80 border border-border rounded-xl p-3 leading-relaxed\">\n      <strong>Worked Score Example:</strong> Male candidate runs 1600m in <strong>5:45</strong> (<strong>16</strong> marks) + sprints 100m in <strong>13.20 s</strong> (<strong>10</strong> marks) + throws Shot Put <strong>7.50 m</strong> (<strong>10</strong> marks) = <strong>36 / 50 ground marks</strong>, comfortably clearing the 25-mark minimum.\n    </p>\n  </div>\n\n  <!-- TABLE 1: 1600m MALE -->\n  <div class=\"space-y-2\">\n    <h3 class=\"text-base sm:text-lg font-extrabold text-foreground\">\n      1600m Running Time &amp; Marks (Male Constable — Max 20 Marks)\n    </h3>\n    <div class=\"overflow-x-auto rounded-2xl border border-border bg-card shadow-xs\">\n      <table class=\"w-full text-xs sm:text-sm text-left border-collapse\">\n        <thead class=\"bg-muted/70 text-muted-foreground uppercase text-[10px] sm:text-xs tracking-wider border-b border-border\">\n          <tr>\n            <th class=\"px-4 py-3\">1600m Running Time (Male)</th>\n            <th class=\"px-4 py-3\">Marks Awarded</th>\n            <th class=\"px-4 py-3\">Notes</th>\n          </tr>\n        </thead>\n        <tbody class=\"divide-y divide-border/60\">\n          <tr class=\"bg-emerald-500/10 font-semibold\">\n            <td class=\"px-4 py-3 font-mono font-bold text-foreground\">5:10 min or less</td>\n            <td class=\"px-4 py-3 font-mono font-bold text-emerald-600 dark:text-emerald-400\">20 Marks</td>\n            <td class=\"px-4 py-3 text-emerald-700 dark:text-emerald-300\">Full Marks</td>\n          </tr>\n          <tr><td class=\"px-4 py-3 font-mono\">5:11 to 5:30 min</td><td class=\"px-4 py-3 font-mono font-bold\">18 Marks</td><td class=\"px-4 py-3 text-muted-foreground\">Excellent</td></tr>\n          <tr><td class=\"px-4 py-3 font-mono\">5:31 to 5:50 min</td><td class=\"px-4 py-3 font-mono font-bold\">16 Marks</td><td class=\"px-4 py-3 text-muted-foreground\">Very Good</td></tr>\n          <tr><td class=\"px-4 py-3 font-mono\">5:51 to 6:10 min</td><td class=\"px-4 py-3 font-mono font-bold\">14 Marks</td><td class=\"px-4 py-3 text-muted-foreground\">Good</td></tr>\n          <tr><td class=\"px-4 py-3 font-mono\">6:11 to 6:30 min</td><td class=\"px-4 py-3 font-mono font-bold\">12 Marks</td><td class=\"px-4 py-3 text-muted-foreground\">Average</td></tr>\n          <tr><td class=\"px-4 py-3 font-mono\">6:31 to 6:50 min</td><td class=\"px-4 py-3 font-mono font-bold\">10 Marks</td><td class=\"px-4 py-3 text-muted-foreground\">Passing Range</td></tr>\n          <tr><td class=\"px-4 py-3 font-mono\">6:51 to 7:10 min</td><td class=\"px-4 py-3 font-mono font-bold text-amber-600 dark:text-amber-400\">8 Marks</td><td class=\"px-4 py-3 text-amber-700 dark:text-amber-300\">Below Average</td></tr>\n          <tr><td class=\"px-4 py-3 font-mono\">7:11 to 7:30 min</td><td class=\"px-4 py-3 font-mono font-bold text-amber-600 dark:text-amber-400\">5 Marks</td><td class=\"px-4 py-3 text-amber-700 dark:text-amber-300\">Borderline Minimum</td></tr>\n          <tr class=\"bg-rose-500/10 text-rose-700 dark:text-rose-300\">\n            <td class=\"px-4 py-3 font-mono font-bold\">More than 7:30 min</td>\n            <td class=\"px-4 py-3 font-mono font-bold\">0 Marks</td>\n            <td class=\"px-4 py-3 font-semibold\">Disqualified (+2:30 extra time for Ex-Servicemen per 17 Mar 2016 GR)</td>\n          </tr>\n        </tbody>\n      </table>\n    </div>\n  </div>\n\n  <!-- TABLE 2: 800m FEMALE (SINGLE AUTHORITATIVE TABLE) -->\n  <div class=\"space-y-2\">\n    <h3 class=\"text-base sm:text-lg font-extrabold text-foreground\">\n      800m Running Time &amp; Marks (Female Constable — Max 20 Marks)\n    </h3>\n    <div class=\"overflow-x-auto rounded-2xl border border-border bg-card shadow-xs\">\n      <table class=\"w-full text-xs sm:text-sm text-left border-collapse\">\n        <thead class=\"bg-muted/70 text-muted-foreground uppercase text-[10px] sm:text-xs tracking-wider border-b border-border\">\n          <tr>\n            <th class=\"px-4 py-3\">800m Running Time (Female)</th>\n            <th class=\"px-4 py-3\">Marks Awarded</th>\n            <th class=\"px-4 py-3\">Notes</th>\n          </tr>\n        </thead>\n        <tbody class=\"divide-y divide-border/60\">\n          <tr class=\"bg-emerald-500/10 font-semibold\">\n            <td class=\"px-4 py-3 font-mono font-bold text-foreground\">2:50 min or less</td>\n            <td class=\"px-4 py-3 font-mono font-bold text-emerald-600 dark:text-emerald-400\">20 Marks</td>\n            <td class=\"px-4 py-3 text-emerald-700 dark:text-emerald-300\">Full Marks</td>\n          </tr>\n          <tr><td class=\"px-4 py-3 font-mono\">2:51 to 3:00 min</td><td class=\"px-4 py-3 font-mono font-bold\">18 Marks</td><td class=\"px-4 py-3 text-muted-foreground\">Excellent</td></tr>\n          <tr><td class=\"px-4 py-3 font-mono\">3:01 to 3:10 min</td><td class=\"px-4 py-3 font-mono font-bold\">16 Marks</td><td class=\"px-4 py-3 text-muted-foreground\">Very Good</td></tr>\n          <tr><td class=\"px-4 py-3 font-mono\">3:11 to 3:20 min</td><td class=\"px-4 py-3 font-mono font-bold\">14 Marks</td><td class=\"px-4 py-3 text-muted-foreground\">Good</td></tr>\n          <tr><td class=\"px-4 py-3 font-mono\">3:21 to 3:30 min</td><td class=\"px-4 py-3 font-mono font-bold\">12 Marks</td><td class=\"px-4 py-3 text-muted-foreground\">Average</td></tr>\n          <tr><td class=\"px-4 py-3 font-mono\">3:31 to 3:40 min</td><td class=\"px-4 py-3 font-mono font-bold\">10 Marks</td><td class=\"px-4 py-3 text-muted-foreground\">Passing Range</td></tr>\n          <tr><td class=\"px-4 py-3 font-mono\">3:41 to 3:50 min</td><td class=\"px-4 py-3 font-mono font-bold text-amber-600 dark:text-amber-400\">8 Marks</td><td class=\"px-4 py-3 text-amber-700 dark:text-amber-300\">Below Average</td></tr>\n          <tr><td class=\"px-4 py-3 font-mono\">3:51 to 4:00 min</td><td class=\"px-4 py-3 font-mono font-bold text-amber-600 dark:text-amber-400\">5 Marks</td><td class=\"px-4 py-3 text-amber-700 dark:text-amber-300\">Borderline Minimum</td></tr>\n          <tr class=\"bg-rose-500/10 text-rose-700 dark:text-rose-300\">\n            <td class=\"px-4 py-3 font-mono font-bold\">More than 4:00 min</td>\n            <td class=\"px-4 py-3 font-mono font-bold\">0 Marks</td>\n            <td class=\"px-4 py-3 font-semibold\">Disqualified</td>\n          </tr>\n        </tbody>\n      </table>\n    </div>\n  </div>\n\n  <!-- TABLES 3 & 4: 100m SPRINT & SHOT PUT (UNIT-LIST BANDS) -->\n  <div class=\"space-y-4\">\n    <h3 class=\"text-base sm:text-lg font-extrabold text-foreground\">\n      100m Running &amp; Shot Put Marks (Read off 2024–25 Unit Lists)\n    </h3>\n\n    <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4\">\n      <div class=\"space-y-2\">\n        <h4 class=\"font-bold text-sm text-foreground flex items-center justify-between\">\n          <span>100m Sprint (Male)</span>\n          <span class=\"text-primary font-mono text-xs font-bold\">Max 15 Marks</span>\n        </h4>\n        <div class=\"overflow-x-auto rounded-xl border border-border bg-card\">\n          <table class=\"w-full text-xs text-left border-collapse\">\n            <thead class=\"bg-muted text-muted-foreground\">\n              <tr><th class=\"p-2.5\">Sprint Time</th><th class=\"p-2.5\">Marks</th></tr>\n            </thead>\n            <tbody class=\"divide-y divide-border/60 font-mono\">\n              <tr class=\"bg-emerald-500/10 font-bold text-emerald-600 dark:text-emerald-400\"><td>11.50 s or less</td><td>15 Marks</td></tr>\n              <tr><td>11.51 to 12.50 s</td><td>12 Marks</td></tr>\n              <tr><td>12.51 to 13.50 s</td><td>10 Marks</td></tr>\n              <tr><td>13.51 to 14.50 s</td><td>8 Marks</td></tr>\n              <tr><td>14.51 to 15.50 s</td><td>6 Marks</td></tr>\n              <tr><td>15.51 to 16.50 s</td><td>4 Marks</td></tr>\n              <tr class=\"text-amber-600 dark:text-amber-400\"><td>16.51 to 17.50 s</td><td>1 Mark</td></tr>\n              <tr class=\"bg-rose-500/10 text-rose-600 dark:text-rose-400\"><td>Over 17.50 s</td><td>0 Marks</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </div>\n\n      <div class=\"space-y-2\">\n        <h4 class=\"font-bold text-sm text-foreground flex items-center justify-between\">\n          <span>100m Sprint (Female)</span>\n          <span class=\"text-primary font-mono text-xs font-bold\">Max 15 Marks</span>\n        </h4>\n        <div class=\"overflow-x-auto rounded-xl border border-border bg-card\">\n          <table class=\"w-full text-xs text-left border-collapse\">\n            <thead class=\"bg-muted text-muted-foreground\">\n              <tr><th class=\"p-2.5\">Sprint Time</th><th class=\"p-2.5\">Marks</th></tr>\n            </thead>\n            <tbody class=\"divide-y divide-border/60 font-mono\">\n              <tr class=\"bg-emerald-500/10 font-bold text-emerald-600 dark:text-emerald-400\"><td>14.00 s or less</td><td>15 Marks</td></tr>\n              <tr><td>14.01 to 15.00 s</td><td>12 Marks</td></tr>\n              <tr><td>15.01 to 16.00 s</td><td>10 Marks</td></tr>\n              <tr><td>16.01 to 17.00 s</td><td>8 Marks</td></tr>\n              <tr><td>17.01 to 18.00 s</td><td>6 Marks</td></tr>\n              <tr><td>18.01 to 19.00 s</td><td>4 Marks</td></tr>\n              <tr class=\"text-amber-600 dark:text-amber-400\"><td>19.01 to 20.00 s</td><td>1 Mark</td></tr>\n              <tr class=\"bg-rose-500/10 text-rose-600 dark:text-rose-400\"><td>Over 20.00 s</td><td>0 Marks</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </div>\n    </div>\n\n    <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4\">\n      <div class=\"space-y-2\">\n        <h4 class=\"font-bold text-sm text-foreground flex items-center justify-between\">\n          <span>Shot Put (Male — weight announced at ground)</span>\n          <span class=\"text-primary font-mono text-xs font-bold\">Max 15 Marks</span>\n        </h4>\n        <div class=\"overflow-x-auto rounded-xl border border-border bg-card\">\n          <table class=\"w-full text-xs text-left border-collapse\">\n            <thead class=\"bg-muted text-muted-foreground\">\n              <tr><th class=\"p-2.5\">Throw Distance</th><th class=\"p-2.5\">Marks</th></tr>\n            </thead>\n            <tbody class=\"divide-y divide-border/60 font-mono\">\n              <tr class=\"bg-emerald-500/10 font-bold text-emerald-600 dark:text-emerald-400\"><td>8.50 m or more</td><td>15 Marks</td></tr>\n              <tr><td>7.90m to 8.49m</td><td>12 Marks</td></tr>\n              <tr><td>7.30m to 7.89m</td><td>10 Marks</td></tr>\n              <tr><td>6.70m to 7.29m</td><td>8 Marks</td></tr>\n              <tr><td>6.10m to 6.69m</td><td>6 Marks</td></tr>\n              <tr><td>5.50m to 6.09m</td><td>5 Marks</td></tr>\n              <tr><td>4.90m to 5.49m</td><td>4 Marks</td></tr>\n              <tr><td>4.30m to 4.89m</td><td>3 Marks</td></tr>\n              <tr class=\"text-amber-600 dark:text-amber-400\"><td>3.70m to 4.29m</td><td>2 Marks</td></tr>\n              <tr class=\"bg-rose-500/10 text-rose-600 dark:text-rose-400\"><td>Below 3.70 m</td><td>0 Marks</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </div>\n\n      <div class=\"space-y-2\">\n        <h4 class=\"font-bold text-sm text-foreground flex items-center justify-between\">\n          <span>Shot Put (Female — 4 kg per 2011 rules)</span>\n          <span class=\"text-primary font-mono text-xs font-bold\">Max 15 Marks</span>\n        </h4>\n        <div class=\"overflow-x-auto rounded-xl border border-border bg-card\">\n          <table class=\"w-full text-xs text-left border-collapse\">\n            <thead class=\"bg-muted text-muted-foreground\">\n              <tr><th class=\"p-2.5\">Throw Distance</th><th class=\"p-2.5\">Marks</th></tr>\n            </thead>\n            <tbody class=\"divide-y divide-border/60 font-mono\">\n              <tr class=\"bg-emerald-500/10 font-bold text-emerald-600 dark:text-emerald-400\"><td>6.00 m or more</td><td>15 Marks</td></tr>\n              <tr><td>5.50m to 5.99m</td><td>12 Marks</td></tr>\n              <tr><td>5.00m to 5.49m</td><td>10 Marks</td></tr>\n              <tr><td>4.50m to 4.99m</td><td>5 Marks</td></tr>\n              <tr class=\"text-amber-600 dark:text-amber-400\"><td>4.00m to 4.49m</td><td>3 Marks</td></tr>\n              <tr class=\"bg-rose-500/10 text-rose-600 dark:text-rose-400\"><td>Below 4.00 m</td><td>0 Marks</td></tr>\n            </tbody>\n          </table>\n        </div>\n      </div>\n    </div>\n    <p class=\"text-xs text-muted-foreground\">\n      <strong>Shot weight note:</strong> Recruitment rules specify <strong>4 kg</strong> for women (from the 2011 rules as first issued) but give no fixed weight for men — officials announce the exact men&apos;s ball weight (commonly ~7.260 kg) at the ground.\n    </p>\n  </div>\n\n  <!-- DOWNLOADABLE PDF ASSET LINK -->\n  <div class=\"my-6 p-4 sm:p-5 rounded-2xl border-2 border-primary/30 bg-gradient-to-r from-primary/10 via-card to-primary/5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 shadow-sm\">\n    <div class=\"space-y-1\">\n      <div class=\"text-xs font-bold text-primary flex items-center gap-1.5\">\n        <span>📄</span>\n        <span>Printable Practice Reference</span>\n      </div>\n      <h4 class=\"text-sm sm:text-base font-extrabold text-foreground\">\n        Download Maharashtra Police Constable PET Marks Chart (PDF)\n      </h4>\n      <p class=\"text-xs text-muted-foreground leading-relaxed\">\n        Offline printable sheet for 1600m, 800m, 100m, and Shot Put practice.\n      </p>\n    </div>\n    <div class=\"flex flex-wrap items-center gap-2 shrink-0\">\n      <a\n        href=\"/downloads/maharashtra-police-bharti-2026-physical-chart-and-syllabus-en.pdf\"\n        download=\"Maharashtra-Police-Bharti-Physical-Chart-English.pdf\"\n        class=\"px-4 py-2.5 rounded-xl bg-primary text-primary-foreground font-bold text-xs hover:opacity-95 transition shadow-xs flex items-center gap-2\"\n      >\n        <span>📥 Download PDF (English)</span>\n      </a>\n      <a\n        href=\"/downloads/maharashtra-police-bharti-2026-physical-chart-and-syllabus-mr.pdf\"\n        download=\"Maharashtra-Police-Bharti-Physical-Chart-Marathi.pdf\"\n        class=\"px-3.5 py-2.5 rounded-xl bg-card border border-border hover:bg-muted text-foreground font-semibold text-xs transition shadow-2xs flex items-center gap-1.5\"\n      >\n        <span>📥 मराठी PDF</span>\n      </a>\n    </div>\n  </div>\n</section>\n\n<!-- SECTION 1: Working Guide Overview & Special Rules -->\n<section id=\"section-1\" class=\"space-y-4\">\n  <div class=\"p-4 sm:p-5 rounded-2xl bg-primary/10 border border-primary/20 text-foreground space-y-2\">\n    <h2 id=\"section-1-heading\" class=\"text-xl sm:text-2xl font-extrabold text-foreground tracking-tight flex items-center gap-2\">\n      <span>⚡ 1.</span> Quick Facts, Bonus Marks &amp; Post-Specific PET Patterns\n    </h2>\n    <p class=\"text-xs sm:text-sm text-muted-foreground leading-relaxed\">\n      While this guide focuses on the 50-mark <strong>Police Constable (Shipai)</strong> PET scale from the 2024–25 cycle (17,471+ benchmark across <a href=\"https://mahapolice.gov.in\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-semibold\">mahapolice.gov.in</a>), candidates applying under separate cadres follow distinct statutory ground patterns:\n    </p>\n    <ul class=\"space-y-1.5 text-xs sm:text-sm text-foreground/90 pt-1\">\n      <li>• <strong>Police Constable Driver:</strong> 1600m run = <strong>30 marks</strong> + Shot Put = <strong>20 marks</strong> (total 50 ground marks, followed by a qualifying driving skill test).</li>\n      <li>• <strong>SRPF Armed Constable:</strong> Separate 100-mark physical rules featuring a <strong>5 km run</strong>.</li>\n      <li>• <strong>No Long Jump / Pull-Ups:</strong> Both were removed under the 2022 amendment (earlier pre-2022 tests carried 100 ground marks).</li>\n      <li>• <strong>NCC &apos;C&apos; Certificate Bonus:</strong> Holders receive <strong>+5 bonus marks</strong> (Second Amendment Rules, 2022).</li>\n      <li>• <strong>Ex-Servicemen Relaxation:</strong> Allowed <strong>+2:30 extra time</strong> in the 1600m run per Home Department resolution (17 Mar 2016).</li>\n      <li>• <strong>Objections on Recorded Marks:</strong> District units announce a short window with provisional ground lists (e.g., Thane Rural released lists on 27 Feb 2026 with e-mail objections accepted until noon on 1 Mar).</li>\n      <li>• <strong>Final Merit Formula:</strong> Ground (50) + Written (100, min 40% pass) = <strong>150 Marks Total</strong> (+ NCC &apos;C&apos; bonus where eligible).</li>\n    </ul>\n  </div>\n</section>\n\n<!-- SECTION 2: OTR Walkthrough & Editability Matrix -->\n<section id=\"section-2\" class=\"space-y-4 pt-6 border-t border-border\">\n  <h2 class=\"text-xl sm:text-2xl font-extrabold text-foreground tracking-tight flex items-center gap-2\">\n    <span>📝 2.</span> Portal Registration Walkthrough &amp; Editability Matrix\n  </h2>\n\n  <p class=\"text-xs sm:text-sm text-muted-foreground leading-relaxed\">\n    When recruitment opens on <a href=\"https://mahapolice.gov.in\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"text-primary underline font-semibold\">mahapolice.gov.in</a>, applicants follow this 3-step registration workflow:\n  </p>\n\n  <div class=\"grid grid-cols-1 md:grid-cols-3 gap-3 text-xs sm:text-sm\">\n    <div class=\"p-4 rounded-2xl bg-card border border-border space-y-2\">\n      <div class=\"w-7 h-7 rounded-lg bg-primary/10 text-primary font-bold flex items-center justify-center font-mono\">1</div>\n      <h4 class=\"font-bold text-foreground\">Primary Authentication</h4>\n      <p class=\"text-muted-foreground text-xs\">Verify active mobile number via OTP, confirm email address, enter Aadhaar number, and set your password.</p>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-card border border-border space-y-2\">\n      <div class=\"w-7 h-7 rounded-lg bg-primary/10 text-primary font-bold flex items-center justify-center font-mono\">2</div>\n      <h4 class=\"font-bold text-foreground\">Academic &amp; Domicile Details</h4>\n      <p class=\"text-muted-foreground text-xs\">Enter 10th &amp; 12th HSC marks, board roll number, Maharashtra Domicile details, and reservation category.</p>\n    </div>\n    <div class=\"p-4 rounded-2xl bg-card border border-border space-y-2\">\n      <div class=\"w-7 h-7 rounded-lg bg-primary/10 text-primary font-bold flex items-center justify-center font-mono\">3</div>\n      <h4 class=\"font-bold text-foreground\">Image Upload &amp; Profile ID</h4>\n      <p class=\"text-muted-foreground text-xs\">Upload scanned photo (160×212 px, 5–20 KB) and signature (256×64 px, 5–20 KB) to generate your Registration ID.</p>\n    </div>\n  </div>\n\n  <h3 class=\"font-bold text-foreground text-base pt-2\">Profile Editability Matrix</h3>\n  <div class=\"overflow-x-auto rounded-2xl border border-border bg-card shadow-xs\">\n    <table class=\"w-full text-xs sm:text-sm text-left border-collapse\">\n      <thead class=\"bg-muted/70 text-muted-foreground uppercase text-[10px] sm:text-xs tracking-wider border-b border-border\">\n        <tr>\n          <th class=\"px-4 py-3\">Profile Field Type</th>\n          <th class=\"px-4 py-3\">Editability Status</th>\n          <th class=\"px-4 py-3\">Correction Procedure</th>\n        </tr>\n      </thead>\n      <tbody class=\"divide-y divide-border/60\">\n        <tr class=\"hover:bg-muted/20\">\n          <td class=\"px-4 py-3 font-bold text-foreground\">Contact Info, Address, New Degrees</td>\n          <td class=\"px-4 py-3 font-mono font-bold text-emerald-600 dark:text-emerald-400\">Self-Editable</td>\n          <td class=\"px-4 py-3 text-muted-foreground\">Update fields directly before final application submission.</td>\n        </tr>\n        <tr class=\"hover:bg-muted/20\">\n          <td class=\"px-4 py-3 font-bold text-foreground\">Passport Photo &amp; Signature Upload</td>\n          <td class=\"px-4 py-3 font-mono font-bold text-emerald-600 dark:text-emerald-400\">Self-Editable</td>\n          <td class=\"px-4 py-3 text-muted-foreground\">Prepare 160×212 px photo &amp; 256×64 px signature via <a href=\"/maharashtra-police-bharti-photo-signature-resize/\" class=\"text-primary underline font-bold\">SignResize Maharashtra Police tool</a>.</td>\n        </tr>\n        <tr class=\"hover:bg-muted/20\">\n          <td class=\"px-4 py-3 font-bold text-foreground\">Primary Name, Father&apos;s Name, DOB, Aadhaar</td>\n          <td class=\"px-4 py-3 font-mono font-bold text-rose-600 dark:text-rose-400\">Locked / Non-Editable</td>\n          <td class=\"px-4 py-3 text-muted-foreground\">Requires portal helpdesk ticket with gazette / affidavit proof.</td>\n        </tr>\n      </tbody>\n    </table>\n  </div>\n</section>\n\n<!-- SECTION 3: Eligibility, Age Limits & Physical Standards (including Transgender) -->\n<section id=\"section-3\" class=\"space-y-4 pt-6 border-t border-border\">\n  <h2 class=\"text-xl sm:text-2xl font-extrabold text-foreground tracking-tight flex items-center gap-2\">\n    <span>🏛️ 3.</span> Eligibility Criteria, Age Limits &amp; Uniformed Physical Standards (PST)\n  </h2>\n\n  <p class=\"text-xs sm:text-sm text-muted-foreground leading-relaxed\">\n    <strong>Educational Requirement:</strong> 12th Pass (HSC) from a recognized board. Height rules apply cleanly across Male, Female, and Transgender candidates per declared identity (<strong>165 cm</strong> male; <strong>155 cm</strong> female &amp; transgender).\n  </p>\n\n  <h3 class=\"font-bold text-foreground text-base\">Age Benchmarks &amp; Category Relaxations</h3>\n  <div class=\"overflow-x-auto rounded-2xl border border-border bg-card shadow-xs\">\n    <table class=\"w-full text-xs sm:text-sm text-left border-collapse\">\n      <thead class=\"bg-muted/70 text-muted-foreground uppercase text-[10px] sm:text-xs tracking-wider border-b border-border\">\n        <tr>\n          <th class=\"px-4 py-3\">Category</th>\n          <th class=\"px-4 py-3\">Minimum Age</th>\n          <th class=\"px-4 py-3\">Maximum Age Limit</th>\n          <th class=\"px-4 py-3\">Statutory Relaxation</th>\n        </tr>\n      </thead>\n      <tbody class=\"divide-y divide-border/60\">\n        <tr class=\"hover:bg-muted/20\"><td class=\"px-4 py-3 font-bold text-foreground\">Open / Unreserved</td><td class=\"px-4 py-3 font-mono\">18 Years</td><td class=\"px-4 py-3 font-mono font-bold text-primary\">28 Years</td><td class=\"px-4 py-3 text-muted-foreground\">Standard cutoff</td></tr>\n        <tr class=\"hover:bg-muted/20\"><td class=\"px-4 py-3 font-bold text-foreground\">SC / ST / OBC / VJNT / SBC / EWS</td><td class=\"px-4 py-3 font-mono\">18 Years</td><td class=\"px-4 py-3 font-mono font-bold text-emerald-600 dark:text-emerald-400\">33 Years</td><td class=\"px-4 py-3 text-muted-foreground\">+5 Years relaxation</td></tr>\n        <tr class=\"hover:bg-muted/20\"><td class=\"px-4 py-3 font-bold text-foreground\">Sportspersons (State/National Level)</td><td class=\"px-4 py-3 font-mono\">18 Years</td><td class=\"px-4 py-3 font-mono font-bold\">33 Years</td><td class=\"px-4 py-3 text-muted-foreground\">Relaxed up to 33 years</td></tr>\n        <tr class=\"hover:bg-muted/20\"><td class=\"px-4 py-3 font-bold text-foreground\">Ex-Servicemen</td><td class=\"px-4 py-3 font-mono\">18 Years</td><td class=\"px-4 py-3 font-mono font-bold\">Service + 3 Years</td><td class=\"px-4 py-3 text-muted-foreground\">Defense service + 3 years</td></tr>\n        <tr class=\"hover:bg-muted/20\"><td class=\"px-4 py-3 font-bold text-foreground\">Project / Earthquake Affected</td><td class=\"px-4 py-3 font-mono\">18 Years</td><td class=\"px-4 py-3 font-mono font-bold\">45 Years</td><td class=\"px-4 py-3 text-muted-foreground\">Up to 45 years</td></tr>\n      </tbody>\n    </table>\n  </div>\n\n  <h3 class=\"font-bold text-foreground text-base pt-3\">Uniformed Physical Standards (PST)</h3>\n  <div class=\"overflow-x-auto rounded-2xl border border-border bg-card shadow-xs\">\n    <table class=\"w-full text-xs sm:text-sm text-left border-collapse\">\n      <thead class=\"bg-muted/70 text-muted-foreground uppercase text-[10px] sm:text-xs tracking-wider border-b border-border\">\n        <tr>\n          <th class=\"px-4 py-3\">Cadre &amp; Identity</th>\n          <th class=\"px-4 py-3\">Minimum Height</th>\n          <th class=\"px-4 py-3\">Chest (Male) / Running Event</th>\n          <th class=\"px-4 py-3\">Additional Rule</th>\n        </tr>\n      </thead>\n      <tbody class=\"divide-y divide-border/60\">\n        <tr class=\"hover:bg-muted/20\"><td class=\"px-4 py-3 font-bold text-foreground\">Police Constable (Male)</td><td class=\"px-4 py-3 font-mono font-bold text-primary\">165 cm</td><td class=\"px-4 py-3 font-mono\">79–84 cm (5 cm exp.) · 1600m</td><td class=\"px-4 py-3 text-muted-foreground\">50-mark PET pattern</td></tr>\n        <tr class=\"hover:bg-muted/20\"><td class=\"px-4 py-3 font-bold text-foreground\">Police Constable (Female &amp; Transgender)</td><td class=\"px-4 py-3 font-mono font-bold text-primary\">155 cm</td><td class=\"px-4 py-3 font-mono\">800m (Female) or 1600m/800m per declared identity</td><td class=\"px-4 py-3 text-muted-foreground\">No chest test for female</td></tr>\n        <tr class=\"hover:bg-muted/20\"><td class=\"px-4 py-3 font-bold text-foreground\">SRPF Armed Constable (Male)</td><td class=\"px-4 py-3 font-mono font-bold text-indigo-600 dark:text-indigo-400\">168 cm</td><td class=\"px-4 py-3 font-mono\">79–84 cm · 5 km run</td><td class=\"px-4 py-3 text-muted-foreground\">100-mark SRPF PET rules</td></tr>\n        <tr class=\"hover:bg-muted/20\"><td class=\"px-4 py-3 font-bold text-foreground\">Police Constable Driver</td><td class=\"px-4 py-3 font-mono font-bold\">165 cm M / 155 cm F</td><td class=\"px-4 py-3 font-mono\">1600m (30) + Shot Put (20)</td><td class=\"px-4 py-3 text-muted-foreground font-bold text-emerald-600\">Valid LMV/HMV license + 50-mark skill test</td></tr>\n      </tbody>\n    </table>\n  </div>\n</section>\n\n<!-- SECTION 4: District Variation, Written Rules & Verification Summary (No Duplicate Tables) -->\n<section id=\"section-4\" class=\"space-y-4 pt-6 border-t border-border\">\n  <h2 class=\"text-xl sm:text-2xl font-extrabold text-foreground tracking-tight flex items-center gap-2\">\n    <span>🏃 4.</span> District Consistency, Shortlisting Ratio &amp; Final Merit Calculation\n  </h2>\n  <p class=\"text-xs sm:text-sm text-muted-foreground leading-relaxed\">\n    All 6 event scoring scales live in the single verified table set above (<a href=\"#physical-test-marks-tables\" class=\"text-primary underline font-semibold\">Jump to PET Marks Tables ↑</a>) and match our interactive checker identically. Across unit marks lists checked for 2024–25 (<strong>Nagpur Rural Feb 2026</strong>, <strong>Thane Rural</strong>, <strong>Pune City</strong>, and <strong>Jalgaon</strong>), the time and distance steps match — however, always verify your recruiting unit&apos;s own advertisement for the final scale.\n  </p>\n  <div class=\"p-4 rounded-2xl bg-card border border-border text-xs sm:text-sm space-y-2\">\n    <p><strong>Selection Progression:</strong></p>\n    <ol class=\"list-decimal pl-5 space-y-1 text-muted-foreground\">\n      <li><strong>Ground Test (50 Marks):</strong> Must score ≥ <strong>25/50 (50%)</strong> across 1600m/800m (20), 100m (15), and Shot Put (15). Shortlisted <strong>1:10</strong> per category seat for written exam.</li>\n      <li><strong>Written Test (100 Marks, 90 Mins):</strong> Must score ≥ <strong>40% (40/100)</strong> to remain eligible. Zero negative marking.</li>\n      <li><strong>Final Merit (150 Marks):</strong> Ground (50) + Written (100) = 150, plus <strong>+5 NCC &apos;C&apos; bonus marks</strong> where applicable.</li>\n    </ol>\n  </div>\n</section>\n\n<!-- Video Callout Guide -->\n<div class=\"my-6 p-4 sm:p-5 rounded-2xl bg-rose-500/10 border border-rose-500/30 text-foreground space-y-2\">\n  <div class=\"flex items-center justify-between flex-wrap gap-2\">\n    <h4 class=\"font-bold text-rose-700 dark:text-rose-300 text-sm sm:text-base flex items-center gap-2\">\n      <span>🎥</span> Maharashtra Police Physical Test Technique Reference\n    </h4>\n    <a href=\"https://www.youtube.com/watch?v=f8XYRLZ4PFc\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"px-3.5 py-1.5 rounded-xl bg-rose-600 text-white font-bold text-xs hover:bg-rose-700 transition flex items-center gap-1.5 shadow-xs\">\n      <span>Watch YouTube Guide</span>\n      <span>↗</span>\n    </a>\n  </div>\n  <p class=\"text-xs sm:text-sm text-muted-foreground leading-relaxed\">\n    Practice tips covering 1600m/800m pacing, 100m starts, and Shot Put technique.\n  </p>\n</div>\n\n<!-- SECTION 5: Granular Syllabus Breakdown -->\n<section id=\"section-5\" class=\"space-y-4 pt-6 border-t border-border\">\n  <h2 class=\"text-xl sm:text-2xl font-extrabold text-foreground tracking-tight flex items-center gap-2\">\n    <span>📚 5.</span> Written Exam Syllabus &amp; 40% Minimum Passing Rule (100 Marks)\n  </h2>\n\n  <p class=\"text-xs sm:text-sm text-muted-foreground leading-relaxed\">\n    The written exam has <strong>100 multiple-choice questions (100 marks)</strong> in <strong>90 minutes</strong> with <strong>no negative marking</strong> and a <strong>40% (40/100) minimum pass requirement</strong>.\n  </p>\n\n  <div class=\"overflow-x-auto rounded-2xl border border-border bg-card shadow-xs\">\n    <table class=\"w-full text-xs sm:text-sm text-left border-collapse\">\n      <thead class=\"bg-muted/70 text-muted-foreground uppercase text-[10px] sm:text-xs tracking-wider border-b border-border\">\n        <tr>\n          <th class=\"px-4 py-3\">Subject Section</th>\n          <th class=\"px-4 py-3\">Questions</th>\n          <th class=\"px-4 py-3\">Marks</th>\n          <th class=\"px-4 py-3\">Core Topics Covered</th>\n        </tr>\n      </thead>\n      <tbody class=\"divide-y divide-border/60\">\n        <tr class=\"hover:bg-muted/20\"><td class=\"px-4 py-3 font-bold text-foreground\">Marathi Grammar (मराठी व्याकरण)</td><td class=\"px-4 py-3 font-mono\">25</td><td class=\"px-4 py-3 font-mono font-bold text-primary\">25 Marks</td><td class=\"px-4 py-3 text-muted-foreground\">Sandhi, Samas, Prayog, Alankar, Synonyms &amp; Antonyms, Idioms &amp; Phrases</td></tr>\n        <tr class=\"hover:bg-muted/20\"><td class=\"px-4 py-3 font-bold text-foreground\">Mathematics (अंकगणित)</td><td class=\"px-4 py-3 font-mono\">25</td><td class=\"px-4 py-3 font-mono font-bold text-primary\">25 Marks</td><td class=\"px-4 py-3 text-muted-foreground\">Number System, LCM &amp; HCF, Ratio, Percentage, Profit &amp; Loss, Time &amp; Work</td></tr>\n        <tr class=\"hover:bg-muted/20\"><td class=\"px-4 py-3 font-bold text-foreground\">Intellectual Test / Reasoning</td><td class=\"px-4 py-3 font-mono\">25</td><td class=\"px-4 py-3 font-mono font-bold text-primary\">25 Marks</td><td class=\"px-4 py-3 text-muted-foreground\">Number/Letter Series, Coding-Decoding, Venn Diagrams, Blood Relations, Direction</td></tr>\n        <tr class=\"hover:bg-muted/20\"><td class=\"px-4 py-3 font-bold text-foreground\">GK &amp; Current Affairs</td><td class=\"px-4 py-3 font-mono\">25</td><td class=\"px-4 py-3 font-mono font-bold text-primary\">25 Marks</td><td class=\"px-4 py-3 text-muted-foreground\">Maharashtra History &amp; Geography, Indian Polity, Panchayat Raj, Current Affairs</td></tr>\n      </tbody>\n    </table>\n  </div>\n</section>\n\n<!-- SECTION 6: Official Pay Scale Matrix -->\n<section id=\"section-6\" class=\"space-y-4 pt-6 border-t border-border\">\n  <h2 class=\"text-xl sm:text-2xl font-extrabold text-foreground tracking-tight flex items-center gap-2\">\n    <span>💼 6.</span> Official Pay Scale Matrix (Maharashtra 7th Pay Commission)\n  </h2>\n\n  <div class=\"overflow-x-auto rounded-2xl border border-border bg-card shadow-xs\">\n    <table class=\"w-full text-xs sm:text-sm text-left border-collapse\">\n      <thead class=\"bg-muted/70 text-muted-foreground uppercase text-[10px] sm:text-xs tracking-wider border-b border-border\">\n        <tr>\n          <th class=\"px-4 py-3\">Designation</th>\n          <th class=\"px-4 py-3\">Cadre</th>\n          <th class=\"px-4 py-3\">Pay Level</th>\n          <th class=\"px-4 py-3\">Pay Scale Range</th>\n          <th class=\"px-4 py-3\">Estimated Starting Gross Pay</th>\n        </tr>\n      </thead>\n      <tbody class=\"divide-y divide-border/60\">\n        <tr class=\"hover:bg-muted/20\"><td class=\"px-4 py-3 font-bold text-foreground\">Police Constable</td><td class=\"px-4 py-3 text-muted-foreground\">Group C</td><td class=\"px-4 py-3 font-mono font-bold text-primary\">Level S-7</td><td class=\"px-4 py-3 font-mono\">₹21,700 – ₹69,100</td><td class=\"px-4 py-3 font-mono font-bold text-emerald-600\">~₹34,000 – ₹38,000 / mo</td></tr>\n        <tr class=\"hover:bg-muted/20\"><td class=\"px-4 py-3 font-bold text-foreground\">Police Constable Driver</td><td class=\"px-4 py-3 text-muted-foreground\">Group C</td><td class=\"px-4 py-3 font-mono font-bold text-primary\">Level S-7</td><td class=\"px-4 py-3 font-mono\">₹21,700 – ₹69,100</td><td class=\"px-4 py-3 font-mono font-bold text-emerald-600\">~₹34,000 – ₹38,000 / mo</td></tr>\n        <tr class=\"hover:bg-muted/20\"><td class=\"px-4 py-3 font-bold text-foreground\">SRPF Armed Constable</td><td class=\"px-4 py-3 text-muted-foreground\">Group C</td><td class=\"px-4 py-3 font-mono font-bold text-primary\">Level S-7</td><td class=\"px-4 py-3 font-mono\">₹21,700 – ₹69,100</td><td class=\"px-4 py-3 font-mono font-bold text-emerald-600\">~₹35,000 – ₹39,000 / mo</td></tr>\n        <tr class=\"hover:bg-muted/20\"><td class=\"px-4 py-3 font-bold text-foreground\">Police Naik / Head Constable</td><td class=\"px-4 py-3 text-muted-foreground\">Group C</td><td class=\"px-4 py-3 font-mono font-bold\">Level S-8 / S-10</td><td class=\"px-4 py-3 font-mono\">₹25,500 – ₹92,300</td><td class=\"px-4 py-3 font-mono\">~₹40,000 – ₹50,000 / mo</td></tr>\n        <tr class=\"hover:bg-muted/20\"><td class=\"px-4 py-3 font-bold text-foreground\">PSI (Sub-Inspector)</td><td class=\"px-4 py-3 text-muted-foreground\">Group B</td><td class=\"px-4 py-3 font-mono font-bold text-indigo-600 dark:text-indigo-400\">Level S-14</td><td class=\"px-4 py-3 font-mono\">₹38,600 – ₹1,22,800</td><td class=\"px-4 py-3 font-mono\">~₹62,000 – ₹70,000 / mo</td></tr>\n      </tbody>\n    </table>\n  </div>\n</section>\n\n<!-- SECTION 7: Technical Upload Standards & Deep-Linked Resizer Tool -->\n<section id=\"section-7\" class=\"space-y-4 pt-6 border-t-2 border-primary/20\">\n  <div class=\"flex flex-wrap items-center justify-between gap-2\">\n    <div class=\"space-y-1\">\n      <span class=\"px-2.5 py-0.5 rounded-full text-xs font-bold uppercase tracking-wider bg-rose-500/10 text-rose-700 dark:text-rose-300 border border-rose-500/20\">\n        Technical Upload Standards\n      </span>\n      <h2 class=\"text-xl sm:text-2xl font-extrabold text-foreground tracking-tight\">\n        📸 7. Technical Upload Standards &amp; Deep-Linked Resizer Tool\n      </h2>\n    </div>\n  </div>\n\n  <div class=\"p-4 sm:p-5 rounded-2xl bg-amber-500/10 border border-amber-500/30 text-foreground space-y-2\">\n    <h4 class=\"font-bold text-amber-600 dark:text-amber-400 text-base flex items-center gap-2\">\n      <span>⚠️</span> Portal Upload Rules: Photo (160×212 px) &amp; Signature (256×64 px) · 5–20 KB JPG\n    </h4>\n    <p class=\"text-sm text-muted-foreground leading-relaxed\">\n      Uploading files outside <strong>5–20 KB</strong> or wrong pixel dimensions (160×212 px photo, 256×64 px black-ink signature) causes portal upload rejection.\n    </p>\n  </div>\n\n  <div class=\"my-6 p-5 sm:p-6 rounded-2xl bg-gradient-to-r from-card to-primary/10 border-2 border-primary/30 space-y-4 shadow-md\">\n    <div class=\"space-y-1\">\n      <h4 class=\"text-base sm:text-lg font-extrabold text-foreground\">⚡ Instant Maharashtra Police Photo &amp; Signature Resizer Tool</h4>\n      <p class=\"text-xs sm:text-sm text-muted-foreground\">Format your photo to 160×212 px (5–20 KB) and signature to 256×64 px (5–20 KB) with 100% browser privacy — zero server uploads.</p>\n    </div>\n    <div class=\"pt-1 flex flex-wrap gap-3\">\n      <a\n        href=\"/maharashtra-police-bharti-photo-signature-resize/\"\n        class=\"px-5 py-3 rounded-xl bg-primary text-primary-foreground font-bold text-xs sm:text-sm hover:opacity-95 transition shadow-xs flex items-center gap-2\"\n      >\n        <span>Open Maharashtra Police Resizer (Parameters Pre-Locked) →</span>\n      </a>\n      <a href=\"/maharashtra-police-photo-resize/\" class=\"px-4 py-3 rounded-xl bg-card border border-border text-foreground font-semibold text-xs sm:text-sm hover:bg-muted transition\">\n        Photo Resizer (160×212 px)\n      </a>\n      <a href=\"/signature-generator/\" class=\"px-4 py-3 rounded-xl bg-card border border-border text-foreground font-semibold text-xs sm:text-sm hover:bg-muted transition\">\n        Create Freehand Signature ✍️\n      </a>\n      <a href=\"/make-signature-background-white/\" class=\"px-4 py-3 rounded-xl bg-card border border-border text-foreground font-semibold text-xs sm:text-sm hover:bg-muted transition\">\n        Whiten Shadowy Paper Background 🪄\n      </a>\n      <a href=\"/mock-test/mpsc-combined/\" class=\"px-4 py-3 rounded-xl bg-orange-600 text-white font-bold text-xs sm:text-sm hover:bg-orange-700 transition\">\n        Free Maharashtra &amp; MPSC Mock Tests (Marathi + EN) →\n      </a>\n    </div>\n  </div>\n</section>\n\n<!-- SECTION 8: Authoritative Booklist & Strategy -->\n<section id=\"section-8\" class=\"space-y-4 pt-6 border-t border-border\">\n  <h2 class=\"text-xl sm:text-2xl font-extrabold text-foreground tracking-tight flex items-center gap-2\">\n    <span>📖 8.</span> Authoritative Booklist &amp; Strategy Blueprint\n  </h2>\n\n  <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm\">\n    <div class=\"p-4 rounded-2xl bg-card border border-border space-y-3\">\n      <h3 class=\"font-bold text-foreground border-b border-border pb-2 text-base\">Recommended Textbooks per Section</h3>\n      <ul class=\"space-y-2 text-muted-foreground\">\n        <li>• <strong>Marathi Grammar:</strong> <em>Sugam Marathi Vyakaran</em> by Balasaheb Shinde or M.R. Walimbe.</li>\n        <li>• <strong>Mathematics:</strong> <em>Sampurna Ankganit</em> by Pandharinath Rane / Nitin Mahale.</li>\n        <li>• <strong>Reasoning:</strong> <em>Buddhimatecha Chachani</em> by Anil Kolte / Sachin Dhawale.</li>\n        <li>• <strong>General Knowledge:</strong> <em>Maharashtra Samanya Gyan (Tatya&apos;s Thokla)</em> by Eknath Patil.</li>\n        <li>• <strong>Current Affairs:</strong> <em>Chalu Ghadamodi</em> by K Sagar or Deva Jadav.</li>\n      </ul>\n    </div>\n\n    <div class=\"p-4 rounded-2xl bg-card border border-border space-y-3\">\n      <h3 class=\"font-bold text-foreground border-b border-border pb-2 text-base\">Strategic Execution Advice</h3>\n      <ul class=\"space-y-2 text-muted-foreground\">\n        <li>• <strong>Ground Stamina:</strong> Train 1600m/800m and 100m starts consistently so you clear 25/50 comfortably and push toward 36–45+ out of 50.</li>\n        <li>• <strong>No Negative Marking Strategy:</strong> Clear the 40/100 minimum pass bar first and attempt all 100 questions since wrong answers carry zero penalty.</li>\n        <li>• <strong>Marathi Grammar ROI:</strong> Marathi Grammar carries 25 marks and is the highest-scoring section for boosting the 150-mark final merit total.</li>\n      </ul>\n    </div>\n  </div>\n</section>\n",

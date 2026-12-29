@@ -1,0 +1,151 @@
+---
+// src/pages/id/kompres-pdf-cpns-80-1000-kb.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import IDToolSwitcher from '../../components/IDToolSwitcher.astro';
+import { JpgToPdfTool } from '../../components/JpgToPdfTool';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "Kompres PDF CPNS 80–1000 KB (Surat Lamaran, Transkrip, Ijazah) — SSCASN";
+const pageDescription = "Panduan dan alat ubah JPG ke PDF ukuran aman 80–1000 KB untuk CPNS & PPPK SSCASN BKN. Waspada batas minimal 80 KB — file PDF terlalu kecil juga ditolak oleh sistem SSCASN!";
+const canonicalUrl = "https://signresize.in/id/kompres-pdf-cpns-80-1000-kb/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "kompres pdf cpns 80 1000 kb, ukuran minimal pdf sscasn 80 kb, surat lamaran pdf cpns gagal upload, ubah jpg ke pdf cpns transkrip ijazah";
+
+const docs = [
+  { name: "Scan KTP Asli", format: "JPG / JPEG", limit: "Maks. 200 KB", note: "Pembuatan akun; pastikan NIK terbaca jelas." },
+  { name: "Surat Lamaran", format: "PDF", limit: "80 – 1000 KB (cek instansi)", note: "Jangan di bawah 80 KB — sistem dapat menolak." },
+  { name: "Surat Pernyataan", format: "PDF", limit: "80 – 1000 KB (cek instansi)", note: "Bermeterai / e-Meterai sesuai ketentuan instansi." },
+  { name: "Ijazah & Transkrip Nilai", format: "PDF", limit: "80 – 1000 KB (cek instansi)", note: "Gabung jika lebih dari 1 halaman dalam 1 file PDF." },
+  { name: "Swafoto (Selfie)", format: "Live Kamera", limit: "Tidak unggah file", note: "Liveness detection langsung di portal SSCASN." },
+];
+
+const faqs = [
+  {
+    q: "Mengapa file PDF CPNS saya ditolak padahal ukurannya sudah di bawah 1 MB?",
+    a: "Selain batas maksimal (500 KB–1 MB), sejumlah slot unggah SSCASN menerapkan batas minimal (sekitar 80 KB). PDF hasil kompresi ekstrem (<80 KB) atau terlalu buram akan ditolak otomatis."
+  },
+  {
+    q: "Bagaimana cara agar ukuran PDF tetap di rentang aman 150–600 KB?",
+    a: "Scan dokumen berwarna dengan resolusi 150–200 DPI, lalu konversi ke PDF menggunakan alat JPG ke PDF di atas. Rentang 150–600 KB lolos batas minimal 80 KB dan tetap jauh di bawah 1 MB."
+  }
+];
+---
+
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="alternate" hreflang="id" href={canonicalUrl} />
+    <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:image" content={ogImageUrl} />
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <meta name="theme-color" content="#dc2626" />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": faqs.map((f) => ({
+        "@type": "Question",
+        "name": f.q,
+        "acceptedAnswer": { "@type": "Answer", "text": f.a }
+      }))
+    })} />
+  </head>
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased">
+    <Header />
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
+      <section class="flex flex-col md:flex-row md:items-start justify-between gap-4">
+        <div class="space-y-2 max-w-3xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-amber-500/10 text-amber-800 dark:text-amber-300 border border-amber-500/25">
+            ⚠️ Waspada Batas Minimal 80 KB di SSCASN BKN
+          </div>
+          <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground leading-tight">
+            Kompres PDF CPNS <span class="text-primary">80–1000 KB</span> (Surat Lamaran &amp; Transkrip)
+          </h1>
+          <p class="text-sm sm:text-base text-muted-foreground leading-relaxed">
+            Jangan hanya mengecilkan file — <strong>PDF di bawah 80 KB juga ditolak</strong> oleh sistem SSCASN. Ubah foto/scan dokumen (Surat Lamaran, Pernyataan, Ijazah, Transkrip) ke PDF ukuran aman langsung di browser tanpa unggah ke server.
+          </p>
+        </div>
+        <IDToolSwitcher currentTool="pdf-cpns" />
+      </section>
+
+      <section class="rounded-2xl border-2 border-amber-500/40 bg-amber-500/10 p-4 text-xs sm:text-sm text-amber-950 dark:text-amber-100 leading-relaxed">
+        <strong>Target Ukuran Aman PDF CPNS/PPPK:</strong> Bidik <strong>150 KB – 600 KB</strong> agar aman di atas batas minimal <strong>80 KB</strong> dan di bawah batas maksimal <strong>1000 KB (1 MB)</strong>. Pastikan teks &amp; tanda tangan tetap tajam.
+      </section>
+
+      <section class="bg-card border border-border rounded-2xl p-4 sm:p-5">
+        <JpgToPdfTool client:load />
+      </section>
+
+      <section class="rounded-2xl border border-border bg-card p-5 space-y-3">
+        <h2 class="text-lg font-bold text-foreground">Tabel Batas Ukuran Dokumen SSCASN (CPNS &amp; PPPK)</h2>
+        <div class="overflow-x-auto">
+          <table class="w-full text-xs sm:text-sm text-left border-collapse">
+            <thead>
+              <tr class="border-b border-border text-muted-foreground">
+                <th class="py-2 pr-4 font-bold">Dokumen</th>
+                <th class="py-2 pr-4 font-bold">Format</th>
+                <th class="py-2 pr-4 font-bold">Batas Ukuran</th>
+                <th class="py-2 font-bold">Catatan</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border">
+              {docs.map((d) => (
+                <tr>
+                  <td class="py-2.5 pr-4 font-semibold text-foreground">{d.name}</td>
+                  <td class="py-2.5 pr-4 font-mono text-muted-foreground">{d.format}</td>
+                  <td class="py-2.5 pr-4 font-semibold text-primary">{d.limit}</td>
+                  <td class="py-2.5 text-muted-foreground">{d.note}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="grid md:grid-cols-2 gap-4">
+        {faqs.map((f) => (
+          <div class="rounded-2xl border border-border bg-card p-4 space-y-1.5">
+            <h2 class="text-sm font-bold text-foreground">{f.q}</h2>
+            <p class="text-xs text-muted-foreground leading-relaxed">{f.a}</p>
+          </div>
+        ))}
+      </section>
+
+      <section class="rounded-2xl border border-border bg-muted/30 p-5 grid sm:grid-cols-3 gap-3 text-xs sm:text-sm">
+        <a href="/id/cpns-sscasn-photo-resizer/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition">
+          <div class="font-bold text-foreground">CPNS 2026 Scan KTP &amp; Pasfoto →</div>
+          <p class="text-xs text-muted-foreground mt-0.5">KTP ≤200 KB JPG &amp; Pasfoto latar merah (tutup 27 Des).</p>
+        </a>
+        <a href="/id/pppk-sscasn-dokumen-resizer/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition">
+          <div class="font-bold text-foreground">PPPK SSCASN Dokumen →</div>
+          <p class="text-xs text-muted-foreground mt-0.5">Aturan sama untuk seleksi PPPK Guru, Nakes &amp; Teknis.</p>
+        </a>
+        <a href="/id/pas-foto-online-3x4-4x6/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition">
+          <div class="font-bold text-foreground">Pas Foto 3×4 &amp; 4×6 Online →</div>
+          <p class="text-xs text-muted-foreground mt-0.5">Ubah latar merah/biru &amp; lembar cetak 4R.</p>
+        </a>
+      </section>
+    </main>
+    <Footer />
+  </body>
+</html>

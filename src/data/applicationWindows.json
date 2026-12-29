@@ -326,15 +326,15 @@
   },
   {
     "id": "id-cpns-2026",
-    "title": "CPNS 2026 (SSCASN BKN · 154,052 formasi)",
+    "title": "CPNS 2026 (SSCASN BKN · 154,052 formasi · Ditutup 27 Des 2026)",
     "label": "CPNS 2026 (ID)",
     "opensOn": "2026-11-27",
-    "closesOn": "2026-12-21",
+    "closesOn": "2026-12-27",
     "closingTime": "23:59:00",
     "toolUrl": "/id/cpns-sscasn-photo-resizer/",
     "sourceUrl": "https://sscasn.bkn.go.id/",
-    "verifiedOn": "2026-12-17",
-    "verification": "CPNS 2026 — 154,052 formasi (27 Nov – 21 Dec 2026, 23:59 WIB; no extension announced as of 17 Dec) on sscasn.bkn.go.id. Swafoto is live camera liveness detection at account creation; Pasfoto Formal (3×4 red background, 120–200 KB JPG) & Scan KTP (≤200 KB JPG) uploaded at Unggah Dokumen; Ijazah/Transkrip/Surat Lamaran in PDF (300 KB–1 MB)."
+    "verifiedOn": "2026-12-29",
+    "verification": "Closed 27 Dec 2026 (23:59 WIB) — CPNS 2026 registration closed per BKN (bkn.go.id). Kept live for next cycle prep: Scan KTP ≤200 KB JPG, PDF documents 80–1000 KB (below 80 KB rejected), Swafoto live liveness only, Pasfoto red bg 3×4/4×6 (120–200 KB JPG, agency-dependent)."
   },
   {
     "id": "pk-nust-net-2-2027",
@@ -589,6 +589,18 @@
     "verification": "UP Police Recruitment notice PRPB-B (Constable Cadre)-18/2026 (2,954 posts: Constable Civil Police 2,060, Constable SSF 894; opens 11 Dec 2026, closes 10 Jan 2027, fee adjustment to 13 Jan 2027; signature 140×60 px, 30–50 KB JPG in black ink; photo is live capture)"
   },
   {
+    "id": "cgssb-police-constable-2026",
+    "title": "Chhattisgarh Police Constable (CGSSB Group-4 · 5,659 posts)",
+    "label": "CG Police CGSSB",
+    "opensOn": "2026-12-29",
+    "closesOn": "2027-01-18",
+    "closingTime": "17:00:00",
+    "toolUrl": "/chhattisgarh-police-constable-photo-signature-resize/",
+    "sourceUrl": "https://cgssb.cgstate.gov.in/",
+    "verifiedOn": "2026-12-29",
+    "verification": "OPEN 29 Dec 2026 – 18 Jan 2027 (5:00 PM), correction 19–21 Jan, written exam 4 Apr 2027 (5,659 posts: District Police GD 4,000, CAF GD 1,417, Excise 100, Jail Guard 100; cgssb.cgstate.gov.in). Photo 50–200 KB & Sign 10–50 KB JPG defaults — verify live form."
+  },
+  {
     "id": "up-police-si-confidential-2026",
     "title": "UP Police SI/ASI Confidential (SI Conf. 29 · ASI Clerk 104 · ASI Accounts 18 — 151 posts)",
     "label": "UP Police SI/ASI Conf.",
@@ -614,15 +626,15 @@
   },
   {
     "id": "otet-2026",
-    "title": "OTET 2027 (Odisha Teacher Eligibility Test — BSE Odisha)",
+    "title": "OTET 2027 (Odisha Teacher Eligibility Test — BSE Odisha — Closed)",
     "label": "OTET 2027",
     "opensOn": "2026-12-14",
     "closesOn": "2026-12-28",
     "closingTime": "23:45",
     "toolUrl": "/otet-photo-signature-resize/",
     "sourceUrl": "https://www.bseodisha.ac.in/",
-    "verifiedOn": "2026-12-25",
-    "verification": "BSE Odisha OTET 2027 (Notification 3619/Conf-I, 8 Dec 2026; exam 31 Jan 2027): apply 14–28 Dec 2026 (11:45 PM); safe defaults photo (200×230 px, 20–50 KB JPG, target ~35 KB) & signature (140×60 px, 10–20 KB JPG) — verify live portal prompt"
+    "verifiedOn": "2026-12-29",
+    "verification": "Closed 28 Dec 2026 (23:45 IST) — BSE Odisha OTET 2027 (Notification 3619/Conf-I, 8 Dec 2026; exam 31 Jan 2027). Kept live for next-cycle prep: safe defaults photo (200×230 px, 20–50 KB JPG, target ~35 KB) & signature (140×60 px, 10–20 KB JPG)."
   },
   {
     "id": "jee-main-2027-session-2",

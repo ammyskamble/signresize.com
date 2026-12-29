@@ -232,6 +232,22 @@ export const FOCUSED_EXAM_PAGES: ExamPageInfo[] = [ossscPhoto, sbi, {
       q: 'When does the UP Police SI 2026 application close?',
       a: 'The UP Police SI 2026 recruitment for 1,668 posts closes on 4 January. Always verify the final submission status and preview on uppbpb.gov.in before the deadline.',
     },
+    {
+      q: 'UP Police OTR registration kaise kare (how to complete OTR on uppbpb.gov.in)?',
+      a: 'Visit uppbpb.gov.in and open the One Time Registration (OTR) portal. Enter your active mobile number, email ID, and Aadhaar/DigiLocker details for identity verification, complete OTP verification, lock your basic profile (name, DOB, parent names cannot be edited later), and generate your OTR number before applying for SI (1,668 posts, closes 4 Jan 2027), Constable (2,954 posts, closes 10 Jan 2027), or SI/ASI Confidential (151 posts, closes 17 Jan 2027).',
+    },
+    {
+      q: 'Live photo upload problem aa rahi hai — how to fix UP Police live webcam capture?',
+      a: 'Sit facing even natural light or a front lamp with a plain white/light wall behind you. Remove caps, dark glasses, and masks, keep your eyes and both ears clearly visible, and avoid backlight/shadows. If the camera fails to load, switch to Google Chrome, allow Camera permission in site settings, close other apps using the webcam, or retry from a smartphone browser. Check framing beforehand with our Live Webcam Photo Pre-Check tool.',
+    },
+    {
+      q: 'What are the UP Police SI 2026 fee, age limit, running time, height & chest rules?',
+      a: 'Application fee is ₹500 for General/OBC/EWS and ₹400 for SC/ST (verify exact category exemption on the live payment screen). Typical SI standards: male running 4.8 km in 28 minutes and female running 2.4 km in 16 minutes; height 168 cm (male Gen/OBC/SC) / 160 cm (ST) and 152 cm (female Gen/OBC/SC) / 147 cm (ST); male chest 79–84 cm (ST 77–82 cm). Check PRPB-B-25/2026 on uppbpb.gov.in for official age and category relaxations.',
+    },
+    {
+      q: 'When will the UP Police SI 2026 admit card date be announced?',
+      a: 'UPPRPB has not released the exact written exam or admit card date yet. Admit cards are published on uppbpb.gov.in a few days before the exam date and can be downloaded using your OTR/registration number and date of birth.',
+    },
   ],
 }, {
   slug: 'uksssc-photo-signature-resize',
@@ -439,6 +455,26 @@ export const FOCUSED_EXAM_PAGES: ExamPageInfo[] = [ossscPhoto, sbi, {
     {
       q: 'When does UP Police SI 2026 close?',
       a: 'UP Police SI 2026 (1,668 posts) closes on 4 Jan 2027.'
+    },
+    {
+      q: 'UP Police OTR registration kaise kare on uppbpb.gov.in?',
+      a: 'Open the OTR portal on uppbpb.gov.in, register with your active mobile number and email ID, verify via OTP and DigiLocker/Aadhaar, double-check your name, DOB, and parent names before locking (locked OTR fields cannot be edited later), and use your OTR number to submit the SI (PRPB-B-25/2026) application before 4 Jan 2027.'
+    },
+    {
+      q: 'UP Police live photo upload problem or webcam error — how do I fix it?',
+      a: 'Use even front lighting against a plain white/light background with no cap, mask, or dark glasses. If the webcam is blocked or blurry, allow Camera access in Chrome settings, close background apps using the camera, switch to a phone camera if needed, and avoid bright windows behind you. Test your setup with SignResize Live Webcam Photo Pre-Check.'
+    },
+    {
+      q: 'What are the UP Police SI running time (4.8 km / 2.4 km), height, and chest standards?',
+      a: 'For UP Police SI (1,668 posts): Male candidates run 4.8 km in 28 minutes; Female candidates run 2.4 km in 16 minutes. Minimum height is 168 cm for Gen/OBC/SC males (160 cm ST) and 152 cm for Gen/OBC/SC females (147 cm ST). Male chest is 79 cm unexpanded / 84 cm expanded (77–82 cm for ST; minimum 5 cm expansion). Always confirm final parameters in PRPB-B-25/2026.'
+    },
+    {
+      q: 'What is the UP Police SI 2026 application fee and age limit?',
+      a: 'The application fee is ₹500 for General/OBC/EWS and ₹400 for SC/ST (pay online via UPI, card, or net banking; fee reconciliation closes 7 Jan 2027). Standard UP Police SI age is 21–28 years with UP Government category relaxations — verify exact birth-date cutoffs inside PRPB-B-25/2026.'
+    },
+    {
+      q: 'When will the UP Police SI 2026 admit card date and cut-off be released?',
+      a: 'The official exam date and admit card release date are to be announced on uppbpb.gov.in (admit cards typically go live a few days before the exam). Official cut-off marks are declared only after the written exam and normalization — any pre-exam cut-off figure seen online is only an unofficial estimate, not an official UPPRPB release.'
     }
   ]
 }, {
@@ -496,6 +532,38 @@ export const FOCUSED_EXAM_PAGES: ExamPageInfo[] = [ossscPhoto, sbi, {
     {
       q: 'Is there a free UP Police Constable 2026–27 mock test in Hindi and English?',
       a: 'Yes. SignResize offers 2 full-length 150-question mocks and 4 standalone sectional speed tests (300 unique bilingual questions, +2 / −0.50 negative marking, worked solutions, and local Mistake Notebook) with no login at https://signresize.in/mock-test/up-police-constable/.'
+    },
+    {
+      q: 'UP Police OTR registration kaise kare for Constable 2026 (2,954 posts)?',
+      a: 'Go to uppbpb.gov.in and select One Time Registration (OTR). Enter your active mobile number and email ID, verify via OTP, connect DigiLocker or enter Aadhaar/Class 10th details, review every detail carefully before locking, and generate your OTR number. Completing OTR is mandatory before applying for Constable Civil Police (2,060) & SSF (894) by 10 Jan 2027.'
+    },
+    {
+      q: 'UP Police Constable live photo upload problem — webcam not working or rejected?',
+      a: 'Sit in front of bright, even lighting against a plain white or light wall without caps, masks, or dark glasses. Make sure your face is centered and no shadows fall behind you. If the portal camera fails to open, allow Camera permission in Chrome/Edge, close other video apps, clear browser cache, or switch to a smartphone browser. Pre-check lighting and framing with our Live Webcam Photo Pre-Check.'
+    },
+    {
+      q: 'What is the UP Police Constable running 4.8 km time (male) and 2.4 km time (female)?',
+      a: 'In the Physical Efficiency Test (PET), male candidates must complete a 4.8 km run within 25 minutes, and female candidates must complete a 2.4 km run within 14 minutes. PET is qualifying in nature but mandatory to advance to the final merit list.'
+    },
+    {
+      q: 'What are the UP Police Constable height and chest requirements?',
+      a: 'Height: 168 cm for General/OBC/SC males (160 cm for ST males) and 152 cm for General/OBC/SC females (147 cm for ST females). Chest (males only): 79 cm unexpanded and 84 cm expanded for Gen/OBC/SC (77–82 cm for ST, minimum 5 cm expansion required). For female candidates, chest measurement does not apply (minimum weight standard is typically 40 kg).'
+    },
+    {
+      q: 'What is the UP Police Constable written 300 marks syllabus and exam pattern?',
+      a: 'The objective written exam carries 300 marks (150 questions, +2 per correct answer, −0.50 negative marking, 120 minutes) across 4 subjects: General Knowledge (History, Geography, Constitution, Economy, UP GK & Current Affairs), General Hindi (grammar, vocabulary, comprehension), Numerical Ability (Maths), and Mental Aptitude / IQ / Reasoning.'
+    },
+    {
+      q: 'What is the UP Police Constable 2026 age limit (18–22) and application fee (₹500)?',
+      a: 'The base age limit for General (UR) male candidates is 18 to 22 years (calculated as on 1 July 2026), and 18 to 25 years for UR females, with upper-age relaxations for OBC/SC/ST as per UP Government rules and PRPB-B (Constable Cadre)-18/2026. The application fee is ₹500 for Gen/OBC/EWS and ₹400 for SC/ST (fee adjustment window closes 13 Jan 2027).'
+    },
+    {
+      q: 'When is the UP Police Constable 2026–27 admit card date?',
+      a: 'The exact written exam date and admit card release date have not been announced yet. Once scheduled, UPPRPB will release admit cards on uppbpb.gov.in a few days before the exam; download using your OTR/registration number and date of birth.'
+    },
+    {
+      q: 'What is the UP Police Constable 2026 expected cut-off out of 300 marks? (Estimate only)',
+      a: 'Estimate only — NOT official: Because this cycle has 2,954 posts, unofficial coaching projections estimate roughly 185–195+ for UR, 175–185+ for EWS, 172–182+ for OBC, 145–155+ for SC, and 115–125+ for ST out of 300 marks. Actual official cut-offs depend on exam difficulty, total applicants, and normalization, and are published only by UPPRPB after the exam.'
     }
   ]
 }, {
@@ -651,18 +719,34 @@ export const FOCUSED_EXAM_PAGES: ExamPageInfo[] = [ossscPhoto, sbi, {
     {
       q: 'What PDF size limit applies to certificates (10th, 12th, graduation, O-Level, caste, domicile)?',
       a: 'Many certificates are pulled via DigiLocker during OTR. Where manual PDF upload is required, portals commonly cap files around 50–100 KB (or up to 300 KB). Use SignResize Document PDF Resizer to compress PDFs cleanly without blurring text.'
+    },
+    {
+      q: 'UP Police OTR registration kaise kare for SI/ASI Confidential 2026–27?',
+      a: 'Visit uppbpb.gov.in and complete One Time Registration (OTR) first using your active mobile number, email ID, and DigiLocker/Aadhaar verification. Verify name, DOB, and parent names carefully before locking — OTR is mandatory before applying for SI (Confidential: 29), ASI (Clerk: 104), or ASI (Accounts: 18) under PRPB-B(Li.Sa.)-01/2026 by 17 Jan 2027.'
+    },
+    {
+      q: 'Live photo upload problem aa rahi hai — how to fix webcam capture on uppbpb.gov.in?',
+      a: 'Face an even light source against a plain white/light wall with no cap, mask, or dark glasses. If the camera fails to capture, switch to Google Chrome, grant Camera permission in site settings, close other apps using the webcam, or retry on a smartphone browser. Test framing first with SignResize Live Webcam Photo Pre-Check.'
+    },
+    {
+      q: 'What are the height, chest, running, age limit, and fee rules for SI/ASI Confidential (151 posts)?',
+      a: 'For PRPB-B(Li.Sa.)-01/2026: Height is 163 cm (male Gen/OBC/SC; 156 cm ST) and 150 cm (female Gen/OBC; 145 cm ST); male chest is 77–82 cm (ST 75–80 cm). There is NO running test (only PST measurements + typing/shorthand skill tests as applicable). Age limit is 21–28 years as on 1 July 2026 (plus UP Govt category relaxations). Application fee is ₹500 (Gen/OBC/EWS) and ₹400 (SC/ST/Female).'
+    },
+    {
+      q: 'What is the written exam syllabus and admit card date for UP Police SI/ASI Confidential?',
+      a: 'The written exam is objective-type for 400 marks (200 questions, 150 minutes) across General Hindi/Computer Knowledge (100 marks), General Awareness/Current Affairs (100 marks), Numerical Ability (100 marks), and Reasoning/Mental Aptitude (100 marks). The exam date and admit card release date are to be notified on uppbpb.gov.in. Official cut-offs are declared only after the exam — treat any pre-exam numbers online strictly as unofficial estimates.'
     }
   ]
 }, {
   slug: 'otet-photo-signature-resize',
   presetId: 'otet-photo',
-  pageTitle: 'OTET 2027 Photo & Signature Resize (BSE Odisha · Closes 28 Dec) – SignResize',
-  metaDescription: 'Prepare OTET 2027 (Notification 3619/Conf-I, 8 Dec 2026; closes 28 Dec 2026 11:45 PM; exam 31 Jan 2027) photo (200×230 px, 20–50 KB JPG, target ~35 KB) and signature (140×60 px, 10–20 KB JPG) — safe defaults, confirm on live bseodisha.ac.in form.',
+  pageTitle: 'OTET 2027 Photo & Signature Resize (Closed · Exam 31 Jan 2027) – SignResize',
+  metaDescription: 'OTET 2027 (Notification 3619/Conf-I, 8 Dec 2026; applications closed 28 Dec 2026 23:45 IST; exam 31 Jan 2027) photo (200×230 px, 20–50 KB JPG, target ~35 KB) and signature (140×60 px, 10–20 KB JPG) — safe defaults for next-cycle prep.',
   keywords: 'otet 2027 photo signature resize, otet photo size kb, otet signature size kb, bse odisha otet 2027 photo resize, odisha tet photo resizer 2027, otet 2027 31 jan 2027',
   h1: 'OTET 2027 Photo & Signature Resizer (BSE Odisha)',
-  subheading: 'Safe editable defaults for Odisha Teacher Eligibility Test — OTET 2027 (Notification 3619/Conf-I, 8 Dec 2026; exam 31 Jan 2027; closes 28 Dec 2026, 11:45 PM on bseodisha.ac.in): Photo 200×230 px, 20–50 KB JPG (target ~35 KB) & Signature 140×60 px, 10–20 KB JPG (confirm the band on your live bseodisha.ac.in form).',
+  subheading: 'Applications closed 28 Dec 2026 (23:45 IST) · Exam on 31 Jan 2027. Safe editable defaults for Odisha Teacher Eligibility Test — OTET 2027 (Notification 3619/Conf-I, 8 Dec 2026): Photo 200×230 px, 20–50 KB JPG (target ~35 KB) & Signature 140×60 px, 10–20 KB JPG.',
   authority: 'Board of Secondary Education (BSE), Odisha',
-  targetExams: 'OTET 2027 (Paper I & Paper II) — closes 28 Dec 2026 (11:45 PM) · Exam 31 Jan 2027',
+  targetExams: 'OTET 2027 (Paper I & Paper II) — Closed 28 Dec 2026 (23:45 IST) · Exam 31 Jan 2027',
   widthPx: 200,
   heightPx: 230,
   widthCm: 3.5,
@@ -673,24 +757,24 @@ export const FOCUSED_EXAM_PAGES: ExamPageInfo[] = [ossscPhoto, sbi, {
   dpi: 200,
   ink: 'Black or Dark Blue Ink on Plain White Paper (Signature)',
   aspectRatioLabel: '20:23 (Photo) / 7:3 (Signature)',
-  datesStrip: 'OTET 2027 (Notification 3619/Conf-I, 8 Dec 2026; exam 31 Jan 2027) · Apply 14–28 Dec 2026 (11:45 PM) · Photo 200×230 px, 20–50 KB JPG & Signature 140×60 px, 10–20 KB JPG (safe defaults)',
-  guidanceLabel: 'Checked 2026-12-25 · Verify live bseodisha.ac.in prompt',
-  verifiedOn: '2026-12-25',
+  datesStrip: 'Closed · Applications closed 28 Dec 2026 (23:45 IST) · Exam 31 Jan 2027 · Photo 200×230 px, 20–50 KB JPG & Signature 140×60 px, 10–20 KB JPG (safe defaults)',
+  guidanceLabel: 'Closed 28 Dec 2026 · Exam 31 Jan 2027',
+  verifiedOn: '2026-12-29',
   sources: [
     { label: 'Board of Secondary Education, Odisha (bseodisha.ac.in)', url: 'https://www.bseodisha.ac.in/' },
   ],
-  strictNotice: 'Checked 2026-12-25: BSE Odisha Notification 3619/Conf-I (8 Dec 2026) sets applications for 14–28 Dec 2026 (11:45 PM) and exam on 31 Jan 2027. Official KB/pixel upload limits appear inside the application dashboard, not in the notification. Safe defaults here — Photo 200×230 px, 20–50 KB JPG (target ~35 KB); Signature 140×60 px, 10–20 KB JPG — safe default — confirm the band on your live bseodisha.ac.in form.',
+  strictNotice: 'Status: OTET 2027 applications (Notification 3619/Conf-I, 8 Dec 2026) closed on 28 Dec 2026 (23:45 IST). Exam is scheduled for 31 Jan 2027. Kept live for admit-card checks and next-cycle preparation. Official KB/pixel upload limits appear inside the application dashboard, not in the notification. Safe defaults here — Photo 200×230 px, 20–50 KB JPG (target ~35 KB); Signature 140×60 px, 10–20 KB JPG.',
   relatedTools: ['photo-resizer', 'compress-image-to-kb', 'document-resizer', 'make-signature-background-white'],
   tips: [
     'Use the Photo tab for a recent colour passport photo on a plain light/white background with no cap or dark glasses (safe default: 200×230 px, 20–50 KB JPG, target ~35 KB).',
     'Switch to the Signature tab for a clean black/blue ink signature on plain white paper, cropped tightly around the strokes (safe default: 140×60 px, 10–20 KB JPG).',
-    'Check the live KB/pixel requirement on your bseodisha.ac.in upload screen — adjust the target KB slider immediately if your live form shows a different band (safe default: 20–50 KB photo, 10–20 KB signature — confirm the band on your live bseodisha.ac.in form).',
-    'Submit and complete fee payment before 28 Dec 2026 (11:45 PM) to avoid final-day server traffic.'
+    'Check the live KB/pixel requirement on your bseodisha.ac.in upload screen in future cycles — adjust the target KB slider immediately if the form shows a different band (safe default: 20–50 KB photo, 10–20 KB signature).',
+    'OTET 2027 applications closed on 28 Dec 2026 (23:45 IST); check bseodisha.ac.in for admit card updates ahead of the 31 Jan 2027 exam.'
   ],
   faqs: [
     {
-      q: 'What is the last date to apply for OTET 2027?',
-      a: 'Online application and fee payment for OTET 2027 (Notification 3619/Conf-I, 8 Dec 2026; exam 31 Jan 2027) on bseodisha.ac.in / bseodisha.nic.in close on 28 December 2026 at 11:45 PM.'
+      q: 'Are OTET 2027 applications still open?',
+      a: 'No. Online applications for OTET 2027 (Notification 3619/Conf-I, 8 Dec 2026) on bseodisha.ac.in / bseodisha.nic.in closed on 28 December 2026 at 23:45 IST. The exam is scheduled for 31 January 2027.'
     },
     {
       q: 'What photo and signature size does OTET 2027 require?',
@@ -755,6 +839,531 @@ export const FOCUSED_EXAM_PAGES: ExamPageInfo[] = [ossscPhoto, sbi, {
     {
       q: 'Is live webcam photo capture mandatory for Session 2?',
       a: 'Yes. Along with the uploaded 10–200 KB photo, jeemain.nta.nic.in mandates a live webcam/mobile QR photo capture matched against your Aadhaar/DigiLocker e-KYC record.'
+    }
+  ]
+}, {
+  slug: 'bihar-police-constable-photo-signature-resize',
+  presetId: 'bihar-police-photo',
+  pageTitle: 'Bihar Police Constable Photo & Signature Resize (CSBC · 15–25 KB) + Physical Marks – SignResize',
+  metaDescription: 'CSBC Bihar Police Constable (csbc.bihar.gov.in) combined photo (15–25 KB) & Hindi/English signature (15–25 KB) resizer, plus height 165 cm, chest, 1.6 km running time, 100-mark PET chart, syllabus, age limit, admit card & 2027 vacancy status.',
+  keywords: 'bihar police constable photo signature size, csbc photo signature resize 15 to 25 kb, bihar police height 165 chest, bihar police running 1.6km time, bihar police physical test marks, bihar police written syllabus, bihar police vacancy 2027 kab aayegi, csbc admit card',
+  h1: 'Bihar Police Constable Photo & Signature Resize (CSBC · 15–25 KB)',
+  subheading: 'Combined CSBC (csbc.bihar.gov.in) uploader for passport photo (15–25 KB JPG, white background) and separate Hindi & English signatures (15–25 KB JPG each) — plus verified PST/PET 100-mark chart, syllabus, age limit & 2027 vacancy status.',
+  authority: 'Central Selection Board of Constable (CSBC)',
+  targetExams: 'Bihar Police Constable (CSBC Sipahi) — Combined Photo, Hindi Signature & English Signature Tool',
+  widthPx: 200,
+  heightPx: 230,
+  widthCm: 3.5,
+  heightCm: 4.5,
+  minKb: 15,
+  maxKb: 25,
+  recommendedKb: 20,
+  dpi: 200,
+  ink: 'Black or Blue Ink on Plain White Paper (Signatures)',
+  aspectRatioLabel: '20:23 (Photo) / 7:3 (Signatures)',
+  datesStrip: 'CSBC Portal: csbc.bihar.gov.in · Photo: 15–25 KB JPG · Signatures: Hindi & English (15–25 KB JPG each) · 2027 Vacancy: No official notification released yet',
+  guidanceLabel: 'CSBC verified baseline · 2026-12-29 (confirm live notice PDF)',
+  verifiedOn: '2026-12-29',
+  sources: [
+    { label: 'Central Selection Board of Constable (CSBC) Official Portal', url: 'https://csbc.bihar.gov.in/' },
+  ],
+  strictNotice: 'CSBC (csbc.bihar.gov.in) handles Bihar Police Constable (BPSSC handles SI/Daroga). Standard CSBC rules require a recent color photo (15–25 KB JPG, plain white background, within 2 months) and TWO separate signatures — Hindi and English (15–25 KB JPG each). Some cycles allow up to 50 KB; confirm the live advertisement PDF before final submission.',
+  relatedTools: ['bihar-police-photo-resize', 'bihar-police-signature-resize', 'make-signature-background-white', 'background-remover'],
+  tips: [
+    'Use the switcher tabs above to resize both your CSBC Photo (200×230 px · 15–25 KB) and your Hindi / English Signatures (140×60 px · 15–25 KB each).',
+    'CSBC requires a plain white/light background photo taken within 2 months — no caps, masks, or dark glasses.',
+    'Sign both Hindi (Devanagari) and English in natural running handwriting using black or blue ink on unruled white paper (no capital block letters).',
+    'For final selection, remember the Bihar Police Constable merit list depends 100% on the 100-mark Physical Efficiency Test (PET), while the written exam is qualifying (30% minimum).'
+  ],
+  faqs: [
+    {
+      q: 'What is the Bihar Police Constable photo and signature size for CSBC?',
+      a: 'On csbc.bihar.gov.in, the standard requirement is a recent color passport photo (15–25 KB JPG, plain white/light background, taken within 2 months) plus TWO separate signature JPGs — one in English and one in Hindi — each 15–25 KB (140 × 60 px default, black or blue ink on white paper). Some cycles permit up to 50 KB, so always double-check the active notice PDF.'
+    },
+    {
+      q: 'What are the Bihar Police Constable height (165 cm) and chest requirements (PST)?',
+      a: 'Height (Qualifying): 165 cm for Gen/BC males, 160 cm for EBC/SC/ST males, and 155 cm for all female candidates. Chest (Male only): 81 cm unexpanded / 86 cm expanded for Gen/BC, and 79–84 cm for SC/ST (minimum 5 cm expansion). Weight (Female only): minimum 48 kg.'
+    },
+    {
+      q: 'What is the Bihar Police Constable running 1.6 km time and physical test marks (100 marks)?',
+      a: 'The final merit list is built entirely from the 100-mark PET: Running (50 marks) — Male 1.6 km: <5:00 min (50), 5:00–5:20 (40), 5:20–5:40 (30), 5:40–6:00 (20), >6:00 fail; Female 1 km: <4:00 min (50), 4:00–4:20 (40), 4:20–4:40 (30), 4:40–5:00 (20), >5:00 fail. Shot Put/Gola Fek (25 marks) — Male 16 lb (min 16 ft), Female 12 lb (min 12 ft). High Jump (25 marks) — Male min 4 ft (5 ft = 25 marks), Female min 3 ft (4 ft = 25 marks).'
+    },
+    {
+      q: 'What is the Bihar Police Constable written exam syllabus?',
+      a: 'The OMR written exam (100 marks) is strictly qualifying — you need at least 30% marks to reach the physical test, and written scores are NOT added to the final merit list. Subjects (Class 10–12 level): Hindi, English, Mathematics, Social Science (History, Geography, Civics, Economics), Science (Physics, Chemistry, Biology), and General Knowledge & Current Affairs.'
+    },
+    {
+      q: 'Bihar Police Constable vacancy 2027 kab aayegi (latest CSBC status)?',
+      a: 'As of December 2026, CSBC (csbc.bihar.gov.in) has NOT released an official notification or exact date for a 2027 Constable recruitment drive. Although media reports speculate on 20,000–22,000+ upcoming posts, rely only on official advertisements published on csbc.bihar.gov.in.'
+    },
+    {
+      q: 'What is the Bihar Police Constable age limit?',
+      a: 'General (UR) male & female: 18 to 25 years. BC & EBC male: 18 to 27 years. BC & EBC female: 18 to 28 years. SC/ST male & female: 18 to 30 years. Additional relaxations apply for Bihar Home Guards and reserved categories per the official CSBC notification.'
+    },
+    {
+      q: 'How do I download the CSBC Bihar Police admit card?',
+      a: 'Visit csbc.bihar.gov.in, open the relevant Constable recruitment tab, click the e-Admit Card link, and log in using your Registration ID / Mobile Number and Date of Birth. Carry a printed admit card plus a valid photo ID (Aadhaar, Voter ID, Driving Licence, or Passport) to the exam/PET center.'
+    },
+    {
+      q: 'Where can I read the complete bilingual (EN/HI) Bihar Police Physical Test Marks Guide?',
+      a: 'Open our detailed EN/HI guide at /blog/bihar-police-constable-physical-test-marks-running-height-chest-csbc-guide/ for the full tables covering Running, Gola Fek, High Jump, PST measurements, syllabus, and CSBC upload tips.'
+    }
+  ]
+}, {
+  slug: 'rajasthan-police-constable-photo-signature-resize',
+  presetId: 'rajasthan-police-photo',
+  pageTitle: 'Rajasthan Police Constable Photo & Signature Resize (SSO 50–100 / 20–50 KB) – SignResize',
+  metaDescription: 'Combined SSO Rajasthan (sso.rajasthan.gov.in) resizer for Rajasthan Police Constable photo (350×450 px, 50–100 KB JPG) & signature (280×80 px, 20–50 KB JPG), plus 5 km running time, height/chest, 150-mark syllabus, age limit & 2027 vacancy status.',
+  keywords: 'rajasthan police constable photo size, rajasthan police signature resize, sso rajasthan photo 50 to 100 kb, rajasthan police height chest, rajasthan police running 5km time, rajasthan police written syllabus, rajasthan police vacancy 2027, rajasthan police age limit',
+  h1: 'Rajasthan Police Constable Photo & Signature Resize (SSO Portal)',
+  subheading: 'Combined SSO Rajasthan (sso.rajasthan.gov.in) tool: Photo (350×450 px, 50–100 KB JPG) & Signature (280×80 px, 20–50 KB JPG) — plus verified 5 km running time, height/chest, 150-mark syllabus, age limit & 2027 vacancy info.',
+  authority: 'Rajasthan Police / SSO Portal (sso.rajasthan.gov.in)',
+  targetExams: 'Rajasthan Police Constable (District Police, RAC/MBC, Telecom, Driver)',
+  widthPx: 350,
+  heightPx: 450,
+  widthCm: 3.5,
+  heightCm: 4.5,
+  minKb: 50,
+  maxKb: 100,
+  recommendedKb: 75,
+  dpi: 200,
+  ink: 'Black or Dark Blue Ink (Signature)',
+  aspectRatioLabel: '7:9 (Photo) / 7:2 (Signature)',
+  datesStrip: 'SSO Portal: sso.rajasthan.gov.in · Photo: 50–100 KB JPG · Signature: 20–50 KB JPG · 2027 Vacancy: Check police.rajasthan.gov.in',
+  guidanceLabel: 'SSO Rajasthan verified baseline · 2026-12-29 (confirm live notice PDF)',
+  verifiedOn: '2026-12-29',
+  sources: [
+    { label: 'Rajasthan Police Official Portal', url: 'https://police.rajasthan.gov.in/' },
+    { label: 'Rajasthan Single Sign-On (SSO) Portal', url: 'https://sso.rajasthan.gov.in/' },
+  ],
+  strictNotice: 'SSO Rajasthan (sso.rajasthan.gov.in) typically enforces 50–100 KB JPG for passport photo (350×450 px) and 20–50 KB JPG for signature (280×80 px, black/dark blue ink, no block capitals). Older sub-portals occasionally accepted 20–50 KB photo / 10–20 KB sign — confirm your live SSO upload box before submitting.',
+  relatedTools: ['rajasthan-police-photo-resize', 'rajasthan-police-signature-resize', 'background-remover', 'make-signature-background-white'],
+  tips: [
+    'Use the switcher tabs above to resize both your SSO Photo (350×450 px · 50–100 KB) and SSO Signature (280×80 px · 20–50 KB).',
+    'Keep the photo background plain white or light, with direct eye contact, both ears visible, and no caps or dark glasses.',
+    'Sign in running cursive handwriting using black or dark blue ballpoint ink on unruled white paper (NO capital block letters).',
+    'Confirm CET (Senior Secondary Level) eligibility if applying for non-RAC District Police/Telecom posts.'
+  ],
+  faqs: [
+    {
+      q: 'What is the Rajasthan Police Constable photo and signature size on SSO Rajasthan?',
+      a: 'Standard SSO Rajasthan (sso.rajasthan.gov.in) specs are: Photo 350×450 px (3.5×4.5 cm), 50–100 KB JPG, plain white/light background; Signature 280×80 px, 20–50 KB JPG, black or dark blue ink in running handwriting (no ALL CAPS). Confirm the live upload box if an older cycle range appears.'
+    },
+    {
+      q: 'What is the Rajasthan Police Constable 5 km running time (PET)?',
+      a: 'Male candidates (General): 5 km in 25 minutes. Female candidates: 5 km in 35 minutes. Ex-Servicemen and Sahariya / TSP SC-ST candidates: 5 km in 30 minutes.'
+    },
+    {
+      q: 'What are the Rajasthan Police Constable height and chest standards (PST)?',
+      a: 'General area height: 168 cm for males (160 cm for Sahariya/TSP relaxations) and 152 cm for females (minimum female weight typically 47.5 kg). Male chest: 81 cm unexpanded / 86 cm expanded (minimum 5 cm expansion).'
+    },
+    {
+      q: 'What is the Rajasthan Police Constable written exam syllabus and negative marking?',
+      a: '150 objective questions for 150 marks (2 hours, 0.25 negative marking): Reasoning & Basic Computer Knowledge (60 Qs / 60 marks), GK, General Science, Current Affairs & Women/Children Rights (45 Qs / 45 marks), and Rajasthan History, Culture, Geography, Polity & Economy (45 Qs / 45 marks).'
+    },
+    {
+      q: 'What is the Rajasthan Police Constable age limit?',
+      a: 'Standard General (UR) bracket is typically 18 to 23/24 years depending on the active notification cutoff date, with upper-age relaxations for SC/ST/OBC/MBC/EWS and Women candidates per Rajasthan Government rules (often +5 years for UR women/reserved males, +10 years for reserved category women).'
+    },
+    {
+      q: 'What is the Rajasthan Police Constable vacancy 2027 status?',
+      a: 'Monitor police.rajasthan.gov.in and sso.rajasthan.gov.in directly for any official 2027 Constable advertisement and exact seat breakup. We do not invent release dates or post counts.'
+    }
+  ]
+}, {
+  slug: 'haryana-police-constable-photo-signature-resize',
+  presetId: 'haryana-police-photo',
+  pageTitle: 'Haryana Police Constable Photo & Signature Resize (HSSC · 20–50 / 10–20 KB) – SignResize',
+  metaDescription: 'Free HSSC Haryana Police Constable (hssc.gov.in) photo (200×230 px, 20–50 KB JPG) & signature (140×60 px, 10–20 KB JPG) resizer — plus height 170 cm, 2.5 km running time, CET written syllabus, vacancy & age limit (EN/HI).',
+  keywords: 'hssc constable photo signature size, haryana police photo resize, haryana police signature 10 to 20 kb, haryana police height chest, haryana police running 2.5km time, haryana police cet written syllabus, haryana police age limit, हरियाणा पुलिस फोटो साइज',
+  h1: 'Haryana Police Constable Photo & Signature Resize (HSSC)',
+  subheading: 'Prepare HSSC Haryana Police Constable (hssc.gov.in) Photo (200×230 px, 20–50 KB JPG) & Signature (140×60 px, 10–20 KB JPG) in one tool — plus height/chest, 2.5 km running time, Group-C CET written syllabus, vacancy & age limit.',
+  authority: 'Haryana Staff Selection Commission (HSSC)',
+  targetExams: 'Haryana Police Male Constable (GD / GRP) & Female Constable (GD) via HSSC Group-C CET',
+  widthPx: 200,
+  heightPx: 230,
+  widthCm: 3.5,
+  heightCm: 4.5,
+  minKb: 20,
+  maxKb: 50,
+  recommendedKb: 35,
+  dpi: 200,
+  ink: 'Black or Dark Blue Ink (Signature)',
+  aspectRatioLabel: '20:23 (Photo) / 7:3 (Signature)',
+  datesStrip: 'HSSC Portal: hssc.gov.in · Photo: 20–50 KB JPG · Signature: 10–20 KB JPG · Benchmark: ~5,500 posts (check live Advt)',
+  guidanceLabel: 'HSSC baseline specs · 2026-12-29 (verify active Advt PDF)',
+  verifiedOn: '2026-12-29',
+  sources: [
+    { label: 'Haryana Staff Selection Commission Official Portal', url: 'https://hssc.gov.in/' },
+  ],
+  strictNotice: 'HSSC (hssc.gov.in) Haryana Police Constable standard upload limits: Photo 20–50 KB JPG (plain white/light background, ~70–80% face) and Signature 10–20 KB JPG (black or dark blue ink, running hand). Always verify exact KB/pixel bounds on your live CET Phase-II upload screen.',
+  relatedTools: ['make-signature-background-white', 'background-remover', 'hpsc-ppsc-signature-resize'],
+  tips: [
+    'Switch tabs above to resize both your HSSC Photo (200×230 px · 20–50 KB) and HSSC Signature (140×60 px · 10–20 KB).',
+    'Keep the photo background plain white or light with direct eye contact and no caps or dark glasses.',
+    'Sign on unruled white paper in black or dark blue ink in natural running handwriting.',
+    'Confirm your HSSC Group-C CET qualification before applying for Constable GD/GRP drives.'
+  ],
+  faqs: [
+    {
+      q: 'What is the HSSC Haryana Police Constable photo and signature size?',
+      a: 'Standard HSSC (hssc.gov.in) specs are: Photo 3.5×4.5 cm (200×230 px default), 20–50 KB JPG, plain white/light background; Signature 3.5×1.5 cm (140×60 px default), 10–20 KB JPG, black or dark blue ink on white paper. Verify live CET portal instructions if slightly different.'
+    },
+    {
+      q: 'What are the Haryana Police Constable height and chest standards (PMT)?',
+      a: 'Male: Height 170 cm General / 168 cm Reserved (Haryana); Chest 83–87 cm General / 81–85 cm Reserved (minimum 4 cm expansion). Female: Height 158 cm General / 156 cm Reserved (no chest measurement). PMT is qualifying only.'
+    },
+    {
+      q: 'What is the Haryana Police Constable running 2.5 km time (PST)?',
+      a: 'Male (GD / GRP): 2.5 km in 12 minutes. Female: 1 km in 6 minutes. Ex-Servicemen: 1 km in 5 minutes. PST is strictly qualifying.'
+    },
+    {
+      q: 'What is the HSSC written CET requirement and Knowledge Test syllabus?',
+      a: 'Applicants must have qualified the HSSC Group-C CET and passed 10+2 (with Hindi or Sanskrit up to Matric/10th). Knowledge Test (OMR, 90 min, ~97 marks + up to 3 NCC bonus marks) covers Haryana GK, General Studies, Science, Current Affairs, Numerical Ability, Reasoning, Computer Knowledge, and basic Agriculture & Animal Husbandry. Check the active Advt for any 5th-option OMR rule.'
+    },
+    {
+      q: 'What is the Haryana Police Constable age limit and vacancy benchmark?',
+      a: 'Age limit: 18 to 25 years (General/EWS), with up to 5 years upper-age relaxation for bonafide Haryana reserved categories (SC, BC-A, BC-B, EWS) per state rules. Recent benchmark notifications cover ~5,500 posts (4,500 Male GD, 600 Female GD, 400 Male GRP) — always confirm active advertisements on hssc.gov.in.'
+    },
+    {
+      q: 'हरियाणा पुलिस कांस्टेबल फोटो साइज, ऊंचाई और 2.5 किमी दौड़ समय क्या है?',
+      a: 'HSSC फोटो साइज: 20–50 KB JPG (200×230 px, सफेद बैकग्राउंड) व हस्ताक्षर 10–20 KB JPG (140×60 px, काली/नीली स्याही)। ऊंचाई: पुरुष 170 सेमी (आरक्षित 168 सेमी), महिला 158 सेमी (आरक्षित 156 सेमी)। दौड़: पुरुष 2.5 किमी (12 मिनट), महिला 1 किमी (6 मिनट), पूर्व सैनिक 1 किमी (5 मिनट)। पूरा हिंदी गाइड पढ़ें: /blog/haryana-police-constable-hssc-photo-signature-height-2-5km-running-cet-guide/।'
+    }
+  ]
+}, {
+  slug: 'punjab-police-constable-photo-signature-resize',
+  presetId: 'punjab-police-photo',
+  pageTitle: 'Punjab Police Constable Photo & Signature Resize (20–50 / 10–20 KB) – SignResize',
+  metaDescription: 'Free Punjab Police Constable (punjabpolice.gov.in) photo (200×240 px, 20–50 KB JPG) & signature (140×80 px, 10–20 KB JPG) resizer — editable for 80–200 KB cycles. Includes height 5\'7", 1600m run, Paper 1 & 2 Punjabi syllabus & Punjabi FAQs.',
+  keywords: 'punjab police constable photo size, punjab police signature resize, punjab police height, punjab police running 1600m time, punjab police written syllabus, punjab police vacancy, ਪੰਜਾਬ ਪੁਲਿਸ ਕਾਂਸਟੇਬਲ ਭਰਤੀ',
+  h1: 'Punjab Police Constable Photo & Signature Resize',
+  subheading: 'Resize Punjab Police Constable (punjabpolice.gov.in) Photo (200×240 px, 20–50 KB JPG) & Signature (140×80 px, 10–20 KB JPG) — editable for cycles that allow 80–200 KB. Includes height, 1600m running time, Paper I & II Punjabi syllabus & Punjabi FAQs.',
+  authority: 'Punjab Police Recruitment Board (punjabpolice.gov.in)',
+  targetExams: 'Punjab Police Constable (District Police & Armed Police Cadre)',
+  widthPx: 200,
+  heightPx: 240,
+  widthCm: 3.5,
+  heightCm: 4.5,
+  minKb: 20,
+  maxKb: 50,
+  recommendedKb: 35,
+  dpi: 200,
+  ink: 'Black or Blue Ink (Signature)',
+  aspectRatioLabel: '5:6 (Photo) / 7:4 (Signature)',
+  datesStrip: 'Portal: punjabpolice.gov.in · Default: Photo 20–50 KB / Sign 10–20 KB JPG (verify 80–200 KB cycle prompt)',
+  guidanceLabel: 'Editable spec baseline · 2026-12-29 (confirm live portal prompt)',
+  verifiedOn: '2026-12-29',
+  sources: [
+    { label: 'Punjab Police Official Portal', url: 'https://www.punjabpolice.gov.in/' },
+  ],
+  strictNotice: 'Portal upload limits vary slightly across Punjab Police Constable cycles: default presets target 20–50 KB JPG (photo, 200×240 px) and 10–20 KB JPG (signature, 140×80 px), while certain TCS iON forms allow 80–200 KB. Always verify the live upload box on punjabpolice.gov.in and adjust the KB slider if needed.',
+  relatedTools: ['make-signature-background-white', 'background-remover', 'hpsc-ppsc-signature-resize'],
+  tips: [
+    'Use the switcher tabs above to resize both your Punjab Police Photo (200×240 px · 20–50 KB) and Signature (140×80 px · 10–20 KB).',
+    'If your active form prompt asks for 80–200 KB instead, drag the target KB slider up inside the tool without re-uploading.',
+    'Use a recent color photo (≤3 months old) on a plain white/light background without caps or dark glasses.',
+    'Sign in black or blue ink on plain white paper in natural running handwriting (avoid ALL CAPS).'
+  ],
+  faqs: [
+    {
+      q: 'What is the Punjab Police Constable photo and signature size?',
+      a: 'Common Punjab Police Constable (punjabpolice.gov.in) defaults are: Photo 200×240 px (3.5×4.5 cm), 20–50 KB JPG on plain white/light background; Signature 140×80 px, 10–20 KB JPG in black or blue ink. Note: some cycles accept 80–200 KB — check your live upload screen and adjust the KB slider accordingly.'
+    },
+    {
+      q: 'What is the Punjab Police Constable height requirement (PMT)?',
+      a: 'Male candidates: 5 ft 7 in (170.2 cm). Female & Transgender candidates: 5 ft 2 in (157.5 cm). PMT is qualifying only.'
+    },
+    {
+      q: 'What is the Punjab Police Constable 1600m running time (PST)?',
+      a: 'Male (up to 35 years): 1600m run in 6 min 30 sec (1 chance), Long Jump 3.80 m, High Jump 1.10 m. Female (up to 35 years): 800m run in 4 min 30 sec, Long Jump 3.00 m, High Jump 0.95 m. PST is strictly qualifying.'
+    },
+    {
+      q: 'What is the Punjab Police Constable written syllabus (Paper I & Paper II)?',
+      a: 'Two CBT papers with NO negative marking: Paper I (100 Qs / 100 marks, 2 hrs — decides merit): General Awareness (35), Quantitative Aptitude (20), Reasoning (20), English (10), Punjabi (10), Digital Literacy (5). Paper II (50 Qs / 50 marks, 1 hr): mandatory Matric-level Punjabi qualifying test (50% / 25 marks minimum; failing disqualifies Paper I).'
+    },
+    {
+      q: 'ਪੰਜਾਬ ਪੁਲਿਸ ਕਾਂਸਟੇਬਲ ਫੋਟੋ ਸਾਈਜ਼, ਲੰਬਾਈ ਅਤੇ 1600m ਦੌੜ ਦਾ ਸਮਾਂ ਕੀ ਹੈ?',
+      a: 'ਫੋਟੋ ਸਾਈਜ਼: 20–50 KB JPG (ਕਈ ਵਾਰ 80–200 KB — ਲਾਈਵ ਫਾਰਮ ਚੈੱਕ ਕਰੋ), ਦਸਤਖ਼ਤ: 10–20 KB JPG। ਲੰਬਾਈ (PMT): ਪੁਰਸ਼ 5 ਫੁੱਟ 7 ਇੰਚ (170.2 ਸੈ.ਮੀ.), ਮਹਿਲਾ 5 ਫੁੱਟ 2 ਇੰਚ (157.5 ਸੈ.ਮੀ.)। ਦੌੜ (PST): ਪੁਰਸ਼ 1600 ਮੀਟਰ (6 ਮਿੰਟ 30 ਸਕਿੰਟ), ਮਹਿਲਾ 800 ਮੀਟਰ (4 ਮਿੰਟ 30 ਸਕਿੰਟ)। ਪੂਰਾ ਗਾਈਡ: /blog/punjab-police-constable-photo-size-height-1600m-running-syllabus-guide/।'
+    },
+    {
+      q: 'What is the Punjab Police Constable vacancy status?',
+      a: 'Monitor punjabpolice.gov.in directly for official District & Armed Police Cadre notifications and seat counts — we do not invent release dates or vacancies.'
+    }
+  ]
+}, {
+  slug: 'delhi-police-constable-photo-signature-resize',
+  presetId: 'ssc-gd-constable',
+  pageTitle: 'Delhi Police Constable Photo & Signature Resize (SSC · 10–20 / 20–50 KB) – SignResize',
+  metaDescription: 'Reuse exact SSC (ssc.gov.in) specs for Delhi Police Constable (Executive): signature (140×60 px, 10–20 KB JPG), live webcam photo rules & fallback (240×320 px, 20–50 KB), plus height 170/157 cm, 1600m running (6/8 min) & 100-mark syllabus.',
+  keywords: 'delhi police constable photo signature ssc, delhi police signature 10 to 20 kb, delhi police height chest, delhi police running 1600m time, delhi police written syllabus, delhi police vacancy, ssc.gov.in live photo',
+  h1: 'Delhi Police Constable Photo & Signature Resize (SSC Spec)',
+  subheading: 'Reuses verified SSC (ssc.gov.in) upload specs for Delhi Police Constable (Executive): Signature (140×60 px, 10–20 KB JPG, black ink) & Live Webcam Photo (with 240×320 px, 20–50 KB fallback tab) — plus height, 1600m run time & 100-mark syllabus.',
+  authority: 'Staff Selection Commission (SSC) — Delhi Police',
+  targetExams: 'Delhi Police Constable (Executive — Male & Female) via ssc.gov.in',
+  widthPx: 140,
+  heightPx: 60,
+  widthCm: 4.0,
+  heightCm: 2.0,
+  minKb: 10,
+  maxKb: 20,
+  recommendedKb: 15,
+  dpi: 200,
+  ink: 'Black Ink Only (Running Hand)',
+  aspectRatioLabel: '7:3 (Signature) / 3:4 (Photo)',
+  datesStrip: 'Portal: ssc.gov.in · Signature: 10–20 KB JPG · Photo: Live webcam capture in SSC OTR (fallback 20–50 KB)',
+  guidanceLabel: 'Reused SSC verified spec · 2026-12-29 (verify live SSC notice)',
+  verifiedOn: '2026-12-29',
+  sources: [
+    { label: 'Staff Selection Commission Official Portal', url: 'https://ssc.gov.in/' },
+  ],
+  strictNotice: 'Delhi Police Constable (Executive) is conducted by SSC on ssc.gov.in. SSC OTR captures your photograph LIVE via webcam/mobile camera (no static upload unless prompted). Signature must be 10–20 KB JPG (black ink, running hand, no ALL CAPS) — verify the active notice PDF before final submit.',
+  relatedTools: ['live-webcam-photo-checker', 'ssc-gd-signature-resize', 'ssc-gd-photo-resize', 'make-signature-background-white'],
+  tips: [
+    'Use the SSC Signature tab (140×60 px, 10–20 KB JPG) signed in black ink on plain white paper (no block capitals).',
+    'SSC captures your photograph LIVE inside the ssc.gov.in portal — pre-test lighting and plain light background with our Live Webcam Photo Pre-Check.',
+    'If a form step asks for a static photo upload, switch to the SSC Photo Fallback tab (240×320 px, 20–50 KB JPG).',
+    'Keep the signature crisp and unclipped; blurred or sideways SSC signatures are rejected during scrutiny.'
+  ],
+  faqs: [
+    {
+      q: 'What is the Delhi Police Constable photo and signature size on SSC (ssc.gov.in)?',
+      a: 'Delhi Police Constable reuses exact SSC specs: Signature 140×60 px (4.0×2.0 cm), 10–20 KB JPG in black ink (running handwriting, no ALL CAPS). Photograph is captured LIVE via webcam/phone camera inside the ssc.gov.in form (plain background, no cap or glasses; fallback static preset: 240×320 px, 20–50 KB JPG).'
+    },
+    {
+      q: 'What are the Delhi Police Constable height and chest standards (PST)?',
+      a: 'Male: Height 170 cm (5 cm relaxation for hill areas, ST & wards of Delhi Police personnel); Chest 81–85 cm (min 4 cm expansion). Female: Height 157 cm (5 cm relaxation for hill areas, ST & wards of Delhi Police personnel; no chest test).'
+    },
+    {
+      q: 'What is the Delhi Police Constable 1600m running time (PET)?',
+      a: 'For candidates up to 30 years of age (qualifying only): Male — 1600m in 6 minutes, Long Jump 14 ft, High Jump 3\'9". Female — 1600m in 8 minutes, Long Jump 10 ft, High Jump 3 ft. Relaxed timings apply for 30–40 and above-40 brackets.'
+    },
+    {
+      q: 'What is the Delhi Police Constable written exam syllabus (100 marks)?',
+      a: 'CBT with 100 objective MCQs for 100 marks (90 minutes, 0.25 negative marking): General Knowledge / Current Affairs (50 marks), Reasoning (25 marks), Numerical Ability (15 marks), and Computer Fundamentals (MS Word, MS Excel, Internet, WWW, Email — 10 marks).'
+    },
+    {
+      q: 'Where do I check Delhi Police Constable vacancy updates and notifications?',
+      a: 'All official Delhi Police Constable (Executive) advertisements, exam dates, and admit cards are published directly on ssc.gov.in (SSC exam calendar). We do not invent release dates or seat counts.'
+    }
+  ]
+}, {
+  slug: 'ap-ts-police-constable-photo-signature-resize',
+  presetId: 'ap-ts-police-photo',
+  pageTitle: 'AP & Telangana Police Constable Photo & Signature Resize (SLPRB / TGSLPRB) – SignResize',
+  metaDescription: 'Free AP SLPRB (slprb.ap.gov.in) & Telangana TGSLPRB Constable photo (200×230 px, 20–50 KB JPG) & signature (140×60 px, 10–20 KB JPG) resizer — plus height 167.6 cm, 1600m run (8 min AP / 7:15 min TS), 200-mark Prelims syllabus & Telugu FAQ.',
+  keywords: 'ap police constable photo size, ts police constable photo signature, slprb ap photo resize, tgslprb photo signature 20 to 50 kb, ap police height 167.6, ap police running 1600m, ap police prelims syllabus, ఏపీ పోలీస్ కానిస్టేబుల్ ఫోటో సైజ్',
+  h1: 'AP & Telangana Police Constable Photo & Signature Resize',
+  subheading: 'Shared SLPRB AP (slprb.ap.gov.in) & TGSLPRB Telangana resizer: Photo (200×230 px, 20–50 KB JPG) & Signature (140×60 px, 10–20 KB JPG) — plus height, 1600m running time, 200-mark Prelims syllabus & inline Telugu FAQ.',
+  authority: 'SLPRB Andhra Pradesh & TGSLPRB Telangana',
+  targetExams: 'AP Police Constable (Civil / AR / APSP) & Telangana Police Constable (TGSLPRB)',
+  widthPx: 200,
+  heightPx: 230,
+  widthCm: 3.5,
+  heightCm: 4.5,
+  minKb: 20,
+  maxKb: 50,
+  recommendedKb: 35,
+  dpi: 200,
+  ink: 'Black or Dark Blue Ink (Signature)',
+  aspectRatioLabel: '20:23 (Photo) / 7:3 (Signature)',
+  datesStrip: 'AP: slprb.ap.gov.in · TS: tgslprb.in · Photo: 20–50 KB JPG · Signature: 10–20 KB JPG',
+  guidanceLabel: 'SLPRB AP & TGSLPRB baseline · 2026-12-29 (verify live notice PDF)',
+  verifiedOn: '2026-12-29',
+  sources: [
+    { label: 'SLPRB Andhra Pradesh Official Portal', url: 'https://slprb.ap.gov.in/' },
+  ],
+  strictNotice: 'AP SLPRB allows <50 KB JPG for photo (200×230 px) and signature (140×60 px). TGSLPRB uses 20–50 KB JPG photo (275×354 px ratio) and 10–20 KB JPG signature (or 30–100 KB if a combined vertical photo+sign strip is requested). Always confirm the live upload prompt.',
+  relatedTools: ['appsc-tspsc-signature-resize', 'make-signature-background-white', 'background-remover'],
+  tips: [
+    'Use the switcher tabs above to resize both your Photo (200×230 px · 20–50 KB JPG) and Signature (140×60 px · 10–20 KB JPG).',
+    'Keep the photo background plain white or light with direct eye contact and no caps or dark glasses.',
+    'Sign in black or dark blue ink on unruled white paper in natural running handwriting.',
+    'Telugu mirror decision: inline Telugu FAQs are included here; a full /te/ site mirror will be added only if GSC impressions prove sustained demand.'
+  ],
+  faqs: [
+    {
+      q: 'What are the AP Police (SLPRB) and Telangana Police (TGSLPRB) photo & signature sizes?',
+      a: 'AP SLPRB (slprb.ap.gov.in): Photo 200×230 px (<50 KB JPG), Signature 140×60 px (<50 KB JPG, target 10–20 KB). Telangana TGSLPRB: Photo 20–50 KB JPG (275×354 px / 3.5×4.5 cm ratio), Signature 10–20 KB JPG (or 30–100 KB if a combined vertical strip is prompted).'
+    },
+    {
+      q: 'What are the AP & Telangana Police Constable height and chest standards (PMT)?',
+      a: 'General Male height: 167.6 cm (both AP & TS). General Female height: 152.5 cm. AP General Male chest: minimum 86.3 cm on full inspiration with at least 5 cm expansion. Relaxed limits apply for ST/Aboriginal tribes per official notifications.'
+    },
+    {
+      q: 'What is the 1600m running time for AP Police vs Telangana Police?',
+      a: 'AP SLPRB: Male 1600m in 8 minutes; Female 1600m in 10 min 30 sec (plus 100m run & Long Jump). Telangana TGSLPRB: Male 1600m in 7 min 15 sec; Female 800m in 5 min 20 sec (plus Long Jump & Shot Put).'
+    },
+    {
+      q: 'What is the AP Police Constable Prelims syllabus (200 marks)?',
+      a: '200 objective MCQs for 200 marks in 3 hours (English, Telugu & Urdu medium; qualifying/screening only): English, Arithmetic, Reasoning & Mental Ability, General Science, Indian History & Culture, Indian Geography/Polity/Economy, and Current Affairs. Qualifying marks: OC/EWS 40% (80), BC 35% (70), SC/ST/Ex-Servicemen 30% (60).'
+    },
+    {
+      q: 'ఏపీ & తెలంగాణ పోలీస్ కానిస్టేబుల్ ఫోటో సైజ్, ఎత్తు మరియు 1600m పరుగు సమయం ఎంత?',
+      a: 'ఫోటో: 20–50 KB JPG (తెలుపు బ్యాక్‌గ్రౌండ్), సంతకం: 10–20 KB JPG (నలుపు/నీలం ఇంక్). ఎత్తు: పురుషులు 167.6 సెం.మీ., మహిళలు 152.5 సెం.మీ. 1600m పరుగు: AP పురుషులు 8 నిమిషాలు / మహిళలు 10 నిమిషాల 30 సెకన్లు; TS పురుషులు 7 నిమిషాల 15 సెకన్లు / మహిళలు 800m (5 నిమిషాల 20 సెకన్లు). పూర్తి గైడ్: /blog/ap-telangana-police-constable-photo-height-1600m-prelims-syllabus-guide/.'
+    }
+  ]
+}, {
+  slug: 'karnataka-police-constable-photo-signature-resize',
+  presetId: 'karnataka-police-photo',
+  pageTitle: 'Karnataka Police Constable (KSP) Photo & Signature Resize (20–50 / 10–20 KB) – SignResize',
+  metaDescription: 'Free KSP Karnataka Police Constable (ksp-recruitment.in) photo (200×230 px, 20–50 KB JPG) & signature (140×80 px, 10–20 KB JPG) resizer — plus height 168 cm, chest 86 cm, 1600m running (6m 30s), 100-mark written exam & Kannada FAQ.',
+  keywords: 'karnataka police constable photo, ksp photo signature resize, karnataka police height 168, karnataka police running 1600m, karnataka police written exam syllabus, ksp-recruitment.in photo size, ಕರ್ನಾಟಕ ಪೊಲೀಸ್ ಕಾನ್ಸ್‌ಟೇಬಲ್ ಫೋಟೋ',
+  h1: 'Karnataka Police Constable (KSP) Photo & Signature Resize',
+  subheading: 'Resize KSP Karnataka Police Constable (ksp-recruitment.in) Photo (200×230 px, 20–50 KB JPG) & Signature (140×80 px, 10–20 KB JPG) — plus height/chest, 1600m running time, 100-mark written exam & inline Kannada FAQ.',
+  authority: 'Karnataka State Police (KSP — ksp-recruitment.in)',
+  targetExams: 'Karnataka State Police (KSP) Civil & Armed Police Constable',
+  widthPx: 200,
+  heightPx: 230,
+  widthCm: 3.5,
+  heightCm: 4.5,
+  minKb: 20,
+  maxKb: 50,
+  recommendedKb: 35,
+  dpi: 200,
+  ink: 'Black or Dark Blue Ink (Signature)',
+  aspectRatioLabel: '20:23 (Photo) / 7:4 (Signature)',
+  datesStrip: 'Portal: ksp-recruitment.in · Photo: 20–50 KB JPG · Signature: 10–20 KB JPG (verify live Advt)',
+  guidanceLabel: 'KSP baseline specs · 2026-12-29 (verify active notice PDF)',
+  verifiedOn: '2026-12-29',
+  sources: [
+    { label: 'Karnataka State Police Recruitment Portal', url: 'https://ksp-recruitment.in/' },
+  ],
+  strictNotice: 'KSP (ksp-recruitment.in) standard limits are Photo 20–50 KB JPG (200×230 px, plain white/light background) and Signature 10–20 KB JPG (140×80 px, black/dark blue ink, no ALL CAPS; some cycles allow up to 50 KB). Verify the live upload instruction box.',
+  relatedTools: ['make-signature-background-white', 'background-remover', 'ap-ts-police-constable-photo-signature-resize'],
+  tips: [
+    'Use the switcher tabs above to resize both your KSP Photo (200×230 px · 20–50 KB JPG) and KSP Signature (140×80 px · 10–20 KB JPG).',
+    'Keep the photo background plain white or light with direct eye contact and no caps or dark glasses.',
+    'Sign in black or dark blue ink on unruled white paper in running handwriting (no block capitals).',
+    'Kannada mirror decision: inline Kannada FAQs are included now; a full /kn/ site mirror will be built only if GSC impressions prove sustained demand.'
+  ],
+  faqs: [
+    {
+      q: 'What is the Karnataka Police Constable (KSP) photo and signature size?',
+      a: 'KSP (ksp-recruitment.in): Photo 200×230 px, 20–50 KB JPG (plain white/light background, recent). Signature 140×80 px, 10–20 KB JPG in black or dark blue ink (no ALL CAPS; some portals allow up to 50 KB). Confirm the active notification box before submitting.'
+    },
+    {
+      q: 'What are the Karnataka Police Constable height and chest standards (PST)?',
+      a: 'Male (General): minimum height 168 cm, chest 81 cm unexpanded / 86 cm expanded (minimum 5 cm expansion). Relaxed limits apply for reserved/tribal categories per official KSP notifications.'
+    },
+    {
+      q: 'What is the Karnataka Police Constable running time (PET)?',
+      a: 'Male candidates: 1600m run in 6 minutes 30 seconds (plus Long Jump/High Jump and Shot Put — strictly qualifying, no marks awarded).'
+    },
+    {
+      q: 'What is the Karnataka Police Constable written exam pattern (100 marks)?',
+      a: '100 objective MCQs for 100 marks in 90 minutes (+1 correct, −0.25 negative marking) covering General Knowledge, General Studies, Current Affairs, Mental Ability, and basic Science/Social Studies.'
+    },
+    {
+      q: 'ಕರ್ನಾಟಕ ಪೊಲೀಸ್ ಕಾನ್ಸ್‌ಟೇಬಲ್ (KSP) ಫೋಟೋ ಸೈಜ್, ಎತ್ತರ ಮತ್ತು 1600m ಓಟದ ಸಮಯ ಎಷ್ಟು?',
+      a: 'ಫೋಟೋ: 20–50 KB JPG (200×230 px, ಬಿಳಿ ಹಿನ್ನೆಲೆ), ಸಹಿ: 10–20 KB JPG (ಕಪ್ಪು/ನೀಲಿ ಶಾಯಿ). ಎತ್ತರ: ಪುರುಷರು ಕನಿಷ್ಠ 168 ಸೆಂ.ಮೀ., ಎದೆ 81–86 ಸೆಂ.ಮೀ. (5 ಸೆಂ.ಮೀ. ವಿಸ್ತರಣೆ). ಓಟ (PET): ಪುರುಷರು 1600m — 6 ನಿಮಿಷ 30 ಸೆಕೆಂಡ್. ಪೂರ್ಣ ಮಾರ್ಗದರ್ಶಿ: /blog/karnataka-police-constable-ksp-photo-height-1600m-written-guide/.'
+    }
+  ]
+}, {
+  slug: 'tnusrb-police-constable-photo-signature-resize',
+  presetId: 'tnusrb-photo',
+  pageTitle: 'TNUSRB Tamil Nadu Police Constable Photo & Signature Resize (20–50 / 10–20 KB) – SignResize',
+  metaDescription: 'Free TNUSRB (tnusrb.tn.gov.in) Tamil Nadu Police Constable photo (275×354 px, 20–50 KB JPG) & signature (200×80 px, 10–20 KB JPG) resizer — plus height 170/159 cm, 1500m run (7 min), 70-mark written exam & Tamil FAQ.',
+  keywords: 'tn police constable photo size, tnusrb photo signature resize, tn police height 170 159, tn police running 1500m, tnusrb written exam 70 marks, tnusrb.tn.gov.in photo resize, தமிழ்நாடு காவலர் போட்டோ சைஸ்',
+  h1: 'TNUSRB Tamil Nadu Police Constable Photo & Signature Resize',
+  subheading: 'Resize TNUSRB (tnusrb.tn.gov.in) Photo (275×354 px, 20–50 KB JPG) & Signature (200×80 px, 10–20 KB JPG) — plus height, 1500m running time, 70-mark written exam & inline Tamil FAQ.',
+  authority: 'Tamil Nadu Uniformed Services Recruitment Board (TNUSRB)',
+  targetExams: 'TNUSRB Gr. II Police Constable, Jail Warder & Fireman',
+  widthPx: 275,
+  heightPx: 354,
+  widthCm: 3.5,
+  heightCm: 4.5,
+  minKb: 20,
+  maxKb: 50,
+  recommendedKb: 35,
+  dpi: 200,
+  ink: 'Black or Dark Blue Ink (Signature)',
+  aspectRatioLabel: '275:354 (Photo) / 5:2 (Signature)',
+  datesStrip: 'Portal: tnusrb.tn.gov.in · Photo: 20–50 KB JPG · Signature: 10–20 KB JPG (verify live Advt)',
+  guidanceLabel: 'TNUSRB baseline specs · 2026-12-29 (verify active notice PDF)',
+  verifiedOn: '2026-12-29',
+  sources: [
+    { label: 'TNUSRB Official Portal', url: 'https://www.tnusrb.tn.gov.in/' },
+  ],
+  strictNotice: 'TNUSRB (tnusrb.tn.gov.in) standard limits are Photo 20–50 KB JPG (275×354 px, white background; name & photo date often printed at bottom) and Signature 10–20 KB JPG (200×80 px, black/dark blue ink, running hand). Verify your active notification PDF.',
+  relatedTools: ['add-name-date-to-photo', 'make-signature-background-white', 'background-remover'],
+  tips: [
+    'Use the switcher tabs above to resize both your TNUSRB Photo (275×354 px · 20–50 KB JPG) and Signature (200×80 px · 10–20 KB JPG).',
+    'If the active TNUSRB notice asks for your name and date on the photo, add them first via our Name & Date Photo tool.',
+    'Sign in black or dark blue ink on unruled white paper in natural running handwriting (avoid ALL CAPS).',
+    'Tamil mirror decision: inline Tamil FAQ ships now (lower priority); a full /ta/ mirror will be created only if GSC impressions justify it.'
+  ],
+  faqs: [
+    {
+      q: 'What is the TNUSRB Tamil Nadu Police Constable photo and signature size?',
+      a: 'TNUSRB (tnusrb.tn.gov.in): Photo 275×354 px (3.5×4.5 cm), 20–50 KB JPG on plain white/light background (often requires name & photo date printed at the bottom). Signature 200×80 px, 10–20 KB JPG in black or dark blue ink (no ALL CAPS).'
+    },
+    {
+      q: 'What is the TNUSRB Police Constable height requirement (PMT)?',
+      a: 'Men: 170 cm (Gen/BC/MBC/DNC) and 167 cm (SC/ST). Women / Transgender: 159 cm (Gen/BC/MBC/DNC) and 157 cm (SC/ST). Check the active notification for chest/relaxation rules.'
+    },
+    {
+      q: 'What is the TNUSRB 1500m running time (PET)?',
+      a: 'Men: 1500m run (commonly within 7 minutes per official TNUSRB grading/qualifying rules). Women run 400m / 100m events per the active notification PDF.'
+    },
+    {
+      q: 'What is the TNUSRB written exam pattern (70 marks)?',
+      a: 'The main written exam carries 70 marks covering General Knowledge & Psychology, alongside the mandatory Tamil Language Eligibility Test criteria published in the active TNUSRB brochure.'
+    },
+    {
+      q: 'தமிழ்நாடு காவலர் (TNUSRB) போட்டோ சைஸ், உயரம் மற்றும் 1500m ஓட்ட நேரம் என்ன?',
+      a: 'போட்டோ: 20–50 KB JPG (275×354 px, வெள்ளை பின்னணி; தேவைப்பட்டால் பெயர்/தேதி), கையொப்பம்: 10–20 KB JPG (200×80 px). உயரம்: ஆண்கள் 170 செ.மீ. (SC/ST 167), பெண்கள் 159 செ.மீ. (SC/ST 157). 1500m ஓட்டம்: ஆண்கள் 7 நிமிடங்களுக்குள். எழுத்துத் தேர்வு: 70 மதிப்பெண்கள் (அதிகாரப்பூர்வ அறிவிப்பை tnusrb.tn.gov.in இல் சரிபார்க்கவும்).'
+    }
+  ]
+}, {
+  slug: 'chhattisgarh-police-constable-photo-signature-resize',
+  presetId: 'cg-police-photo',
+  pageTitle: 'Chhattisgarh Police (CGSSB) Photo & Signature Resize 2026–27 (5,659 Posts) – SignResize',
+  metaDescription: 'OPEN 29 Dec 2026–18 Jan 2027 (5,659 posts, exam 4 Apr 2027 on cgssb.cgstate.gov.in): resize CGSSB Police Constable photo (200×240 px, 50–200 KB JPG) & signature (140×80 px, 10–50 KB JPG), plus height/chest, PET & syllabus.',
+  keywords: 'chhattisgarh police constable photo signature size, cgssb constable 5659 posts, cg police photo 50 to 200 kb, cg police height chest, cg police running time, cgssb syllabus 2027, cgssb.cgstate.gov.in',
+  h1: 'Chhattisgarh Police Constable (CGSSB) Photo & Signature Resize (5,659 Posts)',
+  subheading: 'OPEN NOW: 29 Dec 2026 – 18 Jan 2027 (5:00 PM) · Correction 19–21 Jan · Written Exam 4 Apr 2027 (cgssb.cgstate.gov.in). Resize Photo (200×240 px, 50–200 KB JPG) & Signature (140×80 px, 10–50 KB JPG).',
+  authority: 'Chhattisgarh Staff Selection Board (CGSSB)',
+  targetExams: 'CGSSB Group-4 Uniformed Services (5,659 posts: District Police GD 4,000 · CAF GD 1,417 · Excise 100 · Jail Guard 100 · Band/Dog/Mounted/Sepoy 42)',
+  widthPx: 200,
+  heightPx: 240,
+  widthCm: 3.5,
+  heightCm: 4.5,
+  minKb: 50,
+  maxKb: 200,
+  recommendedKb: 100,
+  dpi: 200,
+  ink: 'Black or Blue Ink (Signature)',
+  aspectRatioLabel: '5:6 (Photo) / 7:4 (Signature)',
+  datesStrip: 'OPEN · 5,659 Posts · 29 Dec 2026 – 18 Jan 2027 (5:00 PM) · Correction 19–21 Jan · Exam 4 Apr 2027 · cgssb.cgstate.gov.in',
+  guidanceLabel: 'Checked 2026-12-29 · Verify live cgssb.cgstate.gov.in upload box',
+  verifiedOn: '2026-12-29',
+  sources: [
+    { label: 'Chhattisgarh Staff Selection Board Official Portal', url: 'https://cgssb.cgstate.gov.in/' },
+  ],
+  strictNotice: 'Window OPEN (29 Dec 2026 – 18 Jan 2027, 5:00 PM · 5,659 posts). Defaults match standard CGSSB upload limits: Photo 50–200 KB JPG (200×240 px) & Signature 10–50 KB JPG (140×80 px). Always verify the exact KB/pixel prompt on your live cgssb.cgstate.gov.in upload box before final submission.',
+  relatedTools: ['make-signature-background-white', 'background-remover', 'document-resizer'],
+  tips: [
+    'Use the switcher tabs above to resize both your CGSSB Photo (200×240 px · 50–200 KB JPG) and Signature (140×80 px · 10–50 KB JPG).',
+    'Keep the photo background plain white or light, front-facing, with no caps or dark glasses (~60–70% face visible).',
+    'Sign clearly in black or blue ballpoint ink on unruled white paper (avoid ALL CAPS).',
+    'Submit before 18 Jan 2027 (5:00 PM IST); correction window runs 19–21 Jan 2027.'
+  ],
+  faqs: [
+    {
+      q: 'What are the CGSSB Chhattisgarh Police 2026–27 dates and vacancy breakup (5,659 posts)?',
+      a: 'Online applications open 29 Dec 2026 and close 18 Jan 2027 (5:00 PM), correction 19–21 Jan 2027, written exam 4 Apr 2027 on cgssb.cgstate.gov.in. Vacancies (5,659 total): District Police GD (4,000), CAF GD (1,417), Excise Constable (100), Jail Guard/Warder (100), Band (14), Dog Squad (14), Mounted (4), Sepoy (10).'
+    },
+    {
+      q: 'What is the CGSSB photo and signature size?',
+      a: 'Standard CGSSB defaults: Photo 200×240 px, 50–200 KB JPG (plain white/light background); Signature 140×80 px, 10–50 KB JPG (black or blue ink). Verify your live upload screen on cgssb.cgstate.gov.in and adjust the KB slider if prompted.'
+    },
+    {
+      q: 'What are the Chhattisgarh Police Constable height, chest, and PET running standards?',
+      a: 'Standard benchmarks: Male height 168 cm (relaxations for ST/tribal areas), Female 155–158 cm; Male chest 81–86 cm (min 5 cm expansion). PET typically includes Long Jump, High Jump, Shot Put, and running/sprint events (800m/1500m per active notification PDF).'
+    },
+    {
+      q: 'What is the CGSSB written exam syllabus (exam 4 Apr 2027)?',
+      a: 'Offline OMR written exam covering: General Studies/GK (including Chhattisgarh GK), Logical Reasoning & Mental Ability, Numerical Ability/Mathematics, and General Hindi/English. Verify the full PDF syllabus on cgssb.cgstate.gov.in.'
     }
   ]
 }];

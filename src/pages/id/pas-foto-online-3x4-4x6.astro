@@ -1,0 +1,122 @@
+---
+// src/pages/id/pas-foto-online-3x4-4x6.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import IDToolSwitcher from '../../components/IDToolSwitcher.astro';
+import { IdPasFotoTool } from '../../components/IdPasFotoTool';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "Ubah Background Pas Foto Merah/Biru Online Gratis (3×4 & 4×6 cm)";
+const pageDescription = "Alat pas foto online gratis Indonesia: ukuran 3×4 cm (354×472 px) dan 4×6 cm (472×709 px @ 300 DPI), ganti latar belakang merah/biru/putih, plus lembar cetak 4R otomatis untuk CPNS, PPPK, UTBK, SIM, SKCK & lamaran kerja.";
+const canonicalUrl = "https://signresize.in/id/pas-foto-online-3x4-4x6/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "ubah background pas foto merah biru online gratis, pas foto 3x4 4x6 cm 300 dpi, cetak pas foto 4r online, pas foto cpns skck sim ijazah";
+
+const faqs = [
+  {
+    q: "Berapa ukuran piksel pas foto 3×4 dan 4×6 cm pada 300 DPI?",
+    a: "Pas foto 3×4 cm setara 354 × 472 piksel (300 DPI), sedangkan pas foto 4×6 cm setara 472 × 709 piksel (300 DPI)."
+  },
+  {
+    q: "Kapan harus menggunakan latar merah atau biru?",
+    a: "Umumnya latar merah digunakan untuk CPNS/PPPK, tahun lahir ganjil, atau SKCK tertentu; latar biru sering dipakai untuk tahun lahir genap, ijazah sekolah, atau buku nikah. Selalu ikuti pengumuman instansi/formulir Anda."
+  },
+  {
+    q: "Bagaimana cara mengganti background foto dinding menjadi merah/biru?",
+    a: "Hapus latar terlebih dahulu menggunakan Penghapus Background Gratis SignResize (PNG transparan), lalu unggah hasilnya ke alat ini untuk mengisi latar merah, biru, atau putih bersih."
+  }
+];
+---
+
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="alternate" hreflang="id" href={canonicalUrl} />
+    <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:image" content={ogImageUrl} />
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <meta name="theme-color" content="#dc2626" />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": faqs.map((f) => ({
+        "@type": "Question",
+        "name": f.q,
+        "acceptedAnswer": { "@type": "Answer", "text": f.a }
+      }))
+    })} />
+  </head>
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased">
+    <Header />
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
+      <section class="flex flex-col md:flex-row md:items-start justify-between gap-4">
+        <div class="space-y-2 max-w-3xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-red-500/10 text-red-700 dark:text-red-300 border border-red-500/20">
+            🇮🇩 Evergreen · Pas Foto 3×4 &amp; 4×6 cm @ 300 DPI
+          </div>
+          <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground leading-tight">
+            Ubah Background Pas Foto Merah / Biru Online <span class="text-primary">(3×4 &amp; 4×6 cm)</span>
+          </h1>
+          <p class="text-sm sm:text-base text-muted-foreground leading-relaxed">
+            Potong pas foto tepat <strong>3×4 cm (354×472 px)</strong> atau <strong>4×6 cm (472×709 px)</strong>, pilih latar <strong>merah, biru, atau putih</strong>, lalu unduh JPG satuan atau lembar cetak <strong>4R siap potong</strong> — gratis &amp; 100% di browser.
+          </p>
+        </div>
+        <IDToolSwitcher currentTool="pasfoto" />
+      </section>
+
+      <IdPasFotoTool client:load />
+
+      <section class="grid md:grid-cols-3 gap-4">
+        {faqs.map((f) => (
+          <div class="rounded-2xl border border-border bg-card p-4 space-y-1.5">
+            <h2 class="text-sm font-bold text-foreground">{f.q}</h2>
+            <p class="text-xs text-muted-foreground leading-relaxed">{f.a}</p>
+          </div>
+        ))}
+      </section>
+
+      <section class="rounded-2xl border border-border bg-muted/30 p-5 space-y-3">
+        <h2 class="text-base sm:text-lg font-bold text-foreground">Hub Lengkap Alat Dokumen Indonesia</h2>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs sm:text-sm">
+          <a href="/id/cpns-sscasn-photo-resizer/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition">
+            <div class="font-bold text-foreground">CPNS 2026 SSCASN →</div>
+            <p class="text-xs text-muted-foreground mt-0.5">KTP ≤200 KB, PDF 80–1000 KB, tutup 27 Des 2026.</p>
+          </a>
+          <a href="/id/kompres-pdf-cpns-80-1000-kb/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition">
+            <div class="font-bold text-foreground">Kompres PDF 80–1000 KB →</div>
+            <p class="text-xs text-muted-foreground mt-0.5">Cegah error file terlalu kecil (&lt;80 KB) di SSCASN.</p>
+          </a>
+          <a href="/id/pppk-sscasn-dokumen-resizer/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition">
+            <div class="font-bold text-foreground">PPPK SSCASN →</div>
+            <p class="text-xs text-muted-foreground mt-0.5">Ukuran pasfoto, KTP &amp; PDF khusus pelamar PPPK.</p>
+          </a>
+          <a href="/id/rekrutmen-bersama-bumn-foto/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition">
+            <div class="font-bold text-foreground">BUMN (FHCI) →</div>
+            <p class="text-xs text-muted-foreground mt-0.5">Pas foto ≤500 KB, KTP ≤500 KB &amp; PDF ≤1 MB.</p>
+          </a>
+        </div>
+      </section>
+    </main>
+    <Footer />
+  </body>
+</html>

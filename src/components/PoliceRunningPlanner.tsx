@@ -213,6 +213,22 @@ export function PoliceRunningPlanner() {
     rawInput: string;
   } | null>(null);
 
+  // Height & Chest Eligibility Checker (Police Constable & MPSC PSI)
+  const [pstPost, setPstPost] = useState<'constable' | 'psi'>('constable');
+  const [pstGender, setPstGender] = useState<'male' | 'female'>('male');
+  const [heightCm, setHeightCm] = useState('168');
+  const [chestNormal, setChestNormal] = useState('80');
+  const [chestExpanded, setChestExpanded] = useState('85');
+
+  const minHeightReq = pstPost === 'psi' ? (pstGender === 'male' ? 165 : 157) : (pstGender === 'male' ? 165 : 155);
+  const parsedHeight = Number(heightCm) || 0;
+  const parsedChestNormal = Number(chestNormal) || 0;
+  const parsedChestExpanded = Number(chestExpanded) || 0;
+  const chestExpansion = parsedChestExpanded - parsedChestNormal;
+  const heightOk = parsedHeight >= minHeightReq;
+  const chestOk = pstGender === 'female' || (parsedChestNormal >= 79 && chestExpansion >= 5);
+  const pstEligible = parsedHeight > 0 && heightOk && chestOk;
+
   const eventConfig = EVENTS[selectedEvent];
 
   function handleCalculate(e?: FormEvent) {
@@ -423,6 +439,98 @@ export function PoliceRunningPlanner() {
           </div>
         )}
       </form>
+
+      <div className="mt-5 pt-4 border-t border-border space-y-3">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 className="text-sm sm:text-base font-extrabold text-foreground">
+              Height &amp; Chest Eligibility Checker (Constable &amp; MPSC PSI)
+            </h3>
+            <p className="text-xs text-muted-foreground">
+              Quick check against standard barefoot measurements (Constable M: 165 cm / F: 155 cm · PSI M: 165 cm / F: 157 cm · Male chest: 79 cm + 5 cm exp.).
+            </p>
+          </div>
+          <span className={`px-3 py-1 rounded-full text-xs font-bold border ${
+            pstEligible
+              ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border-emerald-500/30'
+              : 'bg-amber-500/15 text-amber-800 dark:text-amber-300 border-amber-500/30'
+          }`}>
+            {pstEligible ? '✓ Meets Standard' : 'Check Relaxation / Values'}
+          </span>
+        </div>
+
+        <div className="grid grid-cols-2 sm:grid-cols-5 gap-2.5 text-xs">
+          <label className="block font-semibold text-foreground">
+            Post
+            <select
+              value={pstPost}
+              onChange={(e) => setPstPost(e.target.value as 'constable' | 'psi')}
+              className="mt-1 w-full rounded-lg border border-border bg-background px-2.5 py-2 text-xs text-foreground"
+            >
+              <option value="constable">Police Constable</option>
+              <option value="psi">MPSC PSI</option>
+            </select>
+          </label>
+          <label className="block font-semibold text-foreground">
+            Gender
+            <select
+              value={pstGender}
+              onChange={(e) => setPstGender(e.target.value as 'male' | 'female')}
+              className="mt-1 w-full rounded-lg border border-border bg-background px-2.5 py-2 text-xs text-foreground"
+            >
+              <option value="male">Male</option>
+              <option value="female">Female</option>
+            </select>
+          </label>
+          <label className="block font-semibold text-foreground">
+            Height (cm)
+            <input
+              type="number"
+              min="120"
+              max="220"
+              value={heightCm}
+              onChange={(e) => setHeightCm(e.target.value)}
+              className="mt-1 w-full rounded-lg border border-border bg-background px-2.5 py-2 text-xs font-mono text-foreground"
+            />
+          </label>
+          {pstGender === 'male' && (
+            <>
+              <label className="block font-semibold text-foreground">
+                Chest Normal (cm)
+                <input
+                  type="number"
+                  min="50"
+                  max="140"
+                  value={chestNormal}
+                  onChange={(e) => setChestNormal(e.target.value)}
+                  className="mt-1 w-full rounded-lg border border-border bg-background px-2.5 py-2 text-xs font-mono text-foreground"
+                />
+              </label>
+              <label className="block font-semibold text-foreground">
+                Chest Expanded (cm)
+                <input
+                  type="number"
+                  min="50"
+                  max="150"
+                  value={chestExpanded}
+                  onChange={(e) => setChestExpanded(e.target.value)}
+                  className="mt-1 w-full rounded-lg border border-border bg-background px-2.5 py-2 text-xs font-mono text-foreground"
+                />
+              </label>
+            </>
+          )}
+        </div>
+
+        <p className="text-[11px] text-muted-foreground">
+          {heightOk ? `✓ Height ${parsedHeight} cm ≥ ${minHeightReq} cm.` : `✗ Height ${parsedHeight} cm is below ${minHeightReq} cm standard.`}{' '}
+          {pstGender === 'male'
+            ? (chestOk
+                ? `✓ Chest ${parsedChestNormal} cm (exp. +${chestExpansion} cm) meets 79 cm / +5 cm rule.`
+                : `✗ Male chest needs ≥79 cm unexpanded and ≥5 cm expansion (current: ${parsedChestNormal} cm, +${chestExpansion} cm).`)
+            : 'No chest measurement for female candidates.'}
+          {' '}Always verify category/tribal relaxations in the official advertisement.
+        </p>
+      </div>
 
       <div className="mt-4 pt-3 border-t border-border/70 flex flex-wrap items-center justify-between gap-3 text-xs text-muted-foreground">
         <span>Event maxima from 2011 Recruitment Rules (amended 2022); bands from 2024–25 unit marks lists. Ground officials announce exact men&apos;s shot weight (women&apos;s 4 kg is in 2011 rules). Minimum 25/50 marks required to qualify.</span>

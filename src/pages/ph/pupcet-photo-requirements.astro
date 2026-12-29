@@ -40,6 +40,8 @@ const faqs = [
     <title>{pageTitle}</title>
     <meta name="description" content={pageDescription} />
     <meta name="keywords" content={keywordsContent} />
+    <meta name="author" content="SignResize Philippines Desk" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <link rel="canonical" href={canonicalUrl} />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <link rel="alternate" hreflang="en-PH" href={canonicalUrl} />
@@ -82,6 +84,9 @@ const faqs = [
         <p class="text-sm sm:text-base text-muted-foreground max-w-3xl leading-relaxed">
           Verified from <a href="https://www.pup.edu.ph/" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">pup.edu.ph ↗</a>: compress and crop your <strong>2×2 inch (600×600 px)</strong> JPEG photo strictly under <strong>300 KB</strong> for PUP iApply. Always double-check your active cycle notice before submitting.
         </p>
+        <p class="text-xs text-muted-foreground">
+          By <strong>SignResize Philippines Desk</strong> · Updated <time datetime="2026-12-28">28 Dec 2026</time>
+        </p>
       </section>
 
       <section class="rounded-2xl border border-amber-500/30 bg-amber-500/10 p-4 text-xs sm:text-sm text-amber-950 dark:text-amber-100 leading-relaxed">
@@ -101,6 +106,32 @@ const faqs = [
         />
       </div>
 
+      <section class="rounded-2xl border border-border bg-card p-5 space-y-3">
+        <h2 class="text-lg font-bold text-foreground">Official PUP iApply / PUPCET Photo Spec Table</h2>
+        <div class="overflow-x-auto">
+          <table class="w-full text-xs sm:text-sm text-left border-collapse">
+            <thead>
+              <tr class="border-b border-border text-muted-foreground">
+                <th class="py-2 pr-4 font-bold">Requirement</th>
+                <th class="py-2 pr-4 font-bold">Official Rule (pup.edu.ph)</th>
+                <th class="py-2 font-bold">Common Mistake to Avoid</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border">
+              <tr><td class="py-2 pr-4 font-semibold">Dimensions</td><td class="py-2 pr-4"><strong>2 × 2 inches</strong> (600 × 600 px @ 300 DPI)</td><td class="py-2 text-muted-foreground">Rectangular phone selfie or 1×1 crop</td></tr>
+              <tr><td class="py-2 pr-4 font-semibold">Format &amp; Max Size</td><td class="py-2 pr-4"><strong>JPEG (.jpg / .jpeg)</strong>, strictly <strong>≤ 300 KB</strong></td><td class="py-2 text-muted-foreground">PNG, HEIC, or un-compressed 2 MB photo</td></tr>
+              <tr><td class="py-2 pr-4 font-semibold">Recency</td><td class="py-2 pr-4">Taken within the <strong>past 7 days</strong></td><td class="py-2 text-muted-foreground">Reusing last year's graduation photo</td></tr>
+              <tr><td class="py-2 pr-4 font-semibold">Background &amp; Attire</td><td class="py-2 pr-4">Plain <strong>white background</strong>, collared attire</td><td class="py-2 text-muted-foreground">Busy room wall, t-shirt, or sleeveless top</td></tr>
+              <tr><td class="py-2 pr-4 font-semibold">Face &amp; Accessories</td><td class="py-2 pr-4">Full face, no glasses, hats, or filters</td><td class="py-2 text-muted-foreground">Glare on glasses, tilted angle, group crop</td></tr>
+              <tr><td class="py-2 pr-4 font-semibold">Name Tag Format</td><td class="py-2 pr-4">Chest-level: <strong>First Name, Middle Name, Last Name</strong></td><td class="py-2 text-muted-foreground">Abbreviating middle name to an initial</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-xs text-muted-foreground leading-relaxed">
+          <strong>Pre-upload checklist for PUP iApply:</strong> Confirm your name matches your PSA birth certificate exactly (two lines are allowed for long names), export as clean JPG under 300 KB (120–250 KB is ideal for crispness without hitting the cap), and rename simply as <code>pupcet_photo.jpg</code> before uploading.
+        </p>
+      </section>
+
       <section class="grid md:grid-cols-3 gap-4">
         {faqs.map((f) => (
           <div class="rounded-2xl border border-border bg-card p-4 space-y-1.5">
@@ -110,7 +141,7 @@ const faqs = [
         ))}
       </section>
 
-      <section class="rounded-2xl border border-border bg-muted/30 p-5 grid sm:grid-cols-3 gap-3 text-xs sm:text-sm">
+      <section class="rounded-2xl border border-border bg-muted/30 p-5 grid sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs sm:text-sm">
         <a href="/ph/upcat-photo-requirements/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition">
           <div class="font-bold text-foreground">UPCAT Photo Tool (≤1 MB) →</div>
           <p class="text-xs text-muted-foreground mt-0.5">600×600 px JPEG, 6-month recency, Last/First/Middle + signature.</p>
@@ -119,9 +150,13 @@ const faqs = [
           <div class="font-bold text-foreground">2×2 Name Tag &amp; Other SUCs →</div>
           <p class="text-xs text-muted-foreground mt-0.5">USTET, PLMAT, TUPCAT comparison &amp; A4 print sheets.</p>
         </a>
-        <a href="/ph/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition">
-          <div class="font-bold text-foreground">Philippines Photo Hub →</div>
-          <p class="text-xs text-muted-foreground mt-0.5">CSC CSE-PPT, PRC LERIS, PDS Form 212 &amp; 1×1 ID.</p>
+        <a href="/ph/pds-photo-cs-form-212/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition">
+          <div class="font-bold text-foreground">PDS Photo (CS Form 212) →</div>
+          <p class="text-xs text-muted-foreground mt-0.5">3.5×4.5 cm passport box for PH govt job applications.</p>
+        </a>
+        <a href="/ph/1x1-id-picture/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition">
+          <div class="font-bold text-foreground">1×1 ID Picture (300×300 px) →</div>
+          <p class="text-xs text-muted-foreground mt-0.5">Pag-IBIG, TESDA, school/company IDs + 4R sheet.</p>
         </a>
       </section>
     </main>

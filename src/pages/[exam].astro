@@ -521,6 +521,61 @@ const bottomBlogPosts = (!isCoastGuard && !isTnpsc) ? relevantBlogPosts.slice(1)
                             { label: 'OTET Photo (200×230 px · 20–50 KB)', presetId: 'otet-photo' },
                             { label: 'OTET Signature (140×60 px · 10–20 KB)', presetId: 'otet-signature' },
                           ]
+                      : examData.slug === 'chhattisgarh-police-constable-photo-signature-resize'
+                        ? [
+                            { label: 'CGSSB Photo (200×240 · 50–200 KB)', presetId: 'cg-police-photo' },
+                            { label: 'CGSSB Signature (140×80 · 10–50 KB)', presetId: 'cg-police-signature' },
+                          ]
+                      : examData.slug === 'tnusrb-police-constable-photo-signature-resize'
+                        ? [
+                            { label: 'TNUSRB Photo (275×354 · 20–50 KB)', presetId: 'tnusrb-photo' },
+                            { label: 'TNUSRB Signature (200×80 · 10–20 KB)', presetId: 'tnusrb-signature' },
+                          ]
+                      : examData.slug === 'karnataka-police-constable-photo-signature-resize'
+                        ? [
+                            { label: 'KSP Photo (200×230 · 20–50 KB)', presetId: 'karnataka-police-photo' },
+                            { label: 'KSP Signature (140×80 · 10–20 KB)', presetId: 'karnataka-police-signature' },
+                          ]
+                      : examData.slug === 'ap-ts-police-constable-photo-signature-resize'
+                        ? [
+                            { label: 'AP/TS Photo (200×230 · 20–50 KB)', presetId: 'ap-ts-police-photo' },
+                            { label: 'AP/TS Signature (140×60 · 10–20 KB)', presetId: 'ap-ts-police-signature' },
+                          ]
+                      : examData.slug === 'delhi-police-constable-photo-signature-resize'
+                        ? [
+                            { label: 'SSC Signature (140×60 · 10–20 KB)', presetId: 'ssc-gd-constable' },
+                            { label: 'SSC Photo Fallback (240×320 · 20–50 KB)', presetId: 'ssc-gd-photo' },
+                          ]
+                      : examData.slug === 'punjab-police-constable-photo-signature-resize'
+                        ? [
+                            { label: 'PB Police Photo (200×240 · 20–50 KB)', presetId: 'punjab-police-photo' },
+                            { label: 'PB Police Signature (140×80 · 10–20 KB)', presetId: 'punjab-police-signature' },
+                          ]
+                      : examData.slug === 'haryana-police-constable-photo-signature-resize'
+                        ? [
+                            { label: 'HSSC Photo (200×230 · 20–50 KB)', presetId: 'haryana-police-photo' },
+                            { label: 'HSSC Signature (140×60 · 10–20 KB)', presetId: 'haryana-police-signature' },
+                          ]
+                      : (examData.slug === 'wb-police-photo-resize' || examData.slug === 'wb-police-signature-resize')
+                        ? [
+                            { label: 'WBP Photo (138×177 · 10–50 KB)', presetId: 'wb-police-photo' },
+                            { label: 'WBP Signature (138×59 · 5–20 KB)', presetId: 'wb-police-signature' },
+                          ]
+                      : (examData.slug === 'rajasthan-police-constable-photo-signature-resize' || examData.slug === 'rajasthan-police-photo-resize' || examData.slug === 'rajasthan-police-signature-resize')
+                        ? [
+                            { label: 'SSO Photo (350×450 · 50–100 KB)', presetId: 'rajasthan-police-photo' },
+                            { label: 'SSO Signature (280×80 · 20–50 KB)', presetId: 'rajasthan-police-sig' },
+                          ]
+                      : (examData.slug === 'mp-police-photo-resize' || examData.slug === 'mp-police-signature-resize')
+                        ? [
+                            { label: 'MPESB Photo (240×320 · 20–50 KB)', presetId: 'mp-police-photo' },
+                            { label: 'MPESB Signature (140×60 · 10–20 KB)', presetId: 'mp-police-sig' },
+                          ]
+                      : (examData.slug === 'bihar-police-constable-photo-signature-resize' || examData.slug === 'bihar-police-photo-resize' || examData.slug === 'bihar-police-signature-resize')
+                        ? [
+                            { label: 'CSBC Photo (200×230 px · 15–25 KB)', presetId: 'bihar-police-photo' },
+                            { label: 'CSBC Signature Hindi/EN (140×60 · 15–25 KB)', presetId: 'bihar-police-sig' },
+                          ]
                       : (examData.slug === 'up-police-si-confidential-photo-signature-resize' || examData.slug === 'up-police-constable-photo-signature-resize' || examData.slug === 'up-police-signature-resize' || examData.slug === 'up-police-si-photo-signature-resize' || examData.slug === 'up-police-si-signature-resize')
                         ? [
                             { label: 'SI/ASI Conf. Signature (140×60 · 30–50 KB)', presetId: 'up-police-si-confidential' },

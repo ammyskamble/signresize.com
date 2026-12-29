@@ -6718,6 +6718,14 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                   </div>
                 )}
 
+                {/* Reassurance badge when encoded cleanly well below maxKb */}
+                {processedResult && processedResult.withinTargetBounds && processedResult.format === 'JPG' && processedResult.sizeKb < maxKb * 0.75 && !processedResult.paddedToMinKb && (
+                  <div className="px-3 py-2 rounded-xl bg-emerald-500/10 border border-emerald-500/25 text-emerald-800 dark:text-emerald-200 text-xs flex items-center gap-2">
+                    <span className="font-bold shrink-0">✓ Optimal quality</span>
+                    <span>{processedResult.sizeKb} KB is inside the {minKb}–{maxKb} KB limit — smaller clean files are normal and accepted.</span>
+                  </div>
+                )}
+
                 {/* 🚨 COMPLIANCE & REJECTION WARNING AUDIT (BELOW PREVIEW IMAGE FOR ALL TOOLS ACROSS THE WEBSITE) */}
                 {processedResult && (
                   <ComplianceRejectionAudit

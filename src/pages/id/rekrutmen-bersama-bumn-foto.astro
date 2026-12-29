@@ -1,0 +1,126 @@
+---
+// src/pages/id/rekrutmen-bersama-bumn-foto.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import IDToolSwitcher from '../../components/IDToolSwitcher.astro';
+import { SignatureTool } from '../../components/SignatureTool';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "Ukuran Foto & Dokumen Rekrutmen Bersama BUMN (FHCI · ≤500 KB / ≤1 MB)";
+const pageDescription = "Panduan ukuran file & resizer pas foto Rekrutmen Bersama BUMN (FHCI): Pas Foto ≤500 KB JPG/PNG, KTP ≤500 KB, Ijazah/Transkrip/Sertifikat PDF ≤1 MB, SKCK & Surat Rekomendasi PDF ≤500 KB.";
+const canonicalUrl = "https://signresize.in/id/rekrutmen-bersama-bumn-foto/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "ukuran foto rekrutmen bersama bumn, syarat dokumen fhci bumn 500 kb 1 mb, kompres foto ktp rbb bumn, ijazah transkrip pdf bumn";
+
+const bumnDocs = [
+  { doc: "Pas Foto / Foto Profil", fmt: "JPG / JPEG / PNG", cap: "Maks. 500 KB" },
+  { doc: "KTP", fmt: "PDF / JPG / JPEG / PNG", cap: "Maks. 500 KB" },
+  { doc: "Ijazah / SKL", fmt: "PDF (digabung 1 file)", cap: "Maks. 1 MB" },
+  { doc: "Transkrip Nilai", fmt: "PDF", cap: "Maks. 1 MB" },
+  { doc: "SKCK (aktif)", fmt: "PDF", cap: "Maks. 500 KB" },
+  { doc: "Sertifikat Pelatihan / TOEFL", fmt: "PDF", cap: "Maks. 1 MB" },
+  { doc: "Surat Rekomendasi / Kerja", fmt: "PDF (digabung 1 file)", cap: "Maks. 500 KB" },
+];
+---
+
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="alternate" hreflang="id" href={canonicalUrl} />
+    <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:image" content={ogImageUrl} />
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <meta name="theme-color" content="#dc2626" />
+  </head>
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased">
+    <Header />
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
+      <section class="flex flex-col md:flex-row md:items-start justify-between gap-4">
+        <div class="space-y-2 max-w-3xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-blue-500/10 text-blue-700 dark:text-blue-300 border border-blue-500/20">
+            🇮🇩 FHCI BUMN · Rekrutmen Bersama (RBB)
+          </div>
+          <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground leading-tight">
+            Ukuran Foto &amp; Dokumen <span class="text-primary">Rekrutmen Bersama BUMN</span>
+          </h1>
+          <p class="text-sm sm:text-base text-muted-foreground leading-relaxed">
+            Standar resmi <strong>FHCI BUMN</strong> (selalu verifikasi buku panduan terbaru di <a href="https://rekrutmenbersama.fhcibumn.id/" target="_blank" rel="noopener noreferrer" class="text-primary font-semibold hover:underline">rekrutmenbersama.fhcibumn.id ↗</a>): Pas Foto &amp; KTP ≤500 KB, Ijazah/Transkrip PDF ≤1 MB.
+          </p>
+        </div>
+        <IDToolSwitcher currentTool="bumn" />
+      </section>
+
+      <div class="bg-card border border-border rounded-2xl p-3 sm:p-5">
+        <SignatureTool
+          client:load
+          initialPresetId="id-bumn-photo"
+          initialMode="photo"
+          quickPresets={[
+            { label: 'BUMN Pas Foto (≤500 KB)', presetId: 'id-bumn-photo' },
+            { label: 'Scan KTP (≤200 KB)', presetId: 'id-cpns-ktp' },
+          ]}
+        />
+      </div>
+
+      <section class="rounded-2xl border border-border bg-card p-5 space-y-3">
+        <h2 class="text-lg font-bold text-foreground">Daftar Batas Ukuran Dokumen FHCI BUMN</h2>
+        <div class="overflow-x-auto">
+          <table class="w-full text-xs sm:text-sm text-left border-collapse">
+            <thead>
+              <tr class="border-b border-border text-muted-foreground">
+                <th class="py-2 pr-4 font-bold">Dokumen</th>
+                <th class="py-2 pr-4 font-bold">Format</th>
+                <th class="py-2 font-bold">Batas Maksimal</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border">
+              {bumnDocs.map((row) => (
+                <tr>
+                  <td class="py-2.5 pr-4 font-semibold text-foreground">{row.doc}</td>
+                  <td class="py-2.5 pr-4 font-mono text-muted-foreground">{row.fmt}</td>
+                  <td class="py-2.5 font-semibold text-primary">{row.cap}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="rounded-2xl border border-border bg-muted/30 p-5 grid sm:grid-cols-3 gap-3 text-xs sm:text-sm">
+        <a href="/id/pas-foto-online-3x4-4x6/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition">
+          <div class="font-bold text-foreground">Pas Foto 3×4 &amp; 4×6 Online →</div>
+          <p class="text-xs text-muted-foreground mt-0.5">Ubah latar merah/biru/putih + cetak 4R.</p>
+        </a>
+        <a href="/id/kompres-pdf-cpns-80-1000-kb/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition">
+          <div class="font-bold text-foreground">JPG ke PDF (≤1 MB) →</div>
+          <p class="text-xs text-muted-foreground mt-0.5">Gabung &amp; ubah scan dokumen ke PDF.</p>
+        </a>
+        <a href="/id/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition">
+          <div class="font-bold text-foreground">Hub Alat Indonesia →</div>
+          <p class="text-xs text-muted-foreground mt-0.5">CPNS, PPPK, UTBK-SNBT &amp; Paspor.</p>
+        </a>
+      </section>
+    </main>
+    <Footer />
+  </body>
+</html>

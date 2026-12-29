@@ -278,6 +278,43 @@ export function renderProcessedCanvas(
     }
   }
 
+  // Progressive 50% downscaling for large source photos/documents (sharper edges than single-pass resize)
+  const scaleRatio = Math.max(safeCropW / targetWidth, safeCropH / targetHeight);
+  if (scaleRatio > 2) {
+    let stepW = Math.min(Math.round(safeCropW), targetWidth * 8);
+    let stepH = Math.min(Math.round(safeCropH), targetHeight * 8);
+    const stepCanvas = document.createElement('canvas');
+    stepCanvas.width = stepW;
+    stepCanvas.height = stepH;
+    const stepCtx = stepCanvas.getContext('2d', { willReadFrequently: true });
+    if (stepCtx) {
+      drawCropped(stepCtx, stepW, stepH);
+      let current: HTMLCanvasElement = stepCanvas;
+      while (stepW / 2 > targetWidth * 1.1 && stepH / 2 > targetHeight * 1.1) {
+        const nextW = Math.max(targetWidth, Math.round(stepW / 2));
+        const nextH = Math.max(targetHeight, Math.round(stepH / 2));
+        const nextCanvas = document.createElement('canvas');
+        nextCanvas.width = nextW;
+        nextCanvas.height = nextH;
+        const nextCtx = nextCanvas.getContext('2d', { willReadFrequently: true });
+        if (!nextCtx) break;
+        nextCtx.imageSmoothingEnabled = true;
+        nextCtx.imageSmoothingQuality = 'high';
+        nextCtx.drawImage(current, 0, 0, stepW, stepH, 0, 0, nextW, nextH);
+        current = nextCanvas;
+        stepW = nextW;
+        stepH = nextH;
+      }
+      outCtx.fillStyle = '#FFFFFF';
+      outCtx.fillRect(0, 0, targetWidth, targetHeight);
+      outCtx.imageSmoothingEnabled = true;
+      outCtx.imageSmoothingQuality = 'high';
+      outCtx.drawImage(current, 0, 0, stepW, stepH, 0, 0, targetWidth, targetHeight);
+      applySignatureFilters(outCtx, targetWidth, targetHeight, filters);
+      return outputCanvas;
+    }
+  }
+
   drawCropped(outCtx, targetWidth, targetHeight);
   applySignatureFilters(outCtx, targetWidth, targetHeight, filters);
   return outputCanvas;

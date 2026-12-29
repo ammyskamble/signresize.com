@@ -827,6 +827,14 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
       {
         q: 'How to download Maharashtra Police Bharti Hall Ticket 2026?',
         a: 'Log in to policerecruitment.mahait.org using your Application ID and Password/Date of Birth. Click on "Download Hall Ticket / Admit Card" for the Physical Ground Test or Written Examination, and print 2 colored copies.'
+      },
+      {
+        q: 'Why is my Maharashtra Police Bharti signature upload getting rejected?',
+        a: 'Common causes: file outside 5–20 KB, wrong pixel ratio (must be 256×64 px JPG), renamed PNG/WEBP file, ALL CAPITAL / BLOCK letters, or dark phone shadows. Sign in black ink on plain unruled white paper and enable Clean White Paper.'
+      },
+      {
+        q: 'Maharashtra Police Bharti 2027 kadhi yenar (latest status)?',
+        a: 'As of 29 December 2026, NO new Maharashtra Police Constable advertisement has been published (last drive: 2024–25, 17,471+ seats). Check mahapolice.gov.in for official announcements — we do not invent dates or vacancy counts.'
       }
     ]
   },
@@ -969,6 +977,18 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
       {
         q: 'When does UP Police SI 2026 close and how many posts are there?',
         a: 'UP Police SI 2026 covers 1,668 posts and closes on 4 Jan 2027. Verify final submission details on uppbpb.gov.in.'
+      },
+      {
+        q: 'UP Police OTR registration kaise kare on uppbpb.gov.in?',
+        a: 'Register on the uppbpb.gov.in OTR portal using your active mobile number, email ID, and DigiLocker/Aadhaar verification. Lock your profile only after checking name, DOB, and parent names — OTR is required before applying for SI (4 Jan 2027), Constable (10 Jan 2027), or SI/ASI Confidential (17 Jan 2027).'
+      },
+      {
+        q: 'UP Police live photo upload problem — webcam not capturing clearly?',
+        a: 'Sit facing even light against a plain white or light wall without caps, masks, or dark glasses. Allow Camera permissions in Chrome, close background apps using the webcam, or retry from a smartphone browser. Pre-check lighting and centering using SignResize Live Webcam Photo Pre-Check.'
+      },
+      {
+        q: 'What are the UP Police running 4.8 km time, height/chest, fee ₹500, and admit card details?',
+        a: 'Constable (2,954 posts): male 4.8 km in 25 min, female 2.4 km in 14 min; height 168 cm (male)/152 cm (female), male chest 79–84 cm; base UR male age 18–22; written exam 300 marks. SI (1,668 posts): male 4.8 km in 28 min, female 2.4 km in 16 min; same height/chest; base age 21–28. Application fee is ₹500 (Gen/OBC/EWS) and ₹400 (SC/ST). Admit card dates are TBA on uppbpb.gov.in, and any pre-exam cut-off figure is only an unofficial estimate — never an official UPPRPB release.'
       }
     ]
   },
@@ -1620,7 +1640,9 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     pixelNote: 'Tool canvas (IAF specifies no pixel/cm dimensions — file size and format only)',
     ink: 'Black Ink Pen on White Paper',
     aspectRatioLabel: 'Not specified by IAF — file size (80–150 KB) and JPG format only',
-    verifiedOn: '2026-12-07',
+    guidanceLabel: 'Closed · Applications closed 18 Dec 2026 · Exam 31 Jan 2027',
+    datesStrip: 'Closed · Applications closed 18 Dec 2026 (23:30 IST) · Exam 31 Jan 2027 · Tool stays live for next AFCAT cycle (80–150 KB JPG).',
+    verifiedOn: '2026-12-29',
     sources: [{ label: 'AFCAT 01/2027 Official Notification (Para 7.3 & Para 7.9 — afcat.edcil.co.in)', url: 'https://afcat.edcil.co.in/' }],
     strictNotice: 'A signature under 80 KB is rejected by the AFCAT portal. Do not over-compress. Sign only by the applicant in black ink on white paper, scan the signature area only, and save as Signature.jpg. Need the photo and thumb impression too? Use our AFCAT 3-in-1 page (/afcat-photo-signature-resize/).',
     tips: [
@@ -2217,8 +2239,10 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     dpi: 200,
     ink: 'Black Ink Ballpoint Pen Only',
     aspectRatioLabel: '7:3 (~140×60 px)',
+    guidanceLabel: 'Closed · RBI Grade A closed 24 Dec 2026 (18:00 IST)',
+    datesStrip: 'Closed · RBI Grade A 2026 (RBISB/DA/03/2026-27) closed 24 Dec 2026 at 6:00 PM IST · Exam 18 Jan 2027 · Live for RBI Grade B, Assistant & future drives (10–20 KB JPG).',
     strictNotice: 'Status: RBI Grade A 2026 (Advt. RBISB/DA/03/2026-27) closed on 24 Dec 2026 at 6:00 PM — check opportunities.rbi.org.in for any edit/correction window notice (exam 18 Jan 2027). This tool stays live for RBI Grade B, RBI Assistant & future RBI drives. Signatures in capital letters are rejected; black ink only.',
-    verifiedOn: '2026-12-24',
+    verifiedOn: '2026-12-29',
     tips: [
       'Sign strictly with a black ballpoint pen on spotless white paper.',
       'Ensure the final file size is between 10.0 KB and 19.9 KB.',
@@ -3181,93 +3205,87 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     ],
     relatedTools: ['sbi-clerk-signature-resize', 'sbi-clerk-thumb-impression-resize', 'sbi-clerk-handwritten-declaration-resize', 'photo-resizer']
   },
-  // 5. Rajasthan Police Signature
+  // 5. Rajasthan Police Signature (SSO verified)
   {
     slug: 'rajasthan-police-signature-resize',
     presetId: 'rajasthan-police-sig',
-    pageTitle: 'Rajasthan Police Constable Signature Resize 10 to 20 KB Online 2026 - SignResize',
-    metaDescription: 'Resize signature for Rajasthan Police Constable & SI recruitment 2026 online. Format to 140x60 px, 10 to 20 KB JPG for RPRB police portal. Free, instant, 100% private.',
-    keywords: 'rajasthan police signature resize, rajasthan police constable signature size, rajasthan police bharti signature 10 to 20 kb, rprb signature resize 2026, rajasthan police si signature format, raj police signature resize online',
-    h1: 'Rajasthan Police Signature Resize & Compressor (10 KB – 20 KB)',
-    subheading: 'Official 140×60 px (4.0×2.0 cm) signature format with 10–20 KB file size bounds for Rajasthan Police Recruitment Board (RPRB) Constable and SI recruitment portal.',
-    authority: 'Rajasthan Police Recruitment Board (RPRB)',
-    targetExams: 'Rajasthan Police Constable 2026, Rajasthan Police Sub-Inspector (SI) 2026, Rajasthan Police Driver Constable',
-    widthPx: 140,
-    heightPx: 60,
-    widthCm: 4.0,
-    heightCm: 2.0,
-    minKb: 10,
-    maxKb: 20,
-    recommendedKb: 15,
-    dpi: 200,
-    ink: 'Black Ballpoint Ink Only',
-    aspectRatioLabel: '7:3 (~140×60 px)',
-    strictNotice: 'Rajasthan Police portal requires a running handwriting signature in black ink. Capital letter signatures are rejected during document verification.',
-    tips: [
-      'Sign in running cursive handwriting with a black ballpoint pen on white unruled paper.',
-      'Ensure file size is between 10.0 KB and 19.9 KB for the RPRB portal.',
-      'Use Clean White Paper filter to remove mobile camera yellowish tint from the background.',
-      'Keep the signature consistent with your Class 10 board certificate and Aadhaar records.'
-    ],
-    faqs: [
-      {
-        q: 'What is the Rajasthan Police signature size for 2026 recruitment?',
-        a: 'The Rajasthan Police Recruitment Board (RPRB) requires a handwritten signature of 140 × 60 pixels (4.0 cm × 2.0 cm), file size between 10 KB and 20 KB in JPG/JPEG format.'
-      },
-      {
-        q: 'What is the Rajasthan Police Constable 2026 photo size?',
-        a: 'Rajasthan Police Constable photo must be a recent passport-size photograph of 3.5 × 4.5 cm (approximately 240 × 320 px), between 20 KB and 50 KB in JPG format, with a white background.'
-      },
-      {
-        q: 'How many vacancies are there in Rajasthan Police 2026?',
-        a: 'Rajasthan Police recruitment cycles are announced by the RPRB (Rajasthan Police Recruitment Board). Check the official website policerecruit.rajasthan.gov.in for the latest vacancy notifications and application schedules.'
-      },
-      {
-        q: 'Is Rajasthan Police signature upload different from RPSC?',
-        a: 'Yes. Rajasthan Police uses the RPRB portal while RPSC uses rpsc.rajasthan.gov.in — both have different document upload interfaces, though the signature size standard (140×60 px, 10–20 KB) is similar across most Rajasthan state portals.'
-      }
-    ]
-  },
-  // 6. Rajasthan Police Photo
-  {
-    slug: 'rajasthan-police-photo-resize',
-    presetId: 'rajasthan-police-photo',
-    pageTitle: 'Rajasthan Police Photo Resize 20 to 50 KB (3.5x4.5 cm) Online 2026 - SignResize',
-    metaDescription: 'Resize passport photo for Rajasthan Police Constable & SI recruitment 2026. Format to 3.5x4.5 cm, 20 to 50 KB JPG with white background for RPRB police portal. Free & instant.',
-    keywords: 'rajasthan police photo resize, rajasthan police constable photo size, rajasthan police bharti photo 20 to 50 kb, rprb photo resize 2026, rajasthan police photo dimensions, raj police photo resizer online',
-    h1: 'Rajasthan Police Photo Resize & Compressor (20 KB – 50 KB)',
-    subheading: 'Official 3.5×4.5 cm (240×320 px) passport photo with white background and 20–50 KB size range for Rajasthan Police Recruitment Board (RPRB) Constable and SI portal.',
-    authority: 'Rajasthan Police Recruitment Board (RPRB)',
-    targetExams: 'Rajasthan Police Constable 2026, Rajasthan Police Sub-Inspector (SI), Rajasthan Police Driver Constable',
-    widthPx: 240,
-    heightPx: 320,
+    pageTitle: 'Rajasthan Police Constable Signature Resize 20 to 50 KB (SSO Portal) – SignResize',
+    metaDescription: 'Resize signature for Rajasthan Police Constable via SSO Portal (sso.rajasthan.gov.in). Format to 280×80 px, 20–50 KB JPG in black/dark blue ink. Free & private.',
+    keywords: 'rajasthan police signature resize, rajasthan police constable signature size, rajasthan sso signature 20 to 50 kb, police.rajasthan.gov.in signature format, raj police signature resize online',
+    h1: 'Rajasthan Police Signature Resize (SSO · 20–50 KB)',
+    subheading: 'Standard 280×80 px, 20–50 KB JPG signature preset for Rajasthan Police Constable applications via SSO Rajasthan (sso.rajasthan.gov.in) — switch tabs above for Photo (50–100 KB).',
+    authority: 'Rajasthan Police / SSO Portal (sso.rajasthan.gov.in)',
+    targetExams: 'Rajasthan Police Constable (District Police, RAC/MBC, Telecom, Driver)',
+    widthPx: 280,
+    heightPx: 80,
     widthCm: 3.5,
-    heightCm: 4.5,
+    heightCm: 1.5,
     minKb: 20,
     maxKb: 50,
     recommendedKb: 35,
     dpi: 200,
-    ink: 'Any (Passport Photo)',
-    aspectRatioLabel: '3:4 (3.5×4.5 cm)',
-    strictNotice: 'Rajasthan Police portal rejects photographs with dark backgrounds, tinted glasses, or headgear. The photograph must be recent (within 6 months) with a white or plain light background.',
+    ink: 'Black or Dark Blue Ballpoint Ink',
+    aspectRatioLabel: '7:2 (280×80 px)',
+    relatedTools: ['rajasthan-police-constable-photo-signature-resize', 'rajasthan-police-photo-resize', 'make-signature-background-white'],
+    strictNotice: 'SSO Rajasthan (sso.rajasthan.gov.in) typically enforces 20–50 KB JPG for signatures and 50–100 KB JPG for photos (older templates occasionally used 10–20 KB / 20–50 KB). Sign in running handwriting (no ALL CAPS) and confirm the live upload prompt.',
     tips: [
-      'Take the photo in bright, even natural light — avoid flash as it creates harsh shadows.',
-      'Wear neat formal or semi-formal clothing; no caps or hats (except religious headgear).',
-      'Background must be plain white or very light — no patterned walls or studio backdrops.',
-      'Compress to 28–45 KB for safe clearance within the 20–50 KB portal limit.'
+      'Sign in running cursive handwriting with black or dark blue ballpoint ink on plain white unruled paper.',
+      'Target 30–40 KB JPG so your file stays safely inside the 20–50 KB SSO portal limit.',
+      'Use Clean White Paper filter to remove mobile camera shadows or yellowish tint.',
+      'Switch to the SSO Photo tab above to resize your photo (350×450 px, 50–100 KB).'
     ],
     faqs: [
       {
-        q: 'What is the photo size for Rajasthan Police Constable 2026 application?',
-        a: 'Rajasthan Police requires a recent passport-size photograph of 3.5 cm × 4.5 cm (approximately 240 × 320 pixels), with a file size between 20 KB and 50 KB in JPG/JPEG format and a white background.'
+        q: 'What is the Rajasthan Police signature size on SSO Rajasthan?',
+        a: 'Rajasthan Police applications via sso.rajasthan.gov.in typically require a JPG signature between 20 KB and 50 KB (280 × 80 px default), signed in black or dark blue ink on plain white paper. If a specific sub-portal asks for 10–20 KB, adjust the KB slider directly.'
       },
       {
-        q: 'Can I use a selfie photo for Rajasthan Police application?',
-        a: 'RPRB requires a clear passport-style photograph meeting technical specifications. A well-lit selfie against a white background that meets the 3.5×4.5 cm dimensions and 20–50 KB file size may be acceptable, but a professional or controlled-environment photo is recommended.'
+        q: 'What is the Rajasthan Police Constable photo size?',
+        a: 'Standard SSO Rajasthan requirement for passport photo is 50 KB to 100 KB JPG (350 × 450 px / 3.5 × 4.5 cm) against a plain white or light background.'
       },
       {
-        q: 'What documents are required for Rajasthan Police physical test?',
-        a: 'For the Rajasthan Police Physical Test (PST/PAT), candidates typically need: printed admit card, original + photocopy of 10th marksheet, Aadhaar card, domicile certificate, caste certificate (if applicable), and 4–6 passport photos matching the application photo.'
+        q: 'Where are Rajasthan Police Constable official notifications published?',
+        a: 'All official notifications are published on police.rajasthan.gov.in and applications are submitted through sso.rajasthan.gov.in.'
+      }
+    ]
+  },
+  // 6. Rajasthan Police Photo (SSO verified)
+  {
+    slug: 'rajasthan-police-photo-resize',
+    presetId: 'rajasthan-police-photo',
+    pageTitle: 'Rajasthan Police Photo Resize 50 to 100 KB (SSO Portal · 350×450 px) – SignResize',
+    metaDescription: 'Resize passport photo for Rajasthan Police Constable via SSO Portal (sso.rajasthan.gov.in) to 350×450 px, 50–100 KB JPG with plain white background.',
+    keywords: 'rajasthan police photo resize, rajasthan police constable photo size, rajasthan sso photo 50 to 100 kb, police.rajasthan.gov.in photo size, raj police photo resizer online',
+    h1: 'Rajasthan Police Photo Resize (SSO · 50–100 KB)',
+    subheading: 'Standard 350×450 px (3.5×4.5 cm), 50–100 KB JPG passport photo preset for Rajasthan Police Constable via SSO Rajasthan (sso.rajasthan.gov.in).',
+    authority: 'Rajasthan Police / SSO Portal (sso.rajasthan.gov.in)',
+    targetExams: 'Rajasthan Police Constable (District Police, RAC/MBC, Telecom, Driver)',
+    widthPx: 350,
+    heightPx: 450,
+    widthCm: 3.5,
+    heightCm: 4.5,
+    minKb: 50,
+    maxKb: 100,
+    recommendedKb: 75,
+    dpi: 200,
+    ink: 'Any (Plain White / Light Background)',
+    aspectRatioLabel: '7:9 (3.5×4.5 cm)',
+    relatedTools: ['rajasthan-police-constable-photo-signature-resize', 'rajasthan-police-signature-resize', 'background-remover'],
+    strictNotice: 'Standard SSO Rajasthan (sso.rajasthan.gov.in) photo limit is 50–100 KB JPG (white/light plain background, recent, no caps/dark glasses). If your live screen requests 20–50 KB instead, adjust the target KB slider inside the tool.',
+    tips: [
+      'Take a recent color passport photograph in bright, even light against a plain white or light wall.',
+      'Face should fill ~60–70% of the frame with both ears clearly visible; no caps or dark glasses.',
+      'Target 65–85 KB JPG so your file clears the 50–100 KB SSO portal validation easily.',
+      'Switch to the SSO Signature tab above to prepare your signature (280×80 px, 20–50 KB).'
+    ],
+    faqs: [
+      {
+        q: 'What is the photo size for Rajasthan Police Constable on SSO portal?',
+        a: 'SSO Rajasthan (sso.rajasthan.gov.in) typically requires a recent passport-size color JPG photograph of 350 × 450 px (3.5 × 4.5 cm) strictly between 50 KB and 100 KB with a plain white or light background.'
+      },
+      {
+        q: 'What is the Rajasthan Police 5 km running time and height/chest?',
+        a: 'Male 5 km run: 25 minutes; Female 5 km run: 35 minutes (Ex-servicemen / Sahariya TSP: 30 minutes). Height: 168 cm male (160 cm Sahariya) and 152 cm female. Male chest: 81–86 cm (5 cm expansion). Full guide: /blog/rajasthan-police-constable-5km-running-height-chest-syllabus-sso-photo-guide/.'
       },
       {
         q: 'Is Rajasthan Police photo size the same as RPSC?',
@@ -3275,97 +3293,99 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
       }
     ]
   },
-  // 7. Bihar Police Signature
+  // 7. Bihar Police Signature (CSBC corrected)
   {
     slug: 'bihar-police-signature-resize',
     presetId: 'bihar-police-sig',
-    pageTitle: 'Bihar Police Constable Signature Resize 10 to 20 KB Online 2026 - SignResize',
-    metaDescription: 'Resize signature for Bihar Police Constable recruitment 2026 online. Format to 140x60 px, 10 to 20 KB JPG for BPSSC Bihar Police portal. Free, instant, 100% private.',
-    keywords: 'bihar police signature resize, bihar police constable signature size, bpssc signature resize 2026, bihar police signature 10 to 20 kb, bihar police bharti signature format, bihar police si signature resize',
-    h1: 'Bihar Police Signature Resize & Compressor (10 KB – 20 KB)',
-    subheading: 'Official 140×60 px (4.0×2.0 cm) signature format with 10–20 KB file bounds for Bihar Police Subordinate Services Commission (BPSSC) Constable recruitment portal.',
-    authority: 'Bihar Police Subordinate Services Commission (BPSSC)',
-    targetExams: 'Bihar Police Constable 2026, Bihar Police SI 2026, BPSSC Recruitment',
+    pageTitle: 'Bihar Police Constable Signature Resize 15 to 25 KB (CSBC Hindi & EN) – SignResize',
+    metaDescription: 'Resize Hindi & English signatures for CSBC Bihar Police Constable (csbc.bihar.gov.in). Format to 140×60 px, 15 to 25 KB JPG in black or blue ink. Free, instant, 100% private.',
+    keywords: 'bihar police signature resize, bihar police constable signature size, csbc signature resize, bihar police hindi english signature 15 to 25 kb, csbc.bihar.gov.in signature format, bihar police bharti signature',
+    h1: 'Bihar Police Constable Signature Resize (CSBC · 15–25 KB)',
+    subheading: 'CSBC Bihar Police Constable (csbc.bihar.gov.in) requires two separate signatures — Hindi & English — typically 15–25 KB JPG (140×60 px) in black or blue ink on plain white paper.',
+    authority: 'Central Selection Board of Constable (CSBC)',
+    targetExams: 'Bihar Police Constable (CSBC Sipahi) — Hindi & English Signature Uploads',
     widthPx: 140,
     heightPx: 60,
-    widthCm: 4.0,
-    heightCm: 2.0,
-    minKb: 10,
-    maxKb: 20,
-    recommendedKb: 15,
+    widthCm: 3.5,
+    heightCm: 1.5,
+    minKb: 15,
+    maxKb: 25,
+    recommendedKb: 20,
     dpi: 200,
-    ink: 'Black or Blue Ink',
+    ink: 'Black or Blue Ink on Plain White Paper',
     aspectRatioLabel: '7:3 (~140×60 px)',
-    strictNotice: 'BPSSC Bihar Police portal rejects signatures in capital letters. Candidates must sign in natural running handwriting with black or blue ink on white paper.',
+    strictNotice: 'Authority correction: Bihar Police Constable is conducted by CSBC (csbc.bihar.gov.in), not BPSSC (BPSSC conducts SI/Daroga). CSBC requires BOTH a Hindi signature and an English signature as separate JPG files, typically 15–25 KB each — confirm the exact KB band on your live form.',
+    relatedTools: ['bihar-police-constable-photo-signature-resize', 'bihar-police-photo-resize', 'make-signature-background-white'],
     tips: [
-      'Sign with a black or blue ballpoint pen on white unruled paper in your natural handwriting.',
-      'Keep file size between 10.0 KB and 19.9 KB for BPSSC portal compatibility.',
-      'Enable Clean White Paper filter to remove paper background yellow tint from the photo.',
-      'Ensure the signature matches your identity proofs (Aadhaar, 10th certificate).'
+      'Prepare two separate files: one signature in Hindi (Devanagari running hand) and one in English (no block capitals).',
+      'Sign with a black or blue ballpoint pen on plain unruled white paper and crop closely around the strokes.',
+      'Target 18–22 KB JPG so both files stay comfortably inside the 15–25 KB CSBC limit.',
+      'Enable the Clean White Paper filter to remove phone shadows or yellow tint before uploading.'
     ],
     faqs: [
       {
-        q: 'What is the Bihar Police signature size for 2026 recruitment?',
-        a: 'The BPSSC Bihar Police portal requires a handwritten signature of 140 × 60 pixels (4.0 cm × 2.0 cm), file size between 10 KB and 20 KB in JPG/JPEG format, using black or blue ink on white paper.'
+        q: 'What is the CSBC Bihar Police Constable signature size (Hindi & English)?',
+        a: 'CSBC Bihar Police Constable (csbc.bihar.gov.in) requires two separate JPG signature uploads — one in English and one in Hindi — typically between 15 KB and 25 KB each (140 × 60 px / 3.5 × 1.5 cm proportion), signed in black or blue ink on plain white paper.'
       },
       {
-        q: 'What is the Bihar Police Constable 2026 photo size?',
-        a: 'Bihar Police Constable requires a passport-size photograph of 3.5 × 4.5 cm, between 20 KB and 100 KB in JPG format, with a white or light background taken within the past 6 months.'
+        q: 'Who conducts Bihar Police Constable — CSBC or BPSSC?',
+        a: 'Central Selection Board of Constable (CSBC, csbc.bihar.gov.in) conducts Bihar Police Constable (Sipahi) recruitment. BPSSC (bpssc.bihar.gov.in) conducts Sub-Inspector (SI/Daroga) and equivalent officer-level recruitments.'
       },
       {
-        q: 'Is there any BPSSC Bihar Police recruitment open in 2026?',
-        a: 'Bihar Police recruitment is managed by the Bihar Police Subordinate Services Commission (BPSSC) at bpssc.bih.nic.in. Check their official website for the latest notifications as Bihar frequently holds large constable and SI recruitment drives.'
+        q: 'What is the Bihar Police Constable photo size for CSBC?',
+        a: 'Recent CSBC Constable applications typically require a color passport photo between 15 KB and 25 KB JPG (some older notices mention up to 50 KB) with a plain white/light background, taken within 2 months. Always check your live form prompt.'
       },
       {
-        q: 'Can I use blue ink for Bihar Police signature?',
-        a: 'Yes. BPSSC Bihar Police accepts both black and blue ink for handwritten signatures, unlike SSC and IBPS which mandate black ink only. However, ensure the ink contrast is high and the signature is clearly legible.'
+        q: 'Can I use blue ink for Bihar Police Constable signatures?',
+        a: 'Yes. CSBC accepts clear black or blue ballpoint ink on plain white paper, provided both Hindi and English signatures are crisp, legible, and in natural running handwriting (not capital block letters).'
       }
     ]
   },
-  // 8. Bihar Police Photo
+  // 8. Bihar Police Photo (CSBC corrected)
   {
     slug: 'bihar-police-photo-resize',
     presetId: 'bihar-police-photo',
-    pageTitle: 'Bihar Police Photo Resize 20 to 100 KB (3.5x4.5 cm) Online 2026 - SignResize',
-    metaDescription: 'Resize passport photo for Bihar Police Constable & SI recruitment 2026. Format to 3.5x4.5 cm, 20 KB to 100 KB JPG with white background for BPSSC portal. Free & instant.',
-    keywords: 'bihar police photo resize, bihar police constable photo size 2026, bpssc photo resize, bihar police photo 20 to 100 kb, bihar police photo dimensions 3.5x4.5, bihar police photo resizer online',
-    h1: 'Bihar Police Photo Resize & Compressor (20 KB – 100 KB)',
-    subheading: 'Official 3.5×4.5 cm (240×320 px) passport photo with white background and 20–100 KB bounds for Bihar Police Subordinate Services Commission (BPSSC) portal.',
-    authority: 'Bihar Police Subordinate Services Commission (BPSSC)',
-    targetExams: 'Bihar Police Constable 2026, Bihar Police SI 2026, BPSSC Driver Constable',
-    widthPx: 240,
-    heightPx: 320,
+    pageTitle: 'Bihar Police Constable Photo Resize 15 to 25 KB (CSBC · 3.5×4.5 cm) – SignResize',
+    metaDescription: 'Resize passport photo for CSBC Bihar Police Constable (csbc.bihar.gov.in) to 15–25 KB JPG (3.5×4.5 cm, white background). Editable target KB for older 20–50 KB or BPSSC SI forms.',
+    keywords: 'bihar police photo resize, bihar police constable photo size, csbc photo resize 15 to 25 kb, bihar police photo 3.5x4.5, csbc.bihar.gov.in photo upload, bihar police photo resizer online',
+    h1: 'Bihar Police Constable Photo Resize (CSBC · 15–25 KB)',
+    subheading: 'CSBC Bihar Police Constable (csbc.bihar.gov.in) passport photo preset: 200×230 px (3.5×4.5 cm), 15–25 KB JPG, plain white/light background, taken within the last 2 months.',
+    authority: 'Central Selection Board of Constable (CSBC)',
+    targetExams: 'Bihar Police Constable (CSBC Sipahi) — Editable for BPSSC SI / older 20–50 KB cycles',
+    widthPx: 200,
+    heightPx: 230,
     widthCm: 3.5,
     heightCm: 4.5,
-    minKb: 20,
-    maxKb: 100,
-    recommendedKb: 50,
+    minKb: 15,
+    maxKb: 25,
+    recommendedKb: 20,
     dpi: 200,
-    ink: 'Any (Passport Photo)',
-    aspectRatioLabel: '3:4 (3.5×4.5 cm)',
-    strictNotice: 'BPSSC requires a recent passport photograph (within 6 months) with a white or light background. No tinted glasses, heavy makeup, or headgear (except for religious reasons).',
+    ink: 'Color Passport Photo',
+    aspectRatioLabel: '20:23 (3.5×4.5 cm)',
+    strictNotice: 'CSBC (csbc.bihar.gov.in) conducts Bihar Police Constable (not BPSSC). Standard CSBC Constable photo size is 15–25 KB JPG (some older notices/cycles allow up to 50 KB; BPSSC SI often allows 20–100 KB). Use the KB slider if your live form shows a different range.',
+    relatedTools: ['bihar-police-constable-photo-signature-resize', 'bihar-police-signature-resize', 'background-remover'],
     tips: [
-      'Take the photo in good natural lighting — avoid harsh flash or dim indoor lighting.',
-      'Ensure the face is clearly visible and occupies at least 70% of the photo frame.',
-      'White or very light grey background is required — avoid patterned or coloured backdrops.',
-      'Keep file size between 30–90 KB for safe clearance within the 20–100 KB range.'
+      'Use a recent color photograph (taken within the last 2 months) against a plain white or light background.',
+      'Look directly at the camera with both ears visible; do not wear caps, dark glasses, or tinted spectacles.',
+      'Target 18–22 KB JPG to pass the strict 15–25 KB CSBC Constable check cleanly.',
+      'Remember CSBC also requires TWO separate signatures (Hindi & English, 15–25 KB each) — switch tabs above or use our combined tool.'
     ],
     faqs: [
       {
-        q: 'What is the photo size for Bihar Police Constable 2026?',
-        a: 'BPSSC requires a passport-size photograph of 3.5 cm × 4.5 cm (approximately 240 × 320 pixels), file size between 20 KB and 100 KB in JPG/JPEG format, with a white or light background.'
+        q: 'What is the CSBC Bihar Police Constable photo size in KB?',
+        a: 'CSBC (csbc.bihar.gov.in) typically requires a recent color passport photograph between 15 KB and 25 KB in JPG format on a plain white/light background. Some older or separate Bihar notices allow up to 50 KB (or 20–100 KB for BPSSC SI), so verify the exact upload box prompt.'
       },
       {
-        q: 'Can I submit the same photo for Bihar Police and BPSC exams?',
-        a: 'You can use the same physical photo specifications (3.5×4.5 cm, white background, recent), but ensure the digital file meets each portal\'s specific KB limits: BPSSC allows up to 100 KB while BPSC may have different limits. Always check the specific recruitment notification.'
+        q: 'What are the Bihar Police Constable height (165 cm) and chest requirements?',
+        a: 'Height: 165 cm for General/BC males, 160 cm for EBC/SC/ST males, and 155 cm for all female candidates. Chest (male only): 81–86 cm for Gen/BC and 79–84 cm for SC/ST (minimum 5 cm expansion). Minimum weight for females is 48 kg.'
       },
       {
-        q: 'What is the age limit for Bihar Police Constable 2026?',
-        a: 'Bihar Police Constable age limit is typically 18–25 years for unreserved male candidates, with relaxations for SC/ST (5 years), OBC (3 years), women candidates, and Ex-servicemen as per Bihar state reservation norms.'
+        q: 'What is the age limit for Bihar Police Constable?',
+        a: 'General (UR) male & female: 18–25 years; BC/EBC male: 18–27 years; BC/EBC female: 18–28 years; SC/ST male & female: 18–30 years (with Bihar Home Guard and reserved relaxations per official CSBC notification).'
       },
       {
-        q: 'Does Bihar Police require a photo with or without spectacles?',
-        a: 'BPSSC requires candidates to submit photos without spectacles (especially dark/tinted glasses) for biometric verification accuracy. If you wear prescription glasses, it is advisable to photograph without them as per the standard recruitment portal guidelines.'
+        q: 'Where can I check the full 100-mark physical test (PET) scoring chart?',
+        a: 'See our bilingual EN/HI Bihar Police Constable Physical Test Marks Guide linked in the related articles for the complete Running (50 marks), Shot Put/Gola Fek (25 marks), and High Jump (25 marks) table.'
       }
     ]
   },
@@ -3373,13 +3393,13 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
   {
     slug: 'mp-police-signature-resize',
     presetId: 'mp-police-sig',
-    pageTitle: 'MP Police Constable Signature Resize 10 to 20 KB Online 2026 - SignResize',
-    metaDescription: 'Resize signature for MP Police Constable (MPPEB / Vyapam) recruitment 2026 online. Format to 140x60 px, 10 to 20 KB JPG for Madhya Pradesh police portal. Free & instant.',
-    keywords: 'mp police signature resize, mp police constable signature size, mppeb signature resize 2026, mp police signature 10 to 20 kb, madhya pradesh police signature format, vyapam police signature resize, mp police bharti signature',
-    h1: 'MP Police Signature Resize & Compressor (10 KB – 20 KB)',
-    subheading: 'Official 140×60 px (4.0×2.0 cm) signature format with 10–20 KB file bounds for MP Police Constable recruitment via MPPEB (peb.mp.gov.in).',
-    authority: 'Madhya Pradesh Professional Examination Board (MPPEB / Vyapam)',
-    targetExams: 'MP Police Constable 2026, MP Police SI 2026, MPPEB Recruitment, MP Police GD, MP Police ASI',
+    pageTitle: 'MP Police Constable Signature & Photo Resize (MPESB · 10–20 KB) – SignResize',
+    metaDescription: 'Resize MP Police Constable signature (140×60 px, 10–20 KB JPG, black ink) & photo (240×320 px, 20–50 KB) for MPESB (esb.mp.gov.in). Includes MPESB combined template (30–200 KB) rules.',
+    keywords: 'mp police signature resize, mp police constable signature size, mpesb signature resize 2026, mp police signature 10 to 20 kb, madhya pradesh police signature format, vyapam police signature resize, esb.mp.gov.in photo signature',
+    h1: 'MP Police Signature & Photo Resize (MPESB · 10–20 KB)',
+    subheading: '140×60 px (10–20 KB JPG) black-ink signature preset for MP Police Constable via MPESB (esb.mp.gov.in, formerly MPPEB/Vyapam) — switch tabs above for Photo (20–50 KB).',
+    authority: 'MPESB (formerly MPPEB / Vyapam)',
+    targetExams: 'MP Police Constable (GD / SAF / Radio), MP Police SI — esb.mp.gov.in',
     widthPx: 140,
     heightPx: 60,
     widthCm: 4.0,
@@ -3388,31 +3408,32 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     maxKb: 20,
     recommendedKb: 15,
     dpi: 200,
-    ink: 'Black Ink Only',
+    ink: 'Black Ink Only (Running Hand)',
     aspectRatioLabel: '7:3 (~140×60 px)',
-    strictNotice: 'MPPEB MP Police portal requires a running handwriting signature in black ink. Capital letters or printed signatures are rejected during document verification.',
+    relatedTools: ['mp-police-photo-resize', 'make-signature-background-white', 'add-name-date-to-photo'],
+    strictNotice: 'MPESB (esb.mp.gov.in) rejects ALL CAPITAL / block-letter signatures. Sign in natural running handwriting with black ink on plain white paper. When uploading the combined MPESB template sheet (Photo + Signature + Declaration), the full template file limit is 30–200 KB JPG.',
     tips: [
       'Sign in natural running handwriting with black ballpoint ink on white unruled paper.',
-      'Ensure file is between 10.0 KB and 19.9 KB before uploading to the MPPEB portal.',
-      'Apply Clean White Paper filter to ensure the background is pure white for biometric clarity.',
-      'Keep your signature consistent with your school records and Aadhaar documents.'
+      'Export individual signatures at 140×60 px, strictly between 10 KB and 20 KB JPG.',
+      'For the MPESB combined template (Photo with Name & Date slate + Signature + Handwritten Declaration), keep the combined JPG between 30 KB and 200 KB.',
+      'Apply Clean White Paper filter to remove phone shadows before uploading.'
     ],
     faqs: [
       {
-        q: 'What is the MP Police signature size for 2026 recruitment?',
-        a: 'The MPPEB MP Police portal requires a handwritten signature of 140 × 60 pixels (4.0 cm × 2.0 cm), file size between 10 KB and 20 KB in JPG/JPEG format, using black ink on white paper.'
+        q: 'What is the MP Police Constable photo and signature size for MPESB (esb.mp.gov.in)?',
+        a: 'Individual signature: 140 × 60 px, 10–20 KB JPG in black ink (no capital letters). Individual passport photo: 3.5 × 4.5 cm (240 × 320 px), 20–50 KB JPG, plain white background with name & date slate (≤3 months old). Combined MPESB template sheet (Photo + Signature + Declaration): 30–200 KB JPG.'
       },
       {
-        q: 'Is MP Police recruitment done through MPPEB or Vyapam?',
-        a: 'MP Police recruitment is conducted by the Madhya Pradesh Professional Examination Board (MPPEB), previously known as Vyapam (Vyavsayik Pareeksha Mandal). The official portal is peb.mp.gov.in. The brand name "Vyapam" is still widely used informally.'
+        q: 'Is MP Police recruitment conducted by MPESB or MPPEB/Vyapam?',
+        a: 'It is conducted by the Madhya Pradesh Employees Selection Board (MPESB, esb.mp.gov.in), formerly named MPPEB / Vyapam.'
       },
       {
-        q: 'What is the MP Police Constable 2026 photo size?',
-        a: 'MP Police Constable photo must be a passport-size photograph of 3.5 × 4.5 cm (approximately 240 × 320 px), between 20 KB and 50 KB in JPG format, with a white or light background.'
+        q: 'What are the MP Police Constable height, chest, and 800m running time?',
+        a: 'Height: 168 cm (male Gen/OBC/SC), 160 cm (male ST), 155 cm (all females). Male chest: 81–86 cm Gen/OBC/SC (76–81 cm ST; 5 cm expansion). PET (100 marks added to merit): 800m run (40 marks), Long Jump (30 marks), Shot Put (30 marks — 7.26 kg male / 4 kg female). Full chart: /blog/mp-police-constable-2026-vacancy-syllabus-physical-chart-salary/.'
       },
       {
-        q: 'How many stages are there in MP Police Constable selection?',
-        a: 'MP Police Constable selection typically has 3 stages: (1) Written CBT Exam, (2) Physical Standard Test (PST) & Physical Efficiency Test (PET), and (3) Medical Examination followed by Document Verification.'
+        q: 'What is the MP Police Constable salary and written syllabus?',
+        a: 'Written CBT: 100 MCQs (100 marks, 120 min, zero negative marking) — GK & Reasoning (40), Intellectual/Mental Ability (30), Science & Arithmetic (30). Pay scale: Level 4 (₹19,500–₹62,000), starting stipend rule during probation (70%/80%/90% basic pay per MP govt rules).'
       }
     ]
   },
@@ -3420,13 +3441,13 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
   {
     slug: 'mp-police-photo-resize',
     presetId: 'mp-police-photo',
-    pageTitle: 'MP Police Photo Resize 20 to 50 KB (3.5x4.5 cm) Online 2026 - SignResize',
-    metaDescription: 'Resize passport photo for MP Police Constable (MPPEB) recruitment 2026. Format to 3.5x4.5 cm, 20 KB to 50 KB JPG with white background for MP Police portal. Free & instant.',
-    keywords: 'mp police photo resize, mp police constable photo size 2026, mppeb photo resize, mp police photo 20 to 50 kb, madhya pradesh police photo dimensions, mp police photo resizer online, vyapam police photo size',
-    h1: 'MP Police Photo Resize & Compressor (20 KB – 50 KB)',
-    subheading: 'Official 3.5×4.5 cm (240×320 px) passport photo with white background and 20–50 KB bounds for MP Police Constable recruitment via MPPEB (peb.mp.gov.in).',
-    authority: 'Madhya Pradesh Professional Examination Board (MPPEB / Vyapam)',
-    targetExams: 'MP Police Constable 2026, MP Police Sub-Inspector (SI) 2026, MPPEB GD Constable',
+    pageTitle: 'MP Police Constable Photo & Signature Resize (MPESB · 20–50 KB) – SignResize',
+    metaDescription: 'Resize MP Police Constable photo (240×320 px, 20–50 KB JPG, white background + name/date slate) & signature (140×60 px, 10–20 KB) for MPESB (esb.mp.gov.in).',
+    keywords: 'mp police photo resize, mp police constable photo size, mpesb photo resize, mp police photo 20 to 50 kb, mp police slate photo, esb.mp.gov.in photo size, vyapam police photo size',
+    h1: 'MP Police Photo & Signature Resize (MPESB · 20–50 KB)',
+    subheading: '3.5×4.5 cm (240×320 px, 20–50 KB JPG) passport photo preset for MPESB (esb.mp.gov.in) — switch tabs above for Signature (10–20 KB).',
+    authority: 'MPESB (formerly MPPEB / Vyapam)',
+    targetExams: 'MP Police Constable (GD / SAF / Radio), MP Police SI — esb.mp.gov.in',
     widthPx: 240,
     heightPx: 320,
     widthCm: 3.5,
@@ -3435,31 +3456,32 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     maxKb: 50,
     recommendedKb: 35,
     dpi: 200,
-    ink: 'Any (Passport Photo)',
+    ink: 'Any (Plain White Background)',
     aspectRatioLabel: '3:4 (3.5×4.5 cm)',
-    strictNotice: 'MPPEB rejects photographs with dark or patterned backgrounds, tinted glasses, or headgear. The photograph must show a clear front-facing view with a white or light plain background.',
+    relatedTools: ['mp-police-signature-resize', 'add-name-date-to-photo', 'background-remover'],
+    strictNotice: 'MPESB (esb.mp.gov.in) requires a recent photo (within 3 months) on a plain white background displaying a slate/strip with your full name and photo date (DOP). No caps, masks, or dark glasses. Combined template sheet (Photo + Sign + Declaration) limit is 30–200 KB JPG.',
     tips: [
-      'Take the photo in bright even lighting — a well-lit room or outdoor shade works best.',
-      'No sunglasses, caps, or hats; front-facing position with both ears visible.',
-      'White or very light grey background only — avoid any studio patterned backdrops.',
-      'Compress to 25–45 KB for safe clearance within the 20–50 KB MPPEB portal limit.'
+      'Use bright, even lighting against a plain white or very light background — both ears clearly visible.',
+      'Include a clear slate/strip showing your full name and date of photograph (within 3 months).',
+      'Compress individual photos to 25–45 KB (inside 20–50 KB JPG). For the combined MPESB template sheet, keep the JPG between 30–200 KB.',
+      'Switch to the MPESB Signature tab above to resize your black-ink signature (140×60 px, 10–20 KB).'
     ],
     faqs: [
       {
-        q: 'What is the photo size for MP Police Constable 2026?',
-        a: 'MPPEB requires a passport-size photograph of 3.5 cm × 4.5 cm (approximately 240 × 320 pixels), file size between 20 KB and 50 KB in JPG/JPEG format, with a white or plain light background.'
+        q: 'What is the photo size for MP Police Constable on MPESB (esb.mp.gov.in)?',
+        a: 'Individual passport photo: 3.5 × 4.5 cm (240 × 320 px), 20–50 KB JPG, plain white background, taken within 3 months with name & date slate. Combined MPESB template (Photo + Signature + Declaration): 30–200 KB JPG.'
       },
       {
-        q: 'Can I use the same photo for MP Police and MPSC/MPPSC exams?',
-        a: 'The standard passport photo specifications (3.5×4.5 cm, white background, recent) apply to most MP state recruitment portals. However, verify the exact KB limits per exam: MPPEB typically allows 20–50 KB while MPPSC may have different limits.'
+        q: 'What is the MP Police Constable 800m running time and physical chart (100 marks)?',
+        a: 'MP Police Constable PET carries 100 marks added directly to the 100-mark written CBT (200 total): 800m run (40 marks — 1 attempt; male full 40 ≤124.2 s, female full 40 ≤176 s), Long Jump (30 marks — 3 attempts), and Shot Put (30 marks — 3 attempts, 7.26 kg male / 4 kg female).'
       },
       {
-        q: 'What is the physical fitness test for MP Police 2026?',
-        a: 'MP Police Physical Efficiency Test (PET) typically includes a running test (1600m for men, 800m for women), long jump, shot put, and for SI category, high jump. Exact standards are published in the official notification on peb.mp.gov.in.'
+        q: 'What is the MP Police Constable height, chest, and salary?',
+        a: 'Height: 168 cm male Gen/OBC/SC (160 cm ST) and 155 cm all females. Male chest: 81–86 cm Gen/OBC/SC (76–81 cm ST, min 5 cm expansion). Basic pay scale: ₹19,500–₹62,000 (Level 4, 7th CPC) with MP govt probation stipend rules (70%/80%/90%).'
       },
       {
-        q: 'When will MP Police Constable 2026 notification be released?',
-        a: 'MP Police Constable recruitment notifications are published by MPPEB on peb.mp.gov.in. Madhya Pradesh typically conducts large-scale police recruitment drives annually; check the official portal for the latest notification and application schedule.'
+        q: 'Where do I check MP Police Constable vacancy updates and notifications?',
+        a: 'All official MP Police Constable notifications, rulebooks, exam calendars, and admit cards are published exclusively on esb.mp.gov.in (MPESB).'
       }
     ]
   },
@@ -4007,6 +4029,18 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
       {
         q: 'OJAS પર ફોટો ૧૫ KB થી ઓછો (15 KB under) કેવી રીતે કરવો?',
         a: 'SignResize માં ફોટો અથવા સહી અપલોડ કરો — અમારું ટૂલ આપમેળે ઇમેજને 3.6×5.0 સેમી અથવા 7.5×2.5 સેમીમાં ક્રોપ કરીને ૧૪.૫ KB થી ઓછી (OJAS 15 KB લિમિટમાં) JPG ફાઇલ બનાવે છે.'
+      },
+      {
+        q: 'What is the Gujarat Police LRD running distance and time (PET)?',
+        a: 'In the qualifying Physical Efficiency Test (PET): Male candidates run 5,000 m (5 km) in 25 minutes; Female candidates run 1,600 m (1.6 km) in 9 minutes 30 seconds; Ex-Servicemen run 2,400 m in 12 minutes 30 seconds. Confirm any revised timing rules in the next official GPRB advertisement.'
+      },
+      {
+        q: 'What are the Gujarat Police PSI and LRD height and chest requirements (PST)?',
+        a: 'Height: Male General/Others 165 cm (162 cm for Gujarat ST); Female General/Others 155 cm (150 cm for Gujarat ST). Chest (Male only): 79 cm unexpanded and 84 cm expanded (minimum 5 cm expansion).'
+      },
+      {
+        q: 'When is the next Gujarat Police Bharti 2027 notification expected?',
+        a: 'The 2026 GPRB drive (Advt 202627/1–4, 13,152 posts) closed on 16 December 2026. No official date or vacancy count has been announced for a 2027 cycle yet — monitor ojas.gujarat.gov.in and police.gujarat.gov.in directly.'
       }
     ]
   },
@@ -4406,7 +4440,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     ink: 'Color Photograph',
     aspectRatioLabel: '3:4 (3.5×4.5 cm)',
     strictNotice: 'UPSSSC strictly enforces the 50 KB minimum bound. Files below 50 KB are rejected by the portal. SignResize automatically maintains compliance.',
-    relatedTools: ['upsssc-pet-signature-resize', 'photo-resizer', 'resize-signature-to-10kb-20kb'],
+    relatedTools: ['upsssc-pet-signature-resize', 'upsssc-je-photo-signature-resize', 'photo-resizer', 'resize-signature-to-10kb-20kb'],
     tips: [
       'Use a recent colour passport photo with plain white or light grey background.',
       'Ensure file size is strictly between 50 KB and 100 KB in JPG format.',
@@ -4832,7 +4866,11 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
       },
       {
         q: 'Is Kolkata Police signature format identical to West Bengal Police?',
-        a: 'Yes. Both West Bengal Police and Kolkata Police recruitments are conducted by WBPRB (prb.wb.gov.in) and share identical upload dimensions (138×59 px, 5–20 KB).'
+        a: 'Yes. Both West Bengal Police and Kolkata Police recruitments are conducted by WBPRB (prb.wb.gov.in). Note: older templates and SignResize default to 138×59 px (5–20 KB JPG), while some newer WBPRB instructions show 140×80 px (10–30 KB JPG). Always confirm the live upload screen and adjust the KB/pixel controls if prompted.'
+      },
+      {
+        q: 'Are there any marks for WB Police Constable PMT / PET?',
+        a: 'No. PMT (height 167 cm male / 160 cm female; male chest 78–83 cm) and PET (1600m run in 6m 30s male / 800m in 4m female) are strictly qualifying with zero marks. Final merit is based on the Written Exam (85 marks, −0.25 negative) + Interview (15 marks) = 100 marks.'
       }
     ]
   },
@@ -4877,6 +4915,14 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
       {
         q: 'Can I wear glasses in the West Bengal Police photograph?',
         a: 'Clear prescription glasses without glare or reflection are permitted. Sunglasses, tinted glasses, or frames that obscure the eyes or eyebrows are strictly prohibited.'
+      },
+      {
+        q: 'What is the WB Police Constable photo size conflict (138×177 vs 200×240 px)?',
+        a: 'Many WB guides and WBPSC portals use 138×177 px (10–50 KB JPG), while newer WBPRB Constable instructions sometimes show 200×240 px (10–50 KB JPG). Keep your file inside 10–50 KB JPG and verify exact pixel bounds on the live prb.wb.gov.in upload box.'
+      },
+      {
+        q: 'What is the WB Police Constable written syllabus, running 1600m time, and vacancy benchmark?',
+        a: 'Single objective written exam (85 marks, 60 min, −0.25 negative): GA/GK (25), Elementary Maths (25), Reasoning (25), English (10) + Interview (15 marks) = 100 marks total. PET running (qualifying only): Male 1600m in 6m 30s, Female 800m in 4m. Recent benchmark drive covered 11,749+ posts; check prb.wb.gov.in for active/new notices.'
       }
     ]
   },
@@ -5318,6 +5364,14 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
       {
         q: 'What is the signature size for Maharashtra Police Bharti?',
         a: 'The signature must be 256 × 64 pixels in JPG format, strictly between 5 KB and 20 KB, signed with black ink on plain white paper. Use our Maharashtra Police Signature Resizer for the matching signature file.'
+      },
+      {
+        q: 'Why is my Maharashtra Police Bharti photo upload rejected?',
+        a: 'Portals reject photos outside 5–20 KB, non-JPG files (PNG/WEBP/HEIC renamed to .jpg), wrong dimensions (must be 160×212 px), dark/patterned backgrounds, caps, or tinted spectacles.'
+      },
+      {
+        q: 'Maharashtra Police Bharti 2027 kadhi yenar (status)?',
+        a: 'As of 29 December 2026, NO new Maharashtra Police Constable advertisement has been published (last drive: 2024–25, 17,471+ seats). Monitor mahapolice.gov.in directly — we never invent release dates or post counts.'
       }
     ]
   },

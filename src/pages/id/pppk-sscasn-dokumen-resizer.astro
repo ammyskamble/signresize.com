@@ -1,0 +1,121 @@
+---
+// src/pages/id/pppk-sscasn-dokumen-resizer.astro
+import '../../styles/global.css';
+import Header from '../../components/Header.astro';
+import IDToolSwitcher from '../../components/IDToolSwitcher.astro';
+import { SignatureTool } from '../../components/SignatureTool';
+import Footer from '../../components/Footer.astro';
+import GoogleAnalytics from '../../components/GoogleAnalytics.astro';
+import GoogleFonts from '../../components/GoogleFonts.astro';
+import ThemeScript from '../../components/ThemeScript.astro';
+
+const pageTitle = "Ukuran Foto, Scan KTP & PDF PPPK SSCASN (Maks. 200 KB / 80–1000 KB)";
+const pageDescription = "Alat resize pasfoto 3×4 latar merah (120–200 KB JPG), Scan KTP (≤200 KB JPG), dan panduan PDF 80–1000 KB untuk pendaftaran PPPK (Guru, Nakes, Teknis) di portal SSCASN BKN.";
+const canonicalUrl = "https://signresize.in/id/pppk-sscasn-dokumen-resizer/";
+const ogImageUrl = "https://signresize.in/og-image.png";
+const keywordsContent = "ukuran foto pppk sscasn, scan ktp pppk 200 kb, kompres pdf pppk 80 1000 kb, pasfoto pppk latar merah";
+
+const faqs = [
+  {
+    q: "Apakah aturan unggah PPPK sama dengan CPNS di SSCASN BKN?",
+    a: "Ya — karena memakai portal sscasn.bkn.go.id yang sama, ketentuan umum mencakup Scan KTP JPG maks. 200 KB, dokumen PDF 80–1000 KB (Surat Lamaran, Pernyataan, Ijazah, Transkrip), swafoto live kamera, serta pasfoto formal latar merah (sesuai instansi)."
+  },
+  {
+    q: "Bagaimana jika instansi PPPK meminta dokumen tambahan seperti STR atau Sertifikat Pendidik?",
+    a: "Siapkan dalam format PDF jelas dengan ukuran aman 150–600 KB (tetap di antara batas minimal 80 KB dan maksimal 1000 KB). Cek pengumuman instansi masing-masing."
+  }
+];
+---
+
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <ThemeScript />
+    <GoogleAnalytics />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="alternate" hreflang="id" href={canonicalUrl} />
+    <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={pageDescription} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:locale" content="id_ID" />
+    <meta property="og:image" content={ogImageUrl} />
+    <GoogleFonts />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <meta name="theme-color" content="#dc2626" />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": faqs.map((f) => ({
+        "@type": "Question",
+        "name": f.q,
+        "acceptedAnswer": { "@type": "Answer", "text": f.a }
+      }))
+    })} />
+  </head>
+  <body class="min-h-screen bg-background text-foreground flex flex-col font-sans antialiased">
+    <Header />
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 space-y-6">
+      <section class="flex flex-col md:flex-row md:items-start justify-between gap-4">
+        <div class="space-y-2 max-w-3xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-red-500/10 text-red-700 dark:text-red-300 border border-red-500/20">
+            🇮🇩 PPPK SSCASN BKN · Guru, Nakes &amp; Teknis
+          </div>
+          <h1 class="text-2xl sm:text-4xl font-extrabold tracking-tight text-foreground leading-tight">
+            Ukuran Foto, Scan KTP &amp; PDF <span class="text-primary">PPPK SSCASN</span>
+          </h1>
+          <p class="text-sm sm:text-base text-muted-foreground leading-relaxed">
+            Siapkan <strong>Scan KTP JPG ≤200 KB</strong> dan <strong>Pasfoto formal latar merah (3:4, 120–200 KB JPG)</strong> langsung di browser untuk pendaftaran PPPK di <strong>sscasn.bkn.go.id</strong>.
+          </p>
+        </div>
+        <IDToolSwitcher currentTool="pppk" />
+      </section>
+
+      <div class="bg-card border border-border rounded-2xl p-3 sm:p-5">
+        <SignatureTool
+          client:load
+          initialPresetId="id-cpns-ktp"
+          initialMode="document"
+          quickPresets={[
+            { label: 'Scan KTP (≤200 KB)', presetId: 'id-cpns-ktp' },
+            { label: 'Pasfoto 3×4 (120–200 KB)', presetId: 'id-cpns' },
+          ]}
+        />
+      </div>
+
+      <section class="grid md:grid-cols-2 gap-4">
+        {faqs.map((f) => (
+          <div class="rounded-2xl border border-border bg-card p-4 space-y-1.5">
+            <h2 class="text-sm font-bold text-foreground">{f.q}</h2>
+            <p class="text-xs text-muted-foreground leading-relaxed">{f.a}</p>
+          </div>
+        ))}
+      </section>
+
+      <section class="rounded-2xl border border-border bg-muted/30 p-5 grid sm:grid-cols-3 gap-3 text-xs sm:text-sm">
+        <a href="/id/kompres-pdf-cpns-80-1000-kb/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition">
+          <div class="font-bold text-foreground">Kompres PDF 80–1000 KB →</div>
+          <p class="text-xs text-muted-foreground mt-0.5">Ubah Ijazah, Transkrip &amp; Surat Lamaran ke PDF.</p>
+        </a>
+        <a href="/id/cpns-sscasn-photo-resizer/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition">
+          <div class="font-bold text-foreground">CPNS 2026 SSCASN →</div>
+          <p class="text-xs text-muted-foreground mt-0.5">Jadwal perpanjangan 27 Des 2026 &amp; panduan lengkap.</p>
+        </a>
+        <a href="/id/pas-foto-online-3x4-4x6/" class="rounded-xl border border-border bg-card p-4 hover:border-primary/40 transition">
+          <div class="font-bold text-foreground">Pas Foto 3×4 &amp; 4×6 Online →</div>
+          <p class="text-xs text-muted-foreground mt-0.5">Latar merah/biru/putih + cetak 4R.</p>
+        </a>
+      </section>
+    </main>
+    <Footer />
+  </body>
+</html>
