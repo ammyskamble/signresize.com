@@ -99,14 +99,14 @@ const canonicalUrl = `https://signresize.in/mock-test/upsc-prelims/${manifest.sl
     })} />
   </head>
   <body class="min-h-screen bg-slate-100 text-slate-800 antialiased dark:bg-slate-950 dark:text-slate-100">
-    <div id="mock-test-root" class="min-h-[100svh]">
+    <main id="mock-test-root" class="min-h-[100svh]">
       <MockTestEngine client:only="react" manifest={manifest}>
       <div slot="fallback" class="mx-auto max-w-4xl px-4 py-8">
         <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-slate-100">{manifest.title.en} – Free Online Practice</h1>
         <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">Loading interactive mock test interface…</p>
       </div>
     </MockTestEngine>
-    </div>
+    </main>
 
     {/* Pre-rendered crawlable content below the interactive engine */}
     <aside class="mx-auto mt-12 max-w-4xl px-4 py-8 text-xs text-slate-600 dark:text-slate-400">
@@ -169,7 +169,7 @@ const canonicalUrl = `https://signresize.in/mock-test/upsc-prelims/${manifest.sl
             <div class="mt-3 space-y-4">
               {sampleQuestions.map((q, idx) => (
                 <div class="rounded-xl border border-slate-200 bg-slate-50/70 p-4 dark:border-slate-800 dark:bg-slate-800/40">
-                  <div class="text-[11px] font-bold text-slate-500">
+                  <div class="text-[11px] font-bold text-slate-500 dark:text-slate-400">
                     Sample Q.{idx + 1} · {q.topicName.en} / {q.topicName.hi}
                   </div>
                   <p class="mt-1.5 whitespace-pre-line text-sm font-bold text-slate-900 dark:text-white">{q.text.en}</p>

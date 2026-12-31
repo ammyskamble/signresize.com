@@ -6210,10 +6210,10 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
               <div className="enhancement-options rounded-2xl border border-border bg-card p-3 sm:p-5 shadow-xs space-y-3 transition-all">
                 <div className={`flex items-center justify-between ${showEnhancementFilters ? 'border-b border-border/60 pb-2.5' : ''}`}>
                   <div className="flex items-center gap-2 flex-wrap">
-                    <h3 className="text-xs font-bold text-foreground uppercase tracking-wider flex items-center gap-1.5">
+                    <h2 className="text-xs font-bold text-foreground uppercase tracking-wider flex items-center gap-1.5">
                       <Sparkles className="w-3.5 h-3.5 text-primary" />
                       <span>Image Enhancement Filters</span>
-                    </h3>
+                    </h2>
                     <span className="text-[11px] text-muted-foreground font-mono hidden sm:inline">{modeConfig.filtersSubtitle}</span>
                     {!showEnhancementFilters && (filters.cleanPaper || filters.blackAndWhite) && (
                       <span className="text-[10px] font-mono font-bold bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 px-2 py-0.5 rounded-md border border-emerald-500/30">
@@ -6263,18 +6263,18 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                       />
                     </label>
 
-                    <div className="sm:col-span-2 flex items-center justify-between gap-3 p-3 rounded-xl bg-muted/30 border border-border">
-                      <div className="shrink-0">
+                    <div className="sm:col-span-2 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5 sm:gap-3 p-3 rounded-xl bg-muted/30 border border-border min-w-0">
+                      <div className="min-w-0">
                         <label htmlFor="single-contrast-slider" className="text-foreground font-semibold block">
                           {targetType === 'signature' ? 'Ink Contrast & Sharpness' : 'Contrast Boost'}
                         </label>
-                        <span className="text-[10px] text-muted-foreground">
+                        <span className="text-[10px] text-muted-foreground block">
                           {targetType === 'signature'
                             ? `Increase if thin pen strokes look faint at ${targetWidthPx}×${targetHeightPx} px`
                             : 'Fine-tune clarity before export'}
                         </span>
                       </div>
-                      <div className="flex items-center gap-2 min-w-[140px] sm:min-w-[190px]">
+                      <div className="flex items-center gap-2 w-full sm:w-auto sm:min-w-[190px] min-w-0">
                         <input
                           id="single-contrast-slider"
                           type="range"
@@ -6283,7 +6283,7 @@ export const SignatureTool: React.FC<SignatureToolProps> = ({ initialPresetId, d
                           step="5"
                           value={filters.contrast}
                           onChange={(e) => setFilters({ ...filters, contrast: parseInt(e.target.value, 10) })}
-                          className="w-full accent-primary cursor-pointer"
+                          className="w-full min-w-0 accent-primary cursor-pointer"
                         />
                         <span className="font-mono font-bold text-primary w-9 text-right shrink-0">
                           {filters.contrast > 0 ? `+${filters.contrast}` : filters.contrast}
