@@ -1285,7 +1285,7 @@ export const FOCUSED_EXAM_PAGES: ExamPageInfo[] = [ossscPhoto, sbi, {
     { label: 'TNUSRB Official Portal', url: 'https://www.tnusrb.tn.gov.in/' },
   ],
   strictNotice: 'TNUSRB (tnusrb.tn.gov.in) standard limits are Photo 20–50 KB JPG (275×354 px, white background; name & photo date often printed at bottom) and Signature 10–20 KB JPG (200×80 px, black/dark blue ink, running hand). Verify your active notification PDF.',
-  relatedTools: ['add-name-date-to-photo', 'make-signature-background-white', 'background-remover'],
+  relatedTools: ['photo-with-name-and-date-maker', 'make-signature-background-white', 'background-remover'],
   tips: [
     'Use the switcher tabs above to resize both your TNUSRB Photo (275×354 px · 20–50 KB JPG) and Signature (200×80 px · 10–20 KB JPG).',
     'If the active TNUSRB notice asks for your name and date on the photo, add them first via our Name & Date Photo tool.',

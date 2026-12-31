@@ -3410,7 +3410,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     dpi: 200,
     ink: 'Black Ink Only (Running Hand)',
     aspectRatioLabel: '7:3 (~140×60 px)',
-    relatedTools: ['mp-police-photo-resize', 'make-signature-background-white', 'add-name-date-to-photo'],
+    relatedTools: ['mp-police-photo-resize', 'make-signature-background-white', 'photo-with-name-and-date-maker'],
     strictNotice: 'MPESB (esb.mp.gov.in) rejects ALL CAPITAL / block-letter signatures. Sign in natural running handwriting with black ink on plain white paper. When uploading the combined MPESB template sheet (Photo + Signature + Declaration), the full template file limit is 30–200 KB JPG.',
     tips: [
       'Sign in natural running handwriting with black ballpoint ink on white unruled paper.',
@@ -3458,7 +3458,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
     dpi: 200,
     ink: 'Any (Plain White Background)',
     aspectRatioLabel: '3:4 (3.5×4.5 cm)',
-    relatedTools: ['mp-police-signature-resize', 'add-name-date-to-photo', 'background-remover'],
+    relatedTools: ['mp-police-signature-resize', 'photo-with-name-and-date-maker', 'background-remover'],
     strictNotice: 'MPESB (esb.mp.gov.in) requires a recent photo (within 3 months) on a plain white background displaying a slate/strip with your full name and photo date (DOP). No caps, masks, or dark glasses. Combined template sheet (Photo + Sign + Declaration) limit is 30–200 KB JPG.',
     tips: [
       'Use bright, even lighting against a plain white or very light background — both ears clearly visible.',
