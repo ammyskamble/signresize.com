@@ -751,7 +751,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
       'Sign across a horizontal rectangle on clean unruled white paper using black ink.',
       'Lock aspect ratio to 4:1 for exact 256×64 px compliance.',
       'Keep file size strictly between 10 KB and 50 KB in JPG format.',
-      'Preparing for Group C Combined Prelims (24 Jan 2027)? Practice our free MPSC Combined mock test at signresize.in/mock-test/.'
+      'Preparing for Group C Combined Prelims (24 Jan 2027)? Practice our free MPSC Combined mock test at signresize.in/mock-test/mpsc-combined/.'
     ],
     faqs: [
       {
@@ -768,7 +768,7 @@ const BASE_EXAM_PAGES_DATA: ExamPageInfo[] = [
       },
       {
         q: 'Where can I practice free MPSC Combined mock tests?',
-        a: 'You can practice free, no-login MPSC Combined mock tests directly on SignResize at https://signresize.in/mock-test/.'
+        a: 'You can practice free, no-login MPSC Combined mock tests directly on SignResize at https://signresize.in/mock-test/mpsc-combined/.'
       }
     ]
   },

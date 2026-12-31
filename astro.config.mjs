@@ -209,13 +209,45 @@ export default defineConfig({
         const modified = post && new Date((post.lastUpdated || post.publishDate).replace(/Sept\b/i, 'Sep'));
 
         if ([
+          '/',
+          '/mr/',
+          '/mock-test/',
+          '/mock-test/mpsc-combined/',
+          '/mock-test/mpsc-combined/prelims-mock-test-1/',
+          '/mock-test/mpsc-combined/prelims-mock-test-2/',
+          '/mock-test/mpsc-combined/pyq-pattern-mock-test/',
+          '/mock-test/mpsc-combined/polity-history-sectional-test/',
+          '/mock-test/mpsc-combined/geography-sectional-test/',
+          '/mock-test/mpsc-combined/economy-sectional-test/',
+          '/mock-test/mpsc-combined/science-sectional-test/',
+          '/mock-test/mpsc-combined/current-affairs-sectional-test/',
+          '/mock-test/mpsc-rajyaseva/',
+          '/mock-test/mpsc-rajyaseva/gs-paper-1-mock-test-1/',
+          '/mock-test/mpsc-rajyaseva/gs-paper-1-mock-test-2/',
+          '/mock-test/mpsc-rajyaseva/pyq-pattern-mock-test/',
+          '/mock-test/mpsc-rajyaseva/csat-paper-2-mock-test-1/',
+          '/mock-test/mpsc-rajyaseva/csat-comprehension-sectional-test/',
+          '/mock-test/mpsc-rajyaseva/csat-reasoning-quant-sectional-test/',
+          '/mock-test/mpsc-rajyaseva/current-affairs-sectional-test/',
+          '/mock-test/mpsc-rajyaseva/daily-current-affairs-quiz/',
+          '/mock-test/mpsc-rajyaseva/economy-sectional-test/',
+          '/mock-test/mpsc-rajyaseva/environment-ecology-sectional-test/',
+          '/mock-test/mpsc-rajyaseva/geography-sectional-test/',
+          '/mock-test/mpsc-rajyaseva/history-sectional-test/',
+          '/mock-test/mpsc-rajyaseva/maharashtra-gs-sectional-test/',
+          '/mock-test/mpsc-rajyaseva/polity-sectional-test/',
+          '/mock-test/mpsc-rajyaseva/science-tech-sectional-test/',
+          '/mpsc-signature-resize/',
+          '/mr/maharashtra-police-bharti-photo-signature-resize/'
+        ].includes(pathname)) {
+          item.lastmod = '2026-12-31';
+        } else if ([
           '/otet-photo-signature-resize/',
           '/blog/uksssc-advt-84-85-2026-constable-si-photo-signature-lti-guide/'
         ].includes(pathname)) {
           item.lastmod = '2026-12-25';
         } else if ([
           '/maharashtra-police-bharti-photo-signature-resize/',
-          '/mr/maharashtra-police-bharti-photo-signature-resize/',
           '/maharashtra-police-photo-resize/',
           '/maharashtra-police-signature-resize/'
         ].includes(pathname)) {
@@ -227,7 +259,6 @@ export default defineConfig({
         ].includes(pathname)) {
           item.lastmod = '2026-12-17';
         } else if ([
-          '/',
           '/afcat-photo-signature-resize/',
           '/lk/',
           '/lk/common-competitive-exam-photo-signature-resize/',

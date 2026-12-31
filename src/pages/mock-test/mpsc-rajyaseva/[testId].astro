@@ -10,36 +10,44 @@ import { MockTestEngine } from '../../../components/mock-test/MockTestEngine';
 
 export function getStaticPaths() {
   const tests = getTestsByExam('mpsc-rajyaseva');
-  return tests.map((test) => ({
-    params: { testId: test.slug },
-    props: { manifest: test },
-  }));
+  // Reserve the 5 hub sample IDs so no sub-test page repeats a hub or sibling sample question.
+  const usedSampleIds = new Set<string>([
+    'mpsc-rj1-q011',
+    'mpsc-rj2-q001',
+    'mpsc-pyq-q032',
+    'mpsc-rj1-q086',
+    'mpsc-csat1-q076',
+  ]);
+  return tests.map((test) => {
+    const qList = test.questions;
+    const stride = Math.max(1, Math.floor(qList.length / 5));
+    const sampleQuestions: typeof qList = [];
+    for (let k = 0; k < Math.min(5, qList.length); k++) {
+      const start = Math.min(k * stride, qList.length - 1);
+      for (let step = 0; step < qList.length; step++) {
+        const candidate = qList[(start + step) % qList.length];
+        if (!usedSampleIds.has(candidate.id)) {
+          usedSampleIds.add(candidate.id);
+          sampleQuestions.push(candidate);
+          break;
+        }
+      }
+    }
+    return {
+      params: { testId: test.slug },
+      props: { manifest: test, sampleQuestions },
+    };
+  });
 }
 
-const { manifest } = Astro.props;
+const { manifest, sampleQuestions } = Astro.props;
 
 if (!manifest) {
   return Astro.redirect('/mock-test/mpsc-rajyaseva/');
 }
 
 const allRajyasevaTests = getTestsByExam('mpsc-rajyaseva');
-const qList = manifest.questions;
-const sampleIndices = Array.from(
-  new Set([
-    0,
-    Math.floor(qList.length * 0.2),
-    Math.floor(qList.length * 0.4),
-    Math.floor(qList.length * 0.6),
-    Math.floor(qList.length * 0.8),
-  ])
-)
-  .filter((i) => i >= 0 && i < qList.length)
-  .slice(0, 5);
-while (sampleIndices.length < Math.min(5, qList.length)) {
-  const next = sampleIndices.length;
-  if (!sampleIndices.includes(next)) sampleIndices.push(next);
-}
-const sampleQuestions = sampleIndices.map((i) => qList[i]);
+const siblingRajyasevaTests = allRajyasevaTests.filter((t) => t.slug !== manifest.slug);
 
 const maxMarks = manifest.questions.length * manifest.marksPerCorrect;
 const isCsatPaper = manifest.qualifyingPct !== undefined;
@@ -92,13 +100,59 @@ const canonicalUrl = `https://signresize.in/mock-test/mpsc-rajyaseva/${manifest.
         { '@type': 'ListItem', position: 4, name: manifest.title.en, item: canonicalUrl },
       ],
     })} />
+    {sampleQuestions.length > 0 && (
+      <script type="application/ld+json" set:html={JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'Quiz',
+        name: `${manifest.title.mr} (${manifest.title.en})`,
+        description: pageDescription,
+        url: canonicalUrl,
+        inLanguage: ['mr-IN', 'en-IN'],
+        isAccessibleForFree: true,
+        educationalLevel: 'Competitive Exam Preparation',
+        about: {
+          '@type': 'Thing',
+          name: `MPSC Rajyaseva Prelims — ${manifest.title.en}`,
+        },
+        provider: {
+          '@type': 'Organization',
+          name: 'SignResize',
+          url: 'https://signresize.in/',
+        },
+        hasPart: sampleQuestions.map((q) => {
+          const correctMr = q.options.mr?.[q.answer] ?? q.options.en[q.answer];
+          const correctEn = q.options.en[q.answer];
+          return {
+            '@type': 'Question',
+            eduQuestionType: 'Multiple choice',
+            text: `${q.text.mr} (${q.text.en})`,
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: `${correctMr} / ${correctEn}`,
+              answerExplanation: {
+                '@type': 'Comment',
+                text: `${q.solution.mr} ${q.solution.en}`,
+              },
+            },
+            suggestedAnswer: q.options.en
+              .map((optEn, oIdx) => ({ optEn, optMr: q.options.mr?.[oIdx] ?? optEn, oIdx }))
+              .filter((o) => o.oIdx !== q.answer)
+              .map((o) => ({
+                '@type': 'Answer',
+                text: `${o.optMr} / ${o.optEn}`,
+              })),
+          };
+        }),
+      })} />
+    )}
   </head>
   <body class="min-h-screen bg-slate-100 text-slate-800 antialiased dark:bg-slate-950 dark:text-slate-100">
     <main id="mock-test-root" class="min-h-[100svh]">
       <MockTestEngine client:only="react" manifest={manifest}>
       <div slot="fallback" class="mx-auto max-w-4xl px-4 py-8">
-        <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-slate-100">{manifest.title.en} – Free Online Practice</h1>
-        <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">Loading interactive mock test interface…</p>
+        <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-slate-100">{manifest.title.mr} — मोफत ऑनलाइन सराव चाचणी</h1>
+        <p class="mt-1 text-sm font-semibold text-slate-700 dark:text-slate-300">{manifest.title.en} (Free, No Login)</p>
+        <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">सराव चाचणी लोड होत आहे… Loading interactive mock test interface…</p>
       </div>
     </MockTestEngine>
     </main>
@@ -186,6 +240,24 @@ const canonicalUrl = `https://signresize.in/mock-test/mpsc-rajyaseva/${manifest.
                     <p class="mt-0.5 text-slate-700 dark:text-slate-300">{q.solution.en}</p>
                   </div>
                 </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {siblingRajyasevaTests.length > 0 && (
+          <div class="border-t border-slate-100 pt-4 dark:border-slate-800">
+            <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-700 dark:text-slate-200">
+              इतर MPSC राज्यसेवा सराव चाचण्या · Other Rajyaseva Mock &amp; Sectional Tests
+            </h3>
+            <div class="mt-2.5 flex flex-wrap gap-2">
+              {siblingRajyasevaTests.map((t) => (
+                <a
+                  href={`/mock-test/mpsc-rajyaseva/${t.slug}/`}
+                  class="rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 font-semibold text-slate-700 transition hover:border-amber-400 hover:text-amber-700 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-200 dark:hover:border-amber-500 dark:hover:text-amber-300"
+                >
+                  {t.title.mr} →
+                </a>
               ))}
             </div>
           </div>

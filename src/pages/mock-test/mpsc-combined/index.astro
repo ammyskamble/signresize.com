@@ -84,9 +84,10 @@ const latestCaText = latestCa
   ? new Date(`${latestCa}-01T00:00:00Z`).toLocaleDateString('en-IN', { month: 'long', year: 'numeric', timeZone: 'UTC' })
   : 'December 2026';
 
-const pageTitle = 'MPSC Combined Mock Test Free in Marathi (No Login, 400Q Bank) — Group B & C Prelims | SignResize';
+const pageTitle = 'MPSC संयुक्त पूर्व परीक्षा सराव चाचणी (गट ब व क मॉक टेस्ट फ्री) | 400Q Bank — SignResize';
 const pageDescription =
-  `मोफत एमपीएससी संयुक्त पूर्व परीक्षा सराव चाचणी (${bankTotal} प्रश्नांची प्रश्नपेढी). Free MPSC Group B & C Combined Prelims mock tests in Marathi & English: 3 full mocks + 5 sectionals, 100 Qs, 60 min, −0.25 negative marking, CA updated to ${latestCaText}, Group C 24 Jan 2027 dates & worked solutions. No login.`;
+  `MPSC संयुक्त पूर्व परीक्षा सराव चाचणी मराठी (गट ब व क मॉक टेस्ट फ्री) — ${bankTotal} प्रश्नांची प्रश्नपेढी, लॉगिनशिवाय मोफत. 3 full 100-Q mocks + 5 sectionals (60 min, −0.25 negative), CA updated to ${latestCaText}, Group C 24 Jan 2027 dates & bilingual MR+EN worked solutions.`;
+const keywordsContent = 'MPSC संयुक्त पूर्व परीक्षा सराव चाचणी मराठी, MPSC गट ब व क मॉक टेस्ट फ्री, एमपीएससी मॉक टेस्ट मराठी, MPSC combined mock test free in Marathi, MPSC Group B C prelims mock test, MPSC PSI STI ASO mock test, MPSC सराव चाचणी लॉगिनशिवाय';
 const canonicalUrl = 'https://signresize.in/mock-test/mpsc-combined/';
 
 const faqs = [
@@ -130,6 +131,7 @@ const faqs = [
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{pageTitle}</title>
     <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href={canonicalUrl} />
     <link rel="sitemap" href="/sitemap-index.xml" />
@@ -172,6 +174,45 @@ const faqs = [
         acceptedAnswer: { '@type': 'Answer', text: f.a },
       })),
     })} />
+    {sampleQuestions.length > 0 && (
+      <script type="application/ld+json" set:html={JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'Quiz',
+        name: 'MPSC संयुक्त पूर्व परीक्षा नमुना सराव चाचणी (Sample Questions — Marathi & English)',
+        url: canonicalUrl,
+        inLanguage: ['mr-IN', 'en-IN'],
+        isAccessibleForFree: true,
+        educationalLevel: 'Competitive Exam Preparation',
+        about: {
+          '@type': 'Thing',
+          name: 'MPSC Combined Prelims Group B & Group C (PSI / STI / ASO / Clerk-Typist)',
+        },
+        hasPart: sampleQuestions.map((q) => {
+          const correctMr = q.options.mr?.[q.answer] ?? q.options.en[q.answer];
+          const correctEn = q.options.en[q.answer];
+          return {
+            '@type': 'Question',
+            eduQuestionType: 'Multiple choice',
+            text: `${q.text.mr} (${q.text.en})`,
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: `${correctMr} / ${correctEn}`,
+              answerExplanation: {
+                '@type': 'Comment',
+                text: `${q.solution.mr} ${q.solution.en}`,
+              },
+            },
+            suggestedAnswer: q.options.en
+              .map((optEn, oIdx) => ({ optEn, optMr: q.options.mr?.[oIdx] ?? optEn, oIdx }))
+              .filter((o) => o.oIdx !== q.answer)
+              .map((o) => ({
+                '@type': 'Answer',
+                text: `${o.optMr} / ${o.optEn}`,
+              })),
+          };
+        }),
+      })} />
+    )}
   </head>
   <body class="min-h-screen bg-slate-50 text-slate-800 antialiased dark:bg-slate-950 dark:text-slate-100">
     <Header />
@@ -203,7 +244,7 @@ const faqs = [
               </span>
             </div>
             <h1 class="mt-3 text-2xl font-black text-slate-900 sm:text-4xl dark:text-white">
-              एमपीएससी संयुक्त पूर्व परीक्षा सराव चाचणी
+              एमपीएससी संयुक्त पूर्व परीक्षा मोफत सराव चाचणी (गट ब व क)
             </h1>
             <p class="mt-1 text-base font-bold text-slate-700 sm:text-lg dark:text-slate-300">
               MPSC Combined Prelims Mock Tests (Group B &amp; Group C) — {bankTotal}-Question Bank

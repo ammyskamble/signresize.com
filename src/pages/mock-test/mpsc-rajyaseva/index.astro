@@ -78,9 +78,10 @@ const sampleQuestions = sampleIds
 
 const caUpdatedDate = '18 December 2026';
 
-const pageTitle = `MPSC Rajyaseva Mock Test Free (GS-1, CSAT 80Q, PYQ Explorer, OMR, Mains, ${bankTotal}Q Bank) | SignResize`;
+const pageTitle = `MPSC राज्यसेवा पूर्व परीक्षा मॉक टेस्ट फ्री (GS-1, CSAT 80Q, ${bankTotal}Q Bank) | SignResize`;
 const pageDescription =
-  `मोफत एमपीएससी राज्यसेवा पूर्व व मुख्य सराव मंच (${bankTotal} प्रश्नांची प्रश्नपेढी): GS Paper 1, Full CSAT Paper 2 (80 Qs, 33% Qualifying), Interactive PYQ-Pattern Explorer, Digital OMR Mode, Smart Adaptive Mock, Spaced-Repetition Flashcards & 7-Paper Mains Studio. Updated ${caUpdatedDate}. No login.`;
+  `MPSC राज्यसेवा पूर्व परीक्षा सराव चाचणी मराठी व इंग्रजीमध्ये मोफत सोडवा (लॉगिनशिवाय). ${bankTotal} प्रश्नांची प्रश्नपेढी — GS Paper 1 (200 गुण, +2/−0.50), पूर्ण 80-प्रश्न CSAT Paper 2 (33% पात्रता), PYQ पॅटर्न Explorer, Digital OMR व सविस्तर स्पष्टीकरणासह. Updated ${caUpdatedDate}.`;
+const keywordsContent = 'MPSC राज्यसेवा पूर्व परीक्षा सराव चाचणी मराठी, MPSC राज्यसेवा मॉक टेस्ट फ्री, MPSC Rajyaseva mock test free in Marathi, MPSC CSAT paper 2 mock test, MPSC GS paper 1 mock test, MPSC राज्यसेवा PYQ, MPSC Rajyaseva online test no login';
 const canonicalUrl = 'https://signresize.in/mock-test/mpsc-rajyaseva/';
 
 const faqs = [
@@ -120,6 +121,7 @@ const faqs = [
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{pageTitle}</title>
     <meta name="description" content={pageDescription} />
+    <meta name="keywords" content={keywordsContent} />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <link rel="canonical" href={canonicalUrl} />
     <link rel="sitemap" href="/sitemap-index.xml" />
@@ -162,6 +164,45 @@ const faqs = [
         acceptedAnswer: { '@type': 'Answer', text: f.a },
       })),
     })} />
+    {sampleQuestions.length > 0 && (
+      <script type="application/ld+json" set:html={JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'Quiz',
+        name: 'MPSC राज्यसेवा पूर्व परीक्षा नमुना सराव चाचणी (GS-1 व CSAT — Marathi & English)',
+        url: canonicalUrl,
+        inLanguage: ['mr-IN', 'en-IN'],
+        isAccessibleForFree: true,
+        educationalLevel: 'Competitive Exam Preparation',
+        about: {
+          '@type': 'Thing',
+          name: 'MPSC Rajyaseva Prelims (GS Paper 1 & CSAT Paper 2) — Maharashtra Gazetted Civil Services',
+        },
+        hasPart: sampleQuestions.map((q) => {
+          const correctMr = q.options.mr?.[q.answer] ?? q.options.en[q.answer];
+          const correctEn = q.options.en[q.answer];
+          return {
+            '@type': 'Question',
+            eduQuestionType: 'Multiple choice',
+            text: `${q.text.mr} (${q.text.en})`,
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: `${correctMr} / ${correctEn}`,
+              answerExplanation: {
+                '@type': 'Comment',
+                text: `${q.solution.mr} ${q.solution.en}`,
+              },
+            },
+            suggestedAnswer: q.options.en
+              .map((optEn, oIdx) => ({ optEn, optMr: q.options.mr?.[oIdx] ?? optEn, oIdx }))
+              .filter((o) => o.oIdx !== q.answer)
+              .map((o) => ({
+                '@type': 'Answer',
+                text: `${o.optMr} / ${o.optEn}`,
+              })),
+          };
+        }),
+      })} />
+    )}
   </head>
   <body class="min-h-screen bg-slate-50 text-slate-800 antialiased dark:bg-slate-950 dark:text-slate-100">
     <Header />
@@ -196,7 +237,7 @@ const faqs = [
               </span>
             </div>
             <h1 class="mt-3 text-2xl font-black text-slate-900 sm:text-4xl dark:text-white">
-              एमपीएससी राज्यसेवा स्मार्ट सराव मंच (GS-1, CSAT, PYQ Explorer व Mains)
+              एमपीएससी राज्यसेवा पूर्व परीक्षा मोफत सराव चाचणी (GS-1 व CSAT पेपर 2)
             </h1>
             <p class="mt-1 text-base font-bold text-slate-700 sm:text-lg dark:text-slate-300">
               MPSC Rajyaseva Smart Preparation System — Free, Zero-Login, Bilingual (MR + EN)

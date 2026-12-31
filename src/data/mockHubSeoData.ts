@@ -135,7 +135,7 @@ export const MOCK_HUB_SEO_DATA: Record<string, MockHubSeoEntry> = {
   },
   'mpsc-combined': {
     id: 'mpsc-combined',
-    name: 'MPSC Combined Prelims Group B & C Free Mock Tests (400-Question Bank, EN/MR)',
+    name: 'MPSC संयुक्त पूर्व परीक्षा सराव चाचणी (गट ब व क मॉक टेस्ट फ्री) — 400-Question Bank (MR/EN)',
     url: 'https://signresize.in/mock-test/mpsc-combined/',
     ogImage: 'https://signresize.in/mock-mpsc-combined-preview.jpg',
     providerName: 'SignResize',
@@ -153,7 +153,7 @@ export const MOCK_HUB_SEO_DATA: Record<string, MockHubSeoEntry> = {
   },
   'mpsc-rajyaseva': {
     id: 'mpsc-rajyaseva',
-    name: 'MPSC Rajyaseva Mock Tests — GS Paper 1, CSAT Paper 2 (80Q), PYQs & Mains (MR/EN)',
+    name: 'MPSC राज्यसेवा पूर्व परीक्षा मॉक टेस्ट फ्री (GS-1, CSAT 80Q, 430Q Bank) — MR/EN',
     url: 'https://signresize.in/mock-test/mpsc-rajyaseva/',
     ogImage: 'https://signresize.in/mock-mpsc-combined-preview.jpg',
     providerName: 'SignResize',
