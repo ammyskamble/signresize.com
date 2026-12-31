@@ -25,8 +25,8 @@ import ApplicationPreparationCards from '../components/ApplicationPreparationCar
 import { SIGNATURE_SIZE_ROWS, SIGNATURE_SIZE_NOT_LISTED, HOME_HOWTO_TITLE, HOME_HOWTO_STEPS, HOME_FAQS } from '../data/homeSignatureSizes';
 
 
-const pageTitle = "Signature Resize Online Free — 10–20 KB, 140×60 px | SignResize";
-const pageDescription = "Free signature resize tool: resize your signature to 10–20 KB, 30–50 KB or any exact KB and pixels (140×60 px) for SSC, RRB, IBPS and UPSC forms. No upload, works in your browser.";
+const pageTitle = "Signature Resize Online Free — 10–20 KB & Custom KB/px | SignResize";
+const pageDescription = "Free browser-based signature resizer: resize to 10–20 KB, 30–50 KB or any exact KB and pixels (140×60 px / 600×200 px tool defaults) for SSC, RRB, IBPS & UPSC forms. Always verify your exam notice before upload.";
 const canonicalUrl = "https://signresize.in/";
 const homeUpdatedFloorIso = "2026-12-16T20:40:00+05:30";
 const homeLastUpdatedIso = new Date(SITE_LAST_UPDATED_ISO) > new Date(homeUpdatedFloorIso) ? SITE_LAST_UPDATED_ISO : homeUpdatedFloorIso;
@@ -271,30 +271,30 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
             <a class="hero-start" href="#crop-workspace">Open signature canvas <span aria-hidden="true">↗</span></a>
             <a class="hero-presets" href="#exam-specs">Browse all presets <span aria-hidden="true">→</span></a>
           </div>
-          <div class="hero-quick-presets flex flex-wrap items-center gap-1 pt-0.5 text-[11px] leading-tight" aria-label="Trending exam presets">
-            <span class="inline-flex items-center gap-1 px-1.5 py-px rounded text-[9px] font-extrabold bg-amber-500/15 text-amber-300 border border-amber-500/30 uppercase tracking-wider shrink-0">
+          <div class="hero-quick-presets flex flex-wrap items-center gap-1.5 pt-1 text-[11px] leading-tight" aria-label="Trending exam presets">
+            <span class="inline-flex items-center gap-1 px-1.5 py-0.5 rounded text-[9px] font-extrabold bg-amber-500/15 text-amber-300 border border-amber-500/30 uppercase tracking-wider shrink-0">
               <span class="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse"></span>
               Popular:
             </span>
-            <button type="button" data-hero-preset="ssc-cgl" class="px-1.5 py-px rounded bg-white/15 hover:bg-white/25 text-white border border-white/35 font-bold transition cursor-pointer inline-flex items-center gap-1">
+            <button type="button" data-hero-preset="ssc-cgl" class="min-h-10 sm:min-h-7 px-2.5 py-1.5 sm:py-1 rounded bg-white/15 hover:bg-white/25 text-white border border-white/35 font-bold transition cursor-pointer inline-flex items-center gap-1">
               ★ SSC CGL 2026
             </button>
-            <a href="/rrb-ntpc-signature-resize/" class="px-1.5 py-px rounded bg-white/5 hover:bg-white/10 text-slate-100 border border-white/15 font-semibold transition hover:border-white/50 inline-flex items-center gap-1">
+            <a href="/rrb-ntpc-signature-resize/" class="min-h-10 sm:min-h-7 px-2.5 py-1.5 sm:py-1 rounded bg-white/5 hover:bg-white/10 text-slate-100 border border-white/15 font-semibold transition hover:border-white/50 inline-flex items-center gap-1">
               🚆 RRB NTPC
             </a>
-            <button type="button" data-hero-preset="ibps-sbi" class="px-1.5 py-px rounded bg-white/5 hover:bg-white/10 text-slate-100 border border-white/15 font-semibold transition cursor-pointer hover:border-white/50 inline-flex items-center gap-1">
+            <button type="button" data-hero-preset="ibps-sbi" class="min-h-10 sm:min-h-7 px-2.5 py-1.5 sm:py-1 rounded bg-white/5 hover:bg-white/10 text-slate-100 border border-white/15 font-semibold transition cursor-pointer hover:border-white/50 inline-flex items-center gap-1">
               🏦 IBPS / SBI
             </button>
-            <button type="button" data-hero-preset="upsc-civil-services" class="px-1.5 py-px rounded bg-white/5 hover:bg-white/10 text-slate-100 border border-white/15 font-semibold transition cursor-pointer hover:border-white/50 inline-flex items-center gap-1">
+            <button type="button" data-hero-preset="upsc-civil-services" class="min-h-10 sm:min-h-7 px-2.5 py-1.5 sm:py-1 rounded bg-white/5 hover:bg-white/10 text-slate-100 border border-white/15 font-semibold transition cursor-pointer hover:border-white/50 inline-flex items-center gap-1">
               🏛️ UPSC IAS
             </button>
-            <button type="button" data-hero-preset="neet-ug-photo" class="px-1.5 py-px rounded bg-white/5 hover:bg-white/10 text-slate-100 border border-white/15 font-semibold transition cursor-pointer hover:border-white/50 inline-flex items-center gap-1">
+            <button type="button" data-hero-preset="neet-ug-photo" class="min-h-10 sm:min-h-7 px-2.5 py-1.5 sm:py-1 rounded bg-white/5 hover:bg-white/10 text-slate-100 border border-white/15 font-semibold transition cursor-pointer hover:border-white/50 inline-flex items-center gap-1">
               🩺 NEET Photo
             </button>
-            <a href="/resize-signature-to-10kb-20kb/" class="px-1.5 py-px rounded bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 border border-emerald-500/30 font-bold transition inline-flex items-center gap-1">
+            <a href="/resize-signature-to-10kb-20kb/" class="min-h-10 sm:min-h-7 px-2.5 py-1.5 sm:py-1 rounded bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 border border-emerald-500/30 font-bold transition inline-flex items-center gap-1">
               ⚡ 10–20 KB Tool
             </a>
-            <a href="/photo-with-name-and-date-maker/" class="px-1.5 py-px rounded bg-white/10 hover:bg-white/20 text-[#fffef0] border border-white/25 font-bold transition inline-flex items-center gap-1">
+            <a href="/photo-with-name-and-date-maker/" class="min-h-10 sm:min-h-7 px-2.5 py-1.5 sm:py-1 rounded bg-white/10 hover:bg-white/20 text-[#fffef0] border border-white/25 font-bold transition inline-flex items-center gap-1">
               🏷️ Name &amp; Date
             </a>
           </div>
@@ -342,7 +342,7 @@ const topGuides = BLOG_POSTS.filter(guide => { const titleKey = guide.title.toLo
       {/* Signature size chart: every figure comes from a cited official source (src/data/homeSignatureSizes.ts) */}
       <section id="signature-sizes" class="rounded-xl border border-border bg-card p-4 space-y-3" aria-labelledby="signature-sizes-heading">
         <h2 id="signature-sizes-heading" class="text-lg font-bold">Signature Resize — Standard Sizes for Every Portal</h2>
-        <p class="text-sm font-semibold">Most Indian exam portals want 10–20 KB or 30–50 KB at 140×60 px; adjust per the chart below.</p>
+        <p class="text-sm font-semibold">Most Indian exam portals require 10–20 KB or 30–50 KB JPG. Tool defaults (e.g., 140×60 px or SSC 600×200 px) are convenient starting canvases — always verify the exact requirement from the cited official notice below.</p>
         <div class="overflow-x-auto rounded-lg border border-border">
           <table class="w-full text-left text-xs min-w-[560px]">
             <caption class="sr-only">Official signature upload sizes by exam</caption>

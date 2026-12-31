@@ -118,7 +118,6 @@ export function WorkspacePresetPicker({ presets, allPresets, selected, mode, wid
               type="button"
               role="tab"
               aria-selected={categoryFilter === tab.id}
-              aria-pressed={categoryFilter === tab.id}
               onClick={() => {
                 setCategoryFilter(tab.id);
                 setQuery('');

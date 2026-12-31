@@ -11,7 +11,7 @@
 .home-workspace .preset-quick-chips { display: flex; flex-wrap: wrap; gap: 5px; border: 0 !important; padding: 0 !important; background: transparent !important; }
 .home-workspace .preset-quick-chips button { padding: 3px 9px; border-radius: 7px; font-size: 11px; font-weight: 600; border: 1px solid var(--border); background: var(--card); color: var(--foreground); cursor: pointer; transition: border-color 140ms, background 140ms, color 140ms; }
 .home-workspace .preset-quick-chips button:hover { border-color: color-mix(in oklab, var(--primary) 45%, var(--border)); }
-.home-workspace .preset-quick-chips button[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: var(--primary-foreground); font-weight: 700; }
+.home-workspace .preset-quick-chips button[aria-selected="true"] { background: var(--primary); border-color: var(--primary); color: var(--primary-foreground); font-weight: 700; }
 .home-workspace #workspace-exam-select > svg { flex-shrink: 0; transition: transform 160ms; }
 .home-workspace #workspace-exam-select[aria-expanded="true"] > svg { transform: rotate(180deg); }
 .home-workspace .preset-picker :is(button, input):focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
