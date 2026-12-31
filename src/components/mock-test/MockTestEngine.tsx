@@ -706,7 +706,7 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
               <h1 className="mt-2 text-2xl font-black text-slate-900 sm:text-3xl dark:text-white">
                 {loc(manifest.title, defaultLanguage)}
               </h1>
-              <p className="mt-1 text-sm text-slate-500">
+              <p className="mt-1 text-sm text-slate-500 dark:text-slate-400">
                 {loc(manifest.subtitle, defaultLanguage)}
               </p>
               {manifest.exam === 'upsc-prelims' && (
@@ -888,7 +888,7 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
 
           {/* Sectional Structure */}
           <div className="mt-6">
-            <h2 className="text-sm font-bold uppercase tracking-wider text-slate-500">
+            <h2 className="text-sm font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
               {tr(defaultLanguage, 'Section Structure (Official Pattern):', 'खंड संरचना (आधिकारिक पैटर्न):', 'विभागवार रचना (अधिकृत पॅटर्न):')}
             </h2>
             <div className="mt-2 space-y-2">
@@ -1245,7 +1245,7 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
               <span className="rounded bg-slate-100 px-2 py-0.5 font-bold text-slate-800 dark:bg-slate-800 dark:text-slate-200">
                 {tr(activeLang, 'Question No.', 'प्रश्न क्र.', 'प्रश्न क्र.')} {currentQuestionIndex + 1}
               </span>
-              <span className="text-slate-500">
+              <span className="text-slate-500 dark:text-slate-400">
                 · {tr(activeLang, 'Topic', 'विषय', 'घटक')}: <strong>{loc(currentQ?.topicName, activeLang)}</strong>
               </span>
             </div>
@@ -1396,7 +1396,7 @@ export const MockTestEngine: React.FC<MockTestEngineProps> = ({ manifest: author
               </span>
               <button
                 onClick={() => setIsPaletteOpenMobile(false)}
-                className="rounded p-1 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800"
+                className="rounded p-1 text-slate-500 hover:bg-slate-100 dark:text-slate-400 dark:hover:bg-slate-800"
               >
                 ✕ {tr(activeLang, 'Close', 'बंद', 'बंद')}
               </button>
