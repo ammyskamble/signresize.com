@@ -98,8 +98,13 @@ const canonicalUrl = `https://signresize.in/mock-test/ssc-cgl/${manifest.slug}/`
   </head>
   <body class="min-h-screen bg-slate-100 text-slate-800 antialiased dark:bg-slate-950 dark:text-slate-100">
     <!-- Main Interactive Test Engine (Client Island) -->
-    <div id="mock-test-root">
-      <MockTestEngine client:only="react" manifest={manifest} />
+    <div id="mock-test-root" class="min-h-[100svh]">
+      <MockTestEngine client:only="react" manifest={manifest}>
+      <div slot="fallback" class="mx-auto max-w-4xl px-4 py-8">
+        <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-slate-100">{manifest.title.en} – Free Online Practice</h1>
+        <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">Loading interactive mock test interface…</p>
+      </div>
+    </MockTestEngine>
     </div>
 
     {/* Pre-rendered crawlable content for search engines below the interactive engine */}
